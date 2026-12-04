@@ -1,0 +1,14 @@
+interface:
+  display_name: Mental World Flyer Director
+  short_description: Design meaningful flyers through brand worlds
+  default_prompt: Use $design-mental-world-flyers to create a finished flyer with
+    a coherent brand world, an inanimate hero and exact readable typography.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

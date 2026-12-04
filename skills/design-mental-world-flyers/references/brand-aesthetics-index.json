@@ -1,0 +1,4076 @@
+[
+  {
+    "id": "ce90e471-94f7-4945-a269-a6fe3e41687c",
+    "name": "2.5D Animation",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image features a stylized animated character with striking blue hair and rebellious facial expression set against a chaotic, graffiti-like background in vibrant neon colors. This aesthetic aligns strongly with the X-Punk category, which includes punk-derived countercultural…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "4ef62c98-b141-4a6a-ace6-0f4353d1ed79",
+    "name": "2000s Modern Baroque",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The 2000s Modern Baroque aesthetic incorporates ornate Baroque elements such as gilded accents, luxurious fabrics, and intricate details (Fantasy), but it reinterprets these in a contemporary, modern context with clean lines and modern materials (Neutral). There is no…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/2000s_Modern_Baroque",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/11/ModernBaroque.jpg/revision/latest?cb=20250402152507"
+  },
+  {
+    "id": "2885858b-3e66-4c6a-ab4c-930aeb43178b",
+    "name": "2000s Preppy",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The 2000s Preppy aesthetic is based on real-world early 2000s fashion trends characterized by casual yet status-conscious clothing such as polo shirts, cardigans, miniskirts, and mall brands. It is rooted in contemporary, realistic, everyday fashion with no elements of fantasy,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/2000s_Preppy",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/2/27/CluelessClothes.png/revision/latest?cb=20210528153822"
+  },
+  {
+    "id": "b096ce5d-d7f9-4ccc-9aad-0d0a9050d2d2",
+    "name": "2010s Bright Kawaii",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic '2010s Bright Kawaii' emphasizes bright colors, cute motifs, pastel tones, and playful accessories derived from contemporary internet subcultures and Japanese-inspired cuteness. It lacks elements of fantasy magic, science fiction technology, X-Punk rebelliousness,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/2010s_Bright_Kawaii",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/e/e0/2010s_bright_kawaii_3.jpg/revision/latest?cb=20250828182816"
+  },
+  {
+    "id": "10739cc1-cb36-4492-b67e-37600590fad1",
+    "name": "2010s Dark Fandom",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The 2010s Dark Fandom aesthetic centers around themes of mental instability, gore, corruption of innocent media, and combines Western Creepypasta folklore with anime Yandere archetypes. These elements strongly emphasize horror traits such as fear, dread, grotesque imagery, and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/2010s_Dark_Fandom",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/e/e3/Desmotivaciones_yanderes.webp/revision/latest?cb=20260118125401"
+  },
+  {
+    "id": "fa746570-3da6-4e73-92a5-fc51509d6741",
+    "name": "2010s Meme Maximalism",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The 2010s Meme Maximalism aesthetic focuses on internet culture, memes, and nostalgic maximalist collage art from the 2000s and 2010s. The themes are grounded in ordinary digital culture and internet phenomena without speculative, fantastical, horror, or punk elements. Hence,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/2010s_Meme_Maximalism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/a/ab/A8dce68695b8aa148cc03edefe827809.jpg/revision/latest?cb=20250901170657"
+  },
+  {
+    "id": "3f684207-dddf-458d-8d30-b8d8f5eebb93",
+    "name": "2010s Soft Kawaii",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The '2010s Soft Kawaii' aesthetic is characterized by cute and pastel visuals focusing on everyday, mundane, and charming elements without magic, advanced technology, punk rebellion, or horror elements. It fits best into the Neutral world category, which covers natural,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/2010s_Soft_Kawaii",
+    "imageUrl": null
+  },
+  {
+    "id": "9cfd80b8-86c6-4b18-b075-d4439aad4cdb",
+    "name": "2010s Summer Nostalgia",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "2010s Summer Nostalgia evokes a sense of mundane, everyday life, focusing on realistic, contemporary memories of summer activities without speculative, magical, or punk elements. The image of friends relaxing on a beach emphasizes ordinary, natural life moments, fitting well…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/2010s_Summer_Nostalgia",
+    "imageUrl": null
+  },
+  {
+    "id": "d546bc57-a893-4e88-b95f-2c3bb4c18c55",
+    "name": "2014 Girly",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The 2014 Girly aesthetic focuses on everyday contemporary feminine visuals such as makeup, comfy pajamas, and popular brands/colors without elements of fantasy, science fiction, punk, or horror. It represents mundane, realistic, and non-speculative themes, fitting best into the…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/2014_Girly",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/7/79/Cosmetic_bag.jpg/revision/latest?cb=20230926131025"
+  },
+  {
+    "id": "3e661748-e08e-4a25-b03b-366dbd2f7391",
+    "name": "2020 Alt",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic features a blend of punk counterculture with pastel and alternative fashion elements, including platform boots with heart buckles, striped socks, a whimsical hat, and layered clothing. These elements align closely with X-Punk, reflecting punk-derived,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/2020_Alt",
+    "imageUrl": null
+  },
+  {
+    "id": "ffdfce5e-0d5f-4dd3-b9d0-5e5b49387547",
+    "name": "2020s Preppy",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The 2020s Preppy aesthetic shown in the image features casual, contemporary fashion with everyday clothing items like a graphic sweatshirt, a mini skirt, sneakers, and a pink cowboy hat with a tiara, all typical of modern, mainstream style. There are no elements of fantasy,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/2020s_Preppy",
+    "imageUrl": null
+  },
+  {
+    "id": "ab26dced-fb89-49c1-8c38-cb3a2588195c",
+    "name": "80s Workout",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic '80s Workout' is characterized by everyday realistic fashion and exercise attire from the 1980s without elements of fantasy, science fiction, punk subculture, or horror. The image depicts typical 1980s workout clothes with leg warmers and a leotard, fitting a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/80s_Workout",
+    "imageUrl": null
+  },
+  {
+    "id": "99324e4b-718b-4980-b1b4-3d1cd3f77ea3",
+    "name": "90s Cool",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The image features characters with cyberpunk style sunglasses, a background of green digital code reminiscent of The Matrix, and dark futuristic attire. These elements strongly represent the Science Fiction world with a blend of X-Punk aesthetics, specifically cyberpunk. The…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/90s_Cool",
+    "imageUrl": null
+  },
+  {
+    "id": "0200dec1-6cae-4757-b56b-475b2aa44ef0",
+    "name": "Abstract",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The abstract aesthetic shown in the image focuses on non-representational art with vibrant colors and dynamic shapes without any indication of fantasy, science fiction, punk, or horror elements. This aligns best with the Neutral category which embraces mundane, realistic,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Abstract",
+    "imageUrl": null
+  },
+  {
+    "id": "23406a75-b155-4d80-a26f-2e963062b72c",
+    "name": "Abstract Tech",
+    "worlds": [
+      "Sci-Fi"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Abstract Tech' combined with the image of a glowing, technological and circuit-like design strongly indicates a focus on futuristic technology, digital elements, and advanced machinery, which aligns closely with the Science Fiction world.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Abstract_Tech",
+    "imageUrl": null
+  },
+  {
+    "id": "0d357a71-225c-4f5c-aace-c24f944f3ab7",
+    "name": "Acanthus",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Acanthus' refers to an ornamental motif commonly used in classical architecture and art, often linked to ancient, mythic, and medieval inspirations. The design involves natural and stylized leaves, fitting with traditional fantasy themes of ancient legend…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "2655a9b6-d2cd-4295-be6a-0f22cc70f5fb",
+    "name": "Acid House",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Acid House is linked to a youth counterculture with illegal raves, neon colors, retro and subcultural aesthetics, and music scenes from the 1980s and 1990s. The visual style with smiley faces, bold text, and psychedelic patterns fits into the X-Punk world, which embraces…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Acid_House",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/8/83/EAqHVL-UEBU71ex.jpg/revision/latest?cb=20250318223254"
+  },
+  {
+    "id": "c6040ab7-4783-4393-ac2f-03b5610240f3",
+    "name": "Acubi",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The fashion style shown in the image features edgy, alternative clothing with dark sunglasses, a mix of modern and retro elements, and an overall rebellious, industrial vibe. This matches the X-Punk definition, which covers punk-derived countercultural and retrofuturist…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Acubi",
+    "imageUrl": null
+  },
+  {
+    "id": "a7dcf646-b23f-4192-b36d-8b851508cebc",
+    "name": "Adventure Pulp",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Adventure Pulp' typically features adventurous characters often set in exotic, sometimes primitive or ancient environments akin to fantasy, combined with a grounded, realistic, and human-driven plot style that aligns with Neutral. The image shows characters in…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Adventure_Pulp",
+    "imageUrl": null
+  },
+  {
+    "id": "0fee19f4-a072-49fd-8d08-8631c6f45008",
+    "name": "Adventurecore",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Adventurecore' as depicted in the image focuses on everyday, natural, and mundane items associated with outdoor exploration and a cozy woodland vibe, without elements of fantasy, science fiction, punk, or horror. The clothing, objects, and setting feel realistic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Adventurecore",
+    "imageUrl": null
+  },
+  {
+    "id": "4d8a4051-f518-4f9d-89f2-3da5e89b38e7",
+    "name": "Aestheticism",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Aestheticism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/a/ad/Tumblr_ae9e33c5c6d5e3be4d527d971fb6b5c0_d9ee143e_400.jpg/revision/latest?cb=20260426035429"
+  },
+  {
+    "id": "54ce2015-1c42-42e3-92fc-e998f3e83f08",
+    "name": "Aetherpunk",
+    "worlds": [
+      "Fantasy",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The term 'Aetherpunk' combines 'aether,' often linked to fantasy or magical realms, with '-punk,' indicating a punk-derived retrofuturistic aesthetic. The image shows a blend of fantastical elements (magical glow, ornate design) and technological or punk-like machinery, fitting…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Aetherpunk",
+    "imageUrl": null
+  },
+  {
+    "id": "2709d9b9-8fbb-48d8-9a49-339bc27b1330",
+    "name": "Afrofuturism",
+    "worlds": [
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Afrofuturism integrates futuristic technology and space elements (Science Fiction) with cultural mythology and ancestral heritage (Fantasy). The image features cosmic elements, otherworldly landscapes, and symbolic adornments, blending mythic and sci-fi aesthetics…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Afrofuturism",
+    "imageUrl": null
+  },
+  {
+    "id": "0fbbf806-e5ea-40e6-bb27-4272178d463b",
+    "name": "Afropunk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Afropunk is a cultural and aesthetic movement that combines punk-derived countercultural elements with African and African American cultural identity. The imagery often includes bold, rebellious, and alternative elements associated with punk subcultures, which aligns closely…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Afropunk",
+    "imageUrl": null
+  },
+  {
+    "id": "9b9a5344-b4d1-48f0-a6a4-b0edeb9e77f7",
+    "name": "Agejo",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Agejo aesthetic is characterized by bright, colorful, and feminine fashion that is often glamorous and trendy but rooted in contemporary, everyday styles rather than fantasy or speculative elements. It lacks magical, futuristic, punk, or horror themes, placing it firmly in…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Agejo",
+    "imageUrl": null
+  },
+  {
+    "id": "02fcba99-fb7c-4177-bb15-817533d168ef",
+    "name": "Aggrotech",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Sci-Fi + X-Punk + Horror. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Aggrotech",
+    "imageUrl": null
+  },
+  {
+    "id": "4728fdf8-6bb0-46a9-ab4a-ab3ed1a9d3ea",
+    "name": "Aliencore",
+    "worlds": [
+      "Sci-Fi"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The name 'Aliencore' directly implies a focus on aliens and extraterrestrial themes, which align with science fiction. The image shows a figure with planets and space elements above, reinforcing a futuristic and cosmic atmosphere fitting the Science Fiction world.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Aliencore",
+    "imageUrl": null
+  },
+  {
+    "id": "a9ba1136-d0e7-4218-8262-9d97dd9d0e0c",
+    "name": "Aliyahcore",
+    "worlds": [
+      "Fantasy",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + X-Punk. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Aliyahcore",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/f/fa/F0b2fc8499655bea35efda2b0bad5a6d.jpg/revision/latest?cb=20250408093403"
+  },
+  {
+    "id": "a1627d4d-2e33-4c71-89a3-3acebf91191b",
+    "name": "Amekaji",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Amekaji (American casual) style features casual, everyday clothing such as jeans, hoodies, and sneakers, which places it in the Neutral world. However, the bold hairstyles, colorful layering, and edgy fashion elements hint at a punk and retrofuturistic influence, aligning with…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Amekaji",
+    "imageUrl": null
+  },
+  {
+    "id": "5bd9a1fa-0919-4d16-b7e0-ab6f89fdfe36",
+    "name": "American Kitsch",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "American Kitsch as illustrated here evokes a mundane, nostalgic, and somewhat idealized representation of everyday life, typical of mid-20th century Americana. It is non-speculative, non-fantasy, and non-punk, focusing on realistic, contemporary styles and themes rather than…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/American_Kitsch",
+    "imageUrl": null
+  },
+  {
+    "id": "19681899-fef4-4bf2-bd6a-e11b7e388051",
+    "name": "Analog Horror",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Analog Horror' combined with the image of a disturbing, distorted figure with a grainy, low-resolution VHS-style effect fits strongly into the Horror world. It evokes fear, dread, and unsettling atmosphere typical of horror themes, and there is no prominent…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Analog_Horror",
+    "imageUrl": null
+  },
+  {
+    "id": "0cc542c7-ea35-4379-b907-97422dcd4b21",
+    "name": "Ancient Egypt",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Ancient Egypt' evokes themes of ancient mythology, divine kingship, and supernatural elements embedded in historical legend. The depiction of pharaohs, pyramids, and period attire corresponds to the Fantasy category defined by magical, mythic, medieval, and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Ancient_Egypt",
+    "imageUrl": null
+  },
+  {
+    "id": "200d247a-f09c-42bb-be51-b988549d4499",
+    "name": "Angelcore",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic Angelcore is rooted in the imagery and mythology of angels, referencing European Baroque and Rococo art styles, which invoke supernatural, divine, and enchanted qualities typical of the Fantasy world. The cherubs and heavenly themes are traditionally associated…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Angelcore",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/6/6c/Angelcore.jpg/revision/latest?cb=20210130021103"
+  },
+  {
+    "id": "a0829564-59ff-4790-9744-1487bcc52d4c",
+    "name": "Anglo Gothic",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The term 'Anglo Gothic' combined with the image of a woman dressed in a dark, elaborate, Victorian-style gown evokes strong associations with Gothic literature and aesthetics, which traditionally mix supernatural and medieval elements (Fantasy) with fear, dread, and unsettling…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Anglo_Gothic",
+    "imageUrl": null
+  },
+  {
+    "id": "8705de80-e510-4c24-a92b-ffbb755bea6f",
+    "name": "Angura Kei",
+    "worlds": [
+      "Fantasy",
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + X-Punk + Horror. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Angura_Kei",
+    "imageUrl": null
+  },
+  {
+    "id": "2c677c1c-601f-448e-bab5-9648780fd461",
+    "name": "Anthromophic",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The image depicts anthropomorphic animals dressed in human clothing and engaged in human activities, which introduces a fantastical element (Fantasy) due to the magical or mythic nature of animals behaving like humans. At the same time, the realistic and contemporary style of…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "556f7038-64d5-4223-a6a0-430820ace6f9",
+    "name": "Appalachian Gothic",
+    "worlds": [
+      "Horror",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Appalachian Gothic aesthetic centers on the culture and landscape of the Appalachian mountains and includes elements of 'Gothic' which implies unsettling, creepy, or dread-inducing atmospheres typical of Horror. However, it also emphasizes real cultural and historical…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Appalachian_Gothic",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/c/cf/7400-4-7.jpg/revision/latest?cb=20240531020755"
+  },
+  {
+    "id": "2455124b-cfd2-44a1-9a1f-d5b3dea9aada",
+    "name": "Arabian Nights",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic and style evoke imagery from Arabian Nights, which includes magical beings like genies, enchanted items, and supernatural elements rooted in ancient myth and legend. This aligns strongly with the Fantasy world due to its mythic and magical nature without elements…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Arabian_Nights",
+    "imageUrl": null
+  },
+  {
+    "id": "aaa0c8a4-7d0a-44ea-b11d-f533b7fc23d3",
+    "name": "Arcadecore",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The image features an environment filled with neon signs and a futuristic arcade vibe, which are indicative of a science fiction world. The neon lights and urban aesthetic also strongly align with the X-Punk category, particularly cyberpunk or retrofuturism elements. Therefore,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Arcadecore",
+    "imageUrl": null
+  },
+  {
+    "id": "11d19d92-7223-4d2c-b73b-737cf4e3c4f5",
+    "name": "Archive Fashion",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Horror. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Archive_Fashion",
+    "imageUrl": null
+  },
+  {
+    "id": "32b47bbe-4b61-435d-8db0-ea059600f430",
+    "name": "Aristocrat",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Aristocrat aesthetic combines elements of dark, sophisticated fashion with historical European aristocracy influences, evoking a fantasy world rooted in supernatural and gothic motifs. The dark and androgynous style, as well as connections to gothic fashion, invoke horror…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Aristocrat",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/c/cb/Aristocrat1.jpg/revision/latest?cb=20230822210647"
+  },
+  {
+    "id": "f079758f-c520-43f6-9c83-fa5d79bdda32",
+    "name": "Art Deco",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Art Deco is characterized by geometric shapes, symmetry, and a stylized, modern aesthetic that emerged in the early 20th century. It often includes elements of retrofuturism and an industrial/technological feel, aligning it with the X-Punk world, which includes punk-derived…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Art_Deco",
+    "imageUrl": null
+  },
+  {
+    "id": "de42aede-b434-49bf-b292-60b79ab386ee",
+    "name": "Art Hoe",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Art Hoe aesthetic is characterized by bright colors, natural elements like flowers, and a casual style that focuses on self-expression and creativity. It aligns most closely with the Neutral world category, as it is mundane, realistic, contemporary, and non-speculative…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Art_Hoe",
+    "imageUrl": null
+  },
+  {
+    "id": "6d1c69d0-5275-45b9-8b89-4e1ac313f47e",
+    "name": "Art Nouveau",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Art Nouveau is characterized by its decorative, ornate design often inspired by natural forms and intricate, flowing lines. It evokes a sense of enchantment and mythic beauty, aligning more closely with the Fantasy world that encompasses magical, mythic, and ancient legend…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Art_Nouveau",
+    "imageUrl": null
+  },
+  {
+    "id": "ae80851e-d103-45c1-9557-81061e09ae27",
+    "name": "Artcore",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Artcore aesthetic shown in the image emphasizes everyday items, fashion, and artistic supplies without elements of fantasy, science fiction, punk, or horror. The style is grounded in contemporary, youthful, and creative expression, aligning best with the Neutral world.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Artcore",
+    "imageUrl": null
+  },
+  {
+    "id": "ce9e8cbc-a0fe-4bbd-afd8-92e823972f6a",
+    "name": "Arte Povera",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Arte_Povera",
+    "imageUrl": null
+  },
+  {
+    "id": "fd1083df-ca4f-417a-ba30-6fcefd855137",
+    "name": "Atompunk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Atompunk is a retrofuturist aesthetic that draws on the mid-20th-century atomic age design, technology, and cultural themes. It is a subgenre of punk-derived countercultural movements focusing on vintage technology and styles, fitting squarely in the X-Punk category rather than…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Atompunk",
+    "imageUrl": null
+  },
+  {
+    "id": "57005138-9a91-4fc2-ad97-6dc22d350c37",
+    "name": "Aurora",
+    "worlds": [
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Sci-Fi. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "f8874578-3855-44bc-9eb8-8ce1ae14e7a4",
+    "name": "Auroracore",
+    "worlds": [
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Auroracore' suggests ethereal, otherworldly light effects reminiscent of auroras, which align well with fantasy's magical and supernatural wonder. The image includes cosmic and galactic elements like a spiral galaxy overhead and glowing crystals that evoke…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Auroracore",
+    "imageUrl": null
+  },
+  {
+    "id": "1ed2f8a8-39a7-4c84-a209-6eb2575989a9",
+    "name": "Avant Apocalypse",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The 'Avant Apocalypse' aesthetic features futuristic maximalism, dystopian and post-apocalyptic inspirations with punk rebellious ethos and asymmetrical, deconstructed fashion that aligns strongly with both Science Fiction and X-Punk worlds. The image shows a high-fashion…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Avant_Apocalypse",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/3e/Collections_cover_Rick-Owens-RTW-SS21-0005.jpg/revision/latest?cb=20220101014028"
+  },
+  {
+    "id": "a0a22b12-23f8-4c7a-b725-8f24a50747e3",
+    "name": "Avantropop",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The visual aesthetic includes punk-derived elements such as the torn paper edges, glitchy color bars, and a rebellious, countercultural vibe typical of 'X-Punk' styles like cyberpunk and retrofuturism. It lacks clear indications of fantasy, science fiction, horror, or neutral…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "e33e8961-8299-4f2c-88a0-a9094d751faa",
+    "name": "Ballet",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Ballet",
+    "imageUrl": null
+  },
+  {
+    "id": "a193b295-0946-41cf-a75d-3176a2f332de",
+    "name": "Balletcore",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic Balletcore draws inspiration from ballet, which is associated with fantasy elements like ethereal, delicate shapes and an enchanting style often seen in fairy tales or mythic performances. However, the fashion here maintains a modern, realistic presentation…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Balletcore",
+    "imageUrl": null
+  },
+  {
+    "id": "3ae9a913-0388-4f4a-bad8-eb4d55ab95ad",
+    "name": "Ballroom Culture",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Ballroom Culture' is rooted in real-world subcultures, fashion, and performance art without speculative, fantastical, horror, or punk elements. It reflects contemporary and natural human expression, aligning best with the 'Neutral' category.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Ballroom_Culture",
+    "imageUrl": null
+  },
+  {
+    "id": "4d7200b9-07ad-4935-a7fe-8d24a8db9314",
+    "name": "Barber Beats",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The image features a blend of classical art elements combined with futuristic and cyberpunk-inspired graphic design elements, such as the matrix-like overlays, digital circuits, and schematic diagrams. The color scheme and typography evoke a retro-futuristic, tech subculture…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Barber_Beats",
+    "imageUrl": null
+  },
+  {
+    "id": "91f0096a-41ce-4321-a59e-f44acf7b4bbb",
+    "name": "Barbiecore",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Barbiecore is characterized by a vibrant, playful, and aesthetically driven style focused on bright pinks, glamour, and fashion icons. It does not involve magical, futuristic, punk, or horror elements, but rather exudes a contemporary, pop-culture, and everyday glamorous…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Barbiecore",
+    "imageUrl": null
+  },
+  {
+    "id": "10100169-5fe9-4de5-a4c8-da32c67294f4",
+    "name": "Bardcore",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Bardcore refers to a medieval aesthetic inspired by the style of bards, minstrels, and medieval music culture. The image shows figures in medieval, fairy tale-like clothing playing lutes, which fits with the magical, mythic, and ancient legend themes of the Fantasy world.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bardcore",
+    "imageUrl": null
+  },
+  {
+    "id": "3bb8cf14-510b-4bf2-b061-2d83f1c1e09b",
+    "name": "Baroque",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Baroque aesthetic is characterized by elaborate and ornate decoration, grandiose architecture, and dramatic artistic expressions that often evoke a sense of wonder and transcendence. These qualities align most closely with the Fantasy world, which includes magical, mythic,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Baroque",
+    "imageUrl": null
+  },
+  {
+    "id": "b4d5b27e-cc8e-4829-ada6-2afa44f3d27d",
+    "name": "Basque Radical Rock",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image depicts a tough, rebellious aesthetic with high contrast, leather jacket, and bold gothic-style text typical of punk and radical subculture art styles. The name 'Basque Radical Rock' aligns with countercultural punk music scenes, indicating an X-Punk classification…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Basque_Radical_Rock",
+    "imageUrl": null
+  },
+  {
+    "id": "25984f7c-df81-470d-9594-cf1172063e0a",
+    "name": "Bauhaus",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Bauhaus is a design movement known for its minimalist, geometric, and functional aesthetic, focusing on everyday, modern, and non-speculative design principles. It is not associated with fantasy, science fiction, punk subcultures, or horror themes but rather grounded in…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bauhaus",
+    "imageUrl": null
+  },
+  {
+    "id": "a1e199ef-d503-4444-a027-9f9322dce199",
+    "name": "Beach Goth",
+    "worlds": [
+      "Horror",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Beach Goth' combines gothic and dark imagery (horror) with a contemporary beach setting (neutral). The black float featuring occult symbols and the overall dark attire contrast with the natural seaside environment, blending horror and neutral elements.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Beach_Goth",
+    "imageUrl": null
+  },
+  {
+    "id": "18000df7-a32b-4824-94b3-30373f6a1916",
+    "name": "Berlin Techno Fashion",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Berlin Techno Fashion style shown involves strong elements of counterculture, edgy design, and urban rebellion, which align closely with the X-Punk category. The use of bold colors, unconventional clothing layers, and a distinct punk influence without clear futuristic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Berlin_Techno_Fashion",
+    "imageUrl": null
+  },
+  {
+    "id": "41d299f2-6029-4907-8faa-36e599d7a925",
+    "name": "Biker",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Biker' evokes a subcultural, rebellious style closely linked to the X-Punk world, which includes punk-derived countercultural and retrofuturist elements. The presence of a motorcycle and a rider in a contemporary setting aligns well with X-Punk due to its…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Biker",
+    "imageUrl": null
+  },
+  {
+    "id": "c1610f40-9e7a-4a40-bfa2-45b7f7d9544e",
+    "name": "Bills",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image is a black and white photograph depicting a person dressed in everyday clothing, crouching or posing in what seems to be a naturalistic or mundane setting (concrete stairs). There are no visible elements of fantasy, science fiction, punk, or horror aesthetics. The…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bills_(Congolese_subculture)",
+    "imageUrl": null
+  },
+  {
+    "id": "02567b5f-70b9-48e5-99c9-aced26e1b3c5",
+    "name": "Bills (Congolese subculture)",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Bills (Congolese subculture) is rooted in a historical youth movement modeling American Western cowboys during the late 1950s in Congo. It reflects a real-world cultural and social phenomenon without speculative, fantastical, sci-fi, horror, or punk elements. The aesthetic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bills_(Congolese_subculture)",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/a/a9/0202.jpg/revision/latest?cb=20260209045729"
+  },
+  {
+    "id": "b6fe6d71-3133-47e4-965e-475d572770d8",
+    "name": "Bimbocore",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Bimbocore aesthetic is characterized by an exaggerated, hyper-feminine and often playful style centered around bright pink colors, sparkles, and flashy fashion typical of pop culture contexts. It does not typically involve elements of fantasy, science fiction, punk, or…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bimbocore",
+    "imageUrl": null
+  },
+  {
+    "id": "3097a201-2d2e-4e42-be89-cbcbdcf3263b",
+    "name": "Biopunk",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Biopunk primarily involves futuristic biotechnology themes (Science Fiction) combined with punk-derived countercultural aesthetics focusing on biohacking and dystopian elements (X-Punk). The emphasis on bioengineering, genetic modification, and underground rogue science aligns…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Biopunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/7/7e/Enen_Suifu.jpg/revision/latest?cb=20230518021802"
+  },
+  {
+    "id": "1c22d585-e7c8-493c-bef6-1c0e1d60625a",
+    "name": "Black Metal",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Black Metal aesthetic is strongly associated with dark, gothic imagery, dread, and unsettling atmospheres that include elements like spikes, grim facial expressions, and a generally ominous mood. These elements align closely with the Horror world definition which involves…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Black_Metal",
+    "imageUrl": null
+  },
+  {
+    "id": "84048cc0-fb4a-458d-bae4-42436fa5bb9b",
+    "name": "Blob World",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image depicts a surreal and imaginative creature made of organic, soft, intertwining shapes and heart motifs, which evoke a magical and mythic feeling rather than a realistic or technological one. The whimsical and otherworldly character suggests a fantasy aesthetic rather…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c3d70f07-9d58-49a4-bbf8-c5e8f9ca03b3",
+    "name": "Bloghouse",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Bloghouse' combined with the visual cues in the image such as the brightly colored hair (blue), punk style clothing and accessories, and the overall youthful countercultural vibe strongly align with the X-Punk world. This style reflects punk-derived…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bloghouse",
+    "imageUrl": null
+  },
+  {
+    "id": "c341b3d7-8404-4be3-8194-d00daded5f0a",
+    "name": "Blokecore",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Blokecore aesthetic, as seen in the image, focuses on everyday urban streetwear and youth culture featuring casual, sporty clothing. The setting is a realistic, mundane urban environment without speculative, fantastical, or punk elements. There is no indication of fantasy,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Blokecore",
+    "imageUrl": null
+  },
+  {
+    "id": "3339e7be-17b3-4c63-bc6f-5f9fd5ebf7a0",
+    "name": "Blokette",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic shown is a casual, modern streetwear style with minimalistic and natural elements, typical of everyday contemporary life. There are no visible features suggesting fantasy, science fiction, x-punk, or horror influences.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Blokette",
+    "imageUrl": null
+  },
+  {
+    "id": "03281b2d-00db-41ac-817a-6aa0f5371331",
+    "name": "Bloomcore",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Bloomcore' evokes an appreciation of natural beauty, flowers, and a serene, everyday environment without elements of magic, advanced technology, punk rebellion, or horror. The image shows a person surrounded by flowers, emphasizing natural and peaceful themes,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bloomcore",
+    "imageUrl": null
+  },
+  {
+    "id": "dbb3ca4b-ff1a-4208-8f0f-4c391d72bfd2",
+    "name": "Bodikon",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image shows a magazine cover with a realistic and mundane theme, featuring people in swimsuits holding drinks by a poolside. The aesthetic lacks any magical, futuristic, punk, or horror elements and depicts everyday life, aligning with the Neutral category.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bodikon",
+    "imageUrl": null
+  },
+  {
+    "id": "8c70c6ef-1fc9-48bc-aa2b-80f7ca8b6d08",
+    "name": "Bohemian",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Bohemian aesthetic in the image shows an eclectic, colorful, and artistic interior design style with richly patterned textiles and casual, comfortable furniture. There is no indication of magical, futuristic, punk, or horror elements. The style is mundane and realistic,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bohemian",
+    "imageUrl": null
+  },
+  {
+    "id": "c6c91409-4055-4f13-b932-c8fb946a3397",
+    "name": "Boho-Chic",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Boho-Chic is characterized by casual, contemporary, and natural aesthetics often involving comfortable and vintage-inspired clothing. It does not strongly involve fantasy, science fiction, punk, or horror elements. Thus, it best fits into the Neutral world category which covers…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Boho-Chic",
+    "imageUrl": null
+  },
+  {
+    "id": "bc5c209b-ef25-48a3-ac37-bab2c9959081",
+    "name": "Bon Chic, Bon Genre",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Bon Chic, Bon Genre' is characterized by sophisticated, elegant, and contemporary fashion style without elements of fantasy, science fiction, punk, or horror. The clothing and setting are realistic, modern, and minimalistic, aligning best with the Neutral world.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bon_Chic%2C_Bon_Genre",
+    "imageUrl": null
+  },
+  {
+    "id": "083865b8-6f2b-4275-89f6-9476a21175ea",
+    "name": "Bondage",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The 'Bondage' aesthetic is typically associated with punk and alternative subcultures, characterized by leather, straps, studs, and an edgy, rebellious vibe. This fits closely with the X-Punk world which includes punk-derived countercultural and retrofuturist aesthetics.…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bondage",
+    "imageUrl": null
+  },
+  {
+    "id": "e70ac526-4a15-4e57-a605-0293a2adf11c",
+    "name": "Bosozoku",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Bosozoku is a Japanese subculture known for its distinctive customized leather jackets and rebellious youth fashion, associated with motorcycle gangs and an edgy countercultural style. This aesthetic aligns closely with X-Punk, which covers punk-derived, retrofuturist, and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bosozoku",
+    "imageUrl": null
+  },
+  {
+    "id": "0967a348-e184-48e3-a477-b85e1136edb0",
+    "name": "Botswana Metalheads",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Botswana Metalheads' suggests a subcultural style associated with heavy metal music, which often includes punk-derived elements such as leather jackets with studs, bandanas, and an overall rebellious, gritty appearance typical of X-Punk. The image of a person…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Botswana_Metalheads",
+    "imageUrl": null
+  },
+  {
+    "id": "4c2e2fa3-7a49-4955-934a-f29a2066a9d3",
+    "name": "Boujee",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Boujee' emphasizes luxury, glamour, and modern stylishness, which aligns with a contemporary and everyday luxury vibe. The image shows a fashionable, elegant setting without elements of fantasy, science fiction, punk, or horror. Therefore, the best fit is…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Boujee",
+    "imageUrl": null
+  },
+  {
+    "id": "7c6439b8-b7a8-447b-923b-d6ea962ea734",
+    "name": "Brat Summer",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic features edgy fashion, black leather, sunglasses, and a rebellious attitude typical of punk-derived subcultures. The colors and style suggest a countercultural, retrofuturist vibe compatible with X-Punk. There is no clear presence of fantasy, science fiction,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Brat_Summer",
+    "imageUrl": null
+  },
+  {
+    "id": "18b57207-7abe-4d83-9ef9-f45142566296",
+    "name": "Brazilcore",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic Brazilcore depicted here shows a group wearing bright, colorful, and casual clothing inspired by the Brazilian flag colors. The style appears contemporary, youthful, and festival-like without any speculative, fantastical, technological, punk, or horror elements.…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Brazilcore_(fashion_trend)",
+    "imageUrl": null
+  },
+  {
+    "id": "79f8520e-6b00-42a4-b7c7-c5ae18a2239d",
+    "name": "Brazilian Carnival",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Brazilian_Carnival",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/9/99/Carnivalparade.jpg/revision/latest?cb=20241113223638"
+  },
+  {
+    "id": "3c313b0f-be78-4200-9b5f-249094ebc9f7",
+    "name": "Brazilian Phonk",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic depicted features a dark, menacing figure with sharp teeth and glowing eyes surrounded by an eerie purple aura, evoking feelings of fear, dread, and the supernatural. These are characteristic elements of the Horror world, as it emphasizes grotesque and unsettling…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Brazilian_Phonk",
+    "imageUrl": null
+  },
+  {
+    "id": "a909ef6e-98af-4df2-bb5c-68c72e5948da",
+    "name": "British Countryside",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image depicts a person dressed in early 20th-century countryside attire, sitting casually with a dog, a rifle nearby, and a rabbit in the foreground. The scene is naturalistic and mundane without elements of magic, advanced technology, punk rebellion, or horror. This…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/British_Countryside",
+    "imageUrl": null
+  },
+  {
+    "id": "c4db62b3-81f1-4bff-92ba-4abbe66a81d0",
+    "name": "Britpop",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Britpop is a music and cultural movement associated with the 1990s British alternative rock scene, characterized by everyday contemporary fashion and lifestyle without speculative, fantastical, or punk-derived elements. The aesthetic shown is realistic and mundane, fitting the…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Britpop",
+    "imageUrl": null
+  },
+  {
+    "id": "5b70b658-0558-4042-9271-45ca7121f989",
+    "name": "Bro Hoe",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image features a person holding an electric guitar, with tattoos and a rock-style fashion sense indicating a punk or countercultural aesthetic. The guitars and style suggest a retrofuturist or rebellious subculture vibe aligning well with X-Punk world rather than fantasy,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bro_Hoe",
+    "imageUrl": null
+  },
+  {
+    "id": "e7ed4a77-cc29-4c4c-a71e-21d24f6ce84a",
+    "name": "Brostep",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The image features a figure wearing a gas mask and a hooded jacket, evoking a gritty, post-apocalyptic or dystopian vibe consistent with X-Punk aesthetics like cyberpunk or biopunk. The presence of the biohazard symbol and the dark, unsettling green hue adds a horror element of…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Brostep",
+    "imageUrl": null
+  },
+  {
+    "id": "0e2f91ee-e755-49aa-aae0-a72336c320d7",
+    "name": "Brutalism",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Brutalism as an aesthetic is characterized by stark, raw, concrete and industrial elements which align with X-Punk's punk-derived, gritty, industrial vibe. The typography and visual motifs in the images share a retrofuturistic, mechanical, and raw style consistent with X-Punk.…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Brutalism",
+    "imageUrl": null
+  },
+  {
+    "id": "1dafb809-837f-4181-9355-2f3120e4d8ef",
+    "name": "Bubble Bujo",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic is characterized by colorful stickers, a cute and playful vibe, with no elements of fantasy, science fiction, punk, or horror. It mostly represents a charming, everyday style that is realistic and non-speculative, fitting well within the Neutral category.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bubble_Bujo",
+    "imageUrl": null
+  },
+  {
+    "id": "d55d00c6-46f5-4c62-b2d8-edd44df4af63",
+    "name": "Bubblegum Bitch",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Bubblegum Bitch aesthetic centers on hypersexualized, bold, and colorful fashion with a strong connection to 2000s pop culture and vibrant, playful imagery without elements of fantasy, sci-fi or punk rebellion or horror. It is grounded in contemporary, real-world styles and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bubblegum_Bitch",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/b/b4/BubblegumBitch1.jpg/revision/latest?cb=20201015205344"
+  },
+  {
+    "id": "4f08f266-72c9-4a77-ad15-52ae4dd7516c",
+    "name": "Bubblegum Bling",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bubblegum_Bling",
+    "imageUrl": null
+  },
+  {
+    "id": "1f5a0196-91ff-445d-87cf-31d557365b5c",
+    "name": "Bubblegum Coquette",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Bubblegum Coquette aesthetic evokes a soft, pastel, cute vibe featuring elements such as Disney princesses (fantasy) and modern cute culture items like Hello Kitty and Barbie (neutral). The overall atmosphere is whimsical yet grounded in contemporary, everyday pop culture,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "20fcc4b5-c81d-4000-ab3f-e24de9b00d3b",
+    "name": "Bubblegum Dance",
+    "worlds": [
+      "Fantasy",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The image and the name 'Bubblegum Dance' showcase bright, playful colors with a magical and sweet theme, indicative of Fantasy, combined with vibrant, stylish, and youthful characters that reflect a punk-inspired energetic aesthetic typical of X-Punk. There is no direct…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Bubblegum_Dance",
+    "imageUrl": null
+  },
+  {
+    "id": "ead92c2b-4d68-4dd0-9c8c-2495adb026fe",
+    "name": "Buchón",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Buchón aesthetic in the image presents realistic, contemporary elements such as modern clothing, firearms, and urban outdoor setting without any fantasy, futuristic technology, punk subculture or horror elements. It closely aligns with the Neutral world, which encompasses…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Buch%C3%B3n",
+    "imageUrl": null
+  },
+  {
+    "id": "6f517353-83f3-4286-9f81-b5c08abb63ab",
+    "name": "Buckle Bunny",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Buckle Bunny' in this image combines elements of countercultural, gritty, rebellious style represented by the gun and the punk vibe, fitting the X-Punk category. However, the overall setting and pastel colors, as well as the realistic everyday environment and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Buckle_Bunny",
+    "imageUrl": null
+  },
+  {
+    "id": "cb583b12-777e-49ca-ae13-4a70992497c3",
+    "name": "Buffalo Style",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Buffalo Style shown in the image is characterized by contemporary, minimalist fashion elements and does not feature any fantasy, sci-fi, punk, or horror thematic elements. It appears modern and realistic, fitting best into the Neutral category.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Buffalo_Style",
+    "imageUrl": null
+  },
+  {
+    "id": "7664ba6b-db7d-4c0d-b519-bc8dc0da9662",
+    "name": "Burlesque",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Burlesque",
+    "imageUrl": null
+  },
+  {
+    "id": "606ae928-4bb5-40fb-ac64-e2d3ec6f1356",
+    "name": "Busukawaii",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The image depicts Shrek, a character from a fairy tale-based fantasy world, with a whimsical, cute, and over-the-top decoration of hearts, flowers, and sparkles which adds a contemporary, playful, and non-speculative element. The name Busukawaii implies a fusion of cuteness…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Busukawaii",
+    "imageUrl": null
+  },
+  {
+    "id": "33a718a4-0e35-4b84-ba53-8acc13dcca42",
+    "name": "Cabincore",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Cabincore aesthetic emphasizes cozy, rustic, and natural living spaces often found in cabins or rural settings. It focuses on comfort, warmth, and natural wood materials without elements of fantasy, advanced technology, punk subculture, or horror themes. This falls squarely…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "c2e690d8-3c1c-4135-ae5a-50701c9be3d9",
+    "name": "Cacareco Girl",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cacareco_Girl",
+    "imageUrl": null
+  },
+  {
+    "id": "d533b617-11e2-4b49-a8ff-7dbfef0546c9",
+    "name": "Cagole",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Cagole' shown in the image and described by the annotations highlights contemporary, everyday urban fashion elements such as casual clothing, makeup, and accessories. There are no elements of fantasy, science fiction, punk subculture, or horror. It reflects a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cagole",
+    "imageUrl": null
+  },
+  {
+    "id": "fbdb3574-82f6-4100-9ae5-f467ba6b1faf",
+    "name": "Candycore",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Candycore",
+    "imageUrl": null
+  },
+  {
+    "id": "2e6bd8ee-25f5-4d98-9c73-2081ab40dfb9",
+    "name": "Candyland",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "7dc4982e-ec5c-4885-9618-043413c59bec",
+    "name": "Cani",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cani",
+    "imageUrl": null
+  },
+  {
+    "id": "e1c5588e-d57e-4fe0-bc5b-5e962e05db2e",
+    "name": "Caricaturism",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "afc7c952-8ad8-4e17-b1d5-9aa12b5a0bc5",
+    "name": "Carson-Dellosa Art Style",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Carson-Dellosa art style shown here depicts a simple, cartoonish, and realistic scene with diverse children standing and sitting in front of a flag, accompanied by a dog and a cat. There are no elements of fantasy, advanced technology, punk aesthetics, or horror. The image…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Carson-Dellosa_Art_Style",
+    "imageUrl": null
+  },
+  {
+    "id": "41805f19-0fcf-430a-a668-2d9609c6a8d8",
+    "name": "Cassette Futurism",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Sci-Fi + X-Punk. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cassette_Futurism",
+    "imageUrl": null
+  },
+  {
+    "id": "b4d1b59f-a47a-464d-ad8a-1cad69299a9d",
+    "name": "Catholic Horror",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Catholic Horror' strongly suggests a combination of Fantasy and Horror. Catholic imagery often includes religious and supernatural fantasy elements such as saints, miracles, and divine figures, fitting the Fantasy world. The presence of blood tears on the…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Catholic_Horror",
+    "imageUrl": null
+  },
+  {
+    "id": "e8602f97-86f1-4f4b-9048-265546ddf9dd",
+    "name": "Catholic Kitsch",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic named 'Catholic Kitsch' suggests religious iconography related to Catholicism, which invokes elements of fantasy through its divine, supernatural, and mythic symbolism. However, the image also carries a mundane, decorative, and somewhat kitschy style that aligns…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Catholic_Kitsch",
+    "imageUrl": null
+  },
+  {
+    "id": "ade2ba65-da4b-48b9-9ef2-9a759e3c3f16",
+    "name": "Catholic Mexican Girl",
+    "worlds": [
+      "Fantasy",
+      "Horror",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic named 'Catholic Mexican Girl' strongly suggests elements related to religious and cultural symbolism typical in Catholic traditions, which often include supernatural or divine motifs aligning with the Fantasy world. The dark lace veil, black attire, and somber…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Catholic_Mexican_Girl",
+    "imageUrl": null
+  },
+  {
+    "id": "8b2d5035-9545-4601-b3dc-4245891b5118",
+    "name": "Changelingcore",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Changelingcore' combines elements of fantasy such as ethereal, fairy-like children in nature, and subtle supernatural themes, with horror elements including dark, eerie woods, abandoned old houses, and a haunting, unsettling atmosphere. The imagery evokes mythic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Changelingcore",
+    "imageUrl": null
+  },
+  {
+    "id": "e8e640bf-c4da-4412-a229-9ec7ea7c2f52",
+    "name": "Chernobyl Stalkers",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The Chernobyl Stalkers aesthetic centers around exploration of the abandoned Chernobyl Exclusion Zone, involving elements of decay, danger, and dystopia (Horror). It also features post-Soviet, militaristic, and countercultural aspects related to punk subcultures (X-Punk). The…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Chernobyl_Stalkers",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/6/6b/Stalker6.jpg/revision/latest?cb=20241114150044"
+  },
+  {
+    "id": "401b9d1c-0077-47b8-8c0f-9db3b70be59a",
+    "name": "Chicago Drill",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic of Chicago Drill reflects contemporary urban culture, focusing on real-life environments and fashion without elements of fantasy, science fiction, punk, or horror. It is grounded in everyday reality, which aligns best with the Neutral world category.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Chicago_Drill",
+    "imageUrl": null
+  },
+  {
+    "id": "ca738081-5c3f-4bf4-8f8a-d7f5eeb2495a",
+    "name": "Chicha",
+    "worlds": [
+      "Fantasy",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + X-Punk. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Chicha",
+    "imageUrl": null
+  },
+  {
+    "id": "63a6555b-be76-4eca-8eac-66b4a60c2e69",
+    "name": "Chinese Dreamcore",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The image depicts a cluster of high-density residential buildings with many air conditioning units and neon signs, suggesting an urban, gritty environment typical of X-Punk aesthetics like cyberpunk or atompunk. The dense urban setting with visible tech elements like extensive…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Chinese_Dreamcore",
+    "imageUrl": null
+  },
+  {
+    "id": "64956416-61ef-4bd2-8a65-70e06a5e985d",
+    "name": "Chinese Folk Horror",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Chinese Folk Horror' directly implies an overlap of supernatural or ancient mythic elements (Fantasy) combined with themes of fear, dread, and possibly grotesque or unsettling imagery (Horror). This cultural folk horror likely invokes supernatural legends…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Chinese_Folk_Horror",
+    "imageUrl": null
+  },
+  {
+    "id": "d721cb7e-4af2-42af-b409-b72366ef2509",
+    "name": "Chinese New Year",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic clearly relates to Chinese New Year, which involves traditional and cultural elements rooted in myth, legend, and folklore, thus aligning with the Fantasy category. The scene is a realistic, everyday setting with a man handling traditional lanterns, placing it…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Chinese_New_Year",
+    "imageUrl": null
+  },
+  {
+    "id": "554c6c59-5cfe-4796-a847-ff0e32fe111a",
+    "name": "Choco Girl",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The artwork features a girl dressed in an elaborate, old-fashioned dress with motifs of chocolate and chess pieces in a whimsical, fairy tale-like style. The design is ornate and magical in nature, evoking a sense of fantasy and wonder. There are no elements of futuristic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Choco_Girl",
+    "imageUrl": null
+  },
+  {
+    "id": "e513226f-4e1d-4278-8426-6c32b33dfb66",
+    "name": "Cholo",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Cholo aesthetic is a subculture characterized by everyday working-class fashion elements such as baggy clothes, flannel shirts, sneakers, and tattoos. It reflects a real-world cultural style without fantastical, futuristic, punk, or horror elements, fitting best into the…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cholo",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/5a/0f2cc8154dcdc4f74c876ae04f85cae5.jpg/revision/latest?cb=20230913215515"
+  },
+  {
+    "id": "9f8fbaa3-4bad-4b59-bcef-1b94846c1bb3",
+    "name": "Cholombiano",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Cholombiano aesthetic shown in the image features casual, urban streetwear typical of a contemporary, realistic style without speculative, fantastical, technological, or horror elements. The outfits, accessories, and setting all suggest a neutral, everyday cultural fashion…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cholombiano",
+    "imageUrl": null
+  },
+  {
+    "id": "5b5999d2-d21d-458b-bfe4-1a9215d21390",
+    "name": "Chonga",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Chonga",
+    "imageUrl": null
+  },
+  {
+    "id": "aec14974-baf1-4217-aff5-90917d82233f",
+    "name": "Choni",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Choni' in the image shows contemporary, trendy urban fashion with no elements of fantasy, science fiction, punk subculture, or horror. The style is characterized by modern, everyday clothing and accessories, fitting well within the 'Neutral' category of mundane,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Choni",
+    "imageUrl": null
+  },
+  {
+    "id": "2ea5125c-6c8d-4e60-a6db-a44e7dbcb73e",
+    "name": "Chromecore",
+    "worlds": [
+      "Sci-Fi",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Sci-Fi + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Chromecore",
+    "imageUrl": null
+  },
+  {
+    "id": "ab403c3f-862d-4fd1-95a5-96531214ea94",
+    "name": "Chuugoku Musume",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Chuugoku Musume' as shown in the image features characters dressed in traditional and contemporary Chinese-style clothing without any evident magical, fantastical, futuristic, punk, or horror elements. The overall style focuses on culturally inspired, realistic,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Chuugoku_Musume",
+    "imageUrl": null
+  },
+  {
+    "id": "c91972c4-b17a-4d8a-ad66-ce832c002c24",
+    "name": "City Pop",
+    "worlds": [
+      "Fantasy",
+      "Sci-Fi"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Sci-Fi. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/City_Pop",
+    "imageUrl": null
+  },
+  {
+    "id": "831f7272-c966-4d1a-9351-209ab0f190c9",
+    "name": "Classic Lolita",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Classic Lolita aesthetic features elaborate, vintage-inspired clothing with ruffles, lace, and bows reminiscent of an elegant, fantasy-like or historical style. However, it does not involve magic or supernatural elements fully, and it retains an element of mundane or…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Classic_Lolita",
+    "imageUrl": null
+  },
+  {
+    "id": "3bf1b0cc-f152-4187-9baa-9f9426ee795a",
+    "name": "Classicism",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic Classicism in art often incorporates elements inspired by ancient mythologies, idealized human figures, and themes from classical antiquity, which align closely with the Fantasy world characterized by magical, mythic, ancient legend and divine themes. The visual…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Classicism",
+    "imageUrl": null
+  },
+  {
+    "id": "a7e553e3-508b-401f-be44-c4791ca1b59b",
+    "name": "Clockpunk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Clockpunk aesthetic prominently features retrofuturist technology based on clockwork mechanisms, gears, and intricate mechanical devices typically inspired by Renaissance or early modern periods. It fits squarely within the X-Punk category, which encompasses punk-derived…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Clockpunk",
+    "imageUrl": null
+  },
+  {
+    "id": "7e98fda1-f0c5-4963-81f7-a4b134311753",
+    "name": "Cloudcore",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Cloudcore aesthetic features dreamy, soft pastel clouds combined with star-like elements creating a magical and ethereal atmosphere. This strongly aligns with the Fantasy world due to its enchanted, supernatural wonder and fairy tale qualities. There are no clear futuristic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cloudcore",
+    "imageUrl": null
+  },
+  {
+    "id": "3cfa647e-c07f-4cc1-a9db-a813e5eaad40",
+    "name": "Cluttercore",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image and the 'Cluttercore' aesthetic focus on a highly cluttered, lived-in, and personalized domestic space with everyday objects. This style emphasizes real-world, mundane, and natural environments rather than speculative or fantastical elements. There are no clear…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cluttercore",
+    "imageUrl": null
+  },
+  {
+    "id": "3e6317fc-7eaa-40f5-b771-2c50ad8e08ec",
+    "name": "Coastal Cowgirl",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Coastal Cowgirl' combines coastal or beach-inspired elements like shells, denim, and light breezy fabrics with cowgirl fashion such as cowboy boots and western hats. These are all grounded in real-world, everyday traditional fashion styles without any magical,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Coastal_Cowgirl",
+    "imageUrl": null
+  },
+  {
+    "id": "b196aa66-6093-452f-97d5-8a111d6a1f65",
+    "name": "Coastal Style",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic called 'Coastal Style' features natural, casual, and contemporary elements such as crochet fish and lifesaver shapes on a net-like fabric, which evoke a seaside or beach vibe without involving magical, futuristic, punk, or horrific elements. This fits best into…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Coastal_Style",
+    "imageUrl": null
+  },
+  {
+    "id": "6bbaea80-18c7-46df-9f05-977f8471a698",
+    "name": "Communist Chic",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Communist Chic' strongly evokes punk-derived countercultural style with its bold red outfit, emblematic Soviet symbols (hammer and sickle), and striking fashion statement. It aligns with X-Punk themes due to its retrofuturist and rebellious visual cues connected…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Communist_Chic",
+    "imageUrl": null
+  },
+  {
+    "id": "88bf5594-2751-42c5-a30d-9d75231f9c38",
+    "name": "Constructivism",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Constructivism is an art and architectural philosophy that originated in Russia in the early 20th century. It is characterized by bold geometric shapes, strong graphic designs, a limited color palette often involving red, black, and beige, and an emphasis on utilitarian and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Constructivism",
+    "imageUrl": null
+  },
+  {
+    "id": "e6834bbd-f468-4976-9e7f-a63add434ed7",
+    "name": "Corporate Goth",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Corporate Goth' combines gothic elements (Horror) with a structured, stylized, and somewhat alternative fashion sense that ties closely to X-Punk subcultures. The clothing is dark, edgy, and has a rebellious countercultural vibe while also being modern and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Corporate_Goth",
+    "imageUrl": null
+  },
+  {
+    "id": "821db99d-d6f3-4d2c-bd9d-af5deefd3532",
+    "name": "Corporate Hippie",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Corporate_Hippie",
+    "imageUrl": null
+  },
+  {
+    "id": "400ff77e-6910-4cc9-8fa0-19a48413d909",
+    "name": "Costumbrismo",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Costumbrismo is an artistic style that realistically depicts everyday life, customs, and social practices, often in a historical or folkloric context. The image shows a realistic village scene with people in period costume engaging in daily activities, without any magical,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Costumbrismo",
+    "imageUrl": null
+  },
+  {
+    "id": "39bb5bf5-889f-462f-8d2a-9bf021dcc073",
+    "name": "Cottagegoth",
+    "worlds": [
+      "Fantasy",
+      "Horror",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Cottagegoth' combines elements of gothic and rustic cottagecore styles. The image shows a woman in a natural setting with a vintage mirror, evoking a mystical and eerie atmosphere, suggesting fantasy and horror elements. The natural outdoor environment and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cottagegoth",
+    "imageUrl": null
+  },
+  {
+    "id": "aaaef782-a026-437a-b0b3-f2d9f0fec68e",
+    "name": "Country",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Country aesthetic is rooted in rural farming culture, practical everyday life, and community values without speculative elements or supernatural, futuristic, or punk influences. It emphasizes a lived reality and tradition rather than fantasy or horror. Therefore, it best…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Country",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/7/77/Country_family.jpg/revision/latest?cb=20210314045503"
+  },
+  {
+    "id": "2cb2c859-83a6-46ff-b650-31af22475713",
+    "name": "Crust Punk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Crust Punk is a subgenre of punk associated with gritty, rebellious, and anti-establishment aesthetics, closely related to punk-derived counterculture. The torn, rugged clothing and overall look fit well within the X-Punk world, which encompasses punk and its derived subcultures.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Crust_Punk",
+    "imageUrl": null
+  },
+  {
+    "id": "7e0f57d6-3240-47a0-8ea0-6579b0975f44",
+    "name": "Cubism",
+    "worlds": [
+      "Sci-Fi",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Sci-Fi + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cubism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/2/29/EPzcJX1W4AApvx7.jpg/revision/latest?cb=20200209111321"
+  },
+  {
+    "id": "2dc6da95-f4c9-4b06-b9fe-f14f1353391d",
+    "name": "Cult Party Kei",
+    "worlds": [
+      "Fantasy",
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Cult Party Kei' combines elements of fantasy with pastel and delicate details, which evoke a magical and whimsical vibe. The layering, accessories, and some edgy elements like fishnet stockings and chunky shoes hint at an X-Punk influence. The setting and some…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cult_Party_Kei",
+    "imageUrl": null
+  },
+  {
+    "id": "2516cf18-7d99-48e4-b749-f66672af442b",
+    "name": "Cyber Doll",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image features a doll-like character with long, ethereal blonde hair, pale skin, and delicate Victorian-style clothing holding a stuffed animal. The aesthetic name is 'Cyber Doll,' which suggests some technological or artificial nature. However, the visual style…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cyber_Doll",
+    "imageUrl": null
+  },
+  {
+    "id": "c9aacc77-d21e-4f1a-b47b-8ae55b260d7e",
+    "name": "Cyber Ghetto",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Cyber Ghetto' suggests a cyberpunk-influenced style, which falls under X-Punk. The image features futuristic technology elements and a digital display, aligning with Science Fiction. There are no prominent fantasy or horror elements, and the style is not…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cyber_Ghetto",
+    "imageUrl": null
+  },
+  {
+    "id": "94bc4d7a-e4a8-4014-bd75-dee6a539e75d",
+    "name": "Cyber Grunge",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Cyber Grunge' suggests a blend of cyber or futuristic technology aspects (Science Fiction) combined with grungy, rebellious, countercultural elements typical of punk subcultures (X-Punk). The character's headphones and cords also suggest modern/tech elements…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cyber_Grunge",
+    "imageUrl": null
+  },
+  {
+    "id": "d2b538cb-adf2-4e31-8bfa-7eedd5328dc8",
+    "name": "Cyber Sigilism",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic named 'Cyber Sigilism' suggests a blend of technological and mystical elements. The image displays intricate, sharp, symmetrical designs that resemble occult sigils mixed with a cyber or digital style. The combination suggests advanced, possibly futuristic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "72b6b988-aacb-45bc-887b-22d06f4a8770",
+    "name": "Cybercore",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Cybercore' implies a focus on cyber technology and futuristic themes, aligning closely with Science Fiction. The arcade machines, retrofuturistic style, pixelated screen art, and neon lighting are typical elements of X-Punk (cyberpunk or retrofuturist)…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cybercore",
+    "imageUrl": null
+  },
+  {
+    "id": "a4e031fd-a61a-4a7a-bb48-de32b9d80e81",
+    "name": "Cyberdelia",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic named 'Cyberdelia' suggests a blend of cyber/cybernetic elements (Science Fiction) and a punk-derived, countercultural vibe (X-Punk). The visual impression includes psychedelic, futuristic, and vibrant elements typical of a cyberpunk or related punk subculture…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cyberdelia",
+    "imageUrl": null
+  },
+  {
+    "id": "551a5d53-0005-45bf-879f-70e0dc9214d8",
+    "name": "Cybergoth",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Sci-Fi + X-Punk + Horror. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cybergoth",
+    "imageUrl": null
+  },
+  {
+    "id": "9f80350a-e489-4760-869b-bfb904f0e5f7",
+    "name": "Cyberminimalism",
+    "worlds": [
+      "Sci-Fi",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Cyberminimalism' suggests an emphasis on futuristic, cyber-related themes typical of Science Fiction, combined with a minimalist, clean design approach that aligns with Neutral aesthetics. The image shows a sleek, modern interface with gradient colors and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cyberminimalism",
+    "imageUrl": null
+  },
+  {
+    "id": "65965203-cdfa-451c-8a77-3e2dab025776",
+    "name": "Cyberpop",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Sci-Fi + X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cyberpop",
+    "imageUrl": null
+  },
+  {
+    "id": "7c587b90-461a-4602-83e3-4787d241debe",
+    "name": "Cyberprep",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The image depicts a futuristic robotic dog with advanced mechanical design, representing science fiction elements. The girl's punk-inspired fashion, including a choker, ripped jeans, and vibrant hair, aligns with punk-derived countercultural aesthetics. The combined presence of…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cyberprep",
+    "imageUrl": null
+  },
+  {
+    "id": "25dad6c5-707e-4b9a-b1c9-1fa08d8d3951",
+    "name": "Cyberpunk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Cyberpunk' directly relates to the X-Punk category, which includes punk-derived countercultural or retrofuturist styles such as cyberpunk. The image shows a futuristic, neon-lit cityscape viewed through a window, combined with a character having cybernetic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cyberpunk",
+    "imageUrl": null
+  },
+  {
+    "id": "7e6398db-0d94-499c-a6cc-5b1c17400230",
+    "name": "Cybersigilism",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The Cybersigilism aesthetic explicitly combines elements of the used-future textures of Cyberpunk (X-Punk), biomechanical horror imagery reminiscent of H.R. Giger (Horror), and internet-age mysticism linked to futuristic digital tools (Science Fiction). The style blends…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cybersigilism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/5e/Nt2.jpg/revision/latest?cb=20231027153853"
+  },
+  {
+    "id": "b201e0b5-cc1e-4790-924a-4fd75525cdad",
+    "name": "Cybertwee",
+    "worlds": [
+      "Fantasy",
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Sci-Fi + X-Punk. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Cybertwee",
+    "imageUrl": null
+  },
+  {
+    "id": "2df2b4d3-9306-4672-9020-26f7f862c4db",
+    "name": "Dada",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Dada art style is characterized by its anti-establishment, countercultural, and experimental approach, often incorporating collage, montage, and unconventional materials. This aligns closely with X-Punk, which encompasses punk-derived, retrofuturist, and rebellious…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dadaism",
+    "imageUrl": null
+  },
+  {
+    "id": "b85fb52a-388e-42a7-83dc-4cad51b56cb9",
+    "name": "Dandy",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The 'Dandy' aesthetic is focused on refined physical appearance, fashion, and intellectual leisure typical of late 18th to 19th century Britain and France. It represents a historical, cultural fashion movement grounded in real-world, non-speculative contexts without elements of…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dandy",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/a/a4/Dandy_%282%29.jpg/revision/latest?cb=20231201184043"
+  },
+  {
+    "id": "ee1b4186-72ce-4f84-8bb3-562a1c1edf0a",
+    "name": "Dark Academia",
+    "worlds": [
+      "Fantasy",
+      "Horror",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "Dark Academia draws heavily on Gothic and upper-class European cultural aesthetics often associated with ancient knowledge and academic curiosity (Fantasy), while it also has elements of darkness, melancholy, mental distress, and sometimes tragic or unsettling themes reflecting…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dark_Academia",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/4/45/Dark_academia.jpg/revision/latest?cb=20230724002941"
+  },
+  {
+    "id": "48560350-81c0-42f3-9b39-ae2da98b7fd3",
+    "name": "Dark Aero",
+    "worlds": [
+      "Sci-Fi"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image shows four stylized alien-like heads with a dark, futuristic aesthetic suggesting advanced extraterrestrial or synthetic beings. The name 'Dark Aero' refers to a design style focused on sleek, modern technology visuals and dark palettes, often connected with modern…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dark_Aero",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/4/4e/Dark_Aero_11.png/revision/latest?cb=20230727101744"
+  },
+  {
+    "id": "bd36602d-b722-4fb6-9de6-8c8b5018131e",
+    "name": "Dark Cabaret",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Dark Cabaret aesthetics combine elements of dramatic, historical performative fashion reminiscent of fantasy with dark, macabre, and grotesque thematic elements strongly linked to horror. The Victorian-style clothing aligns with fantasy realms of old-world theatrical and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dark_Cabaret",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/b/b5/Dark_cabaret_by_ellaine_d15yhsz-375w-2x.jpg/revision/latest?cb=20250812111751"
+  },
+  {
+    "id": "5b7e8150-b070-407b-b92f-ad9f7930472b",
+    "name": "Dark Circus",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Dark Circus aesthetic emphasizes unsettling, creepy contexts involving malicious or supernatural performers, decaying carnival settings, and horror motifs like ghosts and monsters. This aligns strongly with the Horror world due to its focus on fear, dread, grotesque and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dark_Circus",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/a/ac/Creepy_carnival_ride.jpg/revision/latest?cb=20210127193425"
+  },
+  {
+    "id": "98e6a669-3444-4a81-8d71-270c16cc1b8a",
+    "name": "Dark Culture",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Dark Culture aesthetic prominently features gothic and mystical elements, with motifs tied to sorrow, melancholy, and mysticism. These align with the 'Fantasy' world due to supernatural wonder and gothic literary motifs, and with 'Horror' through the gothic darkness, dread,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dark_Culture",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/7/7a/Victoriangoth2.jpg/revision/latest?cb=20210406122341"
+  },
+  {
+    "id": "36367b8a-cca1-4db1-b652-db16af28981d",
+    "name": "Dark Fantasy",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Dark Fantasy' and the summary indicate a blend of traditional fantasy elements with dark, sinister, and frightening traits typical of horror. The makeup and costume in the image evoke a supernatural, eerie appearance with symbolic dark markings and horned…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dark_Fantasy",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/1d/Pexels-dima-valkov-5690183.jpg/revision/latest?cb=20201230071813"
+  },
+  {
+    "id": "e4f45138-44c8-4834-95c6-fbf2198ee973",
+    "name": "Dark Girly and Sweet Girly",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Dark Girly and Sweet Girly' includes edgy subculture elements, dark makeup, and fashion details that align with X-Punk's punk-derived rebellious style and horror's eerie and unsettling makeup aspects. The presence of gothic lace and dark color contrasts also…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dark_Girly_and_Sweet_Girly",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/5c/Dark_girly_1.jpg/revision/latest?cb=20251220041710"
+  },
+  {
+    "id": "e63cb2dd-6c3b-4afa-988b-01df3354c0cc",
+    "name": "Dark Naturalism",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Dark Naturalism aesthetic emphasizes mystery, folklore, and investigation of natural and possibly supernatural forces in the deep woods, aligning with magical and enchanted themes characteristic of Fantasy. The image shows a secluded natural setting with an eerie, mystical…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dark_Naturalism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/b/bf/Darknature4.jpg/revision/latest?cb=20201002185029"
+  },
+  {
+    "id": "e9a24fa8-0ff4-48db-97fb-1cfab752096a",
+    "name": "Dark Romanticism",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Dark Romanticism combines supernatural and gothic elements with psychological horror, focusing on inner darkness and sin. The aesthetic blends fantasy aspects like the supernatural and the mythic with gothic and horror themes such as dread, decay, and unsettling atmosphere.…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dark_Romanticism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/0/0e/Der-Nachtmaur.jpg/revision/latest?cb=20260205045232"
+  },
+  {
+    "id": "3a961937-3bcd-4ee3-8a06-eab566cb381c",
+    "name": "Darksynth",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The Darksynth aesthetic combines futuristic technology and cyberpunk dystopia (Science Fiction), punk-inspired countercultural and retrofuturistic elements (X-Punk), and dark, occult, and horror film atmosphere (Horror). These blend tightly in the genre's themes and visual…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Darksynth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/53/Perturbator-i-am-the-night-Cover-Art.jpg/revision/latest?cb=20250908213615"
+  },
+  {
+    "id": "5d631c53-ba4a-4a1a-85b9-d9811b8549da",
+    "name": "Dau al Set",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Dau al Set's aesthetic involves surreal, mystical, and dreamlike imagery inspired by unconscious and magical themes, drawing on surrealism and exploring the irrational and fantastic creatures, which aligns strongly with the Fantasy world as defined by magical, mythic, and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dau_al_Set",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/a/aa/Das4.jpg/revision/latest?cb=20230916231654"
+  },
+  {
+    "id": "6765ca9e-077c-4021-8fe0-c52fd05f2085",
+    "name": "De Stijl",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "De Stijl is a pure, universal form of abstraction characterized by straight horizontal and vertical lines and primary colors, focusing on harmony and order. It lacks the magical, futuristic, punk, or horror elements that define other worlds, aligning best with a neutral,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/De_Stijl",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/7/72/Screenshot_from_Katy_Perry%27s_This_Is_How_We_Do_music_video%2C_2013.jpeg/revision/latest?cb=20230522090402"
+  },
+  {
+    "id": "d4386cf6-77a7-46f4-b60f-4aa484c388f6",
+    "name": "Death Metal",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Death Metal aesthetics often incorporate themes of gore, violence, and philosophical darkness manifested in unsettling and grotesque imagery, aligning strongly with Horror. The album cover image features macabre, intricate skull and monstrous motifs typical of Horror art. There…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Death_Metal",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/54/434894.jpg/revision/latest?cb=20231024154823"
+  },
+  {
+    "id": "3e95aa87-ac97-4415-bf06-8ca4602d773a",
+    "name": "Deathrock",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Deathrock originates from the punk scene with a dark, macabre, and theatrical style inspired by horror films and gothic elements. It combines punk subculture aesthetics (X-Punk) with horror themes, making X-Punk + Horror the best fitting classification.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Deathrock",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/b/b5/Fiends.jpg/revision/latest?cb=20210114105827"
+  },
+  {
+    "id": "4a150a0f-6ddc-438f-910c-11fb6ceb9bb3",
+    "name": "Deconstructivism",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Deconstructivism is an architectural style characterized by fragmentation, asymmetry, and dynamic forms challenging traditional structure. It does not involve elements of magic, fantasy, futuristic technology, cyberpunk or horror but focuses on conceptual and abstract…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Deconstructivism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/e/ec/Synagogue_Mainz_Exterior1.jpg/revision/latest?cb=20260530041403"
+  },
+  {
+    "id": "b19d58b0-269a-4a04-95b4-1c6c19db3aa8",
+    "name": "Decopunk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Decopunk is a subset of the punk-derived genres specifically related to Dieselpunk, emphasizing Art Deco and Streamline Moderne styles from the 1910s to 1940s. It is known for its retrofuturist aesthetic that fits into the X-Punk category rather than pure Science Fiction or…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Decopunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/1c/10477878_306894912832419_6866538769345261381_n.jpg/revision/latest?cb=20190805012303"
+  },
+  {
+    "id": "24a52405-1340-452d-8c01-a4376681c26c",
+    "name": "Decora",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Decora is a street fashion style characterized by colorful, maximalist layering of accessories and clothing in a cheerful, playful manner. It is strongly rooted in contemporary, real-world Japanese youth street culture without fantasy, speculative technology, horror, or punk…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Decora",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/7/7b/EyD26QjU4AME8rq.jpg_large.jpg/revision/latest?cb=20210404152920"
+  },
+  {
+    "id": "2d1172b6-60b3-44f8-a954-7bc7c8596d33",
+    "name": "Devilcore",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Devilcore' strongly aligns with Horror due to its association with grotesque, eerie, occult and Satanic imagery, as well as elements of blood, gore, and unsettling atmosphere described in the summary. The visual style in the image—with dark silhouette against a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Devilcore",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/8/8b/Devilgirl.jpg/revision/latest?cb=20200906060503"
+  },
+  {
+    "id": "f1682b3b-b49e-4763-b8e9-4665bfb86348",
+    "name": "Día De Muertos",
+    "worlds": [
+      "Fantasy",
+      "Horror",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "Día De Muertos combines elements of Fantasy with supernatural wonder, ancestors' spirits, and cultural mythology. Its use of skulls and skeletons, although colorful and playful, also brings aspects of Horror like death and the afterlife. The bright decorations and everyday…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/D%C3%ADa_De_Muertos",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/6/6a/DayoftheDead-1.jpeg/revision/latest?cb=20260527235739"
+  },
+  {
+    "id": "b18eaddc-6b48-4801-bf62-ee56513385b1",
+    "name": "Dieselpunk",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Dieselpunk aesthetic combines retrofuturistic technology and industrial machinery reminiscent of the early to mid-20th century (Science Fiction elements) with a countercultural, gritty, and war-driven style typical of punk subgenres (X-Punk). The image depicting wartime robot…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dieselpunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/38/Jakub-rozalski-warsaw-rising44-jr.jpg/revision/latest?cb=20231109195237"
+  },
+  {
+    "id": "4cd7c38c-b572-4514-999d-3d5020cb9517",
+    "name": "Digital Horror",
+    "worlds": [
+      "Sci-Fi",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Digital Horror aesthetic combines elements of horror with digital and technological themes typical of science fiction, such as corrupted digital experiences, haunted video games, and sentient AI. Hence, it fits best as a dual-hybrid of Science Fiction and Horror worlds.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Digital_Horror",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/4/41/Chezzkids_Archive_.png/revision/latest?cb=20230507191847"
+  },
+  {
+    "id": "3c09a83f-9445-45c7-9550-63b6c839a139",
+    "name": "Disco",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Disco is a real-world urban nightlife subculture and music genre from the 1970s characterized by dance, fashion, and music trends. It does not involve speculative elements like fantasy, sci-fi, punk or horror aesthetics, so it fits best under Neutral as a mundane, realistic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Disco",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/7/70/A_DISCO_PARTY.jpg/revision/latest?cb=20220917051349"
+  },
+  {
+    "id": "eb1a871e-989b-485e-8f00-db8adc4bc16c",
+    "name": "Divine Machinery",
+    "worlds": [
+      "Fantasy",
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Divine Machinery' blends religious (Fantasy: divine, supernatural, angelic) and technological (Science Fiction: AI, transhumanism, tech hardware) themes, while the visuals and cultural context, including computer parts as facial prosthetics, embody a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Divine_Machinery",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/b/b2/Div.mac.face.jpg/revision/latest?cb=20240906121327"
+  },
+  {
+    "id": "8fc80e09-5584-48c0-a87f-9ca6eb50ad2d",
+    "name": "DIY Punk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "DIY Punk is explicitly tied to the punk cultural movement of the late 1970s UK punk scene, characterized by grassroots, amateur collage and xerox-based art, ransom note lettering, and punk fanzines. These elements strongly align with the 'X-Punk' world definition as…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/DIY_Punk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/2/21/Sniffin_Glue_fanzine.jpg/revision/latest?cb=20260101061515"
+  },
+  {
+    "id": "f316544d-7faf-4800-bf59-b7158b13e7c7",
+    "name": "Doodle Art",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The doodle art style depicted is a collection of simple, playful, and cartoonish black and white drawings. The characters are abstract and whimsical without any strong elements of fantasy, science fiction, punk counterculture, or horror. The style is mundane and contemporary,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "8311d772-1a93-40d8-a102-05b19672eaee",
+    "name": "Dreampunk",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Dreampunk is described as an offshoot of Vaporwave with a thematic preoccupation with navigating a futuristic metropolis, often at night and in the rain. It involves cinematic ambience and parallels a cyberpunk theme, which is a subset of X-Punk. The imagery and focus on…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dreampunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/0/03/Dreampunk_city.jpg/revision/latest?cb=20251203043632"
+  },
+  {
+    "id": "60600230-1cee-4c1d-8816-b1a9be91230f",
+    "name": "Dunhuang Feng",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Dunhuang Feng aesthetic originates from historical Buddhist art and cultural traditions, which align strongly with the Fantasy world due to its magical, mythic, and ancient religious elements. However, the aesthetic is also rooted in historical and cultural reality,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Dunhuang_Feng",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/0/04/DunhuangFeng-Dance2022.jpg/revision/latest?cb=20260430002431"
+  },
+  {
+    "id": "dae95866-edb7-478f-960f-0efe47bb8a49",
+    "name": "Dystopian",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Dystopian' suggests a bleak future world often related to science fiction. The person's attire, including goggles, tactical gloves, and knee pads, implies a rugged, rebellious, or survivalist style commonly found in punk-derived subcultures (X-Punk). The…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "8de0d554-0408-4011-8baa-c0e0cac14b09",
+    "name": "E-Girl",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The E-Girl aesthetic blends elements of alternative subcultures including Emo and Scene (which have punk influences) along with 90s grunge and anime-inspired accessories, reflecting a digital-native internet youth subculture. It includes fashion, makeup, and cultural references…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/E-Girl",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/2/2c/Alternative_goth_aesthetic.jpg/revision/latest?cb=20210112141909"
+  },
+  {
+    "id": "9f1878bc-9b07-4871-a60e-62cbdb8dcfbc",
+    "name": "Early Cyber",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Early Cyber aesthetic is rooted strongly in early computer graphics, cyberpunk themes, and digital imagery characteristic of the emergence of cyber culture in the 1980s-1990s. This makes it a blend of Science Fiction, due to its futuristic technology and CGI use, and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Early_Cyber",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/9/98/Original_f0e839651d4dcec93259361f7e6448f7.png/revision/latest?cb=20241118223325"
+  },
+  {
+    "id": "e21d9246-6fad-4cc1-b861-cf74ae76bffb",
+    "name": "Early Web 2.0 Nostalgia",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Early Web 2.0 Nostalgia revolves around internet culture and everyday digital experiences from the 2010s, focusing on social media, memes, and community content without speculative or fantastical elements. It is a contemporary, non-speculative aesthetic tied to real-world…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Early_Web_2.0_Nostalgia",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/3e/ASDFmovie.gif/revision/latest?cb=20260123154240"
+  },
+  {
+    "id": "281a2980-b341-4de7-b3dc-1cec3c59684f",
+    "name": "Earthy Black Girl",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Earthy Black Girl aesthetic draws heavily upon traditional West African spiritual symbols and cultural femininity which aligns with Fantasy due to its mythic, spiritual, and enchanted themes. However, it also maintains a grounded, contemporary style that reflects a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Earthy_Black_Girl",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/1c/Curly_Earthy_Black_Girl.jpg/revision/latest?cb=20240510200451"
+  },
+  {
+    "id": "2c40e1ab-5b99-437d-b53b-55a42101f89f",
+    "name": "Easter",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Easter aesthetic combines elements of Christian religious tradition (fantasy - resurrection, divinity) with bright, pastel, natural colors and imagery (neutral - nature, spring flowers, bunnies, eggs). The representation is not technological or horror-themed and mixes the…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Easter",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/f/f2/3ddb4f86db2ad16e7a1c2ad7ad24db31.png/revision/latest?cb=20240518205516"
+  },
+  {
+    "id": "f697839f-b670-4ada-98ba-cecd787f4a27",
+    "name": "Equestrian",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic focuses on horseback riding and the art of horses, which relates to realistic, everyday, and natural activities rather than speculative, fantasy, or punk elements. It centers on a lifestyle and nature aspects without magical or futuristic technology.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Equestrian",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/1b/Equestrian_Aesthetic_.jpg/revision/latest?cb=20200718140127"
+  },
+  {
+    "id": "753a65bd-7681-4583-bbcd-14973c58d250",
+    "name": "Erokawa",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Erokawa is centered on erotic themes combined with 'kawaii' or cuteness, particularly in a Japanese context focusing on lingerie and sexualized apparel without elements of magic, advanced technology, punk rebellion, or horror. It reflects contemporary, non-speculative culture…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Erokawa",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/0/08/DAzBMkvUAAE0y9k.jpg/revision/latest?cb=20200729190618"
+  },
+  {
+    "id": "c13de83f-e35a-4c66-a4b1-bd8a976dcf90",
+    "name": "Ethereal",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Ethereal' combined with the image depiction of a surreal scene featuring a woman with flowing hair that integrates cosmic elements like stars and swirling patterns invokes a sense of magical, enchanted, and supernatural wonder. This aligns strongly with…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "9aea50f1-761a-4cb0-aa34-d07241b0c30f",
+    "name": "Ethnogoth",
+    "worlds": [
+      "Fantasy",
+      "Horror",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Horror + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Ethnogoth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/5f/Sar.png/revision/latest?cb=20250911180903"
+  },
+  {
+    "id": "b48320d5-97b6-441a-9860-50d91b72ca35",
+    "name": "Euphoric",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Euphoric",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/39/22f74de5d0b3ae67108b75e07217ba3f.jpg/revision/latest?cb=20250905201414"
+  },
+  {
+    "id": "6ca507a1-a234-41e8-9ba2-8caa2b616102",
+    "name": "FantasY2K",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic FantasY2K blends Medieval Fantasy elements (fantasy world) with modern 2000s fashion trends and styles (neutral/mundane contemporary world). The image shows a medieval-inspired yet modernized and stylized outfit, aligning well with a hybrid of Fantasy and Neutral…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/FantasY2K",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/6/69/Orange_medievalcore_outfit.jpg/revision/latest?cb=20230228163637"
+  },
+  {
+    "id": "a7b29790-69c7-4b18-98b7-668987ad4a78",
+    "name": "Fetish Goth",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Fetish Goth combines gothic and dark themes associated with Horror, such as darkness, unsettling atmosphere, and macabre fashion, with elements of punk and countercultural aesthetics found in X-Punk, like BDSM-inspired fashion using leather, chains, and edgy, rebellious styles.…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Fetish_Goth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/5b/78831391498fdf1c1e32b72e1feeb063.jpg/revision/latest?cb=20250827184239"
+  },
+  {
+    "id": "4c2639ee-136b-4977-829f-3b9e98e0baad",
+    "name": "Flogger",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Flogger aesthetic is a youth subculture originated in Argentina linked with online social media and distinct fashion characterized by brightly colored skinny jeans and androgynous styling. It is rooted in real-world youth culture and fashion trends without speculative,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Flogger",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/54/Floggers1.jpg/revision/latest?cb=20240615204640"
+  },
+  {
+    "id": "e1433167-02f9-48af-ab2a-a58dc180d169",
+    "name": "Folk Horror",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Folk Horror is a subgenre of horror focusing on rural, isolated settings, supernatural fears, and malevolent entities, closely aligning with the Horror world. The imagery of hooded figures in a dark forest and the emphasis on supernatural folklore aligns strongly with Horror…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Folk_Horror",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/9/94/Tumblr_ced4419135c9f76170f3da0d6e9e4e52_86f9d69a_1280.jpg/revision/latest?cb=20260313035319"
+  },
+  {
+    "id": "ec93808e-4c63-47a6-a20c-7a3804ee8426",
+    "name": "Folk Punk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Folk Punk combines elements of punk countercultural style with folk music, characterized by a DIY, rough, and political attitude associated with punk subcultures. It does not involve fantasy, sci-fi, horror or purely neutral aesthetics but closely aligns with punk-derived…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Folk_Punk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/9/92/Folk_punk_trio.jpg/revision/latest?cb=20210618164344"
+  },
+  {
+    "id": "2fb11b94-2e46-421e-a95d-9ad859ea40e8",
+    "name": "Forestpunk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Forestpunk aesthetic combines a rugged, survivalist connection to nature with a punk-inspired DIY and anti-establishment ethos. The darker and more primal view of nature alongside the rejection of modern consumerism aligns closely with the 'punk' elements of the X-Punk…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Forestpunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/2/2a/5207075C-B9C3-4CFE-8986-53D567039993.jpg/revision/latest?cb=20200813232731"
+  },
+  {
+    "id": "9fbcc6ea-bac2-456e-b20b-5557cd1a5525",
+    "name": "Funk",
+    "worlds": [
+      "Fantasy",
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Funk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/6/6b/ParliamentFunkadelic.jpg/revision/latest?cb=20250620124142"
+  },
+  {
+    "id": "3c793bc6-f539-428e-ade7-9f7aec47560a",
+    "name": "Future Funk",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Future Funk incorporates retrofuturistic visuals including neon colors and vintage anime loops reminiscent of Cyberpunk aesthetics (X-Punk), combined with a futuristic and synthetic music style derived from the 1980s and 90s. The futuristic neon-lit urban environment with anime…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Future_Funk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/8/8e/Future-Funk-courtesy-of-Macross-82-99-on-Bandcamp-e1649023849182-752x440.jpeg/revision/latest?cb=20230124135006"
+  },
+  {
+    "id": "81768bf3-34f0-4fc9-9a2a-fa845fcbb22f",
+    "name": "Futurism",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Futurism",
+    "imageUrl": null
+  },
+  {
+    "id": "e12ff168-af73-43ec-a634-220681d8eefe",
+    "name": "Galaxy Print",
+    "worlds": [
+      "Sci-Fi",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Galaxy Print aesthetic heavily incorporates cosmic and outer space imagery, directly relating to science fiction themes such as stars, nebulas, and the universe. However, the fashion context and mainstream clothing items are grounded in everyday, contemporary style aspects…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Galaxy_Print",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/a/a5/1992ED75-D504-42BA-A200-28EF31E686AE.jpg/revision/latest?cb=20210927191041"
+  },
+  {
+    "id": "bbd9b921-7b71-4dba-860e-d27bf607451a",
+    "name": "Gen X Soft Club",
+    "worlds": [
+      "Sci-Fi",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Gen X Soft Club' combines elements of late 1990s futuristic optimism/anxiety (science fiction) with minimalism, urban and natural elements reflective of everyday life (neutral). The image shows an urban, modern setting with people in a seemingly minimal and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Gen_X_Soft_Club",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/0/0a/U2_2000_album_cover.jpg/revision/latest?cb=20221011185107"
+  },
+  {
+    "id": "d9150f07-3211-4f37-97ef-6c417e737914",
+    "name": "Geometric",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The artwork consists of simple geometric shapes and solid color blocks with no speculative, fantastical, or punk elements. The plain yellow background and minimalistic, realistic style align it most closely with the Neutral world, representing mundane and contemporary…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "e54b5851-7ed7-43c8-a5ea-4e735ebc1964",
+    "name": "Glass Morphism",
+    "worlds": [
+      "Sci-Fi",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Glassmorphism is a modern UI design trend that features translucent, frosted glass-like panels with blurred backgrounds. This aesthetic is closely associated with futuristic, sleek user interfaces and digital technology, placing it within the Science Fiction world. However, it…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "0201b33e-b31a-42b7-b461-7b7cade51e53",
+    "name": "Glassmorphism",
+    "worlds": [
+      "Sci-Fi",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Glassmorphism is a UI design trend involving translucent, frosted glass-like visuals that create depth and visual hierarchy. It relates to futuristic digital interfaces and modern operating systems, linking strongly to Science Fiction for its advanced tech aesthetic, and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Glassmorphism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/e/e3/Microsoft_windows_11_gif.gif/revision/latest?cb=20230614070921"
+  },
+  {
+    "id": "1402e0fe-250a-4e8a-a47d-a281bbabf0f0",
+    "name": "Glitch Art",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Glitch Art involves deliberate digital malfunctions and data corruption, reflecting advanced technology and digital aesthetics which align with Science Fiction. The style also encompasses a countercultural, rebellious element with chaotic and corrupted visuals that fit well…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Glitch_Art",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/4/49/Glitch_Art_by_Max_Osiris.png/revision/latest?cb=20250217215825"
+  },
+  {
+    "id": "4389b73f-dab8-4065-a059-d841f99f7a66",
+    "name": "Glitter Graphics",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Glitter_Graphics",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/53/Afe018f5c632dbf5e2e81de660fbcff0.gif/revision/latest?cb=20250321130804"
+  },
+  {
+    "id": "435bf30f-d4e6-43e7-9544-e474d352ecb7",
+    "name": "Googie Kitsch",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Sci-Fi + X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Googie_Kitsch",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/13/Original_98fe519216008f0c4f0b45ec6960ed8a.png/revision/latest?cb=20260321040428"
+  },
+  {
+    "id": "72b0b41a-ddde-4296-8439-12620ec07c31",
+    "name": "Gorpcore",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Gorpcore prioritizes functional outdoor and hiking clothing adapted for everyday wear. It focuses on practical, utilitarian garments with technical fabrics, emphasizing comfort and weather resistance without speculative or fantastical elements. Therefore, its aesthetic best…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Gorpcore",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/54/Fef59de4efb58b3368cabe88eb7246a6.jpg/revision/latest?cb=20250619222239"
+  },
+  {
+    "id": "1a17dd5f-4ae9-4030-a01f-113c5f1dcf7e",
+    "name": "Goth Punk",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Horror. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Goth_Punk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/2/2c/Gothpunk2.jpg/revision/latest?cb=20230807141840"
+  },
+  {
+    "id": "8731ce1d-b3aa-4d90-99a4-8e73bc8ff455",
+    "name": "Gothabilly",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Gothabilly aesthetic blends the vintage, punk-derived Rockabilly style with Gothic darkness and horror motifs such as skulls, bats, and eerie themes. The punk-retro style aligns with X-Punk, while the macabre and dark sensibility aligns with Horror. There are no significant…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Gothabilly",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/a/a7/138333D5-E97E-439B-8DB2-6468BF24E3BE.jpg/revision/latest?cb=20240804193938"
+  },
+  {
+    "id": "0f54feb4-a695-4426-ac90-5247156543e5",
+    "name": "Gothic",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Gothic aesthetic is well known for its associations with horror themes, including fear, dread, and unsettling atmospheres. The image depicts a dark, eerie scene with a mysterious creature and a woman in distress, which aligns closely with horror elements. There are no clear…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Gothic",
+    "imageUrl": null
+  },
+  {
+    "id": "68ab2dd0-addf-4d9e-9f30-5a650719f454",
+    "name": "Gothic Aristocrat",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Gothic Aristocrat aesthetic here combines elements of fantasy such as the elegant, medieval-inspired clothing with a supernatural, dark feel. The pale makeup, dark clothing, and somber atmosphere evoke horror themes of dread and gothic darkness. This blend fits well as a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "dc765d85-1b73-4ae8-8bc8-cc8552fec293",
+    "name": "Gothic Lolita",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Gothic Lolita combines the dark, mysterious, and elegant Gothic aesthetics which strongly tie to horror themes like melancholy, crosses, and gothic architecture, with fantastical elements from Victorian and medieval influences that suggest fantasy. It is not focused on…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Gothic_Lolita",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/c/c8/GothicLolita01.jpg/revision/latest?cb=20231130154656"
+  },
+  {
+    "id": "ec9812c9-58e8-4077-aad8-177bc6f45c07",
+    "name": "Graffiti",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The graffiti aesthetic prominently features urban street art culture tied to punk-derived countercultural expression. It aligns closely with the X-Punk world due to its rebellious, vibrant, and edgy style associated with gritty, urban, and industrial themes rather than fantasy,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "39ed64e5-6947-4a8e-bec5-76fd8821b8fc",
+    "name": "Groovival",
+    "worlds": [
+      "Fantasy",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + X-Punk. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Groovival",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/d/d5/Untitled_design_%2862%29.png/revision/latest?cb=20250810233954"
+  },
+  {
+    "id": "92d432a2-3a7a-45b6-90ab-8aff399f1ef7",
+    "name": "Grunge",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Horror. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "09b0ddd5-2d03-429b-822b-0b3208674739",
+    "name": "Gutter Punk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Gutter Punk is a subculture directly derived from Punk, which is represented in the X-Punk world. It includes counter-cultural and anti-authoritarian aesthetics typical to punk and associated with themes of rejection of conventional norms and socio-political rebellion. The…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Gutter_Punk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/3d/Gutterpunk.png/revision/latest?cb=20251116181719"
+  },
+  {
+    "id": "8a5d29b5-facf-474f-b005-c1187e344872",
+    "name": "Gyaru",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Gyaru",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/4/4b/Gyaru2.jpg/revision/latest?cb=20230804172759"
+  },
+  {
+    "id": "e4589564-042d-43e9-aade-a485584a313f",
+    "name": "Happy Rock",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Colorido",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/d/d6/Restart.jpg/revision/latest?cb=20241014031237"
+  },
+  {
+    "id": "35aa953a-db92-4341-b8c5-889f6eb6ebe4",
+    "name": "Harajuku Fashion",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Harajuku_Fashion",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/2/22/Pop-kei.PNG/revision/latest?cb=20200427172710"
+  },
+  {
+    "id": "f21c28c1-0b18-48a6-9f52-9bb824812cb2",
+    "name": "Haunted Mound",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Haunted Mound aesthetic is strongly rooted in horror themes, involving rural decay, depressive atmosphere, and mythologizing isolation with horror elements. The imagery of ghosts and dark, unsettling rural settings reinforces the identification primarily with the Horror…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Haunted_Mound",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/c/ca/C2300c5bb9bfea0d8c3e7ad99bcfb74f.jpg/revision/latest?cb=20251227171101"
+  },
+  {
+    "id": "94c1822e-99d9-4ce9-8b89-2aeaf4f1ca73",
+    "name": "Health Goth",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "Health Goth combines futuristic, technical sportswear and transhumanist concepts (Science Fiction) with influences from street goth and techwear (X-Punk), all rendered in a clean, minimalist style without horror or fantasy elements (Neutral). The aesthetic merges elements of…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Health_Goth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/9/9a/Tumblr_ptd6axm0dB1s7eamy_500.jpg/revision/latest?cb=20190727204447"
+  },
+  {
+    "id": "d4f44d3a-8e9a-4e77-bd91-e42a1901a12a",
+    "name": "Hippie",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Hippie aesthetic emerges from a 1960s-70s counterculture emphasizing peace, love, natural and eclectic styles without speculative, futuristic, horror, or fantasy elements. It is grounded in real-world youth cultural and social movements, making Neutral the best fit as it…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Hippie",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/5a/Hippie1.jpg/revision/latest?cb=20210114045108"
+  },
+  {
+    "id": "686c50ca-76e5-4fca-86b7-bd412db3b588",
+    "name": "Hippie Goth",
+    "worlds": [
+      "Fantasy",
+      "Horror",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Horror + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Hippie_Goth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/39/Tumblr_9faf4deda5a7c742e42ad166d6e9dd36_5a0cf3dd_500.png/revision/latest?cb=20260603035939"
+  },
+  {
+    "id": "fb566a52-cdc5-423e-a88f-cdc02f2b13d9",
+    "name": "Horror Punk",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic 'Horror Punk' blends punk rock subculture elements (which fall under X-Punk as a punk-derived countercultural style) with horror themes such as monsters, gore, and macabre imagery. This fusion is distinctively captured by combining X-Punk and Horror worlds.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Horror_Punk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/7/7c/Misfits.webp/revision/latest?cb=20250618205832"
+  },
+  {
+    "id": "78dfd5a0-1b49-4869-83e7-3c27c00cc17f",
+    "name": "Hypebeast",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Hypebeast is a contemporary urban youth subculture revolving around limited-edition streetwear and sneaker culture. It focuses on fashion and social status in a realistic and everyday modern context, without speculative or fantastical elements. There is no significant presence…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Hypebeast",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/2/29/Hypebeast_%287%29.jpg/revision/latest?cb=20240408133307"
+  },
+  {
+    "id": "2cd1733f-6b77-4da0-9414-e69db645bedd",
+    "name": "Icepunk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Icepunk is described as a microgenre similar to Steampunk but set in an ice age environment. Steampunk is part of punk-derived retrofuturist aesthetics, which falls under X-Punk. The icy, cold aesthetic and punk suffix strongly tie it to X-Punk rather than traditional Fantasy…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Icepunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/0/00/A3667632424_5.jpg/revision/latest?cb=20250409214523"
+  },
+  {
+    "id": "3ff96aa2-6280-4ec6-b19f-ccce526dff74",
+    "name": "Jiangnan Water Town",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Jiangnan Water Town aesthetic is characterized by traditional Chinese waterside architecture, serene waterways, stone arch bridges, and natural beauty of the Taihu Lake basin region. It reflects a realistic, historical, and natural setting without elements of magic,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Jiangnan_Water_Town",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/2/27/Jiangnan-Bridge2.jpg/revision/latest?cb=20260501121252"
+  },
+  {
+    "id": "18565cf4-38ea-4bf2-8798-5b7d8f5b7133",
+    "name": "Kawaii",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Kawaii' is characterized by cute, charming, and childlike imagery, usually involving simple, joyful, and colorful characters without elements of fantasy, science fiction, punk, or horror. It is best categorized under 'Neutral' because it represents a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "2d305c02-ed1f-4fc7-a1a2-0aeb6df5ce00",
+    "name": "Lolita",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Lolita fashion draws heavily from Victorian and Rococo historical periods, which align with the fantasy world due to their association with a magical, ancient, and enchanted aesthetic. However, the fashion is grounded in a contemporary, real-world context and everyday urban…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Lolita",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/e/e8/Lolita02.jpg/revision/latest?cb=20231130163138"
+  },
+  {
+    "id": "042f84f8-47c9-4a82-ba03-2da98cca9300",
+    "name": "Lowbrow",
+    "worlds": [
+      "Fantasy",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + X-Punk. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Lowbrow",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/5d/Marta-zubieta-down-the-rabbit-hole.jpg/revision/latest?cb=20250331155450"
+  },
+  {
+    "id": "47762dfd-7663-4da3-8d97-1716619b9eb6",
+    "name": "Lunarpunk",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Lunarpunk is described as an emerging subgenre derivative of Solarpunk, associated with futuristic, sustainable, and ecological visions (Science Fiction), combined with a nocturnal, introspective, and individualistic tone. The presence of punk-derived countercultural aesthetics…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Lunarpunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/8/87/Lunarpunk3.jpg/revision/latest?cb=20201202052934"
+  },
+  {
+    "id": "44203af2-1008-42d4-9048-f29b394fc7b7",
+    "name": "Maximilism",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "5db3d07c-0c3d-416d-8ef0-ab6f4e3a035c",
+    "name": "Mecha",
+    "worlds": [
+      "Sci-Fi"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Mecha aesthetic primarily revolves around advanced mechanical innovation including humanoid robots and androids, which are key elements of futuristic technology and speculative science. The image depicts a humanoid robot with detailed mechanical parts and a synthetic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Mecha",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/9/9b/E524d986e9dca19f98463f2a7374031d.jpg/revision/latest?cb=20250618131018"
+  },
+  {
+    "id": "50d0140a-bc5d-4f49-a135-f528b8dd6403",
+    "name": "Memphis",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Memphis aesthetic is characterized by colorful, geometric patterns and playful shapes with a focus on design and everyday objects rather than fantastical or speculative elements. It is strongly associated with contemporary and postmodern design trends, falling under a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "fca10dea-5111-43bb-b975-1e904e3ae9e1",
+    "name": "Minimalism",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Minimalism as an aesthetic emphasizes simplicity, clarity, and reduction to essentials, which aligns closely with the Neutral world definition focusing on mundane, realistic, natural, minimal, contemporary, and non-speculative themes. The image shows a simple, clean line…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "2ccb2cf5-270b-45ae-9429-5415fd742181",
+    "name": "Modernism",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Modernism is an art style characterized by abstraction, minimalism, and a focus on form and color rather than fantastical or speculative elements. It is grounded in contemporary, realistic, and non-speculative aesthetic principles, which aligns with the Neutral world definition.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "09cd8bcf-2bfe-4c0e-9afc-8f2246f249da",
+    "name": "Mudéjar",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Mudéjar is a medieval architectural style combining Christian and Islamic art influences, rooted in historical and cultural contexts. It reflects enchanted, ancient, and religious themes (Fantasy) alongside realistic, historical, and cultural elements (Neutral). It does not…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Mud%C3%A9jar",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/8/8a/Neomudejar.JPG/revision/latest?cb=20240314215026"
+  },
+  {
+    "id": "08a19bf1-7f31-4145-96de-bef9d6ad2419",
+    "name": "Neo-Chinese Style",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Neo-Chinese Style is a contemporary design aesthetic blending traditional Chinese cultural elements with modern architectural and fashion principles. It reflects a modern, real-world style rather than speculative, fantastical, or punk elements. The style is rooted in realistic,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Neo-Chinese_Style",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/d/d4/Suzhou_Museum.jpg/revision/latest?cb=20250608105449"
+  },
+  {
+    "id": "44e1cc55-e32a-464a-997d-46fe95b7907c",
+    "name": "Neo-Y2K",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Neo-Y2K is a revival of late 1990s and early 2000s retrofuturism with heavy techno-optimism, showing futuristic technology and digital motifs (Science Fiction) combined with influences from punk-derived subcultures and retrofuturism (X-Punk). The visuals include saturated…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Neo-Y2K",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/9/94/4893f138156363.57575e04e6acb.jpg/revision/latest?cb=20250825220908"
+  },
+  {
+    "id": "cb3f5bb9-c2e7-42fd-bd33-1e09ce9b0069",
+    "name": "Neoclassicism",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Neoclassicism is inspired by classical antiquity with emphasis on Greco-Roman themes and heroic ideals, which connects it to Fantasy (mythic, ancient legend elements). At the same time, it reflects Enlightenment values of order, reason, and restraint, presenting a realistic and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Neoclassicism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/36/H%C3%B4tel_Gouthi%C3%A8re_on_Rue_Pierre-Bullet_no._6%2C_Paris%2C_unknown_architect%2C_late_18th-early_19th_century.jpeg/revision/latest?cb=20221031195258"
+  },
+  {
+    "id": "cd92c72e-6130-497b-a752-da77a8cbca54",
+    "name": "Neofolk",
+    "worlds": [
+      "Fantasy",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Neofolk aesthetic combines themes of European traditionalism and paganism which link it to Fantasy, particularly through its mythic, enchanted, and ancient cultural influences. The post-industrial origins and ties to post-punk also align it with X-Punk, which includes…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Neofolk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/8/89/Tumblr_mmqb2gRVbN1qjqwhoo1_500.jpg/revision/latest?cb=20251114145947"
+  },
+  {
+    "id": "ac68224c-f308-49f6-92eb-7977996cc6c4",
+    "name": "Neubrutalism",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Neubrutalism is a design aesthetic that breaks from traditional conventions, characterized by geometric designs, contrasting colors, and sometimes grotesque typefaces. It shares roots with Brutalism, which is minimalist and utilitarian. The unconventional visual style, use of…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Neubrutalism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/35/Neubrutalism-in-web-design-1.png/revision/latest?cb=20230903051152"
+  },
+  {
+    "id": "a21583a1-c884-405b-8f90-2554be57cf8a",
+    "name": "Neumorphism",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Neumorphism is a UI design trend focused on minimalism, soft shadows, and subtle highlights to create a tactile, physical look in digital interfaces. It is not speculative, futuristic, fantastical, or horror-related, and does not relate to punk or countercultural aesthetics. It…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Neumorphism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/8/88/Neomorphism2.png/revision/latest?cb=20230614070904"
+  },
+  {
+    "id": "2e23adb1-c9aa-464d-b69d-ac2bd00ac62e",
+    "name": "New Beat",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The New Beat aesthetic combines elements of dark, industrial electronic music culture associated with BDSM-inspired leather fashion and religious iconography, suggesting an edgy, countercultural style aligned with X-Punk. The presence of dark and unsettling religious imagery…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/New_Beat",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/59/NewBeat5.jpg/revision/latest?cb=20230729142427"
+  },
+  {
+    "id": "6cd55087-603b-481a-86f5-909771a90393",
+    "name": "New England Gothic",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The New England Gothic aesthetic centers on supernatural elements such as witches, ghosts, demons, and the eerie atmosphere tied to local history and folklore, aligning strongly with the Horror world definition emphasizing dread, monsters, gothic darkness, and unsettling…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/New_England_Gothic",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/b/b6/Pinterest_New_england_gothic.jpg/revision/latest?cb=20211020002258"
+  },
+  {
+    "id": "a3a1b579-1961-407b-b1f4-f43ce7e3920d",
+    "name": "New Figuration",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Horror. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/New_Figuration",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/b/b5/Luis-felipe-noe-1920.jpg/revision/latest?cb=20230526124127"
+  },
+  {
+    "id": "6d23d2e6-8abf-41fc-9ce1-42e1bd98b091",
+    "name": "New Partisans",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The New Partisans aesthetic is rooted in the real historical and political context of the Yugoslav Partisan movement during WWII and its cultural-political revival in 1980s Yugoslavia. It features militaristic fashion and socialist symbols related to a specific historical…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/New_Partisans",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/7/77/Pljuni_i_zapjevaj_moja_Jugoslavijo.jpg/revision/latest?cb=20251010203559"
+  },
+  {
+    "id": "e5162087-451f-4f73-86c7-99f9125c6bf6",
+    "name": "New Wave",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Sci-Fi + X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/New_Wave",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/f/f8/Split_Enz%2C_True_Colours_LP_poster_%28A%26M_Records%2C_1980%29..jpg/revision/latest?cb=20250812232413"
+  },
+  {
+    "id": "933502b3-7c09-45e6-a047-85404c67799e",
+    "name": "Norse Myth",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Norse Myth' directly relates to ancient mythic and legendary themes associated with Nordic gods and heroes, fitting the Fantasy world. The image depicts characters in medieval-style armor with a cold, mythic atmosphere, reinforcing the fantasy genre without…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "504d0837-0acc-4ac6-a31d-36a24a85e30d",
+    "name": "Nu-Goth",
+    "worlds": [
+      "Horror",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Nu-Goth aesthetic prominently features gothic elements such as occult symbols and a dark, monochromatic style linked to gothic rock and dark electronic music, which aligns with the Horror world definition. However, it also incorporates contemporary minimalist and streetwear…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Nu-Goth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/8/8d/Nu-seance-dress.jpg/revision/latest?cb=20201221010215"
+  },
+  {
+    "id": "079316a9-e305-4f37-a7da-4977223088fe",
+    "name": "Nu-Metal",
+    "worlds": [
+      "X-Punk",
+      "Horror",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Horror + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Nu-Metal",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/1f/NuMetal.webp/revision/latest?cb=20250905010546"
+  },
+  {
+    "id": "bb1ce1f5-2bdc-48a7-9984-2c4c958afd65",
+    "name": "Nu-Punk",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Nu-Punk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/3c/Red_City_Radio.jpeg/revision/latest?cb=20220630085909"
+  },
+  {
+    "id": "f968095e-c09e-4b04-9d4e-c5ef59043b82",
+    "name": "Nyashka",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Nyashka aesthetic is rooted in urban post-Soviet street and internet subculture with influences from anime and alternative fashion, featuring regular contemporary clothing with specific makeup rather than any fantasy, horror, punk, or high-tech science fiction elements. It…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Nyashka",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/9/96/Nyashka2.jpg/revision/latest?cb=20260523083109"
+  },
+  {
+    "id": "c99d737f-3bc9-48ac-ae10-c83f0c540813",
+    "name": "Oceanpunk",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Oceanpunk blends futuristic and sci-fi elements like advanced maritime technology with punk aesthetics reminiscent of steampunk, such as Victorian-style machinery and wooden ships. This hybrid involves both science fiction and X-Punk worlds due to its thematic and visual links…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Oceanpunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/2/2d/Oceanpunk_boat.jpg/revision/latest?cb=20230318115602"
+  },
+  {
+    "id": "6b9985fc-4780-45b1-bf0c-b20c24a4b667",
+    "name": "Opium",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Opium aesthetic combines avant-garde high fashion with dark, gothic, and silhouette-focused looks, strongly referencing punk and black metal iconography representing a punk-derived countercultural style (X-Punk). It also evokes disturbing and dark themes related to Satanic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Opium",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/f/f9/Opium1.jpg/revision/latest?cb=20230721230546"
+  },
+  {
+    "id": "d099e440-3d87-4b1e-8af3-faa5d6e3cda5",
+    "name": "Pacific Punk Wave",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic 'Pacific Punk Wave' references the punk and new wave movements from the 1970s and 80s which aligns strongly with the X-Punk category characterized by punk-derived countercultural and retrofuturist styles. The image shows a distinctive retro, rebellious style and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Pacific_Punk_Wave",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/12/Original_0af205e3bd89c7b1d8328cf9de0c3845.png/revision/latest?cb=20260502041443"
+  },
+  {
+    "id": "edf4bf1b-fb39-471f-9568-05bb9d63720c",
+    "name": "Party Rock",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Party_Rock",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/17/Party_Rock_aesthetic_LMFAO.jpg/revision/latest?cb=20260118171730"
+  },
+  {
+    "id": "4d1c3d29-f023-48f7-88cc-217d31c18b69",
+    "name": "Pastel Goth",
+    "worlds": [
+      "X-Punk",
+      "Horror",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Horror + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Pastel_Goth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/c/c0/Pastel_bat.jpg/revision/latest?cb=20190727192550"
+  },
+  {
+    "id": "7e7ccf18-ecd7-4bcd-8b85-72540bae0330",
+    "name": "Perky Goth",
+    "worlds": [
+      "Horror",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Perky Goth aesthetic combines traditional goth elements associated with horror (dark, macabre themes, skulls, and macabre imagery) with a playful, upbeat, and colorful style that aligns with neutral everyday and cheerful cultural aesthetics. It is primarily goth-derived but…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Perky_Goth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/d/df/8056F77F-B3AD-4CF2-AD5A-B7BA9958E669.jpg/revision/latest?cb=20240920213025"
+  },
+  {
+    "id": "11090a6d-5989-409d-91d2-d9c2ff5ebfe9",
+    "name": "Phonk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Phonk as a subgenre derives from punk-derived countercultural aesthetics often associated with underground music scenes. The imagery with masked figures and stylized gritty elements aligns with the rebellious, retrofuturistic, and underground vibes characteristic of X-Punk.…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Phonk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/4/46/Fullmatic-l_o_g-1991-tape-Cover-Art.jpg/revision/latest?cb=20251230210828"
+  },
+  {
+    "id": "0c8ca5af-d57a-48d7-98da-5421538b7bc8",
+    "name": "Pirate",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Pirate aesthetic is strongly associated with historical, nautical themes invoking medieval to early modern eras with a sense of adventure and mystery (aligning with Fantasy). However, the aesthetic focuses on realism in terms of sea travel, weapons, and lifestyle without…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Pirate",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/4/4d/Nautical.PNG/revision/latest?cb=20200520183108"
+  },
+  {
+    "id": "70477da3-5884-4b4c-a046-3367e6e5e2ef",
+    "name": "Pixel Art",
+    "worlds": [
+      "Sci-Fi"
+    ],
+    "category": "single",
+    "manualOverride": true,
+    "description": "Approved assignment: Sci-Fi. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "96e59c76-448c-4423-8b9a-6c5d9a83b8cf",
+    "name": "Pop Art",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The image depicts a pop art style featuring a comic-like character with exaggerated expression and speech bubble, characteristic of a contemporary, everyday art style rather than fantasy, sci-fi, punk, or horror themes. Pop art and abstract art often fall under Neutral as they…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "dbf6388d-3136-4f40-bf8f-581c737ed40f",
+    "name": "Poppare",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Poppare is described as a Swedish youth subculture rooted in indie pop and rock music with stylistic influences from 1960s Mods and Britpop, reflecting a realistic urban youth fashion and music scene rather than elements of fantasy, science fiction, punk, or horror. The…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Poppare",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/39/Poppare_%284%29.jpg/revision/latest?cb=20240402155928"
+  },
+  {
+    "id": "663efbf2-8af8-496b-a858-b462eecc911d",
+    "name": "Post-Grunge Maximalism",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Post-Grunge_Maximalism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/4/46/Sematary_%26_Ghost_Mountain.png/revision/latest?cb=20240415230657"
+  },
+  {
+    "id": "8ab82e9d-966c-4c26-b1f8-08fb7727adc4",
+    "name": "Post-Impressionism",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Post-Impressionism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/10/Badminton.jpg/revision/latest?cb=20260524040935"
+  },
+  {
+    "id": "0852969e-65a4-45da-bbd0-5a25fea6a576",
+    "name": "Postmodernism",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": true,
+    "description": "Approved assignment: X-Punk + Neutral. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "49e1acc3-1e6b-4e9d-a7c7-73d42381c791",
+    "name": "Psychedelic",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The psychedelic aesthetic in the image is characterized by vivid, surreal patterns and forms that evoke a sense of mystical or otherworldly experience, which aligns closely with the Fantasy world due to its magical, supernatural, and enchanted qualities rather than technology…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "dc742a6c-c515-4979-91dd-29b15f512dc1",
+    "name": "Psychobilly",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Psychobilly combines punk rock-derived countercultural aesthetics (X-Punk) with horror themes, such as zombies and graveyards, and visuals like fake blood and skeletons. This fusion clearly aligns it as a hybrid of X-Punk and Horror worlds rather than pure punk or horror alone.",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Psychobilly",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/0/0c/21e60e30ce2769d09df56453e70f1fec.jpg/revision/latest?cb=20250613153949"
+  },
+  {
+    "id": "2c858139-e432-4b10-a0bd-34959e1206bb",
+    "name": "Punk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic name 'Punk' directly aligns with the X-Punk world category, which covers punk-derived countercultural styles. The image shows individuals with classic punk fashion elements such as mohawks, leather jackets, and band logos, which are iconic representations of the…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "307ba0d4-7636-4b1c-a43c-9a976f2b847e",
+    "name": "Recession Pop",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Recession Pop features neon colors, bold and asymmetrical shapes, and a hedonistic style that aligns with punk-derived countercultural aesthetics (X-Punk). However, its function as contemporary pop culture providing escapism during economic hardship situates it also in a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Recession_Pop",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/d/d8/Evolution_hero-1400x778.jpg/revision/latest?cb=20211201211856"
+  },
+  {
+    "id": "7e2a4dd3-670a-4a90-a9ab-0f6b3c0a1d37",
+    "name": "Retro Vintage",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The aesthetic is Retro Vintage, characterized by classic, historical fashion and style elements from the past century, typically associated with everyday historical or cultural periods rather than speculative or fantastical elements. This fits best under Neutral, which covers…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "25e183e7-5353-4474-9240-2b0807aed6ac",
+    "name": "Retrofuturism",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Retrofuturism blends futuristic technology themes (science fiction) and elements from past eras' tech culture, frequently represented by punk-derived subgenres such as steampunk or dieselpunk (x-punk). The image of a robot and vintage computer equipment aligns with a classic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Retrofuturism",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/1f/Night_at_the_opera_in_the_year_2000%2C_by_Albert_Robida%2C_late_19th_century.jpeg/revision/latest?cb=20230124171225"
+  },
+  {
+    "id": "58072ad9-2f0e-4a79-a203-85e34e9e588a",
+    "name": "Shibuya Punk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "The Shibuya Punk aesthetic, originating from late 1990s to early 2000s Japanese video game design and street culture, features urban punk styles, graffiti, and Y2K subcultural elements. Its visual style with sharp angles, urban cityscapes, and subcultural influence aligns…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Shibuya_Punk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/b/bb/SASR_99thStreet.jpg/revision/latest?cb=20210420004333"
+  },
+  {
+    "id": "af2c5938-fe62-4494-a8c6-db80a1018716",
+    "name": "Sigilkore",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Sigilkore's aesthetic incorporates magical elements and occult symbols related to sigils and spellcasting (Fantasy) combined with dark, lo-fi, unsettling soundscapes and occult/demonic imagery evoking a sense of dread and supernatural horror (Horror). The blend of mystical and…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Sigilkore",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/d/d7/1rachyl_Sigilkore.jpeg/revision/latest?cb=20221002144913"
+  },
+  {
+    "id": "6addcc42-74dd-4948-923c-036447b580bb",
+    "name": "Steampunk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Steampunk is defined by retrofuturistic technology inspired by 19th-century steam-powered machinery, which fits perfectly into the X-Punk world category emphasizing punk-derived countercultural and retrofuturist aesthetics like steampunk. Although it draws on historical…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Steampunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/9/94/Steampunk-coffee-machine.jpg/revision/latest?cb=20180924194956"
+  },
+  {
+    "id": "de31d88a-f968-43b9-be67-6a56a07a1069",
+    "name": "Stonepunk",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Stonepunk describes a world where Stone Age materials and technology are combined with anachronistic complexity and function, showing advanced technology made from prehistoric materials. This fits the X-Punk realm as it involves retrofuturist or countercultural aesthetics…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Stonepunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/59/Dinosaur_rider.jpg/revision/latest?cb=20251213044555"
+  },
+  {
+    "id": "5481c006-fb4f-4d0f-b449-46e16c9dacc9",
+    "name": "Straight Edge",
+    "worlds": [
+      "X-Punk"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Straight Edge is a subculture rooted in the hardcore punk scene, emphasizing a countercultural punk-derived aesthetic and lifestyle. It is closely tied to punk music and fashion, originally emerging from the American punk movement. Given its origins and aesthetic qualities, it…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Straight_Edge",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/7/7b/1abc6057522ab7d5b37b869f26a06b80.jpg/revision/latest?cb=20250827164908"
+  },
+  {
+    "id": "034d1726-0d6a-49ac-b5b9-f667ffd56d1c",
+    "name": "Suburban Gothic",
+    "worlds": [
+      "Horror",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Suburban Gothic aesthetic centers around themes of alienation, the uncanny, dark secrets, and a stylized, often unsettling atmosphere within mundane suburban settings. This aligns closely with 'Horror' due to creepy, unsettling motifs and 'Neutral' because of the mundane,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Suburban_Gothic",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/5/59/Goth_couple.jpg/revision/latest?cb=20201201234038"
+  },
+  {
+    "id": "9690da43-336b-4478-ae3d-70c2e400fa57",
+    "name": "Surrealism",
+    "worlds": [
+      "Fantasy"
+    ],
+    "category": "single",
+    "manualOverride": true,
+    "description": "Approved assignment: Fantasy. No current reference description supplied.",
+    "descriptionSource": "Approved assignment only",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "6472dfbb-65b9-4b1f-9aa2-f023f3ed0f46",
+    "name": "Swiss Style",
+    "worlds": [
+      "Neutral"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Swiss Style is characterized by clean, minimalist, and grid-based graphic design with an emphasis on simplicity and clarity. It is a contemporary, realistic, and mundane aesthetic without elements of fantasy, science fiction, punk or horror. Therefore, it best fits the Neutral…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "fbbba90e-bf47-4304-a687-b9b06e7eac0d",
+    "name": "Synthwave",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The aesthetic named 'Synthwave' is strongly associated with retro-futuristic visuals, neon colors, and grid landscapes which are common in both Science Fiction and X-Punk (especially cyberpunk and retro futurism) worlds. The image shows a glowing sun, digital grid, and a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "5964f5bf-e7b6-4882-92e1-6f5b24720dee",
+    "name": "Tenebrism",
+    "worlds": [
+      "Horror"
+    ],
+    "category": "single",
+    "manualOverride": false,
+    "description": "Tenebrism is characterized by strong contrasts of light and dark, often with dramatic, emotionally intense scenes. The artwork shown depicts a violent, dark, and disturbing scene with chiaroscuro technique emphasizing shadows and horror elements, fitting well within the Horror…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "6c0953c7-baab-42d7-8d1e-a96dd18ee58f",
+    "name": "Teslapunk",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Teslapunk is a microgenre inspired by early 20th century electrical technologies and inventions of Nikola Tesla. Its aesthetics combine advanced electric machinery and Victorian-era style, fitting into speculative science fiction. The punk suffix and Victorian elements relate…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Teslapunk",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/b/b7/Teslapunk.png/revision/latest?cb=20231201110723"
+  },
+  {
+    "id": "e21855df-7216-41fc-b975-c15920f1f45f",
+    "name": "Trad Goth",
+    "worlds": [
+      "X-Punk",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Trad Goth combines elements of the gothic subculture which has a dark, dramatic, and sometimes unsettling aesthetic associated with horror, featuring pale makeup and heavy eyeliner, along with punk-derived fashion such as leather jackets and band t-shirts, which fits well into…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Trad_Goth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/3/3a/The_Cure.jpg/revision/latest?cb=20201207194121"
+  },
+  {
+    "id": "3652cf0d-0dd7-4534-a98b-b8e1938d489b",
+    "name": "Vaporwave",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The vaporwave aesthetic in the image features retro-futuristic digital elements, neon colors, and glitch effects characteristic of X-Punk styles like cyberpunk and synthwave, combined with futuristic and computer-generated imagery linked to science fiction. The combination of…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "5e5608f7-b48a-4345-96bd-a1438321c464",
+    "name": "Venetian Carnival",
+    "worlds": [
+      "Fantasy",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Venetian Carnival aesthetic is deeply rooted in historical and elaborate costumes with a magical, enchanted, and mythic quality characteristic of Fantasy. However, it also represents a real-world cultural event grounded in tradition and realistic human practices, giving it…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Venetian_Carnival",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/c/c7/Venetian-gown.webp/revision/latest?cb=20241214091826"
+  },
+  {
+    "id": "e0394640-6f94-44d9-9b90-6389a9f6bf42",
+    "name": "Victorian Goth",
+    "worlds": [
+      "Fantasy",
+      "Horror"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The Victorian Goth aesthetic strongly evokes the historical and supernatural elements associated with Fantasy, such as the Victorian era's fascination with death and mourning rituals, which fits the Fantasy world. Additionally, the somber, dark, and eerie mood as well as use of…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Victorian_Goth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/d/d9/Victorian_goth1.jpg/revision/latest?cb=20201128032208"
+  },
+  {
+    "id": "f95fec98-30ca-4d38-8337-e9b9b4277bc0",
+    "name": "White Goth",
+    "worlds": [
+      "Horror",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "The White Goth aesthetic features traditional Goth stylistic elements and macabre sensibilities typically associated with horror, such as dramatic, ghostly appearances and makeup invoking a supernatural or spectral vibe. However, it substitutes the typical black palette with a…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/White_Goth",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/1/14/267cbce8cab7a7618cd4a43c70040a2f.jpg/revision/latest?cb=20250908123207"
+  },
+  {
+    "id": "f0a01921-af83-44a6-8078-ac0a623daec3",
+    "name": "Y2K",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The Y2K aesthetic combines futuristic and digital themes (Science Fiction) with retro-futuristic tech styles like early-2000s tech gadgets and fashion elements resembling cyberpunk or techno-punk (X-Punk), along with everyday contemporary clothing and styles that are realistic…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": null,
+    "imageUrl": null
+  },
+  {
+    "id": "9edcd88f-d5f6-45ec-a586-3a57087e2bc7",
+    "name": "Y3K",
+    "worlds": [
+      "Sci-Fi",
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "tri-hybrid",
+    "manualOverride": false,
+    "description": "The Y3K aesthetic embodies futuristic technology and virtual integration, aligning strongly with Science Fiction. Its retro-futurist and dystopian style, including digital clothing and AI themes, connects to X-Punk's countercultural and retrofuturist elements. The fashion shown…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Y3K",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/9/9c/3b556e42ded59394f6fd9e1a3a652c32.jpg/revision/latest?cb=20251028224222"
+  },
+  {
+    "id": "d0534ae2-d2f8-4358-8490-61bde5573067",
+    "name": "Yallternative",
+    "worlds": [
+      "X-Punk",
+      "Neutral"
+    ],
+    "category": "dual-hybrid",
+    "manualOverride": false,
+    "description": "Yallternative combines Southern Americana (country, rural) cultural elements which are largely neutral/worldly with alternative, goth, and emo fashion elements that align with x-punk themes of counterculture and anti-establishment style. The presence of dark makeup, tattoos,…",
+    "descriptionSource": "Approved reference commentary",
+    "referenceUrl": "https://aesthetics.fandom.com/wiki/Yallternative",
+    "imageUrl": "https://static.wikia.nocookie.net/aesthetics/images/c/ca/Countrydancekris_yallternative.jpg/revision/latest?cb=20260309092426"
+  }
+]

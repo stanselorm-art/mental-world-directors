@@ -1,0 +1,53 @@
+# Fresh production and evidence from the delivered film
+
+Use this workflow for complete films and fresh remakes. Keep the approved formula, brand system, uniqueness contract and current tool capabilities. The successful Spearix production is a quality reference; its duration, format, voice and specific mechanisms are not defaults for unrelated briefs.
+
+## Fresh-remake asset contract
+
+When the user requests brand-new elements or prohibits previous generated work, start a separate production and preserve the older one. Create fresh hero artwork, world plates and authored scene compositions. Do not substitute old generated images, crops, recolors, traced silhouettes, flattened scene exports or edits seeded with an earlier generated image. Retain the approved original identity inputs—supplied logo, real font files, palette and brand rules. Reusable nonvisual timing/rendering utilities and basic drawing primitives are different from reusing a finished shot design.
+
+Record original brand inputs separately from newly generated production art. For each generated asset record its visible role, prompt or prompt summary, available generation/source identifier, actual file path and SHA-256, dimensions, transparency and any preparation. Inspect the actual asset and its composited result. Retain separable backgrounds, cutouts, masks, exact native type and editable geometry.
+
+When an earlier-art baseline is available, check exact byte reuse as supporting provenance evidence. A different filename or hash does not prove perceptual originality, and new artwork does not make an unchanged arrangement a new shot. Preserve the user's freshness instruction in any delegated asset brief. For a requested matching campaign adaptation, record the specifically authorized reuse instead of imposing a fresh-remake rule on every task.
+
+## Resolve rendering defects with sequential evidence
+
+An isolated still can look correct while an encoded transition loses geometry. Reproduce an observed defect in a short sequential range using the actual scene hierarchy, transition, fonts, assets and relevant render settings. Use exact decoded frames to locate the failure. Avoid concurrent heavy browser renders that could contaminate diagnosis or exhaust resources.
+
+Make the smallest supported repair. In the accepted Spearix remake, a separate composited container around affected SVG paint surfaces removed observed rectangular erasures. That is a case-specific tested remedy, not proof of a universal browser cause or a requirement to wrap every SVG. Preserve coordinates, object actions and intended stacking while testing a paint fix. Verify line gradients at their real orientation and extent; a degenerate object bounding box can require appropriate user-space gradient coordinates.
+
+Inspect the repaired sequence and its joins, finish any related confirmed corrections, then render the integrated film. A clean targeted clip does not approve an older full movie. Preserve rejected exports and findings as historical evidence. Stop optional testing after the concrete issue is resolved and the required gates pass.
+
+## Freeze, render, extract, review, bind
+
+1. Freeze the actual renderer entry points, scene components, fonts, assets, audio, timing/copy/transition ledgers and dependency lockfile by path and hash. Do not hash an evidence-bearing manifest into itself; bind its plan using the existing validator's canonical plan digest.
+2. Render the complete movie with final overlays, transitions and sound. Verify actual dimensions, FPS, decoded frame count, audio format and stream endpoints against this project's delivery specification—not the Spearix example's constants.
+3. Decode that movie using exact zero-based frame indexing. Save the movie hash, plan snapshot, actual command, frame/PTS mapping, media properties and image hashes. Keep the evidence for a changed movie in a fresh directory.
+4. Review distinct action states from every shot, the whole-film comparison overview and every adjacent handoff. Extract complete boundary windows; state which frames were actually inspected. For corrected contact or intermittent-paint cases, inspect the complete short shot sequence and its affected joins.
+5. Record literal observations and `pass`, `fail` or `unverified` for the actual scope. Separate frame review, continuous playback, transcript alignment, numerical audio checks and listening. Extraction and schema validation never create artistic pass decisions.
+6. Recheck revised shots, both adjoining boundaries and affected visual comparisons in the new integrated movie. Preserve old failures. Exact-frame hash matches can help triage unchanged evidence only with manual acknowledgment and unchanged comparison context; never automatically promote old reviews.
+7. Verify frozen inputs remained unchanged and bind accepted observations to the exact current movie and indexed images. Run the existing final shot-design gate. Package the active evidence with the editable project and clearly label historical records.
+
+Use `scripts/extract_review_evidence.py` for portable extraction:
+
+```bash
+python3 scripts/extract_review_evidence.py VIDEO.mp4 direction/Shot_Design.json \
+  --out verification/final-review \
+  --full-shots S04,S18 \
+  --extra-frames 120,121,122 \
+  --max-edge 960
+```
+
+Replace example IDs and frame numbers with the current manifest's real values. Omit the optional full-shot/extra-frame arguments when not needed. The helper derives frame rate, duration and shape from the current manifest/media, extracts every boundary window from `start_frame - 1` through `end_frame`, and preserves aspect ratio. It uses declared action landmarks when supplied, otherwise honestly labeled generic samples. It supports short shots and does not impose 100 shots, 4,300 frames, portrait geometry or an end-minus-13 hold.
+
+The helper requires FFmpeg, FFprobe and Pillow, a `mental-world-shot-design/1` manifest, and constant-rate square-pixel media without display rotation. It supports a one-frame opening or single-shot one-frame movie. A terminal one-frame shot in a multi-shot film cannot satisfy the existing manifest's required post-transition frame; resolve that timeline constraint rather than claiming the helper overrides it. Use a new or empty output directory and inspect any reported failure before relying on its evidence.
+
+Its index is extraction evidence, not the final `evidence` object accepted by `validate_shot_design.py`. Add actual shot/comparison/boundary observations and bind file references through the existing evidence contract. Do not invent observations to make a validator pass. Use playback when available; if it is unavailable, report the inspected frames and leave normal-speed pacing/listening claims unverified.
+
+## Preserve editable sound and measured timing
+
+Keep the authored narration master used for formula T separate from frame-rounded delivery stems and music tails. Align narration, music and SFX delivery stems to sample zero and the same sample count derived from the picture duration. Verify that their sum reconstructs the intended mix within the actual PCM rounding tolerance and documented gain processing.
+
+For an authored score, preserve MIDI or note/event data, the exact project-BPM clock, synthesis/mix controls and instrument licenses. Keep semantic SFX cue positions and source effects; align causal accents with the visible action and spoken emphasis. Keep private provider receipts and credentials out of the delivery package.
+
+Measure the encoded movie's audio as well as the uncompressed mix. Independent transcription can check script preservation and alignment, while decoding and loudness/true-peak checks verify technical properties. None is a substitute for listening. Choose voice, instrumentation, target levels and delivery format for the current brief.

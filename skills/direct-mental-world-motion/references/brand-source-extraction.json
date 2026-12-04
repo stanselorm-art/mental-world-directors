@@ -1,0 +1,1261 @@
+{
+  "schemaVersion": "1.0",
+  "sources": [
+    {
+      "file": "color-wheel-v4.7(2).html",
+      "sha256": "b0b167f536ce74c2dcb9e6b4883d0336a43c06ae7c92b1455bead6b34adf9c48",
+      "bytes": 5145163,
+      "type": "Brand Colour Studio v4.7 source"
+    },
+    {
+      "file": "Image Prompt Framework.md",
+      "sha256": "e8aa581f205e3c96f8bb3a41f3c9d5caceb3288cb315361959b7110af51b1b2e",
+      "type": "Blank 11-section image-shot schema"
+    }
+  ],
+  "provenanceRules": [
+    "Source user brief and supplied artwork govern brand facts. Creative lenses are authored interpretations, not scientific findings.",
+    "Preserve ordered archetypes: primary leads; secondary shapes delivery; tertiary adds nuance. Do not invent percentage weights.",
+    "The customer is the hero. The brand acts as tool, environment or guide.",
+    "Approved brand palette, typefaces and artwork override catalogue suggestions. Do not silently regenerate identity from a new mood.",
+    "No Spearix state, logo pixels, subworld taxonomy or three-level unconsciousness model is present in either upload.",
+    "The blank template has fields for symbolism but supplies no named painting-master reference or layout law."
+  ],
+  "palette": {
+    "source": {
+      "filename": "Archetype Values - All.csv",
+      "sha256": "239cb4d38cebb8ba713893eac6bce396e338a4fb3f745a4c9c965631737659d3",
+      "columns": [
+        "ID",
+        "Group",
+        "ClusterID",
+        "Set",
+        "Main Hue",
+        "Secondary Hue",
+        "Tetiary Hue"
+      ],
+      "count": 1464,
+      "pure": 12,
+      "dual": 132,
+      "triad": 1320
+    },
+    "archetypes": [
+      {
+        "name": "Outlaw",
+        "h": 0,
+        "min": 346,
+        "max": 15,
+        "group": "white"
+      },
+      {
+        "name": "Hero",
+        "h": 30,
+        "min": 16,
+        "max": 45,
+        "group": "white"
+      },
+      {
+        "name": "Innocent",
+        "h": 60,
+        "min": 46,
+        "max": 75,
+        "group": "white"
+      },
+      {
+        "name": "Jester",
+        "h": 90,
+        "min": 76,
+        "max": 105,
+        "group": "black"
+      },
+      {
+        "name": "Sage",
+        "h": 120,
+        "min": 106,
+        "max": 135,
+        "group": "black"
+      },
+      {
+        "name": "Explorer",
+        "h": 150,
+        "min": 136,
+        "max": 165,
+        "group": "black"
+      },
+      {
+        "name": "Caregiver",
+        "h": 180,
+        "min": 166,
+        "max": 195,
+        "group": "black"
+      },
+      {
+        "name": "Everyman",
+        "h": 210,
+        "min": 196,
+        "max": 225,
+        "group": "black"
+      },
+      {
+        "name": "Creator",
+        "h": 240,
+        "min": 226,
+        "max": 255,
+        "group": "black"
+      },
+      {
+        "name": "Ruler",
+        "h": 270,
+        "min": 256,
+        "max": 285,
+        "group": "white"
+      },
+      {
+        "name": "Magician",
+        "h": 300,
+        "min": 286,
+        "max": 315,
+        "group": "white"
+      },
+      {
+        "name": "Lover",
+        "h": 330,
+        "min": 316,
+        "max": 345,
+        "group": "white"
+      }
+    ],
+    "worlds": [
+      {
+        "name": "Horror",
+        "min": 6,
+        "max": 23,
+        "black": 1,
+        "white": 95,
+        "defaultBrightness": 15
+      },
+      {
+        "name": "X-Punk",
+        "min": 24,
+        "max": 40,
+        "black": 2,
+        "white": 96,
+        "defaultBrightness": 32
+      },
+      {
+        "name": "Sci-Fi",
+        "min": 41,
+        "max": 57,
+        "black": 3,
+        "white": 97,
+        "defaultBrightness": 49
+      },
+      {
+        "name": "Fantasy",
+        "min": 58,
+        "max": 74,
+        "black": 4,
+        "white": 98,
+        "defaultBrightness": 66
+      },
+      {
+        "name": "Neutral",
+        "min": 75,
+        "max": 92,
+        "black": 5,
+        "white": 99,
+        "defaultBrightness": 84
+      }
+    ],
+    "journeys": [
+      {
+        "name": "Monster in the House",
+        "min": 13,
+        "max": 20,
+        "defaultSaturation": 17,
+        "journey": "Customer faces a constraining threat or persistent problem → recognises it → gains a useful tool or support → acts with agency → regains safety or control. The brand is a helper, not the rescuer-hero."
+      },
+      {
+        "name": "Whydunit",
+        "min": 21,
+        "max": 27,
+        "defaultSaturation": 24,
+        "journey": "Customer encounters confusion or an unresolved question → investigates and learns → sees what matters → makes a better-informed choice. The brand helps reveal clarity without inventing a literal crime story."
+      },
+      {
+        "name": "Institutionalized",
+        "min": 28,
+        "max": 34,
+        "defaultSaturation": 31,
+        "journey": "Customer navigates the expectations of a group or system → weighs belonging against personal values → chooses how to participate, improve or leave → finds a more honest fit. Do not invent real institutions."
+      },
+      {
+        "name": "SuperHero",
+        "min": 35,
+        "max": 41,
+        "defaultSaturation": 38,
+        "journey": "Customer feels distinctive or out of place → learns to use an ability or personal strength → faces its responsibilities → contributes while remaining themselves. Treat extraordinary ability as a metaphor unless the brief says otherwise."
+      },
+      {
+        "name": "Golden Fleece",
+        "min": 42,
+        "max": 49,
+        "defaultSaturation": 46,
+        "journey": "Customer sets out towards a goal → encounters obstacles and learning → finds support → reaches a more meaningful outcome than a mere purchase. The real transformation can be what they discover along the way."
+      },
+      {
+        "name": "Dude with a Problem",
+        "min": 50,
+        "max": 56,
+        "defaultSaturation": 53,
+        "journey": "An ordinary customer is disrupted by an unexpected challenge → adapts with practical help → makes capable choices → regains footing. Scale the challenge to the actual brand, not a fabricated emergency."
+      },
+      {
+        "name": "Rites of Passage",
+        "min": 57,
+        "max": 63,
+        "defaultSaturation": 60,
+        "journey": "Customer experiences a life change → meets uncertainty or resistance → develops acceptance and capability → enters a new stage with greater self-understanding."
+      },
+      {
+        "name": "Out Of a Bottle",
+        "min": 64,
+        "max": 70,
+        "defaultSaturation": 67,
+        "journey": "Customer imagines a different possibility or apparent shortcut → experiences change → discovers its limits or what really matters → makes a more grounded choice. Never promise magic or an effortless guaranteed outcome."
+      },
+      {
+        "name": "Buddy Love",
+        "min": 71,
+        "max": 77,
+        "defaultSaturation": 74,
+        "journey": "Customer feels a gap in connection or fit → meets a complementary person, community or way of living → works through friction → discovers mutual value and belonging. Do not force every brand into a romantic story."
+      },
+      {
+        "name": "The Fool Triumphant",
+        "min": 78,
+        "max": 85,
+        "defaultSaturation": 82,
+        "journey": "Customer is underestimated or does not fit rigid expectations → stays resourceful and authentic → challenges those expectations → earns a place on their own terms. Avoid mocking or stereotyping the customer."
+      }
+    ],
+    "algorithm": [
+      "Normalize Regular Person to Everyman. Look up all three archetypes as an exact ordered tuple in 1464 CSV presets; take its three hues without clamping to wheel sectors.",
+      "If exact ordered tuple is absent, report unavailable. Dual preset suggestions put the repeated archetype first and second. Only an explicit custom hue mode permits a manual replacement.",
+      "Choose 1-3 unique worlds. B range spans the lowest minimum and highest maximum of those worlds. Default B=floor((min+max)/2+0.5). This is outer-range midpoint, not mean of individual world midpoints.",
+      "Choose one mental movie. Default HSB S=floor((genre.min+genre.max)/2+0.5). B and S may each use explicitly chosen integer values inside their selected range.",
+      "Construct PA/SA/TA using exact preset hue, shared HSB S and shared HSB B. HSB saturation is not HSL saturation.",
+      "For black source, choose highest hue among selected black-group archetypes; if none, highest among all. For white source, choose lowest hue among white-group archetypes; if none, lowest among all. Ties preserve PA, SA, TA order.",
+      "Convert source HSB to HSL, retain source H and HSL S, replace only HSL L with selected world black/white target; convert to RGB.",
+      "For blended worlds, neutral lightness may come from a selected component world, or round-half-up of outer minimum/maximum black and white targets. The blend rule is identified by HTML as an implementation assumption.",
+      "Retain float precision until RGB quantization. HEX and RGB derive from identical rounded sRGB channel values. Approximate unprofiled CMYK and approximate Pantone matches are metadata, never authoritative palette inputs."
+    ],
+    "references": {
+      "archetypes": "HTML 229-241",
+      "presets": "HTML 244-280",
+      "worldsAndJourneys": "HTML 283-344",
+      "validation": "HTML 346-375",
+      "conversions": "HTML 377-414",
+      "neutrals": "HTML 416-442"
+    }
+  },
+  "creativeLenses": {
+    "ARCHETYPE_LENSES": {
+      "Innocent": "Hope, sincerity and simplicity; invite the customer towards reassurance and uncomplicated possibility.",
+      "Sage": "Understanding, careful inquiry and clarity; make knowledge useful without sounding inaccessible.",
+      "Hero": "Courage, purposeful effort and progress; help the customer act and grow without promising impossible victories.",
+      "Caregiver": "Care, steadiness and practical support; protect dignity and agency rather than making the customer dependent.",
+      "Explorer": "Curiosity, self-direction and discovery; help the customer find a path that feels their own.",
+      "Outlaw": "Autonomy and challenging stale conventions; express constructive independence rather than harm or rebellion for its own sake.",
+      "Magician": "Possibility, wonder and meaningful transformation; make imaginative change credible, not a miraculous product claim.",
+      "Ruler": "Responsibility, standards and composed leadership; create order without superiority or exclusion.",
+      "Creator": "Imagination, craft and original expression; give the customer room to make or express something personal.",
+      "Everyman": "Belonging, familiarity and accessibility; make participation feel welcoming and unpretentious.",
+      "Lover": "Connection, appreciation and sensory warmth; invite closeness without assuming gender, sexuality or a luxury price point.",
+      "Jester": "Play, wit and lightness; make the experience more enjoyable without trivialising genuine customer problems."
+    },
+    "WORLD_LENSES": {
+      "Fantasy": "A creative atmosphere of wonder, story and possibility. Translate it into relevant language and visual texture; do not invent magical product capabilities.",
+      "Neutral": "A grounded, familiar and clear atmosphere. Let the real offering and human experience carry the identity rather than genre decoration.",
+      "Sci-Fi": "A creative atmosphere of invention, systems and future possibility. Translate it into purposeful precision; do not invent technology or scientific credentials.",
+      "X-Punk": "A creative atmosphere of unconventional expression and questioning defaults. Choose a brand-appropriate interpretation; do not assume a specific punk subgenre or politics.",
+      "Horror": "A creative atmosphere that can explore uncertainty, tension and relief. Translate it through the real customer problem and brand purpose, not automatically through gore, threats or frightening imagery."
+    },
+    "MOVIE_LENSES": {
+      "Monster in the House": "Customer faces a constraining threat or persistent problem → recognises it → gains a useful tool or support → acts with agency → regains safety or control. The brand is a helper, not the rescuer-hero.",
+      "Whydunit": "Customer encounters confusion or an unresolved question → investigates and learns → sees what matters → makes a better-informed choice. The brand helps reveal clarity without inventing a literal crime story.",
+      "Institutionalized": "Customer navigates the expectations of a group or system → weighs belonging against personal values → chooses how to participate, improve or leave → finds a more honest fit. Do not invent real institutions.",
+      "SuperHero": "Customer feels distinctive or out of place → learns to use an ability or personal strength → faces its responsibilities → contributes while remaining themselves. Treat extraordinary ability as a metaphor unless the brief says otherwise.",
+      "Golden Fleece": "Customer sets out towards a goal → encounters obstacles and learning → finds support → reaches a more meaningful outcome than a mere purchase. The real transformation can be what they discover along the way.",
+      "Dude with a Problem": "An ordinary customer is disrupted by an unexpected challenge → adapts with practical help → makes capable choices → regains footing. Scale the challenge to the actual brand, not a fabricated emergency.",
+      "Rites of Passage": "Customer experiences a life change → meets uncertainty or resistance → develops acceptance and capability → enters a new stage with greater self-understanding.",
+      "Out Of a Bottle": "Customer imagines a different possibility or apparent shortcut → experiences change → discovers its limits or what really matters → makes a more grounded choice. Never promise magic or an effortless guaranteed outcome.",
+      "Buddy Love": "Customer feels a gap in connection or fit → meets a complementary person, community or way of living → works through friction → discovers mutual value and belonging. Do not force every brand into a romantic story.",
+      "The Fool Triumphant": "Customer is underestimated or does not fit rigid expectations → stays resourceful and authentic → challenges those expectations → earns a place on their own terms. Avoid mocking or stereotyping the customer."
+    }
+  },
+  "fontSelection": {
+    "source": {
+      "filename": "font-archetype-export-2026-07-10.json",
+      "recordCount": 1951
+    },
+    "aliases": {
+      "innocent": "Innocent",
+      "sage": "Sage",
+      "warrior": "Hero",
+      "hero": "Hero",
+      "caregiver": "Caregiver",
+      "seeker": "Explorer",
+      "explorer": "Explorer",
+      "destroyer": "Outlaw",
+      "outlaw": "Outlaw",
+      "magician": "Magician",
+      "ruler": "Ruler",
+      "creator": "Creator",
+      "orphan": "Everyman",
+      "everyman": "Everyman",
+      "regular person": "Everyman",
+      "lover": "Lover",
+      "fool": "Jester",
+      "jester": "Jester"
+    },
+    "categoryLabels": {
+      "text_sans": "Text sans serif",
+      "text_serif": "Text serif",
+      "display_sans": "Display sans serif",
+      "display_serif": "Display serif",
+      "script": "Script",
+      "monospace": "Monospace",
+      "decorative": "Decorative",
+      "blackletter": "Blackletter",
+      "symbol": "Symbols"
+    },
+    "algorithm": [
+      "Retain user-confirmed primary and secondary families. Otherwise prefer separate families from the corresponding role shortlist.",
+      "Match tiers: exact ordered target assignment; all distinct selected archetypes; two-archetype fallback; one-archetype fallback; no match.",
+      "Assigned blend and evaluated primary/secondary/shadow are separate evidence sources. Never union the sources to manufacture coverage. A shadow trait is not automatically the brand tertiary trait.",
+      "Repeated selections reinforce a role but are not distinct matching traits.",
+      "Within a tier, favor primary+secondary, then primary+tertiary, then secondary+tertiary. Evaluated role alignment, world overlap, source confidence, clarity and role suitability break ties.",
+      "Exclude symbol/icon/barcode/music/math/emoji/guide/placeholder faces. Secondary role initially permits text_sans, text_serif or monospace, excludes low-clarity entries and Playwrite/Edu families. These are catalogue filters, not actual font-file tests.",
+      "Candidate shortlists contain up to six per role, with category variety. Verify actual installed files, weights, language coverage, licensing and rendered readability separately.",
+      "Treat graphology-inspired form associations as art direction, not diagnosis."
+    ],
+    "references": {
+      "records": "HTML 523",
+      "matching": "HTML 529-605",
+      "confirmedFonts": "HTML 607-643",
+      "use": "HTML 1003-1006"
+    }
+  },
+  "aestheticSelection": {
+    "source": {
+      "filename": "aesthetic-worlds-export.json",
+      "recordCount": 300,
+      "schemaVersion": "1.0",
+      "exportedAt": "2026-06-17T15:48:26.538Z"
+    },
+    "worldAliases": {
+      "Science Fiction": "Sci-Fi"
+    },
+    "algorithm": [
+      "Normalize and select 1-3 worlds; approved assignments govern.",
+      "Only include aesthetics whose assigned worlds are all within the selection. Never introduce an unselected world.",
+      "An exact match covers the selected world set; a two-world or single-world component names remaining uncovered worlds explicitly.",
+      "User-focused compatible aesthetic takes priority; otherwise choose a coherent suitable direction using actual brief, archetype order and journey.",
+      "Descriptions are accepted only for gpt-approved records whose approved worlds equal current predicted worlds. Manual overrides without current approved commentary provide classification only; suppress superseded prediction descriptions.",
+      "Use aesthetic in composition, light, texture, rhythm and atmosphere while preserving approved numerical palette. Reference names/URLs are not inspected image pixels; cultural source metadata is not a brand demographic or provenance.",
+      "Displayed examples are representative alphabetical spreads, not quality ranks."
+    ],
+    "references": {
+      "records": "HTML 656",
+      "descriptionValidity": "HTML 679-691",
+      "compatibility": "HTML 694-707",
+      "candidateSelection": "HTML 717-782",
+      "usage": "HTML 993-997"
+    }
+  },
+  "imageFramework": {
+    "sections": [
+      {
+        "name": "Subject",
+        "line": 3,
+        "fields": [
+          {
+            "name": "Type",
+            "line": 5
+          },
+          {
+            "name": "Count",
+            "line": 7
+          },
+          {
+            "name": "Identity",
+            "line": 9
+          },
+          {
+            "name": "Physical Attributes",
+            "line": 11
+          },
+          {
+            "name": "Clothing or Surface Design",
+            "line": 13
+          },
+          {
+            "name": "Pose",
+            "line": 15
+          },
+          {
+            "name": "Action",
+            "line": 17
+          },
+          {
+            "name": "Facial Expression",
+            "line": 19
+          },
+          {
+            "name": "Gaze Direction",
+            "line": 21
+          },
+          {
+            "name": "Scale",
+            "line": 23
+          },
+          {
+            "name": "Relationship Between Subjects",
+            "line": 25
+          }
+        ]
+      },
+      {
+        "name": "Setting",
+        "line": 27,
+        "fields": [
+          {
+            "name": "Location",
+            "line": 29
+          },
+          {
+            "name": "Interior or Exterior",
+            "line": 31
+          },
+          {
+            "name": "Historical Period",
+            "line": 33
+          },
+          {
+            "name": "Time of Day",
+            "line": 35
+          },
+          {
+            "name": "Season",
+            "line": 37
+          },
+          {
+            "name": "Weather",
+            "line": 39
+          },
+          {
+            "name": "Architecture",
+            "line": 41
+          },
+          {
+            "name": "Landscape",
+            "line": 43
+          },
+          {
+            "name": "Props",
+            "line": 45
+          },
+          {
+            "name": "Materials and Physical Details",
+            "line": 47
+          }
+        ]
+      },
+      {
+        "name": "Compositional Rules (The \"Structure\")",
+        "line": 55,
+        "fields": [
+          {
+            "name": "Principle",
+            "line": 57
+          },
+          {
+            "name": "Subject Position",
+            "line": 59
+          },
+          {
+            "name": "Visual Hierachy",
+            "line": 61
+          },
+          {
+            "name": "Negative Space",
+            "line": 63
+          },
+          {
+            "name": "Symmetry",
+            "line": 65
+          },
+          {
+            "name": "Balance",
+            "line": 67
+          },
+          {
+            "name": "Leading Direction",
+            "line": 69
+          },
+          {
+            "name": "Depth",
+            "line": 71
+          },
+          {
+            "name": "Cropping",
+            "line": 101
+          }
+        ]
+      },
+      {
+        "name": "Camera",
+        "line": 103,
+        "fields": [
+          {
+            "name": "Shot Size",
+            "line": 105
+          },
+          {
+            "name": "Framing",
+            "line": 107
+          },
+          {
+            "name": "Angle",
+            "line": 109
+          },
+          {
+            "name": "Camera Height",
+            "line": 111
+          },
+          {
+            "name": "Camera Distance",
+            "line": 113
+          },
+          {
+            "name": "Viewport",
+            "line": 115
+          },
+          {
+            "name": "Lens Projection",
+            "line": 117
+          },
+          {
+            "name": "Focal Length (MM)",
+            "line": 119
+          },
+          {
+            "name": "Lens Function",
+            "line": 121
+          },
+          {
+            "name": "Prime or Zoom",
+            "line": 123
+          },
+          {
+            "name": "Aperture",
+            "line": 125
+          },
+          {
+            "name": "Depth of FIeld",
+            "line": 127
+          },
+          {
+            "name": "Focus Target",
+            "line": 129
+          }
+        ]
+      },
+      {
+        "name": "Color Pallete",
+        "line": 131,
+        "fields": [
+          {
+            "name": "Dominant Colors",
+            "line": 133
+          },
+          {
+            "name": "Color Harmony",
+            "line": 143
+          },
+          {
+            "name": "Saturation",
+            "line": 145
+          },
+          {
+            "name": "Contrast",
+            "line": 147
+          },
+          {
+            "name": "Temperature",
+            "line": 149
+          }
+        ]
+      },
+      {
+        "name": "Lighting Quality",
+        "line": 151,
+        "fields": [
+          {
+            "name": "Source",
+            "line": 153
+          },
+          {
+            "name": "Quality",
+            "line": 155
+          },
+          {
+            "name": "Direction",
+            "line": 157
+          },
+          {
+            "name": "Intensity",
+            "line": 159
+          },
+          {
+            "name": "Contrast",
+            "line": 161
+          },
+          {
+            "name": "Color Temperature",
+            "line": 163
+          },
+          {
+            "name": "Light Color",
+            "line": 165
+          },
+          {
+            "name": "Diffusion",
+            "line": 167
+          },
+          {
+            "name": "Practical Lights",
+            "line": 169
+          },
+          {
+            "name": "Shadow Character",
+            "line": 171
+          }
+        ]
+      },
+      {
+        "name": "Style",
+        "line": 173,
+        "fields": [
+          {
+            "name": "Medium",
+            "line": 175
+          },
+          {
+            "name": "Rendering Method",
+            "line": 177
+          },
+          {
+            "name": "Art Movement",
+            "line": 179
+          },
+          {
+            "name": "Visual Language",
+            "line": 181
+          },
+          {
+            "name": "Reference Styles",
+            "line": 183
+          },
+          {
+            "name": "Realism Level",
+            "line": 185
+          },
+          {
+            "name": "Detail Density",
+            "line": 187
+          },
+          {
+            "name": "Line Quality",
+            "line": 189
+          },
+          {
+            "name": "Shape Language",
+            "line": 191
+          }
+        ]
+      },
+      {
+        "name": "Emotional Direction",
+        "line": 193,
+        "fields": [
+          {
+            "name": "Subject Emotion",
+            "line": 195
+          },
+          {
+            "name": "Viewer Mood",
+            "line": 197
+          },
+          {
+            "name": "Emotional Intensity",
+            "line": 199
+          }
+        ]
+      },
+      {
+        "name": "Intent",
+        "line": 201,
+        "fields": [
+          {
+            "name": "Image Purpose",
+            "line": 203
+          },
+          {
+            "name": "Core Message",
+            "line": 205
+          },
+          {
+            "name": "Target Audience",
+            "line": 207
+          },
+          {
+            "name": "Intended Use",
+            "line": 209
+          }
+        ]
+      },
+      {
+        "name": "Archetype of Image",
+        "line": 211,
+        "fields": [
+          {
+            "name": "Name",
+            "line": 213
+          },
+          {
+            "name": "Weight",
+            "line": 215
+          },
+          {
+            "name": "Appeals To",
+            "line": 217
+          }
+        ]
+      },
+      {
+        "name": "Text Elements",
+        "line": 219,
+        "fields": [
+          {
+            "name": "Include Text",
+            "line": 221
+          },
+          {
+            "name": "Items",
+            "line": 227
+          }
+        ]
+      }
+    ],
+    "depth": {
+      "spatialLayers": [
+        "Foreground",
+        "Midground",
+        "Background"
+      ],
+      "perLayer": [
+        "Visible Elements",
+        "Placement"
+      ],
+      "symbolism": [
+        "Foreground Meaning",
+        "Midground Meaning",
+        "Background Meaning"
+      ],
+      "sourceLines": "73-99"
+    },
+    "surfaceFields": {
+      "fields": [
+        "Target",
+        "Material"
+      ],
+      "sourceLines": "47-53"
+    },
+    "colorFields": {
+      "fields": [
+        "Name",
+        "Hex",
+        "Role",
+        "Percentage"
+      ],
+      "sourceLines": "133-141"
+    },
+    "textFields": {
+      "fields": [
+        "Exact Text",
+        "Placement",
+        "Heirarchy [source spelling]",
+        "Font Characteristics",
+        "Alignment",
+        "Legibility Priority"
+      ],
+      "sourceLines": "227-239"
+    }
+  },
+  "spearix": {
+    "provenance": "Spearix identity is supplied by parent task/prior user context, not contained as a brand in either uploaded file.",
+    "orderedArchetypes": [
+      "Magician",
+      "Ruler",
+      "Outlaw"
+    ],
+    "exactPreset": {
+      "id": 1258,
+      "group": "Triad",
+      "clusterId": "Triad-Outlaw__Magician__Ruler",
+      "set": "{Magician, Ruler, Outlaw}",
+      "archetypes": [
+        "Magician",
+        "Ruler",
+        "Outlaw"
+      ],
+      "hues": [
+        315,
+        285,
+        346
+      ],
+      "warnings": []
+    },
+    "confirmedFonts": [
+      {
+        "fontName": "Metamorphous",
+        "status": "User-confirmed; retain this font for this role.",
+        "inCatalogue": true,
+        "catalogueEvidence": {
+          "fontName": "Metamorphous",
+          "category": "display_serif",
+          "categoryLabel": "Display serif",
+          "match": {
+            "tier": "exact",
+            "label": "Exact ordered assignment",
+            "basis": "assigned blend",
+            "matchedArchetypes": [
+              "Magician",
+              "Ruler",
+              "Outlaw"
+            ],
+            "unmatchedArchetypes": [],
+            "evaluatedMatchedArchetypes": [
+              "Magician",
+              "Ruler",
+              "Outlaw"
+            ],
+            "evaluatedMissingArchetypes": [],
+            "shadowOnlyMatches": [
+              "Outlaw"
+            ],
+            "assignedOrderedArchetypes": [
+              "Magician",
+              "Ruler",
+              "Outlaw"
+            ],
+            "assignedOrderMatches": true
+          },
+          "assessedArchetypes": {
+            "primary": "Magician",
+            "secondary": "Ruler",
+            "shadow": "Outlaw"
+          },
+          "sourceConfidence": "high",
+          "worlds": [
+            "Fantasy",
+            "Horror",
+            "Neutral"
+          ],
+          "bodyTextCandidate": false,
+          "letterforms": {
+            "clarity": "medium",
+            "shape_family": "mixed",
+            "stroke_width_class": "standard",
+            "stroke_contrast": "high",
+            "width": "normal",
+            "x_height_size": "medium",
+            "spacing_letters": "normal",
+            "slant_band": "upright",
+            "ornament_level": "moderate",
+            "primary_impression": "theatrical",
+            "dominant_feature": "decorative terminals and dramatic capitals",
+            "counterdominant_feature": "sharp contrast and angularity"
+          },
+          "sourceAssignment": {
+            "id": 1258,
+            "label": "1258. Triad-Outlaw__Magician__Ruler {Magician, Ruler, Outlaw}",
+            "reason": "Balanced match: role fit {Magician, Ruler, Outlaw}. Target set is open. Magician primary count=9. Fantasy + Horror + Neutral world count=0."
+          },
+          "sourceEvidence": [
+            "ornament_level=moderate",
+            "capital_shape_tone=embellished",
+            "stroke_contrast=high",
+            "form_level=high",
+            "clarity=medium",
+            "dominant_feature=decorative terminals and dramatic capitals",
+            "shadow_archetype=destroyer",
+            "regularity=medium",
+            "originality_level=distinctive"
+          ],
+          "sourceRecordId": "metamorphous-2026-07-09",
+          "specimenUrl": "https://fonts.google.com/specimen/Metamorphous"
+        },
+        "specialPurpose": false
+      },
+      {
+        "fontName": "Orbitron",
+        "status": "User-confirmed; retain this font for this role.",
+        "inCatalogue": true,
+        "catalogueEvidence": {
+          "fontName": "Orbitron",
+          "category": "text_sans",
+          "categoryLabel": "Text sans serif",
+          "match": {
+            "tier": "full",
+            "label": "Full archetype coverage",
+            "basis": "assigned blend",
+            "matchedArchetypes": [
+              "Magician",
+              "Ruler",
+              "Outlaw"
+            ],
+            "unmatchedArchetypes": [],
+            "evaluatedMatchedArchetypes": [
+              "Magician",
+              "Ruler",
+              "Outlaw"
+            ],
+            "evaluatedMissingArchetypes": [],
+            "shadowOnlyMatches": [
+              "Ruler"
+            ],
+            "assignedOrderedArchetypes": [
+              "Outlaw",
+              "Magician",
+              "Ruler"
+            ],
+            "assignedOrderMatches": false
+          },
+          "assessedArchetypes": {
+            "primary": "Outlaw",
+            "secondary": "Magician",
+            "shadow": "Ruler"
+          },
+          "sourceConfidence": "high",
+          "worlds": [
+            "Sci-Fi"
+          ],
+          "bodyTextCandidate": true,
+          "letterforms": {
+            "clarity": "high",
+            "shape_family": "angular",
+            "stroke_width_class": "standard",
+            "stroke_contrast": "low",
+            "width": "normal",
+            "x_height_size": "large",
+            "spacing_letters": "normal",
+            "slant_band": "upright",
+            "ornament_level": "moderate",
+            "primary_impression": "assertive",
+            "dominant_feature": "geometric angular letterforms with futuristic styling",
+            "counterdominant_feature": "lack of organic or calligraphic elements"
+          },
+          "sourceAssignment": {
+            "id": 1255,
+            "label": "1255. Triad-Outlaw__Magician__Ruler {Outlaw, Magician, Ruler}",
+            "reason": "Balanced match: role fit {Outlaw, Magician, Ruler}. Target set already has 2 approved fonts. Outlaw primary count=42. Science Fiction world count=5."
+          },
+          "sourceEvidence": [
+            "form_level=above_average",
+            "clarity=high",
+            "naturalness=artificial",
+            "shape_family=angular",
+            "primary_impression=assertive",
+            "stroke_contrast=low",
+            "dominant_feature=geometric angular letterforms with futuristic styling"
+          ],
+          "sourceRecordId": "orbitron-2026-07-09",
+          "specimenUrl": "https://fonts.google.com/specimen/Orbitron"
+        },
+        "specialPurpose": false
+      }
+    ],
+    "aesthetics": [
+      {
+        "name": "Angura Kei",
+        "approvedWorldId": "fantasy-x-punk-horror",
+        "worlds": [
+          "Fantasy",
+          "X-Punk",
+          "Horror"
+        ],
+        "source": "manual-override",
+        "id": "8705de80-e510-4c24-a92b-ffbb755bea6f",
+        "descriptionAccepted": false,
+        "sourceURL": "https://aesthetics.fandom.com/wiki/Angura_Kei",
+        "commentary": null,
+        "reason": "Manual override supersedes older prediction"
+      },
+      {
+        "name": "Divine Machinery",
+        "approvedWorldId": "fantasy-science-fiction-x-punk",
+        "worlds": [
+          "Fantasy",
+          "Science Fiction",
+          "X-Punk"
+        ],
+        "source": "gpt-approved",
+        "id": "eb1a871e-989b-485e-8f00-db8adc4bc16c",
+        "descriptionAccepted": true,
+        "sourceURL": "https://aesthetics.fandom.com/wiki/Divine_Machinery",
+        "commentary": "The aesthetic 'Divine Machinery' blends religious (Fantasy: divine, supernatural, angelic) and technological (Science Fiction: AI, transhumanism, tech hardware) themes, while the visuals and cultural context, including computer parts as facial prosthetics, embody a punk-inspired countercultural style (X-Punk). Hence, a tri-hybrid classification of Fantasy, Science Fiction, and X-Punk fits best."
+      }
+    ],
+    "aestheticBlendConflict": {
+      "union": [
+        "Fantasy",
+        "Sci-Fi",
+        "X-Punk",
+        "Horror"
+      ],
+      "htmlMaximumWorlds": 3,
+      "resolution": "Retain established cross-aesthetic creative direction as explicit approved override; keep existing palette rather than silently dropping a world or pretending engine generated a four-world state."
+    },
+    "paletteReconstruction": {
+      "status": "Mathematical compatibility only; not proof of previously selected state",
+      "world": "Sci-Fi",
+      "journey": "Rites of Passage",
+      "brightness": 49,
+      "saturation": 60,
+      "blackLightness": 3,
+      "whiteLightness": 97,
+      "colors": [
+        {
+          "role": "Primary",
+          "hex": "#7D326A",
+          "hsb": {
+            "h": 315,
+            "s": 60,
+            "b": 49
+          },
+          "hsl": {
+            "h": 315,
+            "s": 42.85714285714287,
+            "l": 34.3
+          }
+        },
+        {
+          "role": "Secondary",
+          "hex": "#6A327D",
+          "hsb": {
+            "h": 285,
+            "s": 60,
+            "b": 49
+          },
+          "hsl": {
+            "h": 285,
+            "s": 42.85714285714287,
+            "l": 34.3
+          }
+        },
+        {
+          "role": "Tertiary",
+          "hex": "#7D3243",
+          "hsb": {
+            "h": 346,
+            "s": 60,
+            "b": 49
+          },
+          "hsl": {
+            "h": 346,
+            "s": 42.85714285714287,
+            "l": 34.3
+          }
+        },
+        {
+          "role": "Black",
+          "hex": "#0B0406",
+          "hsb": {
+            "h": 346,
+            "s": 60.00000000000001,
+            "b": 4.285714285714286
+          },
+          "hsl": {
+            "h": 346,
+            "s": 42.85714285714287,
+            "l": 3
+          }
+        },
+        {
+          "role": "White",
+          "hex": "#F9F4FB",
+          "hsb": {
+            "h": 285,
+            "s": 2.6162790697674465,
+            "b": 98.28571428571429
+          },
+          "hsl": {
+            "h": 285,
+            "s": 42.85714285714287,
+            "l": 97
+          }
+        }
+      ]
+    },
+    "fontRecords": [
+      {
+        "font_name": "Metamorphous",
+        "category": "display_serif",
+        "specimen_context": "text_sample",
+        "country_of_origin": null,
+        "world_of_font": [
+          "Fantasy",
+          "Horror",
+          "Neutral"
+        ],
+        "world_configuration": "tri_hybrid",
+        "form_level": "high",
+        "clarity": "medium",
+        "naturalness": "artificial",
+        "regularity": "medium",
+        "rhythmic_integration": "medium",
+        "originality_level": "distinctive",
+        "ornament_level": "moderate",
+        "fullness_level": "balanced",
+        "zonal_balance_type": "balanced",
+        "x_height_size": "medium",
+        "upper_zone_emphasis": "medium",
+        "lower_zone_emphasis": "medium",
+        "width": "normal",
+        "spacing_letters": "normal",
+        "spacing_words": "normal",
+        "slant_band": "upright",
+        "directional_profile": "upward",
+        "baseline_profile": "straight",
+        "movement_bias": "balanced",
+        "tension_release_balance": "tense",
+        "shape_family": "mixed",
+        "connection_style": "disconnected",
+        "connection_degree": "low",
+        "speed_proxy": "moderate",
+        "pressure_force_proxy": "medium",
+        "stroke_width_class": "standard",
+        "stroke_contrast": "high",
+        "line_quality": "clear",
+        "stroke_texture": "sharp",
+        "capital_scale": "enlarged",
+        "capital_shape_tone": "embellished",
+        "dominant_feature": "decorative terminals and dramatic capitals",
+        "counterdominant_feature": "sharp contrast and angularity",
+        "primary_impression": "theatrical",
+        "primary_archetype": "magician",
+        "secondary_archetype": "ruler",
+        "shadow_archetype": "destroyer",
+        "archetype_confidence": "high",
+        "archetype_evidence": [
+          "ornament_level=moderate",
+          "capital_shape_tone=embellished",
+          "stroke_contrast=high",
+          "form_level=high",
+          "clarity=medium",
+          "dominant_feature=decorative terminals and dramatic capitals",
+          "shadow_archetype=destroyer",
+          "regularity=medium",
+          "originality_level=distinctive"
+        ],
+        "target_archetype_set_id": 1258,
+        "target_archetype_set_label": "1258. Triad-Outlaw__Magician__Ruler {Magician, Ruler, Outlaw}",
+        "target_archetype_set_match_reason": "Balanced match: role fit {Magician, Ruler, Outlaw}. Target set is open. Magician primary count=9. Fantasy + Horror + Neutral world count=0.",
+        "model": "gpt-4.1",
+        "specimen_sentence": "Quick brown foxes jump past lazy dogs; five bright quartz boxes rest under calm window light.",
+        "google_font_url": "https://fonts.google.com/specimen/Metamorphous",
+        "google_fonts_css_url": "https://fonts.googleapis.com/css2?family=Metamorphous&display=swap",
+        "record_id": "metamorphous-2026-07-09",
+        "created_at": "2026-07-09T17:55:36.827Z",
+        "updated_at": "2026-07-09T17:55:36.827Z"
+      },
+      {
+        "font_name": "Orbitron",
+        "category": "text_sans",
+        "specimen_context": "text_sample",
+        "country_of_origin": null,
+        "world_of_font": [
+          "Science Fiction"
+        ],
+        "world_configuration": "single_world",
+        "form_level": "above_average",
+        "clarity": "high",
+        "naturalness": "artificial",
+        "regularity": "high",
+        "rhythmic_integration": "medium",
+        "originality_level": "distinctive",
+        "ornament_level": "moderate",
+        "fullness_level": "balanced",
+        "zonal_balance_type": "balanced",
+        "x_height_size": "large",
+        "upper_zone_emphasis": "medium",
+        "lower_zone_emphasis": "low",
+        "width": "normal",
+        "spacing_letters": "normal",
+        "spacing_words": "normal",
+        "slant_band": "upright",
+        "directional_profile": "rightward",
+        "baseline_profile": "straight",
+        "movement_bias": "balanced",
+        "tension_release_balance": "balanced",
+        "shape_family": "angular",
+        "connection_style": null,
+        "connection_degree": null,
+        "speed_proxy": "moderate",
+        "pressure_force_proxy": "medium",
+        "stroke_width_class": "standard",
+        "stroke_contrast": "low",
+        "line_quality": "clear",
+        "stroke_texture": "clean",
+        "capital_scale": "balanced",
+        "capital_shape_tone": "angular",
+        "dominant_feature": "geometric angular letterforms with futuristic styling",
+        "counterdominant_feature": "lack of organic or calligraphic elements",
+        "primary_impression": "assertive",
+        "primary_archetype": "destroyer",
+        "secondary_archetype": "magician",
+        "shadow_archetype": "ruler",
+        "archetype_confidence": "high",
+        "archetype_evidence": [
+          "form_level=above_average",
+          "clarity=high",
+          "naturalness=artificial",
+          "shape_family=angular",
+          "primary_impression=assertive",
+          "stroke_contrast=low",
+          "dominant_feature=geometric angular letterforms with futuristic styling"
+        ],
+        "target_archetype_set_id": 1255,
+        "target_archetype_set_label": "1255. Triad-Outlaw__Magician__Ruler {Outlaw, Magician, Ruler}",
+        "target_archetype_set_match_reason": "Balanced match: role fit {Outlaw, Magician, Ruler}. Target set already has 2 approved fonts. Outlaw primary count=42. Science Fiction world count=5.",
+        "model": "gpt-4.1-mini",
+        "specimen_sentence": "Quick brown foxes jump past lazy dogs; five bright quartz boxes rest under calm window light.",
+        "google_font_url": "https://fonts.google.com/specimen/Orbitron",
+        "google_fonts_css_url": "https://fonts.googleapis.com/css2?family=Orbitron&display=swap",
+        "record_id": "orbitron-2026-07-09",
+        "created_at": "2026-07-09T20:27:40.561Z",
+        "updated_at": "2026-07-09T20:27:40.561Z"
+      }
+    ]
+  },
+  "fullResourcePaths": {
+    "engines": "scripts/brand_engine.cjs",
+    "cli": "scripts/brand_engine_cli.cjs",
+    "aestheticIndex": "references/brand-aesthetics-index.json",
+    "creativeLenses": "references/brand-creative-lenses.json",
+    "originalImageSchema": "references/brand-image-prompt-framework.md"
+  }
+}

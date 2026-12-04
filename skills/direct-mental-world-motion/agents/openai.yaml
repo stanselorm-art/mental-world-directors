@@ -1,0 +1,15 @@
+interface:
+  display_name: Mental World Motion Director
+  short_description: Direct unique brand shots with smooth transitions
+  default_prompt: Use $direct-mental-world-motion to turn my script and brand into
+    a complete motion film with distinct authored shots, smooth reviewed transitions,
+    editable layers, measured timing and sound.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
