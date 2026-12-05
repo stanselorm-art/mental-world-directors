@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Offline narration measurement and explicit shot timing scaffolds.
 
-Requires Python stdlib; measured-audio mode also requires ffprobe.
+Requires Python stdlib; uses FFprobe, exact PCM WAV, or FFmpeg metadata.
 No speech recognition, word alignment, mood analysis or transition selection occurs.
 """
 from __future__ import annotations
@@ -12,9 +12,9 @@ import math
 from pathlib import Path
 from fractions import Fraction
 from decimal import Decimal, localcontext, ROUND_FLOOR
-import subprocess
 import sys
 from typing import Any
+from media_tools import MediaProbeError, probe_audio
 
 BPM = 140  # Default project tempo; callers may supply another positive BPM.
 BEATS_PER_BAR = 4
@@ -73,45 +73,18 @@ def file_sha256(path: Path) -> str:
             digest.update(chunk)
     return digest.hexdigest()
 
-def measure_audio(audio_path: str | Path) -> dict:
+def measure_audio(audio_path: str | Path, *, ffmpeg: str | None = None, ffprobe: str | None = None) -> dict:
     path = Path(audio_path).expanduser().resolve()
     if not path.is_file():
         raise TimingError("audio_not_found", f"Audio file does not exist: {path}")
-    command = ["ffprobe", "-v", "error", "-select_streams", "a:0", "-show_entries", "stream=duration,duration_ts,time_base,sample_rate,codec_name:format=duration", "-of", "json", str(path)]
     try:
-        completed = subprocess.run(command, capture_output=True, text=True, timeout=30, check=False)
-    except FileNotFoundError:
-        raise TimingError("ffprobe_unavailable", "ffprobe is required to measure audio. Install it, or use explicitly labelled --duration estimate mode.")
-    except subprocess.TimeoutExpired:
-        raise TimingError("measurement_timeout", "ffprobe did not finish within 30 seconds.")
-    if completed.returncode:
-        raise TimingError("measurement_failed", "ffprobe could not measure the selected audio.", detail=completed.stderr.strip()[:500])
-    try:
-        metadata = json.loads(completed.stdout)
-        stream = metadata["streams"][0]
-    except (ValueError, KeyError, IndexError, TypeError):
-        raise TimingError("no_audio_stream", "The selected file has no readable audio stream.")
-    duration, source = None, None
-    if stream.get("duration_ts") is not None and stream.get("time_base"):
-        try:
-            duration = Fraction(str(stream["duration_ts"])) * Fraction(stream["time_base"])
-            source = "audio_stream.duration_ts * audio_stream.time_base"
-        except (ValueError, ZeroDivisionError):
-            duration = None
-    if duration is None:
-        for candidate, label in [(stream.get("duration"), "audio_stream.duration"), (metadata.get("format", {}).get("duration"), "container.duration_fallback")]:
-            try:
-                duration = Fraction(str(candidate))
-                source = label
-                break
-            except (ValueError, ZeroDivisionError):
-                continue
-    if duration is None:
-        raise TimingError("no_audio_duration", "ffprobe returned no usable duration.")
+        duration, measurement = probe_audio(path, ffmpeg=ffmpeg, ffprobe=ffprobe)
+    except MediaProbeError as exc:
+        raise TimingError(exc.code, str(exc), **exc.context) from exc
     seconds = finite_positive(duration, "Measured audio duration")
     return {"mode": "measured_audio", "path": str(path), "sha256": file_sha256(path), "size_bytes": path.stat().st_size,
             "duration_seconds": seconds, "duration_fraction": {"numerator": duration.numerator, "denominator": duration.denominator},
-            "unit": "seconds", "measurement": {"tool": "ffprobe", "duration_source": source, "sample_rate": stream.get("sample_rate"), "codec_name": stream.get("codec_name")}}
+            "unit": "seconds", "measurement": measurement}
 
 def estimated_duration(value: Any) -> dict:
     seconds = finite_positive(value, "Estimated duration")
@@ -374,7 +347,7 @@ def build_plan(narration: dict, fps_value: Any = "30", segments: Any = None, sho
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
-    source.add_argument("--audio", help="Narration file to measure with ffprobe.")
+    source.add_argument("--audio", help="Narration file to measure with FFprobe, exact PCM WAV, or FFmpeg metadata.")
     source.add_argument("--duration", help="Explicit estimated seconds; never labelled measured audio.")
     parser.add_argument("--fps", default="30", help="Frame rate, default 30; rational values such as 30000/1001 accepted.")
     parser.add_argument("--bpm", default="140", help="Positive project tempo; default140. The same tempo drives the bounded count and music grid.")
@@ -382,9 +355,11 @@ def main() -> int:
     parser.add_argument("--shots-override", type=int)
     parser.add_argument("--override-reason")
     parser.add_argument("--output", help="Write JSON here; otherwise print JSON to stdout.")
+    parser.add_argument("--ffmpeg", help="Native executable path; otherwise FFMPEG_PATH, FFMPEG, then PATH.")
+    parser.add_argument("--ffprobe", help="Optional native executable path; otherwise FFPROBE_PATH, FFPROBE, then PATH.")
     args = parser.parse_args()
     try:
-        narration = measure_audio(args.audio) if args.audio else estimated_duration(args.duration)
+        narration = measure_audio(args.audio, ffmpeg=args.ffmpeg, ffprobe=args.ffprobe) if args.audio else estimated_duration(args.duration)
         segments = json.loads(Path(args.segments).read_text()) if args.segments else None
         plan = build_plan(narration, args.fps, segments, args.shots_override, args.override_reason, args.bpm)
         payload = json.dumps(plan, indent=2, ensure_ascii=False, allow_nan=False) + "\n"

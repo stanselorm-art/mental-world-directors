@@ -30,14 +30,17 @@ def close(a: Any, b: Any, tolerance: float = 1e-9) -> bool:
     except (TypeError, ValueError, OverflowError):
         return False
 
-def validate_manifest(data: Any, require_directed: bool = False, verify_audio: bool = False, audio_path: str | None = None) -> dict:
+def validate_manifest(data: Any, require_directed: bool = False, verify_audio: bool = False, audio_path: str | None = None,
+                      *, ffmpeg: str | None = None, ffprobe: str | None = None) -> dict:
     errors, warnings = [], []
+    audio_verification = None
     def error(message: str):
         if len(errors) < 200:
             errors.append(message)
     def finish(count=0, pending=0, frames=None):
         return {"status": "valid" if not errors else "invalid", "scope": "directed_timeline_structure" if require_directed else "timing_structure",
                 "shot_count": count, "frame_count": frames, "pending_transitions": pending, "errors": errors, "warnings": warnings,
+                "audio_verification": audio_verification,
                 "limit": "This checks structure and supplied evidence; it does not certify visual distinction, compositional quality, intelligibility, the final render, or subconscious influence."}
     if not isinstance(data, dict):
         error("Manifest must be a JSON object.")
@@ -78,8 +81,36 @@ def validate_manifest(data: Any, require_directed: bool = False, verify_audio: b
         if not re.fullmatch(r"[0-9a-f]{64}", str(narration.get("sha256", ""))):
             error("Measured narration needs a complete lowercase SHA-256 digest.")
         measurement = narration.get("measurement")
-        if not isinstance(measurement, dict) or measurement.get("tool") != "ffprobe":
-            error("Measured narration must record its ffprobe measurement evidence.")
+        if not isinstance(measurement, dict) or not isinstance(measurement.get("tool"), str) or measurement["tool"] not in {"ffprobe", "python.wave", "ffmpeg"}:
+            error("Measured narration must record supported FFprobe, Python wave or FFmpeg measurement evidence.")
+        elif measurement["tool"] == "ffprobe":
+            sources = {"audio_stream.duration_ts * audio_stream.time_base": "stream_time_base",
+                       "audio_stream.duration": "reported_decimal", "container.duration_fallback": "reported_decimal"}
+            source = measurement.get("duration_source")
+            if not isinstance(source, str) or source not in sources:
+                error("FFprobe evidence must identify its actual stream or container duration source.")
+            elif "precision" in measurement and measurement["precision"] != sources[source]:
+                error("FFprobe precision disagrees with its declared duration source.")
+        elif measurement["tool"] == "python.wave":
+            count, rate = measurement.get("sample_count"), measurement.get("sample_rate")
+            if not is_integer(count) or count <= 0 or not is_integer(rate) or rate <= 0:
+                error("Python wave evidence needs positive integer sample_count and sample_rate.")
+            elif Fraction(count, rate) != duration:
+                error("Python wave sample_count / sample_rate disagrees with narration duration.")
+            if measurement.get("duration_source") != "pcm_sample_count / sample_rate" or measurement.get("precision") != "sample_exact":
+                error("Python wave evidence must identify exact PCM sample measurement.")
+            if measurement.get("payload_verified") is not True:
+                error("Python wave evidence must verify the complete PCM payload.")
+        elif measurement["tool"] == "ffmpeg":
+            if measurement.get("duration_source") != "container.duration_from_ffmpeg_stderr" or measurement.get("precision") != "container_rounded":
+                error("FFmpeg metadata duration must be identified as rounded container evidence, not sample-exact timing.")
+            try:
+                resolution = finite_positive(measurement.get("duration_resolution_seconds"), "FFmpeg duration resolution")
+                if resolution > 1:
+                    error("FFmpeg duration resolution cannot exceed one second.")
+            except TimingError as exc:
+                error(str(exc))
+            warnings.append("FFmpeg container duration is rounded and can include codec padding or other streams. Decode the authored narration to PCM WAV and remeasure before relying on exact final shot/frame boundaries.")
     elif mode == "estimated_duration":
         warnings.append("Duration is explicitly estimated; replace it with measured narration for final production.")
         if narration.get("sha256") is not None or narration.get("measurement") is not None:
@@ -89,7 +120,15 @@ def validate_manifest(data: Any, require_directed: bool = False, verify_audio: b
             error("Cannot verify source audio for an estimated-duration plan.")
         else:
             try:
-                measured = measure_audio(audio_path or narration["path"])
+                measured = measure_audio(audio_path or narration["path"], ffmpeg=ffmpeg, ffprobe=ffprobe)
+                audio_verification = {"path": measured["path"], "sha256": measured["sha256"],
+                                      "duration_fraction": measured["duration_fraction"], "measurement": measured["measurement"],
+                                      "hash_matches": measured["sha256"] == narration.get("sha256"),
+                                      "duration_matches": duration_fraction(measured) == duration}
+                original_evidence = narration.get("measurement")
+                original_precision = original_evidence.get("precision") if isinstance(original_evidence, dict) else None
+                if measured["measurement"].get("precision") == "container_rounded" and original_precision != "container_rounded":
+                    warnings.append("Audio remeasurement used rounded FFmpeg metadata; its method and precision are recorded and do not establish sample-exact duration independently.")
                 if measured["sha256"] != narration.get("sha256"):
                     error("Current audio SHA-256 differs from the measured source in the manifest.")
                 if duration_fraction(measured) != duration:
@@ -279,13 +318,15 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("manifest")
     parser.add_argument("--require-directed", action="store_true")
-    parser.add_argument("--verify-audio", action="store_true", help="Recheck the original path's hash and duration using ffprobe.")
+    parser.add_argument("--verify-audio", action="store_true", help="Recheck source hash and duration using the available local measurement method.")
     parser.add_argument("--audio", help="Remeasure a relocated copy of the narration and verify its hash.")
     parser.add_argument("--output")
+    parser.add_argument("--ffmpeg", help="Native executable path; otherwise FFMPEG_PATH, FFMPEG, then PATH.")
+    parser.add_argument("--ffprobe", help="Optional native executable path; otherwise FFPROBE_PATH, FFPROBE, then PATH.")
     args = parser.parse_args()
     try:
         data = json.loads(Path(args.manifest).read_text())
-        result = validate_manifest(data, args.require_directed, args.verify_audio, args.audio)
+        result = validate_manifest(data, args.require_directed, args.verify_audio, args.audio, ffmpeg=args.ffmpeg, ffprobe=args.ffprobe)
     except (OSError, ValueError, TypeError, KeyError, OverflowError) as exc:
         result = {"status": "invalid", "errors": [str(exc)]}
     payload = json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False) + "\n"

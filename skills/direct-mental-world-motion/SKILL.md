@@ -5,6 +5,8 @@ description: "Direct and produce reference-led brand motion-graphics films with 
 
 # Mental World Motion Director
 
+Start with `references/production-tiers.md` and run `scripts/detect_environment.py` for the actual project. Select the highest usable local tier, preserve checkpointed progress, and report the tier actually used. A detected capability is not a rendered film; label Tier C delivery plan-only. Use local tools and supplied/licensed assets. Never add a hosted AI generation service, API, MCP or connector; any already built-in host-native image capability is optional and must have a non-AI production alternative.
+
 Make a motion picture in which each object, material, movement and transition advances the message. Use inanimate subjects and typography throughout; exclude ordinary B-roll and human protagonists. Treat the consciousness mapping as the user's artistic directing model, not a scientifically proven influence mechanism.
 
 **Every counted shot must be visually distinct and every adjacent pair must connect smoothly.** A new shot ID, cut, camera angle, crop, zoom, color, number or text swap does not make a repeated composition a new shot. Keep recurring brand materials and useful objects, but give each shot a distinct visual proposition, spatial arrangement and meaningful action or changed relationship. Read `references/shot-uniqueness-and-continuity.md` before allocating or approving shots. Reject repeated tableaux and redesign them before rendering; never pad the formula count with alternate views of one design.
@@ -29,7 +31,7 @@ Build an evidence table with source, access level, observed transferable princip
 
 Write a brand card covering offering, customer, ordered archetypes, mental world, customer-hero journey, aesthetics, approved colors/fonts/logo, and material/shape/light/motion language.
 
-Read `references/brand-framework.md` and `references/brand-cli-guide.md`; run `scripts/brand_engine_cli.cjs`. The HTML maps archetype → hue, world → brightness, mental movie → saturation. Use exact ordered presets, not wheel anchors. Distinguish HSB from HSL, exact font matches from coverage, and approved aesthetic assignments from superseded descriptions. Preserve established identity instead of replacing it to fit a calculator.
+Read `references/brand-framework.md` and `references/brand-cli-guide.md`; run `scripts/brand_engine_cli.cjs` when Node is available. Without Node, follow the confirmed-identity or verified-precomputed-record route in `references/production-tiers.md`; never approximate missing brand calculations. The HTML maps archetype → hue, world → brightness, mental movie → saturation. Use exact ordered presets, not wheel anchors. Distinguish HSB from HSL, exact font matches from coverage, and approved aesthetic assignments from superseded descriptions. Preserve established identity instead of replacing it to fit a calculator.
 
 Do not invent archetype percentages. Internal font-ranking weights are not expression percentages. Record an explicit creative override for an approved aesthetic combination outside the calculator's supported world count. Define subworlds as authored script-specific places or mechanisms inside the world; the source HTML supplies no subworld taxonomy.
 
@@ -41,7 +43,7 @@ Write one canonical visual system before scene implementation: palette roles, re
 
 Prepare exact spoken words, pronunciation, pauses and emphasis. Generate actual narration using an authorized suitable voice or use supplied audio. Do not assume permission to clone a real person. Keep raw speech and the authored narration master.
 
-Include deliberate performance pauses in the master and document them. Exclude unrelated music tails from narration duration. Never add silence solely to manipulate the formula. Measure with `ffprobe` through `scripts/plan_timing.py --audio ...`; record seconds, file hash, sample rate and method. Re-measure after a performance change. A word-count estimate is provisional, not measured audio.
+Include deliberate performance pauses in the master and document them. Exclude unrelated music tails from narration duration. Never add silence solely to manipulate the formula. Measure through `scripts/plan_timing.py --audio ...`; it uses FFprobe when available, exact Python PCM-WAV measurement when FFprobe is missing, or explicitly rounded FFmpeg metadata for other formats. Record seconds, file hash, sample rate, method and precision; resolve a rounded-duration ambiguity before committing the shot count or frame endpoint. Accept explicit tool paths as documented in `references/production-tiers.md`. Re-measure after a performance change. A word-count estimate is provisional, not measured audio.
 
 Align clauses to actual audio using generation timestamps, forced alignment or manual inspection. Label approximate alignment. Do not infer words or semantic emphasis from a waveform alone.
 
@@ -153,6 +155,7 @@ Save final media through the available Library workflow and skill changes throug
 
 ## Resources
 
+- `references/production-tiers.md`, `scripts/detect_environment.py`: local capability selection, portable media measurement, Blender preparation and bounded resumable production.
 - `references/directing-core.md`: shared symbolic method and sourced composition examples.
 - `references/brand-framework.md`, `brand-cli-guide.md`: exact HTML logic and offline lookup.
 - `references/shot-specification.md`: full image and shot fields.

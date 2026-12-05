@@ -59,7 +59,7 @@ The repository includes brand lookup, timing, choreography, shot-design, flyer-l
 
 - **Node.js:** bundled brand-engine commands and tests.
 - **Python 3:** timing, layout, choreography and shot-design checks.
-- **FFmpeg, FFprobe and Pillow:** video inspection and the portable review-evidence extractor. Install Pillow with `python3 -m pip install Pillow` when it is not already available.
+- **FFmpeg and Pillow:** video inspection and the portable review-evidence extractor. **FFprobe is optional**: PCM WAV narration has an exact Python sample-count fallback, and other media can use labeled FFmpeg metadata plus decoded-frame checks where required. Explicit executable paths are supported; see [production tiers](skills/direct-mental-world-motion/references/production-tiers.md). Install Pillow with `python3 -m pip install Pillow` when it is not already available.
 - **Production renderer:** choose Remotion or another appropriate available tool using the [routing guide](skills/direct-mental-world-motion/references/tool-routing.md). External tools and paid services are not bundled or automatically provisioned.
 
 The previous public-export verification used Python 3.12, Node.js 24, FFmpeg 7.1 and Pillow 13. Use each command's `--help` and reference document for its inputs.

@@ -10,7 +10,7 @@
 6. Direct and validate.
 7. Run regression checks.
 
-The helpers need Python standard library and `ffprobe` for measured audio. They do not synthesize speech, recognize words, infer mood, choose transitions, generate imagery or render video. They produce inspectable timing scaffolds containing actual **shot records**, not animation events renamed as shots.
+The timing helpers use Python's standard library. FFprobe is preferred but optional: supported PCM WAV narration can be measured exactly without it, and FFmpeg supplies a labeled metadata fallback for other formats. See `production-tiers.md` for environment detection and tool resolution. These helpers do not synthesize speech, recognize words, infer mood, choose transitions, generate imagery or render video. They produce inspectable timing scaffolds containing actual **shot records**, not animation events renamed as shots.
 
 ## 1. Measure real narration
 
@@ -18,7 +18,18 @@ The helpers need Python standard library and `ffprobe` for measured audio. They 
 python3 scripts/plan_timing.py --audio /absolute/path/Voiceover_Master.wav --fps 24 --bpm 140 --output timeline.json
 ```
 
-Measure the authored narration master after its intended performance and pauses are settled. The helper selects the first audio stream, prefers exact `duration_ts × time_base`, and records seconds, an exact duration fraction, sample rate, source path, file size and SHA-256. Any container-duration fallback is labelled. It does not trim silence automatically. Document raw speech, intentional performance pauses and non-narration music tails separately; never pad to manipulate the count.
+Measure the authored narration master after its intended performance and pauses are settled. With FFprobe, the helper selects the first audio stream and prefers exact `duration_ts × time_base`. Without FFprobe, supported uncompressed PCM WAV uses Python's `wave` module and exact sample frames divided by sample rate. For other formats, local `ffmpeg -i` metadata supplies a fallback explicitly marked as rounded; its printed duration is not sample-exact. Record seconds, the reported duration fraction, sample rate, source path, file size, SHA-256, method and precision. An exact fraction preserves the arithmetic of the source value; it does not make a rounded metadata value more precise.
+
+Do not trim silence automatically. Document raw speech, intentional performance pauses and non-narration music tails separately; never pad to manipulate the count. When rounded metadata could alter a floor-rounded shot count or final frame, obtain a PCM narration master or a documented local PCM decode and measure that sample-exact source before finalizing production. Preserve the original and derived-file provenance.
+
+All three media helpers accept native `--ffmpeg` and `--ffprobe` executable paths. Resolution order is the explicit option, `FFMPEG_PATH`/`FFPROBE_PATH`, `FFMPEG`/`FFPROBE`, then `PATH`. Paths containing spaces are supported; `.bat`/`.cmd` shims are rejected in favor of an actual executable. Do not include shell commands or extra arguments in a path value.
+
+```powershell
+py -3 scripts/plan_timing.py --audio "assets\voice\Voiceover_Master.wav" --ffmpeg "C:\Tools\FFmpeg\bin\ffmpeg.exe" --fps 30 --bpm 140 --output timeline.json
+py -3 scripts/validate_timeline.py timeline.json --verify-audio --ffmpeg "C:\Tools\FFmpeg\bin\ffmpeg.exe"
+```
+
+The example needs no FFprobe for a supported PCM WAV. Supply `--ffprobe` when it is installed outside `PATH`. Keep the tool and method metadata with the timeline; a missing optional probe does not authorize changed formula coefficients, alternative rounding or invented measurement.
 
 When audio does not yet exist, use an explicitly labelled estimate:
 
@@ -145,7 +156,7 @@ python3 scripts/validate_timeline.py timeline.json --verify-audio
 python3 scripts/validate_timeline.py timeline.json --require-directed --verify-audio --output timing_validation.json
 ```
 
-For a relocated identical audio file, use `--audio /new/path/Voiceover_Master.wav`. Audio verification remeasures and checks SHA-256. Structural mode reports pending transitions; directed mode rejects them. Both check the approved formula, BPM/grid agreement, exact frame coverage, positive shot frames, unique IDs, source text/windows and permitted transitions. Neither certifies actual rendered-shot distinctness, beauty, intelligibility, final playback or psychological influence.
+For a relocated identical audio file, use `--audio /new/path/Voiceover_Master.wav`. Audio verification remeasures and checks SHA-256 using the same available-tool policy; pass `--ffmpeg`/`--ffprobe` when required. Record the actual verification method and any precision difference rather than treating rounded metadata as an exact-sample match. Structural mode reports pending transitions; directed mode rejects them. Both check the approved formula, BPM/grid agreement, exact frame coverage, positive shot frames, unique IDs, source text/windows and permitted transitions. Neither certifies actual rendered-shot distinctness, beauty, intelligibility, final playback or psychological influence.
 
 ## 7. Regression checks
 
