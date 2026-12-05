@@ -2,7 +2,7 @@
 
 ## Coverage
 
-The initial build used three MagnatesMedia references through completed provider-assisted moving-image analyses. The reports covered opening passages and selected later sections; they were not an independently verified inventory of every frame/cut. Direct YouTube playback was blocked by a sign-in challenge. Do not describe this as independently watching all complete films.
+The initial build used the three supplied documentary references through completed provider-assisted moving-image analyses. The reports covered opening passages and selected later sections; they were not an independently verified inventory of every frame/cut. Direct YouTube playback was blocked by a sign-in challenge. Do not describe this as independently watching all complete films.
 
 The user subsequently asked to skip the fourth, Louis Vuitton, reference. It is excluded from required coverage and does not need further retrieval in this workflow.
 

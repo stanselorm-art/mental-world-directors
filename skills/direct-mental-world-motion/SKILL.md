@@ -7,6 +7,8 @@ description: "Direct and produce reference-led brand motion-graphics films with 
 
 Start with `references/production-tiers.md` and run `scripts/detect_environment.py` for the actual project. Select the highest usable local tier, preserve checkpointed progress, and report the tier actually used. A detected capability is not a rendered film; label Tier C delivery plan-only. Use local tools and supplied/licensed assets. Never add a hosted AI generation service, API, MCP or connector; any already built-in host-native image capability is optional and must have a non-AI production alternative.
 
+Use `references/documentary-grade.md` as the measurable craft standard for depth, camera, finishing, type, rhythm, sound, voice, writing and brand fit. Score the actual reviewed render with its evidence-backed rubric; fix or disclose every category below 4 and keep uninspected categories unverified. Scores never waive the existing timing, uniqueness, continuity, rights or source-integrity gates.
+
 Make a motion picture in which each object, material, movement and transition advances the message. Use inanimate subjects and typography throughout; exclude ordinary B-roll and human protagonists. Treat the consciousness mapping as the user's artistic directing model, not a scientifically proven influence mechanism.
 
 **Every counted shot must be visually distinct and every adjacent pair must connect smoothly.** A new shot ID, cut, camera angle, crop, zoom, color, number or text swap does not make a repeated composition a new shot. Keep recurring brand materials and useful objects, but give each shot a distinct visual proposition, spatial arrangement and meaningful action or changed relationship. Read `references/shot-uniqueness-and-continuity.md` before allocating or approving shots. Reject repeated tableaux and redesign them before rendering; never pad the formula count with alternate views of one design.
@@ -155,6 +157,7 @@ Save final media through the available Library workflow and skill changes throug
 
 ## Resources
 
+- `references/documentary-grade.md`: measurable Documentary Grade criteria, named camera moves, finishing order and evidence-backed review rubric.
 - `references/production-tiers.md`, `scripts/detect_environment.py`: local capability selection, portable media measurement, Blender preparation and bounded resumable production.
 - `references/directing-core.md`: shared symbolic method and sourced composition examples.
 - `references/brand-framework.md`, `brand-cli-guide.md`: exact HTML logic and offline lookup.

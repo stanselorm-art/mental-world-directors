@@ -33,7 +33,7 @@ Judge four things separately:
 
 Richness is not clutter. Every supporting layer needs a role: measurement, consequence, evidence, worldbuilding or eye guidance. Remove unrelated stickers, fake microtext, generic HUD marks and repeated decorative shapes. Let some regions rest. Make the hero's silhouette and the message stronger than texture.
 
-Keep source images and final style-frame renders in the production record. Note one concrete defect, one change and the new frame after a revision. Do not claim aesthetic success because the file exists or a numeric score was assigned.
+Keep source images and final style-frame renders in the production record. Note one concrete defect, one change and the new frame after a revision. Use the evidence-backed rubric in `documentary-grade.md` to summarize actual findings, with below-target categories corrected or disclosed and uninspected categories left unverified. Do not claim aesthetic success because the file exists or a numeric score was assigned; no score waives the existing acceptance gates.
 
 ## 3. Layered asset construction
 

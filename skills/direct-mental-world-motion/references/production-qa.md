@@ -1,6 +1,6 @@
 # Production acceptance
 
-Keep artistic acceptance and technical validity as separate findings. A correct shot count, successful render or nonblank-frame scan cannot establish visual quality. Record actual observations, not self-awarded quality scores.
+Keep artistic acceptance and technical validity as separate findings. A correct shot count, successful render or nonblank-frame scan cannot establish visual quality. Record actual observations and the evidence-backed 0–5 rubric in `documentary-grade.md`; a self-score is a summary of inspected evidence, never a substitute for it. Fix or explicitly disclose each category below 4, keep uninspected categories unverified, and retain separate pass/fail/unverified findings. Scores cannot waive any existing gate or turn a known limitation into a Documentary Grade pass.
 
 ## Before full production
 
