@@ -25,6 +25,7 @@ import wave
 import numpy as np
 
 from asset_manifest import load_manifest, require_asset, file_sha256
+from cc0_sfx import load_inventory as load_cc0_inventory, select_asset as select_cc0_asset, require_asset as require_cc0_asset
 from media_tools import resolve_tool, tool_command
 
 SCHEMA = "mental-world-sfx-events/1"
@@ -396,13 +397,15 @@ def _destination(path):
     return path.parent.resolve() / path.name
 
 
-def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None):
+def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None, cc0_inventory=None):
     """Render explicit events into three buses and an honest sample-level cue map.
 
     `events` is a dict or local JSON path. Large timelines use memory-mapped
     float32 accumulators and one-second PCM writes; each effect is <=60seconds.
     cue_frame follows the placement's peak/start anchor; start_seconds always
     anchors the sound's beginning. All partially discarded samples are reported.
+    An explicit cc0_inventory enables verified bundled sounds after supplied
+    category assets and before synthesis. Omitting it preserves the old route.
     """
     source_path = None
     if isinstance(events, (str, Path)):
@@ -435,6 +438,7 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None):
     if any(not isinstance(value, str) or not value.strip() for value in ids) or len(set(ids)) != len(ids):
         raise ValueError("Every event requires a unique nonempty id")
     loaded = load_manifest(asset_manifest) if asset_manifest is not None else None
+    cc0_loaded = load_cc0_inventory(cc0_inventory) if cc0_inventory is not None else None
     output = _destination(output_dir)
     output.mkdir(parents=True, exist_ok=True)
     names = ("sfx.wav", "sub.wav", "ambience.wav", "cues.json")
@@ -443,7 +447,7 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None):
     required_disk = sample_count * (3 * 2 * 4 + 3 * 2 * 3) + 32 * 1024 * 1024
     if shutil.disk_usage(output).free < required_disk:
         raise ValueError(f"Insufficient local disk: approximately{required_disk}bytes required for three accumulators and WAV buses")
-    cues, selected_assets = [], set()
+    cues, selected_assets, selected_cc0_assets = [], set(), set()
     with tempfile.TemporaryDirectory(prefix="sfx-render-", dir=output) as directory:
         temporary = Path(directory)
         buses = {name: np.memmap(temporary / (name + ".f32"), dtype="float32", mode="w+", shape=(sample_count, 2))
@@ -475,7 +479,8 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None):
                 if not isinstance(parameters, dict):
                     raise ValueError("parameters must be a JSON object")
                 source = _select_asset(loaded, category, event.get("asset_id"))
-                if source is None:
+                cc0_source = select_cc0_asset(cc0_loaded, category) if source is None and cc0_loaded is not None else None
+                if source is None and cc0_source is None:
                     if "source_start_seconds" in event:
                         raise ValueError("source_start_seconds applies only to a selected local asset")
                     duration = event.get("duration", defaults.get("duration", 1))
@@ -483,15 +488,28 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None):
                     provenance = {"source": "procedural_local", "seed": event_seed, "rng": "numpy.PCG64", "numpy_version": np.__version__,
                                   "parameters": actual_parameters, "generator_sha256": file_sha256(Path(__file__)),
                                   "fallback_reason": "No matching validated local category asset was supplied"}
+                    if cc0_loaded is not None:
+                        provenance["fallback_reason"] = "No matching validated user asset or explicitly mapped vendored CC0 category is available"
+                        provenance["cc0_inventory_sha256"] = cc0_loaded["sha256"]
                 else:
-                    record, path = source
+                    record, path = source if source is not None else cc0_source
                     samples, decode = _asset_samples(path, duration=event.get("duration"), source_start=event.get("source_start_seconds", 0), ffmpeg=ffmpeg)
                     layers = _licensed_buses(samples, category)
-                    selected_assets.add(record["id"])
-                    provenance = {"source": "supplied_local_asset", "asset_id": record["id"], "path": str(path), "sha256": record["sha256"],
-                                  "manifest_sha256": loaded["sha256"], "rights": record["rights"], "source_declaration": record["source"],
-                                  "decode": decode, "ignored_procedural_parameters": parameters,
-                                  "sub_split_hz": 120 if category in {"impact", "sub_hit"} else None}
+                    if source is not None:
+                        selected_assets.add(record["id"])
+                        provenance = {"source": "supplied_local_asset", "asset_id": record["id"], "path": str(path), "sha256": record["sha256"],
+                                      "manifest_sha256": loaded["sha256"], "rights": record["rights"], "source_declaration": record["source"],
+                                      "decode": decode, "ignored_procedural_parameters": parameters,
+                                      "sub_split_hz": 120 if category in {"impact", "sub_hit"} else None}
+                    else:
+                        selected_cc0_assets.add(record["id"])
+                        provenance = {"source": "vendored_cc0_asset", "asset_id": record["id"], "path": str(path), "sha256": record["sha256"],
+                                      "git_blob_sha": record["git_blob_sha"], "inventory_path": str(cc0_loaded["path"]),
+                                      "inventory_sha256": cc0_loaded["sha256"], "rights": record["rights"], "source_declaration": record["source"],
+                                      "category_mapping": {"event_category": category, "inventory_category": record["category"]},
+                                      "selection_method": "Declared category-alias order, then upstream default-kit order, then asset ID",
+                                      "decode": decode, "ignored_procedural_parameters": parameters,
+                                      "sub_split_hz": 120 if category in {"impact", "sub_hit"} else None}
                 layers = {name: _pan(value, pan) * (10 ** (gain / 20)) for name, value in layers.items()}
                 combined = np.sum(list(layers.values()), axis=0, dtype=np.float32)
                 peak_index, peak_value = _peak(combined)
@@ -552,6 +570,10 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None):
                 files[name] = {"path": str(output / path.name), "sha256": file_sha256(path), "sample_peak": peaks[name]}
             for selected in selected_assets:
                 require_asset(loaded, selected, kind="sfx")
+            for selected in selected_cc0_assets:
+                require_cc0_asset(cc0_loaded, selected)
+            if cc0_loaded is not None and file_sha256(cc0_loaded["path"]) != cc0_loaded["sha256"]:
+                raise ValueError("CC0 inventory changed while rendering")
             if source_path is not None and file_sha256(source_path) != source_hash:
                 raise ValueError("Event document changed while rendering")
             report = {"schema": "mental-world-sfx-cues/1", "status": "rendered_needs_listening_review",
@@ -567,6 +589,12 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None):
                                  "Procedural sounds are synthetic suggestions; material fit and intelligibility require listening.",
                                  "Partial pre-roll and tails are explicitly discarded at picture boundaries; no timeline padding was introduced."],
                       "listening_review": "not_performed"}
+            if cc0_loaded is not None:
+                report["cc0_inventory"] = {"path": str(cc0_loaded["path"]), "sha256": cc0_loaded["sha256"],
+                                           "upstream": cc0_loaded["data"]["upstream"],
+                                           "validated_assets": len(cc0_loaded["assets"]),
+                                           "selected_assets": sorted(selected_cc0_assets),
+                                           "source_preference": ["validated_user_asset", "mapped_vendored_cc0", "procedural_local"]}
             (temporary / "cues.json").write_text(json.dumps(report, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
             published = []
             try:
@@ -599,6 +627,7 @@ def main():
     events_parser.add_argument("events")
     events_parser.add_argument("--output-dir", required=True)
     events_parser.add_argument("--assets", help="Validated local asset manifest; category matches take priority over synthesis")
+    events_parser.add_argument("--cc0-inventory", help="Opt-in local CC0 inventory; used after validated supplied assets and before synthesis")
     events_parser.add_argument("--ffmpeg", help="Existing native decoder path; never a shell shim")
     commands.add_parser("placements", help="Print the27 camera/transition/type/graphic placement defaults")
     args = parser.parse_args()
@@ -607,7 +636,7 @@ def main():
             print(json.dumps(DEFAULT_PLACEMENTS, indent=2))
             return 0
         if args.command == "events":
-            report = render_events(args.events, args.output_dir, asset_manifest=args.assets, ffmpeg=args.ffmpeg)
+            report = render_events(args.events, args.output_dir, asset_manifest=args.assets, ffmpeg=args.ffmpeg, cc0_inventory=args.cc0_inventory)
             print(json.dumps({"status": report["status"], "sample_count": report["sample_count"], "events": len(report["events"]), "files": report["files"]}, indent=2))
             return 0
         parameters = json.loads(Path(args.parameters).read_text()) if args.parameters else {}

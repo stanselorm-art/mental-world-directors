@@ -14,7 +14,7 @@ Spearix is a worked brand reference. Its original logo artwork and font files mu
 
 ## Referenced third-party work
 
-The tool-routing and reference-study documents identify external projects, documentation, fonts, images and films. Their implementations and reference films are not vendored here. The upgrade adds the narrowly identified demonstration font subsets and pre-baked synthetic voice below; it does not bundle a third-party renderer, model, stock library or reference-channel media. Preserve attribution and review the actual version's licence before bringing its code or assets into a production.
+The tool-routing and reference-study documents identify external projects, documentation, fonts, images and films. Their implementations and reference films are not vendored here. The upgrade adds the narrowly identified demonstration font subsets and pre-baked synthetic voice below. The integration additionally vendors the explicitly inventoried CC0 sound effects described below; it does not bundle a third-party renderer, model or reference-channel media. Preserve attribution and review the actual version's licence before bringing its code or assets into a production.
 
 No repository-wide license has been selected for this publication. Do not infer a blanket license grant over source-derived catalogues, brand identity assets or linked third-party work.
 
@@ -72,3 +72,13 @@ sources, not runtime repositories or permission to acquire services.
 - Adaptation: original `finish_edit.py` and `finishing-and-delivery.md` implement source-bound plans, decoded-frame cuts, supplied ASS captions, full output decoding, encoded-audio measurements and an offline endpoint review page.
 - Scope: no upstream executable, installer, service, stock asset or runtime dependency copied. The existing local FFmpeg/Pillow stack remains sufficient.
 - Notice: [retained MIT licence](third_party/licenses/kajisho5-ffmpeg-skill-LICENSE.txt).
+
+### Barty-Bart/motion-graphics — adopted local craft and CC0 sounds
+
+- Revision: `3d83d987d658601d8a1269eb691622bdcd427335`. The actual root licence is MIT, copyright 2026 Bart; its appended notices separately identify Geist OFL and Lucide ISC. GitHub's automatic classifier is not used as a substitute for that text. No fonts or icons are copied in this adoption.
+- Sources: [motion craft](https://github.com/Barty-Bart/motion-graphics/blob/3d83d987d658601d8a1269eb691622bdcd427335/skills/motion-broll/SKILL.md), [engine timing patterns](https://github.com/Barty-Bart/motion-graphics/blob/3d83d987d658601d8a1269eb691622bdcd427335/skills/motion-broll/reference/engine-api.md), and the sound-effects inventory and notices.
+- Vendored assets: all **109 bundled CC0 1.0 OGG files**, 2,381,752 bytes, under `assets/sfx/cc0/`, with exact upstream [LICENSES.md](assets/sfx/cc0/LICENSES.md). Every file's upstream path, pinned commit, original source, creator, Git blob SHA, SHA-256, byte count and licence declaration is retained in [inventory.json](assets/sfx/cc0/inventory.json). The original upstream declarations were cross-checked; this does not claim independent verification of every originating source page.
+- Operational selection: original local code validates inventory, notice, confinement and audio bytes; user-licensed assets take precedence, then explicitly mapped CC0 sounds, then procedural synthesis. Paper rustle and page turns are absent from this collection and use the existing procedural fallback. Missing/invalid rights evidence is an error, not a silent synthesis fallback.
+- Exclusions: no runtime-only Mixkit assets, downloader, remote selection entries, upstream loudness defaults, font/icon assets or one-shape composition defaults are adopted. The retained upstream notice discusses excluded material to explain its boundary; the operational inventory contains only bundled CC0 files and never fetches a provenance URL.
+- Craft adaptation: absolute-time poses, separate content/settlement intervals and cue/state inspection are added in original prose to the camera grammar. Brand-specific easing and the existing shot/transition rules take precedence.
+- Notice: [retained root MIT and component declarations](third_party/licenses/Barty-Bart-motion-graphics-LICENSE.txt).

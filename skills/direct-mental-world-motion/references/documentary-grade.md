@@ -51,6 +51,24 @@ For translational parallax, normalize midground screen velocity to **1.0**; use 
 
 Use cubic/quintic ease-in-out or a documented custom Bézier with long acceleration/deceleration tails. Linear interpolation is reserved for a continuous drift whose velocity carries through its joins. Whip pans and snap zooms require motion blur and a readable settlement. Keep all keyframes on the master timeline, including incoming pre-roll; chunk boundaries must not restart movement.
 
+Evaluate motion from absolute scene time, so seeking backwards or rendering a
+chunk independently produces the same pose. Treat movement, content replacement
+and readable settlement as separate intervals: an outgoing label leaves before
+unrelated incoming copy occupies its space, and the reading hold starts only
+when the new copy is stable. Inspect settled states and intermediate states on
+the actual spoken cues, including the largest camera scale; highlights and
+moving labels must remain aligned and inside their safe area throughout.
+
+These timing practices adapt the local craft guidance in
+[Barty-Bart's motion skill](https://github.com/Barty-Bart/motion-graphics/blob/3d83d987d658601d8a1269eb691622bdcd427335/skills/motion-broll/SKILL.md)
+and its [time-evaluated engine patterns](https://github.com/Barty-Bart/motion-graphics/blob/3d83d987d658601d8a1269eb691622bdcd427335/skills/motion-broll/reference/engine-api.md).
+Its continuous-one-shape composition, fixed palette, fonts, clip density and
+spring defaults are outside this adoption. Select easing, overshoot, speed and
+material response from the current brand look profile while preserving the
+fixed ratios, blur, read holds and distinct-shot requirements here. A brand that
+calls for restrained motion must not inherit a spring merely because an example
+uses one.
+
 ### Named move library
 
 The values below are starting parameters, not an instruction to use every move. Normalize x by frame width and y by frame height; zoom is a multiplier, rotation is degrees, and blur radii are delivery pixels at a 1080-pixel short edge. Convert seconds to exact project frames, record the chosen values, and adapt the move to the current script rather than repeating one preset.
@@ -125,7 +143,7 @@ Review a time-coded event list and the actual movie together. Check intervals wi
 
 Deliver **voice, music and SFX** as separate stems and add a separate **ambience/room-tone** stem. All four begin at sample zero, use the same sample rate/channel layout and cover the same picture-length sample count. Preserve the unpadded authored narration master separately for formula duration. Keep tails intentional and document any picture tail outside narration T.
 
-For every declared camera move, transition, type pop and graphic action, supply at least one motivated designed sound event. Several visuals may share one clearly mapped event when that action is genuinely shared; do not claim an unmapped background track covers every event. Record event ID, visual/word cue, source/category, sample position, gain, duration and rights/seed. Prefer the user's licensed sound by category; procedural local synthesis is the fallback.
+For every declared camera move, transition, type pop and graphic action, supply at least one motivated designed sound event. Several visuals may share one clearly mapped event when that action is genuinely shared; do not claim an unmapped background track covers every event. Record event ID, visual/word cue, source/category, sample position, gain, duration and rights/seed. Prefer the user's licensed sound by category, then a suitable byte-verified vendored CC0 sound, then procedural local synthesis. See [sound-design.md](sound-design.md) for the explicit local inventory option and category gaps.
 
 - Whip pans use directionally appropriate whooshes, normally peaking about **2 frames before** the cut.
 - Key impacts combine **sub weight + midrange body + a high transient**, with their peak on the visible impact/reveal.
