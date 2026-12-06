@@ -21,6 +21,8 @@ For complete films and remakes, also read `references/causal-contact-and-copy.md
 
 Recover the exact script, audience, desired belief/action, platform, aspect ratio, format and brand assets. Use current attachments first, and confirmed prior context for a named brand. Preserve approved wording, claims, dates, prices, contacts and artwork. Record facts, inferences and proposed creative choices separately.
 
+Before narration, follow `references/documentary-writing.md`: assess the hook, stakes, evidence, complications, turning point and payoff; track the questions the film promises to answer. Improve weak wording when the user has authorized writing or revision. Otherwise propose the concrete changes and obtain permission before replacing approved words. Keep an exact approved spoken script and a separate claim/source ledger; mark unverified assertions and resolve essential factual gaps before presenting them as fact. Fictional teaching examples must remain explicitly fictional.
+
 Preserve an explicit request for brand-new elements throughout production. Generate fresh scene art and world plates, and author fresh shot compositions; exclude prior generated assets and prior generated image inputs. Keep supplied original identity assets separate in provenance. Reusable timing/rendering utilities do not authorize reuse of finished scene designs. See `references/final-export-evidence.md`.
 
 Create a plan with deliverables, dependencies and acceptance checks. Ask only about missing information that materially changes the result; continue independent work while waiting. Use the user's existing authorization for routine reversible production. Do not imply work continues after the turn unless a real scheduled execution exists.
@@ -158,6 +160,8 @@ Use `references/production-qa.md`. Missing uniqueness or boundary evidence, an u
 Save final media through the available Library workflow and skill changes through skill-creator. Report actual result and remaining blockers. Do not claim references watched, media rendered, audio listened to or installation verified without evidence.
 
 ## Resources
+
+- `references/documentary-writing.md`: ear-ready narrative structure, claim/source integrity, authorized revision and an annotated fictional script.
 
 - `references/sound-design.md`, `scripts/sfx_kit.py`, `scripts/mix_audio.py`: local sound families, frame/sample cue placement, four-stem mastering and measured reconstruction.
 
