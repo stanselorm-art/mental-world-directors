@@ -2,10 +2,12 @@
 """Offline narration measurement and explicit shot timing scaffolds.
 
 Requires Python stdlib; uses FFprobe, exact PCM WAV, or FFmpeg metadata.
-No speech recognition, word alignment, mood analysis or transition selection occurs.
+Imports separately validated local word alignment when explicitly requested.
+This helper never performs recognition, mood analysis or transition selection.
 """
 from __future__ import annotations
 import argparse
+import copy
 import hashlib
 import json
 import math
@@ -31,6 +33,8 @@ MIN_AVERAGE_SECONDS_TEXT = "1.2"
 FORMULA_VERSION = "bounded-v2"
 FORMULA = "max(1, floor(T / max(1.2, min(T, 1/k) / exp(a + k * min(T, 1/k) + c * BPM)))) for T > 0; 0 for T = 0"
 ORIGINAL_FORMULA = "exp(4.38497557809117 + 0.0010261209765289 * T + 0.000567125093082194 * BPM)"
+TIMING_BASES = frozenset({"supplied_unspecified", "audio_alignment", "approximate_alignment", "authored_visual_window"})
+ALIGNMENT_IMPORT_SCHEMA = "mental-world-alignment-import/1"
 
 class TimingError(ValueError):
     def __init__(self, code: str, message: str, **context: Any):
@@ -258,8 +262,8 @@ def aligned_intervals(segments: Any, duration: Fraction, fps: Fraction, total_fr
         if start < cursor:
             raise TimingError("overlapping_segments", f"Section {index} overlaps a previous section or is out of chronological order.")
         timing_basis = segment.get("timing_basis", "supplied_unspecified")
-        if timing_basis not in {"supplied_unspecified", "audio_alignment", "authored_visual_window"}:
-            raise TimingError("invalid_timing_basis", f"Section {index} timing_basis must be supplied_unspecified, audio_alignment or authored_visual_window.")
+        if not isinstance(timing_basis, str) or timing_basis not in TIMING_BASES:
+            raise TimingError("invalid_timing_basis", f"Section {index} timing_basis must be one of {', '.join(sorted(TIMING_BASES))}.")
         importance = finite_positive(segment.get("importance", 1.0), f"Section {index} importance")
         if start > cursor:
             gap_count += 1
@@ -344,6 +348,90 @@ def build_plan(narration: dict, fps_value: Any = "30", segments: Any = None, sho
             "alignment_notice": "Section times, if present, are supplied input. This helper performs no speech recognition or forced word alignment. Proposed shot boundaries are a timing scaffold, not measured visual events.",
             "direction_notice": "Every shot needs meaningful visual direction and a justified transition. Null transition_to_next means pending; use validate_timeline.py --require-directed after directing. No audio mood is inferred."}
 
+def load_alignment_source(alignment_path: str | Path, *, narration: dict,
+                          script_path: str | Path | None = None,
+                          ffmpeg: str | None = None, ffprobe: str | None = None) -> dict:
+    """Bind a local alignment artifact to the already measured narration.
+
+    A timing_basis label alone is not alignment evidence. The producer validates
+    its source audio, exact UTF-8 script bytes and method-specific local evidence.
+    Re-reading the artifact catches an input being changed during validation.
+    """
+    if narration.get("mode") != "measured_audio":
+        raise TimingError("alignment_requires_audio", "--alignment requires measured --audio; estimated duration cannot verify alignment evidence.")
+    from align_words import validate_alignment  # Lazy import: align_words also uses measurement helpers.
+
+    path = Path(alignment_path).expanduser().resolve()
+    try:
+        raw = path.read_bytes()
+        document = json.loads(raw.decode("utf-8"))
+        if not isinstance(document, dict):
+            raise ValueError("Alignment artifact must be a JSON object.")
+        script_value = script_path if script_path is not None else document.get("script", {}).get("path")
+        if not isinstance(script_value, (str, Path)) or not str(script_value).strip():
+            raise ValueError("Alignment needs its original script path or an explicit --script copy with identical bytes.")
+        script = Path(script_value).expanduser()
+        if not script.is_absolute():
+            script = (Path.cwd() if script_path is not None else path.parent) / script
+        script = script.resolve()
+        validate_alignment(document, audio_path=narration["path"], script_path=script,
+                           base_dir=path.parent, ffmpeg=ffmpeg, ffprobe=ffprobe)
+        if document["audio"]["sha256"] != narration["sha256"]:
+            raise ValueError("Alignment audio SHA-256 differs from the measured narration.")
+        if duration_fraction(document["audio"]) != duration_fraction(narration):
+            raise ValueError("Alignment audio duration differs from the measured narration.")
+        digest = hashlib.sha256(raw).hexdigest()
+        if file_sha256(path) != digest:
+            raise ValueError("Alignment artifact changed during verification.")
+    except (OSError, UnicodeError, ValueError, KeyError, TypeError, AttributeError) as exc:
+        raise TimingError("invalid_alignment", f"Alignment evidence could not be verified: {exc}") from exc
+    return {"schema": ALIGNMENT_IMPORT_SCHEMA, "path": str(path), "sha256": digest,
+            "script_path": str(script), "document": copy.deepcopy(document),
+            "verification_scope": "Source bytes, schema and method-specific local evidence were checked. This is not an independent acoustic-accuracy or semantic review."}
+
+
+def alignment_section_provenance(section: dict, source: dict) -> None:
+    """Record imported timing provenance without changing any interval or count."""
+    if section.get("kind") != "script_section":
+        return
+    document = source["document"]
+    section["alignment_source"] = {"artifact_sha256": source["sha256"],
+                                   "source_segment_index": section["source_segment_index"]}
+    section["timing_provenance"] = (
+        f"Imported local alignment artifact SHA-256 {source['sha256']}; "
+        f"method={document['method']}; timing_basis={document['timing_basis']}. "
+        "Audio, exact script bytes and method-specific evidence were verified. "
+        "Phrase timing regions are not authored semantic chapters. Internal boundaries "
+        "are rounded half up and the final endpoint is ceiled to cover all audio."
+    )
+
+
+def build_aligned_plan(narration: dict, alignment_path: str | Path, *,
+                       script_path: str | Path | None = None, fps_value: Any = "30",
+                       shots_override: int | None = None, override_reason: str | None = None,
+                       bpm_value: Any = BPM, ffmpeg: str | None = None,
+                       ffprobe: str | None = None) -> dict:
+    """Use verified phrase windows with the unchanged approved timing allocator."""
+    source = load_alignment_source(alignment_path, narration=narration, script_path=script_path,
+                                   ffmpeg=ffmpeg, ffprobe=ffprobe)
+    document = source["document"]
+    # Each artifact segment is one measured/estimated phrase region, not one shot
+    # or one word. Gaps remain real intervals; infeasible counts are not repaired.
+    plan = build_plan(narration, fps_value, document["segments"], shots_override,
+                      override_reason, bpm_value)
+    plan["alignment"] = source
+    for section in plan["sections"]:
+        alignment_section_provenance(section, source)
+    plan["alignment_notice"] = (
+        f"Imported {document['timing_basis']} from {document['method']}. "
+        "Word timestamps remain in alignment.document.words at their source fps; "
+        "use seconds to re-quantize cues if the timeline fps differs. Phrase regions "
+        "are timing evidence, not authored semantic chapters. The formula and "
+        "allocation are unchanged; proposed shot boundaries still require direction."
+    )
+    return plan
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     source = parser.add_mutually_exclusive_group(required=True)
@@ -351,7 +439,10 @@ def main() -> int:
     source.add_argument("--duration", help="Explicit estimated seconds; never labelled measured audio.")
     parser.add_argument("--fps", default="30", help="Frame rate, default 30; rational values such as 30000/1001 accepted.")
     parser.add_argument("--bpm", default="140", help="Positive project tempo; default140. The same tempo drives the bounded count and music grid.")
-    parser.add_argument("--segments", help="JSON list of {text,start_seconds,end_seconds,importance?}; timestamps must be supplied.")
+    alignment_inputs = parser.add_mutually_exclusive_group()
+    alignment_inputs.add_argument("--segments", help="JSON list of {text,start_seconds,end_seconds,importance?,timing_basis?}; timestamps must be supplied.")
+    alignment_inputs.add_argument("--alignment", help="Validated local align_words.py artifact; uses its phrase segments and retains its complete word evidence. Requires --audio.")
+    parser.add_argument("--script", help="Exact script file used by --alignment; defaults to the artifact's recorded path. A relocated copy must have identical bytes.")
     parser.add_argument("--shots-override", type=int)
     parser.add_argument("--override-reason")
     parser.add_argument("--output", help="Write JSON here; otherwise print JSON to stdout.")
@@ -359,12 +450,27 @@ def main() -> int:
     parser.add_argument("--ffprobe", help="Optional native executable path; otherwise FFPROBE_PATH, FFPROBE, then PATH.")
     args = parser.parse_args()
     try:
+        if args.alignment and not args.audio:
+            raise TimingError("alignment_requires_audio", "--alignment requires measured --audio, not --duration.")
+        if args.script and not args.alignment:
+            raise TimingError("script_requires_alignment", "--script is only used with --alignment; --segments already supplies its section text.")
         narration = measure_audio(args.audio, ffmpeg=args.ffmpeg, ffprobe=args.ffprobe) if args.audio else estimated_duration(args.duration)
-        segments = json.loads(Path(args.segments).read_text()) if args.segments else None
-        plan = build_plan(narration, args.fps, segments, args.shots_override, args.override_reason, args.bpm)
+        if args.alignment:
+            plan = build_aligned_plan(narration, args.alignment, script_path=args.script,
+                                      fps_value=args.fps, shots_override=args.shots_override,
+                                      override_reason=args.override_reason, bpm_value=args.bpm,
+                                      ffmpeg=args.ffmpeg, ffprobe=args.ffprobe)
+        else:
+            segments = json.loads(Path(args.segments).read_text()) if args.segments else None
+            plan = build_plan(narration, args.fps, segments, args.shots_override, args.override_reason, args.bpm)
         payload = json.dumps(plan, indent=2, ensure_ascii=False, allow_nan=False) + "\n"
         if args.output:
             output = Path(args.output).expanduser()
+            protected = [value for value in [args.audio, args.segments, args.alignment, args.script] if value]
+            if args.alignment:
+                protected.append(plan["alignment"]["script_path"])
+            if any(output.resolve() == Path(value).expanduser().resolve() for value in protected):
+                raise TimingError("output_overwrites_input", "Output must not replace narration, segments, alignment evidence or its script.")
             output.parent.mkdir(parents=True, exist_ok=True)
             output.write_text(payload)
         else:

@@ -10,7 +10,7 @@
 6. Direct and validate.
 7. Run regression checks.
 
-The timing helpers use Python's standard library. FFprobe is preferred but optional: supported PCM WAV narration can be measured exactly without it, and FFmpeg supplies a labeled metadata fallback for other formats. See `production-tiers.md` for environment detection and tool resolution. These helpers do not synthesize speech, recognize words, infer mood, choose transitions, generate imagery or render video. They produce inspectable timing scaffolds containing actual **shot records**, not animation events renamed as shots.
+The measurement/planning helpers use Python's standard library. FFprobe is preferred but optional: supported PCM WAV narration can be measured exactly without it, and FFmpeg supplies a labeled metadata fallback for other formats. See `production-tiers.md` for environment detection and tool resolution. `plan_timing.py` and `validate_timeline.py` do not synthesize speech, recognize words, infer mood, choose transitions, generate imagery or render video. They produce inspectable timing scaffolds containing actual **shot records**, not animation events renamed as shots. The separate local `align_words.py` workflow below supplies honestly labeled word evidence; it does not replace semantic direction.
 
 ## 1. Measure real narration
 
@@ -117,11 +117,148 @@ Optional `--segments` accepts a JSON list of source phrases with supplied timest
 ]
 ```
 
-Allowed bases are `audio_alignment`, `authored_visual_window` and `supplied_unspecified` (default). `audio_alignment` is caller-supplied evidence, not alignment performed by this helper. For a film, retain actual voice spans separately from authored chapter boundaries. A chapter can begin before its spoken phrase and include its visual hold without pretending those boundaries were measured word timings.
+Allowed bases are `audio_alignment`, `approximate_alignment`, `authored_visual_window` and `supplied_unspecified` (default). A segment's `audio_alignment` is caller-supplied evidence, not alignment performed by the planning helper. `approximate_alignment` identifies estimated timing and must not be relabeled as measured word evidence. For a film, retain actual voice spans separately from authored chapter boundaries. A chapter can begin before its spoken phrase and include its visual hold without pretending those boundaries were measured word timings.
 
 Sections must be chronological, nonoverlapping, positive-duration and within the narration master. Exact source fractions are retained and frame boundaries are half-up rounded. Gaps become labelled `unassigned_gap` windows; no words or visual meaning are inferred. Subframe gaps are recorded separately. A script section too short to occupy a frame is reported as infeasible.
 
 Use authored continuous chapter windows when individual speech pauses should not create separate shot windows. Do not fabricate audio alignment to remove gaps. Without supplied sections, the helper creates one `UNALIGNED` scaffold, explicitly requiring semantic alignment.
+
+### Run local word timing and import its evidence
+
+Start with the pure local fallback when no compatible model has already been supplied:
+
+```bash
+python3 scripts/align_words.py --audio /absolute/project/assets/voice/Voiceover_Master.wav --script /absolute/project/script.txt --fps 30 --engine approximate --output /absolute/project/direction/words.json
+python3 scripts/plan_timing.py --audio /absolute/project/assets/voice/Voiceover_Master.wav --script /absolute/project/script.txt --alignment /absolute/project/direction/words.json --fps 30 --bpm 140 --output /absolute/project/direction/timeline.json
+python3 scripts/validate_timeline.py /absolute/project/direction/timeline.json --verify-audio
+```
+
+`--alignment` and `--segments` are mutually exclusive. `--alignment` requires measured `--audio`, not `--duration`. The optional `--script` argument supplies the exact original script at its current location; without it, the artifact's recorded script path is rechecked. Keep the original words and exact source file, including the content hash, when relocating a project.
+
+The importer uses the artifact's **phrase segments**, not a separate counted shot for every word. These are recognized or estimated timing regions, not automatically authored semantic chapters. They may produce real silence gaps. If the resulting regions/gaps outnumber the formula's available shots, the unchanged allocator reports infeasibility. Do not trim gaps, mislabel authored windows as audio alignment, pad narration or reduce the approved count to make that import succeed. Instead, use explicitly authored visual chapter windows with `--segments`, and retain the word artifact separately for cues and review.
+
+The imported plan retains `alignment.schema` (`mental-world-alignment-import/1`), `alignment.path`, `alignment.sha256`, `alignment.script_path`, the full original `alignment.document` and the declared `verification_scope`. Imported sections identify the source artifact hash and source segment index in `alignment_source`. Validation rechecks the artifact, original audio/script and its applicable recognition/energy provenance even without `--verify-audio`; changing the basis or word/segment data does not create new evidence. Keep an authored chapter record separate from these source timings. Source word-frame fields stay on the artifact's recorded FPS; when the timeline FPS differs, convert the original word seconds again rather than copying those frame numbers.
+
+Available alignment engines are `auto`, `approximate`, `faster-whisper` and `whisper-cpp`. The default `auto` uses the approximate route when no model was explicitly configured. With configured local assets, it attempts the supported local engine and records any allowed fallback reason. Explicit recognition-engine requests fail on incompatible input or a transcript mismatch instead of silently returning estimated timing under the requested name.
+
+```bash
+python3 scripts/align_words.py --audio assets/voice/Voiceover_Master.wav --script script.txt --engine faster-whisper --model /absolute/local-models/whisper-ct2 --model-license /absolute/local-models/whisper-license.txt --fps 30 --output direction/words.json
+python3 scripts/align_words.py --audio assets/voice/Voiceover_Master.wav --script script.txt --engine whisper-cpp --whisper-cpp /absolute/tools/whisper-cli --model /absolute/local-models/ggml-model.bin --model-license /absolute/local-models/whisper-license.txt --fps 30 --output direction/words.json
+```
+
+These paths must already exist; the commands do not acquire models or licences. The faster-whisper route needs a complete local converted model directory, including the tokenizer/configuration it requires. The whisper.cpp route needs a compatible local model file and native CLI executable. Pass `--ffmpeg`/`--ffprobe` when the local decoding/measurement tools are outside `PATH`.
+
+```powershell
+py -3 scripts/align_words.py --audio "assets\voice\Voiceover_Master.wav" --script "script.txt" --engine approximate --ffmpeg "C:\Tools\FFmpeg\bin\ffmpeg.exe" --fps 30 --output "direction\words.json"
+py -3 scripts/align_words.py --audio "assets\voice\Voiceover_Master.wav" --script "script.txt" --engine whisper-cpp --whisper-cpp "C:\Tools\Whisper\whisper-cli.exe" --model "C:\Local Models\ggml-model.bin" --model-license "C:\Local Models\whisper-license.txt" --fps 30 --output "direction\words.json"
+```
+
+The alignment artifact uses schema **`mental-world-word-alignment/1`**. Keep its exact source audio/script paths and hashes, timing basis, method, word records, phrase segments, `frame_conflicts` and parameters. Recognition methods are `faster_whisper_recognition_matched_script` and `whisper_cpp_recognition_matched_script`; the fallback is `energy_phrase_syllable_distribution`. Recognition's raw timestamp sidecar, model/runtime provenance and its hash are part of the evidence. Keep the local model and licence files available too: later validation rechecks those file hashes. A missing or changed sidecar cannot be replaced by a prose claim that recognition ran.
+
+The CLI returns exit **0** when it writes an artifact and **2** for input, decode or inference errors. Exit 0 does not mean all word cues fit the frame grid: review `frame_conflicts` and the method's stated limitations before scheduling type. Silence cannot supply estimated spoken-word timing.
+
+### Python integration
+
+With this skill's `scripts/` directory on the import path, the supported producer and validator signatures are:
+
+```text
+align_words.align_audio(audio_path, script_path, *, output_path=None, fps="30",
+    engine="auto", model_path=None, model_license=None, whisper_cpp=None,
+    ffmpeg=None, ffprobe=None)
+align_words.validate_alignment(data, *, audio_path, script_path=None,
+    base_dir=None, ffmpeg=None, ffprobe=None)
+plan_timing.build_aligned_plan(narration, alignment_path, *, script_path=None,
+    fps_value="30", shots_override=None, override_reason=None, bpm_value=140,
+    ffmpeg=None, ffprobe=None)
+```
+
+`align_audio` returns the artifact dictionary. `output_path` can be omitted for an in-memory approximate result; recognition requires it so the raw evidence sidecar is retained. `validate_alignment` returns the same artifact after checking its source audio, method-specific evidence and regenerated word/phrase/frame fields. Pass the exact script path to also recheck that file's bytes; without it this lower-level API checks the embedded script text/hash. Pass the artifact's parent as `base_dir` so relative recognition sidecar paths resolve correctly. Validation does not rerun recognition or certify its acoustic accuracy.
+
+For a timing plan, call `plan_timing.measure_audio` on the actual source, then pass its returned narration record and the saved artifact path to `build_aligned_plan`. This importer always resolves and checks the exact script file, through `script_path` or the artifact's recorded path. It returns a plan using the unchanged formula and allocation. Validation or infeasibility errors must be resolved openly, not caught and replaced by invented timestamps.
+
+### Local recognition evidence is not arbitrary-transcript forced alignment
+
+`align_words.py` works from the actual narration file and the exact approved script. Its optional recognizers provide word timestamps from recognized speech; the adapter accepts those timestamps as `audio_alignment` only when the **complete normalized recognized word sequence matches the known script**, in order, with valid chronological timestamps. Keep the recognized output and its provenance. Do not splice estimated words into a partially matching transcript and label the mixture aligned.
+
+This distinction resolves the brief's use of “forced alignment”: the supplied Whisper runtimes expose recognition timestamps, not a guarantee that an arbitrary supplied transcript was force-aligned correctly. Normalization is a comparison rule, not permission to change the approved spoken words. A number, name, omitted word or mismatch must be corrected in the recording/transcript evidence or explicitly use the approximate route. An initial prompt containing the script is not proof that the audio said it.
+
+The optional adapters require an existing local model, its licence evidence and compatible installed code. They must not resolve a remote model name, download a tokenizer/model, call a hosted recognizer or add a connector. A package's presence alone does not supply weights or grant model rights. Keep the non-model fallback available and disclose real-inference limits when only adapter-contract tests ran.
+
+Primary implementation references are the [faster-whisper word-timestamp documentation](https://github.com/SYSTRAN/faster-whisper#word-level-timestamps) and [whisper.cpp's experimental word-timestamp documentation](https://github.com/ggml-org/whisper.cpp#word-level-timestamp-experimental). The upstream examples can include model downloads; those examples do not override this skill's already-local-files policy. The [faster-whisper constructor source](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/transcribe.py) is the reference for local-files-only loading behavior.
+
+### Approximate energy/phrase/syllable timing
+
+When compatible local recognition is unavailable, the fallback analyzes audio energy to find candidate phrase regions, then distributes the known script words proportionally using a written-word syllable heuristic. It uses 20 ms analysis windows with DC-removed RMS, an energy threshold, 180 ms short-gap merging and 20 ms candidate-region padding clipped to the measured audio endpoints. This padding changes estimated region boundaries, never the narration file or formula duration. Every resulting word and phrase remains **`approximate_alignment`**. Energy establishes activity and rough pauses; it does not recognize words, prove the transcript, identify semantic stress or choose the correct dramatic cut. The written-word weighting is an English-language heuristic; inspect other languages manually instead of implying language-independent syllable recognition.
+
+Review punctuation, breath pauses, names, numbers, acronyms, language and unusually fast/slow words manually. Music, noise, mouth clicks and sustained tones can also create energy regions. Keep the original audio samples and duration unchanged. Do not trim silence, add padding, manufacture source confidence or label a precise-looking decimal timestamp as precise speech evidence.
+
+Use candidate phrase boundaries to find inspection windows; use the actual script logic and verified speech for final cuts. Word highlights and SFX may initially follow rough cues, but final synchronization claims require manual speech checks or stronger actual evidence. Record corrections, the reason and original values; do not overwrite the original alignment artifact without preserving its prior version/hash.
+
+### Convert word seconds to frames without changing evidence
+
+Use the exact project FPS and nearest half-up rounding for internal cues. This small arithmetic example does not claim an actual recorded word occurred at these times:
+
+```python
+from fractions import Fraction
+
+def half_up(value):
+    if value < 0:
+        raise ValueError("Timeline cues must be nonnegative")
+    return (2 * value.numerator + value.denominator) // (2 * value.denominator)
+
+fps = Fraction("30")
+start = half_up(Fraction("1.025") * fps)  # 31
+end = half_up(Fraction("1.300") * fps)    # 39, exclusive
+if end <= start:
+    raise ValueError("Word has no representable frame interval; resolve explicitly")
+```
+
+Compositor type cues use `text`, `start_frame` and `end_frame` on this **global** clock. Choreography `word_cues` use `word` and **shot-local** start/end frames, so subtract the actual shot start once. Preserve the original seconds and hash-bound word record alongside both. The final picture endpoint still uses `ceil(narration seconds × FPS)`; cue rounding does not change formula T or the total count.
+
+Flag zero-frame words, quantized overlaps and words that cross shot boundaries. Do not silently clamp or stretch them, erase a word, reset the incoming shot's clock, or move a spoken number onto a music beat. Resolve the composition/cut schedule explicitly while preserving count and coverage. The same phrase may remain visible through distinct shots only under the existing uninterrupted-read-group contract.
+
+For a selected stressed word, record its source start, scheduled highlight frame and measured error. Show a color block, underline or controlled scale pop within **±2 frames** of the verified start, then inspect the actual output. Matching an approximate timestamp exactly does not establish audible synchronization. Keep the full phrase readable for at least **0.25 s + 0.3 s per visible word**, or a longer project minimum. A brief highlight interval does not replace that complete-copy hold.
+
+Keep sound placement on the audio sample clock: convert source seconds directly to sample positions at the output sample rate. Use a video-frame offset only when the authored sound intentionally leads or follows a visible cut. Phrase/cue metadata supports the SFX map; it does not supply all camera, transition and graphic sounds automatically.
+
+### Offline energy-fixture example
+
+This runnable example deliberately contains **tones, not spoken words**. It proves the local energy/measurement/import path can run without a model or network. Its assigned words remain approximate and must never be cited as recognition, listening or narration-quality evidence. Save the following as `make_energy_fixture.py` in a new project directory:
+
+```python
+import math
+from pathlib import Path
+import struct
+import wave
+
+rate = 48000
+regions = ((0.0, 1.8), (2.1, 3.9), (4.2, 6.0))
+pcm = bytearray()
+for n in range(6 * rate):
+    t = n / rate
+    value = 0.0
+    for j, (start, end) in enumerate(regions):
+        if start <= t < end:
+            envelope = max(0.0, min(1.0, (t - start) / 0.01, (end - t) / 0.01))
+            value = 0.2 * envelope * math.sin(2 * math.pi * (180 + 40 * j) * t)
+            break
+    pcm.extend(struct.pack("<h", round(value * 32767)))
+with wave.open("energy-fixture.wav", "wb") as output:
+    output.setparams((1, 2, rate, 0, "NONE", "not compressed"))
+    output.writeframes(pcm)
+Path("fixture-script.txt").write_text("One. Two. Three.\n", encoding="utf-8")
+```
+
+Use the actual installed motion-skill path for `MOTION_SKILL_DIR`:
+
+```bash
+python3 make_energy_fixture.py
+python3 "$MOTION_SKILL_DIR/scripts/align_words.py" --audio energy-fixture.wav --script fixture-script.txt --engine approximate --fps 30 --output approximate-words.json
+python3 "$MOTION_SKILL_DIR/scripts/plan_timing.py" --audio energy-fixture.wav --script fixture-script.txt --alignment approximate-words.json --fps 30 --bpm 140 --output fixture-timeline.json
+python3 "$MOTION_SKILL_DIR/scripts/validate_timeline.py" fixture-timeline.json --verify-audio
+```
+
+The six-second source is a measurement fixture. The approved formula at 140 BPM yields five counted-shot slots; it does not create five meaningful shot designs. Inspect the reported `approximate_alignment` basis and all diagnostics. For a real production, substitute the actual narration and exact approved script, then complete semantic direction, audible cue review and the existing uniqueness/continuity gates.
 
 ## 4. Allocate frames and actual shots
 
@@ -158,6 +295,12 @@ python3 scripts/validate_timeline.py timeline.json --require-directed --verify-a
 
 For a relocated identical audio file, use `--audio /new/path/Voiceover_Master.wav`. Audio verification remeasures and checks SHA-256 using the same available-tool policy; pass `--ffmpeg`/`--ffprobe` when required. Record the actual verification method and any precision difference rather than treating rounded metadata as an exact-sample match. Structural mode reports pending transitions; directed mode rejects them. Both check the approved formula, BPM/grid agreement, exact frame coverage, positive shot frames, unique IDs, source text/windows and permitted transitions. Neither certifies actual rendered-shot distinctness, beauty, intelligibility, final playback or psychological influence.
 
+For an imported alignment plan, `--alignment` and `--script` select relocated **identical-byte** artifact and script files. They do not authorize changed source timings or a different narration. Keep recognition sidecars with the artifact at the paths its provenance requires:
+
+```bash
+python3 scripts/validate_timeline.py timeline.json --audio /new/project/assets/voice/Voiceover_Master.wav --script /new/project/script.txt --alignment /new/project/direction/words.json --verify-audio
+```
+
 ## 7. Regression checks
 
 ```bash
@@ -165,4 +308,4 @@ python3 scripts/timing_test.py
 python3 scripts/timing_test.py --audio /absolute/path/Voiceover_Master_24s.wav --output timing_checks.json
 ```
 
-The optional audio argument is specifically a real 24-second measurement fixture. The initial updated suite passed 66 checks, including every approved table case, alternate BPMs, exact decimal floors, subminimum/zero cases, invalid numbers, large-duration behavior, explicit overrides, source provenance, rational FPS, frame gaps, missing/duplicate shots, invalid transitions, altered equation/grid metadata, audio hash mismatch and a complete measured CLI round trip. All-six-transition coverage in a test fixture is test data, not a creative recommendation or evidence of a rendered film.
+The standalone suite has 66 checks, including every approved table case, alternate BPMs, exact decimal floors, subminimum/zero cases, invalid numbers, large-duration behavior, explicit overrides, source provenance, rational FPS, frame gaps, missing/duplicate shots, invalid transitions, altered equation/grid metadata and the distinction between caller-supplied and approximate timing. The optional audio argument must be an actual 24-second measurement fixture; it adds four checks, including audio hash mismatch and a measured CLI round trip, for 70 total. All-six-transition coverage in a test fixture is test data, not a creative recommendation or evidence of a rendered film.

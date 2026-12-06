@@ -25,6 +25,27 @@ In a combined direction manifest, the added shot-design `action` landmarks, `rea
 
 Set `total_frames = ceil(narration_seconds * fps)` by default. This covers the actual final audio fraction with less than one frame of unavoidable rounding; it does not authorize padding the narration or changing formula T. If a deliberate picture/music tail is required, add nonnegative `picture_tail_frames` and a nonblank `picture_tail_reason`, then add exactly that tail to total frames. Keep it outside narration seconds and the formula. Ensure upstream timing manifests use the same rounding policy; do not silently change an already approved shot count.
 
+### Word evidence and the render clock
+
+Use the word-alignment workflow in `timing-cli.md` when scheduling kinetic type and speech-led action. Keep the exact narration master/hash, approved script/hash, alignment method, original word times and any manual corrections with the direction record. Accepted local recognition timestamps are `audio_alignment` only after the complete recognized lexical sequence matches the known script. The energy/phrase/syllable fallback remains `approximate_alignment`; a waveform does not establish what a word is, which word is stressed, or what a phrase means.
+
+The compositor's type `words` intervals use **global frames**, while this choreography manifest's `word_cues` use **shot-local frames**. Convert original nonnegative seconds with exact rational arithmetic and nearest half-up rounding, then subtract the shot's global start once:
+
+```text
+global_word_start = half_up(word_start_seconds * exact_fps)
+global_word_end = half_up(word_end_seconds * exact_fps)
+local_word_start = global_word_start - shot.start_frame
+local_word_end = global_word_end - shot.start_frame
+```
+
+Keep the source seconds unchanged. A zero-length quantized cue, overlapping cue pair or word crossing a shot boundary is an explicit scheduling conflict. Do not silently stretch source words, move them onto a beat, clamp them into a shot or claim a clipped fragment is a complete aligned word. Recompose the relevant shot/copy windows, use a documented continuous read group, or schedule only a supported emphasis whose frame error is recorded. Preserve the approved total count and complete frame coverage. Continuous read groups protect actual uninterrupted copy; they do not turn a hidden or partially wiped word into a readable cue.
+
+For the chosen stressed word, record the scheduled highlight frame and its error from the aligned source start; inspect that the visible emphasis starts within **±2 frames**. Approximate timing still needs manual speech verification even when that numerical difference is zero. Preserve whole-copy reading time of at least **0.25 s + 0.3 s per word**, or a longer project minimum, in the settled visible interval. Word highlight duration is not the same as total copy visibility.
+
+Use actual phrase boundaries and verified stresses to place cuts and sound cues. Energy regions can suggest rough review windows but cannot choose semantic cuts, invent a stress or satisfy sound-event coverage on their own. Sound placement should retain source seconds/sample positions rather than unnecessarily rounding through video frames first. Review neighboring shots whenever a cue or cut changes.
+
+Extra provenance fields can accompany `word_cues`, but the choreography validator's local-window checks do not independently listen to audio or prove those fields. Validate the alignment artifact and its binding through the timing workflow, then inspect the actual type, mechanism and sound together. Existing holds, settlement groups, native-label continuity and uniqueness gates remain required.
+
 ## Required fields
 
 | Location | Fields and meaning |

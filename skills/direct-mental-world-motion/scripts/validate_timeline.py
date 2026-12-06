@@ -14,7 +14,7 @@ from pathlib import Path
 import re
 import sys
 from typing import Any
-from plan_timing import FORMULA, FORMULA_VERSION, TimingError, ceil_frames, duration_fraction, equation_values, finite_positive, half_up, measure_audio, parse_bpm, parse_fps
+from plan_timing import ALIGNMENT_IMPORT_SCHEMA, TIMING_BASES, FORMULA, FORMULA_VERSION, TimingError, aligned_intervals, alignment_section_provenance, ceil_frames, duration_fraction, equation_values, finite_positive, half_up, load_alignment_source, measure_audio, parse_bpm, parse_fps
 
 ALLOWED_TRANSITIONS = frozenset({"fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"})
 
@@ -31,16 +31,18 @@ def close(a: Any, b: Any, tolerance: float = 1e-9) -> bool:
         return False
 
 def validate_manifest(data: Any, require_directed: bool = False, verify_audio: bool = False, audio_path: str | None = None,
-                      *, ffmpeg: str | None = None, ffprobe: str | None = None) -> dict:
+                      *, ffmpeg: str | None = None, ffprobe: str | None = None,
+                      alignment_path: str | None = None, script_path: str | None = None) -> dict:
     errors, warnings = [], []
     audio_verification = None
+    alignment_verification = None
     def error(message: str):
         if len(errors) < 200:
             errors.append(message)
     def finish(count=0, pending=0, frames=None):
         return {"status": "valid" if not errors else "invalid", "scope": "directed_timeline_structure" if require_directed else "timing_structure",
                 "shot_count": count, "frame_count": frames, "pending_transitions": pending, "errors": errors, "warnings": warnings,
-                "audio_verification": audio_verification,
+                "audio_verification": audio_verification, "alignment_verification": alignment_verification,
                 "limit": "This checks structure and supplied evidence; it does not certify visual distinction, compositional quality, intelligibility, the final render, or subconscious influence."}
     if not isinstance(data, dict):
         error("Manifest must be a JSON object.")
@@ -240,10 +242,63 @@ def validate_manifest(data: Any, require_directed: bool = False, verify_audio: b
         if section.get("kind") == "script_section":
             if not isinstance(section.get("text"), str) or not section["text"].strip():
                 error(f"Script section {sid} has no message text.")
-            if section.get("timing_basis") not in {"supplied_unspecified", "audio_alignment", "authored_visual_window"}:
+            if not isinstance(section.get("timing_basis"), str) or section.get("timing_basis") not in TIMING_BASES:
                 error(f"Script section {sid} must identify its supplied timing basis; authored visual windows are not forced word alignment.")
     if sections and cursor != expected_frames:
         error("Sections do not cover the complete timeline.")
+    alignment = data.get("alignment")
+    if alignment is not None:
+        try:
+            if not isinstance(alignment, dict) or alignment.get("schema") != ALIGNMENT_IMPORT_SCHEMA:
+                raise TimingError("invalid_alignment_import", "Imported alignment must identify its supported import schema.")
+            if mode != "measured_audio":
+                raise TimingError("alignment_requires_audio", "Imported alignment cannot be bound to an estimated-duration plan.")
+            if not isinstance(alignment.get("sha256"), str) or not re.fullmatch(r"[0-9a-f]{64}", alignment["sha256"]):
+                raise TimingError("invalid_alignment_import", "Imported alignment needs its complete artifact SHA-256.")
+            if not isinstance(alignment.get("document"), dict):
+                raise TimingError("invalid_alignment_import", "Imported alignment needs its complete original artifact document.")
+            # An imported artifact is evidence-bearing: always recheck its files,
+            # even in structural mode. Source labels cannot certify themselves.
+            bound_narration = dict(narration)
+            if audio_path:
+                bound_narration["path"] = audio_path
+            verified = load_alignment_source(alignment_path or alignment.get("path"),
+                                              narration=bound_narration,
+                                              script_path=script_path or alignment.get("script_path"),
+                                              ffmpeg=ffmpeg, ffprobe=ffprobe)
+            if verified["sha256"] != alignment["sha256"]:
+                error("Current alignment artifact SHA-256 differs from the imported source.")
+            if verified["document"] != alignment["document"]:
+                error("Embedded alignment words, method, basis or provenance differ from the verified source artifact.")
+            expected_sections, expected_omitted = aligned_intervals(verified["document"]["segments"], duration, fps, expected_frames)
+            for section in expected_sections:
+                alignment_section_provenance(section, verified)
+            if len(sections) != len(expected_sections):
+                error("Timeline sections no longer match the verified alignment phrase windows and gaps.")
+            for section, expected_section in zip(sections, expected_sections):
+                if not isinstance(section, dict):
+                    continue
+                if any(section.get(key) != value for key, value in expected_section.items()):
+                    error(f"Section {expected_section['id']} changed verified alignment text, timing, basis or source provenance.")
+            if data.get("omitted_subframe_gaps") != expected_omitted:
+                error("Omitted subframe gaps differ from the verified alignment windows.")
+            document = verified["document"]
+            alignment_verification = {
+                "path": verified["path"], "sha256": verified["sha256"],
+                "script_path": verified["script_path"], "script_sha256": document["script"]["sha256"],
+                "audio_sha256": document["audio"]["sha256"],
+                "method": document["method"], "timing_basis": document["timing_basis"],
+                "word_count": len(document["words"]), "phrase_count": len(document["segments"]),
+                "artifact_matches": verified["sha256"] == alignment["sha256"] and verified["document"] == alignment["document"],
+                "scope": verified["verification_scope"]
+            }
+            warnings.append("Imported alignment segments are phrase timing regions; authored semantic sections and visual meaning still require review. Source word frames retain the alignment fps; re-quantize from seconds for a different timeline fps.")
+        except (TimingError, OSError, KeyError, ValueError, TypeError, AttributeError, ZeroDivisionError) as exc:
+            error(f"Alignment verification failed: {exc}")
+    elif alignment_path or script_path:
+        error("--alignment/--script relocation requires a plan that already contains imported alignment evidence.")
+    elif any(isinstance(section, dict) and "alignment_source" in section for section in sections):
+        error("Sections claim imported alignment provenance but the original alignment evidence is missing.")
     shots = data.get("shots")
     if not isinstance(shots, list) or not shots:
         error("shots must be a nonempty actual-shot array.")
@@ -310,6 +365,8 @@ def validate_manifest(data: Any, require_directed: bool = False, verify_audio: b
             error(f"Section {sid} shot_count disagrees with the actual assigned shots.")
     if pending and not require_directed:
         warnings.append(f"{pending} transitions are pending. This is a timing scaffold; run --require-directed after supplying visual direction and transitions.")
+    if any(isinstance(section, dict) and section.get("timing_basis") == "approximate_alignment" for section in sections):
+        warnings.append("Approximate alignment estimates word times from energy and syllable weights. It does not establish word recognition or ±2-frame acoustic accuracy; review against the narration before final highlights, cuts and SFX.")
     if data.get("status") == "requires_semantic_alignment":
         warnings.append("No script timestamps were supplied; semantic alignment remains a manual task.")
     return finish(len(shots), pending, frame_count)
@@ -320,13 +377,16 @@ def main() -> int:
     parser.add_argument("--require-directed", action="store_true")
     parser.add_argument("--verify-audio", action="store_true", help="Recheck source hash and duration using the available local measurement method.")
     parser.add_argument("--audio", help="Remeasure a relocated copy of the narration and verify its hash.")
+    parser.add_argument("--alignment", help="Relocated alignment artifact with exactly the same bytes as the imported source; imported plans always recheck its local evidence.")
+    parser.add_argument("--script", help="Relocated exact script for an imported alignment; its original byte hash must match.")
     parser.add_argument("--output")
     parser.add_argument("--ffmpeg", help="Native executable path; otherwise FFMPEG_PATH, FFMPEG, then PATH.")
     parser.add_argument("--ffprobe", help="Optional native executable path; otherwise FFPROBE_PATH, FFPROBE, then PATH.")
     args = parser.parse_args()
     try:
         data = json.loads(Path(args.manifest).read_text())
-        result = validate_manifest(data, args.require_directed, args.verify_audio, args.audio, ffmpeg=args.ffmpeg, ffprobe=args.ffprobe)
+        result = validate_manifest(data, args.require_directed, args.verify_audio, args.audio, ffmpeg=args.ffmpeg, ffprobe=args.ffprobe,
+                                   alignment_path=args.alignment, script_path=args.script)
     except (OSError, ValueError, TypeError, KeyError, OverflowError) as exc:
         result = {"status": "invalid", "errors": [str(exc)]}
     payload = json.dumps(result, indent=2, ensure_ascii=False, allow_nan=False) + "\n"

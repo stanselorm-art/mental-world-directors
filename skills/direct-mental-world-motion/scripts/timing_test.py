@@ -81,6 +81,11 @@ def main() -> int:
     check('Pending transition is rejected in directed mode', lambda: require(validate_manifest(plan,require_directed=True)['status'] == 'invalid'))
     check('Reject overlapping supplied sections', lambda: expected_error(lambda: build_plan(estimated_duration(24),segments=[{'text':'A','start_seconds':0,'end_seconds':10},{'text':'B','start_seconds':9,'end_seconds':24}]),'overlapping_segments'))
     check('Reject invalid claimed timing basis', lambda: expected_error(lambda: build_plan(estimated_duration(24),segments=[{'text':'A','start_seconds':0,'end_seconds':24,'timing_basis':'invented_from_waveform'}]),'invalid_timing_basis'))
+    approximate = build_plan(estimated_duration(24), segments=[{'text':'Estimated words.', 'start_seconds':0, 'end_seconds':24, 'timing_basis':'approximate_alignment'}])
+    check('Approximate alignment stays explicitly approximate', lambda: require(approximate['sections'][0]['timing_basis'] == 'approximate_alignment' and validate_manifest(approximate)['status'] == 'valid'))
+    check('Approximate alignment reports acoustic accuracy limitation', lambda: require(any('does not establish word recognition' in warning for warning in validate_manifest(approximate)['warnings'])))
+    manual = build_plan(estimated_duration(24), segments=[{'text':'Manually aligned words.', 'start_seconds':0, 'end_seconds':24, 'timing_basis':'audio_alignment'}])
+    check('Existing caller-supplied manual alignment remains accepted without claiming an imported artifact', lambda: require(validate_manifest(manual)['status'] == 'valid' and 'alignment' not in manual and 'Caller-supplied' in manual['sections'][0]['timing_provenance']))
 
     def mutation(name, fn, source=directed):
         def run():
