@@ -1,0 +1,137 @@
+# Optional local seekable HTML plates
+
+## Contents
+
+1. Select the optional route.
+2. Bind the brand and content once.
+3. Make every frame independently seekable.
+4. Export and verify alpha.
+5. Composite supported plates.
+6. Match the native Tier B graphics.
+7. Record evidence and limitations.
+8. Sources and licence.
+
+## 1. Select the optional route
+
+Use HTML/CSS/SVG for a graphic when an **already installed local** renderer and browser provide a concrete benefit: a chart with exact layout, a quote card, a route, a counter or measured captions. Author the same meaning and styling for the Python path. The optional framework never becomes a runtime dependency of the ordinary Tier B film.
+
+This guide adapts the deterministic-rendering and catalogue concepts of the Apache-2.0 HyperFrames framework. Use only its existing local CLI. No browser editor, hosted render, account setup, chat integration or remote runtime service is part of the workflow. The user need not acquire another tool to finish the film.
+
+Confirm the installed CLI version, local browser, FFmpeg, package files and font coverage before selecting it. A repository URL or a command in upstream documentation is not an installed capability. Consult the installed command's help and retained version; source verification below does not claim that this host executed that version.
+
+Keep composition HTML, scripts, styles, fonts, data and images local. Do not reuse an upstream demo containing a remote script or stylesheet. In particular, the audited data-chart example loads a script from a CDN; only its conceptual separation of chart data, timed reveal and numeric labels is adopted here.
+
+## 2. Bind the brand and content once
+
+Use `direction/look_profile.json` with schema `documentary-look-profile/1` as the only source of brand styling. The Section 3A builder/validator supplies that contract; this Section 2 guide does not claim an already implemented profile switch in the CLI.
+
+Resolve palette roles, licensed font paths, texture/material choices, component skin, easing/move speed, transition preferences, finishing amounts and sound character from the same validated profile used by the film. A project preparation step may embed those resolved values into local CSS variables or a local JSON object, but it must retain the profile path/hash and be regenerated when the profile changes. Do not maintain an independent theme file with manually copied brand values.
+
+Keep content separate from appearance: exact text, citations, dataset values, units, map coordinates and word times come from the approved script/research and timing records. The profile controls their presentation, not their factual value. Use the same component identifier and content data for HTML and Python versions.
+
+Load actual local font files and await their readiness. Inspect the chosen glyphs and dimensions; browser font fallback must fail review rather than silently change the identity. Keep logo vectors separate from typeset copy. Do not reconstruct a supplied logo as text.
+
+Place the graphic inside explicit local bounds with documented transparent padding, safe-area margins and its intended final screen anchor. Use the profile's text/background combinations and contrast corrections. Rounded corners, line widths, texture density and highlighted words are profile decisions, not properties of a borrowed template.
+
+## 3. Make every frame independently seekable
+
+Evaluate each requested frame from exact time: frame `f` at rational FPS `P/Q` means `t = f * Q / P`. Use the original master clock for all scene/transition handles. Record any conversion between master time and a component-local interval.
+
+Derive every visible state from `t` and the seed. Counters compute their current value from their declared endpoints. A route reveals a fraction of its total arc length. A caption selects its word by interval and position in the transcript, not by looking up the repeated word's spelling. A timeline's reveal must not change the underlying event spacing or invent intermediate evidence.
+
+The audited framework supports paused timelines with absolute positions, finite browser animations and an `hf-seek` event for custom canvas or 3D drawing. Use the appropriate documented mechanism for the installed version. Await asynchronous work through its completion barrier before capture. Do not advance an animation from real elapsed time or rely on a previous frame having executed.
+
+Register a timeline only after local fonts, media and required scene construction are ready. Measure layout before animation, not repeatedly during an update callback. Avoid two timelines writing the same property. Keep randomness seeded and independent of request order. Do not use unbounded loops, timer-driven motion or a capture barrier that waits for a future animation tick controlled by the renderer.
+
+Match word emphasis to the actual aligned starts within the existing two-frame tolerance. Maintain the minimum read hold through entrances, exits and any overlapping transition. HTML layout does not exempt a graphic from the fixed craft rules. Apply sound cues at the same ledger events; plate generation must not create its own soundtrack or independently move a cue.
+
+For a browser-rendered transition, keep the six existing semantic meanings and explicit boundary ownership. An attractive full-screen effect from a catalogue is not an additional transition meaning or evidence of shot uniqueness.
+
+## 4. Export and verify alpha
+
+The pinned framework source documents these local export formats:
+
+| Output | Use | Limitation |
+|---|---|---|
+| RGBA PNG sequence | Lossless frame interchange and alpha inspection | Requires an explicitly supported downstream sequence adapter for moving layers |
+| VP9 WebM | Transparent video intermediate | Decoder selection matters when inspecting alpha |
+| ProRes 4444 MOV | Transparent editing intermediate | Selecting a 4:2:2 profile discards alpha |
+| H.264 MP4 | Opaque review or film delivery | Does not carry the intended transparency |
+
+Leave the HTML/body and unused composition area unpainted when alpha is required. A transparent capture flag cannot remove an opaque page background. Keep shadows inside sufficient transparent padding so they are not clipped.
+
+When a verified local `hyperframes` executable is already on the path, the audited CLI supports these commands from the authored project directory:
+
+```bash
+hyperframes lint
+hyperframes check
+hyperframes render --format png-sequence --output plates/graphic-frames
+hyperframes render --format webm --output plates/graphic.webm
+hyperframes render --format mov --output plates/graphic.mov
+```
+
+Select one required interchange format; these examples are alternatives, not a requirement to render all three. Use an absolute native executable path if the tool is not on the path. Do not substitute an install-on-demand invocation. The source confirms these options at the pinned revision; check an older installed version before using them.
+
+The MOV default described upstream is ProRes 4444. The `hq`, `422`, `lt` and `proxy` ProRes profiles are opaque 4:2:2 formats. Never label one an alpha plate. For VP9 WebM inspection, the upstream documentation gives the alpha-aware local decode:
+
+```bash
+ffmpeg -c:v libvpx-vp9 -i plates/graphic.webm -frames:v 1 -pix_fmt rgba plates/graphic-alpha-check.png
+```
+
+Inspect the result over contrasting backgrounds and compare with an original PNG-sequence frame. A reported `yuv420p` pixel format alone neither proves nor disproves WebM alpha. Also inspect partly transparent edges, shadow falloff, holes and any unintended full-frame rectangle.
+
+Deliver display-ready sRGB PNG plates and document their alpha convention. Keep the shared brand grade and full-frame finishing in the film pipeline so they run once. If the browser has already applied material shading or a local effect, record it separately and test the final result through the brand chart and full-resolution film review.
+
+## 5. Composite supported plates
+
+The existing Python renderer imports a **single local RGBA image** with `kind: "image"` and `path`; it does not currently consume image sequences, animated video or filename patterns. See [compositor.md](compositor.md) for the actual schema and CLI.
+
+For a supported static handoff, export the desired settled graphic state to a PNG, retain the exact state/time and import it as a separate plane. Author its entrance, camera parallax, settlement and exit with compositor transforms. Split a title, highlight, document and shadow into independent plates when they must move independently. A screenshot of the entire composition is not a substitute for the required depth layers.
+
+For counters, progressive routes, word highlights and charts that animate internally, prefer the native Python components in Section 6. Do not replace internal animation with a single frozen snapshot while claiming equivalent motion. A PNG sequence is usable as an animated layer only after an actual sequence adapter has been implemented and tested for exact frames, alpha, hashes, handles and fractional-time sampling. The presence of a sequence directory alone does not establish that support.
+
+If a complete local Tier A renderer composes animated plates directly, preserve the same ledger, look-profile hash and all review gates. Report its real capabilities and actual export. The mandatory Python alternative must remain independently runnable without that renderer.
+
+## 6. Match the native Tier B graphics
+
+Reuse the actual components in `scripts/compositor/components.py` and exact-font type in `scripts/compositor/typography.py`. Their scene fields, timing endpoints and limits are documented in [compositor.md](compositor.md).
+
+| HTML graphic purpose | Existing Tier B equivalent | Shared content and timing requirement |
+|---|---|---|
+| Newspaper headline | `newspaper_headline` | Exact masthead/date/deck; clearly label fictional evidence |
+| Marked document | `document_callout` | Exact source text and source label; same word/highlight intervals |
+| Quotation | `quote_card` | Exact authorized wording and attribution |
+| Route | `map_route` | Same SVG/point/GeoJSON line geometry and endpoint; preserve disconnected subpaths |
+| Count-up number | `counter` | Same start/end values, units, precision and final frame |
+| Timeline | `timeline_bar` | Same events and quantitative spacing |
+| Comparison | `comparison_split` | Comparable units, periods and source values |
+| Lower third | `lower_third` | Same identity/caption and safe-area placement |
+| Data chart | `data_chart` | Existing nonnegative zero-baseline bars; use this supported form for both versions |
+| Chapter or title | Separate `text`, `shape` and `texture` layers | Exact copy/logo, readable hold and authored profile-driven transition |
+| Timed captions | `text` with `words` and `highlight` | Same aligned times, transcript positions, read hold and highlight style |
+
+Route support is limited to the documented SVG path commands and GeoJSON LineString/MultiLineString; do not imply a geographic projection engine. For unsupported data visualization or map geometry, precompute honest local geometry from approved data or choose a supported representation. The renderer must never silently discard unsupported data.
+
+Set appearance explicitly from the validated profile. Do not rely on historic component fallback colours or fonts when producing a branded film. Both paths must use the same palette roles, actual font files, spacing/skin, motion personality and finish. The same fixed requirements for depth, atmosphere, timing, blur, readable type, sound coverage and review apply.
+
+Compare the same start, mid-action and settled frames, plus complete boundaries. Check wording, numeric endpoints, spatial relationships, font identity and emphasis timing. Browser text rasterization may differ from Pillow; appearance must agree at the intended viewing scale without claiming byte-identical pixels.
+
+## 7. Record evidence and limitations
+
+Keep the authored HTML/CSS/JS, the local asset and font manifests, the profile hash, renderer/browser versions, exact FPS/frame range, export settings and source/output hashes. Retain local-tool reports and the first concrete error if a route fails.
+
+Check deterministic seeking at repeated and reverse-order times, all graphic endpoints and readability at native and phone preview sizes. Review the integrated exported movie, not only the browser preview. Use [quality-triage.md](quality-triage.md) and [final-export-evidence.md](final-export-evidence.md) with unchanged uniqueness, continuity and contact requirements.
+
+Distinguish source-verified support from executed verification. No claim that HyperFrames was installed, ran offline or produced a correct plate follows from this document. Report unsupported sequence imports, missing local tools, unsettled async work, unreviewed motion and unverified alpha rather than replacing them with a nominal pass.
+
+## 8. Sources and licence
+
+Original-wording adaptation of the local framework concepts inspected at [heygen-com/hyperframes commit c328763ae0f2a1eac694273d1e92cd7d3062bbe6](https://github.com/heygen-com/hyperframes/tree/c328763ae0f2a1eac694273d1e92cd7d3062bbe6):
+
+- [CLI package](https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/packages/cli/package.json): local executable and package licence.
+- [Rendering guide](https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/docs/guides/rendering.mdx): export formats, transparency and decoder qualifications.
+- [Runtime guide](https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/skills/hyperframes/references/runtimes.md): absolute-time seeking and readiness.
+- [Seek dispatcher](https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/packages/core/src/runtime/adapters/seek-dispatch.ts): asynchronous completion contract.
+- [Data-chart concept](https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/registry/blocks/data-chart/data-chart.html) and [caption guidance](https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/skills/hyperframes/references/captions.md): data/reveal separation and word/group timing.
+
+The upstream framework and local CLI declare Apache-2.0, copyright 2026 HeyGen, Inc. The exact text is retained in [third_party/licenses/HeyGen-hyperframes-LICENSE.txt](../../../third_party/licenses/HeyGen-hyperframes-LICENSE.txt). No upstream executable code, catalogue assets or runtime package is copied by this guide. No root NOTICE file exists at the inspected revision; unrelated test-media notices do not apply because those assets are not used. Adoption scope belongs in [SOURCE_NOTES.md](../../../SOURCE_NOTES.md).
