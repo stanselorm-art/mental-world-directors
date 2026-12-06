@@ -58,3 +58,17 @@ The existing procedural example under `scripts/compositor/examples/` remains a t
 Validators check their stated structures and invariants. The review extractor prepares image evidence; it does not judge beauty, certify shot uniqueness or replace playback and listening. The skill documents require actual observations and an honest record of any inspection limits.
 
 New automated reports preserve that distinction: grade drift is measured on an isolated numeric-grade chart; contrast depends on actual pixel masks or declared geometry; rights and subject checks validate submitted records; audio measurements verify signal properties, not the quality of a performance. Optional model adapters have narrower verification than the core fallback paths unless an actual licensed model was run. See the acceptance evidence and final report for what was executed, visually inspected or left unverified.
+
+## Integration source adoptions
+
+The integration work checks exact upstream revisions, adapts only the specified
+local techniques, and retains the notices below. These are authoring-time
+sources, not runtime repositories or permission to acquire services.
+
+### kajisho5/ffmpeg-skill — adopted local editing workflow
+
+- Revision: `7d7c17b031631308c8a0aaefbd5b3e3211b62930`; verified MIT, copyright 2026 kajisho5.
+- Sources: [workflow](https://github.com/kajisho5/ffmpeg-skill/blob/7d7c17b031631308c8a0aaefbd5b3e3211b62930/references/workflow.md), [execution contract](https://github.com/kajisho5/ffmpeg-skill/blob/7d7c17b031631308c8a0aaefbd5b3e3211b62930/docs/contract.md), and local caption/review tooling.
+- Adaptation: original `finish_edit.py` and `finishing-and-delivery.md` implement source-bound plans, decoded-frame cuts, supplied ASS captions, full output decoding, encoded-audio measurements and an offline endpoint review page.
+- Scope: no upstream executable, installer, service, stock asset or runtime dependency copied. The existing local FFmpeg/Pillow stack remains sufficient.
+- Notice: [retained MIT licence](third_party/licenses/kajisho5-ffmpeg-skill-LICENSE.txt).
