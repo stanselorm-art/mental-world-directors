@@ -133,13 +133,15 @@ The Markdown has the following source sections:
 | Archetype | 211–217 | Name, weight, appeals to |
 | Text | 219–239 | Include boolean; exact text, placement, hierarchy, font, alignment, legibility priority |
 
-For the user's new object-led system, preserve the useful fields while translating human-only ones. Clothing becomes surface/material treatment; pose becomes orientation/stance; expression becomes conveyed state through shape, light and deformation; gaze becomes the object's directional axis and the viewer's eye path. Do not populate literal faces or eyes by habit. An inanimate object or a word is the foreground subject.
+For the user's original object-led system, now the default `style_mode: mental_world`, preserve the useful fields while translating human-only ones. Clothing becomes surface/material treatment; pose becomes orientation/stance; expression becomes conveyed state through shape, light and deformation; gaze becomes the object's directional axis and the viewer's eye path. Do not populate literal faces or eyes by habit. An inanimate object or a word remains the foreground subject in this mode.
+
+The later upgrade adds an explicitly selected `style_mode: documentary`; see [style-modes.md](style-modes.md). This production setting additionally permits authentic rights-cleared photographs/cutouts of people as foreground subjects. Preserve each image's original source/context, confirm rights for every person image, never fabricate a photograph or unsupported action of a real person, and visibly label illustrative reconstructions. Describe only source-supported pose, clothing, expression and gaze. This mode is a new directing rule, not a field or classification recovered from the HTML, and it does not alter any source catalogue, brand calculation, approved Spearix identity or existing creative override.
 
 Keep each layer's visible content, placement and symbolism as separate fields, then add the new user's mappings:
 
 - **Background:** collective-unconscious / mental-world / worldbuilding role.
 - **Midground:** subconscious / subworld / movement-and-transformation role.
-- **Foreground:** conscious / message / object-or-word role.
+- **Foreground:** conscious / message / object-or-word role in the original/default mode; the authorized documentary subject can perform the same message role without changing the three-layer mapping.
 
 These are the user's artistic model. Phrase them as intended meaning, not a guarantee of subconscious influence. The initial Markdown has no specific named painting-master layouts; selecting a historical composition reference requires a new reasoned choice and, where factual, research.
 

@@ -18,7 +18,7 @@ Keep artistic acceptance and technical validity as separate findings. A correct 
 
 - Does the foreground communicate the intended thought without explanation?
 - Does the midground show a relevant system/action, and does the background establish the chosen world?
-- Are objects and words inanimate, with no ordinary B-roll or unintended human protagonist?
+- Is the declared `style_mode` valid and explicit? Omission means `mental_world`, retaining inanimate subjects and no human protagonist. In opt-in `documentary`, does every real-person photo/cutout have confirmed rights, an authentic source and evidence supporting its depicted context, with no fabricated real-person photographs or invented actions? Are illustrative reconstructions clearly labeled in the actual image/film? Both modes retain the three layers and exclude ordinary B-roll; use `style-modes.md` and the declared-subject validator alongside image/context inspection.
 - Are established brand colors, font roles, logo geometry and clear space preserved?
 - Are invented facts, unsupported claims and superseded source descriptions absent?
 - Are facts, interpretations and new creative choices distinguished?

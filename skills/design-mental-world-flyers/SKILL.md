@@ -1,11 +1,11 @@
 ---
 name: design-mental-world-flyers
-description: "Design and produce static flyers, posters and campaign stills using ordered brand archetypes, mental worlds, customer journeys, painterly composition, inanimate symbols and exact typography. Use for flyers only, event/offer posters, launch artwork and matching film stills. Build a readable foreground message, purposeful midground and coherent world background, then render and inspect the actual artwork. Do not impose audio, BPM or shot-count formulas on still-only work."
+description: "Design and produce static flyers, posters and campaign stills using ordered brand archetypes, mental worlds, customer journeys, painterly composition and exact typography. Default mental_world mode uses inanimate symbols; explicit documentary mode also permits authentic, rights-cleared photographs and cutouts of people. Use for flyers, event/offer posters, launch artwork and matching film stills. Build a readable foreground message, purposeful midground and coherent world background, then render and inspect the actual artwork. Do not impose audio, BPM or shot-count formulas on still-only work."
 ---
 
 # Mental World Flyer Director
 
-Make a single frame that holds a complete visual thought. Give the viewer a clear message, an inanimate object or word embodying it, and a world that makes it coherent. Compress a journey into a meaningful moment. Treat the consciousness layers as the user's artistic model, not a proven psychological mechanism.
+Make a single frame that holds a complete visual thought. Give the viewer a clear message, a hero embodying it, and a world that makes it coherent. Default `mental_world` mode uses an inanimate object or word; explicit `documentary` mode may use authentic, rights-cleared people photographs/cutouts under `references/style-modes.md`. Compress a journey into a meaningful moment. Treat the consciousness layers as the user's artistic model, not a proven psychological mechanism.
 
 Read `references/directing-core.md` and `references/shot-specification.md`. Use `references/brand-framework.md` and `references/brand-cli-guide.md` for new brand decisions. Do not generate narration, music, a shot count or transition schedule for a flyer-only task.
 
@@ -16,6 +16,8 @@ Read `references/fresh-artwork-and-approved-style.md` for fresh-element briefs, 
 ## 1. Establish the communication task
 
 Recover brand, audience, offer/event/topic, intended action, exact copy, date/time/timezone, price, contacts, logo/assets, format and use. Use current attachments and confirmed prior decisions. Never invent event facts, prices, performance guarantees, sponsor logos or contact details.
+
+Record `style_mode`: `mental_world` when omitted, or explicitly selected `documentary`. Documentary Grade is a craft standard, not automatic permission to introduce people. For each real-person image confirm rights, authentic source and truthful context; never fabricate photographs of real people or depict actions they did not do. Clearly label illustrative reconstructions. Follow `references/style-modes.md` and inspect the actual artwork; metadata alone cannot establish authenticity.
 
 Preserve an explicit brand-new-elements requirement in every artwork brief. Exclude previous generated images and generated-image inputs, including crops, recolors, traces and flattened exports. Keep original supplied logos/fonts and confirmed identity separate from new artwork provenance. A requested matching adaptation may reuse specifically authorized artwork; record that distinction.
 
@@ -35,7 +37,7 @@ Use real font-catalogue evidence; verify availability, licensing, glyph support 
 
 ## 3. Choose one meaningful moment
 
-Identify the journey's before-state, turning point and after-state. Select a moment understandable without playback. Use an inanimate hero, word, symbol or number; exclude a human protagonist. Let a physical relationship express the message, such as opening, alignment, connection or a completed transformation.
+Identify the journey's before-state, turning point and after-state. Select a moment understandable without playback. In `mental_world`, use an inanimate hero, word, symbol or number and exclude human protagonists. In explicit `documentary`, an eligible person/photo can carry the foreground message while the three-layer method remains intact. Let a visible relationship express the message, such as opening, alignment, connection or a completed transformation.
 
 Keep one dominant visual proposition and group supporting information beneath it. Do not use a decorative symbol merely because it looks dramatic. The customer's need remains the reason for the picture.
 
@@ -47,7 +49,7 @@ For each new concept in a series, explain the new thought, symbolic relationship
 |---|---|---|
 | Background | Collective unconscious / mental world | Place, atmosphere, architecture, space, material and light logic |
 | Midground | Subconscious / movement in a subworld | Freeze a meaningful mechanism/force in action; show direction or tension |
-| Foreground | Conscious / explicit message | Dominant inanimate object/word, exact information and action |
+| Foreground | Conscious / explicit message | Dominant inanimate object/word by default, or eligible documentary subject; exact information and action |
 
 Record visible content, placement, meaning, material and relationships for each. The midground does more than fill space. Imply motion through tension, overlap, progressive geometry, balance, directional light or transformation; do not blur essential copy. Define subworlds as authored locations/mechanisms, not a taxonomy supplied by the source HTML.
 
@@ -57,7 +59,7 @@ Place supports, loads, presses and suspended objects using visible material geom
 
 ## 5. Compose and specify
 
-Complete all eleven original sections in `references/shot-specification.md`: subject, setting, composition, camera, palette, lighting, style, emotional direction, intent, archetypes and text. Translate clothing to surface, pose to orientation, expression to conveyed state and gaze to axis/eye path. Do not introduce human faces by habit.
+Complete all eleven original sections in `references/shot-specification.md`: subject, setting, composition, camera, palette, lighting, style, emotional direction, intent, archetypes and text. For inanimate subjects, translate clothing to surface, pose to orientation, expression to conveyed state and gaze to axis/eye path. Documentary people retain their authentic depicted appearance and action; the opt-in mode and rights/context rules govern their use.
 
 Choose a painterly principle for a reason: focal light for revelation, triangular/axial mass for control, diagonals/foreshortening for momentum, atmospheric recession for depth. State focal anchor, supporting mass, negative space and reading order. The source provides no universal master-painter position; do not invent one. See the sourced composition examples in `references/directing-core.md`.
 
@@ -89,6 +91,7 @@ Save deliverables through the Library workflow. Show the finished flyer in chat 
 
 ## Resources
 
+- `references/style-modes.md`: default inanimate subjects, opt-in documentary photographs, rights/context records and reconstruction labels.
 - `references/directing-core.md`: symbolic method and composition.
 - `references/brand-framework.md`, `brand-cli-guide.md`: exact source logic and lookup.
 - `references/shot-specification.md`: complete still/shot fields.

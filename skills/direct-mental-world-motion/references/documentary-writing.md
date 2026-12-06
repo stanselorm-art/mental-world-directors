@@ -2,7 +2,7 @@
 
 Start with the strongest supported question or consequence. Give the viewer a reason to care, explain the mechanism, and earn the answer. Write words that can be performed naturally and directed through the approved mental world. Attractive motion cannot repair an unsupported claim, a missing causal step or a promise the film never answers.
 
-This reference expands the writing criteria in [documentary-grade.md](documentary-grade.md). It preserves the brand engine, the three semantic layers, the current subject rules, the six transition meanings, distinct-shot accounting and the measured duration/BPM formula. Writing beats, sentence changes and graphic events are not automatically new counted shots.
+This reference expands the writing criteria in [documentary-grade.md](documentary-grade.md). It preserves the brand engine, the three semantic layers, the subject rules selected through [style-modes.md](style-modes.md), the six transition meanings, distinct-shot accounting and the measured duration/BPM formula. Default `mental_world` remains inanimate; using a documentary writing structure does not itself opt the project into documentary people imagery. Writing beats, sentence changes and graphic events are not automatically new counted shots.
 
 ## 1. Establish the scope of the writing work
 
@@ -67,6 +67,8 @@ Use primary material appropriate to the claim when available: the actual report/
 For a factual film with missing essential sources, ask for the specific evidence needed after completing useful authorized work with available material. Preserve earlier permissions to research or revise. Do not ask the user to supply a file already available through the authorized repository/project. Record remaining claims as unverified until the gap is resolved.
 
 A recreated document, symbolic illustration or staged demonstration needs a clear reconstruction/illustration label. It must not masquerade as original evidence. A fictional company in a teaching example is independent of any real business that happens to have a similar name; do not borrow a real logo, testimonial, photograph, address or financial record to make the invention appear authentic.
+
+When the brief explicitly selects `documentary` and uses a real person's photograph/cutout, link its caption and implied action to the same claim ledger as the narration. Keep the authentic source and per-image rights evidence in the subject record. Do not invent a photograph, gesture, endorsement or event to make a passage more dramatic, and do not substitute a licensed generic portrait for the named person without an explicit illustrative treatment that avoids false identity. A reconstruction label must be visible where the reconstruction appears; it cannot turn a fabricated real-person photograph into permitted evidence.
 
 ## 5. Plan information changes, then measure their timing
 

@@ -14,6 +14,8 @@ Keep original brand provenance separate from new production artwork. For new ass
 
 Freshness is a task constraint, not a universal ban on approved campaign reuse. A specifically requested matching adaptation may reuse authorized artwork; record its parent and recompose honestly for the new format. Do not quietly relabel an old design as fresh.
 
+Subject mode remains separate from freshness. The default `mental_world` uses inanimate subjects. An explicitly selected `documentary` flyer may use authentic rights-cleared person photographs under `style-modes.md`; a fresh-elements request never authorizes fabricating a new photograph of a real person or changing the depicted action. Use an authorized authentic source or keep the unresolved source requirement explicit. Preserve original/derivative hashes, truthful context and any reconstruction label alongside the fresh-art record.
+
 ## Make the frozen mechanism credible
 
 Choose a meaningful moment whose physical relationship can be understood in one frame. When an object rests on a beam, hangs from a link, presses a surface or passes through an opening, align its actual visible material edge with that support or contact point. Transparent padding and a soft cast shadow are not the object's bearing surface. Account for contain-fit padding, perspective, rotation and the visible silhouette before placing contact shadows or deformation.

@@ -16,6 +16,8 @@ For an accessible reference, collect a small set of useful moments rather than a
 
 Preserve the brand's ordered archetypes, journey, colors, real fonts and logo. Make a canonical art-direction record and machine-readable scene system. Lock material vocabulary, lighting, texture scale, palette roles, line weights, type hierarchy, shadow behavior, framing and motion response. A scene may invert the field or change scale while remaining in the same world.
 
+Set the brief's `style_mode` under [style-modes.md](style-modes.md) before borrowing a reference's subject treatment. Keep `mental_world` as the inanimate default. The explicitly selected `documentary` mode may use authentic rights-cleared people photographs/cutouts; it does not authorize fabricated photographs, false real-person actions or ordinary B-roll. A reference containing people is not itself permission to introduce them into the project.
+
 For Spearix, preserve Angura Kei × Divine Machinery, Magician → Ruler → Outlaw and the existing identity. An editorial treatment may combine engraved objects, plum/wine print, torn stock and controlled mechanisms. This is an authored adaptation, not permission to replace the identity with a template's colors or fonts.
 
 ## 2. Finished frame before animation
@@ -41,19 +43,19 @@ Use a resolved frame as a target, not as a single flattened animation asset. Pla
 
 - A world plate or authored environment, including material and light.
 - Mechanism parts that demonstrate the relationship.
-- Inanimate hero cutouts or native objects with consistent identity.
+- Inanimate hero cutouts/native objects in `mental_world`; additionally, authentic rights-cleared person photographs/cutouts in explicitly selected `documentary`, with original identity and context preserved.
 - Exact text, quantities, diagrams and original logos.
 - Local shadows, reflections, texture and incoming transition occluders.
 
-Request separate transparent cutouts or empty plates when using image generation. Keep their lighting, perspective and texture scale coherent. Inspect alpha edges, clipping, unintended halos and generated glyphs. Keep information-critical text native; decorative generated lettering is not a source of truth.
+Prepare separate transparent cutouts or empty plates through the authorized local/supplied-asset route. If an optional existing image capability is permitted by the project's tool rules, its output still cannot fabricate a photograph of a real person. Keep lighting, perspective and texture scale coherent. Inspect alpha edges, clipping, unintended halos and generated glyphs. Keep information-critical text native; decorative generated lettering is not a source of truth.
 
-Preserve a small object bible: silhouette, proportions, surface, key light, meaningful variants and transformation rules. A reused object can change state without changing identity. Adapt a supplied character/location workflow into object/world references; do not introduce humans into the user's inanimate foreground brief.
+Preserve a small object/subject bible: silhouette, proportions, surface, key light, meaningful variants and transformation rules. An inanimate object may change state without changing identity. In default `mental_world` mode, adapt character/location workflows into object/world references and keep human protagonists out of the foreground. In opted-in `documentary` mode, the bible also retains each authentic person image's asset ID, rights/source evidence and permitted presentation changes. Do not synthesize a new pose, action or photograph to bridge a transition. Clearly label illustrative reconstructions in their visible composition.
 
 The three psychological layers are semantic roles, not arbitrary folder names. The background establishes reality, the midground shows a mechanism, and the foreground makes the point conscious. Verify that a still and its movement each support this division.
 
 ## 4. Authored movement and continuity
 
-Write an action as object → change → consequence. Assign a visible trigger from the narration. Choose whether the viewer discovers context, mechanism and result, or starts with a claim and sees its explanation. Carry that order into the actual keyframes.
+Write an action as object or evidence → change in the visible relationship → consequence. Assign a visible trigger from the narration. For a documentary photograph, animate the source plane, a sourced connection, an exact annotation or surrounding mechanism; do not make the real person enact an unsupported event. Choose whether the viewer discovers context, mechanism and result, or starts with a claim and sees its explanation. Carry that order into the actual keyframes.
 
 Separate arrival, interpretation and departure. Reserve a readable settled interval after essential entrances. Ambient movement may continue through the hold. Start secondary motion only when it supports the current focal event. Change motion by material: precise rotational registration for metal, a brief flex and settle for paper, stable mass for a heavy object. Do not make every element bounce.
 

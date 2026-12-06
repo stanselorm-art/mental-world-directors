@@ -27,7 +27,7 @@ Provide exact copy and any event, offer, contact or layout requirements. The fly
 
 - **Background:** the mental world establishes the environment, governing conditions, material and light.
 - **Midground:** a meaningful mechanism or relationship explains how the message happens.
-- **Foreground:** an inanimate object, word, number or symbol carries the explicit message.
+- **Foreground:** in default `mental_world` mode, an inanimate object, word, number or symbol carries the explicit message. Explicit `documentary` mode also permits authentic, rights-cleared people photographs/cutouts, with truthful context and clear labels for illustrative reconstructions. The three-layer method remains unchanged.
 - **Distinct shots:** a new camera angle, crop, number or caption alone does not create another counted shot.
 - **Causal movement:** approach, visible contact, consequence and settlement must agree with the rendered geometry.
 - **Authored handoffs:** each adjacent pair has a specific transition, continuity anchor and reading interval.

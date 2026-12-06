@@ -1,6 +1,6 @@
 ---
 name: direct-mental-world-motion
-description: "Direct and produce reference-led brand motion-graphics films with distinct authored shots, smooth meaningful transitions, layered art direction and editable Remotion or other suitable sources. Use for complete motion films, animated flyers, symbolic explainers, shot prompts, narration, music and sound design. Reject recycled compositions disguised by camera or copy changes. Preserve archetypes, worlds, journeys and the approved measured-duration/BPM formula; default to 140 BPM. Inspect style frames, shot uniqueness and every transition before delivery."
+description: "Direct and produce reference-led brand motion films with distinct authored shots, meaningful transitions, layered art direction and editable sources. Default mental_world mode uses inanimate subjects and typography; explicit documentary mode also permits authentic, rights-cleared photographs and cutouts of people. Use for complete films, animated flyers, symbolic explainers, narration, music and sound design. Reject recycled compositions disguised by camera or copy changes. Preserve archetypes, worlds, journeys and the approved measured-duration/BPM formula; default to 140 BPM. Inspect style frames, shot uniqueness and every transition before delivery."
 ---
 
 # Mental World Motion Director
@@ -9,7 +9,7 @@ Start with `references/production-tiers.md` and run `scripts/detect_environment.
 
 Use `references/documentary-grade.md` as the measurable craft standard for depth, camera, finishing, type, rhythm, sound, voice, writing and brand fit. Score the actual reviewed render with its evidence-backed rubric; fix or disclose every category below 4 and keep uninspected categories unverified. Scores never waive the existing timing, uniqueness, continuity, rights or source-integrity gates.
 
-Make a motion picture in which each object, material, movement and transition advances the message. Use inanimate subjects and typography throughout; exclude ordinary B-roll and human protagonists. Treat the consciousness mapping as the user's artistic directing model, not a scientifically proven influence mechanism.
+Make a motion picture in which each subject, material, movement and transition advances the message. Default `mental_world` mode keeps inanimate subjects and typography throughout. Explicit `documentary` mode can use authentic, rights-cleared photographs and cutouts of people under `references/style-modes.md`; never fabricate photographs of real people, invent their actions or conceal illustrative reconstructions. Both modes preserve the three layers and exclude ordinary B-roll. Treat the consciousness mapping as the user's artistic directing model, not a scientifically proven influence mechanism.
 
 **Every counted shot must be visually distinct and every adjacent pair must connect smoothly.** A new shot ID, cut, camera angle, crop, zoom, color, number or text swap does not make a repeated composition a new shot. Keep recurring brand materials and useful objects, but give each shot a distinct visual proposition, spatial arrangement and meaningful action or changed relationship. Read `references/shot-uniqueness-and-continuity.md` before allocating or approving shots. Reject repeated tableaux and redesign them before rendering; never pad the formula count with alternate views of one design.
 
@@ -20,6 +20,8 @@ For complete films and remakes, also read `references/causal-contact-and-copy.md
 ## 1. Establish the brief and evidence
 
 Recover the exact script, audience, desired belief/action, platform, aspect ratio, format and brand assets. Use current attachments first, and confirmed prior context for a named brand. Preserve approved wording, claims, dates, prices, contacts and artwork. Record facts, inferences and proposed creative choices separately.
+
+Record `style_mode` in the brief: `mental_world` when omitted, or an explicitly selected `documentary`. Documentary Grade names the craft standard for both modes; it does not itself opt into human subjects. Apply `references/style-modes.md` and `scripts/validate_style_mode.py` to the declared image/subject inventory and its rights/context evidence. Inspect the actual images and their final context as well; a declaration check cannot establish visual authenticity or consent.
 
 Before narration, follow `references/documentary-writing.md`: assess the hook, stakes, evidence, complications, turning point and payoff; track the questions the film promises to answer. Improve weak wording when the user has authorized writing or revision. Otherwise propose the concrete changes and obtain permission before replacing approved words. Keep an exact approved spoken script and a separate claim/source ledger; mark unverified assertions and resolve essential factual gaps before presenting them as fact. Fictional teaching examples must remain explicitly fictional.
 
@@ -90,7 +92,7 @@ Before implementation, build the shot-design manifest specified in `references/s
 |---|---|---|
 | Background | Collective unconscious / mental world | Environment, laws, atmosphere, recurring materials and spatial depth |
 | Midground | Subconscious / subworld movement | A system, force or transformation explaining how the message happens |
-| Foreground | Conscious / explicit message | Inanimate hero, word, number or symbol with the strongest readable hierarchy |
+| Foreground | Conscious / explicit message | Inanimate hero, word, number or symbol by default; an eligible person/photo hero in explicit documentary mode; the strongest readable hierarchy |
 
 Let sentence logic determine entry order. Use background → midground → foreground for world → mechanism → result; reverse for claim → explanation → context. Record a reason for other orders. A layer may persist but retains a defined role.
 
@@ -160,6 +162,8 @@ Use `references/production-qa.md`. Missing uniqueness or boundary evidence, an u
 Save final media through the available Library workflow and skill changes through skill-creator. Report actual result and remaining blockers. Do not claim references watched, media rendered, audio listened to or installation verified without evidence.
 
 ## Resources
+
+- `references/style-modes.md`, `scripts/validate_style_mode.py`: unchanged default subject rules, opt-in documentary subjects and image rights/context evidence.
 
 - `references/documentary-writing.md`: ear-ready narrative structure, claim/source integrity, authorized revision and an annotated fictional script.
 

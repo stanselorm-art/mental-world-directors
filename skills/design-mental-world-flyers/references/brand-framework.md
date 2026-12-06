@@ -133,7 +133,7 @@ The Markdown has the following source sections:
 | Archetype | 211–217 | Name, weight, appeals to |
 | Text | 219–239 | Include boolean; exact text, placement, hierarchy, font, alignment, legibility priority |
 
-For the user's new object-led system, preserve the useful fields while translating human-only ones. Clothing becomes surface/material treatment; pose becomes orientation/stance; expression becomes conveyed state through shape, light and deformation; gaze becomes the object's directional axis and the viewer's eye path. Do not populate literal faces or eyes by habit. An inanimate object or a word is the foreground subject.
+For the default `style_mode: "mental_world"`, preserve the useful fields while translating human-only ones. Clothing becomes surface/material treatment; pose becomes orientation/stance; expression becomes conveyed state through shape, light and deformation; gaze becomes the object's directional axis and the viewer's eye path. Do not populate literal faces or eyes by habit. An inanimate object or a word is the foreground subject. Explicit `documentary` mode may instead describe the actual clothing, pose and visible expression in an authentic, rights-cleared person photograph, preserving its context without inventing intent or unseen actions. Follow `style-modes.md`; the mode changes the permitted subject treatment, not the source brand calculations or three-layer method.
 
 Keep each layer's visible content, placement and symbolism as separate fields, then add the new user's mappings:
 

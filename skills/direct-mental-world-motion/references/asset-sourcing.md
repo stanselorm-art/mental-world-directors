@@ -14,6 +14,8 @@
 
 Use this priority order while preserving the approved world, brand, exact copy, subject rules and fresh-artwork instruction. Asset richness comes from meaningful construction and good source material; the number of services used is not a quality measure.
 
+Select the brief's `style_mode` before choosing subjects; follow [style-modes.md](style-modes.md). Default `mental_world` keeps inanimate subject direction. Explicitly opted-in `documentary` additionally permits authentic photographs/cutouts of people with rights confirmed for each image. Neither possession of a portrait, a stock subscription nor the name Documentary Grade selects that mode automatically. The mode does not authorize ordinary B-roll.
+
 | Priority | Route | Required evidence and fallback |
 |---|---|---|
 | 1 | User-supplied photographs, scans, artwork and footage. | Confirm the intended project use and actual rights. Keep original files, source information, permissions and file hashes. Separate a subject from its background when it needs independent motion. |
@@ -25,11 +27,21 @@ Never add, request or require a hosted image/video/audio generation service, API
 
 Choose a complete fallback before starting a shot. For example, a product photograph can become a supplied alpha cutout, an approved hand-authored mask, or a locally built symbolic object. Do not silently replace a factual product, person or document with invented evidence. A decorative/procedural reconstruction must be identified as such, with its factual claims kept separate.
 
+### Authentic person images in documentary mode
+
+For photographic depictions of real people, retain the original photograph and its asset ID/hash, source identity, creator, context/date when established, acquisition/permission evidence and required attribution. Register every derivative against that source. Confirm that the declared rights cover this project's use and the proposed cutout/composite; rights to one image do not automatically cover a different image of the same person. Do not replace a missing permission with a generated lookalike or a fabricated photo of the real person.
+
+A truthful **nonphotographic** `illustrative_reconstruction` follows the separate illustration evidence route in [style-modes.md](style-modes.md). Retain the illustration's original artwork, asset hash and rights, plus the source/context evidence supporting the real person's identity and depicted conduct; a camera-original photograph is not required for that route. Display the reconstruction label clearly in the actual composition. This permission does not allow fabricated photographs or false actions, and a reconstruction label cannot make either acceptable.
+
+Keep authenticity and permission as separate questions. A permitted image does not establish the identity, date, event or conduct claimed by a caption. Preserve the source context and link the exact on-screen assertion to its evidence. Do not remove or combine visual context to make a real person appear to perform an unsupported action, attend a different event or endorse a product. A generic illustrative portrait must not be presented as the named subject of the story.
+
+Animate the supplied photograph/cutout as a controllable image plane, with exact annotations and independently authored surrounding layers. Do not invent facial expressions, gestures or missing parts of a real event. Clearly display an illustration/reconstruction label for illustrative reconstructions and retain it through the relevant visible interval. Such a label does not make a fabricated real-person photograph acceptable. The style-mode subject record and the asset manifest must both be present; automated declarations and hashes do not independently prove authenticity or a licence grant.
+
 For a fresh remake, retain original supplied identity assets but author new production art and compositions. An old generated image, crop, recolor, traced silhouette or earlier generated image used as a new generation input remains reuse. Different bytes do not establish a new concept. See `final-export-evidence.md` and `shot-uniqueness-and-continuity.md`.
 
 ## 2. Photograph and select useful source material
 
-Shoot or select an object with a clear silhouette, enough separation from the background, and a consistent key-light direction. A diffuse side light and a plain contrasting background are useful starting points. Keep the camera steady, avoid clipping highlights, and capture both the whole silhouette and adequate space around its edges. Preserve the original high-resolution file instead of a messaging-app thumbnail or screenshot.
+Shoot or select the permitted subject with a clear silhouette, enough separation from the background, and a consistent key-light direction. In `mental_world`, that subject remains an inanimate object/type construction. In opted-in `documentary`, an authentic person photograph follows the additional source and rights rules above. A diffuse side light and a plain contrasting background are useful starting points for a new authorized recording. Keep the camera steady, avoid clipping highlights, and capture both the whole silhouette and adequate space around its edges. Preserve the original high-resolution file instead of a messaging-app thumbnail or screenshot.
 
 At the largest planned screen size, the visible subject should have at least the required number of delivery pixels. Include the camera's largest push-in when calculating that size; a 600-pixel subject does not become a detailed 1,200-pixel hero by sharpening it. Record a resolution limitation or select another asset. Keep focus on the intended plane and avoid accidental motion blur in a still that must withstand a sharp close-up.
 
@@ -209,3 +221,5 @@ Before using a prepared result in production, add the cutout, matte and shadow t
 Keep original and derived files, source/mask/model hashes, licence evidence, explicit method and fallback reasons, EXIF/color handling, original/display/output dimensions, padding/source origin, alpha statistics, software versions and exact processing parameters. `provenance.json` binds these records to the output hashes. Keep it with the editable project, and rerun validation after replacing an input or changing a derivative.
 
 The preparation script does not silently rewrite the project's manifest or grant rights to its outputs. Review the actual result, register the authorized derivatives, and then build the independently moving depth layers. Full-resolution finishing, distinct-shot comparison and every-boundary continuity review remain required.
+
+For a documentary person cutout, bind the prepared output to the same authentic source and subject record used by the mode validation. A new alpha hash establishes a derivative, not a new photograph or proof of the depicted action. Recheck framing, reconstruction labels and captions in the final composition as well as checking the matte.

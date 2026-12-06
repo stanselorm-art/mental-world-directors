@@ -4,7 +4,10 @@
 
 - Does the foreground communicate the intended thought without explanation?
 - Does the midground show a relevant system/action, and does the background establish the chosen world?
-- Are objects and words inanimate, with no ordinary B-roll or unintended human protagonist?
+- Is `style_mode` recorded and valid? Missing mode resolves to `mental_world`; do not silently opt into documentary treatment.
+- In `mental_world`, are the subjects inanimate objects/words/symbols with no human protagonist or person cutout? In explicitly selected `documentary`, does every real-person image have an authentic source, rights/credit evidence and supported context, with no fabricated real-person photograph or false action?
+- Are illustrative reconstructions clearly labeled in the actual final image, without using that label to excuse a fabricated real-person photograph or false action? Do captions/compositing preserve truthful identity, context and associations? Follow `style-modes.md`.
+- Does the work retain the three-layer method and avoid ordinary B-roll in any animated derivative, regardless of subject mode?
 - Are established brand colors, font roles, logo geometry and clear space preserved?
 - Are invented facts, unsupported claims and superseded source descriptions absent?
 - Are facts, interpretations and new creative choices distinguished?
@@ -34,6 +37,7 @@ These apply only to motion deliverables, directed with Mental World Motion Direc
 ## Flyer checks
 
 - One meaningful moment carries the journey; the flyer does not require playback to be understood.
+- The brief's authorized subject mode and the actual saved image agree. Documentary person/source comparisons and rights/context reviews are recorded; a layout-checker pass does not authenticate an image or establish permission.
 - The latest approved brand reference informs material and composition quality without forcing its props, format or layout onto a new message.
 - Explicit fresh-elements instructions exclude previous generated art and generated-image inputs; new art and retained original identity assets have separate provenance. Authorized matching adaptations are recorded honestly.
 - Visible material edges, support, tension, shadows and perspective make the frozen mechanism coherent. Transparent padding does not stand in for a contact surface.
@@ -51,6 +55,7 @@ These apply only to motion deliverables, directed with Mental World Motion Direc
 - Editable source includes real text/layers/assets and the required font licenses.
 - Animated derivatives are handed to Mental World Motion Director for unique-shot planning and review of every rendered transition boundary. No narration, BPM, shot-count formula or transition schedule is required for static-only work.
 - That motion handoff includes current contact-before-consequence, native-label transition and final-export evidence requirements, plus the user's asset-reuse constraints.
+- The same handoff preserves the approved subject mode and person-source/context/reconstruction records; static artwork remains independent of the motion validator or audio timeline.
 
 ## Delivery checks
 

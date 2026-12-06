@@ -1,16 +1,35 @@
 # Complete shot and flyer specification
 
-Use this as a production record, not a checklist to fill with irrelevant invention. Mark fields not applicable and explain omissions that affect the image. Preserve the original eleven sections while adapting human-only terms to inanimate direction.
+Use this as a production record, not a checklist to fill with irrelevant invention. Mark fields not applicable and explain omissions that affect the image. Preserve the original eleven sections. Adapt human-only terms to inanimate direction in the default `mental_world` mode; use source-supported subject descriptions when `documentary` mode has been explicitly selected under [style-modes.md](style-modes.md).
+
+## Brief header and mode
+
+- Project/brief identifier and approved revision; exact script and brand-card references.
+- `style_mode`: `mental_world` by default, or explicitly opted-in `documentary`. An omitted legacy field retains `mental_world`; it never implies documentary permission.
+- In documentary mode, `documentary_opt_in` records the existing authorizing instruction or explicit project choice. Complete the `subjects` and `used_images` inventories and the `inventory_complete` declaration under the `mental-world-style-brief/1` schema in [style-modes.md](style-modes.md); do not claim a complete inventory without checking the actual composition.
+- Selected production tier, exact FPS/output dimensions and the current shot ledger.
+- Existing restrictions, fresh-remake requirements and unresolved evidence. Neither style mode changes the approved brand identity or authorizes ordinary B-roll.
+
+Add this default mode field to the existing project brief. This is the header field, not a complete subject-validation manifest:
+
+```json
+{"style_mode": "mental_world"}
+```
+
+Change it to `documentary` only for the explicit project choice, and complete the opt-in, subject inventory and source/rights records in the canonical [style-modes.md](style-modes.md) template. Use an already explicit project choice without asking again. Do not infer documentary opt-in solely from the craft-standard name, a production tier, a photo filename or the presence of a portrait in a reference.
 
 ## 1. Subject
 
-- Type: object, word, symbol, number or object/type ensemble.
+- Type in `mental_world`: object, word, symbol, number or object/type ensemble; retain the inanimate-subject rule.
+- Additional type in explicitly selected `documentary`: an authentic rights-cleared photograph/cutout of a person or other documented subject. Record each image's asset ID/hash, rights support, original source/context and the exact claim it supports.
 - Count; identity; exact relationship to the message; physical attributes and silhouette.
 - Surface design instead of clothing: target → material → finish/roughness → texture scale → narrative meaning.
 - Orientation/stance instead of pose; action or frozen transformation state.
 - Conveyed state instead of facial expression: dormant, constrained, ordered, unfolding, resolved, etc.
 - Directional axis and viewer eye path instead of gaze.
 - Scale; relationships among subjects; intentional primary/secondary importance.
+
+The surface/stance/state/axis substitutions above govern inanimate subjects. For an authentic person image, describe only the clothing, pose, visible expression and gaze actually present in the source. Do not invent inner feelings from an expression or animate a new gesture, interaction, endorsement or event. Preserve the original and all derivative provenance. No fabricated photographs of real people are permitted; clearly label illustrative reconstructions without passing them off as archival evidence.
 
 ## 2. Setting
 
@@ -58,7 +77,7 @@ Use this as a production record, not a checklist to fill with irrelevant inventi
 
 ## 8. Emotional direction
 
-- Object's conveyed state; intended viewer mood; intensity and its change.
+- Inanimate object's conveyed state, or an authentic documentary image's source-supported visible state; intended viewer mood; intensity and its change.
 - Link the feeling to a visible formal choice; do not claim an inevitable audience response.
 
 ## 9. Intent
@@ -88,6 +107,7 @@ Use this as a production record, not a checklist to fill with irrelevant inventi
 - Transition ID, owning scene/layer, anchor, direction, overlap and reason.
 - Narration emphasis, music energy, SFX event/material and exact cue time.
 - Asset paths, implementation method and checks still pending.
+- In documentary mode, bind every person image to the brief's mode/rights/source record, preserve required reconstruction labels through entrances and exits, and verify that the animation changes presentation without inventing conduct.
 
 ### Distinct design and handoff record
 
