@@ -42,8 +42,8 @@ Keep artistic acceptance and technical validity as separate findings. A correct 
 - Narration, music, SFX and ambience/room-tone stems exist; music is sidechain-ducked under speech; actual mix decodes without clipping. Each camera move, transition, type pop and graphic action has a purposeful mapped sound cue; sub impacts retain their separate low-frequency routing.
 - Sample rate/channels/loudness/true peak and audio/video durations are checked; final fade/tails are intentional.
 - The measured narration master is separate from equal-length, sample-zero-aligned delivery stems. The processed stems reconstruct the pre-master, and the recorded master-bus chain reconstructs the delivery PCM within its stated tolerance; a nonlinear master is not claimed to equal the raw sum. Authored MIDI/score events, semantic SFX cues and relevant licenses are retained. PCM and encoded audio independently meet −14 LUFS integrated ±1 LU and true peak ≤−1 dBTP, with actual measurements recorded.
-- Decisive frames from every shot are inspected at contact-sheet and useful detail sizes, including comparisons of nonadjacent similar compositions.
-- Every one of the N−1 boundaries has actual before/during/after evidence and a motion-window review. Check outgoing action, anchor handoff and incoming settlement; a contact sheet of shot centers is insufficient.
+- Decisive frames from every shot are inspected in a whole-film contact sheet **and at the actual delivered movie's native resolution**. Inspect at least one full-resolution frame per shot, retain the existing minimum of three distinct action-state samples per shot (or all frames of a shorter shot), and compare nonadjacent similar compositions. A quarter-size render, enlarged preview or contact-sheet tile is not full-resolution evidence.
+- Every one of the N−1 boundaries has actual before/during/after evidence and a full-resolution motion-window review. Extract every decoded frame from `start_frame - 1` through `end_frame`, inclusive; inspect the complete window, including the outgoing action, anchor handoff and incoming settlement. A contact sheet of shot centers, or seven boundary thumbnails, is insufficient. Use actual playback when available and retain honest frame-review/playback scope.
 - Boundary position, scale, rotation, axis, velocity, easing, occluder ownership and copy readability match the designed handoff; unexplained resets, blank flashes and type collisions are fixed.
 - Uniqueness and continuity audits identify the actual render hash, inspected frame windows, review method, observations and corrections. Missing evidence or unresolved defects block final acceptance; sampled frames are not described as playback.
 - Actual movement is inspected through playback when available and sampled intermediate frames; freeze frames alone do not verify pacing.
@@ -54,8 +54,35 @@ Keep artistic acceptance and technical validity as separate findings. A correct 
 - Editable scene controls change the rendered output, and standalone scene previews preserve fonts and appearance.
 - Audio listening is recorded as performed or unverified; level checks are not called a listening review.
 - Final encoding, dimensions, FPS, frame count and playable container are verified from the actual file.
+- Run `scripts/quality_triage.py` against that same movie and shot-design manifest. Record near-black shots, cut luminance changes, flat-area estimates, identical consecutive frames, annotated text contrast and logo clear space, annotated SFX density and meaningful-change gaps as **triage findings**, with the report's exact method and limitations. Missing annotations stay unverified. Warnings trigger inspection and, where the design is weak, redesign; zero warnings cannot establish beauty, uniqueness, truthful content or an acceptable soundtrack.
 - Frozen render-input hashes, exact decoded-frame mapping and current export hashes bind the evidence to the delivered movie. A fixed still, partial clip or old review cannot approve a new full export. Sequential-only defects are reproduced and rechecked in the final movie; failed history remains identifiable.
 - Plan and final stages of `scripts/validate_shot_design.py` pass against the production manifest and available evidence, alongside timing/choreography checks. These tests enforce records and declared invariants, not automatic aesthetic judgment. Revalidate affected shots and both neighboring boundaries after edits.
+
+## Full-resolution finishing and evidence review
+
+Use the final integrated, quantized movie as the source, after its actual codec, grade, overlays and sound have been applied. Run `extract_review_evidence.py --full-resolution` as shown in `final-export-evidence.md`; this saves native-resolution PNGs and separate overview contact sheets. Inspect the images at 1:1 where the viewing surface permits, using crops or panning for edges and grain rather than silently reducing the picture. Record the movie hash, exact frames, native dimensions, files inspected and viewing method. If the interface only shows a reduced preview, finishing at native resolution remains unverified until an appropriate inspection is possible.
+
+For each shot, inspect the foreground's cutout/alpha edges, masks, local type contrast, fine texture, blur and grain at delivered size. Check that grade and compression preserve the intended materials and exact identity. For every boundary window, inspect the full native-frame sequence for single-frame flashes, disappearing geometry, halo changes, copy collisions and exposed layer edges. Preserve the separate motion/pacing limitation if only frame review is available; every-frame extraction alone does not mean every frame was inspected or the film was played.
+
+The automated report is a queue for specific review. A near-flat area may be deliberate negative space; an exact freeze may be a reading hold; a luminance jump may be earned. Record a concrete explanation tied to the visible result, or correct the composition, motion, typography or mix and re-render. An annotation or an `intentional` label does not waive an existing gate. Inspect risky intervals even if a metric does not warn: grain can conceal a static tableau, average luminance can conceal a small flash, and a numerically strong contrast pair can still produce unreadable text.
+
+## Final self-score and limitations
+
+Include all nine categories from `documentary-grade.md` in the final production report. Use its full scoring anchors; do not replace them with a metric-derived score or an average. For each category, record an integer 0–5 only after reviewing relevant evidence, the actual movie hash, exact frame/time or audio interval, a literal observation, unresolved limitations and the correction/review result. Use `score: null` and `review_status: "unverified"` where the necessary inspection has not happened.
+
+| Required category | Evidence needed before a verified score |
+|---|---|
+| Layering/depth | Every shot's world, mechanism and message; native edges, occlusion and independent motion. |
+| Camera | Recorded moves and ratios, actual action/settlement, all boundary windows and movement review. |
+| Finishing | Native frames from every shot, actual delivery compression, ordered finishing stack and brand-chart findings. |
+| Typography/information design | Exact text/data/fonts, reading holds and spoken cues, local contrast and actual small-display legibility. |
+| Editing rhythm | Actual sequence, phrase-led changes, opening promise/payoff and disclosed playback limitations. |
+| Sound design | Actual listening, mapped events, musical development, four stems and independent delivered-audio measurements. |
+| Voice | Script accuracy, actual listening to intelligibility, emphasis and performance, plus processing findings. |
+| Writing | The approved script, source/fiction ledger, structure, claims and earned payoff. |
+| Brand fit | Approved identity inputs, logo clear space, font roles, world/material decisions and journey across the film. |
+
+Correct and re-review every score below 4, or state it plainly as a known below-target limitation with its reason. An unverified or below-target category is not a Documentary Grade pass. A score of 5 requires affirmative evidence beyond the target. All existing rights, truth, timing, uniqueness, continuity and evidence-integrity gates remain independent blockers; high scores elsewhere cannot compensate for them. See `quality-triage.md` for the automated report's scope and `final-export-evidence.md` for the final-movie evidence binding.
 
 ## Flyer checks
 

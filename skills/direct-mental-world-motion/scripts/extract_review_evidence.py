@@ -337,7 +337,10 @@ def validate_decode(decoded: list[dict], selected: list[dict], requests: list[in
     if frame_rate != fps:
         raise ValueError(f"Decoded frame rate {frame_rate} differs from manifest {fps}")
     first_pts = decoded[0]["pts"]
-    tolerance = time_base + Fraction(1, 1000000)
+    # Relative PTS subtract two quantized clock values, so their rounding error
+    # can approach a full tick. Cap that allowance below a complete frame: a
+    # coarse one-tick-per-frame time base must not hide a skipped frame.
+    tolerance = min(time_base + Fraction(1, 1000000), Fraction(1, 2) / fps)
     for frame, record in enumerate(decoded):
         if record["n"] != frame:
             raise ValueError("Decoded frame indices are not a complete zero-based sequence")
@@ -447,7 +450,9 @@ def extract(args: argparse.Namespace) -> dict:
     probe, probe_command, source_size = probe_movie(ffprobe, movie, fps, total, ffmpeg)
     probe_method = probe["measurement"]["tool"]
     probe_filename = "ffprobe.json" if probe_method == "ffprobe" else "ffmpeg_probe.json"
-    size = fit_size(source_size, args.max_edge)
+    full_resolution = bool(getattr(args, "full_resolution", False))
+    size = source_size if full_resolution else fit_size(source_size, args.max_edge)
+    suffix = "png" if full_resolution else "jpg"
     out.mkdir(parents=True, exist_ok=True)
     # Recheck immediately before the exclusive marker; do not mix with old output.
     if any(out.iterdir()):
@@ -463,11 +468,13 @@ def extract(args: argparse.Namespace) -> dict:
         write_json(out / probe_filename, probe)
         filter_path = out / "selection_filter.ffscript"
         filter_path.write_text(f"showinfo@decoded=checksum=0,select='{select_expression(requests)}',showinfo@selected=checksum=0,scale={size[0]}:{size[1]}:flags=lanczos,setsar=1\n", encoding="utf-8")
+        image_encoding = (["-c:v", "png", "-pix_fmt", "rgb24"] if full_resolution else
+                          ["-c:v", "mjpeg", "-q:v", "2", "-pix_fmt", "yuvj444p"])
         command = [ffmpeg, "-hide_banner", "-nostats", "-loglevel", "info", "-xerror", "-err_detect", "explode",
                    "-threads", "1", "-filter_threads", "1", "-copyts", "-noautorotate", "-i", str(movie),
                    "-map", "0:v:0", "-an", "-sn", "-dn", "-filter_script:v", str(filter_path),
-                   "-fps_mode", "passthrough", "-c:v", "mjpeg", "-q:v", "2", "-pix_fmt", "yuvj444p",
-                   "-threads", "1", "-start_number", "0", "-f", "image2", str(temporary / "selected_%08d.jpg")]
+                   "-fps_mode", "passthrough", *image_encoding,
+                   "-threads", "1", "-start_number", "0", "-f", "image2", str(temporary / f"selected_%08d.{suffix}")]
         version = subprocess.run(tool_command(ffmpeg, ["-version"]), check=True, capture_output=True, text=True).stdout
         (out / "ffmpeg_version.txt").write_text(version, encoding="utf-8")
         write_json(out / "commands.json", {"probe_method": probe_method, "probe_argv": probe_command,
@@ -475,15 +482,15 @@ def extract(args: argparse.Namespace) -> dict:
                                             "ffmpeg_argv": command})
         decoded, selected, time_base, decoded_fps = decode_and_extract(command, out / "ffmpeg.log", total, source_size)
         validate_decode(decoded, selected, requests, total, fps, time_base, decoded_fps)
-        exported = sorted(temporary.glob("selected_*.jpg"))
+        exported = sorted(temporary.glob(f"selected_*.{suffix}"))
         if len(exported) != len(requests):
-            raise ValueError(f"FFmpeg wrote {len(exported)} JPEGs; requested {len(requests)}")
+            raise ValueError(f"FFmpeg wrote {len(exported)} {suffix.upper()} frames; requested {len(requests)}")
         records, frame_files = [], {}
         for sequence, frame in enumerate(requests):
-            source = temporary / f"selected_{sequence:08d}.jpg"
+            source = temporary / f"selected_{sequence:08d}.{suffix}"
             if not source.is_file():
                 raise ValueError(f"Missing sequential output index {sequence}")
-            destination = frames_dir / f"frame_{frame:06d}.jpg"
+            destination = frames_dir / f"frame_{frame:06d}.{suffix}"
             source.rename(destination)
             with Image.open(destination) as check:
                 check.load()
@@ -521,7 +528,9 @@ def extract(args: argparse.Namespace) -> dict:
                  "extraction": {"frame_basis": FRAME_BASIS, "method": "Full sequential decode with showinfo before/after select(n), exact PTS correspondence, no input seeking or fps resampling",
                                 "render_sha256": movie_sha, "ffmpeg_argv": command, "time_base": str(time_base),
                                 "decoded_frames": len(decoded), "selected_frames": len(selected), "max_edge": args.max_edge,
-                                "width": size[0], "height": size[1], "geometry": "Uniform downscale rounded to nearest integer dimensions; no crop or upscale",
+                                "width": size[0], "height": size[1], "full_resolution": full_resolution,
+                                "frame_format": "lossless RGB PNG" if full_resolution else "review JPEG",
+                                "geometry": "Native decoded dimensions; no resize or crop" if full_resolution else "Uniform downscale rounded to nearest integer dimensions; no crop or upscale",
                                 "full_shots": [shot["id"] for shot in shots if shot["full_shot_requested"]], "extra_frames": extras},
                  "shots": shots, "boundaries": boundaries, "frames": records, "sheets": sheets,
                  "files": [{"file": name, "sha256": digest(out / name)} for name in auxiliary]}
@@ -544,6 +553,7 @@ def main() -> int:
     parser.add_argument("--full-shots", default="", help="Comma-separated exact shot IDs; extract every nominal shot frame")
     parser.add_argument("--extra-frames", default="", help="Comma-separated exact zero-based global frame numbers")
     parser.add_argument("--max-edge", type=int, default=960, help="Maximum extracted frame edge in pixels; never upscale (default: 960)")
+    parser.add_argument("--full-resolution", action="store_true", help="Export native-size lossless RGB PNG frames for finishing review; overrides --max-edge. Contact sheets remain previews.")
     parser.add_argument("--ffmpeg", help="Native executable path; otherwise FFMPEG_PATH, FFMPEG, then PATH.")
     parser.add_argument("--ffprobe", help="Optional native executable path; otherwise FFPROBE_PATH, FFPROBE, then PATH.")
     args = parser.parse_args()

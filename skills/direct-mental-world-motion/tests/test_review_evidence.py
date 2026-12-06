@@ -115,6 +115,26 @@ class ReviewEvidenceTests(unittest.TestCase):
                 self.assertNotEqual(result.returncode, 0)
                 self.assertFalse(out.exists(), result.stderr)
 
+    def test_full_resolution_preserves_pixels_and_complete_boundary_windows(self):
+        out = self.root / "native-png"
+        result = self.run_helper(out, "--full-resolution")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        index = json.loads((out / "index.json").read_text())
+        self.assertTrue(index["extraction"]["full_resolution"])
+        self.assertEqual((index["extraction"]["width"], index["extraction"]["height"]), (320, 180))
+        records = {row["frame"]: row for row in index["frames"]}
+        for boundary in self.plan["boundaries"]:
+            self.assertTrue(set(range(boundary["start_frame"] - 1, boundary["end_frame"] + 1)) <= records.keys())
+        for shot in index["shots"]:
+            self.assertGreaterEqual(len(shot["states"]), min(3, shot["end_frame_exclusive"] - shot["start_frame"]))
+        for frame, record in records.items():
+            self.assertTrue(record["file"].endswith(".png"))
+            with Image.open(out / record["file"]) as image, Image.open(self.root / "source" / f"frame_{frame:03d}.png") as original:
+                self.assertEqual(image.size, (320, 180))
+                self.assertEqual(image.convert("RGB").tobytes(), original.tobytes())
+        self.assertEqual(index["status"], "extracted_only")
+        self.assertTrue(all(sheet["file"].endswith(".jpg") for sheet in index["sheets"]))
+
     def test_existing_evidence_is_never_overwritten(self):
         out = self.root / "previous-evidence"
         out.mkdir()
@@ -153,6 +173,16 @@ class ReviewEvidenceTests(unittest.TestCase):
         selected = [{"n": 0, "pts": 0}, {"n": 1, "pts": 1}]
         with self.assertRaisesRegex(ValueError, "does not match requested decoded frame"):
             helper.validate_decode(decoded, selected, [1, 2], 3, Fraction(24), Fraction(1, 24), Fraction(24))
+
+    def test_coarse_time_base_cannot_hide_a_whole_frame_slip(self):
+        decoded = [{"n": i, "pts": pts} for i, pts in enumerate([0, 2, 3])]
+        with self.assertRaisesRegex(ValueError, "constant-FPS timeline"):
+            helper.validate_decode(decoded, [], [], 3, Fraction(30), Fraction(1, 30), Fraction(30))
+
+    def test_relative_pts_allows_rounding_of_both_clock_values(self):
+        # A constant 30 FPS source beginning at 2.4ms, quantized to 1ms ticks.
+        decoded = [{"n": i, "pts": pts} for i, pts in enumerate([2, 36, 69, 102])]
+        helper.validate_decode(decoded, [], [], 4, Fraction(30), Fraction(1, 1000), Fraction(30))
 
     def test_causal_landmarks_and_terminal_one_frame_boundary_fail_closed(self):
         bad_contact = json.loads(json.dumps(self.plan))

@@ -151,9 +151,11 @@ Use `scripts/mix_audio.py` for the recorded voice chain, music sidechain ducking
 
 Render the full playable video. Inspect every shot, every adjacent boundary, title/CTA holds and the final frame. Produce two separate review records: a uniqueness audit covering every shot and its closest visual relatives, and a continuity audit covering all N−1 boundaries. Compare decisive frames across the whole film, including nonadjacent recurring families; inspect full-size frames where thumbnails conceal repetition. For every boundary, inspect the outgoing action, handoff and incoming settlement using actual playback when available and before/during/after frame sequences. A contact sheet of shot centers cannot verify smooth transitions. Record file hashes, frame/time windows, concrete observations, corrections and actual inspection method; unobserved motion remains unverified. Recheck affected shots and both adjoining boundaries after revisions.
 
-Run actual media and timeline checks; compare the shot count to the approved rule. Read text at the intended size. Listen when an audio-capable interface exists; otherwise distinguish decoding/level checks from listening.
+Run actual media and timeline checks; compare the shot count to the approved rule. Inspect at least one native-resolution frame per shot and every boundary window, in addition to the existing action-state and uniqueness coverage; contact sheets cannot establish finishing quality. Read text at the intended size. Listen when an audio-capable interface exists; otherwise distinguish decoding/level checks from listening.
 
-Freeze the concrete render inputs and extract evidence from the actual final integrated movie using `scripts/extract_review_evidence.py` where suitable. Verify exact decoded-frame mapping and unchanged inputs. A corrected isolated still or targeted clip does not approve an older full export. Preserve failed reviews, recheck the new movie and bind current observations to its hash. The helper extracts evidence; it creates no artistic pass decisions. Follow `references/final-export-evidence.md`.
+Freeze the concrete render inputs and extract evidence from the actual final integrated movie using `scripts/extract_review_evidence.py --full-resolution` where suitable. Verify exact decoded-frame mapping and unchanged inputs. A corrected isolated still or targeted clip does not approve an older full export. Preserve failed reviews, recheck the new movie and bind current observations to its hash. The helper extracts evidence; it creates no artistic pass decisions. Follow `references/final-export-evidence.md`.
+
+Run `scripts/quality_triage.py` as documented in `references/quality-triage.md` on that same final movie. Resolve or explain its picture, contrast, logo, sound-density and visual-change warnings; missing annotations remain unverified. These heuristics do not approve beauty, meaning or continuity and do not replace any existing gate. Include the nine-category Documentary Grade rubric with evidence and honest limitations in the final report.
 
 Separate artistic review from technical verification. Compare rendered imagery with the actual accessible reference evidence and the visual system: asset richness, edge quality, composition, motion character, visual variety and readability. A successful encoder, nonblank-frame scan or formula test cannot pass this review. If the result repeats a rejected treatment, redesign the relevant visual family before final export.
 
@@ -162,6 +164,8 @@ Use `references/production-qa.md`. Missing uniqueness or boundary evidence, an u
 Save final media through the available Library workflow and skill changes through skill-creator. Report actual result and remaining blockers. Do not claim references watched, media rendered, audio listened to or installation verified without evidence.
 
 ## Resources
+
+- `references/quality-triage.md`, `scripts/quality_triage.py`: native-frame metrics, annotation-bound warnings and their limitations; never an artistic pass.
 
 - `references/style-modes.md`, `scripts/validate_style_mode.py`: unchanged default subject rules, opt-in documentary subjects and image rights/context evidence.
 
