@@ -4,7 +4,7 @@
 
 This directory preserves the Section 14 execution records and finished Northline demonstration artifacts from the upgrade branch. The two picture routes use the same fictional script, measured narration, 12-shot plan, 349-frame timeline and four-stem audio. Tier B uses Python/Pillow/NumPy/FFmpeg; Tier A uses actual Blender plates within the same layered animation.
 
-The completed findings are recorded in [Section 14](SECTION14_ACCEPTANCE.md).
+The completed findings are recorded in [Section 14](SECTION14_ACCEPTANCE.md). [Section 15](SECTION15_ACCEPTANCE.md) records the subsequent production fixes and their separate final-film measurements.
 
 ## Contents
 
@@ -20,7 +20,8 @@ The completed findings are recorded in [Section 14](SECTION14_ACCEPTANCE.md).
 | `tier-*/audio-score/`, `tier-*/audio-source/` | Actual authored score events and voice-source provenance. |
 | `tier-*/samples/` | Three representative native decoded-frame PNGs. |
 | `render-sources/`, `render-source-snapshot.json` | Exact source bytes used for Section 14, preserved independently of subsequent upgrades. |
-| `tests-section14/` | Actual test logs and their scope/count records. |
+| `tests-section14/`, `tests-section15/` | Actual test logs and their scope/count records. |
+| `section15/`, `section15-integration.json` | Separate final-frame transition checks, native evidence and exact-code integration binding. |
 
 ## Re-extract native picture evidence
 

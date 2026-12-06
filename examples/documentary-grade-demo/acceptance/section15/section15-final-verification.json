@@ -1,0 +1,106 @@
+{
+  "schema": "mental-world-section15-verification-summary/1",
+  "created_utc": "2026-12-06T21:31:54.679349+00:00",
+  "reviewer": "/root/section15_design",
+  "scope": "Independent observed final-frame transition checks only; no overall quality pass, continuous playback or listening review. Original generated artifacts preserved. Active source checkout untouched.",
+  "triage_script": {
+    "path": "/workspace/scratch/96206dc4d584/mental-world-section15-draft/skills/direct-mental-world-motion/scripts/quality_triage.py",
+    "sha256": "ee14cd5731a052348aa32972aa8b95aa591c162184bfa312aa96c7fc531b01ca"
+  },
+  "unapplied_draft_patch": {
+    "path": "/workspace/scratch/96206dc4d584/section15-draft.patch",
+    "sha256": "64c4cba9ddcbd10d0ddbe9bf8ba702a0128a37bff4aa3a58a8374a27444e5296"
+  },
+  "tiers": [
+    {
+      "tier": "A",
+      "movie": {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/film.mp4",
+        "sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f"
+      },
+      "triage": {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a-section15-triage.json",
+        "sha256": "8f8086914c58eb5fe91f5549c361bf1850229db5e8f25c61c28301ba696a792c"
+      },
+      "visual_boundary_review": {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a-section15-boundary-review.json",
+        "sha256": "38d1f8f39da7020bd8e95ecb22b1758875f496d67f1944a5a74a7ebc5eb913c3"
+      },
+      "annotations": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/section15-annotations.json",
+      "annotations_sha256": "2c32310b5f7e9413a31d0115e1dfb5e24ea9aaaad4f2b19f9ee507b60e84fcb0",
+      "decoded_frames": 349,
+      "verified_transition_pngs": 7,
+      "every_pts_checked": true,
+      "B04": {
+        "overlap_interval": [
+          113,
+          118
+        ],
+        "overlap_frames": 5,
+        "observed_displacement_pixels": 1410.5,
+        "visible_motion_observed": true
+      },
+      "B08": {
+        "distance_pixels": 0.01225167808916213,
+        "distance_frame_widths": 6.381082338105276e-06,
+        "jump_above_threshold": false
+      },
+      "warnings_by_code": {
+        "near_flat_area": 12,
+        "text_contrast": 12
+      },
+      "quality_pass": null,
+      "original_review_artifacts_unchanged": {
+        "annotations.json": true,
+        "triage.json": true,
+        "report.json": true,
+        "self-score.json": true
+      }
+    },
+    {
+      "tier": "B",
+      "movie": {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/film.mp4",
+        "sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+      },
+      "triage": {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b-section15-triage.json",
+        "sha256": "74795c73fe793c3fc3ef476ac738bab819655f7db8f05fcbcebba1b0ed39a36c"
+      },
+      "visual_boundary_review": {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b-section15-boundary-review.json",
+        "sha256": "a0f15837840fcd3a746104b09f61b2f0145bb99d66ebe89ccc4bc604e5fca2ca"
+      },
+      "annotations": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/section15-annotations.json",
+      "annotations_sha256": "ada2110d21119cfa1737f980dfc60429a8e452aa39e80f5cd400226b21a0325f",
+      "decoded_frames": 349,
+      "verified_transition_pngs": 7,
+      "every_pts_checked": true,
+      "B04": {
+        "overlap_interval": [
+          113,
+          118
+        ],
+        "overlap_frames": 5,
+        "observed_displacement_pixels": 1410.5,
+        "visible_motion_observed": true
+      },
+      "B08": {
+        "distance_pixels": 0.05520931338998871,
+        "distance_frame_widths": 2.8754850723952455e-05,
+        "jump_above_threshold": false
+      },
+      "warnings_by_code": {
+        "near_flat_area": 12,
+        "text_contrast": 12
+      },
+      "quality_pass": null,
+      "original_review_artifacts_unchanged": {
+        "annotations.json": true,
+        "triage.json": true,
+        "report.json": true,
+        "self-score.json": true
+      }
+    }
+  ]
+}

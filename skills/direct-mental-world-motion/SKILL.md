@@ -86,6 +86,8 @@ Complete all eleven sections of `references/shot-specification.md`: subject, set
 
 Author property-level start/end values, global frames, easing, triggers and purpose. Give materials distinct motion, with one dominant action and legible textured copy. Use `references/causal-contact-and-copy.md` for approach → visible contact → consequence → settlement: account for actual material/alpha geometry, padding and perspective; attach objects to their moving supports; inspect the complete short contact sequence after a failure.
 
+Keep key lights following the hero or inspect lighting style frames for every shot at its moved positions; keep emitters outside the camera frustum. Follow the production lessons in `references/production-qa.md`, including visible passing motion after trimming and final-frame match-cut position checks.
+
 Use `references/choreography-schema.md` and run `scripts/validate_choreography.py` on actual frames. Continuing major actions may use a contiguous same-unit settlement group ending in a readable hold; do not label them ambient or invent settlement at each cut. Every member remains a distinct shot. Run `scripts/validate_shot_design.py` at plan and final stages with actual evidence; declaration checks cannot prove beauty, uniqueness or observed motion. Preserve failures and frame-based fixes.
 
 ## 7. Keep the six transition meanings

@@ -1,0 +1,104 @@
+{
+  "cwd": "/workspace/scratch/96206dc4d584/mental-world-directors",
+  "environment_overrides": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "suites": [
+    {
+      "name": "motion-unittest",
+      "kind": "unittest",
+      "timeout": 900,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/96206dc4d584/acceptance/run_section15_regression.py",
+        "--worker",
+        "motion-unittest"
+      ]
+    },
+    {
+      "name": "flyer-unittest",
+      "kind": "unittest",
+      "timeout": 900,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/96206dc4d584/acceptance/run_section15_regression.py",
+        "--worker",
+        "flyer-unittest"
+      ]
+    },
+    {
+      "name": "offline-harness",
+      "kind": "unittest",
+      "timeout": 900,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/96206dc4d584/acceptance/run_section15_regression.py",
+        "--worker",
+        "offline-harness"
+      ]
+    },
+    {
+      "name": "motion-brand-engine",
+      "kind": "brand",
+      "timeout": 60,
+      "command": [
+        "node",
+        "skills/direct-mental-world-motion/scripts/brand_engine_test.cjs"
+      ]
+    },
+    {
+      "name": "flyer-brand-engine",
+      "kind": "brand",
+      "timeout": 60,
+      "command": [
+        "node",
+        "skills/design-mental-world-flyers/scripts/brand_engine_test.cjs"
+      ]
+    },
+    {
+      "name": "timing",
+      "kind": "json_checks",
+      "timeout": 120,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "skills/direct-mental-world-motion/scripts/timing_test.py"
+      ]
+    },
+    {
+      "name": "choreography",
+      "kind": "json_checks",
+      "timeout": 120,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "skills/direct-mental-world-motion/scripts/choreography_test.py"
+      ]
+    },
+    {
+      "name": "motion-skill-metadata",
+      "kind": "metadata",
+      "timeout": 30,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/home/agent/.codex/skills/oai/skill-creator/scripts/quick_validate.py",
+        "skills/direct-mental-world-motion"
+      ]
+    },
+    {
+      "name": "flyer-skill-metadata",
+      "kind": "metadata",
+      "timeout": 30,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/home/agent/.codex/skills/oai/skill-creator/scripts/quick_validate.py",
+        "skills/design-mental-world-flyers"
+      ]
+    }
+  ]
+}

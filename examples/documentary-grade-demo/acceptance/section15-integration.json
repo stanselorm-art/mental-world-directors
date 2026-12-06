@@ -1,0 +1,48 @@
+{
+  "schema": "mental-world-section15-integration/1",
+  "base_section14_commit": "beb97dd30be62182eb8fe1a79ec8dd35d1b263d6",
+  "applied_patch_sha256": "64c4cba9ddcbd10d0ddbe9bf8ba702a0128a37bff4aa3a58a8374a27444e5296",
+  "integrated_files": [
+    {
+      "path": "skills/direct-mental-world-motion/SKILL.md",
+      "sha256": "2326022e7f2af8ef0ea0793fc49c5b043159bf7fe04d589c03445d1a0b984482",
+      "matches_independently_tested_draft": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/references/documentary-grade.md",
+      "sha256": "2851d7910178302b32d7362ca9a82b7fc9562a519615cddd8fb51e22260ac4b1",
+      "matches_independently_tested_draft": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/references/production-qa.md",
+      "sha256": "38f7fe3760cbfed019a6e8e00cefea05d9ac639c6f6ced7dd4f1ab061a73efb5",
+      "matches_independently_tested_draft": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/references/quality-triage.md",
+      "sha256": "0bedb1d6f6f8c0ed0f359ee71efb50824809085b8c919b6463c3bb600bd61582",
+      "matches_independently_tested_draft": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/references/transition-grammar.md",
+      "sha256": "9e2caff509b15c846b8866fdcf70563ba78f2fe6c96c11797d51101752b69448",
+      "matches_independently_tested_draft": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/quality_triage.py",
+      "sha256": "ee14cd5731a052348aa32972aa8b95aa591c162184bfa312aa96c7fc531b01ca",
+      "matches_independently_tested_draft": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_quality_triage.py",
+      "sha256": "3a0de1ebfd245756d1595afc674e6630ef79761ed9f792f7cb459e704bbc0c05",
+      "matches_independently_tested_draft": true
+    }
+  ],
+  "final_movie_triage_used_identical_code": true,
+  "section14_preservation": {
+    "manifest_sha256": "67429c25f0cfc4117caf5cd60f69bd41ce7df920743cf3fe6002bab6e104298a",
+    "retained_artifacts_verified_unchanged": 322
+  },
+  "scope": "The Section15 final-movie scans ran in the isolated draft before integration. The seven integrated files and triage source are byte-identical. Full integrated regression results are recorded separately in tests-section15. The original Section14 proof and all media remain unchanged."
+}

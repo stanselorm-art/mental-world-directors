@@ -25,6 +25,12 @@ At dense formula counts, use stable eye position, shared material/color and prot
 
 Protected global headlines do not protect labels embedded in the scene. A mask can combine fragments of two correct labels into a false word or phrase. Inspect every frame of a risky label handoff; replace a whole baseline together, change reveal direction or protect the relevant text group. Choose the remedy for the actual composition, not a universal wipe direction. Ordinary intentional clipping is not automatically a defect. Keep numerical reveals synchronized to spoken cues, including incoming pre-roll. See `causal-contact-and-copy.md`.
 
+## Keep the operation visible after trimming
+
+For `passing`, record the incoming element's actual global motion interval and visible interval. Their intersection with the final boundary window must contain visible movement; a move completed entirely in render handles does not execute the transition the viewer sees. Intervals that only touch have no overlap. Keep the incoming element visible as part of the new composition after the handoff. Check the final encoded window, not only an untrimmed source clip or a keyframe graph.
+
+For `foreground_match_cut`, annotate a consistent material point on the actual final frames immediately before and at the cut. Run `quality_triage.py` with the evidence-bound observations in `quality-triage.md`; it flags a two-dimensional screen-position jump greater than 10% of the native frame width. This warning threshold is not a tolerance for the existing exact declared handoff state and does not permit smaller unexplained jumps. Preserve the exact position/velocity gate, then inspect the whole visible handoff. The helper cannot identify the hero for the reviewer or turn missing observations into approval.
+
 ## Inspect every actual handoff
 
 Create a boundary review record for every adjacent pair. Review a rendered window spanning outgoing action, transition and incoming settlement, through playback when available and frame samples before, within and after the handoff. Include enough intermediate frames to expose speed discontinuities and flashes; three isolated snapshots or a center-frame contact sheet cannot establish fluid motion. Check both sides at normal viewing speed when possible and inspect difficult frames closely. Record the actual evidence file/hash, time/frame window, review method, observations and fixes. If playback was unavailable, identify the sampled-frame coverage and leave pacing/listening claims unverified.

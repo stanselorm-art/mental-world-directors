@@ -131,6 +131,166 @@ class QualityTriageTests(unittest.TestCase):
 
     def codes(self, report=None): return {item["code"] for item in (report or self.report)["warnings"]}
 
+    def boundary_sample(self, frame, position):
+        path = self.frames / f"{frame:03}.png"
+        return {"frame": frame, "position": position,
+                "image": {"path": path.relative_to(self.root).as_posix(), "sha256": triage.digest(path),
+                          "render_sha256": triage.digest(self.video)}}
+
+    def match_observation(self):
+        return {"id": "matched-marker", "boundary_id": "B01", "anchor_description": "Marker center measured on the lossless diagnostic frames",
+                "outgoing": self.boundary_sample(19, [60.5, 67]),
+                "incoming": self.boundary_sample(20, [129.5, 69.5])}
+
+    def passing_fixture(self):
+        plan = deepcopy(self.plan)
+        plan["boundaries"][0]["operation"] = "passing"
+        plan["boundaries"][0]["handoff"].update(owner="S02", incoming_role="Incoming diagnostic marker", persists_until_frame=50)
+        record = {"id": "passing-marker", "boundary_id": "B01", "element_id": "diagnostic-marker", "owner": "S02",
+                  "anchor_description": "Marker center in the incoming pre-roll; numeric diagnostic only",
+                  "motion_start_frame": 18, "motion_end_frame": 20,
+                  "visible_start_frame": 18, "visible_end_frame": 22,
+                  "samples": [self.boundary_sample(18, [57.5, 67]), self.boundary_sample(19, [60.5, 67])]}
+        return plan, record
+
+    def test_actual_match_cut_positions_warn_without_waiving_existing_gate(self):
+        item = self.match_observation()
+        annotation = self.save_annotations("match-position", lambda d: d.update(match_cut_anchors=[item]))
+        report = triage.quality_triage(self.video, self.manifest, self.new_output("match-position"), annotations=annotation, ffmpeg=FFMPEG)
+        self.assertIn("match_cut_anchor_jump", self.codes(report))
+        measured = report["annotated_checks"]["match_cut_anchors"]["measurements"][0]
+        self.assertGreater(measured["distance_frame_widths"], .4)
+        self.assertEqual(report["decode"]["transition_frame_images_verified"], 2)
+        self.assertIsNone(report["quality_pass"])
+        # A small declared handoff reset still fails the original exact gate,
+        # independently of whether a screen-position warning exceeds ten percent.
+        changed = deepcopy(self.plan)
+        changed["boundaries"][0]["handoff"]["in_state"]["x"] += .01
+        self.assertEqual(triage.validate_design(changed)["status"], "invalid")
+
+    def test_match_cut_threshold_is_strict_and_uses_both_native_pixel_axes(self):
+        for delta, warned in (([15.9, 0], False), ([16, 0], False), ([16.001, 0], True), ([12, 12], True)):
+            with self.subTest(delta=delta):
+                item = self.match_observation()
+                item["outgoing"]["position"] = [40, 40]
+                item["incoming"]["position"] = [40 + delta[0], 40 + delta[1]]
+                scopes, warnings = triage._transition_findings({"match_cut_anchors": [item]}, self.plan, 160)
+                self.assertEqual(any(w["code"] == "match_cut_anchor_jump" for w in warnings), warned)
+                self.assertEqual(scopes["match_cut_anchors"]["measurements"][0]["threshold_frame_widths"], .10)
+
+    def test_missing_and_empty_boundary_observations_remain_unverified(self):
+        for data in ({}, {"match_cut_anchors": []}):
+            scopes, _ = triage._transition_findings(data, self.plan, 160)
+            self.assertEqual(scopes["match_cut_anchors"]["status"], "unverified")
+            self.assertEqual(scopes["match_cut_anchors"]["missing_boundary_ids"], ["B01"])
+            self.assertEqual(scopes["passing_motion"]["status"], "not_applicable")
+
+    def test_missing_operation_remains_a_failed_design_gate_not_a_triage_crash(self):
+        plan = deepcopy(self.plan)
+        plan["boundaries"][0].pop("operation")
+        manifest = self.root / "missing-operation-plan.json"; manifest.write_text(json.dumps(plan))
+        report = triage.quality_triage(self.video, manifest, self.new_output("missing-operation"), ffmpeg=FFMPEG)
+        self.assertEqual(report["existing_shot_design_plan_gate"]["status"], "invalid")
+        self.assertIn("existing_design_gate_failed", self.codes(report))
+        self.assertIsNone(report["quality_pass"])
+
+    def test_transition_observation_integrity_errors_fail_before_decode(self):
+        item = self.match_observation()
+        changes = [lambda d: d["match_cut_anchors"][0].update(boundary_id="missing"),
+                   lambda d: d["match_cut_anchors"].append({**deepcopy(item), "id": "same-boundary"}),
+                   lambda d: d["match_cut_anchors"][0]["outgoing"].update(frame=18),
+                   lambda d: d["match_cut_anchors"][0]["incoming"].update(position=[160, 40]),
+                   lambda d: d["match_cut_anchors"][0]["incoming"].update(position=[True, 40]),
+                   lambda d: d["match_cut_anchors"][0]["incoming"]["image"].update(sha256="0" * 64),
+                   lambda d: d["match_cut_anchors"][0]["incoming"]["image"].update(render_sha256="0" * 64),
+                   lambda d: d["match_cut_anchors"][0]["incoming"]["image"].update(path="../escape.png")]
+        for index, change in enumerate(changes):
+            def update(data):
+                data["match_cut_anchors"] = [deepcopy(item)]
+                change(data)
+            annotation = self.save_annotations("bad-transition-" + str(index), update)
+            with self.subTest(index=index), self.assertRaises(ValueError):
+                triage._annotations(annotation, triage.digest(self.video), triage.plan_digest(self.plan), Fraction(10), self.plan, self.size)
+        image = self.root / "small-frame.png"; Image.new("RGB", (80, 48)).save(image)
+        def wrong_size(data):
+            data["match_cut_anchors"] = [deepcopy(item)]
+            data["match_cut_anchors"][0]["incoming"]["image"].update(path=image.name, sha256=triage.digest(image))
+        annotation = self.save_annotations("wrong-frame-size", wrong_size)
+        with self.assertRaisesRegex(ValueError, "native-size"):
+            triage._annotations(annotation, triage.digest(self.video), triage.plan_digest(self.plan), Fraction(10), self.plan, self.size)
+
+    def test_valid_hash_cannot_bind_a_different_picture_to_the_cut_frame(self):
+        item = self.match_observation()
+        item["incoming"]["image"] = deepcopy(item["outgoing"]["image"])
+        annotation = self.save_annotations("wrong-frame-pixels", lambda d: d.update(match_cut_anchors=[item]))
+        output = self.new_output("wrong-frame-pixels")
+        with self.assertRaisesRegex(ValueError, "does not match decoded final-movie frame 20"):
+            triage.quality_triage(self.video, self.manifest, output, annotations=annotation, ffmpeg=FFMPEG)
+        self.assertFalse(output.exists())
+
+    def test_h264_native_extractor_images_work_as_transition_evidence(self):
+        movie = self.root / "transition-h264.mp4"
+        self.encode(movie, codec="libx264")
+        evidence = self.root / "transition-native-evidence"
+        command = [sys.executable, str(ROOT / "scripts/extract_review_evidence.py"), str(movie), str(self.manifest),
+                   "--out", str(evidence), "--full-resolution", "--ffmpeg", FFMPEG]
+        result = subprocess.run(command, capture_output=True, text=True, timeout=30)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        frames = {item["frame"]: item for item in json.loads((evidence / "index.json").read_text())["frames"]}
+        item = self.match_observation()
+        for side in ("outgoing", "incoming"):
+            record = frames[item[side]["frame"]]
+            item[side]["image"] = {"path": (evidence / record["file"]).relative_to(self.root).as_posix(),
+                                   "sha256": record["sha256"], "render_sha256": triage.digest(movie)}
+        annotation = self.save_annotations("h264-transition", lambda d: d.update(video_sha256=triage.digest(movie), match_cut_anchors=[item]))
+        report = triage.quality_triage(movie, self.manifest, self.new_output("h264-transition"), annotations=annotation, ffmpeg=FFMPEG)
+        self.assertEqual(report["decode"]["transition_frame_images_verified"], 2)
+        self.assertIn("match_cut_anchor_jump", self.codes(report))
+        self.assertIsNone(report["quality_pass"])
+
+    def test_passing_motion_is_verified_on_the_visible_final_boundary(self):
+        plan, item = self.passing_fixture()
+        manifest = self.root / "passing-plan.json"; manifest.write_text(json.dumps(plan))
+        annotation = self.save_annotations("passing-visible", lambda d: d.update(plan_sha256=triage.plan_digest(plan), passing_motion=[item]))
+        report = triage.quality_triage(self.video, manifest, self.new_output("passing-visible"), annotations=annotation, ffmpeg=FFMPEG)
+        measured = report["annotated_checks"]["passing_motion"]["measurements"][0]
+        self.assertEqual(measured["overlap_interval"], [18, 20])
+        self.assertEqual(measured["annotated_displacement_pixels"], 3)
+        self.assertTrue(measured["visible_motion_observed"])
+        self.assertNotIn("passing_motion_outside_visible_boundary", self.codes(report))
+        self.assertEqual(report["decode"]["transition_frame_images_verified"], 2)
+        self.assertIsNone(report["quality_pass"])
+
+    def test_passing_handles_endpoint_touch_and_stationary_samples_do_not_pass(self):
+        plan, original = self.passing_fixture()
+        for motion, visible, code in (([-8, -1], [18, 22], "passing_motion_outside_visible_boundary"),
+                                      ([10, 18], [18, 22], "passing_motion_outside_visible_boundary"),
+                                      ([18, 20], [20, 22], "passing_motion_outside_visible_boundary"),
+                                      ([18, 22], [18, 22], "passing_motion_not_observed")):
+            with self.subTest(motion=motion, visible=visible):
+                item = deepcopy(original)
+                item.update(motion_start_frame=motion[0], motion_end_frame=motion[1],
+                            visible_start_frame=visible[0], visible_end_frame=visible[1], samples=[])
+                if code == "passing_motion_not_observed":
+                    item["samples"] = [self.boundary_sample(20, [129.5, 69.5]), self.boundary_sample(21, [129.5, 69.5])]
+                scopes, warnings = triage._transition_findings({"passing_motion": [item]}, plan, 160)
+                self.assertIn(code, {warning["code"] for warning in warnings})
+                self.assertFalse(scopes["passing_motion"]["measurements"][0]["visible_motion_observed"])
+
+    def test_passing_requires_incoming_owner_actual_operation_and_global_frames(self):
+        plan, item = self.passing_fixture()
+        for index, change in enumerate((lambda row: row.update(owner="S01"),
+                                        lambda row: row.update(motion_start_frame=True),
+                                        lambda row: row["samples"][0].update(frame=0),
+                                        lambda row: row["samples"].reverse())):
+            row = deepcopy(item); change(row)
+            annotation = self.save_annotations("invalid-passing-" + str(index), lambda d: d.update(plan_sha256=triage.plan_digest(plan), passing_motion=[row]))
+            with self.subTest(index=index), self.assertRaises(ValueError):
+                triage._annotations(annotation, triage.digest(self.video), triage.plan_digest(plan), Fraction(10), plan, self.size)
+        annotation = self.save_annotations("wrong-operation", lambda d: d.update(passing_motion=[item]))
+        with self.assertRaisesRegex(ValueError, "actual passing"):
+            triage._annotations(annotation, triage.digest(self.video), triage.plan_digest(self.plan), Fraction(10), self.plan, self.size)
+
     def test_all_native_frames_and_exact_pts_are_audited(self):
         report = self.report
         self.assertEqual(report["status"], "triage_only")

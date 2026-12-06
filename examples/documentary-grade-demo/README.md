@@ -125,3 +125,5 @@ The pipeline tests perform real offline preparation, native style rendering, sam
 ## Recorded acceptance run
 
 See [Section 14 execution and limits](acceptance/SECTION14_ACCEPTANCE.md) for the two actual 1080p films, retained audio, final native-frame gate results, nine-category rubrics and 519 passing tests/checks. The [evidence packet guide](acceptance/README.md) explains exact-byte provenance and how to re-extract native images from the retained MP4s. The generated reports remain unchanged; later manual reviews are separate files.
+
+[Section 15 production lessons](acceptance/SECTION15_ACCEPTANCE.md) records the integrated transition checks against those same movies and links the complete post-integration test run.

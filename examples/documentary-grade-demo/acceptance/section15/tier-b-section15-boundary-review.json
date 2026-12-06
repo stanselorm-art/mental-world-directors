@@ -1,0 +1,287 @@
+{
+  "schema": "mental-world-section15-boundary-review/1",
+  "tier": "B",
+  "reviewed_utc": "2026-12-06T21:29:52.382357+00:00",
+  "reviewer": "/root/section15_design (assistant native-frame visual inspection)",
+  "movie": {
+    "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/film.mp4",
+    "sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+  },
+  "native_evidence_index": {
+    "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/index.json",
+    "sha256": "c905c065faaabc813fe45eca51b4cbd3837a00f17db39bbb9c205afbeee519f0"
+  },
+  "scope": "sampled_frames",
+  "continuous_playback_reviewed": false,
+  "audio_listened": false,
+  "boundaries": [
+    {
+      "id": "B04",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "/root/section15_design (assistant native-frame visual inspection)",
+      "inspected_frame_ids": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "observation": "Every native frame in the requested 111–118 window was inspected. The incoming gold jamb advances visibly rightward on delivered frames 113–118, exposing the workshop scene behind it. No blank edge flash appears. The incoming architecture and jamb persist at frame 118. The jamb has stepped translucent shoulders consistent with sparse temporal sampling; these are retained as a visible limitation, not represented as verified playback smoothness.",
+      "copy_observation": "'seven desks' is intact at 111, fades as complete words at 112 and is absent before the jamb crosses its former area. 'workshop' appears intact at 118. No partial word is split across the inspected transition.",
+      "samples": [
+        {
+          "frame": 111,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000111.png",
+          "sha256": "3208bc1a7a43c3a2458898e7746c8f1f5ac65ffedb516a7aa7db429b87be788c",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "Intact ivory 'seven desks' at left with gold underline; seven desks and an ivory record remain coherent on the right. No blank edge or clipped essential copy."
+        },
+        {
+          "frame": 112,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000112.png",
+          "sha256": "a3a60695798b967ab58e22eb434226ca0b6556bac08c8d3627f95f0c053bc18b",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "The complete words 'seven desks' fade to low opacity; no split glyphs. The outgoing desks and record remain coherent before the jamb enters."
+        },
+        {
+          "frame": 113,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000113.png",
+          "sha256": "397897df12336d294d1b654f5e0cc5b62f107dda4dfd0b799e23cd8e179cd8c8",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "The full-height gold jamb enters at the left with a narrow bright trim and translucent shoulders. Copy is absent. A sliver of incoming blue route appears at bottom left; no blank flash."
+        },
+        {
+          "frame": 114,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000114.png",
+          "sha256": "0f16b81bef16c67c61e1865c10e52b41757836ab9e45cd33a8e23211bc5154a2",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "The gold jamb has moved right into the left quarter. The blue route is revealed behind it at bottom left while outgoing desks remain to the right. No essential text crosses the boundary."
+        },
+        {
+          "frame": 115,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000115.png",
+          "sha256": "de013910f7f6579edb5ebc68f2e327db0121a71b0cde3f649a135cd52ece5e37",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "The jamb continues rightward toward the centre; incoming dark teal plane and blue route replace the outgoing scene on the left while desks remain on the right. Continuous covered edge, no blank stripe."
+        },
+        {
+          "frame": 116,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000116.png",
+          "sha256": "3a23143b63b2a685fa099bcf436bd81317c4fddc6d648214c4c4d43d9fec3c73",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "The jamb is right of centre. Incoming blue route and a bottom-cropped gold paper appear behind it; outgoing desks and upper-right record remain ahead. The gold trim stays visible."
+        },
+        {
+          "frame": 117,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000117.png",
+          "sha256": "ab83052c2ba218b7698f1ee14a2e5526446fc1d168d4a0c3bd86bd351ed8518d",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "The jamb reaches the right quarter and reveals the incoming ivory workshop facade, blue windows and gold roof. The outgoing upper-right record and final desk remain ahead of the edge; translucent shoulders are visible."
+        },
+        {
+          "frame": 118,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000118.png",
+          "sha256": "b34eb92c411654dc59e628d3c74f1ec08da79d587db397e91500dd97e1535dcb",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "The incoming ivory workshop facade, four blue window panes, doorway and gold roof are established at right, with intact low-opacity 'workshop' at left. The jamb persists at the extreme right edge. No blank edge flash or essential copy clipping."
+        }
+      ]
+    },
+    {
+      "id": "B08",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "/root/section15_design (assistant native-frame visual inspection)",
+      "inspected_frame_ids": [
+        232,
+        233,
+        234,
+        235
+      ],
+      "observation": "Every native frame in the requested 232–235 window was inspected. The ivory record remains visibly stable across the 233→234 cut while the surrounding blue-paper scene changes to subdued network cards. The same identified record feature is measurable on the exact final outgoing and first incoming frames. No blank edge flash, duplicate record or visible positional jump is present.",
+      "copy_observation": "'replaced' is complete at 232 and 233. 'shared record' replaces it as two complete, readable words at 234 and remains intact at 235. The cut does not splice glyphs.",
+      "samples": [
+        {
+          "frame": 232,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000232.png",
+          "sha256": "d618ca93806911667cdfa19e25d69ad54a17af93b35eeca127fdbecf26152868",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "Intact 'replaced' at upper left; five blue paper forms feed gold connector lines toward the ivory record at right. The identified record feature is fully visible and clear of the frame edge."
+        },
+        {
+          "frame": 233,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000233.png",
+          "sha256": "7cd329a5fc41bd5edd6eda5b67aacc110138d8b587cba7958b861168a451dfc0",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "Outgoing final frame retains complete 'replaced', blue papers and the record in the same position/scale/rotation as frame 232. The measured record feature is fully visible."
+        },
+        {
+          "frame": 234,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000234.png",
+          "sha256": "7a3dca1ce3c7cab9f7017cd52ac8eee13f9401124b5612664966dec2f76589e3",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "Incoming first frame changes the left content to intact 'shared record' and four subdued network cards. The ivory record and its identified feature retain their position/scale/rotation across the cut; no edge flash or duplicate record is visible."
+        },
+        {
+          "frame": 235,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000235.png",
+          "sha256": "05e1d1a61428d3d2d9ea6f75ac826be9a6784b8e9264b7a9a54e1671e708eb41",
+          "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+          "observation": "The 'shared record' words remain intact and readable, the four network cards remain coherent and the ivory record stays in place. No broken edge or clipping of the record is visible."
+        }
+      ]
+    }
+  ],
+  "limitations": [
+    "These are attributed visual decisions for the listed native frames only; they do not establish an overall movie or aesthetic pass.",
+    "No continuous realtime playback or listening was performed by this reviewer.",
+    "The passing edge has visible stepped translucent shoulders. Its temporal smoothness at normal playback is not verified.",
+    "Feature positions are estimates from manually selected, visually identified regions; colour masks do not automatically prove semantic identity."
+  ],
+  "measurements": [
+    {
+      "frame": 113,
+      "kind": "passing_jamb_trim",
+      "native_row": 50,
+      "search_x_inclusive": [
+        68,
+        148
+      ],
+      "qualified_x_extent_inclusive": [
+        102,
+        113
+      ],
+      "qualified_pixels": 12,
+      "position": [
+        107.5,
+        50
+      ]
+    },
+    {
+      "frame": 114,
+      "kind": "passing_jamb_trim",
+      "native_row": 50,
+      "search_x_inclusive": [
+        420,
+        500
+      ],
+      "qualified_x_extent_inclusive": [
+        456,
+        466
+      ],
+      "qualified_pixels": 11,
+      "position": [
+        461.0,
+        50
+      ]
+    },
+    {
+      "frame": 115,
+      "kind": "passing_jamb_trim",
+      "native_row": 50,
+      "search_x_inclusive": [
+        773,
+        853
+      ],
+      "qualified_x_extent_inclusive": [
+        807,
+        819
+      ],
+      "qualified_pixels": 13,
+      "position": [
+        813.0,
+        50
+      ]
+    },
+    {
+      "frame": 116,
+      "kind": "passing_jamb_trim",
+      "native_row": 50,
+      "search_x_inclusive": [
+        1126,
+        1206
+      ],
+      "qualified_x_extent_inclusive": [
+        1160,
+        1171
+      ],
+      "qualified_pixels": 12,
+      "position": [
+        1165.5,
+        50
+      ]
+    },
+    {
+      "frame": 117,
+      "kind": "passing_jamb_trim",
+      "native_row": 50,
+      "search_x_inclusive": [
+        1478,
+        1558
+      ],
+      "qualified_x_extent_inclusive": [
+        1512,
+        1524
+      ],
+      "qualified_pixels": 13,
+      "position": [
+        1518.0,
+        50
+      ]
+    },
+    {
+      "frame": 233,
+      "kind": "match_cut_record_feature",
+      "feature": "blue circular seal at the lower right of the ivory folded-corner record",
+      "roi_xyxy_half_open": [
+        1490,
+        810,
+        1610,
+        920
+      ],
+      "qualified_pixels": 4069,
+      "qualified_bbox_inclusive": [
+        1510,
+        826,
+        1581,
+        897
+      ],
+      "position": [
+        1545.73507,
+        861.774638
+      ]
+    },
+    {
+      "frame": 234,
+      "kind": "match_cut_record_feature",
+      "feature": "blue circular seal at the lower right of the ivory folded-corner record",
+      "roi_xyxy_half_open": [
+        1490,
+        810,
+        1610,
+        920
+      ],
+      "qualified_pixels": 4069,
+      "qualified_bbox_inclusive": [
+        1510,
+        826,
+        1581,
+        897
+      ],
+      "position": [
+        1545.739248,
+        861.719587
+      ]
+    }
+  ],
+  "original_review_artifacts_sha256": {
+    "annotations.json": "88dadc0a78da34a99d98565fbad23e9faf18ed450e6b2ba88c10c98aec0e65a8",
+    "triage.json": "5ecba5be1442ea86e669f58b74e755625881eacd6dee7958f294b1261d8feb1f",
+    "report.json": "0d1da663f642c55343568607b13809a892939a4dcfd8552e6282dfeac117bc38",
+    "self-score.json": "fba8a5ef55897cc0964989e4dbc253de8045b31a7964ef6febda68da11c24b15"
+  }
+}

@@ -165,9 +165,11 @@ Use the interpreter from your virtual environment (`.venv/bin/python` or `.\.ven
 
 In Blender, generate any Pillow/NumPy textures in **system Python first**. The Blender script loads image files; it does not install packages into Blender's bundled Python. Render in bounded picture passes of no more than 60 seconds, and retain source hashes and intermediate files. Longer projects use multiple passes; resource limits are reported rather than bypassed with a lower unannounced resolution.
 
-### Recorded Section 14 acceptance
+### Recorded acceptance and production lessons
 
 The [executed acceptance packet](examples/documentary-grade-demo/acceptance/SECTION14_ACCEPTANCE.md) retains both actual 1080p demo movies, four shared stems, native-frame observations, audio measurements and regression results. Tier B ran in a fresh project with network and optional tools denied; Tier A used actual Blender plates in the same execution host. Both final evidence gates are valid in their stated sampled-frame scope. Sparse motion blur, contrast warnings and unverified playback/listening remain disclosed; no overall artistic pass is claimed.
+
+[Section 15](examples/documentary-grade-demo/acceptance/SECTION15_ACCEPTANCE.md) adds final-frame checks for visible passing motion and match-cut position jumps, plus the production lighting and local-tool rules. Its separate evidence packet preserves the Section 14 movies and reports.
 
 ### Asset folders and no-connector policy
 

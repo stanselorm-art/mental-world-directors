@@ -1,0 +1,734 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/workspace/scratch/96206dc4d584/acceptance/tier-b/film.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.103
+  Duration: 00:00:14.54, start: 0.000000, bitrate: 28710 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 28438 kb/s, 24 fps, 24 tbr, 12288 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 265 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (h264 (native) -> rawvideo (native))
+[showinfo@triage @ 0x7fa2680019c0] config in time_base: 1/12288, frame_rate: 24/1
+[showinfo@triage @ 0x7fa2680019c0] config out time_base: 0/0, frame_rate: 0/0
+[showinfo@triage @ 0x7fa2680019c0] n:   0 pts:      0 pts_time:0       duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:1 type:I 
+[showinfo@triage @ 0x7fa2680019c0]   side data - H.26[45] User Data Unregistered SEI message: UUID=dc45e9bd-e6d9-48b7-962c-d820d923eeef
+[showinfo@triage @ 0x7fa2680019c0] User Data=78323634202d20636f7265203136342072333130382033316531396639202d20482e3236342f4d5045472d342041564320636f646563202d20436f70796c65667420323030332d32303233202d20687474703a2f2f7777772e766964656f6c616e2e6f72672f783236342e68746d6c202d206f7074696f6e733a2063616261633d31207265663d33206465626c6f636b3d313a303a3020616e616c7973653d3078333a3078313133206d653d686578207375626d653d37207073793d31207073795f72643d312e30303a302e3030206d697865645f7265663d31206d655f72616e67653d3136206368726f6d615f6d653d31207472656c6c69733d31203878386463743d312063716d3d3020646561647a6f6e653d32312c313120666173745f70736b69703d31206368726f6d615f71705f6f66667365743d2d3220746872656164733d3133206c6f6f6b61686561645f746872656164733d3220736c696365645f746872656164733d30206e723d3020646563696d6174653d3120696e7465726c616365643d3020626c757261795f636f6d7061743d3020636f6e73747261696e65645f696e7472613d3020626672616d65733d3320625f707972616d69643d3220625f61646170743d3120625f626961733d30206469726563743d3120776569676874623d31206f70656e5f676f703d3020776569676874703d32206b6579696e743d323530206b6579696e745f6d696e3d3234207363656e656375743d343020696e7472615f726566726573683d302072635f6c6f6f6b61686561643d34302072633d637266206d62747265653d31206372663d31362e302071636f6d703d302e36302071706d696e3d302071706d61783d3639207170737465703d342069705f726174696f3d312e34302061713d313a312e303000
+[showinfo@triage @ 0x7fa2680019c0] 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+Output #0, rawvideo, to 'pipe:1':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf61.7.103
+  Stream #0:0(und): Video: rawvideo (RGB[24] / 0x18424752), rgb24(pc, gbr/bt709/bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], q=2-31, 1194393 kb/s, 24 fps, 24 tbn (default)
+      Metadata:
+        handler_name    : VideoHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 rawvideo
+[showinfo@triage @ 0x7fa2680019c0] n:   1 pts:    512 pts_time:0.0416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:   2 pts:   1024 pts_time:0.0833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:   3 pts:   1536 pts_time:0.125   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:   4 pts:   2048 pts_time:0.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:   5 pts:   2560 pts_time:0.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:   6 pts:   3072 pts_time:0.25    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:   7 pts:   3584 pts_time:0.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:   8 pts:   4096 pts_time:0.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:   9 pts:   4608 pts_time:0.375   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  10 pts:   5120 pts_time:0.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  11 pts:   5632 pts_time:0.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  12 pts:   6144 pts_time:0.5     duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  13 pts:   6656 pts_time:0.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  14 pts:   7168 pts_time:0.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  15 pts:   7680 pts_time:0.625   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  16 pts:   8192 pts_time:0.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  17 pts:   8704 pts_time:0.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  18 pts:   9216 pts_time:0.75    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  19 pts:   9728 pts_time:0.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  20 pts:  10240 pts_time:0.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  21 pts:  10752 pts_time:0.875   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  22 pts:  11264 pts_time:0.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  23 pts:  11776 pts_time:0.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  24 pts:  12288 pts_time:1       duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  25 pts:  12800 pts_time:1.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  26 pts:  13312 pts_time:1.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  27 pts:  13824 pts_time:1.125   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  28 pts:  14336 pts_time:1.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:1 type:I 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  29 pts:  14848 pts_time:1.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  30 pts:  15360 pts_time:1.25    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  31 pts:  15872 pts_time:1.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  32 pts:  16384 pts_time:1.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  33 pts:  16896 pts_time:1.375   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  34 pts:  17408 pts_time:1.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  35 pts:  17920 pts_time:1.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  36 pts:  18432 pts_time:1.5     duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  37 pts:  18944 pts_time:1.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  38 pts:  19456 pts_time:1.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  39 pts:  19968 pts_time:1.625   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  40 pts:  20480 pts_time:1.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  41 pts:  20992 pts_time:1.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  42 pts:  21504 pts_time:1.75    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  43 pts:  22016 pts_time:1.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  44 pts:  22528 pts_time:1.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  45 pts:  23040 pts_time:1.875   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  46 pts:  23552 pts_time:1.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  47 pts:  24064 pts_time:1.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  48 pts:  24576 pts_time:2       duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  49 pts:  25088 pts_time:2.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  50 pts:  25600 pts_time:2.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  51 pts:  26112 pts_time:2.125   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  52 pts:  26624 pts_time:2.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  53 pts:  27136 pts_time:2.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  54 pts:  27648 pts_time:2.25    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  55 pts:  28160 pts_time:2.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  56 pts:  28672 pts_time:2.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  57 pts:  29184 pts_time:2.375   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  58 pts:  29696 pts_time:2.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  59 pts:  30208 pts_time:2.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  60 pts:  30720 pts_time:2.5     duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  61 pts:  31232 pts_time:2.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  62 pts:  31744 pts_time:2.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  63 pts:  32256 pts_time:2.625   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  64 pts:  32768 pts_time:2.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  65 pts:  33280 pts_time:2.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  66 pts:  33792 pts_time:2.75    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  67 pts:  34304 pts_time:2.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  68 pts:  34816 pts_time:2.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  69 pts:  35328 pts_time:2.875   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  70 pts:  35840 pts_time:2.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  71 pts:  36352 pts_time:2.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  72 pts:  36864 pts_time:3       duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  73 pts:  37376 pts_time:3.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  74 pts:  37888 pts_time:3.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  75 pts:  38400 pts_time:3.125   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  76 pts:  38912 pts_time:3.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  77 pts:  39424 pts_time:3.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  78 pts:  39936 pts_time:3.25    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  79 pts:  40448 pts_time:3.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  80 pts:  40960 pts_time:3.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  81 pts:  41472 pts_time:3.375   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  82 pts:  41984 pts_time:3.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  83 pts:  42496 pts_time:3.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  84 pts:  43008 pts_time:3.5     duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  85 pts:  43520 pts_time:3.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  86 pts:  44032 pts_time:3.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  87 pts:  44544 pts_time:3.625   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  88 pts:  45056 pts_time:3.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  89 pts:  45568 pts_time:3.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  90 pts:  46080 pts_time:3.75    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  91 pts:  46592 pts_time:3.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  92 pts:  47104 pts_time:3.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  93 pts:  47616 pts_time:3.875   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  94 pts:  48128 pts_time:3.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  95 pts:  48640 pts_time:3.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  96 pts:  49152 pts_time:4       duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  97 pts:  49664 pts_time:4.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  98 pts:  50176 pts_time:4.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n:  99 pts:  50688 pts_time:4.125   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 100 pts:  51200 pts_time:4.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 101 pts:  51712 pts_time:4.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 102 pts:  52224 pts_time:4.25    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 103 pts:  52736 pts_time:4.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 104 pts:  53248 pts_time:4.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 105 pts:  53760 pts_time:4.375   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 106 pts:  54272 pts_time:4.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 107 pts:  54784 pts_time:4.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 108 pts:  55296 pts_time:4.5     duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 109 pts:  55808 pts_time:4.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 110 pts:  56320 pts_time:4.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 111 pts:  56832 pts_time:4.625   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 112 pts:  57344 pts_time:4.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 113 pts:  57856 pts_time:4.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 114 pts:  58368 pts_time:4.75    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 115 pts:  58880 pts_time:4.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 116 pts:  59392 pts_time:4.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 117 pts:  59904 pts_time:4.875   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 118 pts:  60416 pts_time:4.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 119 pts:  60928 pts_time:4.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 120 pts:  61440 pts_time:5       duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 121 pts:  61952 pts_time:5.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 122 pts:  62464 pts_time:5.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 123 pts:  62976 pts_time:5.125   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 124 pts:  63488 pts_time:5.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 125 pts:  64000 pts_time:5.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 126 pts:  64512 pts_time:5.25    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 127 pts:  65024 pts_time:5.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 128 pts:  65536 pts_time:5.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 129 pts:  66048 pts_time:5.375   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 130 pts:  66560 pts_time:5.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 131 pts:  67072 pts_time:5.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 132 pts:  67584 pts_time:5.5     duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 133 pts:  68096 pts_time:5.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 134 pts:  68608 pts_time:5.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 135 pts:  69120 pts_time:5.625   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 136 pts:  69632 pts_time:5.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 137 pts:  70144 pts_time:5.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 138 pts:  70656 pts_time:5.75    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 139 pts:  71168 pts_time:5.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 140 pts:  71680 pts_time:5.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 141 pts:  72192 pts_time:5.875   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 142 pts:  72704 pts_time:5.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 143 pts:  73216 pts_time:5.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 144 pts:  73728 pts_time:6       duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 145 pts:  74240 pts_time:6.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 146 pts:  74752 pts_time:6.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 147 pts:  75264 pts_time:6.125   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 148 pts:  75776 pts_time:6.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 149 pts:  76288 pts_time:6.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 150 pts:  76800 pts_time:6.25    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 151 pts:  77312 pts_time:6.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 152 pts:  77824 pts_time:6.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 153 pts:  78336 pts_time:6.375   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:1 type:I 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 154 pts:  78848 pts_time:6.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 155 pts:  79360 pts_time:6.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 156 pts:  79872 pts_time:6.5     duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 157 pts:  80384 pts_time:6.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 158 pts:  80896 pts_time:6.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 159 pts:  81408 pts_time:6.625   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 160 pts:  81920 pts_time:6.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 161 pts:  82432 pts_time:6.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 162 pts:  82944 pts_time:6.75    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 163 pts:  83456 pts_time:6.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 164 pts:  83968 pts_time:6.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 165 pts:  84480 pts_time:6.875   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 166 pts:  84992 pts_time:6.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 167 pts:  85504 pts_time:6.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 168 pts:  86016 pts_time:7       duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 169 pts:  86528 pts_time:7.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 170 pts:  87040 pts_time:7.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 171 pts:  87552 pts_time:7.125   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 172 pts:  88064 pts_time:7.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 173 pts:  88576 pts_time:7.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 174 pts:  89088 pts_time:7.25    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 175 pts:  89600 pts_time:7.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 176 pts:  90112 pts_time:7.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 177 pts:  90624 pts_time:7.375   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 178 pts:  91136 pts_time:7.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 179 pts:  91648 pts_time:7.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 180 pts:  92160 pts_time:7.5     duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 181 pts:  92672 pts_time:7.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 182 pts:  93184 pts_time:7.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 183 pts:  93696 pts_time:7.625   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 184 pts:  94208 pts_time:7.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 185 pts:  94720 pts_time:7.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 186 pts:  95232 pts_time:7.75    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 187 pts:  95744 pts_time:7.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 188 pts:  96256 pts_time:7.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 189 pts:  96768 pts_time:7.875   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 190 pts:  97280 pts_time:7.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 191 pts:  97792 pts_time:7.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 192 pts:  98304 pts_time:8       duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 193 pts:  98816 pts_time:8.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 194 pts:  99328 pts_time:8.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 195 pts:  99840 pts_time:8.125   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 196 pts: 100352 pts_time:8.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 197 pts: 100864 pts_time:8.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:1 type:I 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 198 pts: 101376 pts_time:8.25    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 199 pts: 101888 pts_time:8.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 200 pts: 102400 pts_time:8.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 201 pts: 102912 pts_time:8.375   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 202 pts: 103424 pts_time:8.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 203 pts: 103936 pts_time:8.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 204 pts: 104448 pts_time:8.5     duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 205 pts: 104960 pts_time:8.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 206 pts: 105472 pts_time:8.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 207 pts: 105984 pts_time:8.625   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 208 pts: 106496 pts_time:8.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 209 pts: 107008 pts_time:8.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 210 pts: 107520 pts_time:8.75    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 211 pts: 108032 pts_time:8.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 212 pts: 108544 pts_time:8.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 213 pts: 109056 pts_time:8.875   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 214 pts: 109568 pts_time:8.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 215 pts: 110080 pts_time:8.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 216 pts: 110592 pts_time:9       duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 217 pts: 111104 pts_time:9.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 218 pts: 111616 pts_time:9.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 219 pts: 112128 pts_time:9.125   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 220 pts: 112640 pts_time:9.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 221 pts: 113152 pts_time:9.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 222 pts: 113664 pts_time:9.25    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 223 pts: 114176 pts_time:9.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 224 pts: 114688 pts_time:9.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 225 pts: 115200 pts_time:9.375   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 226 pts: 115712 pts_time:9.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 227 pts: 116224 pts_time:9.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 228 pts: 116736 pts_time:9.5     duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 229 pts: 117248 pts_time:9.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 230 pts: 117760 pts_time:9.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 231 pts: 118272 pts_time:9.625   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 232 pts: 118784 pts_time:9.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 233 pts: 119296 pts_time:9.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 234 pts: 119808 pts_time:9.75    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:1 type:I 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 235 pts: 120320 pts_time:9.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 236 pts: 120832 pts_time:9.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 237 pts: 121344 pts_time:9.875   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 238 pts: 121856 pts_time:9.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 239 pts: 122368 pts_time:9.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 240 pts: 122880 pts_time:10      duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 241 pts: 123392 pts_time:10.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 242 pts: 123904 pts_time:10.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 243 pts: 124416 pts_time:10.125  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 244 pts: 124928 pts_time:10.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 245 pts: 125440 pts_time:10.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 246 pts: 125952 pts_time:10.25   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 247 pts: 126464 pts_time:10.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 248 pts: 126976 pts_time:10.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 249 pts: 127488 pts_time:10.375  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 250 pts: 128000 pts_time:10.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 251 pts: 128512 pts_time:10.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 252 pts: 129024 pts_time:10.5    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 253 pts: 129536 pts_time:10.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 254 pts: 130048 pts_time:10.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 255 pts: 130560 pts_time:10.625  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 256 pts: 131072 pts_time:10.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 257 pts: 131584 pts_time:10.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 258 pts: 132096 pts_time:10.75   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 259 pts: 132608 pts_time:10.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 260 pts: 133120 pts_time:10.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 261 pts: 133632 pts_time:10.875  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 262 pts: 134144 pts_time:10.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 263 pts: 134656 pts_time:10.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 264 pts: 135168 pts_time:11      duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 265 pts: 135680 pts_time:11.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 266 pts: 136192 pts_time:11.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 267 pts: 136704 pts_time:11.125  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 268 pts: 137216 pts_time:11.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 269 pts: 137728 pts_time:11.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 270 pts: 138240 pts_time:11.25   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 271 pts: 138752 pts_time:11.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 272 pts: 139264 pts_time:11.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 273 pts: 139776 pts_time:11.375  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 274 pts: 140288 pts_time:11.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 275 pts: 140800 pts_time:11.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 276 pts: 141312 pts_time:11.5    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 277 pts: 141824 pts_time:11.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 278 pts: 142336 pts_time:11.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 279 pts: 142848 pts_time:11.625  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 280 pts: 143360 pts_time:11.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 281 pts: 143872 pts_time:11.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 282 pts: 144384 pts_time:11.75   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 283 pts: 144896 pts_time:11.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 284 pts: 145408 pts_time:11.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 285 pts: 145920 pts_time:11.875  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 286 pts: 146432 pts_time:11.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 287 pts: 146944 pts_time:11.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 288 pts: 147456 pts_time:12      duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 289 pts: 147968 pts_time:12.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 290 pts: 148480 pts_time:12.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 291 pts: 148992 pts_time:12.125  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 292 pts: 149504 pts_time:12.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 293 pts: 150016 pts_time:12.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 294 pts: 150528 pts_time:12.25   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 295 pts: 151040 pts_time:12.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 296 pts: 151552 pts_time:12.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 297 pts: 152064 pts_time:12.375  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 298 pts: 152576 pts_time:12.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 299 pts: 153088 pts_time:12.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 300 pts: 153600 pts_time:12.5    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 301 pts: 154112 pts_time:12.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:1 type:I 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 302 pts: 154624 pts_time:12.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 303 pts: 155136 pts_time:12.625  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 304 pts: 155648 pts_time:12.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 305 pts: 156160 pts_time:12.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 306 pts: 156672 pts_time:12.75   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 307 pts: 157184 pts_time:12.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 308 pts: 157696 pts_time:12.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 309 pts: 158208 pts_time:12.875  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 310 pts: 158720 pts_time:12.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 311 pts: 159232 pts_time:12.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 312 pts: 159744 pts_time:13      duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 313 pts: 160256 pts_time:13.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 314 pts: 160768 pts_time:13.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 315 pts: 161280 pts_time:13.125  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 316 pts: 161792 pts_time:13.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 317 pts: 162304 pts_time:13.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 318 pts: 162816 pts_time:13.25   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 319 pts: 163328 pts_time:13.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 320 pts: 163840 pts_time:13.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 321 pts: 164352 pts_time:13.375  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 322 pts: 164864 pts_time:13.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 323 pts: 165376 pts_time:13.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 324 pts: 165888 pts_time:13.5    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 325 pts: 166400 pts_time:13.541667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 326 pts: 166912 pts_time:13.583333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 327 pts: 167424 pts_time:13.625  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 328 pts: 167936 pts_time:13.666667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 329 pts: 168448 pts_time:13.708333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 330 pts: 168960 pts_time:13.75   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 331 pts: 169472 pts_time:13.791667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 332 pts: 169984 pts_time:13.833333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 333 pts: 170496 pts_time:13.875  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 334 pts: 171008 pts_time:13.916667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 335 pts: 171520 pts_time:13.958333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 336 pts: 172032 pts_time:14      duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 337 pts: 172544 pts_time:14.041667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 338 pts: 173056 pts_time:14.083333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 339 pts: 173568 pts_time:14.125  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 340 pts: 174080 pts_time:14.166667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 341 pts: 174592 pts_time:14.208333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 342 pts: 175104 pts_time:14.25   duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 343 pts: 175616 pts_time:14.291667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 344 pts: 176128 pts_time:14.333333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 345 pts: 176640 pts_time:14.375  duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 346 pts: 177152 pts_time:14.416667 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 347 pts: 177664 pts_time:14.458333 duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:B 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[showinfo@triage @ 0x7fa2680019c0] n: 348 pts: 178176 pts_time:14.5    duration:    512 duration_time:0.0416667 fmt:rgb24 cl:left sar:1/1 s:1920x1080 i:P iskey:0 type:P 
+[showinfo@triage @ 0x7fa2680019c0] color_range:pc color_space:gbr color_primaries:bt709 color_trc:bt709
+[out#0/rawvideo @ 0x55cdf59d7a00] video:2120175KiB audio:0KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+frame=  349 fps=7.8 q=-0.0 Lsize= 2120175KiB time=00:00:14.54 bitrate=1194393.6kbits/s speed=0.326x    

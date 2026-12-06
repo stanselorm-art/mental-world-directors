@@ -41,6 +41,8 @@ Texture every substantial flat surface with an appropriate paper, card, print, h
 
 Design one clear hero per shot. Give it the strongest useful light/contrast, a readable silhouette, separation from nearby values and a deliberate focal anchor. Inspect the complete frame and a small preview at the intended viewing ratio. If a viewer cannot identify the hero without zooming in, simplify supporting masses or strengthen its silhouette before adding effects. Record both the chosen reading order and any deliberate exception to foreground contrast dominance.
 
+Keep the key light attached/tracked to the moving hero, or inspect a lighting style frame for **every shot** at its moved position. Include the start, greatest excursion and settled state when lighting coverage changes along the move. Do not leave the key aimed at the old origin while the hero moves into darkness. Keep light sources outside the camera frustum throughout camera travel; use off-camera area lights where point lights in a volume would create unwanted glowing blobs. Review the full image for visible emitters, hotspots and lost silhouette. A rig name or an `AREA` light declaration alone does not establish good lighting.
+
 ## 3. Camera grammar and named moves
 
 Use one primary camera intention per shot. Default to an eased parallax push or lateral drift. A static shot needs a recorded dramatic-hold reason and a bounded frame interval, such as allowing a consequential figure to land. Do not label an accidentally frozen shot a hold after the fact.
@@ -149,6 +151,8 @@ Ask first for a user-recorded read when none has been supplied and the user has 
 Use this order without adding a connector: **(1)** the user's own recording, **(2)** another voice file the user supplies and has rights to use, **(3)** an installed local open-source TTS with its already-local model, such as Piper, **(4)** an available operating-system speech synthesizer. If none exists, report the missing voice input and produce the authorized remaining work; do not fabricate an audio file or substitute musical tones while calling them narration.
 
 A practiced human performance is the preferred quality route. Record the actual fallback in the production report and warn that a synthetic read can cap performance quality even when timing and loudness pass. Do not claim a professional human narrator, cloned identity, emotional performance or listening review without the corresponding evidence. Follow `voice-recording-guide.md` for the recording, exact-script delivery and local processing procedure.
+
+Apply the same honesty to an original procedural score and effects. They make the offline route complete, but simple timbres, repetitive phrasing or generic impacts can cap the sound-design score. Judge the rendered soundtrack by listening; event density, four aligned stems and compliant loudness are technical evidence only. Disclose the actual below-target limitation, or keep the score unverified when listening is unavailable, and use a supplied human read or rights-cleared local music/SFX when available. Do not add a hosted voice or generation service to bypass that limitation.
 
 ## 8. Delivery formats
 

@@ -38,7 +38,8 @@ SCHEMA = "mental-world-quality-triage/1"
 ANNOTATIONS_SCHEMA = "mental-world-quality-annotations/1"
 THRESHOLDS = {"near_black_mean_luma": .02, "cut_luma_jump": .25, "near_flat_fraction": .20,
               "structural_motion_difference": .003, "frozen_run_seconds": .5,
-              "visual_gap_seconds": 4, "long_information_gap_seconds": 8}
+              "visual_gap_seconds": 4, "long_information_gap_seconds": 8,
+              "match_cut_position_jump_width": .10}
 MAX_JSON_BYTES = 64 * 1024 * 1024
 MAX_FRAMES = 2_000_000
 
@@ -112,9 +113,81 @@ def _artifact(root, record, artifacts, label, *, absolute=False):
     return path
 
 
+def _transition_sample(sample, *, root, result, movie_hash, total, size, label):
+    if not isinstance(sample, dict):
+        raise ValueError(f"{label} must be an object")
+    _fields(sample, {"frame", "position", "image"}, label)
+    frame = _frame(sample.get("frame"), total, label + " frame")
+    point = sample.get("position")
+    if (not isinstance(point, list) or len(point) != 2 or
+        any(type(value) not in (int, float) or not math.isfinite(value) or not 0 <= value < limit
+            for value, limit in zip(point, size))):
+        raise ValueError(f"{label} position needs finite native-pixel [x,y] inside the frame")
+    record = sample.get("image")
+    if not isinstance(record, dict):
+        raise ValueError(f"{label} needs a final-frame image record")
+    _fields(record, {"path", "sha256", "render_sha256"}, label + " image")
+    if _hash(record.get("render_sha256"), label + " render_sha256") != movie_hash:
+        raise ValueError(f"{label} image belongs to a different movie")
+    path = _artifact(root, record, result["artifacts"], label + " image")
+    with Image.open(path) as image:
+        if image.format != "PNG" or image.mode != "RGB" or image.size != tuple(size):
+            raise ValueError(f"{label} image must be a native-size lossless RGB PNG")
+    result["frame_samples"].setdefault(frame, set()).add(path)
+    return frame
+
+
+def _transition_annotations(data, *, root, result, movie_hash, plan, size):
+    """Validate observations, not desired handoff states from the design ledger."""
+    boundaries = {item["id"]: item for item in plan["boundaries"]}
+    total = plan["total_frames"]
+    for category, operation in (("match_cut_anchors", "foreground_match_cut"), ("passing_motion", "passing")):
+        seen = set()
+        for item in _records(data, category) or []:
+            common = {"id", "boundary_id", "anchor_description"}
+            allowed = common | ({"outgoing", "incoming"} if category == "match_cut_anchors" else
+                                {"element_id", "owner", "motion_start_frame", "motion_end_frame",
+                                 "visible_start_frame", "visible_end_frame", "samples"})
+            _fields(item, allowed, category)
+            bid = item.get("boundary_id")
+            boundary = boundaries.get(bid) if isinstance(bid, str) else None
+            if boundary is None or boundary.get("operation") != operation or bid in seen:
+                raise ValueError(f"{category} must name unique actual {operation} boundaries")
+            seen.add(bid)
+            _text(item.get("anchor_description"), category + " anchor_description")
+            options = dict(root=root, result=result, movie_hash=movie_hash, total=total, size=size)
+            if category == "match_cut_anchors":
+                for side, expected in (("outgoing", boundary["cut_frame"] - 1), ("incoming", boundary["cut_frame"])):
+                    frame = _transition_sample(item.get(side), label=category + " " + side, **options)
+                    if frame != expected:
+                        raise ValueError("Match-cut samples must be exactly cut_frame - 1 and cut_frame")
+            else:
+                _text(item.get("element_id"), "passing element_id")
+                if item.get("owner") != boundary["to"]:
+                    raise ValueError("Passing motion must belong to the actual incoming shot")
+                start, end = item.get("motion_start_frame"), item.get("motion_end_frame")
+                if (type(start) is not int or type(end) is not int or
+                    not -MAX_FRAMES <= start < end <= total + MAX_FRAMES):
+                    raise ValueError("Passing motion needs a bounded half-open global frame interval; handles may lie outside the movie")
+                visible_start, visible_end = item.get("visible_start_frame"), item.get("visible_end_frame")
+                if (type(visible_start) is not int or type(visible_end) is not int or
+                    not 0 <= visible_start <= visible_end <= total):
+                    raise ValueError("Passing visibility needs a half-open interval inside the delivered movie; equal endpoints mean never visible")
+                samples = item.get("samples")
+                if not isinstance(samples, list) or len(samples) > 100000:
+                    raise ValueError("Passing samples must be an array of at most 100000 native-frame observations")
+                previous = -1
+                for sample in samples:
+                    frame = _transition_sample(sample, label="passing sample", **options)
+                    if not (max(visible_start, boundary["start_frame"]) <= frame <
+                            min(visible_end, boundary["end_frame"])) or frame <= previous:
+                        raise ValueError("Passing samples must be ordered, unique and inside its visible boundary window")
+                    previous = frame
+
+
 def _annotations(path, movie_hash, canonical_hash, fps, plan, size):
     total = plan["total_frames"]
-    result = {"data": {}, "path": None, "sha256": None, "artifacts": {}, "mask_paths": {}, "sfx": None}
+    result = {"data": {}, "path": None, "sha256": None, "artifacts": {}, "mask_paths": {}, "frame_samples": {}, "sfx": None}
     if path is None:
         return result
     path = Path(path).expanduser().resolve()
@@ -122,7 +195,8 @@ def _annotations(path, movie_hash, canonical_hash, fps, plan, size):
     if not isinstance(data, dict) or data.get("schema") != ANNOTATIONS_SCHEMA:
         raise ValueError(f"Annotation schema must be {ANNOTATIONS_SCHEMA}")
     allowed = {"schema", "video_sha256", "plan_sha256", "fps", "total_frames", "intentional_fades", "motivated_cuts",
-               "text_regions", "logo_regions", "meaningful_visual_events", "sfx_events", "sfx_cues"}
+               "text_regions", "logo_regions", "meaningful_visual_events", "sfx_events", "sfx_cues",
+               "match_cut_anchors", "passing_motion"}
     _fields(data, allowed, "Annotations")
     if _hash(data.get("video_sha256"), "video_sha256") != movie_hash or _hash(data.get("plan_sha256"), "plan_sha256") != canonical_hash:
         raise ValueError("Annotations are stale: movie SHA or canonical plan digest does not match")
@@ -134,6 +208,7 @@ def _annotations(path, movie_hash, canonical_hash, fps, plan, size):
         raise ValueError("Annotation FPS/count differs from the exact movie plan")
     shots = {shot["id"]: shot for shot in plan["shots"]}
     boundaries = {item["id"]: item for item in plan["boundaries"]}
+    _transition_annotations(data, root=path.parent, result=result, movie_hash=movie_hash, plan=plan, size=size)
     for fade in _records(data, "intentional_fades") or []:
         _fields(fade, {"id", "start_frame", "end_frame", "reason"}, "intentional fade")
         start, end = fade.get("start_frame"), fade.get("end_frame")
@@ -383,6 +458,10 @@ def _analyse(runner, plan, fps, size, annotation, timeout, stage):
                 if count >= total:
                     raise ValueError("Decoded movie has more frames than the exact shot plan")
                 rgb = np.frombuffer(raw, np.uint8).reshape(height, width, 3)
+                for sample_path in annotation["frame_samples"].get(count, ()):
+                    with Image.open(sample_path) as sample_image:
+                        if not np.array_equal(np.asarray(sample_image), rgb):
+                            raise ValueError(f"Transition sample does not match decoded final-movie frame {count}: {sample_path.name}")
                 if count == plan["shots"][shot_index]["end_frame"]:
                     end_run(summaries[shot_index], run_start, count)
                     shot_index += 1; run_start = count
@@ -443,6 +522,7 @@ def _analyse(runner, plan, fps, size, annotation, timeout, stage):
         if audit.error: raise ValueError(audit.error)
         if return_code: raise ValueError(f"FFmpeg failed with exit status {return_code}; inspect the retained log")
         decoded = audit.finish(count)
+        decoded["transition_frame_images_verified"] = sum(len(paths) for paths in annotation["frame_samples"].values())
         end_run(summaries[shot_index], run_start, count); end_global(global_run_start, count)
     finally:
         timer.cancel()
@@ -459,7 +539,62 @@ def _analyse(runner, plan, fps, size, annotation, timeout, stage):
             "pixel_method": metric_description}
 
 
-def _findings(result, annotation, plan, fps, design_gate):
+def _transition_findings(data, plan, width):
+    """Triage annotated final-frame positions; never infer hero identity or beauty."""
+    scopes, warnings = {}, []
+    for category, operation in (("match_cut_anchors", "foreground_match_cut"), ("passing_motion", "passing")):
+        expected = {item["id"]: item for item in plan["boundaries"] if item.get("operation") == operation}
+        observations = {item["boundary_id"]: item for item in data.get(category, [])}
+        missing = sorted(set(expected) - set(observations))
+        measurements = []
+        for bid, item in observations.items():
+            boundary = expected[bid]
+            measurement = {"id": item["id"], "boundary_id": bid, "anchor_description": item["anchor_description"],
+                           "basis": "Annotated positions on pixel-verified final frames; no automatic hero/element detection"}
+            if category == "match_cut_anchors":
+                distance = math.dist(item["outgoing"]["position"], item["incoming"]["position"])
+                threshold = THRESHOLDS["match_cut_position_jump_width"]
+                above = distance > threshold * width
+                measurement.update(status="annotated_only", outgoing=item["outgoing"], incoming=item["incoming"],
+                                   distance_pixels=distance, distance_frame_widths=distance / width,
+                                   threshold_frame_widths=threshold, jump_above_threshold=above)
+                if above:
+                    warnings.append({"code": "match_cut_anchor_jump", "boundary_id": bid,
+                                     "message": "Annotated hero/anchor position jumps by more than 10% of frame width across a foreground match cut",
+                                     "distance_pixels": distance, "distance_frame_widths": distance / width,
+                                     "threshold_frame_widths": threshold})
+            else:
+                measurement["basis"] = "Authored motion/visibility intervals; any supplied sample pixels are verified against the final movie; no automatic element detection"
+                start = max(0, boundary["start_frame"], item["motion_start_frame"], item["visible_start_frame"])
+                end = min(plan["total_frames"], boundary["end_frame"], item["motion_end_frame"], item["visible_end_frame"])
+                count = max(0, end - start)
+                samples = [sample for sample in item["samples"] if start <= sample["frame"] < end]
+                displacement = max((math.dist(samples[0]["position"], sample["position"]) for sample in samples[1:]), default=0)
+                observed = len(samples) >= 2 and displacement > 0
+                measurement.update(status="annotated_only" if observed or not count else "unverified",
+                                   element_id=item["element_id"], owner=item["owner"],
+                                   motion_interval=[item["motion_start_frame"], item["motion_end_frame"]],
+                                   visible_interval=[item["visible_start_frame"], item["visible_end_frame"]],
+                                   boundary_interval=[boundary["start_frame"], boundary["end_frame"]],
+                                   overlap_interval=[start, end] if count else None, overlap_frames=count,
+                                   samples_in_overlap=samples, annotated_displacement_pixels=displacement,
+                                   visible_motion_observed=observed)
+                if not count:
+                    warnings.append({"code": "passing_motion_outside_visible_boundary", "boundary_id": bid,
+                                     "message": "Passing-element motion has no overlap with its delivered visible boundary window; render handles do not count"})
+                elif not observed:
+                    warnings.append({"code": "passing_motion_not_observed", "boundary_id": bid,
+                                     "message": "Declared passing overlap lacks two differing annotated positions on final frames inside that overlap; inspect additional frames or correct the move"})
+            measurements.append(measurement)
+        scopes[category] = {
+            "status": "not_applicable" if not expected else "unverified" if missing or any(
+                item["status"] == "unverified" for item in measurements) else "annotated_only",
+            "expected_boundary_ids": list(expected), "missing_boundary_ids": missing, "measurements": measurements,
+            "scope": "Only annotated final-frame positions/visibility are assessed. Missing observations are unverified; thresholds never waive the existing exact handoff or visual-review gates."}
+    return scopes, warnings
+
+
+def _findings(result, annotation, plan, fps, design_gate, size):
     data, warnings = annotation["data"], []
     def warn(code, message, **details): warnings.append({"code": code, "message": message, **details})
     if result["color_assumption"]["status"] == "unsupported_transfer":
@@ -517,6 +652,9 @@ def _findings(result, annotation, plan, fps, design_gate):
                             "scope": "Only supplied records are assessed; unannotated content is not searched or certified"}
     scopes["intentional_fades"] = {"status": "authored_declared" if "intentional_fades" in data else "unverified",
                                     "records": data.get("intentional_fades"), "scope": "Only explicit half-open fade intervals suppress near-black warnings"}
+    transition_scopes, transition_warnings = _transition_findings(data, plan, size[0])
+    scopes.update(transition_scopes)
+    warnings.extend(transition_warnings)
     return warnings, meaningful, sfx, scopes
 
 
@@ -573,13 +711,13 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
                                        "status": "unverified", "ratio": None, "threshold": None, "below_threshold": None,
                                        "reason": "Known HDR/unsupported source transfer; no display-accurate SDR contrast claim is made"}
                                       for item in result["text_results"]]
-        warnings, meaningful, sfx, scopes = _findings(result, annotation, plan, fps, design_gate)
+        warnings, meaningful, sfx, scopes = _findings(result, annotation, plan, fps, design_gate, size)
         if digest(video) != video_hash or digest(manifest) != manifest_hash:
             raise ValueError("Movie or shot-design ledger changed during triage")
         if annotation["path"] and digest(annotation["path"]) != annotation["sha256"]:
             raise ValueError("Annotations changed during triage")
         for path, expected in annotation["artifacts"].items():
-            if digest(Path(path)) != expected: raise ValueError("Annotation mask/cue/audio evidence changed during triage")
+            if digest(Path(path)) != expected: raise ValueError("Annotation mask/cue/audio/frame evidence changed during triage")
         report = {"schema": SCHEMA, "status": "triage_only", "quality_pass": None,
             "scope": "Warnings and measured/declared evidence only; no aesthetic, uniqueness, continuity, listening or delivery acceptance",
             "source": {"video": str(video), "video_sha256": video_hash, "manifest": str(manifest),
@@ -599,6 +737,7 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
             "limitations": ["Gamma-domain picture luma is separate from linearized text-contrast luminance.",
                 "Structural motion uses coarse noise-resistant signatures; subtle/local motion can be missed and motion does not prove new information.",
                 "Text checks cover only declared frame regions/masks; logo checks use declared geometry, not automatic content detection.",
+                "Transition positions and visibility are annotations on verified final frames, not tracked hero recognition. Sparse samples cannot establish smoothness or complete motion coverage.",
                 "SFX density is authored event evidence, not an acoustic detector or sound-quality score.",
                 "No warnings is not a quality pass; full-resolution visual/boundary review and existing gates remain required."],
             "sidecar": sidecar.name,

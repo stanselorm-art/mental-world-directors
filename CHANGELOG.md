@@ -36,3 +36,13 @@ No hosted generation service or connector is added. Optional local tools/models 
 - All 519 tests/checks passed; both skill metadata validations passed separately. Preserved the exact render-source snapshot, compact media/evidence packet and honest rubrics. Camera, finishing and typography score 3; playback rhythm, sound and voice remain unverified. The 24 triage warnings per movie remain visible.
 
 See [Section 14 acceptance](examples/documentary-grade-demo/acceptance/SECTION14_ACCEPTANCE.md) for exact records and qualifications.
+
+### Section 15 — production lessons
+
+- Added final-frame observations for `foreground_match_cut`: native RGB PNGs must match the actual decoded movie at the exact cut endpoints, and displacement strictly above 10% of frame width warns. This leaves the existing exact handoff gate unchanged.
+- Added `passing` checks for overlap among movement, observed visibility, the final boundary and the delivered timeline. Handle-only movement warns; missing or stationary observations cannot become a passing visual result.
+- Added explicit hero-following or moved-position lighting checks, off-camera light-source rules, system-Python texture preparation and honest synthetic voice/procedural audio limits. Existing no-FFprobe fallbacks are retained.
+- Verified both actual final movies with full 349-frame decode and seven pixel-bound native observations each. Both passing moves overlap five visible frames; match-cut offsets are 0.01225 px and 0.05521 px. No new transition warning occurs; all 24 prior warnings per movie remain.
+- Added ten focused regressions. The full integrated run passed all 529 tests/checks with zero failures/skips, plus both skill metadata validations; all 361 motion cases, including the 18 demo cases, were executed again. No overall artistic pass or plugin publication is inferred.
+
+See [Section 15 integration and acceptance](examples/documentary-grade-demo/acceptance/SECTION15_ACCEPTANCE.md) and the [complete regression record](examples/documentary-grade-demo/acceptance/tests-section15/SUMMARY.md).

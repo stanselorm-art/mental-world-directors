@@ -47,6 +47,8 @@ These are warning thresholds, not automatic pass/fail standards for beauty. Pres
 | Logo clear space | Expand the declared logo rectangle by required margins; flag positive-area obstacle intersections or required space outside the frame. | This is geometry from an authored inventory, not logo/obstacle detection. Touching edges with zero intersection area are allowed by this calculation. |
 | Discrete SFX density | Report the declared discrete-event count and events/minute. Zero discrete events produces a warning; there is no universal preferred count/minute. | Sustained ambience is excluded unless explicitly declared a discrete, purposeful event. The helper does not identify sounds in the actual waveform or verify the mix. |
 | Longest visual-change gap | Report measured low-motion gaps separately from the authored meaningful-event gaps. Both warn **over 4 s**; authored information gaps **over 8 s** receive an additional warning. Include the opening and ending intervals. | A complete event declaration is needed for the editorial measure. Cosmetic drift/grain is not new information. A long earned hold may be justified after actual review. |
+| Foreground match-cut position | Compare the annotated anchor on decoded frames `cut_frame - 1` and `cut_frame`; warn when Euclidean displacement is **greater than 0.10 × native frame width**. Both x and y distances use native pixels. | Positions are observations supplied by the reviewer, not automatic hero recognition. Equality at 10% produces no warning, but the unchanged exact handoff gate and complete boundary review still apply below this threshold. |
+| Visible passing motion | Intersect the declared motion interval, element visibility interval, actual boundary window and delivered timeline; warn when the half-open intersection is empty. Require two differing annotated positions on final frames inside that intersection to record visible motion. | Motion completed in render handles does not count. An interval alone does not prove movement; absent or stationary observations remain unverified and warn. Sparse positions cannot establish smoothness, occluder ownership or all intermediate visibility. |
 
 ## Annotation contract
 
@@ -61,12 +63,28 @@ Use schema `mental-world-quality-annotations/1`. The top level binds `video_sha2
 | `meaningful_visual_events` | `{id, shot_id, frame, new_information}` naming the visible new information at that frame. Include the initial state when it establishes information. |
 | `sfx_events` | `{id, frame, category, visual_id, purpose, discrete_event}`; `discrete_event` is Boolean. |
 | `sfx_cues` | `{path, sha256}` referencing a current `mental-world-sfx-cues/1` artifact from `sfx_kit.py`, as an alternative to `sfx_events`. |
+| `match_cut_anchors` | `{id, boundary_id, anchor_description, outgoing, incoming}` for an actual `foreground_match_cut`; each endpoint uses the final-frame sample contract below. |
+| `passing_motion` | `{id, boundary_id, anchor_description, element_id, owner, motion_start_frame, motion_end_frame, visible_start_frame, visible_end_frame, samples}` for an actual `passing` boundary; samples use the same final-frame contract. |
 
 An absent category is **unverified**. A present empty array is an explicit declaration that the category has no entries; it is not evidence that a detector searched the movie and found none. Do not use both SFX forms or omit real objects from an allegedly complete inventory. The scanner retains declared motivations and inventories without converting them into artistic pass decisions.
 
 For `sfx_cues`, keep the cue JSON and its three actual `sfx`, `sub` and `ambience` bus files inside the annotation directory tree. Put the annotation file at their common project-root ancestor when necessary; do not use `..` escapes or edit a cue report merely to hide a missing file. The importer verifies the exact FPS, total frames, 48 kHz sample count, retained event ranges and current cue/bus hashes. Imported `room_tone` events are excluded from the discrete count. The result still does not establish which events are audible in the delivered movie.
 
 Masks may have the exact native-frame dimensions or the exact region dimensions. Preserve numeric coverage; the helper samples the strong core at coverage at least 0.9. Foreground/background selections must not overlap. Foreground-only masks allow a local background ring estimate. The minimum ratio is conservative over all selected colors in the region; a wide or wrong mask may pair unrelated pixels. Each record measures only its named frame, so annotate additional risky frames and inspect the full reading interval. Masks and sidecar artifacts resolve relative to the annotation file's directory, must remain inside that directory, and need actual file hashes. Save masks used for this movie, not a guessed mask from a differently scaled preview. Neither a mask hash nor a source color proves that every actual glyph was annotated.
+
+### Final-frame transition observations
+
+Use a consistent identifiable point on the real hero or passing element, such as the center of a printed disc or its leading material edge. Do not substitute the desired `handoff.out_state` / `in_state` coordinates: those are design declarations, and their existing exact-equality gate remains unchanged. Record the point on native final-film images, after camera projection, trimming, compositing and encoding. A single frame-width threshold uses the native **width for both-axis Euclidean distance**, so vertical and diagonal jumps are not hidden by a horizontal-only calculation.
+
+Every endpoint/sample is `{frame, position: [x, y], image: {path, sha256, render_sha256}}`. Coordinates must be finite native-image pixels inside the frame; frames use the global zero-based movie grid. Use an existing lossless **RGB PNG at the movie's exact dimensions**, such as one from `extract_review_evidence.py --full-resolution`. Bind its actual SHA-256 and the current movie SHA-256. Paths stay inside the annotation directory tree. The scan compares each supplied PNG's complete RGB pixels with its stated frame in the sequential final-movie decode; a file with a valid hash but different pixels fails integrity. This checks the frame evidence, not whether the reviewer selected the correct hero point. Review the annotation itself.
+
+`match_cut_anchors` requires exactly the outgoing frame `cut_frame - 1` and incoming frame `cut_frame`. Use one record per match-cut boundary and name the actual boundary ID. The report retains both points and frame records, native-pixel distance, distance in frame widths and the strict `> 0.10` warning result. A jump under the warning threshold can still be an unacceptable handoff; there is no continuity waiver.
+
+For `passing_motion`, `owner` must be the actual incoming shot ID. Name its real layer/object with `element_id`, and describe the tracked material point in `anchor_description`. Motion bounds are half-open global intervals; negative or beyond-end frame numbers may describe render handles, bounded to at most 2,000,000 extra frames on each side. Visibility bounds stay inside `[0, total_frames]`; equal endpoints explicitly mean the element was never visible. The checker intersects these intervals with the boundary's `[start_frame, end_frame)`. Intervals that only touch have **zero overlap**. A missing intersection produces `passing_motion_outside_visible_boundary`.
+
+Supply samples in increasing unique frame order inside the element's visible boundary interval. Include at least two distinct frames with differing point positions **inside the motion/visibility intersection**. Without them, declared overlap remains unverified and produces `passing_motion_not_observed`; add actual evidence or correct the animation. Stationary samples cannot prove motion, and a single-frame visibility flash cannot establish a moving passing transition. A measured displacement proves only the annotated sampled change, not a complete trajectory. Preserve the existing incoming ownership/persistence requirements and inspect the entire handoff for actual assembly of the next shot.
+
+The report lists expected and missing boundary IDs separately for each category. Omitting the category, or supplying `[]`, does not excuse observations for matching boundaries already in the plan: they stay **unverified**. A category is `not_applicable` only when the plan has no boundary using that operation. These observations never change the final-review gate or assign an artistic score.
 
 The completed report uses schema `mental-world-quality-triage/1`, `status: "triage_only"` and `quality_pass: null`. Its companion `<report-stem>.triage/` directory contains the decode log, streamed frame measurements, source snapshots and actual commands/probe evidence. Preserve both. Timeline, frame-count, FPS, stale-hash, path or decode failures are integrity failures; the CLI exits 2 rather than presenting a successful scan. Exit 0 means the warning scan completed, including when warnings are present. The existing shot-design plan gate is recorded under `existing_shot_design_plan_gate`; a design defect can be inspected through triage without being relabeled a valid design. Final gates are not run or overridden, self-scores are not assigned, and visual/listening reviews remain not performed by this helper.
 
@@ -225,7 +243,19 @@ annotations = {
         {"id": "comparison", "shot_id": "S02", "frame": cut,
          "new_information": "A second marker now occupies the right side."}
     ],
-    "sfx_events": []
+    "sfx_events": [],
+    "match_cut_anchors": [{
+        "id": "marker-center", "boundary_id": "B01",
+        "anchor_description": "The circular marker center remains at native pixel [140,100].",
+        "outgoing": {"frame": cut - 1, "position": [140, 100],
+            "image": {"path": "frames/frame_0019.png",
+                      "sha256": digest(frames / "frame_0019.png"),
+                      "render_sha256": digest(movie)}},
+        "incoming": {"frame": cut, "position": [140, 100],
+            "image": {"path": "frames/frame_0020.png",
+                      "sha256": digest(frames / "frame_0020.png"),
+                      "render_sha256": digest(movie)}}
+    }]
 }
 write_json("Quality_Annotations.json", annotations)
 write_json("fixture-provenance.json", {
