@@ -1,0 +1,17 @@
+{
+  "status": "valid",
+  "stage": "final",
+  "scope": "declared_design_and_evidence_integrity",
+  "shot_count": 12,
+  "declared_all_prior_pairs": 66,
+  "boundary_count": 11,
+  "recorded_review_scopes": [
+    "sampled_frames"
+  ],
+  "errors": [],
+  "visual_quality": "not_certified",
+  "limit": "No rendered-image similarity detector or aesthetic judge is implemented. Declarations and file/hash links cannot prove that the render implements them. Inspect actual images and motion; sampled frames do not establish continuous playback quality.",
+  "reviewed_manifest": "/workspace/scratch/96206dc4d584/acceptance/tier-b-final-reviewed-ledger.json",
+  "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+  "source_inventory_count": 147
+}

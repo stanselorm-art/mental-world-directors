@@ -1,0 +1,19 @@
+{
+  "motif": "clock",
+  "size": [
+    1220,
+    1220
+  ],
+  "bbox": [
+    840,
+    -55,
+    2060,
+    1165
+  ],
+  "texture": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/prepared-paper.png",
+  "samples": 48,
+  "threads": 2,
+  "output": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S01-crop.png",
+  "blend": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S01.blend",
+  "report": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S01-render.json"
+}

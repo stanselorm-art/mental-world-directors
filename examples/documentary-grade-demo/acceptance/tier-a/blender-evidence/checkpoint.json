@@ -1,0 +1,1662 @@
+{
+  "schema": "mental-world-demo-3d-plates/1",
+  "fingerprint": "52ca10a34c5c7ec1fb3a4a555760ebef7a5824ce594fb8fca8c7dac9627ffd5b",
+  "inputs": {
+    "heroes": [
+      {
+        "shot_id": "S01",
+        "motif": "clock",
+        "path": "assets/demo-art/S01-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          840,
+          -55,
+          2060,
+          1165
+        ],
+        "alpha_bbox": [
+          837,
+          0,
+          1920,
+          1080
+        ],
+        "anchor": [
+          1450,
+          555
+        ],
+        "layer_id": "hero_S01"
+      },
+      {
+        "shot_id": "S02",
+        "motif": "exploded_system",
+        "path": "assets/demo-art/S02-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          252,
+          372,
+          908,
+          1028
+        ],
+        "alpha_bbox": [
+          249,
+          370,
+          971,
+          1080
+        ],
+        "anchor": [
+          580,
+          700
+        ],
+        "layer_id": "hero_S02"
+      },
+      {
+        "shot_id": "S03",
+        "motif": "intake_workshop",
+        "path": "assets/demo-art/S03-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          95,
+          305,
+          1215,
+          1005
+        ],
+        "alpha_bbox": [
+          84,
+          303,
+          1269,
+          1063
+        ],
+        "anchor": [
+          655,
+          655
+        ],
+        "layer_id": "hero_S03"
+      },
+      {
+        "shot_id": "S04",
+        "motif": "desk_packet",
+        "path": "assets/demo-art/S04-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1510,
+          100,
+          1790,
+          410
+        ],
+        "alpha_bbox": [
+          1505,
+          97,
+          1850,
+          480
+        ],
+        "anchor": [
+          1650,
+          255
+        ],
+        "layer_id": "hero_S04"
+      },
+      {
+        "shot_id": "S05",
+        "motif": "workshop_destination",
+        "path": "assets/demo-art/S05-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1075,
+          145,
+          1855,
+          1018
+        ],
+        "alpha_bbox": [
+          1070,
+          143,
+          1903,
+          1080
+        ],
+        "anchor": [
+          1465,
+          581
+        ],
+        "layer_id": "hero_S05"
+      },
+      {
+        "shot_id": "S06",
+        "motif": "missing_note_slot",
+        "path": "assets/demo-art/S06-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          130,
+          205,
+          1205,
+          972
+        ],
+        "alpha_bbox": [
+          127,
+          202,
+          1265,
+          1042
+        ],
+        "anchor": [
+          667,
+          588
+        ],
+        "layer_id": "hero_S06"
+      },
+      {
+        "shot_id": "S07",
+        "motif": "conveyor_stop",
+        "path": "assets/demo-art/S07-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1180,
+          260,
+          1530,
+          973
+        ],
+        "alpha_bbox": [
+          1174,
+          257,
+          1574,
+          1021
+        ],
+        "anchor": [
+          1340,
+          616
+        ],
+        "layer_id": "hero_S07"
+      },
+      {
+        "shot_id": "S08",
+        "motif": "converging_record",
+        "path": "assets/demo-art/S08-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1160,
+          210,
+          1660,
+          920
+        ],
+        "alpha_bbox": [
+          1157,
+          207,
+          1724,
+          994
+        ],
+        "anchor": [
+          1410,
+          565
+        ],
+        "layer_id": "hero_S08"
+      },
+      {
+        "shot_id": "S09",
+        "motif": "shared_record",
+        "path": "assets/demo-art/S09-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1160,
+          210,
+          1660,
+          920
+        ],
+        "alpha_bbox": [
+          1157,
+          207,
+          1724,
+          994
+        ],
+        "anchor": [
+          1410,
+          565
+        ],
+        "layer_id": "hero_S09"
+      },
+      {
+        "shot_id": "S10",
+        "motif": "direct_route",
+        "path": "assets/demo-art/S10-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          115,
+          570,
+          1800,
+          940
+        ],
+        "alpha_bbox": [
+          110,
+          568,
+          1851,
+          1006
+        ],
+        "anchor": [
+          957,
+          755
+        ],
+        "layer_id": "hero_S10"
+      },
+      {
+        "shot_id": "S11",
+        "motif": "ownership_stamp",
+        "path": "assets/demo-art/S11-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1000,
+          145,
+          1590,
+          824
+        ],
+        "alpha_bbox": [
+          996,
+          142,
+          1631,
+          872
+        ],
+        "anchor": [
+          1295,
+          485
+        ],
+        "layer_id": "hero_S11"
+      },
+      {
+        "shot_id": "S12",
+        "motif": "open_portal",
+        "path": "assets/demo-art/S12-hero.png",
+        "size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1220,
+          110,
+          1780,
+          995
+        ],
+        "alpha_bbox": [
+          1215,
+          107,
+          1852,
+          1068
+        ],
+        "anchor": [
+          1500,
+          552
+        ],
+        "layer_id": "hero_S12"
+      }
+    ],
+    "plan": {
+      "schema": "mental-world-demo-plan/1",
+      "fps": "24",
+      "bpm": 140,
+      "width": 1920,
+      "height": 1080,
+      "seed": 13014,
+      "total_frames": 349,
+      "narration": {
+        "mode": "measured_audio",
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio-source/narration.wav",
+        "sha256": "bdf426ea4203b5fdd5fd1f3f317a2d02f5766ed946ea54c5f5c4d7a644384856",
+        "size_bytes": 2090204,
+        "duration_seconds": 14.515,
+        "duration_fraction": {
+          "numerator": 2903,
+          "denominator": 200
+        },
+        "unit": "seconds",
+        "measurement": {
+          "tool": "ffprobe",
+          "tool_path": "/usr/bin/ffprobe",
+          "command": [
+            "/usr/bin/ffprobe",
+            "-v",
+            "error",
+            "-select_streams",
+            "a:0",
+            "-show_entries",
+            "stream=duration,duration_ts,time_base,sample_rate,codec_name:format=duration",
+            "-of",
+            "json",
+            "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio-source/narration.wav"
+          ],
+          "duration_source": "audio_stream.duration_ts * audio_stream.time_base",
+          "precision": "stream_time_base",
+          "sample_rate": "48000",
+          "codec_name": "pcm_s24le"
+        }
+      },
+      "formula": {
+        "version": "bounded-v2",
+        "expression": "max(1, floor(T / max(1.2, min(T, 1/k) / exp(a + k * min(T, 1/k) + c * BPM)))) for T > 0; 0 for T = 0",
+        "bpm": 140,
+        "bpm_fraction": {
+          "numerator": 140,
+          "denominator": 1
+        },
+        "duration_seconds": 14.515,
+        "unit": "seconds",
+        "coefficients": {
+          "intercept": "4.38497557809117",
+          "duration": "0.0010261209765289",
+          "bpm": "0.000567125093082194"
+        },
+        "rounding": "max(1, floor(raw_value)) for positive duration; 0 for zero duration",
+        "arithmetic": "Python Decimal, 60 significant digits, exact decimal coefficients and duration/BPM fractions",
+        "precision_digits": 60,
+        "peak_duration_seconds": 974.5439600920542,
+        "peak_duration_full_precision": "974.543960092054194112208204906682543467326607657351853228295",
+        "bounded_duration_seconds": 14.515,
+        "target_average_shot_seconds": 1.2,
+        "target_average_full_precision": "1.2",
+        "unclamped_average_seconds": 0.16462507890450007,
+        "unclamped_average_status": "computed",
+        "pacing_branch": "minimum_average_cap",
+        "minimum_average_seconds": 1.2,
+        "subminimum_duration_exception": false,
+        "raw_value": 12.095833333333333,
+        "raw_value_full_precision": "12.0958333333333333333333333333333333333333333333333333333333",
+        "rounded_shots": 12,
+        "original_exponential_comparison": {
+          "status": "historical comparison only; not used for production count",
+          "expression": "exp(4.38497557809117 + 0.0010261209765289 * T + 0.000567125093082194 * BPM)",
+          "log_value": 4.479267237096994,
+          "log_value_full_precision": "4.4792672370969941435",
+          "raw_value": 88.17004126339847,
+          "raw_value_full_precision": "88.1700412633984706502536365846961614434627244944265116284554",
+          "raw_status": "computed"
+        },
+        "average_notice": "The 1.2-second floor concerns average shot duration. Individual shots may be shorter or longer; a positive video shorter than 1.2 seconds uses one shorter shot.",
+        "chosen_shots": 12,
+        "override": null
+      },
+      "shot_count": 12,
+      "script": {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/script.txt",
+        "sha256": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2",
+        "text": "Every delay hides a system. At Northline, orders crossed seven desks before they reached the workshop. One missing note stopped the line. So the team replaced the handoffs with a single shared record. Fewer steps. Clear ownership. Work moving again.\n"
+      },
+      "words": [
+        {
+          "index": 0,
+          "text": "Every",
+          "start": 0.2147361934185028,
+          "end": 0.5857276320457458,
+          "start_frame": 5,
+          "end_frame": 14,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 1,
+          "text": "delay",
+          "start": 0.5857276320457458,
+          "end": 0.9227377772331238,
+          "start_frame": 14,
+          "end_frame": 22,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 2,
+          "text": "hides",
+          "start": 0.9227377772331238,
+          "end": 1.2936687469482422,
+          "start_frame": 22,
+          "end_frame": 31,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 3,
+          "text": "a",
+          "start": 1.2936687469482422,
+          "end": 1.3294812440872192,
+          "start_frame": 31,
+          "end_frame": 32,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 4,
+          "text": "system.",
+          "start": 1.3294812440872192,
+          "end": 1.902310848236084,
+          "start_frame": 32,
+          "end_frame": 46,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 5,
+          "text": "At",
+          "start": 2.0311224460601807,
+          "end": 2.2051119804382324,
+          "start_frame": 49,
+          "end_frame": 53,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 6,
+          "text": "Northline,",
+          "start": 2.2051119804382324,
+          "end": 2.9823458194732666,
+          "start_frame": 53,
+          "end_frame": 72,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 7,
+          "text": "orders",
+          "start": 3.1048648357391357,
+          "end": 3.4316518306732178,
+          "start_frame": 75,
+          "end_frame": 82,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 8,
+          "text": "crossed",
+          "start": 3.4316518306732178,
+          "end": 3.890613079071045,
+          "start_frame": 82,
+          "end_frame": 93,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 9,
+          "text": "seven",
+          "start": 3.890613079071045,
+          "end": 4.214653491973877,
+          "start_frame": 93,
+          "end_frame": 101,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 10,
+          "text": "desks",
+          "start": 4.214653491973877,
+          "end": 4.6063737869262695,
+          "start_frame": 101,
+          "end_frame": 111,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 11,
+          "text": "before",
+          "start": 4.6063737869262695,
+          "end": 4.95495080947876,
+          "start_frame": 111,
+          "end_frame": 119,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 12,
+          "text": "they",
+          "start": 4.95495080947876,
+          "end": 5.06312894821167,
+          "start_frame": 119,
+          "end_frame": 122,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 13,
+          "text": "reached",
+          "start": 5.06312894821167,
+          "end": 5.417716026306152,
+          "start_frame": 122,
+          "end_frame": 130,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 14,
+          "text": "the",
+          "start": 5.417716026306152,
+          "end": 5.468227863311768,
+          "start_frame": 130,
+          "end_frame": 131,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 15,
+          "text": "workshop.",
+          "start": 5.468227863311768,
+          "end": 6.089625358581543,
+          "start_frame": 131,
+          "end_frame": 146,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 16,
+          "text": "One",
+          "start": 6.192823886871338,
+          "end": 6.387303352355957,
+          "start_frame": 149,
+          "end_frame": 153,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 17,
+          "text": "missing",
+          "start": 6.387303352355957,
+          "end": 6.769082069396973,
+          "start_frame": 153,
+          "end_frame": 162,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 18,
+          "text": "note",
+          "start": 6.769082069396973,
+          "end": 7.056503772735596,
+          "start_frame": 162,
+          "end_frame": 169,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 19,
+          "text": "stopped",
+          "start": 7.056503772735596,
+          "end": 7.633051872253418,
+          "start_frame": 169,
+          "end_frame": 183,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 20,
+          "text": "the",
+          "start": 7.633051872253418,
+          "end": 7.697490215301514,
+          "start_frame": 183,
+          "end_frame": 185,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 21,
+          "text": "line.",
+          "start": 7.697490215301514,
+          "end": 8.10197925567627,
+          "start_frame": 185,
+          "end_frame": 194,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 22,
+          "text": "So",
+          "start": 8.20712947845459,
+          "end": 8.460366249084473,
+          "start_frame": 197,
+          "end_frame": 203,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 23,
+          "text": "the",
+          "start": 8.460366249084473,
+          "end": 8.56845760345459,
+          "start_frame": 203,
+          "end_frame": 206,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 24,
+          "text": "team",
+          "start": 8.56845760345459,
+          "end": 8.799003601074219,
+          "start_frame": 206,
+          "end_frame": 211,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 25,
+          "text": "replaced",
+          "start": 8.799003601074219,
+          "end": 9.331809043884277,
+          "start_frame": 211,
+          "end_frame": 224,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 26,
+          "text": "the",
+          "start": 9.331809043884277,
+          "end": 9.395023345947266,
+          "start_frame": 224,
+          "end_frame": 225,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 27,
+          "text": "handoffs",
+          "start": 9.395023345947266,
+          "end": 9.913000106811523,
+          "start_frame": 225,
+          "end_frame": 238,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 28,
+          "text": "with",
+          "start": 9.913000106811523,
+          "end": 10.055564880371094,
+          "start_frame": 238,
+          "end_frame": 241,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 29,
+          "text": "a",
+          "start": 10.055564880371094,
+          "end": 10.09972858428955,
+          "start_frame": 241,
+          "end_frame": 242,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 30,
+          "text": "single",
+          "start": 10.09972858428955,
+          "end": 10.445661544799805,
+          "start_frame": 242,
+          "end_frame": 251,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 31,
+          "text": "shared",
+          "start": 10.445661544799805,
+          "end": 10.800734519958496,
+          "start_frame": 251,
+          "end_frame": 259,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 32,
+          "text": "record.",
+          "start": 10.800734519958496,
+          "end": 11.370308876037598,
+          "start_frame": 259,
+          "end_frame": 273,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 33,
+          "text": "Fewer",
+          "start": 11.496451377868652,
+          "end": 11.815654754638672,
+          "start_frame": 276,
+          "end_frame": 284,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 34,
+          "text": "steps.",
+          "start": 11.815654754638672,
+          "end": 12.332118034362793,
+          "start_frame": 284,
+          "end_frame": 296,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 35,
+          "text": "Clear",
+          "start": 12.42972183227539,
+          "end": 12.72946548461914,
+          "start_frame": 298,
+          "end_frame": 306,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 36,
+          "text": "ownership.",
+          "start": 12.72946548461914,
+          "end": 13.346354484558105,
+          "start_frame": 306,
+          "end_frame": 320,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 37,
+          "text": "Work",
+          "start": 13.449553489685059,
+          "end": 13.71160888671875,
+          "start_frame": 323,
+          "end_frame": 329,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 38,
+          "text": "moving",
+          "start": 13.71160888671875,
+          "end": 14.045039176940918,
+          "start_frame": 329,
+          "end_frame": 337,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "index": 39,
+          "text": "again.",
+          "start": 14.045039176940918,
+          "end": 14.342948913574219,
+          "start_frame": 337,
+          "end_frame": 344,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "timing_basis": "synthetic_timing",
+      "shots": [
+        {
+          "id": "S01",
+          "start_frame": 0,
+          "end_frame": 27,
+          "phrase": "Every delay",
+          "word_indices": [
+            0,
+            1
+          ],
+          "unit": "delay",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH001"
+        },
+        {
+          "id": "S02",
+          "start_frame": 27,
+          "end_frame": 49,
+          "phrase": "hides a system.",
+          "word_indices": [
+            2,
+            3,
+            4
+          ],
+          "unit": "hidden-system",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH002"
+        },
+        {
+          "id": "S03",
+          "start_frame": 49,
+          "end_frame": 87,
+          "phrase": "At Northline, orders crossed",
+          "word_indices": [
+            5,
+            6,
+            7,
+            8
+          ],
+          "unit": "workshop-intake",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH003"
+        },
+        {
+          "id": "S04",
+          "start_frame": 87,
+          "end_frame": 115,
+          "phrase": "seven desks",
+          "word_indices": [
+            9,
+            10
+          ],
+          "unit": "seven-handoffs",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH004"
+        },
+        {
+          "id": "S05",
+          "start_frame": 115,
+          "end_frame": 149,
+          "phrase": "before they reached the workshop.",
+          "word_indices": [
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "unit": "workshop-destination",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH005"
+        },
+        {
+          "id": "S06",
+          "start_frame": 149,
+          "end_frame": 171,
+          "phrase": "One missing note",
+          "word_indices": [
+            16,
+            17,
+            18
+          ],
+          "unit": "missing-note",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH006"
+        },
+        {
+          "id": "S07",
+          "start_frame": 171,
+          "end_frame": 197,
+          "phrase": "stopped the line.",
+          "word_indices": [
+            19,
+            20,
+            21
+          ],
+          "unit": "stopped-line",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH007"
+        },
+        {
+          "id": "S08",
+          "start_frame": 197,
+          "end_frame": 234,
+          "phrase": "So the team replaced the handoffs",
+          "word_indices": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27
+          ],
+          "unit": "replace-handoffs",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH008"
+        },
+        {
+          "id": "S09",
+          "start_frame": 234,
+          "end_frame": 275,
+          "phrase": "with a single shared record.",
+          "word_indices": [
+            28,
+            29,
+            30,
+            31,
+            32
+          ],
+          "unit": "shared-record",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH009"
+        },
+        {
+          "id": "S10",
+          "start_frame": 275,
+          "end_frame": 298,
+          "phrase": "Fewer steps.",
+          "word_indices": [
+            33,
+            34
+          ],
+          "unit": "fewer-steps",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH010"
+        },
+        {
+          "id": "S11",
+          "start_frame": 298,
+          "end_frame": 322,
+          "phrase": "Clear ownership.",
+          "word_indices": [
+            35,
+            36
+          ],
+          "unit": "clear-ownership",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH011"
+        },
+        {
+          "id": "S12",
+          "start_frame": 322,
+          "end_frame": 349,
+          "phrase": "Work moving again.",
+          "word_indices": [
+            37,
+            38,
+            39
+          ],
+          "unit": "work-moving-again",
+          "window_basis": "authored_visual_window",
+          "timing_scaffold_id": "SH012"
+        }
+      ],
+      "notice": "Word cues are actual local synthesis times. Shot windows are authored editorial choices, not recognized/forced word alignment. The one-frame ceiling covers all narration samples without padding its formula duration."
+    },
+    "blender": {
+      "available": true,
+      "path": "/usr/bin/blender",
+      "version": "4.3.2",
+      "version_tuple": [
+        4,
+        3,
+        2
+      ],
+      "error": null
+    },
+    "launcher_sha256": "2ff073ebbc93a22383b2cd4bd282531a8ade2043d42e8c5a9a2526891e85fa7e",
+    "worker_sha256": "e46162684b585dc99c31a4da9e4f76f36ae061776ff93a4d5b5e6602a1b7602b",
+    "textures_sha256": "62148ac202d4f6d95cc0184768457707b97e852a11f8d4250ea61a85e15fb403"
+  },
+  "plates": [
+    {
+      "shot_id": "S01",
+      "motif": "clock",
+      "path": "assets/plates-3d/S01.png",
+      "sha256": "4d8e1151c041b5f1438afb029fd121c756dfdaa40a72e3c220e404987b9181f1",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        840,
+        -55,
+        2060,
+        1165
+      ],
+      "anchor": [
+        1450,
+        555
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S01.png",
+          "sha256": "4d8e1151c041b5f1438afb029fd121c756dfdaa40a72e3c220e404987b9181f1"
+        },
+        {
+          "path": "assets/plates-3d/S01.blend",
+          "sha256": "34e8be1382fcc9485115e2d94adb43fd3d47b4d03f3f96a62f24a3f9f2beeef3"
+        },
+        {
+          "path": "assets/plates-3d/S01-crop.png",
+          "sha256": "a29c3b519f986101eddf7feca6b0e847f08b389b76e1f95f0c3835f73e87f937"
+        },
+        {
+          "path": "assets/plates-3d/S01-render.json",
+          "sha256": "9276da57c1544d53f7098fd1ea6ec1cc7728f361661670277a492939b112c5e0"
+        },
+        {
+          "path": "assets/plates-3d/S01-input.json",
+          "sha256": "440d54ccd30fe00f5ff2c580efb9353f8ef049d9249069ad08ff6955aca330ee"
+        },
+        {
+          "path": "assets/plates-3d/S01-blender.log",
+          "sha256": "74489b0793291a7beffda8c4c732ab31701226ef8d6be8bb1aea11b8998455b0"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S01-input.json"
+      ]
+    },
+    {
+      "shot_id": "S02",
+      "motif": "exploded_system",
+      "path": "assets/plates-3d/S02.png",
+      "sha256": "ff0514ce076f32fd60737131ec8daa5cb3fc4591c2b8798fbad308de2d90b5a5",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        252,
+        372,
+        908,
+        1028
+      ],
+      "anchor": [
+        580,
+        700
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S02.png",
+          "sha256": "ff0514ce076f32fd60737131ec8daa5cb3fc4591c2b8798fbad308de2d90b5a5"
+        },
+        {
+          "path": "assets/plates-3d/S02.blend",
+          "sha256": "e02715f1e92662ae7e0543c6ea55bd70a5ae602116b919d547326d7d02dcf293"
+        },
+        {
+          "path": "assets/plates-3d/S02-crop.png",
+          "sha256": "203a3aa1e39265b73cd89a183dbe7e6a1f7f755e0d5bbca7269aa4d72fb2e713"
+        },
+        {
+          "path": "assets/plates-3d/S02-render.json",
+          "sha256": "ecbb048ade7c26beda736f04c06a9deea7ea1bdef668715e57b244c7f6e1da79"
+        },
+        {
+          "path": "assets/plates-3d/S02-input.json",
+          "sha256": "8b4aba6e0e21740373fc6fd784f7cb0644e7fdb78b706a21d9a49351502fe0b2"
+        },
+        {
+          "path": "assets/plates-3d/S02-blender.log",
+          "sha256": "312267f675b22c71c53f401c3bd0017f57310c95643b1b856e679d29f3e1926e"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S02-input.json"
+      ]
+    },
+    {
+      "shot_id": "S03",
+      "motif": "intake_workshop",
+      "path": "assets/plates-3d/S03.png",
+      "sha256": "edcc5801367e24f135ae12a7264028eb08923a0566f2ec5460134982080e792a",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        95,
+        305,
+        1215,
+        1005
+      ],
+      "anchor": [
+        655,
+        655
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S03.png",
+          "sha256": "edcc5801367e24f135ae12a7264028eb08923a0566f2ec5460134982080e792a"
+        },
+        {
+          "path": "assets/plates-3d/S03.blend",
+          "sha256": "fcfca39e6def0fee3fd5c3230477bf42ad9e454b851e736d0e2d09784f545a82"
+        },
+        {
+          "path": "assets/plates-3d/S03-crop.png",
+          "sha256": "1022c982b764ef6fd28d443a410b8c112416697e52c56e7b0eabe35dc95d33c8"
+        },
+        {
+          "path": "assets/plates-3d/S03-render.json",
+          "sha256": "e872ca9318ea30fe578839180f59820e4001efe834e1fa0d988d2717d218a5ba"
+        },
+        {
+          "path": "assets/plates-3d/S03-input.json",
+          "sha256": "5e342ad7fb36986c1aa9fedff9099d94ba0d08f02192f4c093afdce0b85eb26e"
+        },
+        {
+          "path": "assets/plates-3d/S03-blender.log",
+          "sha256": "fef01297f47b7d989b99091bf4e45c4f81fbc15923f23c06cd71de761fa84ab0"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S03-input.json"
+      ]
+    },
+    {
+      "shot_id": "S04",
+      "motif": "desk_packet",
+      "path": "assets/plates-3d/S04.png",
+      "sha256": "9ab9bafc0d6513697cc6f97a234fa0609f26ed8ac465ea6368c58b316baa6f0b",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1510,
+        100,
+        1790,
+        410
+      ],
+      "anchor": [
+        1650,
+        255
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S04.png",
+          "sha256": "9ab9bafc0d6513697cc6f97a234fa0609f26ed8ac465ea6368c58b316baa6f0b"
+        },
+        {
+          "path": "assets/plates-3d/S04.blend",
+          "sha256": "eefa2e7f7e701102c8e8b4375404e3e424e2d30c65ae5561e53ea84091c2016b"
+        },
+        {
+          "path": "assets/plates-3d/S04-crop.png",
+          "sha256": "035d584a710c73be844434a1062ad6fb858e7f998639e16e61374457fab51e88"
+        },
+        {
+          "path": "assets/plates-3d/S04-render.json",
+          "sha256": "404595beda8c865cbb34ad8626e6cfd3e074345fe2a252170fe68f5efbd324de"
+        },
+        {
+          "path": "assets/plates-3d/S04-input.json",
+          "sha256": "1676e6fe123d9aecd8fea7ab2da7c0be9cd408cbcb4ee47fcc5520b1d69e6a48"
+        },
+        {
+          "path": "assets/plates-3d/S04-blender.log",
+          "sha256": "59b5bf8299d17663434790e416a587adc72a1cd75974577525130fa4db412e95"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S04-input.json"
+      ]
+    },
+    {
+      "shot_id": "S05",
+      "motif": "workshop_destination",
+      "path": "assets/plates-3d/S05.png",
+      "sha256": "82289616735fcc958b6852dc0533bd7bc0dcc522ddeb3937d8fa306ac3eaf83d",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1075,
+        145,
+        1855,
+        1018
+      ],
+      "anchor": [
+        1465,
+        581
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S05.png",
+          "sha256": "82289616735fcc958b6852dc0533bd7bc0dcc522ddeb3937d8fa306ac3eaf83d"
+        },
+        {
+          "path": "assets/plates-3d/S05.blend",
+          "sha256": "032a1eb0a6bbb97db16e1389b6b6d7c1e1953fa29ffb4ac8baaa14c63fbaff7a"
+        },
+        {
+          "path": "assets/plates-3d/S05-crop.png",
+          "sha256": "f0093879743b440d95e5753c415358754566b9f10323d6e18e15b74a02001b91"
+        },
+        {
+          "path": "assets/plates-3d/S05-render.json",
+          "sha256": "5487403ff34b54a7a33601b7961692bd2b8cb71d6286feb97d692c64d14472f3"
+        },
+        {
+          "path": "assets/plates-3d/S05-input.json",
+          "sha256": "1eba888e1cc939a082834074aae0bc885cacc3fcb86d2ed16d2b59555ba0afc9"
+        },
+        {
+          "path": "assets/plates-3d/S05-blender.log",
+          "sha256": "400f79ac97bb2e24e39aabd6c15587dec4545255b36a91dbf397195501cdb59d"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S05-input.json"
+      ]
+    },
+    {
+      "shot_id": "S06",
+      "motif": "missing_note_slot",
+      "path": "assets/plates-3d/S06.png",
+      "sha256": "09d5ab37feb3ed19ee63c1dbe0caa5b4f29597eafc502d7ceb3f6fee794cb864",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        130,
+        205,
+        1205,
+        972
+      ],
+      "anchor": [
+        667,
+        588
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S06.png",
+          "sha256": "09d5ab37feb3ed19ee63c1dbe0caa5b4f29597eafc502d7ceb3f6fee794cb864"
+        },
+        {
+          "path": "assets/plates-3d/S06.blend",
+          "sha256": "5e9e76ad70ae4b6051a82cabcc56cc5ee0bc2d699936e42ed4569c7fe21134c3"
+        },
+        {
+          "path": "assets/plates-3d/S06-crop.png",
+          "sha256": "700f9e3ac771268c76ddf0ee1a400ae9034c06f5e4b724829a0beca407f84d61"
+        },
+        {
+          "path": "assets/plates-3d/S06-render.json",
+          "sha256": "dcdb1f33b26f88ba1c925c4bb1ff037cb64fea841f0fe62577e330096e2672b6"
+        },
+        {
+          "path": "assets/plates-3d/S06-input.json",
+          "sha256": "241fc421369f9de08c39ae0f3c4500d32ee045380f585f1b1813685d4b6a9c16"
+        },
+        {
+          "path": "assets/plates-3d/S06-blender.log",
+          "sha256": "7560b3fb23f73eca6f3410a5109cb65ff2befc45906ec6f147ee46eb4140d2ff"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S06-input.json"
+      ]
+    },
+    {
+      "shot_id": "S07",
+      "motif": "conveyor_stop",
+      "path": "assets/plates-3d/S07.png",
+      "sha256": "aadde54da94a826e8d141c08a9b5e4d24846199f8f45b1cf1f2550b756bdbed5",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1180,
+        260,
+        1530,
+        973
+      ],
+      "anchor": [
+        1340,
+        616
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S07.png",
+          "sha256": "aadde54da94a826e8d141c08a9b5e4d24846199f8f45b1cf1f2550b756bdbed5"
+        },
+        {
+          "path": "assets/plates-3d/S07.blend",
+          "sha256": "db95b34ae49cf9d85cfffbd5665985ded1b02d7d79205c7e37a0c54b47161887"
+        },
+        {
+          "path": "assets/plates-3d/S07-crop.png",
+          "sha256": "1859379e74bcabb7700f87741559203905bf59c41fb0dd014e6398f3daa61b6b"
+        },
+        {
+          "path": "assets/plates-3d/S07-render.json",
+          "sha256": "dbacfbcfbd1886fa54870c346416091fd21c0646dd548569ec703e55f8b4b114"
+        },
+        {
+          "path": "assets/plates-3d/S07-input.json",
+          "sha256": "3281adeef21dd7ad5a564ac7e802e94f1ee59331f3b5f2f7f140168dde92a5ed"
+        },
+        {
+          "path": "assets/plates-3d/S07-blender.log",
+          "sha256": "9f90db4dd17c95a1aeaffac92eacc32d02502ee9205e9e8c200d2a1d46ab3133"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S07-input.json"
+      ]
+    },
+    {
+      "shot_id": "S08",
+      "motif": "converging_record",
+      "path": "assets/plates-3d/S08.png",
+      "sha256": "e91659cda006422604880228fddfc39981501bc20efe67ea2f973841628eec26",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1160,
+        210,
+        1660,
+        920
+      ],
+      "anchor": [
+        1410,
+        565
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S08.png",
+          "sha256": "e91659cda006422604880228fddfc39981501bc20efe67ea2f973841628eec26"
+        },
+        {
+          "path": "assets/plates-3d/S08.blend",
+          "sha256": "28998e1fd04f060fbcfe6024962c7ed55aff31657d64f253178aaa75df3419e6"
+        },
+        {
+          "path": "assets/plates-3d/S08-crop.png",
+          "sha256": "c4e69dbd90085a582d8c36792188d1f771d0e212cba75f933a422d0b82febc76"
+        },
+        {
+          "path": "assets/plates-3d/S08-render.json",
+          "sha256": "f197af4b59c28b260003c302a9e1eab8d2f07b6a3bcff6d3347d0d475eeebaa0"
+        },
+        {
+          "path": "assets/plates-3d/S08-input.json",
+          "sha256": "f7a6bd3f9169852e14512c5493e3e2e199eb24f6a4a2cfa7716cd7da737e2e75"
+        },
+        {
+          "path": "assets/plates-3d/S08-blender.log",
+          "sha256": "cf80f0ca119bcacfb7c78fe820416b57ab5a2f10766528a7add076499d8d4c4b"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S08-input.json"
+      ]
+    },
+    {
+      "shot_id": "S09",
+      "motif": "shared_record",
+      "path": "assets/plates-3d/S09.png",
+      "sha256": "e91659cda006422604880228fddfc39981501bc20efe67ea2f973841628eec26",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1160,
+        210,
+        1660,
+        920
+      ],
+      "anchor": [
+        1410,
+        565
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S09.png",
+          "sha256": "e91659cda006422604880228fddfc39981501bc20efe67ea2f973841628eec26"
+        },
+        {
+          "path": "assets/plates-3d/S09.blend",
+          "sha256": "5e362687a01f61dd1d35a0861241c6b54dfeb20e7ea2929fc7828ac1e24f9825"
+        },
+        {
+          "path": "assets/plates-3d/S09-crop.png",
+          "sha256": "f3d4308134e1e86b9226a15fdf5e776397e27596398072c10fe6a0d1adfe7a1c"
+        },
+        {
+          "path": "assets/plates-3d/S09-render.json",
+          "sha256": "7c7dcf41ef775d3565421798d1ca5b81a019c9e3f053dc5a5449436a2e0e6472"
+        },
+        {
+          "path": "assets/plates-3d/S09-input.json",
+          "sha256": "264a82bad6391264e2dbbc344041ce18d4ee29227782049927ec022f8c77cdcd"
+        },
+        {
+          "path": "assets/plates-3d/S09-blender.log",
+          "sha256": "fae37455a62c41096239cba2442d6e21378d9189d633b5c15c417da2fba2eef4"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S09-input.json"
+      ]
+    },
+    {
+      "shot_id": "S10",
+      "motif": "direct_route",
+      "path": "assets/plates-3d/S10.png",
+      "sha256": "d15038d9e5a3146aff756ac7efe719e782ddb23a52c287ec8d4d74d2c632ac3d",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        115,
+        570,
+        1800,
+        940
+      ],
+      "anchor": [
+        957,
+        755
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S10.png",
+          "sha256": "d15038d9e5a3146aff756ac7efe719e782ddb23a52c287ec8d4d74d2c632ac3d"
+        },
+        {
+          "path": "assets/plates-3d/S10.blend",
+          "sha256": "8dcaabbb5be317be2233d646849c0c76419aad621d62e067173f882dc6adff71"
+        },
+        {
+          "path": "assets/plates-3d/S10-crop.png",
+          "sha256": "7dff32f1d35b0cdacb5e0092a08954b2a63806abfd602bf7ea36afc5f765de27"
+        },
+        {
+          "path": "assets/plates-3d/S10-render.json",
+          "sha256": "9ee92ac21a6edefb19767ad0084dc9b02742d6a7a9a80cebce3ece42ef71ddd4"
+        },
+        {
+          "path": "assets/plates-3d/S10-input.json",
+          "sha256": "126e8fb0095fb1d7c29a6eed334a841d79a891c13b27f690055d1ca1006e8a39"
+        },
+        {
+          "path": "assets/plates-3d/S10-blender.log",
+          "sha256": "e4a8847a91702cc245a5da7e0fe262d3592c93b5d327b6ca7776d08799bc59be"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S10-input.json"
+      ]
+    },
+    {
+      "shot_id": "S11",
+      "motif": "ownership_stamp",
+      "path": "assets/plates-3d/S11.png",
+      "sha256": "bd557612bc898e0b2ec17f0ead51ccae07f800741e045897031b66093c9b0e15",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1000,
+        145,
+        1590,
+        824
+      ],
+      "anchor": [
+        1295,
+        485
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S11.png",
+          "sha256": "bd557612bc898e0b2ec17f0ead51ccae07f800741e045897031b66093c9b0e15"
+        },
+        {
+          "path": "assets/plates-3d/S11.blend",
+          "sha256": "a5852e12013af07aa7db3124173fcf5c2cc875c1bf6fbad91f24410715985969"
+        },
+        {
+          "path": "assets/plates-3d/S11-crop.png",
+          "sha256": "66e972ec393dfbb73477b48d0452896b96095af496bde9477d48edca31d05171"
+        },
+        {
+          "path": "assets/plates-3d/S11-render.json",
+          "sha256": "35c888fb5bba7d362e7cde80a7573d4a7b1018bca0d6beef40f3ba303a249ec2"
+        },
+        {
+          "path": "assets/plates-3d/S11-input.json",
+          "sha256": "85af0983e6034e87e5b97d551270ea5de96cc4cd41ce737cb42e46f5efd2246c"
+        },
+        {
+          "path": "assets/plates-3d/S11-blender.log",
+          "sha256": "ba446c65f082de4ff19042be267d9e33f1bf82afa2430407992a35e79ae0cf58"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S11-input.json"
+      ]
+    },
+    {
+      "shot_id": "S12",
+      "motif": "open_portal",
+      "path": "assets/plates-3d/S12.png",
+      "sha256": "9014a50c6d8816a482cdde6ab096b160dd7915f167bf7ce3239e6594351d475b",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1220,
+        110,
+        1780,
+        995
+      ],
+      "anchor": [
+        1500,
+        552
+      ],
+      "artifacts": [
+        {
+          "path": "assets/plates-3d/S12.png",
+          "sha256": "9014a50c6d8816a482cdde6ab096b160dd7915f167bf7ce3239e6594351d475b"
+        },
+        {
+          "path": "assets/plates-3d/S12.blend",
+          "sha256": "3722b14f414161ac5740ab04ceed2b2befcfe7c3d061091fd09fc28faecdc3da"
+        },
+        {
+          "path": "assets/plates-3d/S12-crop.png",
+          "sha256": "5062e9227b3faa1e28e237975aa7892a72e2c5c9163a59a2ad44248935661c46"
+        },
+        {
+          "path": "assets/plates-3d/S12-render.json",
+          "sha256": "57cd84050d405cbbb48c77c24108389584713e580637002b17a89467e66cfaea"
+        },
+        {
+          "path": "assets/plates-3d/S12-input.json",
+          "sha256": "0f1d7d31714061a624df5e5382f877328153ebdc457214e28af893ac11d16797"
+        },
+        {
+          "path": "assets/plates-3d/S12-blender.log",
+          "sha256": "81f5acfc854c01c08af4b2f18ee07d16f0661cadf7b51561bf2f7402417ea6c1"
+        }
+      ],
+      "command": [
+        "/usr/bin/blender",
+        "--background",
+        "--factory-startup",
+        "--disable-autoexec",
+        "--python-exit-code",
+        "2",
+        "--python",
+        "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+        "--",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S12-input.json"
+      ]
+    }
+  ],
+  "texture_sha256": "a45a1d6ab2ac08b65d764566946de4aa4892b14124adfef34fa9e10b6e829340"
+}

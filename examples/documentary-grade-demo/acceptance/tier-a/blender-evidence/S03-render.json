@@ -1,0 +1,106 @@
+{
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "motif": "intake_workshop",
+  "size": [
+    1120,
+    700
+  ],
+  "samples": 48,
+  "denoise": false,
+  "denoise_reason": "Portable CPU route without optional compiled denoiser; final delivery finishing remains in the compositor.",
+  "view_transform": "Standard",
+  "exposure": -1.0,
+  "gamma": 1.0,
+  "lights": [
+    {
+      "name": "key softbox",
+      "type": "AREA",
+      "location": [
+        -5.161022186279297,
+        -5.256081581115723,
+        8.035981178283691
+      ],
+      "target": [
+        -0.1610223650932312,
+        -0.2560817003250122,
+        1.0359811782836914
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "fill softbox",
+      "type": "AREA",
+      "location": [
+        4.838977813720703,
+        -2.2560815811157227,
+        6.035981178283691
+      ],
+      "target": [
+        -0.1610223650932312,
+        -0.2560817003250122,
+        1.0359811782836914
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "rim softbox",
+      "type": "AREA",
+      "location": [
+        0.8389776349067688,
+        4.743918418884277,
+        7.035981178283691
+      ],
+      "target": [
+        -0.1610223650932312,
+        -0.2560817003250122,
+        1.0359811782836914
+      ],
+      "parent": "Hero-following light target"
+    }
+  ],
+  "camera_sensor_fit": "VERTICAL",
+  "ortho_scale": 3.1709606647491455,
+  "geometry_fit": "Projected primary-hero geometry recentered in camera plane; vertical ortho span includes eight percent margin.",
+  "source_bbox": [
+    95,
+    305,
+    1215,
+    1005
+  ],
+  "camera_geometry_scope": "fitted_oblique_primary_hero",
+  "actor_scope": "Primary foreground hero only; no replacement of independently animated midground mechanisms, parcel, record or imprint planes.",
+  "volume": null,
+  "geometry_objects": 19,
+  "geometry_names": [
+    "workshop shell",
+    "open workshop doorway",
+    "window frame",
+    "window inset",
+    "window mullion",
+    "window frame.001",
+    "window inset.001",
+    "window mullion.001",
+    "roof near panel",
+    "roof far panel",
+    "individual paper leaf",
+    "individual paper leaf.001",
+    "individual paper leaf.002",
+    "individual paper leaf.003",
+    "individual paper leaf.004",
+    "printed record line",
+    "printed record line.001",
+    "printed record line.002",
+    "printed record line.003"
+  ],
+  "light_target": [
+    -0.1610223650932312,
+    -0.2560817003250122,
+    1.0359811782836914
+  ],
+  "motion_blur_enabled": true,
+  "motion_blur_shutter": 0.5,
+  "motion_scope": "Static 3D plate; actual animated temporal blur is applied by the 2.5D compositor. This setting alone does not prove a moving 3D render.",
+  "dependencies": "Blender and standard library only; system Python prepared the texture image."
+}

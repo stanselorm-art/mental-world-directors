@@ -1,0 +1,108 @@
+{
+  "started_utc": "2026-12-06T20:45:17.412080+00:00",
+  "suites": [
+    {
+      "name": "motion_test_demo_pipeline_previously_completed",
+      "tests_run": 18,
+      "passed": 18,
+      "skipped": [],
+      "failures": [],
+      "errors": [],
+      "success": true,
+      "seconds": 112.045,
+      "evidence": "Earlier completed full test_demo_pipeline run in this same task; excluded from current discovery to avoid duplicate native preparation. Exact tool output was supplied to root."
+    },
+    {
+      "name": "motion-unittest",
+      "log": "/workspace/scratch/96206dc4d584/acceptance/tests-section14/motion-unittest.log",
+      "tests_run": 333,
+      "passed": 333,
+      "skipped": [],
+      "failures": [],
+      "errors": [],
+      "expected_failures": 0,
+      "unexpected_successes": [],
+      "success": true,
+      "seconds": 50.768,
+      "excluded_modules": [
+        "test_demo_pipeline"
+      ]
+    },
+    {
+      "name": "flyer-unittest",
+      "log": "/workspace/scratch/96206dc4d584/acceptance/tests-section14/flyer-unittest.log",
+      "tests_run": 21,
+      "passed": 21,
+      "skipped": [],
+      "failures": [],
+      "errors": [],
+      "expected_failures": 0,
+      "unexpected_successes": [],
+      "success": true,
+      "seconds": 1.54,
+      "excluded_modules": []
+    },
+    {
+      "name": "motion-brand-engine",
+      "command": [
+        "node",
+        "skills/direct-mental-world-motion/scripts/brand_engine_test.cjs"
+      ],
+      "exit_code": 0,
+      "success": true,
+      "seconds": 0.566,
+      "log": "/workspace/scratch/96206dc4d584/acceptance/tests-section14/motion-brand-engine.log",
+      "checks_run": 10,
+      "checks_passed": 10
+    },
+    {
+      "name": "flyer-brand-engine",
+      "command": [
+        "node",
+        "skills/design-mental-world-flyers/scripts/brand_engine_test.cjs"
+      ],
+      "exit_code": 0,
+      "success": true,
+      "seconds": 0.416,
+      "log": "/workspace/scratch/96206dc4d584/acceptance/tests-section14/flyer-brand-engine.log",
+      "checks_run": 10,
+      "checks_passed": 10
+    },
+    {
+      "name": "timing",
+      "command": [
+        "python",
+        "-B",
+        "skills/direct-mental-world-motion/scripts/timing_test.py"
+      ],
+      "exit_code": 0,
+      "success": true,
+      "seconds": 0.215,
+      "log": "/workspace/scratch/96206dc4d584/acceptance/tests-section14/timing.log",
+      "checks_run": 68,
+      "checks_passed": 68
+    },
+    {
+      "name": "choreography",
+      "command": [
+        "python",
+        "-B",
+        "skills/direct-mental-world-motion/scripts/choreography_test.py"
+      ],
+      "exit_code": 0,
+      "success": true,
+      "seconds": 0.065,
+      "log": "/workspace/scratch/96206dc4d584/acceptance/tests-section14/choreography.log",
+      "checks_run": 55,
+      "checks_passed": 55
+    }
+  ],
+  "summary": {
+    "unittest_tests_passed": 372,
+    "script_checks_passed": 143,
+    "total_tests_and_checks_passed": 515,
+    "skipped": 0,
+    "failed": 0,
+    "source_bytes_unchanged": true
+  }
+}

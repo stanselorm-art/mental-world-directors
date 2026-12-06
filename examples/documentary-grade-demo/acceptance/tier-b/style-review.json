@@ -1,0 +1,53 @@
+{
+  "scope": "three original native style frames; not final movie acceptance",
+  "frames": [
+    18,
+    135,
+    260
+  ],
+  "status": "approved_for_motion_proof",
+  "observations": [
+    {
+      "frame": 18,
+      "observation": "Clock occupies the right two-thirds with a deliberate frame crop; cream delay type and brass underline remain distinct in left negative space. Paper texture and soft extrusion shadows are visible; edges are clean.",
+      "sha256": "7cf93c2d3cd241b3aeab24f4b2c76b53ec1088080d1d1a96442a0efd47cd1ce3"
+    },
+    {
+      "frame": 135,
+      "observation": "The parcel is placed in the open workshop threshold; diagonal conveyor and incoming vertical jamb define a different spatial mechanism. One large workshop word remains separated from hero; layered roof edges and material grain are resolved.",
+      "sha256": "017f62c40a4ebc68c51c110f134f2a14b78c9290149e8e5bdc2dfd1850574e1e"
+    },
+    {
+      "frame": 260,
+      "observation": "Shared-record sheet anchors four connected nodes; this is legible as a consolidated information system. Two-word title stays left with clear reading order; sheet, nodes, lines and paper fibres remain visually separated.",
+      "sha256": "17d9bd24bdbfb27512b07708694600c35d023d680ea4d43e4e3a0ace17118ada"
+    }
+  ],
+  "limits": [
+    "Still review does not establish transition continuity, contact timing, rhythm or sound."
+  ],
+  "moving_proof": {
+    "scope": "sampled frame sequence, not normal-speed playback",
+    "preview_size": [
+      480,
+      270
+    ],
+    "frames": [
+      0,
+      6,
+      12,
+      18,
+      23,
+      25,
+      26,
+      27,
+      28,
+      30,
+      36,
+      45
+    ],
+    "contact_sheet": "tier-b-moving-proof.png",
+    "observation": "Clock and diagonal bar change position relative to the textured background; word underline appears and settles before the iris. The circle closes around the clock axis and reveals a diagonal gear train, with the system title settling and receiving its underline. No competing text or free-floating light source is visible in this reviewed opening sequence.",
+    "decision": "pass_for_stated_preview_scope"
+  }
+}

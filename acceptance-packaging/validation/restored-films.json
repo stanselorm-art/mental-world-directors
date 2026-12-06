@@ -1,0 +1,19 @@
+{
+  "status": "complete",
+  "films": [
+    {
+      "tier": "A",
+      "path": "/workspace/scratch/96206dc4d584/mental-world-evidence-chunked/examples/documentary-grade-demo/acceptance/tier-a/film.mp4",
+      "bytes": 53030352,
+      "sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "status": "restored"
+    },
+    {
+      "tier": "B",
+      "path": "/workspace/scratch/96206dc4d584/mental-world-evidence-chunked/examples/documentary-grade-demo/acceptance/tier-b/film.mp4",
+      "bytes": 52187371,
+      "sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "status": "restored"
+    }
+  ]
+}

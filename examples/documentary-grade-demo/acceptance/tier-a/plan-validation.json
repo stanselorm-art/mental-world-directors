@@ -1,0 +1,40 @@
+{
+  "timing": {
+    "status": "valid",
+    "scope": "directed_timeline_structure",
+    "shot_count": 12,
+    "frame_count": 349,
+    "pending_transitions": 0,
+    "errors": [],
+    "warnings": [],
+    "audio_verification": null,
+    "alignment_verification": null,
+    "limit": "This checks structure and supplied evidence; it does not certify visual distinction, compositional quality, intelligibility, the final render, or subconscious influence."
+  },
+  "shot_design": {
+    "status": "valid",
+    "stage": "plan",
+    "scope": "declared_design_and_timeline",
+    "shot_count": 12,
+    "declared_all_prior_pairs": 66,
+    "boundary_count": 11,
+    "recorded_review_scopes": [],
+    "errors": [],
+    "visual_quality": "not_certified",
+    "limit": "No rendered-image similarity detector or aesthetic judge is implemented. Declarations and file/hash links cannot prove that the render implements them. Inspect actual images and motion; sampled frames do not establish continuous playback quality."
+  },
+  "choreography": {
+    "status": "valid",
+    "scope": "declared_choreography_structure",
+    "shot_count": 12,
+    "narration_frames": 349,
+    "errors": [],
+    "human_review": [
+      "Inspect the rendered video: these records do not prove that shots are distinct editorial views or that declared animations actually render.",
+      "Judge world coherence, composition, materials, typography, explanatory meaning and reference fidelity by looking at actual frames and motion; this checker cannot judge beauty.",
+      "Read copy at the delivery size, verify continuous read-group visibility through transitions, and verify that the declared hold really settles the important information.",
+      "Verify word cues against the actual narration and keep any picture tail outside measured narration and formula duration. This checker only compares the supplied duration."
+    ],
+    "limit": "Passing establishes structural consistency only, not an inspected, intelligible, beautiful or finished film."
+  }
+}

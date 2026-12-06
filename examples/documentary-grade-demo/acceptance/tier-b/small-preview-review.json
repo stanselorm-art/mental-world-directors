@@ -1,0 +1,26 @@
+{
+  "schema": "mental-world-small-preview-review/1",
+  "reviewer": "root assistant",
+  "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+  "scope": "Small contact-sheet compositions, not additional native-resolution contact evidence or continuous playback",
+  "files": [
+    {
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/sheets/shots/shot_samples_00001.jpg",
+      "sha256": "a3d51fb6e2969062249db81c18ca29d0b1290f2ffaff2ce299a762bc3d747f18"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/sheets/shots/shot_samples_00005.jpg",
+      "sha256": "eac285dc82f6b3903ca212c84d6d00859963033d1d17391f84c8b6b31fb2c60c"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/sheets/shots/shot_samples_00009.jpg",
+      "sha256": "db4ebec4668a8ad4168e5f8cd3828440f05ad24836066363286b9cb0983183f4"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/sheets/overview/overview_00001.jpg",
+      "sha256": "b3d5f4523f9c75c84ff6cef2e131c1c2f0c5d48e217efd51527bc6b760bd83da"
+    }
+  ],
+  "observation": "At approximately200pixels picture width per cell, all12 settled titles and dominant heroes remain identifiable. The overview distinguishes restrained clock, gear train, factory/intake, seven desks, receiving workshop, empty folder, stopped parcel, five-note fan-in, shared record/network, direct arrow, approval stamp and open arch. S08/S09 deliberately preserve the same record across the declared match cut; the surrounding relationship changes. S03/S05/S12 share industrial motifs but differ in hero silhouette, spatial mechanism and payoff. The remaining recurring paper materials do not repeat an entire tableau.",
+  "limit": "This supports small still-frame legibility and broad composition comparison only. The original numerical contrast warnings and absence of timed playback/listening remain unresolved."
+}

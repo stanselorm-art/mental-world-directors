@@ -1,0 +1,19 @@
+{
+  "motif": "ownership_stamp",
+  "size": [
+    590,
+    679
+  ],
+  "bbox": [
+    1000,
+    145,
+    1590,
+    824
+  ],
+  "texture": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/prepared-paper.png",
+  "samples": 48,
+  "threads": 2,
+  "output": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S11-crop.png",
+  "blend": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S11.blend",
+  "report": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S11-render.json"
+}

@@ -1,0 +1,99 @@
+{
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "motif": "shared_record",
+  "size": [
+    500,
+    710
+  ],
+  "samples": 48,
+  "denoise": false,
+  "denoise_reason": "Portable CPU route without optional compiled denoiser; final delivery finishing remains in the compositor.",
+  "view_transform": "Standard",
+  "exposure": -1.0,
+  "gamma": 1.0,
+  "lights": [
+    {
+      "name": "key softbox",
+      "type": "AREA",
+      "location": [
+        -5.048587799072266,
+        -5.015931129455566,
+        7.07559061050415
+      ],
+      "target": [
+        -0.04858787730336189,
+        -0.015931010246276855,
+        0.07559072971343994
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "fill softbox",
+      "type": "AREA",
+      "location": [
+        4.951412200927734,
+        -2.0159311294555664,
+        5.07559061050415
+      ],
+      "target": [
+        -0.04858787730336189,
+        -0.015931010246276855,
+        0.07559072971343994
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "rim softbox",
+      "type": "AREA",
+      "location": [
+        0.9514121413230896,
+        4.984068870544434,
+        6.07559061050415
+      ],
+      "target": [
+        -0.04858787730336189,
+        -0.015931010246276855,
+        0.07559072971343994
+      ],
+      "parent": "Hero-following light target"
+    }
+  ],
+  "camera_sensor_fit": "VERTICAL",
+  "ortho_scale": 3.3603174686431885,
+  "geometry_fit": "Projected primary-hero geometry recentered in camera plane; vertical ortho span includes eight percent margin.",
+  "source_bbox": [
+    1160,
+    210,
+    1660,
+    920
+  ],
+  "camera_geometry_scope": "fitted_oblique_primary_hero",
+  "actor_scope": "Primary foreground hero only; no replacement of independently animated midground mechanisms, parcel, record or imprint planes.",
+  "volume": null,
+  "geometry_objects": 12,
+  "geometry_names": [
+    "individual paper leaf",
+    "individual paper leaf.001",
+    "individual paper leaf.002",
+    "individual paper leaf.003",
+    "individual paper leaf.004",
+    "printed record line",
+    "printed record line.001",
+    "printed record line.002",
+    "printed record line.003",
+    "record binder",
+    "record binder.001",
+    "approved accent"
+  ],
+  "light_target": [
+    -0.04858787730336189,
+    -0.015931010246276855,
+    0.07559072971343994
+  ],
+  "motion_blur_enabled": true,
+  "motion_blur_shutter": 0.5,
+  "motion_scope": "Static 3D plate; actual animated temporal blur is applied by the 2.5D compositor. This setting alone does not prove a moving 3D render.",
+  "dependencies": "Blender and standard library only; system Python prepared the texture image."
+}

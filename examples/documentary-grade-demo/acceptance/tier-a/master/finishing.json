@@ -1,0 +1,100 @@
+{
+  "schema": "mental-world-finishing/1",
+  "fingerprint": "82d27bf7612f498ea0f00ad13c4045b36e300cd598029c9568d1da1dc80b2c49",
+  "settings": {
+    "grade": {
+      "lift": [
+        0,
+        0,
+        0
+      ],
+      "gamma": [
+        1,
+        1,
+        1
+      ],
+      "gain": [
+        1,
+        1,
+        1
+      ],
+      "saturation": 1,
+      "shadow_tint": [
+        0,
+        0,
+        0
+      ],
+      "highlight_tint": [
+        0,
+        0,
+        0
+      ]
+    },
+    "bloom": {
+      "threshold": 0.84,
+      "radius": 7,
+      "strength": 0.055
+    },
+    "halation": {
+      "radius": 6,
+      "strength": 0.022,
+      "color": "#d6a15f"
+    },
+    "vignette": {
+      "strength": 0.12,
+      "roundness": 1.6
+    },
+    "grain": {
+      "strength": 0.008,
+      "size": 1,
+      "luminance_weight": 0.7
+    },
+    "aberration_px": 0,
+    "light_leak": null,
+    "dust": null,
+    "scratches": null,
+    "sharpen": {
+      "radius": 0.65,
+      "percent": 12,
+      "threshold": 2
+    },
+    "denoise": 0,
+    "delivery_scale": 1
+  },
+  "motion_blur": {
+    "method": "temporal_supersampling",
+    "subframes": 3,
+    "shutter_frames": 0.5
+  },
+  "brand_grade_report": {
+    "method": "CIELAB Delta E 1976 (DeltaE76)",
+    "illuminant": "D65",
+    "color_space": "sRGB",
+    "threshold": 6.0,
+    "maximum_delta_e": 0.0,
+    "passed": true,
+    "patches": [
+      {
+        "before": "#192C35",
+        "after": "#192C35",
+        "delta_e": 0.0
+      },
+      {
+        "before": "#ECE2D0",
+        "after": "#ECE2D0",
+        "delta_e": 0.0
+      },
+      {
+        "before": "#D6A15F",
+        "after": "#D6A15F",
+        "delta_e": 0.0
+      },
+      {
+        "before": "#78969C",
+        "after": "#78969C",
+        "delta_e": 0.0
+      }
+    ],
+    "scope": "Numeric grade on quantized 8-bit test patches only; spatial effects and grain require final-frame review."
+  }
+}

@@ -1,0 +1,1799 @@
+{
+  "schema": "mental-world-demo-art/1",
+  "brand": {
+    "name": "Northline",
+    "status": "fictional authored demonstration identity",
+    "palette": [
+      "#192c35",
+      "#ece2d0",
+      "#d6a15f",
+      "#78969c"
+    ],
+    "display_font": "MW Demo Serif Bold",
+    "supporting_font": "MW Demo Sans",
+    "world": "A sculptural paper workshop/archive with brass guide paths, warm grazing light and tactile information mechanisms.",
+    "brand_engine_result": "not_claimed"
+  },
+  "heroes": [
+    {
+      "shot_id": "S01",
+      "motif": "clock",
+      "path": "assets/demo-art/S01-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        840,
+        -55,
+        2060,
+        1165
+      ],
+      "alpha_bbox": [
+        837,
+        0,
+        1920,
+        1080
+      ],
+      "anchor": [
+        1450,
+        555
+      ],
+      "layer_id": "hero_S01"
+    },
+    {
+      "shot_id": "S02",
+      "motif": "exploded_system",
+      "path": "assets/demo-art/S02-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        252,
+        372,
+        908,
+        1028
+      ],
+      "alpha_bbox": [
+        249,
+        370,
+        971,
+        1080
+      ],
+      "anchor": [
+        580,
+        700
+      ],
+      "layer_id": "hero_S02"
+    },
+    {
+      "shot_id": "S03",
+      "motif": "intake_workshop",
+      "path": "assets/demo-art/S03-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        95,
+        305,
+        1215,
+        1005
+      ],
+      "alpha_bbox": [
+        84,
+        303,
+        1269,
+        1063
+      ],
+      "anchor": [
+        655,
+        655
+      ],
+      "layer_id": "hero_S03"
+    },
+    {
+      "shot_id": "S04",
+      "motif": "desk_packet",
+      "path": "assets/demo-art/S04-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1510,
+        100,
+        1790,
+        410
+      ],
+      "alpha_bbox": [
+        1505,
+        97,
+        1850,
+        480
+      ],
+      "anchor": [
+        1650,
+        255
+      ],
+      "layer_id": "hero_S04"
+    },
+    {
+      "shot_id": "S05",
+      "motif": "workshop_destination",
+      "path": "assets/demo-art/S05-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1075,
+        145,
+        1855,
+        1018
+      ],
+      "alpha_bbox": [
+        1070,
+        143,
+        1903,
+        1080
+      ],
+      "anchor": [
+        1465,
+        581
+      ],
+      "layer_id": "hero_S05"
+    },
+    {
+      "shot_id": "S06",
+      "motif": "missing_note_slot",
+      "path": "assets/demo-art/S06-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        130,
+        205,
+        1205,
+        972
+      ],
+      "alpha_bbox": [
+        127,
+        202,
+        1265,
+        1042
+      ],
+      "anchor": [
+        667,
+        588
+      ],
+      "layer_id": "hero_S06"
+    },
+    {
+      "shot_id": "S07",
+      "motif": "conveyor_stop",
+      "path": "assets/demo-art/S07-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1180,
+        260,
+        1530,
+        973
+      ],
+      "alpha_bbox": [
+        1174,
+        257,
+        1574,
+        1021
+      ],
+      "anchor": [
+        1340,
+        616
+      ],
+      "layer_id": "hero_S07"
+    },
+    {
+      "shot_id": "S08",
+      "motif": "converging_record",
+      "path": "assets/demo-art/S08-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1160,
+        210,
+        1660,
+        920
+      ],
+      "alpha_bbox": [
+        1157,
+        207,
+        1724,
+        994
+      ],
+      "anchor": [
+        1410,
+        565
+      ],
+      "layer_id": "hero_S08"
+    },
+    {
+      "shot_id": "S09",
+      "motif": "shared_record",
+      "path": "assets/demo-art/S09-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1160,
+        210,
+        1660,
+        920
+      ],
+      "alpha_bbox": [
+        1157,
+        207,
+        1724,
+        994
+      ],
+      "anchor": [
+        1410,
+        565
+      ],
+      "layer_id": "hero_S09"
+    },
+    {
+      "shot_id": "S10",
+      "motif": "direct_route",
+      "path": "assets/demo-art/S10-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        115,
+        570,
+        1800,
+        940
+      ],
+      "alpha_bbox": [
+        110,
+        568,
+        1851,
+        1006
+      ],
+      "anchor": [
+        957,
+        755
+      ],
+      "layer_id": "hero_S10"
+    },
+    {
+      "shot_id": "S11",
+      "motif": "ownership_stamp",
+      "path": "assets/demo-art/S11-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1000,
+        145,
+        1590,
+        824
+      ],
+      "alpha_bbox": [
+        996,
+        142,
+        1631,
+        872
+      ],
+      "anchor": [
+        1295,
+        485
+      ],
+      "layer_id": "hero_S11"
+    },
+    {
+      "shot_id": "S12",
+      "motif": "open_portal",
+      "path": "assets/demo-art/S12-hero.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "bbox": [
+        1220,
+        110,
+        1780,
+        995
+      ],
+      "alpha_bbox": [
+        1215,
+        107,
+        1852,
+        1068
+      ],
+      "anchor": [
+        1500,
+        552
+      ],
+      "layer_id": "hero_S12"
+    }
+  ],
+  "shot_records": [
+    {
+      "id": "S01",
+      "visual_proposition": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+      "composition": "A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+        "foreground": "delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S01"
+        ],
+        "midground": [
+          "mechanism_S01"
+        ],
+        "foreground": [
+          "hero_S01",
+          "copy_S01"
+        ]
+      },
+      "subject_roles": [
+        "inanimate clock",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "mechanical-system",
+      "dominant_action": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+      "action_start_frame": 3,
+      "action_end_frame": 12,
+      "hold_start_frame": 12,
+      "hold_end_frame": 24,
+      "visible_copy": [
+        {
+          "id": "copy_S01",
+          "text": "delay",
+          "start_frame": 1,
+          "end_frame": 24,
+          "actual_visibility_start_frame": 0,
+          "actual_visibility_end_frame": 24,
+          "layer_id": "copy_S01",
+          "minimum_hold_frames": 14,
+          "word_cues": [
+            {
+              "word": "delay",
+              "source_word_index": 1,
+              "source_token": "delay",
+              "aligned_start_frame": 14,
+              "highlight_frame": 14,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          840,
+          -55,
+          2060,
+          1165
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          837,
+          0,
+          1920,
+          1080
+        ],
+        "anchor": [
+          1450,
+          555
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S01",
+        "path": "assets/demo-art/S01-hero.png"
+      },
+      "contact": null,
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S02",
+      "visual_proposition": "The separated components spread along their shared shaft and settle into an intelligible system.",
+      "composition": "A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The separated components spread along their shared shaft and settle into an intelligible system.",
+        "foreground": "system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S02"
+        ],
+        "midground": [
+          "mechanism_S02"
+        ],
+        "foreground": [
+          "hero_S02",
+          "copy_S02"
+        ]
+      },
+      "subject_roles": [
+        "inanimate exploded system",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "mechanical-system",
+      "dominant_action": "The separated components spread along their shared shaft and settle into an intelligible system.",
+      "action_start_frame": 30,
+      "action_end_frame": 39,
+      "hold_start_frame": 39,
+      "hold_end_frame": 46,
+      "visible_copy": [
+        {
+          "id": "copy_S02",
+          "text": "system",
+          "start_frame": 31,
+          "end_frame": 46,
+          "actual_visibility_start_frame": 30,
+          "actual_visibility_end_frame": 46,
+          "layer_id": "copy_S02",
+          "minimum_hold_frames": 14,
+          "word_cues": [
+            {
+              "word": "system",
+              "source_word_index": 4,
+              "source_token": "system.",
+              "aligned_start_frame": 32,
+              "highlight_frame": 32,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          252,
+          372,
+          908,
+          1028
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          249,
+          370,
+          971,
+          1080
+        ],
+        "anchor": [
+          580,
+          700
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S02",
+        "path": "assets/demo-art/S02-hero.png"
+      },
+      "contact": null,
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S03",
+      "visual_proposition": "Order cards advance down the intake strip toward the receiving opening.",
+      "composition": "A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "Order cards advance down the intake strip toward the receiving opening.",
+        "foreground": "Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S03"
+        ],
+        "midground": [
+          "mechanism_S03"
+        ],
+        "foreground": [
+          "hero_S03",
+          "copy_S03"
+        ]
+      },
+      "subject_roles": [
+        "inanimate intake workshop",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "workshop-architecture",
+      "dominant_action": "Order cards advance down the intake strip toward the receiving opening.",
+      "action_start_frame": 52,
+      "action_end_frame": 61,
+      "hold_start_frame": 61,
+      "hold_end_frame": 84,
+      "visible_copy": [
+        {
+          "id": "copy_S03",
+          "text": "Northline",
+          "start_frame": 53,
+          "end_frame": 84,
+          "actual_visibility_start_frame": 52,
+          "actual_visibility_end_frame": 84,
+          "layer_id": "copy_S03",
+          "minimum_hold_frames": 14,
+          "word_cues": [
+            {
+              "word": "Northline",
+              "source_word_index": 6,
+              "source_token": "Northline,",
+              "aligned_start_frame": 53,
+              "highlight_frame": 53,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          95,
+          305,
+          1215,
+          1005
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          84,
+          303,
+          1269,
+          1063
+        ],
+        "anchor": [
+          655,
+          655
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S03",
+        "path": "assets/demo-art/S03-hero.png"
+      },
+      "contact": null,
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S04",
+      "visual_proposition": "The packet travels above the seven desk islands and settles near the last handoff.",
+      "composition": "Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The packet travels above the seven desk islands and settles near the last handoff.",
+        "foreground": "seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S04"
+        ],
+        "midground": [
+          "mechanism_S04"
+        ],
+        "foreground": [
+          "hero_S04",
+          "copy_S04"
+        ]
+      },
+      "subject_roles": [
+        "inanimate desk packet",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "paper-information",
+      "dominant_action": "The packet travels above the seven desk islands and settles near the last handoff.",
+      "action_start_frame": 90,
+      "action_end_frame": 99,
+      "hold_start_frame": 99,
+      "hold_end_frame": 112,
+      "visible_copy": [
+        {
+          "id": "copy_S04",
+          "text": "seven\ndesks",
+          "start_frame": 91,
+          "end_frame": 112,
+          "actual_visibility_start_frame": 90,
+          "actual_visibility_end_frame": 112,
+          "layer_id": "copy_S04",
+          "minimum_hold_frames": 21,
+          "word_cues": [
+            {
+              "word": "seven",
+              "source_word_index": 9,
+              "source_token": "seven",
+              "aligned_start_frame": 93,
+              "highlight_frame": 93,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            },
+            {
+              "word": "desks",
+              "source_word_index": 10,
+              "source_token": "desks",
+              "aligned_start_frame": 101,
+              "highlight_frame": 101,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1510,
+          100,
+          1790,
+          410
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          1505,
+          97,
+          1850,
+          480
+        ],
+        "anchor": [
+          1650,
+          255
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S04",
+        "path": "assets/demo-art/S04-hero.png"
+      },
+      "contact": null,
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S05",
+      "visual_proposition": "The last stretch of route meets the workshop threshold and settles there.",
+      "composition": "A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The last stretch of route meets the workshop threshold and settles there.",
+        "foreground": "workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S05"
+        ],
+        "midground": [
+          "mechanism_S05",
+          "incoming_jamb_S05"
+        ],
+        "foreground": [
+          "hero_S05",
+          "arrival_S05",
+          "copy_S05"
+        ]
+      },
+      "subject_roles": [
+        "inanimate workshop destination",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "workshop-architecture",
+      "dominant_action": "The last stretch of route meets the workshop threshold and settles there.",
+      "action_start_frame": 118,
+      "action_end_frame": 127,
+      "hold_start_frame": 127,
+      "hold_end_frame": 146,
+      "visible_copy": [
+        {
+          "id": "copy_S05",
+          "text": "workshop",
+          "start_frame": 119,
+          "end_frame": 146,
+          "actual_visibility_start_frame": 118,
+          "actual_visibility_end_frame": 146,
+          "layer_id": "copy_S05",
+          "minimum_hold_frames": 14,
+          "word_cues": [
+            {
+              "word": "workshop",
+              "source_word_index": 15,
+              "source_token": "workshop.",
+              "aligned_start_frame": 131,
+              "highlight_frame": 131,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1075,
+          145,
+          1855,
+          1018
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          1070,
+          143,
+          1903,
+          1080
+        ],
+        "anchor": [
+          1465,
+          581
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S05",
+        "path": "assets/demo-art/S05-hero.png"
+      },
+      "contact": null,
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S06",
+      "visual_proposition": "The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+      "composition": "A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+        "foreground": "missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S06"
+        ],
+        "midground": [
+          "mechanism_S06"
+        ],
+        "foreground": [
+          "hero_S06",
+          "copy_S06"
+        ]
+      },
+      "subject_roles": [
+        "inanimate missing note slot",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "paper-information",
+      "dominant_action": "The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+      "action_start_frame": 152,
+      "action_end_frame": 161,
+      "hold_start_frame": 161,
+      "hold_end_frame": 168,
+      "visible_copy": [
+        {
+          "id": "copy_S06",
+          "text": "missing",
+          "start_frame": 153,
+          "end_frame": 168,
+          "actual_visibility_start_frame": 152,
+          "actual_visibility_end_frame": 168,
+          "layer_id": "copy_S06",
+          "minimum_hold_frames": 14,
+          "word_cues": [
+            {
+              "word": "missing",
+              "source_word_index": 17,
+              "source_token": "missing",
+              "aligned_start_frame": 153,
+              "highlight_frame": 153,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          130,
+          205,
+          1205,
+          972
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          127,
+          202,
+          1265,
+          1042
+        ],
+        "anchor": [
+          667,
+          588
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S06",
+        "path": "assets/demo-art/S06-hero.png"
+      },
+      "contact": null,
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S07",
+      "visual_proposition": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+      "composition": "A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+        "foreground": "line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S07"
+        ],
+        "midground": [
+          "mechanism_S07"
+        ],
+        "foreground": [
+          "hero_S07",
+          "parcel_S07",
+          "copy_S07"
+        ]
+      },
+      "subject_roles": [
+        "inanimate conveyor stop",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "transport-path",
+      "dominant_action": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+      "action_start_frame": 174,
+      "action_end_frame": 179,
+      "hold_start_frame": 179,
+      "hold_end_frame": 194,
+      "visible_copy": [
+        {
+          "id": "copy_S07",
+          "text": "line",
+          "start_frame": 175,
+          "end_frame": 194,
+          "actual_visibility_start_frame": 174,
+          "actual_visibility_end_frame": 194,
+          "layer_id": "copy_S07",
+          "minimum_hold_frames": 14,
+          "word_cues": [
+            {
+              "word": "line",
+              "source_word_index": 21,
+              "source_token": "line.",
+              "aligned_start_frame": 185,
+              "highlight_frame": 185,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1180,
+          260,
+          1530,
+          973
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          1174,
+          257,
+          1574,
+          1021
+        ],
+        "anchor": [
+          1340,
+          616
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S07",
+        "path": "assets/demo-art/S07-hero.png"
+      },
+      "contact": {
+        "frame": 178,
+        "first_consequence_frame": 179,
+        "source_contact": [
+          1290,
+          650
+        ],
+        "description": "Parcel right edge reaches stop-gate left edge; motion then holds."
+      },
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S08",
+      "visual_proposition": "The old handoff cards converge toward the one stable record.",
+      "composition": "An inward cascade of five handoff cards crowds the left; one tall record is held at the right.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The old handoff cards converge toward the one stable record.",
+        "foreground": "replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S08"
+        ],
+        "midground": [
+          "mechanism_S08"
+        ],
+        "foreground": [
+          "hero_S08",
+          "copy_S08"
+        ]
+      },
+      "subject_roles": [
+        "inanimate converging record",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "paper-information",
+      "dominant_action": "The old handoff cards converge toward the one stable record.",
+      "action_start_frame": 200,
+      "action_end_frame": 225,
+      "hold_start_frame": 225,
+      "hold_end_frame": 234,
+      "visible_copy": [
+        {
+          "id": "copy_S08",
+          "text": "replaced",
+          "start_frame": 201,
+          "end_frame": 233,
+          "actual_visibility_start_frame": 200,
+          "actual_visibility_end_frame": 234,
+          "layer_id": "copy_S08",
+          "minimum_hold_frames": 14,
+          "word_cues": [
+            {
+              "word": "replaced",
+              "source_word_index": 25,
+              "source_token": "replaced",
+              "aligned_start_frame": 211,
+              "highlight_frame": 211,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1160,
+          210,
+          1660,
+          920
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          1157,
+          207,
+          1724,
+          994
+        ],
+        "anchor": [
+          1410,
+          565
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S08",
+        "path": "assets/demo-art/S08-hero.png"
+      },
+      "contact": null,
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S09",
+      "visual_proposition": "New shared connections extend from the stable record to the separated stations and settle.",
+      "composition": "A single right-hand record radiates connections to four separated workstations, freeing a large left reading space.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "New shared connections extend from the stable record to the separated stations and settle.",
+        "foreground": "shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S09"
+        ],
+        "midground": [
+          "mechanism_S09"
+        ],
+        "foreground": [
+          "hero_S09",
+          "copy_S09"
+        ]
+      },
+      "subject_roles": [
+        "inanimate shared record",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "paper-information",
+      "dominant_action": "New shared connections extend from the stable record to the separated stations and settle.",
+      "action_start_frame": 237,
+      "action_end_frame": 249,
+      "hold_start_frame": 249,
+      "hold_end_frame": 272,
+      "visible_copy": [
+        {
+          "id": "copy_S09",
+          "text": "shared\nrecord",
+          "start_frame": 235,
+          "end_frame": 272,
+          "actual_visibility_start_frame": 234,
+          "actual_visibility_end_frame": 272,
+          "layer_id": "copy_S09",
+          "minimum_hold_frames": 21,
+          "word_cues": [
+            {
+              "word": "shared",
+              "source_word_index": 31,
+              "source_token": "shared",
+              "aligned_start_frame": 251,
+              "highlight_frame": 251,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            },
+            {
+              "word": "record",
+              "source_word_index": 32,
+              "source_token": "record.",
+              "aligned_start_frame": 259,
+              "highlight_frame": 259,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1160,
+          210,
+          1660,
+          920
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          1157,
+          207,
+          1724,
+          994
+        ],
+        "anchor": [
+          1410,
+          565
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S09",
+        "path": "assets/demo-art/S09-hero.png"
+      },
+      "contact": null,
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S10",
+      "visual_proposition": "The short direct route advances across the old zigzag and settles as the dominant path.",
+      "composition": "A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The short direct route advances across the old zigzag and settles as the dominant path.",
+        "foreground": "Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S10"
+        ],
+        "midground": [
+          "mechanism_S10"
+        ],
+        "foreground": [
+          "hero_S10",
+          "copy_S10"
+        ]
+      },
+      "subject_roles": [
+        "inanimate direct route",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "transport-path",
+      "dominant_action": "The short direct route advances across the old zigzag and settles as the dominant path.",
+      "action_start_frame": 278,
+      "action_end_frame": 287,
+      "hold_start_frame": 287,
+      "hold_end_frame": 295,
+      "visible_copy": [
+        {
+          "id": "copy_S10",
+          "text": "Fewer",
+          "start_frame": 279,
+          "end_frame": 295,
+          "actual_visibility_start_frame": 278,
+          "actual_visibility_end_frame": 295,
+          "layer_id": "copy_S10",
+          "minimum_hold_frames": 14,
+          "word_cues": [
+            {
+              "word": "Fewer",
+              "source_word_index": 33,
+              "source_token": "Fewer",
+              "aligned_start_frame": 276,
+              "highlight_frame": 278,
+              "delta_frames": 2,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          115,
+          570,
+          1800,
+          940
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          110,
+          568,
+          1851,
+          1006
+        ],
+        "anchor": [
+          957,
+          755
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S10",
+        "path": "assets/demo-art/S10-hero.png"
+      },
+      "contact": null,
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S11",
+      "visual_proposition": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold.",
+      "composition": "A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold.",
+        "foreground": "ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S11"
+        ],
+        "midground": [
+          "mechanism_S11",
+          "imprint_S11"
+        ],
+        "foreground": [
+          "hero_S11",
+          "copy_S11"
+        ]
+      },
+      "subject_roles": [
+        "inanimate ownership stamp",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "marking-mechanism",
+      "dominant_action": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold.",
+      "action_start_frame": 301,
+      "action_end_frame": 309,
+      "hold_start_frame": 309,
+      "hold_end_frame": 319,
+      "visible_copy": [
+        {
+          "id": "copy_S11",
+          "text": "ownership",
+          "start_frame": 302,
+          "end_frame": 319,
+          "actual_visibility_start_frame": 301,
+          "actual_visibility_end_frame": 319,
+          "layer_id": "copy_S11",
+          "minimum_hold_frames": 14,
+          "word_cues": [
+            {
+              "word": "ownership",
+              "source_word_index": 36,
+              "source_token": "ownership.",
+              "aligned_start_frame": 306,
+              "highlight_frame": 306,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1000,
+          145,
+          1590,
+          824
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          996,
+          142,
+          1631,
+          872
+        ],
+        "anchor": [
+          1295,
+          485
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S11",
+        "path": "assets/demo-art/S11-hero.png"
+      },
+      "contact": {
+        "frame": 305,
+        "first_consequence_frame": 306,
+        "source_contact": [
+          1280,
+          850
+        ],
+        "description": "Stamp reaches paper plane before the ring/check imprint becomes visible."
+      },
+      "review_status": "not_reviewed_by_generator"
+    },
+    {
+      "id": "S12",
+      "visual_proposition": "The packet moves along the reopened route into the portal, then the clear path holds through the end.",
+      "composition": "An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left.",
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The packet moves along the reopened route into the portal, then the clear path holds through the end.",
+        "foreground": "moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "camera_intent": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+      "layer_roles": {
+        "background": [
+          "world_S12"
+        ],
+        "midground": [
+          "mechanism_S12"
+        ],
+        "foreground": [
+          "hero_S12",
+          "parcel_S12",
+          "copy_S12"
+        ]
+      },
+      "subject_roles": [
+        "inanimate open portal",
+        "paper information mechanism",
+        "exact narration keyword"
+      ],
+      "motif_group": "transport-path",
+      "dominant_action": "The packet moves along the reopened route into the portal, then the clear path holds through the end.",
+      "action_start_frame": 325,
+      "action_end_frame": 336,
+      "hold_start_frame": 336,
+      "hold_end_frame": 349,
+      "visible_copy": [
+        {
+          "id": "copy_S12",
+          "text": "moving",
+          "start_frame": 326,
+          "end_frame": 349,
+          "actual_visibility_start_frame": 325,
+          "actual_visibility_end_frame": 349,
+          "layer_id": "copy_S12",
+          "minimum_hold_frames": 14,
+          "word_cues": [
+            {
+              "word": "moving",
+              "source_word_index": 38,
+              "source_token": "moving",
+              "aligned_start_frame": 329,
+              "highlight_frame": 329,
+              "delta_frames": 0,
+              "timing_basis": "synthetic_timing",
+              "normalization": "case and punctuation only; original source token retained"
+            }
+          ]
+        }
+      ],
+      "hero_geometry": {
+        "source_size": [
+          1920,
+          1080
+        ],
+        "bbox": [
+          1220,
+          110,
+          1780,
+          995
+        ],
+        "bbox_convention": "left,top,right,bottom; primary authored outline before relief depth/shadows; alpha_bbox measures the saved pixels; deliberate crop allowed",
+        "alpha_bbox": [
+          1215,
+          107,
+          1852,
+          1068
+        ],
+        "anchor": [
+          1500,
+          552
+        ],
+        "screen_center": [
+          960,
+          540
+        ],
+        "layer_z": -600,
+        "layer_scale": 0.5,
+        "layer_id": "hero_S12",
+        "path": "assets/demo-art/S12-hero.png"
+      },
+      "contact": null,
+      "review_status": "not_reviewed_by_generator"
+    }
+  ],
+  "assets": [
+    {
+      "path": "assets/demo-art/S01-background.png",
+      "sha256": "d6794abb3a0d84b9a6892dda7770e36e915d3f8959efbbf19b5516551fda1c67",
+      "shot_id": "S01",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 713031
+    },
+    {
+      "path": "assets/demo-art/S01-midground.png",
+      "sha256": "2563c6cdf0cc5ddb9681aa19faa9ccf9f40b75023bd4271ece35a2d7e90760a7",
+      "shot_id": "S01",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 713031
+    },
+    {
+      "path": "assets/demo-art/S01-hero.png",
+      "sha256": "aaeee2ae555449436ee6f3f135f9ff9deb1fc139bd8972e880f7611cc678b8b6",
+      "shot_id": "S01",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 713031
+    },
+    {
+      "path": "assets/demo-art/S02-background.png",
+      "sha256": "2297baf445e2d7d9fee3fecbfc3942d4b15ea7ca47893f7b5c8d73e1592a819c",
+      "shot_id": "S02",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 713132
+    },
+    {
+      "path": "assets/demo-art/S02-midground.png",
+      "sha256": "09c020e1c80660bc15ed6c4f4a5b6edf0fb3bb375bdbfe2eb2bc1f3c290d7673",
+      "shot_id": "S02",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 713132
+    },
+    {
+      "path": "assets/demo-art/S02-hero.png",
+      "sha256": "ca99357148bc46c5cd27b4cb3c25e81f0fa6221210a2534734661317867e18cd",
+      "shot_id": "S02",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 713132
+    },
+    {
+      "path": "assets/demo-art/S03-background.png",
+      "sha256": "45d2c58cee0a8f0fbb1169c38da1ee186b145e0e4b85c5062b58e2be69b459b5",
+      "shot_id": "S03",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 713233
+    },
+    {
+      "path": "assets/demo-art/S03-midground.png",
+      "sha256": "42540ff222863d99e60421d342ad1224b2a3302ac3036e170191e7e5d2edab36",
+      "shot_id": "S03",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 713233
+    },
+    {
+      "path": "assets/demo-art/S03-hero.png",
+      "sha256": "0ed0cc76fa771ef3f2e2376178293ed1f0100e8b51a4b3c912ddd040032815db",
+      "shot_id": "S03",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 713233
+    },
+    {
+      "path": "assets/demo-art/S04-background.png",
+      "sha256": "eb047a337071ef8239c4b52c8c0f285ce22be626ea2a4218384bf4fc130556b7",
+      "shot_id": "S04",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 713334
+    },
+    {
+      "path": "assets/demo-art/S04-midground.png",
+      "sha256": "8242379ef145544e713958bd392f44396ffb2792d6733fa469fe59e66a0cc961",
+      "shot_id": "S04",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 713334
+    },
+    {
+      "path": "assets/demo-art/S04-hero.png",
+      "sha256": "972fc426aed4045a65f96aeb63117785d1477172092a7c24187972f19fc90eea",
+      "shot_id": "S04",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 713334
+    },
+    {
+      "path": "assets/demo-art/S05-background.png",
+      "sha256": "f4c5e09807b6a20f0a71a057eabadd64fa40cd9ed7511cc52121f2a6c5d1d82e",
+      "shot_id": "S05",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 713435
+    },
+    {
+      "path": "assets/demo-art/S05-midground.png",
+      "sha256": "77bff2b63cfc0606e28412cdd31ccf17de902c4106091120970070762a412d42",
+      "shot_id": "S05",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 713435
+    },
+    {
+      "path": "assets/demo-art/S05-hero.png",
+      "sha256": "06f9f3363aeae57f3e4c46e28df4607a9ec70b521c5fe90b81d69fee291506c0",
+      "shot_id": "S05",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 713435
+    },
+    {
+      "path": "assets/demo-art/S05-arrival.png",
+      "sha256": "2750d0e41db679fbd5c93143009d994bdad08c8f9f1dc5bebabb8a8377043f59",
+      "shot_id": "S05",
+      "role": "arrival",
+      "origin": "original_local_procedural_art"
+    },
+    {
+      "path": "assets/demo-art/S06-background.png",
+      "sha256": "b0bb61953207bd453a7ffbd81dbdddbdb69212db2ac43ce69710ebf7b26faee6",
+      "shot_id": "S06",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 713536
+    },
+    {
+      "path": "assets/demo-art/S06-midground.png",
+      "sha256": "23f8fd7fdf0d38bae0ff71a85eef2029b635944226aa5bba0e65e3f01ecfb56a",
+      "shot_id": "S06",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 713536
+    },
+    {
+      "path": "assets/demo-art/S06-hero.png",
+      "sha256": "ed10e593538d8a1d15d394c559c8b713d6b37852f1b3767d54cef7fa5cd7c940",
+      "shot_id": "S06",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 713536
+    },
+    {
+      "path": "assets/demo-art/S07-background.png",
+      "sha256": "32f49002d96c98dbc424c6e58c622d74b0d1bb623416c4e1aa74fed8110ce27b",
+      "shot_id": "S07",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 713637
+    },
+    {
+      "path": "assets/demo-art/S07-midground.png",
+      "sha256": "96bca198969d8fcf560b5b2c03b3cea009643d2d8966ae6ae96ac89801867087",
+      "shot_id": "S07",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 713637
+    },
+    {
+      "path": "assets/demo-art/S07-hero.png",
+      "sha256": "c35f8209df603b0415230ec9429c4bc00789c03b883bd61a3ab49b1cdc9cc310",
+      "shot_id": "S07",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 713637
+    },
+    {
+      "path": "assets/demo-art/S07-parcel.png",
+      "sha256": "588231a445799792368f9d1e0bd9d787289a9680d46df68800f4d7f882e59b2a",
+      "shot_id": "S07",
+      "role": "parcel",
+      "origin": "original_local_procedural_art"
+    },
+    {
+      "path": "assets/demo-art/S08-background.png",
+      "sha256": "2a768a97a70f98093c7a752e3e203edf7fe9a2313ff36077b03abaf31dc69669",
+      "shot_id": "S08",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 713738
+    },
+    {
+      "path": "assets/demo-art/S08-midground.png",
+      "sha256": "14fb5d46f6458df3afe86d490bc41298907158b839a980fff841d22094eb99b2",
+      "shot_id": "S08",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 713738
+    },
+    {
+      "path": "assets/demo-art/S08-hero.png",
+      "sha256": "55611ae964f8e2dc7fae5266ef7e7ac6ef1b80a77b90b9c888fcc5a2486f04ab",
+      "shot_id": "S08",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 713738
+    },
+    {
+      "path": "assets/demo-art/S09-background.png",
+      "sha256": "29c32da78a9a8356ff2598ff053d8de2e438a1458aa927b2aef6aca2c6f0cf76",
+      "shot_id": "S09",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 713839
+    },
+    {
+      "path": "assets/demo-art/S09-midground.png",
+      "sha256": "d006a0f129aea08cc37b382e777fcb7f85d74c79187cd0893f0528423d9f3510",
+      "shot_id": "S09",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 713839
+    },
+    {
+      "path": "assets/demo-art/S09-hero.png",
+      "sha256": "55611ae964f8e2dc7fae5266ef7e7ac6ef1b80a77b90b9c888fcc5a2486f04ab",
+      "shot_id": "S09",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 713839
+    },
+    {
+      "path": "assets/demo-art/S10-background.png",
+      "sha256": "3aff7b1a6a79368344bebfc72e3588362a98a5df8cbeb9f91afdbb3cad9a1a3c",
+      "shot_id": "S10",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 713940
+    },
+    {
+      "path": "assets/demo-art/S10-midground.png",
+      "sha256": "6f13a74cb178aec6e8af0521c82c2389c09df0f2c04a90b27f6a9d67a9920eb6",
+      "shot_id": "S10",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 713940
+    },
+    {
+      "path": "assets/demo-art/S10-hero.png",
+      "sha256": "6bb2bc99588e48771db95c4f408b44b483d4ddd7ee2d162ee2f82eb8aff13df0",
+      "shot_id": "S10",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 713940
+    },
+    {
+      "path": "assets/demo-art/S11-background.png",
+      "sha256": "af4d43ff60024697352bcd0596437ae9179b76478652329d29179a33b7053e4d",
+      "shot_id": "S11",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 714041
+    },
+    {
+      "path": "assets/demo-art/S11-midground.png",
+      "sha256": "50fae766accf974d9249e20dea7d2b6d88fadf9b5a1d62348b9d61a7cc757107",
+      "shot_id": "S11",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 714041
+    },
+    {
+      "path": "assets/demo-art/S11-hero.png",
+      "sha256": "24588d9758e128b2ba5354ad15a6688af3ba6ba4689d70704f015a249ef8e192",
+      "shot_id": "S11",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 714041
+    },
+    {
+      "path": "assets/demo-art/S11-imprint.png",
+      "sha256": "8c6244c462d4d92656a59e56fcb14781bece93aa556039e43bed14bb1a8ac4e7",
+      "shot_id": "S11",
+      "role": "imprint",
+      "origin": "original_local_procedural_art"
+    },
+    {
+      "path": "assets/demo-art/S12-background.png",
+      "sha256": "8547eb746be19647b7b26265acb5aca162bc766c227f254b712c57ae69ff1314",
+      "shot_id": "S12",
+      "role": "background",
+      "origin": "original_local_procedural_art",
+      "seed": 714142
+    },
+    {
+      "path": "assets/demo-art/S12-midground.png",
+      "sha256": "da7d6e053c36fa1c4bfc7a5a96986d3604a96ed472d2d17943b5b4f450b0feac",
+      "shot_id": "S12",
+      "role": "midground",
+      "origin": "original_local_procedural_art",
+      "seed": 714142
+    },
+    {
+      "path": "assets/demo-art/S12-hero.png",
+      "sha256": "b2de3c4f3ac213e0c7d531cebec37ae2145e2f1c6fa048326cc710c455949a68",
+      "shot_id": "S12",
+      "role": "hero",
+      "origin": "original_local_procedural_art",
+      "seed": 714142
+    },
+    {
+      "path": "assets/demo-art/S12-parcel.png",
+      "sha256": "e1e9f4589d4c3ee78a88c1d030576540a7e48c88bdad60cd7ac6b9977b299111",
+      "shot_id": "S12",
+      "role": "parcel",
+      "origin": "original_local_procedural_art"
+    }
+  ],
+  "source": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/demo_art.py",
+  "source_sha256": "a0bedc96861e2ebce0c94c2a5b559da13f3b279d2001889f042ec9d4c48afc02",
+  "review_status": "No visual review is performed or certified by asset generation."
+}

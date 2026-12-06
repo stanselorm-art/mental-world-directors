@@ -1,0 +1,29 @@
+Input #0, wav, from 'work/master_1.wav':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Duration: 00:00:14.54, bitrate: 2304 kb/s
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s24le (native) -> pcm_s16le (native))
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Stream #0:0: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+      Metadata:
+        encoder         : Lavc61.19.101 pcm_s16le
+[Parsed_ebur128_0 @ 0x7fb49c003340] Summary:
+
+  Integrated loudness:
+    I:         -13.9 LUFS
+    Threshold: -23.9 LUFS
+
+  Loudness range:
+    LRA:         1.2 LU
+    Threshold: -34.0 LUFS
+    LRA low:   -14.6 LUFS
+    LRA high:  -13.4 LUFS
+
+  True peak:
+    Peak:       -3.5 dBFS
+[out#0/null @ 0x55df596dc400] video:0KiB audio:2727KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:14.54 bitrate=N/A speed= 261x    

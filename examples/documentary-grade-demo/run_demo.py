@@ -361,6 +361,93 @@ def render_project_passes(out, state, *, preview=False, chunk_frames=12, pass_se
             return report
 
 
+def _verified_copy(source, destination, expected):
+    """Copy exact bytes atomically; never replace a changed review artifact."""
+    source, destination = local_path(source), local_path(destination)
+    if digest(source) != expected:
+        raise ValueError(f"Review source hash changed: {source}")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    if destination.exists():
+        if digest(destination) != expected:
+            raise ValueError(f"Existing review copy changed: {destination}")
+        return
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile("wb", dir=destination.parent, delete=False) as stream:
+            temporary = Path(stream.name)
+            with source.open("rb") as original:
+                shutil.copyfileobj(original, stream)
+            stream.flush(); os.fsync(stream.fileno())
+        if digest(temporary) != expected or digest(source) != expected:
+            raise ValueError(f"Review source changed while copying: {source}")
+        local_path(destination)
+        if destination.exists():
+            if digest(destination) != expected:
+                raise ValueError(f"Existing review copy changed: {destination}")
+        else:
+            os.replace(temporary, destination)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
+
+
+def review_sound_buses(out, review, audio):
+    """Package cue evidence and its three actual buses inside the review root.
+
+    The triage contract confines all cue artifacts to the annotation directory,
+    including absolute paths. Retain the byte-identical original cue report as
+    provenance, then change only the bus paths in the review-local cue inventory.
+    """
+    out, review = local_path(out), local_path(review)
+    if not review.is_relative_to(out):
+        raise ValueError("Review audio evidence must remain inside the project")
+    cue = local_path(audio["cue_report_path"])
+    if not cue.is_relative_to(out):
+        raise ValueError("The source SFX cue report must belong to this project")
+    cue_hash = digest(cue)
+    cues = read_json(cue)
+    files = cues.get("files")
+    if (cues.get("schema") != "mental-world-sfx-cues/1" or not isinstance(files, dict)
+            or not {"sfx", "sub", "ambience"} <= set(files)):
+        raise ValueError("The SFX cue report must bind all three actual audio buses")
+    records = []
+    for name in ("sfx", "sub", "ambience"):
+        record = files[name]
+        if not isinstance(record, dict) or not isinstance(record.get("path"), str) or not isinstance(record.get("sha256"), str):
+            raise ValueError(f"Missing path/hash for the {name} audio bus")
+        path = Path(record["path"])
+        source = local_path(path if path.is_absolute() else cue.parent / path)
+        if not source.is_relative_to(out):
+            raise ValueError(f"The {name} source audio bus must belong to this project")
+        if digest(source) != record["sha256"]:
+            raise ValueError(f"The {name} source audio bus hash changed")
+        records.append((name, source, record["sha256"]))
+    if digest(cue) != cue_hash:
+        raise ValueError("The source SFX cue report changed while reading it")
+    original_copy = review / "sfx-cues-source.json"
+    _verified_copy(cue, original_copy, cue_hash)
+    copied = deepcopy(cues)
+    provenance = []
+    for name, source, expected in records:
+        destination = review / "audio-buses" / (name + ".wav")
+        _verified_copy(source, destination, expected)
+        relative = destination.relative_to(review).as_posix()
+        copied["files"][name]["path"] = relative
+        provenance.append({"bus": name, "source_path": str(source), "review_path": relative, "sha256": expected})
+    copied["review_provenance"] = {
+        "source_cue": {"path": str(cue), "sha256": cue_hash, "byte_identical_copy": original_copy.name},
+        "audio_buses": provenance,
+        "scope": "Byte-identical sound buses; only inventory paths are relocated. This is not a listening assessment.",
+    }
+    cue_copy = review / "sfx-cues.json"
+    if cue_copy.exists():
+        if read_json(cue_copy) != copied:
+            raise ValueError("Existing review cue inventory changed; preserve it and use a fresh review")
+    else:
+        write_json(cue_copy, copied)
+    return {"path": cue_copy.name, "sha256": digest(cue_copy)}
+
+
 def review_project(out, state, *, ffmpeg=None, ffprobe=None):
     """Create native final-movie evidence and unscored review records."""
     from compositor.renderer import Renderer
@@ -416,16 +503,7 @@ def review_project(out, state, *, ffmpeg=None, ffprobe=None):
                     "region": [left, top, right - left, bottom - top], "text_size": "large",
                     "foreground_mask": {"path": path.relative_to(review).as_posix(), "sha256": digest(path)}})
     audio = read_json(out / "audio-summary.json")
-    cue = Path(audio["cue_report_path"])
-    # Mask paths must stay confined to the annotation root. The cue file's
-    # directory is a sibling, so use a byte-identical review-local cue copy;
-    # its bus records already bind actual absolute audio paths.
-    cue_copy = review / "sfx-cues.json"
-    if cue_copy.exists() and digest(cue_copy) != digest(cue):
-        raise ValueError("Existing review cue copy changed")
-    if not cue_copy.exists():
-        shutil.copyfile(cue, cue_copy)
-    annotations["sfx_cues"] = {"path": cue_copy.name, "sha256": digest(cue_copy)}
+    annotations["sfx_cues"] = review_sound_buses(out, review, audio)
     write_json(review / "annotations.json", annotations)
     triage_path = review / "triage.json"
     if triage_path.exists():

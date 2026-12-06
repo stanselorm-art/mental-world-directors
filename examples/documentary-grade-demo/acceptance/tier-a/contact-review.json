@@ -1,0 +1,724 @@
+{
+  "schema": "mental-world-native-contact-review/1",
+  "tier": "A",
+  "reviewer": "acceptance_audit",
+  "status": "native_contact_visual_review_complete",
+  "method": "Sequential visual inspection of native extracted PNG frames; no normal-speed playback or listening claim.",
+  "source": {
+    "video": "../../film.mp4",
+    "video_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+    "manifest": "../../shot-ledger.json",
+    "manifest_sha256": "aae17e878d82dec633911f3c4b64728f9b24689497c6ba12cf42bdffc690956a",
+    "plan_sha256": "92beac75febd5bb2c5ab2b6a9dd8291247b8744693cb2506abe8c0bf84b3ced5",
+    "source_files_unchanged": true,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24",
+    "total_frames": 349,
+    "measurement": {
+      "tool": "ffprobe",
+      "tool_path": "/usr/bin/ffprobe",
+      "command": [
+        "/usr/bin/ffprobe",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_streams",
+        "-show_format",
+        "-of",
+        "json",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/film.mp4"
+      ]
+    },
+    "video_path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/film.mp4",
+    "index_path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/index.json",
+    "index_sha256": "cd8ab4c8b64ca9750e33301ab89c09ceb69ebd3e0314c660dd4a5bd6de831c95"
+  },
+  "required_frames": [
+    171,
+    172,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189,
+    190,
+    191,
+    192,
+    193,
+    194,
+    195,
+    196,
+    298,
+    299,
+    300,
+    301,
+    302,
+    303,
+    304,
+    305,
+    306,
+    307,
+    308,
+    309,
+    310,
+    311,
+    312,
+    313,
+    314,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321
+  ],
+  "authored_contacts": [
+    {
+      "shot_id": "S07",
+      "contact": {
+        "frame": 178,
+        "first_consequence_frame": 179,
+        "source_contact": [
+          1290,
+          650
+        ],
+        "description": "Parcel right edge reaches stop-gate left edge; motion then holds."
+      },
+      "hold_start_frame": 179,
+      "hold_end_frame": 194
+    },
+    {
+      "shot_id": "S11",
+      "contact": {
+        "frame": 305,
+        "first_consequence_frame": 306,
+        "source_contact": [
+          1280,
+          850
+        ],
+        "description": "Stamp reaches paper plane before the ring/check imprint becomes visible."
+      },
+      "hold_start_frame": 309,
+      "hold_end_frame": 319
+    }
+  ],
+  "observations": [
+    {
+      "frames": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182
+      ],
+      "observation": "Incoming vertical wipe clears by174. Parcel is separated from right gate through175, moves horizontally with finite three-sample edge traces at176, nearly closes at177, and adjoins gate by178. Parcel and gate remain aligned through182, without obvious large gap, penetration, or rebound. Cream word line appears at174 and reaches clear contrast by175. Roller platform and gate stay visually coherent."
+    },
+    {
+      "frames": [
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196
+      ],
+      "observation": "Stopped parcel stays beside gate through hold; mild whole-scene drift preserves their adjacency. Gold underline begins185, extends through187, complete188. Title remains clear through193 then fades194. Outgoing dissolve starts195 and develops196 over the still-stopped parcel/gate. No contact separation or penetration observed in these frames."
+    },
+    {
+      "frames": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309
+      ],
+      "observation": "Incoming arrow dissolves over raised stamp298\u2013300 and clears301. Ownership title appears301, clear302. Stamp descends303 with finite vertical subframe traces, reaches low press pose304\u2013305, with no ring/check visible before306. Faint ring/check first visible306 as stamp lifts, strong307 onward. Stamp settles raised309 and exposes mark centered on cream card. Underline begins306. No premature consequence, detached mark, obvious paper penetration or contact pop observed."
+    },
+    {
+      "frames": [
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321
+      ],
+      "observation": "Raised stamp remains settled and check/ring stays fixed to card through321; mild framing drift does not detach mark. Underline complete310 and stays through318. Ownership stays readable310\u2013318, fades319 and absent320\u2013321. Outgoing vertical boundary begins at left320\u2013321 without changing visible stamp consequence. No new contact artifact or discontinuity seen."
+    }
+  ],
+  "observed_frames": [
+    {
+      "frame": 171,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000171.png",
+      "sha256": "d9ed57007df1d860931f5a79412d3dafd6ff9476dfc306295693d469ed684964",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 172,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000172.png",
+      "sha256": "a0620d79df9389b29ff3d56cc2580e3cc8af8629b1199e9a597ec45e505bed45",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 173,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000173.png",
+      "sha256": "e416c9a81732204ba3c3322398a5cd952b8d2b47f170ca3452ec51ad3d1c3836",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 174,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000174.png",
+      "sha256": "eebc907cf0721d16cede447e5e6b72e2057eb3099fb32283a0106711d2776884",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 175,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000175.png",
+      "sha256": "4657cce5fcf5f046467d40c161d6607c36a59a6fc59ba6c4543f06f2f271ff4a",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 176,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000176.png",
+      "sha256": "cee2d3d804b6d050d85be2d2cb4b3fb3124a40a42b47204ff19c50784acb05a1",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 177,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000177.png",
+      "sha256": "bb26227413275126321edbae12db4b2f6b0d3833caccc5ae80a5b7b4a32b0e12",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 178,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000178.png",
+      "sha256": "84a3c457d94f07905d3e6911c00e829e948aa4ae99a458d36941342324604d1e",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 179,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000179.png",
+      "sha256": "a64eb5b36160948d73dd3eead04fc2b450bf620a81c5800bea60aa6c71de22a1",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 180,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000180.png",
+      "sha256": "8da51da0e5b3c2aeecf664481a599b6fc39e61d151040b75e2cc61bd64e095df",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 181,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000181.png",
+      "sha256": "5c923c417b6f830e02a5a31ef29da02001f9751f03596dcbbfe311a40b56e818",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 182,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000182.png",
+      "sha256": "e2872252d0c6eb4a508c1359c82be881d29cb6325d263e14a191bc34b9792760",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 183,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000183.png",
+      "sha256": "f09448bb3e878d127952cf228df3993301ff184bb9d3c7a2eea1c78168153fa9",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 184,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000184.png",
+      "sha256": "e8c1ee8c160073f302032c3a31190536a32808753dbd0bda99c470ac0aa147e9",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 185,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000185.png",
+      "sha256": "3ae202b3e5da745ad5498dbb5a6404d8f7c82d25eb12e5a403b72a372f8e4c93",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 186,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000186.png",
+      "sha256": "a0862fdf2539b7f8e606f3b95af6c68f5e8db824a25704d75957b1c17ff37eab",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 187,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000187.png",
+      "sha256": "5f8f7cbe857aa9f415c33e8f1bf51cff536e2ed96a39dfd4f01661dedad644c8",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 188,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000188.png",
+      "sha256": "38d49b9a3d6f8d6b4a70deadaca25a7a802a3dd4e181781794c0bf248c188dea",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 189,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000189.png",
+      "sha256": "2d63c5d07015218940bbe7857e6bc90acab05baa926ea8937ca357cc835386f3",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 190,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000190.png",
+      "sha256": "73f2848f67cbf7d02d5b9e671ad49a0a04132f8f950151d28b889b769c1c1048",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 191,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000191.png",
+      "sha256": "2e5ffece360c1ca0fd5a91ba6ce7d1b4092c69d51a90b593a1f9963b36b4c2a0",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 192,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000192.png",
+      "sha256": "c6f6003bdc02a1d2125b5fe787d54cb32c0799533c50665167013c428b74ccf6",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 193,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000193.png",
+      "sha256": "ec21c554494a4ce250c9b814a5fe92404a3760b874895dcf49344a6e6d22bba6",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 194,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000194.png",
+      "sha256": "22631bd9c6d4243e78e2f09a7a7d02c838fccba3eee8c98fdda4155442adbbaf",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 195,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000195.png",
+      "sha256": "595b9deca0ff4bece4eabda834839cb765d352c6581315509737b64d253d211d",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 196,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000196.png",
+      "sha256": "a6a9490c301016233496607fb7e4ef52419d99378831e5d6139e0896df22669d",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 298,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000298.png",
+      "sha256": "a5b90d97252059be51dfe180fda0e06bdc57f51f5e956fa90c7abf48f1f2a861",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 299,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000299.png",
+      "sha256": "119477410e01309854bbed394efc4ab239dac2411ad178fdade6bdd299b7e782",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 300,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000300.png",
+      "sha256": "559f7a24f8aad2934ebb7207740ec281b24bbefd315adb0a19771db140325d01",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 301,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000301.png",
+      "sha256": "9dd02391709f0301370866c71831ed259e33fb4030af1c28f1a813211514b07f",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 302,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000302.png",
+      "sha256": "4e72bb124aeb08b86443feca0e3d1f6473abf38ec91401477f954721b9f6f573",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 303,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000303.png",
+      "sha256": "395d77ce1143449b30c923efd23b799f51abd684344cd9b2fd937ec21e50fbdb",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 304,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000304.png",
+      "sha256": "3a794bf591aef7090f7d5ad8b22c99e8746e0a29a94d9a1ef4d30c9462c5a965",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 305,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000305.png",
+      "sha256": "16055967715aa855b4bb82f2ee6a86edcd8b45dcd7d8ad16d83521ee21c6ebcc",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 306,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000306.png",
+      "sha256": "6ea78d23e414290acaa6bd8b89fb852d452069b2616e260997a50530f119f016",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 307,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000307.png",
+      "sha256": "475d8eaa25877e4e7b62832116cbdb7023370b553dfe41acdbeca7de7dc1762e",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 308,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000308.png",
+      "sha256": "eb147c452dd72406cb625644c4aecc64ee8e726d345feca2d171c0566c62ae58",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 309,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000309.png",
+      "sha256": "09ef6fa904e901b883d54003877d0079c4c60624d70601063ac1170dfa96da45",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 310,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000310.png",
+      "sha256": "7bcebce5a0be841b3573b1e2907301917d280af635759a54e878bc62ed184300",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 311,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000311.png",
+      "sha256": "3597332339de6619b1e8d6f49f1385651792eb146bf771ede2007a09048ea4ef",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 312,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000312.png",
+      "sha256": "25290f1bfe23f045ad98944cc78ac73f2ff641d263453ed3a7051a6539363caa",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 313,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000313.png",
+      "sha256": "fc2060e7a74178da5ff1ab1cf606a1c2d51f9a1be7bf35d52c9fce76e50d661e",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 314,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000314.png",
+      "sha256": "1e660591685b185b8b6cf59ad14df5fe4df8d69ae58fa838bd4a83a1dd465743",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 315,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000315.png",
+      "sha256": "a6768fa0d7d4a1605208f7f38b2ec561ed1e95a616502203727c069cc129e82a",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 316,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000316.png",
+      "sha256": "7dfd90a6fbf4d3b27ea92e2efe95d285d986a70bbc6aa10172a8b0f061cb5e13",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 317,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000317.png",
+      "sha256": "350877c16f73dc5ec78632de13169cc83badd232de2882262b2e21e3cbe0b365",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 318,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000318.png",
+      "sha256": "9ad8ec8aa6aff72574439332b786f539bfc180945d4f4c74f00395c8c1e0aece",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 319,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000319.png",
+      "sha256": "e8d7f250a9dd15c47da01a356f4e93835987191f9229a7bc3b4156f255be1d7b",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 320,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000320.png",
+      "sha256": "2bc49d38aa6048471b361d58e7aa571619b6cb51ce689b7ccb9d274874e56215",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    },
+    {
+      "frame": 321,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000321.png",
+      "sha256": "c883366f7d10ada28b5c5b3eebcdcb2ff9c18776e289f3e9585316bb2db6f7d4",
+      "width": 1920,
+      "height": 1080,
+      "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "method": "Opened native PNG using tools.view_image; actual image visually inspected."
+    }
+  ],
+  "updated_utc": "2026-12-06T21:29:21.411827+00:00",
+  "decision": "accept_for_native_contact_scope",
+  "limitations": [
+    "Sequential still-frame visual inspection only. No normal-speed playback or audio listening performed.",
+    "Composition comparison is restricted to S07 and S11; full-film comparisons belong to acceptance_verifier.",
+    "Finite temporal supersampling traces are visible in fast-motion frames176 and303, and weaker traces305\u2013307; these disappear in settled poses and do not obscure event order in the inspected sequence."
+  ],
+  "shot_reviews": [
+    {
+      "id": "S07",
+      "decision": "accept",
+      "inspected_frame_ids": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196
+      ],
+      "key_frame": 179,
+      "observation": "Native encoded frames show a parcel with clear gap to the right stop gate before motion, a rightward approach with finite edge traces at176, near contact177, contact by178, then sustained adjacency through179\u2013194 and the outgoing dissolve195\u2013196. No visible large gap, penetration or rebound. Cream line type is clear175\u2013193; gold underline draws185\u2013188. The stopped result remains visually readable through the hold.",
+      "comparison_observation": "Compared with S11, this contact action is horizontal and terminates at a tall gate on a wide low roller platform; S11 is a vertical press and lift over a cream card with a persistent ring/check consequence. Their silhouette, action axis and consequence differ. Broader all-prior-shot uniqueness was not assessed by this reviewer.",
+      "reviewer": "acceptance_audit"
+    },
+    {
+      "id": "S11",
+      "decision": "accept",
+      "inspected_frame_ids": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321
+      ],
+      "key_frame": 309,
+      "observation": "Native encoded frames show the raised stamp after incoming dissolve, a descending303 pose, low press304\u2013305, first faint ring/check306 as the stamp lifts, clear mark307 and settled raised stamp309 onward. The mark stays registered on the cream card through321. No premature mark or obvious paper penetration. Ownership type is clear302\u2013318 and fades319; underline grows306\u2013310. Finite edge traces during descent/recovery disappear at the held result.",
+      "comparison_observation": "Compared with S07, the dominant stamp is tall, vertical and right-weighted over a broad cream record card; it descends and recovers, leaving a mark. S07 carries a small cube horizontally across a low roller platform and stops at a gate. Broader all-prior-shot uniqueness was not assessed by this reviewer.",
+      "reviewer": "acceptance_audit"
+    }
+  ],
+  "completed_utc": "2026-12-06T21:29:21.453776+00:00"
+}

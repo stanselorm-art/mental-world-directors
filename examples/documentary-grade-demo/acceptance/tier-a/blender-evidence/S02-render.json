@@ -1,0 +1,105 @@
+{
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "motif": "exploded_system",
+  "size": [
+    656,
+    656
+  ],
+  "samples": 48,
+  "denoise": false,
+  "denoise_reason": "Portable CPU route without optional compiled denoiser; final delivery finishing remains in the compositor.",
+  "view_transform": "Standard",
+  "exposure": -1.0,
+  "gamma": 1.0,
+  "lights": [
+    {
+      "name": "key softbox",
+      "type": "AREA",
+      "location": [
+        -4.981900691986084,
+        -5.036782741546631,
+        7.045540809631348
+      ],
+      "target": [
+        0.018099386245012283,
+        -0.036782875657081604,
+        0.045540664345026016
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "fill softbox",
+      "type": "AREA",
+      "location": [
+        5.018099308013916,
+        -2.03678297996521,
+        5.045540809631348
+      ],
+      "target": [
+        0.018099386245012283,
+        -0.036782875657081604,
+        0.045540664345026016
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "rim softbox",
+      "type": "AREA",
+      "location": [
+        1.0180994272232056,
+        4.963217258453369,
+        6.045540809631348
+      ],
+      "target": [
+        0.018099386245012283,
+        -0.036782875657081604,
+        0.045540664345026016
+      ],
+      "parent": "Hero-following light target"
+    }
+  ],
+  "camera_sensor_fit": "VERTICAL",
+  "ortho_scale": 3.144759178161621,
+  "geometry_fit": "Projected primary-hero geometry recentered in camera plane; vertical ortho span includes eight percent margin.",
+  "source_bbox": [
+    252,
+    372,
+    908,
+    1028
+  ],
+  "camera_geometry_scope": "fitted_oblique_primary_hero",
+  "actor_scope": "Primary foreground hero only; no replacement of independently animated midground mechanisms, parcel, record or imprint planes.",
+  "volume": null,
+  "geometry_objects": 18,
+  "geometry_names": [
+    "primary foreground gear hub",
+    "primary foreground gear tooth",
+    "primary foreground gear tooth.001",
+    "primary foreground gear tooth.002",
+    "primary foreground gear tooth.003",
+    "primary foreground gear tooth.004",
+    "primary foreground gear tooth.005",
+    "primary foreground gear tooth.006",
+    "primary foreground gear tooth.007",
+    "primary foreground gear tooth.008",
+    "primary foreground gear tooth.009",
+    "primary foreground gear tooth.010",
+    "primary foreground gear tooth.011",
+    "primary foreground gear tooth.012",
+    "primary foreground gear tooth.013",
+    "primary foreground gear tooth.014",
+    "primary foreground gear axle",
+    "ivory inset ring"
+  ],
+  "light_target": [
+    0.018099386245012283,
+    -0.036782875657081604,
+    0.045540664345026016
+  ],
+  "motion_blur_enabled": true,
+  "motion_blur_shutter": 0.5,
+  "motion_scope": "Static 3D plate; actual animated temporal blur is applied by the 2.5D compositor. This setting alone does not prove a moving 3D render.",
+  "dependencies": "Blender and standard library only; system Python prepared the texture image."
+}

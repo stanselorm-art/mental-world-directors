@@ -165,6 +165,10 @@ Use the interpreter from your virtual environment (`.venv/bin/python` or `.\.ven
 
 In Blender, generate any Pillow/NumPy textures in **system Python first**. The Blender script loads image files; it does not install packages into Blender's bundled Python. Render in bounded picture passes of no more than 60 seconds, and retain source hashes and intermediate files. Longer projects use multiple passes; resource limits are reported rather than bypassed with a lower unannounced resolution.
 
+### Recorded Section 14 acceptance
+
+The [executed acceptance packet](examples/documentary-grade-demo/acceptance/SECTION14_ACCEPTANCE.md) retains both actual 1080p demo movies, four shared stems, native-frame observations, audio measurements and regression results. Tier B ran in a fresh project with network and optional tools denied; Tier A used actual Blender plates in the same execution host. Both final evidence gates are valid in their stated sampled-frame scope. Sparse motion blur, contrast warnings and unverified playback/listening remain disclosed; no overall artistic pass is claimed.
+
 ### Asset folders and no-connector policy
 
 Keep supplied assets under `assets/photos`, `assets/cutouts`, `assets/textures`, `assets/music`, `assets/sfx`, `assets/voice`, `assets/fonts` and `assets/logos`, with the rights/hash manifest described in [asset-sourcing.md](skills/direct-mental-world-motion/references/asset-sourcing.md). Include the exact script and `assets/voice/Voiceover_Master.wav`. A file path or public URL is not permission to use the material; record source, creator, licence, derivative/commercial permissions and evidence. Keep the original photographs and masks alongside derived cutouts.

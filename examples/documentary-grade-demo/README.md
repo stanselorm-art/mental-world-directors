@@ -106,6 +106,8 @@ The supplied bundle must retain its complete manifest, prepared texture, exact h
 
 The full native render automatically creates `review/evidence/` from the encoded final movie. It extracts every declared boundary frame, readable/action samples, and all frames of contact shots S07/S11 at native resolution. Navigation sheets accompany the PNGs but never replace them as detail evidence. Actual projected glyph masks feed final-pixel contrast triage. The report binds the movie, ledger, annotations and sound cue artifacts by hash.
 
+The review package includes verified, byte-identical copies of all three raw sound buses under `review/audio-buses/`. `review/sfx-cues-source.json` preserves the exact original cue report; `review/sfx-cues.json` relocates only its bus paths and records the source hashes. This keeps every sound artifact inside the annotation directory without weakening the triage path checks. Changed source bytes, retained copies or cue inventories are rejected rather than silently replaced.
+
 `review/triage.json` reports warnings about luminance, flat regions, low structural motion, cut jumps, text contrast, authored information gaps and declared sound density. It does not infer whether a shot communicates well or whether a dense soundtrack is appropriate. Missing or unresolved semantic evidence remains explicit. The generator writes `review/self-score.json` with all nine rubric scores **null**, and `review/report.json` with `quality_pass: null` and `rendered_pending_visual_and_listening_review`.
 
 Before claiming a finished, accepted film, inspect the native style/read/contact frames, every complete transition, normal-speed movie and actual audio. Record observations, failures/fixes and rubric scores against the exact movie hash. Existing uniqueness, continuity, reading and brand gates remain in force; high scores cannot waive them. Section 14 acceptance results are recorded separately from this reproducible generator.
@@ -119,3 +121,7 @@ python -m unittest discover -s skills/direct-mental-world-motion/tests -p test_b
 ```
 
 The pipeline tests perform real offline preparation, native style rendering, sample/loudness/reconstruction checks and a bounded real preview/resume. They also check narration/cue identity, the existing plan gates, shared motif comparisons, exact canonical plans, source mutation, protected output paths and incomplete 3D evidence rejection. Full native film inspection and actual Blender acceptance are separate work, never replaced by a mocked test pass.
+
+## Recorded acceptance run
+
+See [Section 14 execution and limits](acceptance/SECTION14_ACCEPTANCE.md) for the two actual 1080p films, retained audio, final native-frame gate results, nine-category rubrics and 519 passing tests/checks. The [evidence packet guide](acceptance/README.md) explains exact-byte provenance and how to re-extract native images from the retained MP4s. The generated reports remain unchanged; later manual reviews are separate files.

@@ -1,0 +1,280 @@
+{
+  "formula_version": "bounded-v2",
+  "total": 68,
+  "passed": 68,
+  "results": [
+    {
+      "check": "Approved140BPM case 6s -> 5 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 10s -> 8 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 15s -> 12 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 24s -> 20 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 30s -> 25 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 60s -> 50 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 120s -> 98 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 180s -> 104 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 300s -> 118 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 600s -> 160 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 1800s -> 436 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 5400s -> 1308 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 7200s -> 1744 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Approved140BPM case 10800s -> 2616 shots",
+      "status": "passed"
+    },
+    {
+      "check": "Zero duration pure equation returns0",
+      "status": "passed"
+    },
+    {
+      "check": "Sub1.2s uses one shorter shot and explicit exception",
+      "status": "passed"
+    },
+    {
+      "check": "Exact decimal count boundary 24/1.2 stays20",
+      "status": "passed"
+    },
+    {
+      "check": "Just below24 seconds floors19, without arbitrary epsilon",
+      "status": "passed"
+    },
+    {
+      "check": "BPM120/140/180 yields116/118/120 shots at300s",
+      "status": "passed"
+    },
+    {
+      "check": "BPM floor caps24s at20 shots for120/140/180",
+      "status": "passed"
+    },
+    {
+      "check": "BPM120/140/180 yields1724/1744/1784 at7200s",
+      "status": "passed"
+    },
+    {
+      "check": "Large duration no longer overflows production equation",
+      "status": "passed"
+    },
+    {
+      "check": "Extremely high BPM is safely clamped",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidBPM 0",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidBPM -1",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidBPM nan",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidBPM inf",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidBPM -inf",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidBPM True",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidduration -1",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidduration nan",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidduration inf",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidduration -inf",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalidduration True",
+      "status": "passed"
+    },
+    {
+      "check": "Zero length is not a production scaffold",
+      "status": "passed"
+    },
+    {
+      "check": "24FPS produces20 actual shots and576frames",
+      "status": "passed"
+    },
+    {
+      "check": "30FPS produces20 actual shots and720frames",
+      "status": "passed"
+    },
+    {
+      "check": "FractionalFPS covers the final audio fraction and retains exact BPM",
+      "status": "passed"
+    },
+    {
+      "check": "Final subframe audio is covered without changing formula duration",
+      "status": "passed"
+    },
+    {
+      "check": "Very dense music grid is parametric without excessive allocation",
+      "status": "passed"
+    },
+    {
+      "check": "Reject tempo with unrepresentable beat duration",
+      "status": "passed"
+    },
+    {
+      "check": "Reject insufficient frame capacity",
+      "status": "passed"
+    },
+    {
+      "check": "Reject large materialization without exponential overflow",
+      "status": "passed"
+    },
+    {
+      "check": "Reject override lacking approved reason",
+      "status": "passed"
+    },
+    {
+      "check": "Override preserves bounded20count and historical comparison",
+      "status": "passed"
+    },
+    {
+      "check": "20shot authored-window directed structure accepts all six operations",
+      "status": "passed"
+    },
+    {
+      "check": "Pending transition is rejected in directed mode",
+      "status": "passed"
+    },
+    {
+      "check": "Reject overlapping supplied sections",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalid claimed timing basis",
+      "status": "passed"
+    },
+    {
+      "check": "Approximate alignment stays explicitly approximate",
+      "status": "passed"
+    },
+    {
+      "check": "Approximate alignment reports acoustic accuracy limitation",
+      "status": "passed"
+    },
+    {
+      "check": "Existing caller-supplied manual alignment remains accepted without claiming an imported artifact",
+      "status": "passed"
+    },
+    {
+      "check": "Detect missing shot",
+      "status": "passed"
+    },
+    {
+      "check": "Detect duplicate ID",
+      "status": "passed"
+    },
+    {
+      "check": "Detect frame gap",
+      "status": "passed"
+    },
+    {
+      "check": "Detect zero-frame shot",
+      "status": "passed"
+    },
+    {
+      "check": "Reject event masquerading as shot",
+      "status": "passed"
+    },
+    {
+      "check": "Reject unsupported transition",
+      "status": "passed"
+    },
+    {
+      "check": "Reject old formula version",
+      "status": "passed"
+    },
+    {
+      "check": "Reject old89shot count",
+      "status": "passed"
+    },
+    {
+      "check": "Reject mismatched BPM metadata",
+      "status": "passed"
+    },
+    {
+      "check": "Reject mismatched music grid BPM",
+      "status": "passed"
+    },
+    {
+      "check": "Reject altered exact formula value",
+      "status": "passed"
+    },
+    {
+      "check": "Reject changed source text",
+      "status": "passed"
+    },
+    {
+      "check": "Reject corrupt beat event",
+      "status": "passed"
+    },
+    {
+      "check": "Reject corrupt parametric eventcount",
+      "status": "passed"
+    },
+    {
+      "check": "Exact WAV fallback preserves the one-sample formula boundary with no tools",
+      "status": "passed"
+    },
+    {
+      "check": "Native Windows paths remain literal argv while shell shims fail",
+      "status": "passed"
+    }
+  ]
+}
+

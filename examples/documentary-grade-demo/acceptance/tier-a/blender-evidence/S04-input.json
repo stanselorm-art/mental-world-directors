@@ -1,0 +1,19 @@
+{
+  "motif": "desk_packet",
+  "size": [
+    280,
+    310
+  ],
+  "bbox": [
+    1510,
+    100,
+    1790,
+    410
+  ],
+  "texture": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/prepared-paper.png",
+  "samples": 48,
+  "threads": 2,
+  "output": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S04-crop.png",
+  "blend": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S04.blend",
+  "report": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S04-render.json"
+}

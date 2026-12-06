@@ -1,0 +1,104 @@
+{
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "motif": "clock",
+  "size": [
+    1220,
+    1220
+  ],
+  "samples": 48,
+  "denoise": false,
+  "denoise_reason": "Portable CPU route without optional compiled denoiser; final delivery finishing remains in the compositor.",
+  "view_transform": "Standard",
+  "exposure": -1.0,
+  "gamma": 1.0,
+  "lights": [
+    {
+      "name": "key softbox",
+      "type": "AREA",
+      "location": [
+        -4.997720241546631,
+        -5.004632472991943,
+        7.1003522872924805
+      ],
+      "target": [
+        0.0022795298136770725,
+        -0.00463259220123291,
+        0.10035231709480286
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "fill softbox",
+      "type": "AREA",
+      "location": [
+        5.002279758453369,
+        -2.0046324729919434,
+        5.1003522872924805
+      ],
+      "target": [
+        0.0022795298136770725,
+        -0.00463259220123291,
+        0.10035231709480286
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "rim softbox",
+      "type": "AREA",
+      "location": [
+        1.00227952003479,
+        4.995367527008057,
+        6.1003522872924805
+      ],
+      "target": [
+        0.0022795298136770725,
+        -0.00463259220123291,
+        0.10035231709480286
+      ],
+      "parent": "Hero-following light target"
+    }
+  ],
+  "camera_sensor_fit": "VERTICAL",
+  "ortho_scale": 4.511103630065918,
+  "geometry_fit": "Projected primary-hero geometry recentered in camera plane; vertical ortho span includes eight percent margin.",
+  "source_bbox": [
+    840,
+    -55,
+    2060,
+    1165
+  ],
+  "camera_geometry_scope": "fitted_oblique_primary_hero",
+  "actor_scope": "Primary foreground hero only; no replacement of independently animated midground mechanisms, parcel, record or imprint planes.",
+  "volume": null,
+  "geometry_objects": 17,
+  "geometry_names": [
+    "ivory clock dial",
+    "brass rim",
+    "hour index",
+    "hour index.001",
+    "hour index.002",
+    "hour index.003",
+    "hour index.004",
+    "hour index.005",
+    "hour index.006",
+    "hour index.007",
+    "hour index.008",
+    "hour index.009",
+    "hour index.010",
+    "hour index.011",
+    "minute hand",
+    "hour hand",
+    "pin"
+  ],
+  "light_target": [
+    0.0022795298136770725,
+    -0.00463259220123291,
+    0.10035231709480286
+  ],
+  "motion_blur_enabled": true,
+  "motion_blur_shutter": 0.5,
+  "motion_scope": "Static 3D plate; actual animated temporal blur is applied by the 2.5D compositor. This setting alone does not prove a moving 3D render.",
+  "dependencies": "Blender and standard library only; system Python prepared the texture image."
+}

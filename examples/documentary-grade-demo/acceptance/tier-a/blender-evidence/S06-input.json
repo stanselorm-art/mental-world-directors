@@ -1,0 +1,19 @@
+{
+  "motif": "missing_note_slot",
+  "size": [
+    1075,
+    767
+  ],
+  "bbox": [
+    130,
+    205,
+    1205,
+    972
+  ],
+  "texture": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/prepared-paper.png",
+  "samples": 48,
+  "threads": 2,
+  "output": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S06-crop.png",
+  "blend": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S06.blend",
+  "report": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S06-render.json"
+}

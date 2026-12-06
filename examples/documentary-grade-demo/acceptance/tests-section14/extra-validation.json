@@ -1,0 +1,17 @@
+{
+  "schema": "mental-world-extra-validation/1",
+  "offline_harness": {
+    "tests": 4,
+    "failures": 0,
+    "skips": 0,
+    "log": "offline-harness.log",
+    "log_sha256": "3417177eca7977ef1d5152fdf06772089d26dac9fce997c94d53281955f954d1"
+  },
+  "skill_metadata_validation": {
+    "motion": "valid",
+    "flyer": "valid",
+    "method": "bundled skill-creator quick_validate.py on both repository skill directories"
+  },
+  "aggregate_test_total": 519,
+  "scope": "515 original/expanded suites plus4acceptance-harness regressions; metadata checks additional; film review remains separate"
+}

@@ -44,7 +44,8 @@
   ],
   "required_after_complete_master_render": [
     "film.mp4", "master/checkpoint.json", "review/evidence/index.json",
-    "review/annotations.json", "review/sfx-cues.json", "review/triage.json",
+    "review/annotations.json", "review/sfx-cues.json", "review/sfx-cues-source.json",
+    "review/audio-buses/sfx.wav", "review/audio-buses/sub.wav", "review/audio-buses/ambience.wav", "review/triage.json",
     "review/self-score.json", "review/report.json"
   ],
   "additional_generated_files": [

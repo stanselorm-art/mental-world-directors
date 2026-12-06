@@ -26,3 +26,13 @@ This is the first recorded upgrade entry, not a backfilled release history. It d
 ### Policy and verification scope
 
 No hosted generation service or connector is added. Optional local tools/models are never acquired during rendering. Exact dependency versions and notices are recorded where bundled assets require them. Tests verify their stated behaviour; they do not certify documentary truth or artistic quality. Section 14's actual render evidence and Section 15's production lessons are recorded separately when executed, rather than being presumed from the implementation.
+
+### Section 14 — executed acceptance
+
+- Rendered and retained the full 1920×1080 Tier B demo under inherited network denial and restricted optional-tool execution, plus the same demo using twelve actual local Blender 3D plates for Tier A. This verifies fresh output projects inside the existing execution host, not separate OS installations.
+- Verified full final audio/video decode, 349 picture frames at 24 fps, four aligned stems, −13.9 LUFS integrated and −3.5 dBTP from both final AAC streams.
+- Recorded 140 native decoded-frame observations per movie, all 12 shots, all 11 complete boundaries and full contact sequences. The unchanged final validator passes declared-design/evidence integrity; visual quality remains uncertified.
+- Fixed sound-cue evidence relocation using atomic hash-verified review-local copies and retained original/provenance records, without weakening path confinement. Added four regressions and four offline-harness checks.
+- All 519 tests/checks passed; both skill metadata validations passed separately. Preserved the exact render-source snapshot, compact media/evidence packet and honest rubrics. Camera, finishing and typography score 3; playback rhythm, sound and voice remain unverified. The 24 triage warnings per movie remain visible.
+
+See [Section 14 acceptance](examples/documentary-grade-demo/acceptance/SECTION14_ACCEPTANCE.md) for exact records and qualifications.

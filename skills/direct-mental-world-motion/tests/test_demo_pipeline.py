@@ -87,6 +87,74 @@ class DemoProtectionTests(unittest.TestCase):
             self.assertFalse(output.exists())
 
 
+class DemoReviewAudioTests(unittest.TestCase):
+    def setUp(self):
+        self.temporary = tempfile.TemporaryDirectory(prefix="Northline review sound ")
+        self.addCleanup(self.temporary.cleanup)
+        self.out = Path(self.temporary.name) / "project"
+        self.source = self.out / "audio-cues"
+        self.source.mkdir(parents=True)
+        self.review = self.out / "review"
+        files = {}
+        for index, name in enumerate(("sfx", "sub", "ambience")):
+            path = self.source / (name + ".wav")
+            with wave.open(str(path), "wb") as stream:
+                stream.setparams((2, 3, 48000, 2000, "NONE", "not compressed"))
+                stream.writeframes(bytes([index, 0, 0]) * 4000)
+            files[name] = {"path": str(path), "sha256": runner.digest(path), "sample_peak": index / 2 ** 23}
+        self.cues = {
+            "schema": "mental-world-sfx-cues/1", "fps": "24", "total_frames": 1,
+            "sample_rate": 48000, "sample_count": 2000, "files": files,
+            "events": [{"id": "test-hit", "category": "mechanical_click", "start_sample": 0, "end_sample_exclusive": 2000}],
+        }
+        self.cue_path = self.source / "cues.json"
+        runner.write_json(self.cue_path, self.cues)
+        self.audio = {"cue_report_path": str(self.cue_path)}
+
+    def test_review_local_buses_pass_real_annotation_confinement(self):
+        runner.companion(MOTION)
+        from quality_triage import _annotations
+        record = runner.review_sound_buses(self.out, self.review, self.audio)
+        copied = runner.read_json(self.review / record["path"])
+        self.assertEqual((self.review / "sfx-cues-source.json").read_bytes(), self.cue_path.read_bytes())
+        self.assertEqual(copied["events"], self.cues["events"])
+        for name, original in self.cues["files"].items():
+            relocated = copied["files"][name]
+            self.assertEqual(relocated["path"], "audio-buses/" + name + ".wav")
+            self.assertEqual(runner.digest(self.review / relocated["path"]), original["sha256"])
+        annotations = {"schema": "mental-world-quality-annotations/1", "video_sha256": "a" * 64,
+                       "plan_sha256": "b" * 64, "fps": "24", "total_frames": 1, "sfx_cues": record}
+        runner.write_json(self.review / "annotations.json", annotations)
+        result = _annotations(self.review / "annotations.json", "a" * 64, "b" * 64, Fraction(24),
+                              {"total_frames": 1, "shots": [], "boundaries": []}, (1920, 1080))
+        self.assertEqual(result["sfx"]["status"], "authored_cues_hash_verified")
+        self.assertEqual(result["sfx"]["discrete_events"], 1)
+        self.assertEqual(runner.review_sound_buses(self.out, self.review, self.audio), record)
+
+    def test_changed_copied_bus_is_rejected_without_overwriting_it(self):
+        runner.review_sound_buses(self.out, self.review, self.audio)
+        target = self.review / "audio-buses/sub.wav"
+        target.write_bytes(b"changed retained review bus")
+        with self.assertRaisesRegex(ValueError, "Existing review copy changed"):
+            runner.review_sound_buses(self.out, self.review, self.audio)
+        self.assertEqual(target.read_bytes(), b"changed retained review bus")
+
+    def test_changed_source_bus_is_rejected_before_review_creation(self):
+        (self.source / "sfx.wav").write_bytes(b"changed source")
+        with self.assertRaisesRegex(ValueError, "source audio bus hash changed"):
+            runner.review_sound_buses(self.out, self.review, self.audio)
+        self.assertFalse(self.review.exists())
+
+    def test_external_bus_cannot_be_imported_by_rewriting_a_cue_path(self):
+        external = Path(self.temporary.name) / "unrelated.wav"
+        external.write_bytes(b"unrelated file")
+        self.cues["files"]["ambience"] = {"path": str(external), "sha256": runner.digest(external)}
+        runner.write_json(self.cue_path, self.cues)
+        with self.assertRaisesRegex(ValueError, "must belong to this project"):
+            runner.review_sound_buses(self.out, self.review, self.audio)
+        self.assertFalse(self.review.exists())
+
+
 @unittest.skipUnless(FFMPEG, "Actual offline preparation needs the existing local FFmpeg executable")
 class DemoPreparedIntegrationTests(unittest.TestCase):
     @classmethod

@@ -1,0 +1,26 @@
+{
+  "schema": "mental-world-demo-brief/1",
+  "title": "Northline — the handoff problem",
+  "fictional": true,
+  "fiction_notice": "Northline and its workshop story are an original fictional teaching example, not a factual company case study.",
+  "purpose": "Demonstrate a complete offline Documentary Grade motion-graphics pipeline using twelve distinct explanatory mechanisms.",
+  "style_mode": "mental_world",
+  "audience": "A team trying to understand how information handoffs can obstruct production",
+  "desired_thought": "Make the state and owner of work visible in a shared record.",
+  "format": {"width": 1920, "height": 1080, "fps": "24", "bpm": 140},
+  "brand": {
+    "name": "Northline",
+    "source": "Author-supplied fictional demonstration identity, fixed by this brief",
+    "calculation_status": "No claim of brand-engine computation; this is the explicit identity-input route. Existing ordered-archetype/world/journey calculations are unchanged.",
+    "archetype_intent": ["Sage", "Creator"],
+    "world": "A sculptural paper workshop and archive where laminated-card machinery and brass guide paths embody information flow",
+    "journey": "From invisible obstruction, through a revealed mechanism, to shared clarity and renewed movement",
+    "palette": {"ink": "#192c35", "paper": "#ece2d0", "brass": "#d6a15f", "slate": "#78969c"},
+    "display_font": "MW Demo Serif Bold (exact bundled renamed Latin subset)",
+    "supporting_font": "MW Demo Sans (exact bundled renamed Latin subset)",
+    "material_direction": "Warm grazing light, deep ink space, tactile fibres, functional labels and original paper mechanisms; no generic dashboard or ordinary B-roll."
+  },
+  "source_policy": "Original procedural artwork and score, bundled licensed fonts and locally synthesized narration with notices. No user assets, network access, hosted service, account, model acquisition, Node or Blender are required for Tier B.",
+  "voice_policy": "The bundled local Flite SLT synthetic voice and its real synthesis word times are disclosed demonstration compromises, not evidence of a human vocal performance or forced alignment.",
+  "acceptance": "Render actual 1080p picture and four aligned sound stems; measure the unpadded narration and unchanged formula; retain plan validation, native final-movie evidence, warning triage and a review rubric whose uninspected scores remain null."
+}

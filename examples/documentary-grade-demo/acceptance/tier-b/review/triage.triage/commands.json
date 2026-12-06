@@ -1,0 +1,41 @@
+{
+  "decode": [
+    "/usr/bin/ffmpeg",
+    "-hide_banner",
+    "-nostdin",
+    "-nostats",
+    "-xerror",
+    "-filter_threads",
+    "1",
+    "-noautorotate",
+    "-protocol_whitelist",
+    "file,pipe",
+    "-i",
+    "/workspace/scratch/96206dc4d584/acceptance/tier-b/film.mp4",
+    "-map",
+    "0:v:0",
+    "-an",
+    "-sn",
+    "-dn",
+    "-vf",
+    "format=rgb24,showinfo@triage=checksum=0",
+    "-fps_mode",
+    "passthrough",
+    "-threads:v",
+    "1",
+    "-c:v",
+    "rawvideo",
+    "-pix_fmt",
+    "rgb24",
+    "-f",
+    "rawvideo",
+    "pipe:1"
+  ],
+  "probe": [
+    "/usr/bin/ffmpeg",
+    "-hide_banner",
+    "-nostdin",
+    "-i",
+    "/workspace/scratch/96206dc4d584/acceptance/tier-b/film.mp4"
+  ]
+}
