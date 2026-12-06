@@ -131,6 +131,8 @@ Protect native labels inside the scene as well as global titles. A wipe must not
 
 ## 8. Produce picture and sound
 
+For Tier B use `scripts/render_scene.py` and read `references/compositor.md`. Author independent depth planes and global-frame movement, exact fonts and measured word cues. Render separate quarter-size previews, full-size style frames and a checkpointed master with temporal blur and recorded finishing. Validate brand swatches; previews never count as full-resolution delivery.
+
 Use available image generation for original raster assets and authored 2D/3D scenes for controlled animation. Read the relevant production-tool skill. Use separable plates/cutouts for independent motion. Label 2.5D, full 3D, generated art and native editable sources accurately.
 
 Read `references/tool-routing.md` to choose among Remotion, Manim, PixelFX, librosa, Video Shotcraft, React Three Rapier and Lemo Opuscar for a concrete visual or audio job. Verify installed capabilities and licenses; links do not install tools, and no external renderer or credit balance is guaranteed. Do not add all dependencies by default. For editable code films read `references/remotion-production.md` and the current Remotion skills; use deterministic frames, working controls and a pinned reproducible project.
@@ -156,6 +158,8 @@ Use `references/production-qa.md`. Missing uniqueness or boundary evidence, an u
 Save final media through the available Library workflow and skill changes through skill-creator. Report actual result and remaining blockers. Do not claim references watched, media rendered, audio listened to or installation verified without evidence.
 
 ## Resources
+
+- `references/compositor.md`: local 2.5D schema, graphics components, finishing and resumable encoding.
 
 - `references/documentary-grade.md`: measurable Documentary Grade criteria, named camera moves, finishing order and evidence-backed review rubric.
 - `references/production-tiers.md`, `scripts/detect_environment.py`: local capability selection, portable media measurement, Blender preparation and bounded resumable production.
