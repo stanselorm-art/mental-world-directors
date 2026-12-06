@@ -50,7 +50,7 @@ Its index is extraction evidence, not the final `evidence` object accepted by `v
 
 ## Preserve editable sound and measured timing
 
-Keep the authored narration master used for formula T separate from frame-rounded delivery stems and music tails. Align narration, music and SFX delivery stems to sample zero and the same sample count derived from the picture duration. Verify that their sum reconstructs the intended mix within the actual PCM rounding tolerance and documented gain processing.
+Keep the authored narration master used for formula T separate from frame-rounded delivery stems and music tails. Align narration, music, SFX and ambience/room-tone delivery stems to sample zero and the same sample count derived from the picture duration. Verify their summed pre-master within the actual PCM rounding tolerance, then reproduce the recorded master-bus processing to verify the delivery PCM. A nonlinear loudness/limiting stage means the raw stem sum alone is not the final master. Preserve the exact processing graph, gains, measurement logs and reconstruction result as described in `sound-design.md`.
 
 For an authored score, preserve MIDI or note/event data, the exact project-BPM clock, synthesis/mix controls and instrument licenses. Keep semantic SFX cue positions and source effects; align causal accents with the visible action and spoken emphasis. Keep private provider receipts and credentials out of the delivery package.
 

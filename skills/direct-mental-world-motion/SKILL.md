@@ -139,9 +139,9 @@ Read `references/tool-routing.md` to choose among Remotion, Manim, PixelFX, libr
 
 Create original/licensed music at the **same project BPM used in the formula**, default **140 BPM**. Match energy through density, harmony, register, instrumentation and articulation, including half-time or sparse passages at the same underlying tempo. Keep exact beat timestamps or independently verify a generated track; a prompt naming the BPM is not verification.
 
-Maintain narration, music and SFX stems. Use material-consistent atmosphere, mechanisms, movement and transformation sounds. Place accents on meaningful changes and speech stress. Duck music under speech, preserve transients/headroom, check loudness and true peak, and avoid clipping. Keep tails intentional.
+Follow `references/sound-design.md` and use `scripts/sfx_kit.py` for seeded procedural effects or category-matched licensed local sounds. Map every camera move, transition, type pop and graphic event to a purposeful cue, preserving actual peak positions, gains, material character and sub-hit routing. Maintain four separate stems: narration, music, SFX and ambience/room tone. Keep atmosphere continuous and tails intentional.
 
-Preserve the measured narration master separately from picture-length stems. Align delivery stems to sample zero and equal sample counts; verify their mix reconstruction. Keep editable score events/MIDI, semantic SFX cues and instrument licenses when those sources are authored. Measure encoded audio as well as the uncompressed mix; transcription and level analysis are not listening.
+Use `scripts/mix_audio.py` for the recorded voice chain, music sidechain ducking, sample-zero alignment and measured final mastering. Preserve the unpadded narration master used by the formula. Export equal-length processed stems, verify their summed pre-master and reproduce the recorded master-bus processing; a nonlinear master is not the raw stem sum. Keep editable score events/MIDI, semantic SFX cues and instrument licenses. Target −14 LUFS integrated ±1 LU and true peak ≤−1 dBTP, measuring the actual PCM mix and encoded audio independently. Transcription, decoding and level analysis are not listening.
 
 ## 9. Render, inspect and deliver
 
@@ -158,6 +158,8 @@ Use `references/production-qa.md`. Missing uniqueness or boundary evidence, an u
 Save final media through the available Library workflow and skill changes through skill-creator. Report actual result and remaining blockers. Do not claim references watched, media rendered, audio listened to or installation verified without evidence.
 
 ## Resources
+
+- `references/sound-design.md`, `scripts/sfx_kit.py`, `scripts/mix_audio.py`: local sound families, frame/sample cue placement, four-stem mastering and measured reconstruction.
 
 - `references/voice-recording-guide.md`: human-first recording, phrase performance, exact script delivery and executable local FFmpeg voice processing.
 
