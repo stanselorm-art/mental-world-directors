@@ -146,7 +146,7 @@ Ask first for a user-recorded read when none has been supplied and the user has 
 
 Use this order without adding a connector: **(1)** the user's own recording, **(2)** another voice file the user supplies and has rights to use, **(3)** an installed local open-source TTS with its already-local model, such as Piper, **(4)** an available operating-system speech synthesizer. If none exists, report the missing voice input and produce the authorized remaining work; do not fabricate an audio file or substitute musical tones while calling them narration.
 
-A practiced human performance is the preferred quality route. Record the actual fallback in the production report and warn that a synthetic read can cap performance quality even when timing and loudness pass. Do not claim a professional human narrator, cloned identity, emotional performance or listening review without the corresponding evidence. Voice preparation and processing are expanded in the recording-guide section of the upgrade; the fallback order above is already operative.
+A practiced human performance is the preferred quality route. Record the actual fallback in the production report and warn that a synthetic read can cap performance quality even when timing and loudness pass. Do not claim a professional human narrator, cloned identity, emotional performance or listening review without the corresponding evidence. Follow `voice-recording-guide.md` for the recording, exact-script delivery and local processing procedure.
 
 ## 8. Delivery formats
 

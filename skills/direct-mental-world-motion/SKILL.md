@@ -43,7 +43,7 @@ Write one canonical visual system before scene implementation: palette roles, re
 
 ## 3. Generate narration, then measure it
 
-Prepare exact spoken words, pronunciation, pauses and emphasis. Generate actual narration using an authorized suitable voice or use supplied audio. Do not assume permission to clone a real person. Keep raw speech and the authored narration master.
+Follow `references/voice-recording-guide.md`. Ask for the user's recorded performance first when no recording or authorized fallback is already established. Prefer that recording, then another voice file the user supplies, then an installed local open-source synthesizer with a licensed local voice, then the operating system's speech synthesizer. Do not add a voice service or download a model implicitly. Prepare exact spoken words, pronunciation, pauses and emphasis; preserve raw takes, pickups and the authored narration master. Identify synthetic narration and its quality limitation honestly. Do not assume permission to clone a real person.
 
 Include deliberate performance pauses in the master and document them. Exclude unrelated music tails from narration duration. Never add silence solely to manipulate the formula. Measure through `scripts/plan_timing.py --audio ...`; it uses FFprobe when available, exact Python PCM-WAV measurement when FFprobe is missing, or explicitly rounded FFmpeg metadata for other formats. Record seconds, file hash, sample rate, method and precision; resolve a rounded-duration ambiguity before committing the shot count or frame endpoint. Accept explicit tool paths as documented in `references/production-tiers.md`. Re-measure after a performance change. A word-count estimate is provisional, not measured audio.
 
@@ -158,6 +158,8 @@ Use `references/production-qa.md`. Missing uniqueness or boundary evidence, an u
 Save final media through the available Library workflow and skill changes through skill-creator. Report actual result and remaining blockers. Do not claim references watched, media rendered, audio listened to or installation verified without evidence.
 
 ## Resources
+
+- `references/voice-recording-guide.md`: human-first recording, phrase performance, exact script delivery and executable local FFmpeg voice processing.
 
 - `references/asset-sourcing.md`: supplied/licensed/procedural assets, manifest permissions, cutouts and local-only optional segmentation.
 
