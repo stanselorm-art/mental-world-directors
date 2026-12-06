@@ -55,7 +55,7 @@ Use the [timing helper and its guide](skills/direct-mental-world-motion/referenc
 
 ## Tools and dependencies
 
-The repository includes brand lookup, timing, choreography, shot-design, flyer-layout and review-evidence tools. These are directing and validation utilities; the host supplies image generation, voice synthesis, rendering and inspection capabilities when a finished production is requested.
+The repository includes brand lookup, timing, choreography, shot-design, flyer-layout and review-evidence tools, plus a local Tier B compositor, asset preparation, alignment and audio utilities. Use the available local production tier with supplied/licensed assets; an existing host-native image capability is optional. Narration follows the user-recording and local-voice routes, and rendering, inspection and any remaining capability limits are verified in the actual environment.
 
 - **Node.js:** bundled brand-engine commands and tests.
 - **Python 3:** timing, layout, choreography and shot-design checks.
