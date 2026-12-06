@@ -1,6 +1,6 @@
 ---
 name: design-mental-world-flyers
-description: "Design Documentary Grade static flyers, posters, launch artwork and campaign stills through ordered brand archetypes, mental worlds, journeys and exact typography. Use local Tier A studio rendering, Tier B Python/Pillow/NumPy still production or explicitly labelled Tier C planning. Default mental_world mode uses inanimate symbols; explicit documentary mode permits authentic, rights-cleared people photographs/cutouts and truthful labelled illustrations. Build a readable foreground message, purposeful midground and coherent world background; render and inspect the actual artwork and deliver editable source. Existing host-native image generation is optional; supplied assets and local procedural artwork provide the fallback. Do not impose audio, BPM or shot-count formulas on still-only work."
+description: "Design Documentary Grade static flyers, posters, YouTube thumbnails, launch artwork and campaign stills through ordered brand archetypes, mental worlds, journeys and exact typography. Use local Tier A studio rendering, Tier B Python/Pillow/NumPy still production or explicitly labelled Tier C planning. Default mental_world mode uses inanimate symbols; explicit documentary mode permits authentic, rights-cleared people photographs/cutouts and truthful labelled illustrations. Build a readable foreground message, purposeful midground and coherent world background; render and inspect the actual artwork and deliver editable source. Existing host-native image generation is optional; supplied assets and local procedural artwork provide the fallback. Do not impose audio, BPM or shot-count formulas on still-only work."
 ---
 
 # Mental World Flyer Director
@@ -63,6 +63,8 @@ Plan headline/hero → explanation/offer → essential details → action/brand.
 
 Render cinematic artwork with reserved copy space. Use host-native image generation only if it already exists in this assistant; otherwise follow `references/asset-sourcing.md` for supplied assets and local procedural artwork. Never add or request a hosted generation service, API, MCP, connector or account, and never trigger asset/model downloads. Use local layout/code tools for exact geometry and text. Apply an available production skill when useful; no host-specific skill or motion companion is required for basic still production and checks.
 
+When the optional motion companion is locally available, use `scripts/finish_still.py` with `references/still-finishing.md` to reuse its exact texture, type and finishing modules; record the dependency, settings and grade-only brand drift. For YouTube thumbnails follow `references/youtube-thumbnail.md`: 1280×720, one authorized hero, at most four visible words and actual inspection of the saved 168×94 preview. Neither the shared renderer nor its metrics approves beauty or readability.
+
 Keep exact text and original logos separately controllable wherever possible. Do not ask a generator to recreate a protected logo or substitute a lookalike font. Check every generated character; correct the actual text layer when needed.
 
 Keep editable text, geometry, masks and image layers. Supply a self-contained SVG, layered design file or honestly labelled editable source. Embed/package assets and licensed fonts. A PNG is not editable artwork; an SVG/PDF is not a native Photoshop/Illustrator document.
@@ -86,6 +88,7 @@ Save deliverables to the project output folder and give the user the paths. Use 
 ## Resources
 
 - `references/asset-sourcing.md`: standalone local tiers, supplied/procedural artwork, optional existing host-native generation and rights/provenance.
+- `references/still-finishing.md`, `references/youtube-thumbnail.md`: optional shared local finishing, complete offline example, thumbnail hierarchy and exact mobile preview review.
 - `references/style-modes.md`: default inanimate subjects, opt-in documentary photographs, rights/context records and reconstruction labels.
 - `references/directing-core.md`: symbolic method and composition.
 - `references/brand-framework.md`, `brand-cli-guide.md`: exact source logic and lookup.
