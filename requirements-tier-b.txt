@@ -1,0 +1,4 @@
+# Tested Tier B baseline; Python >=3.11 (validation used Python 3.12).
+# Install during explicit environment setup, never implicitly during rendering.
+Pillow==13.0.0
+numpy==2.3.5

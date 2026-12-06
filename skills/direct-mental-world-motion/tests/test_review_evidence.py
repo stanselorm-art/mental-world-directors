@@ -5,6 +5,7 @@ from fractions import Fraction
 import hashlib
 import importlib.util
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -21,7 +22,7 @@ assert spec.loader is not None
 spec.loader.exec_module(helper)
 
 
-@unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "FFmpeg/FFprobe required")
+@unittest.skipUnless(shutil.which("ffmpeg"), "Local FFmpeg required; FFprobe is optional")
 class ReviewEvidenceTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -134,6 +135,23 @@ class ReviewEvidenceTests(unittest.TestCase):
                 self.assertEqual(image.convert("RGB").tobytes(), original.tobytes())
         self.assertEqual(index["status"], "extracted_only")
         self.assertTrue(all(sheet["file"].endswith(".jpg") for sheet in index["sheets"]))
+
+    def test_native_extraction_works_with_no_ffprobe_or_path_tools(self):
+        out = self.root / "native-without-probe"
+        env = {key: value for key, value in os.environ.items() if key not in ("FFPROBE", "FFPROBE_PATH", "FFMPEG", "FFMPEG_PATH")}
+        env["PATH"] = str(self.root / "empty-tool-path")
+        result = subprocess.run(
+            [sys.executable, str(SCRIPT), str(self.video), str(self.manifest),
+             "--out", str(out), "--full-resolution", "--ffmpeg", str(Path(shutil.which("ffmpeg")).resolve())],
+            capture_output=True, text=True, env=env)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        index = json.loads((out / "index.json").read_text())
+        self.assertEqual(index["source"]["measurement"]["tool"], "ffmpeg")
+        self.assertEqual(index["extraction"]["decoded_frames"], 18)
+        for record in index["frames"]:
+            with Image.open(out / record["file"]) as actual, Image.open(self.root / "source" / f"frame_{record['frame']:03d}.png") as expected:
+                self.assertEqual(actual.convert("RGB").tobytes(), expected.tobytes())
+        self.assertEqual(index["status"], "extracted_only")
 
     def test_existing_evidence_is_never_overwritten(self):
         out = self.root / "previous-evidence"

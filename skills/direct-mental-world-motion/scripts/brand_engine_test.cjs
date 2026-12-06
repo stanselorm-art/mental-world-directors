@@ -56,6 +56,20 @@ check('Invalid input does not silently repair state',()=>{
  assert.throws(()=>C.run({...SPEARIX,brightness:100}));
  assert.throws(()=>C.run({...SPEARIX,journey:'Made up story'}));
 });
+check('Documentary metadata never changes the approved brand calculation',()=>{
+ const baseline=C.run(SPEARIX);
+ for(const style_mode of ['mental_world','documentary']){
+  const input={...structuredClone(SPEARIX),style_mode,tier:'B',finishing:{grain:0.01}};
+  const before=structuredClone(input);
+  assert.deepEqual(C.run(input),baseline);
+  assert.deepEqual(input,before);
+ }
+});
+check('Alternating brands cannot contaminate a later Spearix result',()=>{
+ const baseline=C.run(SPEARIX);
+ C.run({archetypes:['Sage','Sage','Sage'],worlds:['Horror','Fantasy'],journey:'Whydunit'});
+ assert.deepEqual(C.run(SPEARIX),baseline);
+});
 const source=process.argv[2];
 if(source){
  const html=fs.readFileSync(source,'utf8'),lines=html.split(/\r?\n/);

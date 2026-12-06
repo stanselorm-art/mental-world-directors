@@ -126,6 +126,15 @@ def main() -> int:
     bad("Reject global transition window with wrong duration", lambda d: d["shots"][0]["transition"]["global_window"].update(end_frame=48), centered_fixture())
     bad("Reject transition window outside adjacent cut", lambda d: d["shots"][0]["transition"].update(global_window={"start_frame": 46, "end_frame": 50}), centered_fixture())
 
+    for operation in ("fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"):
+        def six_meanings(operation=operation):
+            doc = fixture()
+            doc["shots"][0]["transition"]["type"] = operation
+            return validate(doc, 2)["status"] == "valid"
+        check(f"Documentary upgrade preserves the transition vocabulary: {operation}", six_meanings)
+    bad("Atmosphere cannot replace the semantic midground", lambda d: d["shots"][0]["layers"].update(midground={"purpose": ""}, atmosphere={"purpose": "Dust gives depth"}))
+    bad("Finishing metadata cannot excuse a missing settlement hold", lambda d: (d["shots"][0].update(hold=None), d.update(finishing={"grain": 0.01})))
+
     catalogue = load_catalogue()
     check("Catalogue contains the supplied 300 records", lambda: len(catalogue["aesthetics"]) == 300)
     angura = select(catalogue, names=["Angura Kei"])[0]

@@ -1,6 +1,6 @@
 # Mental World Directors
 
-Two complementary agent skills for directing brand motion films and designing static flyers through archetypes, mental worlds, customer journeys and meaningful visual layers.
+Two complementary agent skills for directing brand motion films and designing static flyers through archetypes, mental worlds, customer journeys and meaningful visual layers. The Documentary Grade upgrade adds a local compositor, material and typography finishing, narration timing, sound design and evidence-based review. No generation account or connector is required.
 
 | Skill | Purpose | Entry point |
 |---|---|---|
@@ -9,7 +9,7 @@ Two complementary agent skills for directing brand motion films and designing st
 
 ## Use the skills
 
-Each directory under `skills/` is a self-contained skill package. Keep its `SKILL.md`, `references/`, `scripts/`, `assets/` and any `agents/` or `tests/` directories together when loading it into a compatible skills-enabled assistant. Follow that host's skill installation or import procedure.
+Keep each skill's `SKILL.md`, `references/`, `scripts/`, `assets/` and any `agents/` or `tests/` directories together when loading it into a compatible skills-enabled assistant. Follow that host's skill installation or import procedure. Basic flyer work remains standalone; its optional shared finisher also needs an existing motion companion, supplied by the sibling layout here or an explicit `--motion-skill` path. Neither workflow depends on a particular host's storage, image-generation or plugin interface.
 
 ### Motion film
 
@@ -55,14 +55,121 @@ Use the [timing helper and its guide](skills/direct-mental-world-motion/referenc
 
 ## Tools and dependencies
 
-The repository includes brand lookup, timing, choreography, shot-design, flyer-layout and review-evidence tools, plus a local Tier B compositor, asset preparation, alignment and audio utilities. Use the available local production tier with supplied/licensed assets; an existing host-native image capability is optional. Narration follows the user-recording and local-voice routes, and rendering, inspection and any remaining capability limits are verified in the actual environment.
+The detector reports actual capabilities; choose the highest available tier compatible with the project, or record why a lower tier is being tested. A tier describes a production path, not an automatic quality certificate. See [production tiers](skills/direct-mental-world-motion/references/production-tiers.md) and the [nine-category quality bar](skills/direct-mental-world-motion/references/documentary-grade.md).
 
-- **Node.js:** bundled brand-engine commands and tests.
-- **Python 3:** timing, layout, choreography and shot-design checks.
-- **FFmpeg and Pillow:** video inspection and the portable review-evidence extractor. **FFprobe is optional**: PCM WAV narration has an exact Python sample-count fallback, and other media can use labeled FFmpeg metadata plus decoded-frame checks where required. Explicit executable paths are supported; see [production tiers](skills/direct-mental-world-motion/references/production-tiers.md). Install Pillow with `python3 -m pip install Pillow` when it is not already available.
-- **Production renderer:** choose Remotion or another appropriate available tool using the [routing guide](skills/direct-mental-world-motion/references/tool-routing.md). External tools and paid services are not bundled or automatically provisioned.
+| Tier | Required local picture tools | Delivery |
+| --- | --- | --- |
+| **A — Studio** | Python preparation, FFmpeg and Blender 4.2+; an existing, eligible local Remotion project is another route | 3D plates plus independently animated depth layers, type and full finishing/audio |
+| **B — Sandbox** | Python 3.11+, Pillow, NumPy and native FFmpeg | 1080p 2.5D film, temporal motion blur, word-timed type, four audio stems and review evidence |
+| **C — Plan-only** | Whatever local planning/image tools are actually available | Complete direction and ready-to-run source; style PNGs only if image output is possible; explicitly not a finished film |
 
-The previous public-export verification used Python 3.12, Node.js 24, FFmpeg 7.1 and Pillow 13. Use each command's `--help` and reference document for its inputs.
+**Node is needed for new brand-engine calculations and the JavaScript tests.** It is not required by the Python compositor or offline demonstration, which uses a declared original fictional identity. Confirmed identity assets or a verified saved brand calculation can be used without recalculating them. Never approximate a client's brand to bypass a missing executable.
+
+**FFprobe is optional.** Python measures a supported PCM WAV by its actual sample count; other formats can use explicitly rounded FFmpeg metadata. Decode a compressed narration master to PCM for an exact production duration. Final video inspection still checks actual decoded frames and timestamps. `--ffmpeg`, `--ffprobe`, `FFMPEG_PATH` and `FFPROBE_PATH` accept native executable paths; `.bat`/`.cmd` launchers fail clearly. On Windows, quote a path with spaces and pass the native `.exe`, without embedding extra quotation marks inside the argument.
+
+### Install the local baseline
+
+These are **explicit setup commands**, for a person preparing a machine with internet/package access. Rendering never runs an installer or downloads a model. If the environment already has compatible tools, use them. For a network-free machine, bring the approved installers/wheels and dependencies in advance; `pip --no-index --find-links PATH` can install a prepared wheel directory. Do not treat a package cache as a licence grant.
+
+The pinned Tier B baseline is [requirements-tier-b.txt](requirements-tier-b.txt): Pillow 13.0.0 and NumPy 2.3.5, both requiring Python 3.11+. Development validation used Python 3.12.16 and FFmpeg 7.1.5. Other versions require their own smoke render; package availability differs by OS and architecture. The FFmpeg build needs `libx264`, AAC, PNG and the audio filters used by [sound-design.md](skills/direct-mental-world-motion/references/sound-design.md). GPU and FFprobe are unnecessary for Tier B.
+
+**Windows / PowerShell**, with Python 3.12 and Windows Package Manager already installed:
+
+```powershell
+winget install --exact --id Gyan.FFmpeg
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements-tier-b.txt
+.\.venv\Scripts\python.exe skills/direct-mental-world-motion/scripts/detect_environment.py
+```
+
+Optional Studio/brand tools:
+
+```powershell
+winget install --exact --id BlenderFoundation.Blender
+winget install --exact --id OpenJS.NodeJS.LTS
+```
+
+Restart the terminal after an installer changes PATH. The detector checks standard Blender Foundation installation paths as well as explicit paths. Review the selected package/version; do not assume an older Blender meets 4.2+.
+
+**macOS**, with [Homebrew](https://brew.sh/) already installed:
+
+```bash
+brew install python@3.12 ffmpeg
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements-tier-b.txt
+.venv/bin/python skills/direct-mental-world-motion/scripts/detect_environment.py
+```
+
+Optional Studio/brand tools:
+
+```bash
+brew install --cask blender
+brew install node
+```
+
+**Debian/Ubuntu Linux**, using a distribution that provides Python 3.11+:
+
+```bash
+sudo apt update
+sudo apt install python3 python3-venv ffmpeg
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements-tier-b.txt
+.venv/bin/python skills/direct-mental-world-motion/scripts/detect_environment.py
+```
+
+Optional Studio/brand tools:
+
+```bash
+sudo apt install blender nodejs npm
+blender --version
+node --version
+```
+
+A distribution may supply Blender below 4.2 or Node below an optional project's requirement. Use a compatible official local distribution, or remain in Tier B; do not hide the version mismatch. The commands use distribution package managers rather than executing a downloaded shell script. These installation recipes are documented from the [Windows package manifests](https://github.com/microsoft/winget-pkgs), [Homebrew formulae](https://formulae.brew.sh/) and [Debian package catalogue](https://packages.debian.org/); Windows/macOS installers were not executed by this Linux validation.
+
+### Optional local alignment, cutouts and voice
+
+Install optional packages into a **separate** compatible virtual environment when their Python/runtime requirements differ from the tested rendering baseline. With that environment's Python selected, the setup commands are the same on Windows, macOS and Linux:
+
+```bash
+python -m pip install faster-whisper
+python -m pip install "rembg[cpu]"
+python -m pip install piper-tts
+```
+
+These install tools, not permission to fetch their default weights. Supply existing local models and their actual licences: a complete faster-whisper model directory, a supported custom rembg ONNX file, or a Piper voice/model configuration. Use [alignment](skills/direct-mental-world-motion/references/timing-cli.md) and [cutout preparation](skills/direct-mental-world-motion/references/asset-sourcing.md) with explicit paths. `whisper.cpp` is an alternative existing native executable plus local model; see its [build instructions](https://github.com/ggml-org/whisper.cpp#quick-start). No GPU/model is needed for the energy-based approximate alignment, supplied mask/alpha/colour-key cutout, or supplied voice routes. Recognition timestamps are accepted as `audio_alignment` only after script agreement; approximate alignment is never promoted to recognition evidence.
+
+Request the user's recording first for real productions. A synthetic local voice is a disclosed fallback and can cap the result's quality. The bundled demo voice is a pre-baked, labelled local synthesis asset; it requires neither Piper nor Flite at render time. Tool code and model/voice licences are separate; see [SOURCE_NOTES.md](SOURCE_NOTES.md).
+
+### Optional local Remotion
+
+Remotion is not needed to run the demo. Use it only when its current licence permits the intended **free local use** and a suitable local browser/renderer is available; otherwise use Python/Blender. It is not universally free for every commercial organisation. This workflow does not provision an account, paid service or hosted renderer. Check the [licence](https://www.remotion.dev/docs/license) and [system requirements](https://www.remotion.dev/docs/) for the chosen release.
+
+For explicit setup in an existing local React project, the upstream [existing-project instructions](https://www.remotion.dev/docs/brownfield) use exact, matching package versions. One documented example at the time of this upgrade is:
+
+```bash
+npm install --save-exact remotion@4.0.548 @remotion/cli@4.0.548 @remotion/renderer@4.0.548
+```
+
+Use the same version for every `@remotion/*` package and retain the resulting lockfile; verify that version's licence and platform support before setup. The repository does not claim this optional version was rendered here. During production use existing npm scripts and an explicit installed browser, as in [remotion-production.md](skills/direct-mental-world-motion/references/remotion-production.md). Do not let `npx` acquire missing tools or a renderer silently fetch a browser.
+
+### Offline end-to-end demo
+
+The [documentary-grade-demo](examples/documentary-grade-demo/README.md) contains an exact fictional script, brief, measured narration asset, shot ledger, scene description, original procedural art/audio generators and output inventory. With the baseline already installed, run from the repository root:
+
+```bash
+python examples/documentary-grade-demo/run_demo.py --out outputs/documentary-grade-demo --tier B
+```
+
+Use the interpreter from your virtual environment (`.venv/bin/python` or `.\.venv\Scripts\python.exe`) when it is not active. Start with a new output directory. `--prepare-only` writes the editable project and `--preview` selects quarter-resolution picture review; a preview is not a 1080p acceptance film. After interruption, repeat the command with `--resume`; source-bound frame checkpoints prevent silently combining different versions. The example guide gives exact chunking, Tier A plate and review commands. Keep the project sources and intermediate checkpoints until the verified export is delivered.
+
+In Blender, generate any Pillow/NumPy textures in **system Python first**. The Blender script loads image files; it does not install packages into Blender's bundled Python. Render in bounded picture passes of no more than 60 seconds, and retain source hashes and intermediate files. Longer projects use multiple passes; resource limits are reported rather than bypassed with a lower unannounced resolution.
+
+### Asset folders and no-connector policy
+
+Keep supplied assets under `assets/photos`, `assets/cutouts`, `assets/textures`, `assets/music`, `assets/sfx`, `assets/voice`, `assets/fonts` and `assets/logos`, with the rights/hash manifest described in [asset-sourcing.md](skills/direct-mental-world-motion/references/asset-sourcing.md). Include the exact script and `assets/voice/Voiceover_Master.wav`. A file path or public URL is not permission to use the material; record source, creator, licence, derivative/commercial permissions and evidence. Keep the original photographs and masks alongside derived cutouts.
+
+**Do not add hosted AI generation services, APIs, MCPs or connectors.** Production uses local free tools and supplied/licensed assets. An already built-in host image capability may be used only when appropriate and available; a complete procedural or supplied-asset path remains available. Runtime code never acquires a model, browser, font, package or stock asset implicitly. This policy also applies when optional examples in an upstream project's documentation describe a hosted service.
 
 ## Run the checks
 
@@ -74,6 +181,7 @@ node skills/design-mental-world-flyers/scripts/brand_engine_test.cjs
 python3 -B skills/direct-mental-world-motion/scripts/timing_test.py
 python3 -B skills/direct-mental-world-motion/scripts/choreography_test.py
 python3 -B -m unittest discover -s skills/direct-mental-world-motion/tests -p 'test_*.py' -v
+python3 -B -m unittest discover -s skills/design-mental-world-flyers/tests -p 'test_*.py' -v
 python3 skills/design-mental-world-flyers/scripts/check_flyer.py --help
 ```
 
@@ -84,10 +192,10 @@ To extract review evidence from a real film and its matching shot-design manifes
 ```bash
 python3 skills/direct-mental-world-motion/scripts/extract_review_evidence.py \
   film.mp4 direction/Shot_Design.json \
-  --out verification/new-review --max-edge 960
+  --out verification/new-review --full-resolution
 ```
 
-The extractor records exact decoded-frame mappings, image hashes, shot samples and every boundary window. Its output status is `extracted_only`; visual findings still need to be recorded by a reviewer. See [final-export evidence](skills/direct-mental-world-motion/references/final-export-evidence.md).
+The extractor records exact decoded-frame mappings, image hashes, native lossless shot samples and every boundary window. Contact sheets remain previews. Its output status is `extracted_only`; visual findings still need to be recorded by a reviewer. The triage tool flags luminance, texture, motion, contrast, clear-space and event-timing issues without certifying appearance. A final report includes the nine-category rubric, with uninspected categories marked unverified. See [final-export evidence](skills/direct-mental-world-motion/references/final-export-evidence.md), [quality triage](skills/direct-mental-world-motion/references/quality-triage.md) and [CHANGELOG.md](CHANGELOG.md).
 
 ## Spearix reference and sources
 

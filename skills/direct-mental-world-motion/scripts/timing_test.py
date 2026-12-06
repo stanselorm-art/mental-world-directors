@@ -8,6 +8,10 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
+from unittest import mock
+import wave
+from media_tools import MediaProbeError, tool_command
 from plan_timing import TimingError, build_plan, equation_values, estimated_duration, measure_audio
 from validate_timeline import validate_manifest
 
@@ -108,6 +112,36 @@ def main() -> int:
     mutation('Reject changed source text', lambda p:p['shots'][0].update(script_text='Invented words'))
     mutation('Reject corrupt beat event', lambda p:p['grid']['beat_events'][1].update(seconds=0.7))
     mutation('Reject corrupt parametric eventcount', lambda p:p['grid'].update(beat_event_count=1),parametric)
+
+    def exact_wav_without_any_media_executable():
+        # One sample below 24 seconds changes the approved count from 20 to 19.
+        # This regression catches rounded header parsing and accidental padding.
+        with tempfile.TemporaryDirectory(prefix='timing no probe ') as directory:
+            source = Path(directory) / 'voice master.wav'
+            with wave.open(str(source), 'wb') as handle:
+                handle.setparams((1, 2, 48000, 0, 'NONE', 'not compressed'))
+                handle.writeframes(b'\0\0' * (24 * 48000 - 1))
+            with mock.patch('media_tools.resolve_tool', return_value=None):
+                actual = measure_audio(source)
+                result = build_plan(actual, '24')
+                require(actual['measurement']['tool'] == 'python.wave')
+                require(actual['measurement']['sample_count'] == 1151999)
+                require(result['equation']['rounded_shots'] == 19)
+                require(result['timing']['frame_count'] == 576)
+                require(validate_manifest(result, verify_audio=True)['status'] == 'valid')
+    check('Exact WAV fallback preserves the one-sample formula boundary with no tools', exact_wav_without_any_media_executable)
+
+    def windows_native_argv():
+        executable = r'C:\Program Files\Media Tools\ffmpeg.exe'
+        source = r'C:\Users\Editor\Film & Sound\voice master.wav'
+        require(tool_command(executable, ['-i', source]) == [executable, '-i', source])
+        try:
+            tool_command(r'C:\Program Files\Media Tools\ffmpeg.CMD', ['-i', source])
+        except MediaProbeError as exc:
+            require(exc.code == 'batch_shim_unsupported')
+        else:
+            raise AssertionError('Shell-only Windows shim accepted')
+    check('Native Windows paths remain literal argv while shell shims fail', windows_native_argv)
 
     if args.audio:
         audio = measure_audio(args.audio)

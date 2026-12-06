@@ -14,10 +14,46 @@ Spearix is a worked brand reference. Its original logo artwork and font files mu
 
 ## Referenced third-party work
 
-The tool-routing and reference-study documents identify external projects, documentation, fonts, images and films. Those external implementations and media are not vendored here. Preserve their attribution and review their own licenses and terms before bringing their code or assets into a production.
+The tool-routing and reference-study documents identify external projects, documentation, fonts, images and films. Their implementations and reference films are not vendored here. The upgrade adds the narrowly identified demonstration font subsets and pre-baked synthetic voice below; it does not bundle a third-party renderer, model, stock library or reference-channel media. Preserve attribution and review the actual version's licence before bringing its code or assets into a production.
 
 No repository-wide license has been selected for this publication. Do not infer a blanket license grant over source-derived catalogues, brand identity assets or linked third-party work.
+
+## Documentary Grade tool and dependency licences
+
+Checked for the upgrade on 2026-12-06. This inventory describes upstream tool licensing and the repository's use; it does not replace an installed distribution's complete notices or grant rights to a model, photograph, voice identity or brand. Refer to the exact installed version and retain transitive/bundled-library notices when redistributing a binary environment.
+
+| Tool or asset | Upstream licence / source | Use and redistribution boundary |
+| --- | --- | --- |
+| Python | [PSF License Version 2 and incorporated-software notices](https://docs.python.org/3.12/license.html) | Local interpreter; no Python runtime is vendored. Validation used 3.12.16. |
+| Pillow | [MIT-CMU](https://pillow.readthedocs.io/en/stable/about.html#license) | Local imaging dependency, tested 13.0.0. Use this version's actual licence rather than assuming the historical PIL label covers every release/component. |
+| NumPy | [BSD 3-Clause](https://numpy.org/doc/stable/license.html) | Local numerical dependency, tested 2.3.5. Binary wheels can contain separately licensed numerical libraries; keep their notices when redistributing a wheel/runtime. |
+| FFmpeg | [LGPL 2.1-or-later, with optional GPL and other components](https://ffmpeg.org/legal.html) | Invoked as a separate local executable. The tested 7.1.5 build includes GPL/libx264 support; do not label all possible FFmpeg distributions LGPL-only. No binary is bundled here. |
+| libx264 | [GNU GPL](https://www.videolan.org/developers/x264.html) | Encoder selected inside the local FFmpeg build; not vendored separately. Codec/patent or binary redistribution questions are outside a software-source licence inventory. |
+| Blender | [GNU GPL; component/version terms apply](https://www.blender.org/about/license/) | Local optional 3D plate renderer, tested installation 4.3.2. Blender documents its code as GPL 2-or-later and combined distribution as GPL 3-or-later; rendered original artwork is not automatically GPL merely because Blender made it. No Blender code/runtime is bundled. |
+| Node.js | [MIT and bundled third-party notices](https://github.com/nodejs/node/blob/main/LICENSE) | Existing offline brand engine and optional local renderer tooling; no Node runtime is bundled. |
+| Remotion | [Remotion licence and pricing terms](https://www.remotion.dev/docs/license) | Optional local route only where intended use is eligible without payment. It is not treated as an unrestricted MIT/Apache dependency or universally free commercial product. No Remotion code, browser, account or hosted renderer is bundled/provisioned. |
+| faster-whisper | [MIT](https://github.com/SYSTRAN/faster-whisper/blob/master/LICENSE) | Optional installed recognition adapter. CTranslate2, tokenizer dependencies and model weights retain their own notices/licences. No model is bundled or automatically fetched. |
+| whisper.cpp | [MIT](https://github.com/ggml-org/whisper.cpp/blob/master/LICENSE) | Optional existing native recognition executable and local model. A code licence does not establish a separate model's rights. |
+| rembg | [MIT](https://github.com/danielgatis/rembg/blob/main/LICENSE.txt) | Optional installed cutout adapter. The supported custom local ONNX model needs its own evidence; ONNX Runtime and model components are separate dependencies. |
+| Piper (`OHF-Voice/piper1-gpl`) | [GPL-3.0](https://github.com/OHF-Voice/piper1-gpl/blob/main/COPYING) | Optional local voice route. Do not confuse this current project with an older archived implementation's licence. Voice model cards and synthesis dependencies may impose additional conditions. No Piper binary/model is bundled. |
+| Flite / CMU SLT | [Flite permissions and component notices](https://github.com/festvox/flite/blob/master/COPYING) | Existing local synthesizer used to author the clearly labelled demonstration voice. The demo ships the audio and its synthesis/provenance records, not the synthesizer or voice model. Preserve its accompanying notices. |
+| FontTools | [MIT](https://github.com/fonttools/fonttools/blob/main/LICENSE) | Used only to create the small renamed demonstration font subsets, tested 4.61.1. Not a rendering dependency and no FontTools code is copied here. |
+| DejaVu / Bitstream Vera font outlines | [DejaVu licence](https://dejavu-fonts.github.io/License.html) and the bundled notice below | Two permitted renamed Latin subsets are included. Retain the copyright/permission notice whenever those files are copied. They are demonstration fonts, not client brand fonts. |
+
+Software installed through a package manager during **explicit setup** is distinct from fetching assets during production. Local model adapters require an existing model path and recorded permission evidence. The pure-Python/FFmpeg paths remain complete without these optional models. An upstream README's hosted example does not authorize adding that service to either skill.
+
+## Bundled demonstration assets
+
+The font files live under `skills/direct-mental-world-motion/scripts/compositor/examples/assets/`. Their repository filenames are `DejaVuSans.ttf` and `DejaVuSerif-Bold.ttf`; their modified internal names are **MW Demo Sans** and **MW Demo Serif**. Original outlines are retained for a limited Latin/punctuation subset. The included [DejaVu-LICENSE.txt](skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVu-LICENSE.txt) retains the Bitstream Vera permissions, required copyright/trademark notices and the statement that DejaVu changes are public domain. They are not universal-language font files. Copy that notice with the fonts; a client's exact font still needs its own authorized file.
+
+The [offline example](examples/documentary-grade-demo/README.md) uses an original fictional Northline story and identity, original procedural geometry/materials, an original procedural 140 BPM score and sound events, and a pre-baked local synthetic narration. Its script is not a claim about a real business. Asset records identify generated sources and derived files; hashes bind the particular bytes without pretending to prove ownership or artistic quality. The voice's actual synthesis method, sample count and timing evidence are retained alongside the asset. Synthetic timing is not human-recording forced alignment. The complete Flite notice retained with the example identifies component terms; no trained model or synthesis implementation is copied into the repository.
+
+The demo's `.gitattributes` rules preserve LF text bytes, including on Windows checkouts, because script and notice hashes are part of its evidence. Its FLAC is binary. Do not normalize or rewrite a bound source and retain the old hash; regenerate the affected evidence explicitly.
+
+The existing procedural example under `scripts/compositor/examples/` remains a technical fixture. Neither example grants a licence to Spearix identity media or supplies the private approved Spearix production. Finishing recipes are original numerical settings, not copied reference-channel grade presets, title cards, intro, narrator or music.
 
 ## Evidence boundaries
 
 Validators check their stated structures and invariants. The review extractor prepares image evidence; it does not judge beauty, certify shot uniqueness or replace playback and listening. The skill documents require actual observations and an honest record of any inspection limits.
+
+New automated reports preserve that distinction: grade drift is measured on an isolated numeric-grade chart; contrast depends on actual pixel masks or declared geometry; rights and subject checks validate submitted records; audio measurements verify signal properties, not the quality of a performance. Optional model adapters have narrower verification than the core fallback paths unless an actual licensed model was run. See the acceptance evidence and final report for what was executed, visually inspected or left unverified.

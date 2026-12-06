@@ -1,0 +1,7 @@
+# Demo evidence binds the exact text bytes, including synthesis script/notices.
+# Keep those bytes stable on Windows checkouts with core.autocrlf enabled.
+examples/documentary-grade-demo/**/*.py text eol=lf
+examples/documentary-grade-demo/**/*.json text eol=lf
+examples/documentary-grade-demo/**/*.md text eol=lf
+examples/documentary-grade-demo/**/*.txt text eol=lf
+examples/documentary-grade-demo/**/*.flac binary
