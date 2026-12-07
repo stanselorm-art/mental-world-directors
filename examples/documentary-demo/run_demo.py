@@ -14,6 +14,7 @@ import hashlib
 import json
 from pathlib import Path
 import shutil
+import subprocess
 import sys
 import time
 
@@ -86,7 +87,7 @@ def demo_assets(ctx):
     request = copy(ctx, ctx.input("request"), "assets/REQUEST.md")
     rows = [{"shot_id": shot["id"], "user_assets": [],
              "procedural": [blueprint[1], blueprint[2], blueprint[3], "profile material", "atmosphere"],
-             "source": "Original fictional geometric illustration authored in demo_art.py; no historical photograph or geographic fact implied",
+             "source": "Original procedural material illustration authored in demo_art.py and procedural_objects.py; no historical photograph or geographic fact implied",
              "meaning": blueprint[4]} for shot, blueprint in zip(plan["shots"], BLUEPRINTS)]
     return StageResult({"request": request, "asset_plan": ctx.write_json("asset-plan.json", {"schema": "documentary-asset-plan/1", "shots": rows})},
                        metadata={"missing_assets": [], "user_assets": False, "procedural_tableaux": 50})
@@ -99,7 +100,57 @@ def demo_ledger(ctx):
     timing = read_json(ctx.artifact("timing", "timing"))
     profile = ctx.artifact("brand_look", "look_profile")
     directory = ctx.output("art")
-    scene, records, assets = build_scene(plan, profile, directory)
+    tier = ctx.options.get("tier", "B")
+    if tier == "A" and ctx.previous.get("native_art"):
+        for name, expected in ctx.previous["native_art"].items():
+            if name not in {"scene.json", "art-direction.json", "procedural-assets.json"} or file_hash(directory / name) != expected:
+                raise ValueError("The native art changed between bounded local 3D passes")
+        scene, records, assets = (read_json(directory / name) for name in
+                                   ("scene.json", "art-direction.json", "procedural-assets.json"))
+    else:
+        scene, records, assets = build_scene(plan, profile, directory)
+    tier_files = {}
+    if tier == "A":
+        from tier_a import add_environment_plates, build_plates, MOTIFS
+        blender = ctx.track(ctx.input("blender"))
+        for source in (HERE / "tier_a.py", HERE / "blender_scene.py"):
+            ctx.track(source)
+        native_art = {name: file_hash(directory / name) for name in
+                      ("scene.json", "art-direction.json", "procedural-assets.json")}
+        failure = None
+        try:
+            plates = build_plates(profile, directory / "plates-3d", blender=blender, max_plates=1)
+        except (subprocess.TimeoutExpired, RuntimeError) as exc:
+            # Preserve the completed prefix and exact failed log. The caller
+            # exits at this retry boundary instead of automatically looping.
+            checkpoint = read_json(directory / "plates-3d/checkpoint.json")
+            motif = MOTIFS[len(checkpoint["plates"])]
+            failure_directory = ctx.output("tier-a-failures")
+            failure_directory.mkdir(exist_ok=True)
+            index = len(list(failure_directory.glob("*.json"))) + 1
+            failed_log = directory / "plates-3d" / (motif + "-blender.log")
+            retained_log = failure_directory / f"attempt-{index:03d}.log"
+            shutil.copyfile(failed_log, retained_log)
+            failure = {"error": str(exc), "motif": motif, "retained_log": str(retained_log.relative_to(ctx.workdir)),
+                       "log_sha256": file_hash(retained_log), "completed_plates": len(checkpoint["plates"]),
+                       "instruction": "Inspect the retained worker error, then repeat the same command to retry this motif; completed motifs remain verified."}
+            ctx.write_json(f"tier-a-failures/attempt-{index:03d}.json", failure)
+            plates = {**checkpoint, "complete": False}
+        if not plates["complete"]:
+            return StageResult({"scene": directory / "scene.json", "art_direction": directory / "art-direction.json",
+                                "procedural_assets": directory / "procedural-assets.json",
+                                **ctx.collect(directory / "props", "prop"),
+                                **ctx.collect(directory / "plates-3d", "local_3d"),
+                                **ctx.collect(ctx.workdir / "tier-a-failures", "local_3d_failure")},
+                               complete=False, metadata={"tier": "A", "scope": "Bounded local 3D plate preparation; no ledger or final visual acceptance yet."},
+                               progress={"phase": "local_3d_plates", "completed_plates": len(plates["plates"]),
+                                         "total_plates": len(MOTIFS), "native_art": native_art,
+                                         "retry_required": failure is not None, "worker_error": failure})
+        scene, records, plates = add_environment_plates(scene, records, profile, directory,
+                                                        blender=blender, completed_plates=plates)
+        tier_files = {"local_3d_plates": directory / "plates-3d/plates.json",
+                      **ctx.collect(directory / "plates-3d", "local_3d"),
+                      **ctx.collect(ctx.workdir / "tier-a-failures", "local_3d_failure")}
     ledger, choreography, directed, validation = build_manifests(plan, timing, scene, records, asset_root=directory)
     return StageResult({"scene": directory / "scene.json", "art_direction": directory / "art-direction.json",
                         "procedural_assets": directory / "procedural-assets.json",
@@ -107,8 +158,9 @@ def demo_ledger(ctx):
                         "choreography": ctx.write_json("choreography.json", choreography),
                         "directed_timing": ctx.write_json("directed-timing.json", directed),
                         "validation": ctx.write_json("plan-validation.json", validation),
-                        **ctx.collect(directory / "props", "prop")},
-                       metadata={"scope": "Actual copy and authored geometry pass structural gates; final visual review remains separate."})
+                        **ctx.collect(directory / "props", "prop"), **tier_files},
+                       metadata={"tier": tier, "local_blender_executed": tier == "A",
+                                 "scope": "Actual copy and authored geometry pass structural gates; final visual review remains separate."})
 
 
 def demo_sound(ctx):
@@ -169,11 +221,17 @@ HANDLERS = {"demo_brief": demo_brief, "demo_research": demo_research, "demo_voic
             "demo_sound": demo_sound, "demo_deliver": demo_deliver}
 
 
-def config_for(brand, *, workers=1, rubric=None, annotations=None):
+def config_for(brand, *, workers=1, rubric=None, annotations=None, tier="B", blender=None):
     if brand not in ("northvale", "voltcrate"):
         raise ValueError("Choose one of the two original fictional fixture kits")
     sources = sorted(str(path) for path in (MOTION / "scripts").rglob("*.py"))
-    sources += [str(HERE / name) for name in ("demo_art.py", "demo_plan.py", "demo_audio.py")]
+    if tier not in {"A", "B"}:
+        raise ValueError("The executable demo supports Tier A or Tier B")
+    if tier == "B" and blender is not None:
+        raise ValueError("An explicit Blender tool is used only with --tier A")
+    if tier == "A" and not blender:
+        raise ValueError("Tier A requires an explicit existing --blender executable")
+    sources += [str(HERE / name) for name in ("demo_art.py", "procedural_objects.py", "demo_plan.py", "demo_audio.py")]
     stages = {
         "brief": {"handler": "demo_brief", "inputs": {"brief": str(HERE / "brief.json"), "kit": str(HERE / "brands" / brand / "brand_kit.json")}, "options": {"brand": brand}},
         "brand_look": {"inputs": {"kit": str(HERE / "brands" / brand / "brand_kit.json")}},
@@ -181,7 +239,7 @@ def config_for(brand, *, workers=1, rubric=None, annotations=None):
         "script": {"inputs": {"script": str(HERE / "script.txt")}},
         "voice": {"handler": "demo_voice"}, "timing": {"handler": "demo_timing"},
         "assets": {"handler": "demo_assets", "inputs": {"request": str(HERE / "assets/REQUEST.md")}},
-        "ledger": {"handler": "demo_ledger"},
+        "ledger": {"handler": "demo_ledger", "options": {"tier": tier}},
         "styleframes": {"options": {"frames": [20, 204, 240, 638, 810, 1000, 1427]}},
         "sequence": {"options": {"start_frame": 127, "duration_seconds": 12, "time_limit_seconds": 45, "chunk_frames": 12, "workers": workers}},
         "render": {"options": {"time_limit_seconds": 45, "chunk_frames": 24, "workers": workers}},
@@ -190,19 +248,22 @@ def config_for(brand, *, workers=1, rubric=None, annotations=None):
         "deliver": {"handler": "demo_deliver", "source_files": sorted(str(path) for path in (FLYER / "scripts").glob("*.py"))}}
     if rubric: stages["review"]["inputs"]["rubric"] = str(Path(rubric).resolve())
     if annotations: stages["review"]["inputs"]["annotations"] = str(Path(annotations).resolve())
-    return {"schema": "documentary-pipeline/1", "purpose": "fictional_demo", "options": {"brand": brand}, "source_files": sources, "stages": stages}
+    if tier == "A":
+        stages["ledger"]["inputs"] = {"blender": str(Path(blender).expanduser().resolve())}
+        sources.extend(str(HERE / name) for name in ("tier_a.py", "blender_scene.py"))
+    return {"schema": "documentary-pipeline/1", "purpose": "fictional_demo", "options": {"brand": brand, "tier": tier}, "source_files": sources, "stages": stages}
 
 
-def run(brand, output, *, workers=1, until=None, one_pass=False, authorization=None, rubric=None, annotations=None):
-    pipeline = Pipeline(output, config_for(brand, workers=workers, rubric=rubric, annotations=annotations),
+def run(brand, output, *, workers=1, until=None, one_pass=False, authorization=None, rubric=None, annotations=None, tier="B", blender=None):
+    pipeline = Pipeline(output, config_for(brand, workers=workers, rubric=rubric, annotations=annotations, tier=tier, blender=blender),
                         handlers=HANDLERS, execution_authorization=authorization)
     while True:
         state = pipeline.run(until=until)
         active = state.get("next_stage")
         row = state["stages"].get(active, {}) if active else {}
-        print(json.dumps({"brand": brand, "status": state["status"], "next_stage": active,
+        print(json.dumps({"brand": brand, "tier": tier, "status": state["status"], "next_stage": active,
                           "progress": row.get("progress"), "revision": state["revision"], "project_state": str(pipeline.state_path)}), flush=True)
-        if state["status"] != "incomplete" or one_pass:
+        if state["status"] != "incomplete" or one_pass or row.get("progress", {}).get("retry_required"):
             return state
 
 
@@ -211,16 +272,23 @@ def main(argv=None):
     parser.add_argument("--brand", required=True, choices=("northvale", "voltcrate"))
     parser.add_argument("--out", type=Path, required=True)
     parser.add_argument("--workers", type=int, choices=range(1, 9), default=1)
+    parser.add_argument("--tier", choices=("A", "B"), default="B")
+    parser.add_argument("--blender", type=Path, help="Explicit existing Blender 4.2+ executable for optional Tier A environment plates")
     parser.add_argument("--until", choices=STAGES)
     parser.add_argument("--one-pass", action="store_true")
     parser.add_argument("--authorize-fictional-demo", action="store_true", help="Record explicit execution permission for this fixture, without fabricating prior visual approval")
     parser.add_argument("--rubric", type=Path)
     parser.add_argument("--annotations", type=Path)
     args = parser.parse_args(argv)
+    if args.tier == "A" and args.blender is None:
+        parser.error("--tier A requires an explicit existing --blender executable")
+    if args.tier == "B" and args.blender is not None:
+        parser.error("Use --tier A when selecting Blender; Tier B stays native")
     authorization = {"scope": "fictional_demo_execution", "actor": "user",
                      "statement": "Run the same original fictional documentary with both specified brand kits; continue, finish everything and commit."} if args.authorize_fictional_demo else None
     state = run(args.brand, args.out, workers=args.workers, until=args.until, one_pass=args.one_pass,
-                authorization=authorization, rubric=args.rubric, annotations=args.annotations)
+                authorization=authorization, rubric=args.rubric, annotations=args.annotations,
+                tier=args.tier, blender=args.blender)
     return 0 if state["status"] in {"complete", "stopped"} else 75
 
 

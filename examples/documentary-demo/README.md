@@ -6,7 +6,9 @@ The demonstration exercises the production pipeline with actual procedural illus
 
 ## Prerequisites and local scope
 
-Use the repository's already installed Tier B baseline: Python 3.11+, Pillow, NumPy and native FFmpeg with PNG, libx264, AAC, librsvg and the documented audio filters. FFprobe is optional. Exact SVG logo rasterization needs that FFmpeg build's existing librsvg support; the tool fails explicitly if unavailable. No package, model, font, recording, browser or artwork is downloaded during execution. The bundled font and SFX notices are recorded in the repository source inventory.
+Use the repository's already installed Tier B baseline: Python 3.11+, Pillow, NumPy and native FFmpeg with PNG, libx264, AAC, librsvg and the documented audio filters. FFprobe is optional. **Tier B is the default** and does not invoke Blender or require a browser. Exact SVG logo rasterization needs that FFmpeg build's existing librsvg support; the tool fails explicitly if unavailable. No package, model, font, recording, browser or artwork is downloaded during execution. The bundled font and SFX notices are recorded in the repository source inventory.
+
+The optional Tier A route additionally requires an already installed **Blender 4.2 or newer**, selected by its explicit executable path. It uses CPU Cycles and Blender's bundled Python modules; it neither adds Python packages to Blender nor downloads a renderer or denoiser. System Python remains responsible for the native compositor, profile validation and image verification.
 
 The narrator is a **stock local synthetic voice**. The runtime only verifies and decodes the committed lossless recording; Flite/Piper or a speech model is not needed. Its word times are the actual synthesis intervals, not independent forced alignment. The voice is unpadded when measuring formula T. Its exact source is 962080 samples at 16 kHz, or 2886240 samples after 48 kHz conversion.
 
@@ -41,6 +43,23 @@ For one bounded render pass, add `--one-pass`; exit code 75 means a checkpointed
 
 Each project lives under its chosen output directory. `project_state.json` records all fifteen stages: brief, brand look, research, script, voice, timing, assets, ledger, style frames, representative sequence, full picture, sound, finishing, review and delivery. The state lists actual relative artifact paths and hashes. Work directories are content-bound attempts under `pipeline-work/`; their names are intentionally not fixed aliases. Keep them with the state for a later resume.
 
+## Optional Tier A with original local Blender plates
+
+Use a separate output directory for the Tier A production. These commands use the existing Linux executable at `/usr/bin/blender`; substitute the actual installed executable on another workstation:
+
+```bash
+python examples/documentary-demo/run_demo.py --brand northvale --tier A --blender /usr/bin/blender --out outputs/northvale-tier-a --workers 4 --authorize-fictional-demo
+python examples/documentary-demo/run_demo.py --brand voltcrate --tier A --blender /usr/bin/blender --out outputs/voltcrate-tier-a --workers 4 --authorize-fictional-demo
+```
+
+Tier A renders three original RGBA dioramas: a dispatch depot, a bridge crossing and a reconciliation desk. Sixteen relevant shots receive these as distant physical context behind the unchanged native art. The same script, narration, fifty editorial windows, information layers, exact fonts/logo, camera curves, reading holds and transition windows continue through the native compositor. Material colours, surface character, light tint and easing come from the active `look_profile.json`; the compositor applies the same profile grade, finish, parallax and temporal motion blur. The 3D plates are static source images, not a claim of independently animated 3D camera footage.
+
+The ledger stage renders **one new plate per checkpoint pass** and verifies previously completed plate bytes before continuing. `--one-pass` lets a caller stop at that boundary. Repeating the same command reuses the unchanged native art and completed plates. A worker failure or 45-second timeout retains the completed prefix and a separate failure log, then exits with code 75 and `retry_required`; inspect that error before repeating the command. This retry path never automatically loops over a failing worker. Changed source, profile, executable or recorded artifacts invalidate the relevant checkpoint.
+
+The ledger's `local_3d_plates` artifact identifies its `plates.json` manifest. The accompanying `art/plates-3d/` directory retains each real PNG, editable `.blend`, input JSON, render report, raw Blender log and hash-bound checkpoint. Generated failures, if any, remain under `tier-a-failures/`. These files are included in the generated editable export. A tool execution record does not approve appearance, camera feel or soundtrack quality; those remain part of final review.
+
+Tier A running in the existing sandbox proves execution of the explicit local Blender route **in that host**. It does not establish an independently provisioned workstation, another operating system or optional HTML/three.js execution. Those environments need their own execution and evidence.
+
 ## Prove a network-free execution on Linux
 
 The existing Linux sandbox can enforce inherited network denial with an already installed libseccomp. Each invocation preserves a separate evidence JSON outside the project directory:
@@ -50,14 +69,22 @@ python examples/documentary-demo/run_offline.py --evidence outputs/northvale-off
 python examples/documentary-demo/run_offline.py --evidence outputs/voltcrate-offline-01.json -- --brand voltcrate --out outputs/voltcrate --workers 4 --authorize-fictional-demo
 ```
 
-The harness denies network syscalls in the parent and descendants, proves parent/child socket creation returns EPERM, and permits only the current Python, FFmpeg and optional FFprobe executables. It does not attempt an external connection. It changes no host network setting and installs nothing. This demonstrates a fresh project in the existing capability-restricted host; it is not a claim that a separate clean operating system or workstation was provisioned.
+The harness denies network syscalls in the parent and descendants and proves parent/child socket creation returns EPERM. Its Python process audit permits only the current Python, FFmpeg and optional FFprobe executables for Tier B. Tier A additionally permits only the explicit existing Blender selected in the forwarded arguments:
+
+```bash
+python examples/documentary-demo/run_offline.py --evidence outputs/northvale-tier-a-offline-01.json -- --brand northvale --tier A --blender /usr/bin/blender --out outputs/northvale-tier-a --workers 4 --authorize-fictional-demo
+python examples/documentary-demo/run_offline.py --evidence outputs/voltcrate-tier-a-offline-01.json -- --brand voltcrate --tier A --blender /usr/bin/blender --out outputs/voltcrate-tier-a --workers 4 --authorize-fictional-demo
+```
+
+The kernel network restriction is inherited by Blender as well as the other children. The executable audit describes this Python launcher's calls; it is not a general-purpose native-process sandbox. The harness does not attempt an external connection, change host network settings or install anything. This demonstrates a fresh project in the existing capability-restricted host; it is not a claim that a separate clean operating system or workstation was provisioned. Use a new evidence filename for each resumed invocation so earlier receipts remain available.
 
 ## Stages and outputs
 
 The source modules are concrete and editable:
 
 - `demo_plan.py` validates the committed utterance and applies the unchanged timing helper to fifty exact editorial windows. It derives the ledger and reading-time contract from actual component copy, not headline labels.
-- `demo_art.py` builds one hundred original physical props and fifty depth tableaux from the active profile. Foreground camera translation is 1.667 times midground, background is 0.5 times; atmosphere is separate. A continuous global camera curve preserves the fiction disclosure and the carried two-shot chart.
+- `demo_art.py` and `procedural_objects.py` build one hundred original material illustrations and fifty depth tableaux from the active profile. Foreground camera translation is 1.667 times midground, native background is 0.5 times; atmosphere is separate. A continuous global camera curve preserves the fiction disclosure and the carried two-shot chart.
+- `tier_a.py` verifies the explicit local Blender, checkpoints the three optional environment plates and attaches them behind the existing native art. `blender_scene.py` is the original Blender-only mesh/material/light worker. Its distant plates use a 0.4 camera-translation ratio relative to midground; no native layer is replaced.
 - `demo_audio.py` verifies lossless source PCM, builds the chapter-aware score and mapped CC0/procedural effects, processes the profile room and renders the four-stem mix. The score uses the same BPM as the formula.
 - `run_demo.py` registers authored demo handlers with the real checkpointed pipeline. It renders seven native style frames, a twelve-second representative picture sequence, full finished frames, sound, a measured H.264/AAC master and native review evidence.
 - `run_offline.py` records the actual restricted execution.
@@ -73,7 +100,7 @@ The source modules are concrete and editable:
 
 Successful rendering establishes that code executed. Numeric loudness establishes a measured technical property. Neither proves a persuasive film, natural voice or excellent soundtrack. Record actual observations against the final encoded movie and the nine-category rubric. Keep listening, continuous playback, factual adaptation and an independent local-machine Tier A run unverified until they actually occur. Below-target observations must name their limitation and corrective action; do not convert missing inspection into a 4/5 score.
 
-The included profile and native-plate exporter also work on a prepared Tier A workstation. Optional HTML/three.js/Blender work requires its own execution and evidence; this demo command uses the same native compositor wherever it runs. It does not automatically execute an optional framework just because that framework is documented.
+The included profile and native-plate exporter can also be used on a prepared Tier A workstation. The explicit `--tier A --blender` route runs the local 3D worker and then the same native compositor; default Tier B invokes only the native route. Optional HTML/three.js work requires a separate implementation/execution record. Documenting an optional framework does not demonstrate that it ran.
 
 ### Bind an actual native-frame review
 

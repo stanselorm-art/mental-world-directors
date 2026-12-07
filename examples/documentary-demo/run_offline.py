@@ -3,6 +3,7 @@
 
 Uses the existing local libseccomp test harness; installs nothing and changes
 no host settings. The current interpreter, FFmpeg and FFprobe are allowed.
+Tier A additionally allows only its explicitly selected existing Blender.
 This is an observed capability restriction, not a newly provisioned machine.
 """
 from __future__ import annotations
@@ -32,6 +33,14 @@ def main(argv=None):
     parser.add_argument("runner_args", nargs=argparse.REMAINDER)
     args = parser.parse_args(argv)
     forwarded = args.runner_args[1:] if args.runner_args[:1] == ["--"] else args.runner_args
+    route = argparse.ArgumentParser(add_help=False)
+    route.add_argument("--tier", choices=("A", "B"), default="B")
+    route.add_argument("--blender", type=Path)
+    selection, _ = route.parse_known_args(forwarded)
+    if selection.tier == "A" and selection.blender is None:
+        parser.error("Tier A needs its explicit existing --blender path")
+    if selection.tier == "B" and selection.blender is not None:
+        parser.error("Blender is outside the Tier B executable allowlist")
     if args.evidence.exists():
         parser.error("Use a new evidence path so a prior restricted run remains reviewable")
     executables = [str(Path(sys.executable).resolve())]
@@ -40,7 +49,12 @@ def main(argv=None):
         if selected: executables.append(str(Path(selected).resolve()))
     if not shutil.which("ffmpeg"):
         parser.error("Existing local FFmpeg is required; no installer is run")
-    report = {"schema": "documentary-demo-offline-execution/1", "status": "starting", "arguments": forwarded,
+    if selection.tier == "A":
+        selected = selection.blender.expanduser().resolve()
+        if not selected.is_file():
+            parser.error("The selected existing Blender executable was not found")
+        executables.append(str(selected))
+    report = {"schema": "documentary-demo-offline-execution/1", "status": "starting", "arguments": forwarded, "tier": selection.tier,
               "harness_sha256": harness.digest(__file__), "source_harness_sha256": harness.digest(ROOT / "tools/run_offline_acceptance.py"),
               "allowed_executables": [{"path": path, "sha256": harness.digest(path)} for path in executables],
               "limit": "Fresh project and inherited Linux syscall denial in the existing sandbox; not a new machine or independent workstation test."}

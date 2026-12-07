@@ -227,6 +227,17 @@ intro, film frames, score, marks or narration. Its source pack explicitly labels
 every invented date, count and illustrative index. The picture uses simulated
 prints of original drawings, not historical photographs.
 
+The later material illustrations in `procedural_objects.py` and the optional
+`tier_a.py` / `blender_scene.py` dioramas are also original project artwork and
+code. The dispatch depot, bridge crossing and reconciliation desk use authored
+meshes, procedural surface nodes and the current look-profile palette. No
+third-party model, shader implementation, texture, photograph or mark is copied
+for this route. The existing optional Blender runtime and its licensing entry
+above remain the tool boundary; no additional upstream repository is adopted.
+Generated `.blend` files, PNG plates and worker/input/source hashes are retained
+with each Tier A project. A same-host render record is not independent
+workstation verification or an artistic approval.
+
 The narration was authored on 2026-12-07 with the already installed CMU Flite SLT
 stock synthetic voice. The original utterance has 962080 mono 16 kHz samples,
 exactly 60.13 seconds. `assets/voice/narration.flac` is a lossless container for
