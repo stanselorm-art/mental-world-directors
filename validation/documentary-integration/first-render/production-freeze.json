@@ -1,0 +1,320 @@
+{
+  "schema": "documentary-production-freeze/1",
+  "date": "2026-12-07",
+  "source_commit": "9b6e4aed3de11dc3aa743db9e04f37779b101a47",
+  "source_tree": "77f171af7f8230b3488a0c61514a38562f719d05",
+  "files": [
+    {
+      "path": "examples/documentary-demo/assets/REQUEST.md",
+      "sha256": "b2064fb8fff573846d817ea21accd7d377a69437dd4ec8b999027ce1f14f237b",
+      "bytes": 1350
+    },
+    {
+      "path": "examples/documentary-demo/assets/voice/narration.flac",
+      "sha256": "31686a16f4ad86aceb7f1d3e301c7fa076f7ee16722f02c714018ebaf66e9f06",
+      "bytes": 1136630
+    },
+    {
+      "path": "examples/documentary-demo/assets/voice/timing.json",
+      "sha256": "74ea29063289f58f38621042909afb18c12997ffb6674d96bf1e3523d11fe0a1",
+      "bytes": 36017
+    },
+    {
+      "path": "examples/documentary-demo/brands/northvale/NOTICE.txt",
+      "sha256": "8bc215939e966abfca7d3369d3b310db4d3900e28f459cbe01970b054d3bd9de",
+      "bytes": 622
+    },
+    {
+      "path": "examples/documentary-demo/brands/northvale/brand_kit.json",
+      "sha256": "67dcda5c25e5c296b43c4db7c2bc31484176b41181b3b088a6c15a5b97889f98",
+      "bytes": 3139
+    },
+    {
+      "path": "examples/documentary-demo/brands/northvale/logo.svg",
+      "sha256": "63503dd39c732421404ae2c441905c0b3aad8ded113e8515ce10adbfc358f32e",
+      "bytes": 223
+    },
+    {
+      "path": "examples/documentary-demo/brands/voltcrate/NOTICE.txt",
+      "sha256": "32f9fae301cd61cfb785f7456e669e85aa067682fb5868911e0ba101a5916390",
+      "bytes": 622
+    },
+    {
+      "path": "examples/documentary-demo/brands/voltcrate/brand_kit.json",
+      "sha256": "451f4895d3195a6326f9d035fa4fbf141ef9a09ff735e13aeec5eb8a71656589",
+      "bytes": 3256
+    },
+    {
+      "path": "examples/documentary-demo/brands/voltcrate/logo.svg",
+      "sha256": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+      "bytes": 237
+    },
+    {
+      "path": "examples/documentary-demo/brief.json",
+      "sha256": "77ead3b06e435fa3edcc9ea76eeb7a1a4808169586382226dc0af09ad6c7f511",
+      "bytes": 1054
+    },
+    {
+      "path": "examples/documentary-demo/demo_art.py",
+      "sha256": "5bfcbb3c2571b77deebff84587697d3af119bec95d032aaf2f2af05a00f0d00f",
+      "bytes": 29368
+    },
+    {
+      "path": "examples/documentary-demo/demo_audio.py",
+      "sha256": "7453d772fe1ba1e2457ee4cd444a42fa98c8990e603b82da9c845eaff0e402e3",
+      "bytes": 33354
+    },
+    {
+      "path": "examples/documentary-demo/demo_plan.py",
+      "sha256": "b96a2a60d2f9262c2640223f234b9372754ef2c110e3264bc18817c1f6234b94",
+      "bytes": 16358
+    },
+    {
+      "path": "examples/documentary-demo/research/sources.md",
+      "sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9",
+      "bytes": 2706
+    },
+    {
+      "path": "examples/documentary-demo/run_demo.py",
+      "sha256": "42f490843c467d3ca81bf76b439f224bb2c4aeee926bc75d6c65b789a4a0fcc3",
+      "bytes": 14517
+    },
+    {
+      "path": "examples/documentary-demo/script.txt",
+      "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c",
+      "bytes": 1071
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/check_flyer.py",
+      "sha256": "b7e4cee17a0541cca70c099c6613cee09234b5d67cf047dc0ff4e0da46266033",
+      "bytes": 21728
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/check_thumbnail.py",
+      "sha256": "5dbd9fa5e2edd06e736d549dda8220300d21813d989296daefc06f07e62867c8",
+      "bytes": 23709
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/finish_still.py",
+      "sha256": "c365e869115b890124a6c55bbc892bb18559053e7818afda9676340df56b9fe8",
+      "bytes": 34231
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/make_thumbnail.py",
+      "sha256": "35f849d9ba9e989b1a602aa398768dd485b88d8e2859e32ed62ff31180a8e145",
+      "bytes": 48987
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/align_words.py",
+      "sha256": "189fb74a9256e094939b52557eda1fee7f9c6622be48ab404b2e883f72cd10f6",
+      "bytes": 26134
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/asset_manifest.py",
+      "sha256": "8977266c299194b30181bc616126569c0fa2b38bd7de1baaebe5d6727bb8d9fb",
+      "bytes": 11578
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/build_look_profile.py",
+      "sha256": "d8f14db0405b9bb6787f3c54fa93aa616fb507ecdb7ab8cb6188dd8dae666088",
+      "bytes": 38649
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/cc0_sfx.py",
+      "sha256": "611c2e06b204672ec3677104ed41a6f110312e97fccd1b8607f5f1d6ef6d6adf",
+      "bytes": 11402
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/choreography_test.py",
+      "sha256": "4e1d4cba18d8efd8847e6b973167ce52832520c79841957c574c96117755b593",
+      "bytes": 12190
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/__init__.py",
+      "sha256": "9ae543a057c7ec94ae4961af1cdceb4607752143af17d724f8be1d4c742ca07f",
+      "bytes": 101
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/__main__.py",
+      "sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+      "bytes": 47
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+      "sha256": "a37e40415c4bb37cbd81ca6a637db7b162705501fa12f247a9b13d1bd7e6e0ae",
+      "bytes": 21060
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/components.py",
+      "sha256": "7ca2634160c1f9d97216aef5430ccd605f381ef7252732dc93954ff46ad7a50e",
+      "bytes": 24475
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/easing.py",
+      "sha256": "e53fb3728bcb898e511d88c5bec24943a0d2e6bcdeb1593ca2575c46c05a2721",
+      "bytes": 2320
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/build_example.py",
+      "sha256": "49c4c9f4b59c336a074d3d891f92366fc6deaa7f80fb126531838da70505c0aa",
+      "bytes": 8370
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/finishing.py",
+      "sha256": "f38b17820029397141ab97a76e5ead48ba6c8d23a20d59ee54e5051de3c3a6f3",
+      "bytes": 10686
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py",
+      "sha256": "8ef91687c4464056a9afa62d8fc68a83ed5381fe3bc59fe0f5a4bc03a8cf6039",
+      "bytes": 17143
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/render_parallel.py",
+      "sha256": "2436db0064bbd25786b8ac225216b2a2d7fe9ddb97f40c2d5a769d925c89c327",
+      "bytes": 5021
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+      "sha256": "31ae46b87909592b631ecf9f058febbcca465c436d53ac74d396c9d7fb390738",
+      "bytes": 34057
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/textures.py",
+      "sha256": "62148ac202d4f6d95cc0184768457707b97e852a11f8d4250ea61a85e15fb403",
+      "bytes": 11827
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/typography.py",
+      "sha256": "a357b843d9ae7ba4a40f538915786f7cfd8f3d32b0c8f6fc3461ef10656d4544",
+      "bytes": 14565
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/detect_environment.py",
+      "sha256": "5ca0299e43d31c6aa2e2b661915f5c79704d9fbd7876a8378978bc542d1ea37d",
+      "bytes": 21522
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/documentary_pipeline.py",
+      "sha256": "9ee074f75df6513d2c5d198ca630f3575fd7d693ff887aa3b1220433d4aa4155",
+      "bytes": 60694
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+      "sha256": "29dd343ee5ac3e48f7788147da4d7ef40af7f5045c02efebad52cff2d6a799ad",
+      "bytes": 11693
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/extract_review_evidence.py",
+      "sha256": "3351d60e74d61c9641d6b0c57143540f49541b612a83c791d05f2c29716d3f9a",
+      "bytes": 35352
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/finish_edit.py",
+      "sha256": "d4178e833907d23b92c1fe463664bde904791621a861227ad3513616c9a9104b",
+      "bytes": 18580
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/look_profile.py",
+      "sha256": "9e68c3f1cf9ee267e45183439832ffd20ed6af23553654102656857f9d265f7b",
+      "bytes": 23336
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/make_brand_grade.py",
+      "sha256": "b0364ef43ebdd2bf9151eca6066c45dcccdeb5ee97b7dc3f10cfe3468061fb2e",
+      "bytes": 25625
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/make_documentary_score.py",
+      "sha256": "92d527e02d67f9608c2001b818f201e71d5dda0ece99d7493a5493011ec962b4",
+      "bytes": 11589
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/media_tools.py",
+      "sha256": "8ec9cf05104e68879ff1a01691a59c9ba1fc8c8d2ad139343e55d83a62b8696a",
+      "bytes": 15321
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/mix_audio.py",
+      "sha256": "851f87ffe72ed0fcebd6c861403fffb6f18d5cd97b7b661f86c579ed57fc8d64",
+      "bytes": 31192
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/plan_timing.py",
+      "sha256": "eca99c517ab6a29cab93bb312cbdf3a64bb1980ee8a20ef2f053593b1d862612",
+      "bytes": 32784
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/prepare_cutouts.py",
+      "sha256": "006a0ae9f01d9f75f3bb9fcbe05f6f20d254a1d1d6508fde1304ac166914a051",
+      "bytes": 20223
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/quality_metrics.py",
+      "sha256": "171e7f4c526de5bc220d20327cb81284fce5332464ef6f5c51888270e9ce3ade",
+      "bytes": 20022
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/quality_triage.py",
+      "sha256": "5472f686ec860e11b71a689779aa03b73152049485983399e6609b09ab70b8d5",
+      "bytes": 63555
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/render_brand_board.py",
+      "sha256": "cb89d5a12c3271454fb62effae787ff85bfcb8e71f5c5e0798cd858989f4118b",
+      "bytes": 13137
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/render_scene.py",
+      "sha256": "ab6056b3a8191860722053de3dcc988993389406335436f5fedae2b635606096",
+      "bytes": 160
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/sfx_kit.py",
+      "sha256": "950a9cede129d591b23c29ed5d37c4d53a4eead797b298695a507efb5edca2c1",
+      "bytes": 43066
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/sound_profile.py",
+      "sha256": "106d699ff2f17d23fddf96d50c2df078bbffafd5b602ce72b7d8ccd4615c8f42",
+      "bytes": 4391
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/timing_test.py",
+      "sha256": "18cede39fc82a804de012d62e816e4c19896f3549c9d3025989108a695458675",
+      "bytes": 13386
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_choreography.py",
+      "sha256": "2176ef1c7ba41dbc8679fd4b7424013de0b4cdc567b3b3620d88d8abf6b53ac4",
+      "bytes": 22426
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_look_profile.py",
+      "sha256": "24bef6b2410127c0b5148b1e15f4e61b2794ccc77ee0cd445687d958748e524d",
+      "bytes": 6359
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_shot_design.py",
+      "sha256": "000850cee201946a3c03b35e1c3d65d4e2d3765775a41f583d0d7699ec080599",
+      "bytes": 18709
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_style_mode.py",
+      "sha256": "7d6a7bf389af08f733de16a632ee8f4925e9ce48a6383452d3963bcc48442c42",
+      "bytes": 18119
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_timeline.py",
+      "sha256": "816b44805b2654f7a63845894a2eb9e90a26392ca79d652cfffb6355d1a1f626",
+      "bytes": 29806
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/world_lookup.py",
+      "sha256": "fc0ad1bbd76bfc507f98517bd51189605be1737faa1abe40c783e44558a40ec0",
+      "bytes": 6433
+    }
+  ],
+  "git_status_at_start": "?? tests/repository_guard.py\n?? tests/test_no_connectors.py\n",
+  "scope": "Fresh isolated generated projects in the existing sandbox, inherited network syscall denial, no user assets. Concurrent work is confined to separate export/review helpers and tests; runtime source hashes must remain unchanged."
+}

@@ -1,0 +1,813 @@
+{
+  "schema": "documentary-native-partial-review/1",
+  "reviewer": "look_core assistant; actual individually labelled native-PNG inspection",
+  "movie_sha256": "fdc9e0d4494c5623a2c960a355bab3bc41f5ce0a163d878e0612eef206d172c9",
+  "index_path": "/workspace/scratch/8348ad39a651/documentary-final/northvale/pipeline-work/review/48efee2d97e9cdc9f325/attempt-a0rvvjxf/review.review/index.json",
+  "index_sha256": "4b6f2229b0d2b5e9e169ba51c4d15cf55c46a48ea01092532a7deaa137be03fc",
+  "scope": "Superseded first render. Full sequential review was stopped by parent after a persistent defect; all50 shot keyframes then received a persistent-blocker sweep. This is not complete final native review and must not be bound as a pass.",
+  "inspected_frame_ids": [
+    0,
+    2,
+    4,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    105,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    362,
+    363,
+    369,
+    395,
+    422,
+    458,
+    480,
+    499,
+    519,
+    559,
+    589,
+    609,
+    633,
+    664,
+    694,
+    725,
+    742,
+    766,
+    788,
+    807,
+    831,
+    870,
+    886,
+    908,
+    933,
+    965,
+    981,
+    989,
+    1031,
+    1055,
+    1084,
+    1105,
+    1143,
+    1197,
+    1226,
+    1253,
+    1275,
+    1295,
+    1331,
+    1363,
+    1389,
+    1403,
+    1411
+  ],
+  "inspected_unique_count": 133,
+  "required_native_frame_count": 382,
+  "shot_keyframe_count": 50,
+  "sequential_observations": [
+    {
+      "frame": 0,
+      "observation": "Opening parcel card at right, tilted warehouse behind, ASTER RELAY plaque at lower left; disclosure intact at upper left, all text and primary parcel within frame."
+    },
+    {
+      "frame": 2,
+      "observation": "Parcel card moving with doubled fine edges; warehouse and ASTER RELAY plaque remain separate; disclosure crisp and unobstructed."
+    },
+    {
+      "frame": 4,
+      "observation": "Parcel face and gold strap crisp at right, warehouse recessed behind; title plaque remains readable, dark green surround and upper disclosure unobstructed."
+    },
+    {
+      "frame": 31,
+      "observation": "S01 settled parcel/warehouse composition and ASTER RELAY plaque hold sharply at start of dissolve window; disclosure complete."
+    },
+    {
+      "frame": 32,
+      "observation": "Outgoing parcel card and title still solid; no copy overlap or edge crop; disclosure remains stationary and readable."
+    },
+    {
+      "frame": 33,
+      "observation": "Faint incoming EVERY PARCEL appears above outgoing ASTER RELAY plaque; parcel stays dominant, disclosure unchanged."
+    },
+    {
+      "frame": 34,
+      "observation": "Mid-dissolve shows two parcel positions, warehouse and route card ghost together; EVERY PARCEL and ASTER RELAY occupy separate left rows; disclosure remains single and readable."
+    },
+    {
+      "frame": 35,
+      "observation": "At handoff, outgoing plaque and incoming EVERY PARCEL are both legible on separate rows; ghosted overlapping parcel illustrations, persistent disclosure unaffected."
+    },
+    {
+      "frame": 36,
+      "observation": "Two-position parcel dissolve still visible; EVERY PARCEL underline begins; lower ASTER RELAY plaque remains readable, no disclosure interference."
+    },
+    {
+      "frame": 37,
+      "observation": "Incoming isolated parcel and route graph dominate; outgoing plaque faint; EVERY PARCEL fully readable, disclosure crisp."
+    },
+    {
+      "frame": 38,
+      "observation": "Dissolve complete: isolated parcel beneath tilted route graphic replaces backed warehouse card; EVERY PARCEL large at left; top-right route card crops deliberately, no text crop."
+    },
+    {
+      "frame": 39,
+      "observation": "EVERY PARCEL settled as serif display with gold underline, isolated parcel lower right and route graphic above; distinct spatial treatment from S01 backed card."
+    },
+    {
+      "frame": 64,
+      "observation": "Outgoing EVERY PARCEL remains clear after small camera shift; parcel and route separated at right, upper disclosure still fully framed."
+    },
+    {
+      "frame": 65,
+      "observation": "Parcel/route hold unchanged at boundary lead; large EVERY PARCEL and small fictional disclosure both clean."
+    },
+    {
+      "frame": 66,
+      "observation": "Faint TOMORROW appears lower left and clock outlines emerge behind parcel; outgoing EVERY PARCEL remains legible, disclosure complete."
+    },
+    {
+      "frame": 67,
+      "observation": "Clock card crossfades over route/parcel; EVERY PARCEL upper row and TOMORROW lower row remain separate; disclosure overlays muted incoming parcel card legibly."
+    },
+    {
+      "frame": 68,
+      "observation": "Clock face remains identifiable through ghosted outgoing parcel/route; separate EVERY PARCEL and TOMORROW lines, no glyph collision, disclosure stays legible."
+    },
+    {
+      "frame": 69,
+      "observation": "Transitional clock and parcel objects still overlay, both headlines separate and decipherable; no blank transition frame, upper fiction label remains single."
+    },
+    {
+      "frame": 70,
+      "observation": "Clock now dominant right, incoming parcel card upper left; fading EVERY PARCEL above solid TOMORROW, no same-line collision; disclosure maintained."
+    },
+    {
+      "frame": 71,
+      "observation": "Clock/parcel split settles; TOMORROW large lower left beneath small parcel card, bright clock right; fiction label remains readable over muted card."
+    },
+    {
+      "frame": 72,
+      "observation": "Settled TOMORROW composition: clock hero right and smaller parcel card upper left, generous readable word space lower left, textured cream and gold retained."
+    },
+    {
+      "frame": 98,
+      "observation": "TOMORROW clock-and-parcel arrangement holds clean at next boundary opening; no overlap with main word or disclosure."
+    },
+    {
+      "frame": 99,
+      "observation": "Clock and TOMORROW hold, with parcel card darkened in depth; large text and disclosure are uncropped."
+    },
+    {
+      "frame": 100,
+      "observation": "Incoming receipt and THE PROMISE ghost over departing clock composition; TOMORROW remains distinct below; disclosure remains complete."
+    },
+    {
+      "frame": 101,
+      "observation": "Receipt card and clock overlap during handoff; THE PROMISE fades in above TOMORROW, with the right of incoming phrase under the pale card edge; disclosure stays complete."
+    },
+    {
+      "frame": 102,
+      "observation": "Receipt/clock dissolve continues; THE PROMISE at upper left crosses cream incoming receipt edge, making final E pale; TOMORROW fades below, disclosure clear."
+    },
+    {
+      "frame": 103,
+      "observation": "Receipt scene now dominant. THE PROMISE final E is cream on cream receipt margin and poorly contrasted; remaining title and disclosure clear."
+    },
+    {
+      "frame": 105,
+      "observation": "Settled S04 failure: final E of THE PROMISE lies over cream receipt and loses contrast; barcode/check hero and lower backing chart otherwise clear."
+    },
+    {
+      "frame": 123,
+      "observation": "Outgoing S04 repeats the final-E contrast collision on the cream receipt; title not fully high-contrast, disclosure remains readable."
+    },
+    {
+      "frame": 124,
+      "observation": "Outgoing receipt scene still makes final E of THE PROMISE pale against cream; no change to disclosure."
+    },
+    {
+      "frame": 125,
+      "observation": "Faint incoming counter panel behind outgoing THE PROMISE; final E contrast collision persists before transition midpoint."
+    },
+    {
+      "frame": 126,
+      "observation": "Mid-dissolve new counter zero overlaps outgoing THE PROMISE at left; receipt and parcel stack ghost together; PROMISE label below stays readable and disclosure clear."
+    },
+    {
+      "frame": 127,
+      "observation": "At handoff counter zero still crosses departing THE PROMISE letters; incoming parcel stack recognizable; this is a transient copy collision, disclosure remains legible."
+    },
+    {
+      "frame": 128,
+      "observation": "Counter zero still overlaps fading THE PROMISE, parcel stack and warehouse emerge; disclosure unchanged."
+    },
+    {
+      "frame": 129,
+      "observation": "Counter reads 1 while outgoing THE PROMISE ghosts across its numeral region; lower PROMISE label clear; receipt nearly gone."
+    },
+    {
+      "frame": 130,
+      "observation": "Settled 1 PROMISE panel is fully readable at left, four isolated boxes stack at right below muted warehouse; disclosure intact."
+    },
+    {
+      "frame": 131,
+      "observation": "1 PROMISE holds with separated cream panel and parcel stack; distinct count-versus-many relationship from single parcel earlier, no settled glyph occlusion."
+    },
+    {
+      "frame": 173,
+      "observation": "Outgoing 1 PROMISE panel and parcel stack hold clearly; warehouse cropped at top without copy loss; upper disclosure intact."
+    },
+    {
+      "frame": 174,
+      "observation": "Same outgoing count-versus-stack composition holds, no textual interference."
+    },
+    {
+      "frame": 175,
+      "observation": "Very faint large title panel enters behind outgoing count; count and PROMISE remain clear, disclosure unchanged."
+    },
+    {
+      "frame": 176,
+      "observation": "Title card begins crossfade over warehouse/stack; THE PROMISE OF TOMORROW spans two lines, its dark letters cross dark transitional portions, while 1 PROMISE remains at left; disclosure readable."
+    },
+    {
+      "frame": 177,
+      "observation": "Two-line film title overlays incoming large panel and outgoing parcel stack; words remain distinguishable but dark portion behind title reduces local contrast during dissolve; disclosure intact."
+    },
+    {
+      "frame": 178,
+      "observation": "Title/count dissolve continues with multiple semitransparent cards; title and count occupy different columns, disclosure unobstructed."
+    },
+    {
+      "frame": 179,
+      "observation": "Large cream title card dominates; departing count ghosts in logo tile; THE PROMISE OF TOMORROW now high-contrast and fully visible."
+    },
+    {
+      "frame": 180,
+      "observation": "Film title clean on cream, dark logo tile at left begins N reveal; clock and document behind establish title-card depth; disclosure complete."
+    },
+    {
+      "frame": 181,
+      "observation": "Title and N mark become clear; serif title fits two lines beside exact angular gold logo, bottom rule reveals without crossing words."
+    },
+    {
+      "frame": 223,
+      "observation": "Complete title sting holds with gold N, cream bars, two-line title, and final double rule; clock/document background muted; no copy clipping."
+    },
+    {
+      "frame": 224,
+      "observation": "Title sting remains clean at cut approach, logo/words fully framed and readable; persistent disclosure present."
+    },
+    {
+      "frame": 225,
+      "observation": "Last title-sting frame before chapter change remains clean, no residual previous parcel/count."
+    },
+    {
+      "frame": 226,
+      "observation": "Chapter transition overlays ORIGIN across outgoing logo and first TOMORROW letters; incoming 01 meets outgoing title top line. Actual copy collision; disclosure remains readable."
+    },
+    {
+      "frame": 227,
+      "observation": "ORIGIN and outgoing TOMORROW share overlapping baseline during crossfade; 01 appears above right; chapter panel and background market emerge."
+    },
+    {
+      "frame": 228,
+      "observation": "Same chapter/title overlap persists; outgoing logo bars cross ORIGIN region, disclosure clear and separate."
+    },
+    {
+      "frame": 229,
+      "observation": "Chapter panel dominant, ORIGIN and 01 fully readable while faint title ghosts behind; background market/route replacing clock/document."
+    },
+    {
+      "frame": 230,
+      "observation": "Chapter settles to clean ORIGIN and 01 on cream panel; small market and route behind, double rule nearly complete; disclosure clear."
+    },
+    {
+      "frame": 231,
+      "observation": "ORIGIN/01 chapter card fully settled and readable, diagram remains secondary; no overlap or clipping."
+    },
+    {
+      "frame": 252,
+      "observation": "Outgoing ORIGIN panel shifts slightly with camera; all copy fully within panel, market/route visible behind."
+    },
+    {
+      "frame": 253,
+      "observation": "Last ORIGIN hold before cut remains readable; disclosure stays upper left, no text crosses panel boundary."
+    },
+    {
+      "frame": 254,
+      "observation": "Faint incoming riders panel appears behind ORIGIN; outgoing chapter copy still dominant and readable."
+    },
+    {
+      "frame": 255,
+      "observation": "Counter 0 RIDERS overlays chapter panel in upper left, separate from ORIGIN below; three bicycle outlines emerge at lower right; disclosure clean."
+    },
+    {
+      "frame": 256,
+      "observation": "At chapter-to-riders handoff, counter and chapter words remain in different rows; bicycle outlines and market cards ghost without hiding disclosure."
+    },
+    {
+      "frame": 257,
+      "observation": "Counter transitions through overlapped numeral shapes while RIDERS label stays fixed; chapter ORIGIN/01 fading; cannot infer settled numeric value from this motion-blur sample."
+    },
+    {
+      "frame": 258,
+      "observation": "Counter now clear 3 RIDERS as ORIGIN fades below; three gold-frame bicycles distinguishable, wheels very subdued on dark green."
+    },
+    {
+      "frame": 259,
+      "observation": "Riders scene settled: 3 RIDERS panel upper left, three bicycles diagonal lower right, three-stall card upper right. Text clear; bicycle wheels intentionally low contrast."
+    },
+    {
+      "frame": 260,
+      "observation": "3 RIDERS held clearly, gold bicycle triangle frames separate, dark wheels subdued; disclosure remains sharp."
+    },
+    {
+      "frame": 284,
+      "observation": "Outgoing riders composition holds; all text fully readable and safe, bicycle frames and stalls distinct from previous parcel-stack subject."
+    },
+    {
+      "frame": 285,
+      "observation": "3 RIDERS outgoing panel clear; slight bicycle camera movement; fictional disclosure intact."
+    },
+    {
+      "frame": 286,
+      "observation": "Faint map panel enters beneath riders; outgoing numeric panel remains legible, no competing new copy yet."
+    },
+    {
+      "frame": 287,
+      "observation": "Market-stall card and route-map panel crossfade over bicycles/count; count3 and RIDERS remain visible, route geometry not yet fully drawn."
+    },
+    {
+      "frame": 288,
+      "observation": "Map begins with first endpoint circle; outgoing riders panel and bicycles remain ghosted; no conflicting incoming text and disclosure readable."
+    },
+    {
+      "frame": 289,
+      "observation": "289: Crossfade retains the 3 RIDERS panel at upper left and isolated bicycle triangles below while a cream route panel enters lower left and a three-stall market card expands at right. The old RIDERS word lies above the route line; disclosure stays clear."
+    },
+    {
+      "frame": 290,
+      "observation": "290: RIDERS and numeral 3 are faint departing ghosts, over a bicycle backing card and above the entering route panel. The market card has temporary doubled edges, and the gold route is partially drawn. No incoming copy occupies the outgoing count letters."
+    },
+    {
+      "frame": 291,
+      "observation": "291: Transition has cleared to a three-stall market card at right, muted three-bike card at upper left and gold zigzag route panel lower left. Fine route endpoint and card edge ghosts remain, while disclosure is clean."
+    },
+    {
+      "frame": 292,
+      "observation": "292: Settled market/route composition is clear: gold route reaches its top-right endpoint, three storefront rectangles fill the bright right card, and the bikes stay muted behind. Compared with S07's chapter card, this market image supports a concrete route rather than chapter text; compared with S08, the count and loose bike foreground have been replaced."
+    },
+    {
+      "frame": 315,
+      "observation": "315: Settled market/route design remains unchanged and sharp, with disclosure fully clear; no visible copy collision."
+    },
+    {
+      "frame": 316,
+      "observation": "316: Last clean route/market hold: gold line endpoint and market panels are distinct, with bike evidence behind. No text other than the clear disclosure."
+    },
+    {
+      "frame": 317,
+      "observation": "317: Very faint next-card geometry begins beneath the route/market layout; the existing hero and disclosure retain their legibility."
+    },
+    {
+      "frame": 318,
+      "observation": "318: TRUST enters on a cream left panel while the handoff card crossfades over the right market. TRUST sits below the bikes and above the route panel; no outgoing words overlap it, though the simultaneous card geometries are visually busy."
+    },
+    {
+      "frame": 319,
+      "observation": "319: TRUST remains readable on the left paper despite the departing bicycle card showing through its upper portion; the parcel and two angular hand shapes enter over market silhouettes on the right. The disclosure is unaffected."
+    },
+    {
+      "frame": 320,
+      "observation": "320: The same overlapping card states persist with stronger TRUST panel; the parcel/handoff icon is readable, but the market lines still show through. No competing old headline crosses TRUST."
+    },
+    {
+      "frame": 321,
+      "observation": "321: Departing route/market cards have faded to slight ghosts; TRUST is dark on paper and the parcel between two opposing hand shapes dominates the right panel. The right backing document is partly cropped without any text crop."
+    },
+    {
+      "frame": 322,
+      "observation": "322: Clean handoff composition: TRUST on the left with a gold rule, parcel suspended above opposing angular palms on the large tilted paper at right. Copy and disclosure have ample contrast."
+    },
+    {
+      "frame": 323,
+      "observation": "323: Settled TRUST/handoff remains crisp; comparison with preceding market/route scene shows a new interpersonal exchange diagram and a single word panel instead of transport/count graphics. There is no literal hand detail beyond abstract palms."
+    },
+    {
+      "frame": 341,
+      "observation": "341: Later hold has drifted slightly left without clipping TRUST or disclosure; the parcel between gold/cream palms remains distinct and the right backing document is subdued."
+    },
+    {
+      "frame": 342,
+      "observation": "342: TRUST and handoff remain clear in outgoing hold; the serif disclosure and ample left margin persist."
+    },
+    {
+      "frame": 343,
+      "observation": "343: Final clean TRUST frame has no incoming copy yet; handoff card edges and exact parcel are sharp."
+    },
+    {
+      "frame": 344,
+      "observation": "344: Incoming cream SPEED overlaps the lower half of outgoing dark TRUST on the left panel. Both words occupy intersecting letter area; the clock also crossfades over handoff geometry, while the disclosure stays readable. This is a visible transition copy collision."
+    },
+    {
+      "frame": 345,
+      "observation": "345: SPEED intersects TRUST in the same left text region; gold underline begins below SPEED. Clock and outgoing parcel overlap at right. Disclosure remains separate."
+    },
+    {
+      "frame": 346,
+      "observation": "346: Intersecting SPEED/TRUST letters continue; the clock has doubled tick and rim traces during its movement. This frame cannot count as clean copy transition."
+    },
+    {
+      "frame": 347,
+      "observation": "347: TRUST has become a dark ghost behind the upper half of SPEED, so incoming SPEED is readable but outgoing copy remains visibly superimposed. The clock is now dominant with faint handoff geometry behind."
+    },
+    {
+      "frame": 348,
+      "observation": "348: Clean SPEED headline with gold underline on green; isolated clock lower right and muted three-bike card upper right. Relative to S03, clock is now a cutout rather than a bright-card hero, with the action word on a different row; compared with title S06 the clock is foreground, not supporting art."
+    },
+    {
+      "frame": 362,
+      "observation": "362: SPEED remains fully readable and the isolated clock stays clear in the outgoing hold. No persistent overlap or clipped copy is visible."
+    },
+    {
+      "frame": 363,
+      "observation": "363: Final held SPEED/clock frame remains clean; disclosure stays legible at upper left, and the bike card is secondary."
+    }
+  ],
+  "keyframe_observations": [
+    {
+      "id": "S12",
+      "frame": 369,
+      "observation": "S12 key369: SHARED ROUTE is fully readable on a paper panel at lower left; open ledger with two check marks fills the bright right card and route evidence sits muted behind. Disclosure passes across a muted card yet remains readable. No persistent copy or object clipping observed."
+    },
+    {
+      "id": "S13",
+      "frame": 395,
+      "observation": "S13 key395: KNOWN CUSTOMERS uses two clear cream serif lines on green, with three-person icon on bright right card and market behind. Distinct from the prior route/ledger relation; no persistent text collision."
+    },
+    {
+      "id": "S14",
+      "frame": 422,
+      "observation": "S14 key422: HAND TO HAND remains entirely over green with clear margin; free-standing handoff/parcel cutouts at right replace S10's paper-card handoff and TRUST panel. A separate muted parcel card provides context. All required visible copy is clear."
+    },
+    {
+      "id": "S15",
+      "frame": 458,
+      "observation": "S15 key458: EVENING sits clearly beneath a muted warehouse card, with bright clock card at right. Clock hands differ from S11's isolated cutout; title is lower-left, and warehouse replaces bicycles. No persistent copy clipping or low-contrast collision observed."
+    },
+    {
+      "id": "S16",
+      "frame": 480,
+      "observation": "S16 key480: CHECK is clear at left; six gold check marks and ruled lines on a bright document card dominate right, with one bike partially visible behind. Disclosure remains clear, no persistent blocker."
+    },
+    {
+      "id": "S17",
+      "frame": 499,
+      "observation": "S17 key499: BOOK is fully clear on green with gold underline; large cutout open ledger at lower right separates from the muted parcel-shelf card behind. Versus S12, ledger is a cutout rather than paper-backed and the route/text-panel arrangement is replaced."
+    },
+    {
+      "id": "S18",
+      "frame": 519,
+      "observation": "S18 key519: DAILY CHECK is crisp within the lower-left cream panel; five parcels on three shelf lines occupy the bright right card. The checklist sits muted behind and partly under disclosure, whose letters are still recognizable. No persistent hero/text collision."
+    },
+    {
+      "id": "S19",
+      "frame": 559,
+      "observation": "S19 key559: 2018 and2021 timeline labels are readable under a horizontal gold line on left; right route diagram has three circle nodes and crossing secondary route. Warehouse behind is subdued. No persistent blocker in the settled image."
+    },
+    {
+      "id": "S20",
+      "frame": 589,
+      "observation": "S20 key589: REACH is clear on green; twelve separate square district tiles, two gold, form a three-by-four angled foreground array. Muted three-stall market card sits behind. Distinct layout from S19's route/timeline; no text clipping."
+    },
+    {
+      "id": "S21",
+      "frame": 609,
+      "observation": "S21 key609: 12 DISTRICTS counter is clear on lower-left paper; a bright right card shows twelve tiles, with gold at top-left and bottom-right, unlike the preceding free tile arrangement. Route evidence is muted behind. No persistent text collision."
+    },
+    {
+      "id": "S22",
+      "frame": 633,
+      "observation": "S22 key633: Bar-chart labels1,12,2018,2021 are fully readable on paper at upper left; stacked parcels are clear at right and do not cover the chart. Compared with S05, parcel stack is paper-backed and paired with a two-date growth chart."
+    },
+    {
+      "id": "S23",
+      "frame": 664,
+      "observation": "S23 key664: The same1-versus12 and2018/2021 chart remains readable, with gauge/dashboard cutout and muted ledger replacing S22's parcel stack. This keyframe shows the chart retained without relabeling; it does not establish boundary continuity by itself. No persistent blocker."
+    },
+    {
+      "id": "S24",
+      "frame": 694,
+      "observation": "S24 key694: 100 COMPLETED is clear on lower-left paper, with a large gauge in a framed right card and muted parcel stack above left. Compared with S23 the chart is replaced by a counter and gauge is paper-backed. No persistent copy blocker."
+    },
+    {
+      "id": "S25",
+      "frame": 725,
+      "observation": "S25 key725: COMPLETED is a clear serif heading with partial underline on green; large approval stamp/checkmark occupies bright right paper with a receipt behind. All copy/disclosure visible and distinct."
+    },
+    {
+      "id": "S26",
+      "frame": 742,
+      "observation": "S26 key742: REFUNDS is clear over green; a cream envelope with red outlined seal dominates lower right and open ledger stays muted behind. No persistent clipping or overlap."
+    },
+    {
+      "id": "S27",
+      "frame": 766,
+      "observation": "S27 key766: OTHER PAGE is clear within lower-left paper; an open ledger fills bright right card and envelope behind supplies context. Relative to S17 ledger returns to a card and a new note panel replaces isolated BOOK. No persistent text collision."
+    },
+    {
+      "id": "S28",
+      "frame": 788,
+      "observation": "S28 key788: NIGHT is clear over green; pale cloud and falling-line rain are visible but deliberately low contrast on the right paper card; bridge appears partly behind. No copy obstruction, though pale cloud has a quiet hierarchy rather than an emphatic storm image."
+    },
+    {
+      "id": "S29",
+      "frame": 807,
+      "observation": "S29 key807: Chapter02 CRISIS is fully readable on a centered wide cream card with double rule. Dark bridge and waves are largely hidden behind the card and rain card above, creating an intentional chapter title layout. No copy clipping."
+    },
+    {
+      "id": "S30",
+      "frame": 831,
+      "observation": "S30 key831: Bright bridge card has red X on the deck and pale wave lines below; a long horizontal route segment with small endpoint is clear on the left cream panel. Parcel-stack context sits behind disclosure. No persistent copy collision; compared with chapter S29 the blocked bridge is now exposed as the subject."
+    },
+    {
+      "id": "S31",
+      "frame": 870,
+      "observation": "S31 key870: GREEN is readable at lower left; gauge on bright right paper visually contradicts the red-X bridge behind it. Same gauge motif as S24 but without counter panel, now with crisis context. No persistent text blocker."
+    },
+    {
+      "id": "S32",
+      "frame": 886,
+      "observation": "S32 key886: GREEN is clear at upper left; receipt with check and barcode is a cutout at lower right, with muted clock above. Compared with S04's receipt card and THE PROMISE, the shorter title remains entirely over dark green and no contrast collision occurs."
+    },
+    {
+      "id": "S33",
+      "frame": 908,
+      "observation": "S33 key908: LATE is clear on green below muted parcels; bright clock card is fully visible at right. Similar scaffold to S15 EVENING but parcel backlog replaces warehouse, and emphasis shifts to lateness. No persistent blocker in this image."
+    },
+    {
+      "id": "S34",
+      "frame": 933,
+      "observation": "S34 key933: 100 COMPLETED on the upper-left paper panel is clean; check-stamp card dominates right with gauge behind. Compared with S25, the bare COMPLETED headline becomes a numerical claim. No copy obstruction."
+    },
+    {
+      "id": "S35",
+      "frame": 965,
+      "observation": "S35 supplied key965: DISPATCHER itself is readable, but this chosen key is still in a transition: faint outgoing100/COMPLETED and stamp card overlap the incoming people cutouts. This is not a settled-state image, so no settled pass is claimed from it; inspect a later available S35 frame."
+    },
+    {
+      "id": "S36",
+      "frame": 989,
+      "observation": "S36 key989: Comparison panel DISTRICTS12 versus CROSSINGS1 is readable on left, with gold divider; open ledger card and bridge behind anchor the relationship. Relative to S27 the ledger repeats but the information structure changes from OTHER PAGE note to a quantified comparison. No persistent blocker."
+    },
+    {
+      "id": "S37",
+      "frame": 1031,
+      "observation": "S37 key1031: TWELVE is clear over green with underline; the twelve-tile district card sits bright right and ledger behind. Compared with S21, the count panel becomes a word and gold tile positions differ. No persistent copy failure observed."
+    },
+    {
+      "id": "S38",
+      "frame": 1055,
+      "observation": "S38 key1055: A gold three-branch junction diagram appears on upper-left paper; cutout blocked bridge at lower right has red X and clear pale waves, although green deck/posts are subdued against green background. District card behind ties routes to geography. No copy other than disclosure, which is clear."
+    },
+    {
+      "id": "S39",
+      "frame": 1084,
+      "observation": "S39 key1084: HIDDEN is readable at lower left; bright parcel-stack card pairs with muted envelope. Compared with S22's chart/stack arrangement, count evidence is replaced by a bare word and refund context. No persistent copy blocker."
+    },
+    {
+      "id": "S40",
+      "frame": 1105,
+      "observation": "S40 key1105: COST OF PROMISE fits cleanly across the left cream quote panel; envelope card and partial clock behind are clear. Compared with S26, envelope now sits on a card and title is a note panel rather than isolated REFUNDS."
+    },
+    {
+      "id": "S41",
+      "frame": 1143,
+      "observation": "S41 key1143: Chapter03 REPAIR is clear on centered cream card with large numeral and double rule; warehouse and roadblock shapes are mostly background. No headline/number clipping or persistent overlap."
+    },
+    {
+      "id": "S42",
+      "frame": 1197,
+      "observation": "S42 key1197: Gold detour rises and levels on lower-left paper, separate from route evidence at right and muted bridge behind. The disclosure crosses a muted card edge but remains readable. Relative to S19 timeline/route, this foreground diagram depicts a bypass rather than dates; no persistent blocker."
+    },
+    {
+      "id": "S43",
+      "frame": 1226,
+      "observation": "S43 key1226: DELAYS PUBLISHED is clear as two centered serif lines on paper; notice/exclamation card and clock behind communicate the warning. No clipping or text crossing into hero."
+    },
+    {
+      "id": "S44",
+      "frame": 1253,
+      "observation": "S44 key1253: 0 OWED is readable on paper at upper left; three coin stacks form the lower-right hero, with muted envelope above. Numeral and label are separated and clear; no persistent blocker."
+    },
+    {
+      "id": "S45",
+      "frame": 1275,
+      "observation": "S45 key1275: RECOVERY is clear at lower left with underline; warehouse card fills right while route remains muted behind. No letter touches the bright hero card. No persistent blocker."
+    },
+    {
+      "id": "S46",
+      "frame": 1295,
+      "observation": "S46 key1295: SLOWER and STEADIER are readable beneath the line on the upper-left timeline panel. Clock card and partial bike context sit right; compared with S33's LATE image, numerical time imagery is paired with a changed operating promise rather than bare warning."
+    },
+    {
+      "id": "S47",
+      "frame": 1331,
+      "observation": "S47 key1331: USEFUL NUMBERS fits fully on a left paper panel, with margin from both edges; cutout ledger lower right and muted gauge above provide context. Compared with S36's comparison, the count grid is replaced by a statement panel. No persistent text failure."
+    },
+    {
+      "id": "S48",
+      "frame": 1363,
+      "observation": "S48 key1363: REVEAL PROBLEMS is clear on two lines inside left cream panel. Exclamation notice card at right and muted district evidence behind change S43's published-delay context. No persistent text obstruction."
+    },
+    {
+      "id": "S49",
+      "frame": 1389,
+      "observation": "S49 supplied key1389: EARLY is legible but still overlays faint outgoing REVEAL PROBLEMS and the envelope card retains the departing warning shape. This chosen key is a dissolve state, so a later settled sample is needed."
+    },
+    {
+      "id": "S50",
+      "frame": 1411,
+      "observation": "S50 key1411: MAKE PROBLEMS VISIBLE is fully readable on three serif lines to the right of the exact gold N mark on its dark tile. Centered cream end card, bottom double rule and subdued route print behind are clean; no visible clipping or logo/copy collision."
+    },
+    {
+      "id": "S35-later-settled",
+      "frame": 981,
+      "observation": "S35 later981: Settled DISPATCHER panel is clean, with three people cutouts and open ledger behind. The two side heads are dark green on green and visually faint, while cream/gold bodies are obvious. Central head is easier to see because it overlaps the muted ledger. This exposed-fill contrast is a hero-clarity weakness."
+    },
+    {
+      "id": "S49-later-settled",
+      "frame": 1403,
+      "observation": "S49 later1403: Settled EARLY is clean over green, and envelope/people-card composition has no warning or outgoing-text ghosts. Compared with S40, the title becomes a bare word and the supporting image is people rather than clock. No persistent copy blocker."
+    },
+    {
+      "id": "S08-thin-prop",
+      "frame": 260,
+      "observation": "S08 reinspection260: Three bikes can be inferred from gold triangular frames, but dark green wheel circles, saddles and handlebar stems are faint against the green base. The3 RIDERS counter and market card are clear. This is a specific exposed-line contrast weakness rather than a text failure."
+    }
+  ],
+  "findings": [
+    {
+      "kind": "persistent_copy_failure",
+      "shot_id": "S04",
+      "frame_ids": [
+        103,
+        105,
+        123,
+        124,
+        125
+      ],
+      "observation": "Pale finalE of THE PROMISE lies over pale receipt card; S touches the card edge. Actual settled readability failure."
+    },
+    {
+      "kind": "exposed_hero_contrast_weakness",
+      "shot_id": "S08",
+      "frame_ids": [
+        260,
+        284
+      ],
+      "observation": "Gold bike triangles remain clear but green wheel/handlebar/saddle lines are faint on green base."
+    },
+    {
+      "kind": "exposed_hero_contrast_weakness",
+      "shot_id": "S35",
+      "frame_ids": [
+        981
+      ],
+      "observation": "Dark side-person heads are faint against green base; bodies are clear."
+    },
+    {
+      "kind": "exposed_hero_contrast_weakness",
+      "shot_id": "S38",
+      "frame_ids": [
+        1055
+      ],
+      "observation": "Bridge posts/deck are subdued against base; gold cable, redX and pale waves remain legible."
+    },
+    {
+      "kind": "transient_dissolve_visual_weakness",
+      "boundary_ids": [
+        "B04",
+        "B06",
+        "B10"
+      ],
+      "frame_ids": [
+        126,
+        127,
+        128,
+        129,
+        226,
+        227,
+        228,
+        344,
+        345,
+        346,
+        347
+      ],
+      "observation": "Outgoing/incoming informational words visibly overlap during dissolves. Parent clarified information read holds lie outside these windows; these are recorded visual weaknesses, not automatic failures of protected transition copy. Protected obligations are disclosure and carried chart."
+    },
+    {
+      "kind": "keyframe_selection_caveat",
+      "shot_ids": [
+        "S35",
+        "S49"
+      ],
+      "frame_ids": [
+        965,
+        1389
+      ],
+      "later_settled_frame_ids": [
+        981,
+        1403
+      ],
+      "observation": "Supplied keyframes still contain visible dissolve ghosts; later actual samples were inspected for settled findings."
+    }
+  ],
+  "limitations": [
+    "No video playback or listening performed.",
+    "Remaining original boundary windows were not fully inspected after parent redirected review.",
+    "Old render was superseded for correction and will require fresh complete native review.",
+    "No final score or global pass is asserted."
+  ],
+  "status": "partial_superseded",
+  "final_gate_pass": false
+}
