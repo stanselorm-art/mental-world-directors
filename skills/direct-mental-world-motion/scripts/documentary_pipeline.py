@@ -67,9 +67,18 @@ def _text(value, label):
 
 
 def _path(root, value, *, confined=True, existing=False):
-    if not isinstance(value, (str, Path)) or not str(value).strip() or ":" in str(value) or "\0" in str(value):
+    if not isinstance(value, (str, Path)) or not str(value).strip():
         raise ValueError("Paths must name local files, never URLs or service locators")
-    value = Path(value)
+    raw = str(value)
+    value = Path(raw)
+    # A native Windows drive is local. A URI scheme or network share is not.
+    # Use this host's path flavour; accepting Windows syntax on POSIX would
+    # silently reinterpret it as an unrelated relative filename.
+    native_drive = bool(re.fullmatch(r"[a-zA-Z]:", value.drive)) and value.is_absolute()
+    if (any(ord(character) < 32 for character in raw)
+            or raw.startswith(("\\\\", "//"))
+            or re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:", raw) and not native_drive):
+        raise ValueError("Paths must name local files, never URLs or service locators")
     if ".." in value.parts:
         raise ValueError("Paths cannot contain parent-directory traversal")
     path = value.absolute() if value.is_absolute() else (root / value).absolute()

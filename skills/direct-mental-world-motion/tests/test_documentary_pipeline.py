@@ -257,6 +257,28 @@ class PipelineTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     self.pipeline()
 
+    def test_local_paths_with_spaces_and_safe_punctuation_execute_normally(self):
+        # The previous blanket colon rejection also rejected valid POSIX
+        # names and every native Windows absolute drive path.
+        source = self.root / "approved source.txt"
+        source.write_text("Exact local source")
+        self.config["stages"]["brief"]["inputs"] = {"source": str(source)}
+        state = self.pipeline(True).run(until="brief")
+        output = self.root / state["stages"]["brief"]["artifacts"]["artifact"]["path"]
+        self.assertEqual(dp.read_json(output)["content"], "Exact local source")
+        if not source.drive:
+            punctuated = self.root / "approved source: revision one.txt"
+            punctuated.write_text("A local POSIX name")
+            self.assertEqual(dp._path(self.root, punctuated, existing=True), punctuated)
+
+    def test_uri_schemes_network_shares_and_controls_are_not_local_inputs(self):
+        for value in ("https://invalid.example/file", "file:///tmp/input", "data:text/plain,hello",
+                      "urn:example:file", "//server/share/file", r"\\server\share\file",
+                      "line\nbreak.txt", "tab\tname.txt", "null\0name.txt"):
+            with self.subTest(value=repr(value)):
+                with self.assertRaisesRegex(ValueError, "local files"):
+                    dp._path(self.root, value, confined=False)
+
     def test_tampered_state_and_stale_writer_are_rejected(self):
         first = self.pipeline(True)
         second = self.pipeline(True)
