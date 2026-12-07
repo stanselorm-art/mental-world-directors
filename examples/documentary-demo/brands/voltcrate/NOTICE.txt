@@ -1,0 +1,5 @@
+Voltcrate fictional demonstration kit
+
+The palette specification, geometric SVG mark, brand description and kit values were authored for this repository's Documentary Grade integration. They do not describe or reproduce any identified real company, bank, energy product or registered mark. The film subject Aster Relay is also invented.
+
+Asset status: original project material (LicenseRef-Original-Project). No third-party artwork is incorporated. Font files are separately licensed; consult assets/fonts/catalog.json and its retained notices. This notice records provenance and does not change the repository's licence.

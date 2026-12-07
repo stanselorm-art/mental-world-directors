@@ -1,0 +1,148 @@
+{
+  "schema": "documentary-brand-kit/1",
+  "fictional": true,
+  "brand_role": "creator",
+  "subject": "Aster Relay, a fictional delivery company in an original demonstration story",
+  "name": "Voltcrate",
+  "description": "Fictional energy brand. Urgent, electric, industrial and direct.",
+  "archetypes": [
+    "Outlaw",
+    "Hero",
+    "Jester"
+  ],
+  "worlds": [
+    "X-Punk"
+  ],
+  "palette": {
+    "base": "#0D0F0E",
+    "ink": "#F4F2DB",
+    "primary_accent": "#DBFF00",
+    "secondary_accent": "#FF2BA6",
+    "warning": "#FF5D45",
+    "paper": "#ECECD7",
+    "paper_ink": "#10140A",
+    "accent_ink": "#10140A"
+  },
+  "fonts": {
+    "display": "open-sans-condensed-bold",
+    "text": "lato-regular",
+    "numerals": "open-sans-condensed-bold"
+  },
+  "textures": {
+    "paper_kind": "newsprint",
+    "surface": "metal",
+    "edge": "torn",
+    "grain_character": "coarse",
+    "strength": 0.075
+  },
+  "finishing": {
+    "bloom": {
+      "threshold": 0.88,
+      "radius": 4,
+      "strength": 0.065
+    },
+    "halation": {
+      "radius": 4,
+      "strength": 0.035,
+      "color": "#DBFF00"
+    },
+    "vignette": {
+      "strength": 0.21,
+      "roundness": 1.65
+    },
+    "grain": {
+      "strength": 0.018,
+      "size": 1.3,
+      "luminance_weight": 0.7
+    },
+    "aberration_px": 0.35,
+    "light_leak": null,
+    "dust": {
+      "opacity": 0.07,
+      "count": 18
+    },
+    "scratches": {
+      "opacity": 0.045,
+      "count": 2
+    }
+  },
+  "motion": {
+    "easing": "ease_out_cubic",
+    "overshoot": 0.08,
+    "speed": 1.45,
+    "highlight_style": "box",
+    "transition_seconds": 0.3
+  },
+  "transition_preferences": [
+    "foreground_match_cut",
+    "wipe",
+    "passing"
+  ],
+  "component_skin": {
+    "corner_radius": 0,
+    "line_width": 5,
+    "padding": 24,
+    "tracking": 0,
+    "line_spacing": 1.1,
+    "icon_style": "solid",
+    "shadow_opacity": 0.35
+  },
+  "sound": {
+    "genre": "electronic documentary score",
+    "instruments": [
+      "pulse synthesizer",
+      "filtered bass",
+      "electronic percussion"
+    ],
+    "timbre": "digital",
+    "reverb_space": "tight room",
+    "bpm": 140,
+    "voice_gain_db": 0,
+    "music_gain_db": -18,
+    "sfx_gain_db": -7,
+    "ambience_gain_db": -25,
+    "sfx_brightness": 0.85,
+    "sfx_pitch": 1.2,
+    "reverb_delay_ms": 22,
+    "reverb_decay": 0.1,
+    "score_density": 0.65,
+    "sting_notes": [
+      0,
+      12,
+      7,
+      15
+    ],
+    "rhythm_division": 2,
+    "sfx_parameters": {
+      "paper_rustle": {
+        "brightness": 0.8
+      },
+      "mechanical_click": {
+        "frequency": 2400
+      }
+    }
+  },
+  "thumbnail": {
+    "background_role": "base",
+    "text_role": "ink",
+    "accent_role": "primary_accent",
+    "hero_treatment": "metal_object",
+    "max_words": 4,
+    "display_weight": "heavy"
+  },
+  "grade_options": {
+    "strength": 0.2,
+    "contrast": 1.04,
+    "gamma": 1,
+    "saturation": 1.025,
+    "shadow_strength": 0.012,
+    "highlight_strength": 0.012,
+    "lut_size": 17
+  },
+  "logo": {
+    "path": "logo.svg",
+    "license": "LicenseRef-Original-Project",
+    "license_path": "NOTICE.txt",
+    "source": "Original procedural vector authored for this fictional repository demonstration; no external mark or artwork used"
+  }
+}

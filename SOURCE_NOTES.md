@@ -187,3 +187,33 @@ A GitHub `404` establishes only that the exact repository was unavailable throug
 3. **yt-dlp distribution scope:** the source is Unlicense; bundled release artefacts may include other licences. This qualifies the brief's source licence label without changing the optional local reference-study scope.
 
 The checks above do not add an installer, network fetch during production, hosted API, account requirement, model download or footage source.
+
+## Documentary brand fonts and original demonstration kits
+
+The font files below were copied unchanged from the sandbox's installed fonts on
+2026-12-07. Their embedded family, version and copyright records were inspected,
+and the matching installed copyright files were retained in full. The host's
+package manager did not provide a package version for these files, so no package
+version or upstream revision is asserted. `assets/fonts/catalog.json` records
+the exact font and licence SHA-256 hashes, embedded versions and original paths.
+
+| Local font | Licence | Retained notice and use |
+| --- | --- | --- |
+| Yrsa Bold, embedded version 2.004 | SIL Open Font License 1.1 | `assets/fonts/notices/Yrsa-copyright.txt`; Northvale display and numerals. |
+| Lato Regular and Bold, embedded version 2.015 | SIL Open Font License 1.1 | `assets/fonts/notices/Lato-copyright.txt`; local text and neutral fallback families. |
+| Open Sans Condensed Bold, embedded version 1.11 | Apache-2.0 | `assets/fonts/notices/OpenSans-LICENSE.txt` retains the installed copyright notice plus the complete Apache-2.0 text; Voltcrate's explicitly supplied kit font. The original installed copyright file is also retained separately. |
+
+No font was modified, renamed, subsetted, downloaded or taken from a reference
+film. These are redistributable font files with their notices, not copies of
+Debian packaging code. The retained Debian copyright files mention separate
+packaging licences; no such packaging source is incorporated. Automatic font
+substitution is restricted to the OFL entries. A supplied kit may explicitly use
+another locally verified, permitted font licence, as Voltcrate does here.
+
+`examples/documentary-demo/brands/northvale` and `voltcrate` contain fictional
+brand specifications and newly authored geometric SVG marks. Their ownership
+notices record original project provenance without changing the repository's
+licence. No third-party company mark is recreated. The exact supplied SVG bytes
+are retained and hashed by the look-profile builder. The invented documentary
+subject, Aster Relay, is separate from the two creator brands used to demonstrate
+different looks on the same story.
