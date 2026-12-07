@@ -147,6 +147,27 @@ def open_local_image(path, size=None):
     return _rasterize_svg(str(path.resolve()),tuple(size) if size else None,hashlib.sha256(path.read_bytes()).hexdigest()).copy()
 
 
+def source_metadata_evidence(value):
+    """Copy diagnostics, representing binary image metadata by a measured hash.
+
+    EXIF and ICC payloads are bytes, including in ordinary Blender PNGs. They
+    belong to the retained source image, not a JSON checkpoint. Summarize only
+    the diagnostic copy: decoding, EXIF orientation, image.info and pixels
+    keep their existing behavior. Other values are not silently stringified.
+    """
+    if isinstance(value, (bytes, bytearray, memoryview)):
+        payload = bytes(value)
+        return {"representation": "binary_metadata_sha256", "type": type(value).__name__,
+                "byte_length": len(payload), "sha256": hashlib.sha256(payload).hexdigest()}
+    if isinstance(value, dict):
+        return {key: source_metadata_evidence(item) for key, item in value.items()}
+    if isinstance(value, list):
+        return [source_metadata_evidence(item) for item in value]
+    if isinstance(value, tuple):
+        return tuple(source_metadata_evidence(item) for item in value)
+    return value
+
+
 @lru_cache(maxsize=32)
 def _rasterize_svg(filename, size, source_sha256):
     """Cache exact vector pixels, not their subsequently animated placement."""
@@ -363,7 +384,8 @@ class Renderer:
             # A static quote's unused generic progress value depends on which
             # frame first populated a cache. It is not animation evidence.
             metadata.pop("progress",None)
-        self.source_metadata[metadata_key] = {"layer_id": layer["id"], "kind": kind, "metadata": metadata}
+        self.source_metadata[metadata_key] = {"layer_id": layer["id"], "kind": kind,
+                                              "metadata": source_metadata_evidence(metadata)}
         result = associated_image(premultiply(image))
         if not dynamic:
             self.cache[key] = (result, self.source_metadata[metadata_key])
