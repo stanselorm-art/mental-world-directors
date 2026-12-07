@@ -87,3 +87,45 @@ python examples/documentary-demo/bind_review.py \
 ```
 
 The helper verifies exact movie, plan, source, index and PNG hashes, then writes a separate `reviewed-shot-ledger.json` and the unchanged final design validator's result. It never changes the pipeline's original ledger or generates review decisions. Missing observations are rejected; `fail` and `unverified` decisions are retained and cannot pass the final gate. The recorded scope is `sampled_frames`; normal-speed playback, listening and overall artistic acceptance are not inferred. Keep the notes, bound ledger and validation together with the delivered project.
+
+## Compare and export the completed movies
+
+`export_demo.py` is a read-only consumer of the completed pipeline. It verifies state and checkpoint digests, source hashes, actual artifact bytes, approval bindings, final encode/loudness associations and native review evidence. A changed source or media file prevents an export; a completion flag alone is insufficient.
+
+```bash
+python examples/documentary-demo/export_demo.py verify --project outputs/northvale
+python examples/documentary-demo/export_demo.py verify --project outputs/voltcrate
+python examples/documentary-demo/export_demo.py compare \
+  --left outputs/northvale --right outputs/voltcrate --out outputs/brand-comparison
+python examples/documentary-demo/export_demo.py export \
+  --project outputs/northvale --out outputs/northvale-download \
+  --include-native-review --source-commit "$(git rev-parse HEAD)"
+python examples/documentary-demo/export_demo.py export \
+  --project outputs/voltcrate --out outputs/voltcrate-download \
+  --include-native-review --source-commit "$(git rev-parse HEAD)"
+```
+
+The comparison requires identical script and unpadded narration bytes, matching picture clocks and two distinct profiles. It performs a fresh full sequential decode of both final movies and selects global frames 20, 204, 240, 638, 810, 1000 and 1427. The last selection explicitly covers the late end card. `brand_comparison.jpg` displays seven matching pairs; its sidecar binds each original native PNG to the movie hash and exact frame/PTS. The contact sheet is a reduced preview, while its individual PNGs retain the delivered 1920×1080 pixels.
+
+Each export keeps `film.mp4` separate and produces ordinary ZIP parts for the audio, generated editable project and optional full native-review packet. Parts stay below the requested size cap, default 200 MiB, and every member is hashed during writing and after reopening the ZIP. Extract all parts into one directory: they share a `project/` root. Include the audio parts to retain the four stems and mastering inputs, and the review parts to retain every supplied native shot/boundary sample. Only verified render/representative-sequence PNG caches are omitted; their hashes remain inventoried and the originals are not deleted.
+
+The editable package contains all generated props, exact fonts/notices, profile/LUT/logo assets, script, research, timing, packaging SVGs and original reports. `scene.portable.json` is a separately labelled path-only derivative; `relocation.json` records its changes. The unchanged original `project_state.json` is retained for audit and cannot resume after relocation. Use the matching repository checkout and local runtime to render the portable scene into a fresh directory. No copy of the Git source repository is included in the media package.
+
+The export's `proofs/look-profile.json` is an exact profile snapshot for inspection. Its referenced assets are preserved at their original relative locations inside the editable-project archive; that isolated proof JSON is not a standalone runtime bundle. `export-index.json` maps every delivered archive and proof to its hash. The supplied source commit is a reference; the helper independently verifies the actual runtime file hashes. To attach later genuine review notes, a bound final ledger, a rubric or supplementary measurements, pass `--evidence /absolute/path/to/file` once for each file. These records supplement the preserved original pipeline evidence without changing its original approval or review status.
+
+## Verify the delivered soundtrack
+
+After the original review stage completes, independently measure the encoded movie and reconstruct its PCM soundtrack:
+
+```bash
+python examples/documentary-demo/verify_audio.py \
+  --project outputs/northvale --out outputs/northvale-audio-review
+python examples/documentary-demo/verify_audio.py \
+  --project outputs/voltcrate --out outputs/voltcrate-audio-review
+```
+
+The helper decodes the final movie for fresh integrated loudness and true-peak measurements. It counts and hashes the actual four zero-origin stereo PCM24 stems, rebuilds the permitted mastering graph from finite numeric measurements, and checks that both premaster and mastered PCM reconstruct exactly. It also verifies selected CC0 asset and notice bytes, procedural generator hashes and each cue's recorded profile transform. Original project files remain unchanged.
+
+The supplementary annotations retain byte-identical copies of the three rendered cue buses and the original cue report. A separate relocation record changes their paths for review. Meaningful visual events and motivated cuts are explicitly authored declarations derived from the real scene, ledger and art records; they are not observations of acoustic or visual content. Supplementary triage uses the existing native extraction rather than extracting it again. Missing text/logo observations remain unverified, and voice and sound scores stay null until someone actually listens.
+
+Keep `audio-review.json` together with every file in its `artifacts` list. The report cannot include its own hash, so export it as an additional `--evidence` file as well as its supporting files. Measurements and exact reconstruction establish technical integrity; listening is still required to judge narration, music and effect suitability.

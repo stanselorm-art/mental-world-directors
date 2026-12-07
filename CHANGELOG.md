@@ -1,5 +1,15 @@
 # Changelog
 
+## Documentary integration — 2026-12-07 (feature branch)
+
+Added one shared `documentary-look-profile/1` system for palette roles, exact licensed fonts and logos, procedural materials, measured numeric/LUT grade, bounded finishing, motion personality, sound identity and packaging. The Documentary Grade craft contract remains fixed across brands; the default mode, approved shot-count equation and six transition meanings are preserved.
+
+Added the full fifteen-stage documentary pipeline with source-bound checkpoints and explicit approval records; chapter/title/end-card components; original chapter-aware procedural score and CC0/procedural cue placement; native alpha-plate export; and one original sixty-second Aster Relay demonstration with Northvale and Voltcrate creator kits. The source adoption inventory retains each verified upstream licence and states the local-only adaptation boundaries.
+
+Added three distinct thumbnail propositions, actual 168×94 legibility evidence, recomposed 4:5 flyers and editable pre-finish SVG source. All styling comes from the same profile. New acceptance guards cover policy text, complete font/sound notices, literal brand constants and single-accent pixel propagation. Read-only export and review helpers bind final encoded frames, stem/project bundles and explicitly supplied native observations without manufacturing visual or listening approvals.
+
+Execution receipts and limitations are retained under `validation/documentary-integration/`. A passing code check or completed pipeline remains distinct from artistic acceptance of a particular film; actual output hashes, measurements and reviewer findings govern that conclusion.
+
 ## 1.0.0-documentary.1 — 2026-12-06 (upgrade branch)
 
 This is the first recorded upgrade entry, not a backfilled release history. It describes the `documentary-grade-upgrade` branch; opening a pull request does not merge or publish an installed plugin.

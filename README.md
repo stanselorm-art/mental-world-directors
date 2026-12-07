@@ -217,6 +217,8 @@ Both creator versions use the same original props, script, voice and editorial w
 
 See [SOURCE_NOTES.md](SOURCE_NOTES.md) for pinned upstream revisions, retained licence notices, adoption boundaries, reference-only sources and entries explicitly not used.
 
+The demo's [comparison and export guide](examples/documentary-demo/README.md#compare-and-export-the-completed-movies) explains exact final-movie frame selection, source/checkpoint verification, independent ZIP parts for stems and generated editable assets, and the separate path-only portable scene. Native review observations can be bound to the unchanged final design gate; missing inspection never creates a passing rubric score.
+
 ## Run the checks
 
 From the repository root:
@@ -233,6 +235,8 @@ python3 skills/design-mental-world-flyers/scripts/check_flyer.py --help
 ```
 
 The optional original-HTML and sample-audio parity inputs described by certain tests are not required for the normal commands above.
+
+Repository tests also enforce the explicit production policy, retained third-party file/notice associations and the absence of literal brand colours or named fonts in active drawing code. The single-source acceptance test changes one recorded primary-accent override and compares actual pre-finish and finished pixels across all twelve components, all three thumbnail concepts and the flyer. It preserves the same hero bytes, fonts, copy, glyph masks, layout, materials, motion, sound and fixed craft inputs. These tests establish propagation and integrity, while actual media inspection establishes quality.
 
 To extract review evidence from a real film and its matching shot-design manifest:
 
