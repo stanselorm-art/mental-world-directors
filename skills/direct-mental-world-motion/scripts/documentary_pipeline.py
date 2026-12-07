@@ -786,7 +786,10 @@ def _render_options(ctx):
     chunk = ctx.options.get("chunk_frames", 12)
     if type(chunk) is not int or not 1 <= chunk <= 1440:
         raise ValueError("chunk_frames must be an integer from 1 to 1440")
-    return {"time_limit_seconds": seconds, "chunk_frames": chunk}
+    workers = ctx.options.get("workers", 1)
+    if type(workers) is not int or not 1 <= workers <= 8:
+        raise ValueError("workers must be an integer from 1 to 8")
+    return {"time_limit_seconds": seconds, "chunk_frames": chunk, "workers": workers}
 
 
 def _sequence(ctx):

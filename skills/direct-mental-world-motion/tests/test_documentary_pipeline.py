@@ -8,6 +8,7 @@ import socket
 import subprocess
 import sys
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 import wave
@@ -294,6 +295,39 @@ class PipelineTests(unittest.TestCase):
 
 
 class BuiltinWorkflowTests(unittest.TestCase):
+    def test_render_workers_accept_only_supported_integer_counts(self):
+        self.assertEqual(dp._render_options(SimpleNamespace(options={}))['workers'], 1)
+        for value in (1, 2, 8):
+            with self.subTest(workers=value):
+                self.assertEqual(dp._render_options(SimpleNamespace(options={"workers": value}))["workers"], value)
+        for value in (0, 9, -1, True, False, 2.0, "2", None):
+            with self.subTest(workers=value):
+                with self.assertRaisesRegex(ValueError, "workers must be an integer from 1 to 8"):
+                    dp._render_options(SimpleNamespace(options={"workers": value}))
+
+    def test_sequence_and_render_forward_workers_without_losing_frame_bounds(self):
+        # Native serial/parallel pixel equivalence has its own render tests.
+        # This contract check catches a pipeline silently discarding the option.
+        with tempfile.TemporaryDirectory(prefix="documentary-worker-adapter-") as temporary:
+            root = Path(temporary)
+            options = {"workers": 3, "time_limit_seconds": 30, "chunk_frames": 8}
+            configuration = {"schema": dp.SCHEMA, "stages": {
+                "sequence": {"options": {**options, "start_frame": 24, "duration_seconds": 10}},
+                "render": {"options": {**options, "frames_per_pass": 7}}}}
+            pipeline = dp.Pipeline(root, configuration)
+            scene = {"total_frames": 288}
+            renderer = SimpleNamespace(fps=Fraction(24), size=(64, 48))
+            incomplete = {"frames": {}, "status": "incomplete", "completed_frame_count": 0,
+                          "stop_reason": "time_limit"}
+            with patch.object(dp, "_scene", return_value=(root / "scene.json", scene, renderer)), \
+                    patch("compositor.cli.render_project", return_value=incomplete) as render:
+                sequence = dp._sequence(dp.StageContext(pipeline, "sequence", root / "sequence-work", None))
+                self.assertFalse(sequence.complete)
+                self.assertEqual(render.call_args.kwargs, {**options, "start": 24, "end": 264, "resume": False})
+                master = dp._render(dp.StageContext(pipeline, "render", root / "render-work", None))
+                self.assertFalse(master.complete)
+                self.assertEqual(render.call_args.kwargs, {**options, "start": 0, "end": 7, "resume": False})
+
     def test_missing_assets_produce_concrete_request_before_waiting(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)
