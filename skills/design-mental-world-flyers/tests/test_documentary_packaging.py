@@ -120,6 +120,43 @@ class DocumentaryPackagingTests(unittest.TestCase):
                 self.assertEqual((root / "assets/hero.png").read_bytes(), case["hero"].read_bytes())
                 self.assertTrue((root / "SOURCE_NOTES.md").is_file())
                 self.assertEqual(case["result"]["profile_sha256"], profile["_runtime"]["sha256"])
+                self.assertEqual(case["result"]["hero"]["rights_archive"], "Object hero source and rights declaration are bundled")
+
+    def test_actual_subtitles_balance_without_changing_copy_font_or_spacing(self):
+        for name, case in self.brands.items():
+            with self.subTest(brand=name):
+                manifest = json.loads((case["root"] / "flyer-layout.json").read_text())
+                subtitle = next(row for row in manifest["text_regions"] if row["id"] == "subtitle")
+                layout = subtitle["paragraph_layout"]
+                self.assertEqual(layout["status"], "balanced_line_breaks")
+                self.assertTrue(layout["normalized_copy_preserved"])
+                self.assertEqual(" ".join(subtitle["text"].split()), case["brief"]["flyer"]["subtitle"])
+                self.assertEqual(subtitle["spec"]["font_size"], 40)
+                self.assertEqual(layout["font_size_preserved"], 40)
+                self.assertEqual(subtitle["line_count"], 2)
+                self.assertGreaterEqual(len(layout["lines"][-1].split()), 2)
+                for key in ("tracking", "line_spacing"):
+                    self.assertEqual(subtitle["spec"][key], case["profile"]["component_skin"][key])
+                self.assertEqual(subtitle["font_sha256"], case["profile"]["fonts"]["text"]["sha256"])
+
+    def test_deliberate_line_breaks_are_preserved_and_impossible_reflow_is_refused(self):
+        _, modules = builder.shared_modules(MOTION)
+        for name, case in self.brands.items():
+            with self.subTest(brand=name):
+                manifest = json.loads((case["root"] / "flyer-layout.json").read_text())
+                record = next(row for row in manifest["text_regions"] if row["id"] == "subtitle")
+                spec = deepcopy(record["spec"])
+                spec["text"] = "A fictional documentary about the price of a\npromise."
+                raster = modules["type"].render_type(spec, frame=0, fps=24, asset_root=case["root"])
+                balanced, actual, report = builder.balance_paragraph(spec, raster, modules["type"], case["root"])
+                self.assertEqual(balanced, spec)
+                self.assertEqual(actual.tobytes(), raster.tobytes())
+                self.assertEqual(report["status"], "unchanged")
+                self.assertIn("Explicit", report["reason"])
+                short = {**spec, "text": "tomorrow tomorrow tomorrow", "size": [200, 240]}
+                raster = modules["type"].render_type(short, frame=0, fps=24, asset_root=case["root"])
+                with self.assertRaisesRegex(ValueError, "same-size reflow"):
+                    builder.balance_paragraph(short, raster, modules["type"], case["root"])
 
     def test_three_propositions_have_different_geometry_and_recommended_aliases(self):
         for name, case in self.brands.items():

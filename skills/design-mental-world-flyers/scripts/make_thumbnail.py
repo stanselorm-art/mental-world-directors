@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import base64
 from copy import deepcopy
+from functools import lru_cache
 from html import escape
 import hashlib
 import importlib
@@ -262,6 +263,65 @@ def _uri(path, mime):
     return "data:" + mime + ";base64," + base64.b64encode(Path(path).read_bytes()).decode("ascii")
 
 
+def balance_paragraph(spec, rendered, typography, asset_root):
+    """Reflow an automatic final-word orphan without changing copy or type.
+
+    A dynamic programme retains the existing line count and exact font size.
+    Only whole-word line breaks move. Deliberately supplied line breaks remain
+    authoritative, and an impossible equal-size reflow requires recomposition.
+    """
+    lines = {}
+    for word in rendered.info["words"]:
+        lines.setdefault(word["box"][1], []).append(word["text"])
+    record = {"status": "unchanged", "source_text": spec["text"],
+              "font_size_preserved": spec["font_size"], "line_count": len(lines)}
+    if "\n" in spec["text"]:
+        return spec, rendered, {**record, "reason": "Explicit author line breaks are preserved"}
+    if len(lines) < 2 or len(list(lines.values())[-1]) != 1:
+        return spec, rendered, {**record, "reason": "No automatic final one-word orphan"}
+    font, _ = typography.load_font(spec, asset_root)
+    _, right, _, left = typography._padding(spec["padding"])
+    maximum = spec["size"][0] - left - right
+    tracking = spec["tracking"]
+    tokens = spec["text"].split()
+    count = len(lines)
+    target = typography.text_width(" ".join(tokens), font, tracking) / count
+
+    @lru_cache(maxsize=None)
+    def partition(first, remaining):
+        if remaining == 1:
+            if len(tokens) - first < 2:
+                return None
+            line = " ".join(tokens[first:])
+            width = typography.text_width(line, font, tracking)
+            return ((width - target) ** 2, (line,)) if width <= maximum else None
+        best = None
+        for last in range(first + 1, len(tokens)):
+            # One token for each intermediate line, then at least two on last.
+            if len(tokens) - last < remaining:
+                continue
+            line = " ".join(tokens[first:last])
+            width = typography.text_width(line, font, tracking)
+            if width > maximum:
+                continue
+            tail = partition(last, remaining - 1)
+            if tail is None:
+                continue
+            candidate = ((width - target) ** 2 + tail[0], (line, *tail[1]))
+            if best is None or candidate < best:
+                best = candidate
+        return best
+
+    result = partition(0, count)
+    if result is None:
+        raise ValueError("The body paragraph leaves a final one-word orphan with no fitting same-size reflow; recompose its box or authorize different copy")
+    definition = {**spec, "text": "\n".join(result[1])}
+    raster = typography.render_type(definition, frame=0, fps=24, asset_root=asset_root)
+    return definition, raster, {**record, "status": "balanced_line_breaks",
+        "lines": list(result[1]), "normalized_copy_preserved": " ".join(definition["text"].split()) == " ".join(spec["text"].split()),
+        "reason": "Whole-word line breaks balance an automatically wrapped final one-word orphan"}
+
+
 class Composition:
     def __init__(self, size, profile, modules, directory, identity):
         self.size, self.profile, self.modules = size, profile, modules
@@ -350,6 +410,9 @@ class Composition:
                     raise
         if plane is None:
             raise ValueError(f"{identity}: exact copy does not fit at a useful size; shorten authorized copy or recompose")
+        paragraph = None
+        if role == "text":
+            spec, plane, paragraph = balance_paragraph(spec, plane, self.modules["type"], self.directory)
         self.canvas.alpha_composite(plane, (x, y))
         mask = Image.new("L", self.size); mask.paste(plane.getchannel("A"), (x, y))
         mask_path = self.directory / "masks" / (self.identity + "-" + identity + ".png")
@@ -366,9 +429,11 @@ class Composition:
                 content = word["text"]
                 spans.append(f'<tspan x="{x+word["box"][0]:.6f}" y="{y+top+ascent:.6f}">{escape(content)}</tspan>')
         self.nodes.append(f'<text id="{escape(identity)}" font-family="{escape(font["family"])}" font-size="{pixels}" letter-spacing="{skin["tracking"]}" fill="{_svg_color(self.ink)}" xml:space="preserve">{" ".join(spans)}</text>')
-        item = {"id": identity, "text": text, "font_role": role, "font_sha256": font["sha256"],
+        item = {"id": identity, "text": spec["text"], "font_role": role, "font_sha256": font["sha256"],
                 "position": [x, y], "spec": spec, "mask": record(mask_path, self.directory),
                 "words": deepcopy(plane.info["words"]), "line_count": plane.info["line_count"]}
+        if paragraph is not None:
+            item["paragraph_layout"] = paragraph
         self.type_records.append(item)
         return item
 
@@ -658,7 +723,7 @@ def build_package(brief, look_profile, output_dir, *, motion_skill=None):
             "static_scope": "Motion personality informs frozen directional geometry. Sound settings are retained as matching-film identity metadata; this still-only package generates no audio, timing schedule or shot formula.",
             "hero": {"original": record(hero, stage), "rights": hero_rights, "color_handling": color_handling,
                 "embedded_text_inventory": data["hero"].get("visible_text", []), "inventory_basis": "explicit author declaration" if "visible_text" in data["hero"] else "assumed empty for the supplied original hero; verify visually", "person_evidence": person_evidence,
-                "rights_archive": "Original external style/rights/context evidence remains at the explicitly recorded paths" if person_evidence else "Original procedural hero declaration is bundled"},
+                "rights_archive": "Original external style/rights/context evidence remains at the explicitly recorded paths" if person_evidence else "Object hero source and rights declaration are bundled"},
             "craft": deepcopy(profile["craft"]), "companion": {"path": str(companion), "modules": {key: {"path": str(Path(module.__file__).resolve()), "sha256": sha(module.__file__)} for key, module in modules.items()}},
             "generator": {"path": str(Path(__file__).resolve()), "sha256": sha(__file__)}, "seed": SEED,
             "manual_review": {"status": "not_performed", "required": ["Read every saved 168×94 concept without zooming", "Compare all three propositions and one-hero hierarchy", "Inspect the native flyer, exact logo and all visible copy", "Verify actual source rights and any factual claims"]},
