@@ -1,0 +1,4633 @@
+{
+  "schema": "documentary-branch-file-manifest/1",
+  "base_commit": "0c5132503e14d6236927a82a00e51cb7671c0372",
+  "head_branch": "documentary-integration",
+  "scope": "Complete branch changes relative to the recorded main commit, including this manifest; statuses use Git name-status with rename detection disabled.",
+  "file_count": 1156,
+  "files": [
+    {
+      "status": "A",
+      "path": ".gitattributes"
+    },
+    {
+      "status": "M",
+      "path": ".gitignore"
+    },
+    {
+      "status": "A",
+      "path": "CHANGELOG.md"
+    },
+    {
+      "status": "M",
+      "path": "README.md"
+    },
+    {
+      "status": "M",
+      "path": "SOURCE_NOTES.md"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/README.md"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/check_restore.py"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/film-parts.json"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-a/film.mp4.part-001"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-a/film.mp4.part-002"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-a/film.mp4.part-003"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-a/film.mp4.part-004"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-a/film.mp4.part-005"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-a/film.mp4.part-006"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-a/film.mp4.part-007"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-b/film.mp4.part-001"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-b/film.mp4.part-002"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-b/film.mp4.part-003"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-b/film.mp4.part-004"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-b/film.mp4.part-005"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-b/film.mp4.part-006"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/parts/tier-b/film.mp4.part-007"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/restore_films.py"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/validation/restore-checks.json"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/validation/restored-films.json"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/validation/section14-preservation.json"
+    },
+    {
+      "status": "A",
+      "path": "acceptance-packaging/validation/section15-preservation.json"
+    },
+    {
+      "status": "A",
+      "path": "assets/fonts/Lato-Bold.ttf"
+    },
+    {
+      "status": "A",
+      "path": "assets/fonts/Lato-Regular.ttf"
+    },
+    {
+      "status": "A",
+      "path": "assets/fonts/OpenSans-CondBold.ttf"
+    },
+    {
+      "status": "A",
+      "path": "assets/fonts/Yrsa-Bold.ttf"
+    },
+    {
+      "status": "A",
+      "path": "assets/fonts/catalog.json"
+    },
+    {
+      "status": "A",
+      "path": "assets/fonts/notices/Lato-copyright.txt"
+    },
+    {
+      "status": "A",
+      "path": "assets/fonts/notices/OpenSans-Debian-copyright.txt"
+    },
+    {
+      "status": "A",
+      "path": "assets/fonts/notices/OpenSans-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "assets/fonts/notices/Yrsa-copyright.txt"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/LICENSES.md"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ambience/fs-329533-room-tone-in-an-apartment-livi.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ambience/fs-329569-roomtone-bedroom-yew.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ambience/fs-426767-apartment-room-tone-wav.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/click/fs788933.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/click/kenney-interface-click-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/click/kenney-interface-select-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/click/kenney-interface-select-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/click/kenney-interface-select-003.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/click/kenney-interface-tick-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/click/kenney-interface-toggle-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/click/kenney-interface-toggle-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ding/fs-349504-triangle-open-04.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ding/fs-571513-soft-notifications-bell-ding-d.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ding/fs-634690-lil-pip.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ding/kenney-interface-bong-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ding/kenney-interface-confirmation-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ding/kenney-interface-confirmation-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ding/kenney-interface-confirmation-003.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ding/kenney-interface-glass-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ding/kenney-interface-glass-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/glitch/fs-144546-touchs-wav.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/glitch/fs-339521-vhs-rewind-forward-and-eject.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/glitch/fs-402451-fast-forward.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/glitch/kenney-interface-glitch-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/glitch/kenney-sci-computernoise-000.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/glitch/kenney-sci-computernoise-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/glitch/kenney-sci-computernoise-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/fs-177242-cinematic-impact.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/fs-222517-dramatic-hit.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/fs-347561-micheal-bay-hit.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/fs524817.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/fs745291.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/kenney-impact-impactpunch-heavy-000.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/kenney-impact-impactpunch-heavy-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/kenney-impact-impactsoft-heavy-000.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/kenney-impact-impactsoft-heavy-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/kenney-sci-lowfrequency-explosion-000.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/impact/kenney-sci-lowfrequency-explosion-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/inventory.json"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/kit/click.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/kit/impact.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/kit/pop.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/kit/riser.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/kit/tick.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/kit/whoosh.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/fs-258269-mouth-pop.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/fs-447910-plop.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/fs-467951-ui-button-click.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/fs-514833-user-interface-menu-sounds-wav.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/fs-824189-pop-in-sfx.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/fs202230.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/fs323738.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/fs527522.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/kenney-interface-drop-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/kenney-interface-drop-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/kenney-interface-drop-003.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/kenney-interface-maximize-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/kenney-interface-maximize-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/kenney-interface-pluck-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/pop/kenney-interface-pluck-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/fs-174363-rewind.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/fs-396160-scary-hits-risers-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/fs-396161-scary-hits-risers-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/fs-464250-echo-chromatic-riser-wav.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/fs-685256-riser-sound-effect-short-wav.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/fs867126.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/kenney-digital-phaserup1.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/kenney-digital-phaserup2.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/kenney-digital-phaserup3.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/kenney-digital-powerup1.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/kenney-digital-powerup2.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/riser/kenney-digital-powerup3.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/tick/fs384187.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/tick/fs528561.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/tick/fs721514.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/fs-683096-woosh.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/fs-702773-swipe-wav.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/fs-786514-swoosh-v2.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/fs-816262-broomstick-whoosh-3-quiet-okm1.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/fs-850347-swipe-various.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/fs-856168-cyberpunk-glitch-hologram-tran.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/kenney-interface-maximize-005.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/kenney-interface-maximize-006.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/kenney-interface-minimize-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/kenney-interface-minimize-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/kenney-interface-scroll-001.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/transition/kenney-interface-scroll-002.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/typing/fs-323432-typing.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/typing/fs-416777-digital-typing-wav.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/typing/fs-447909-keyboard-typing.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/typing/fs-511418-data-reveal-sound.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/typing/fs-79388-keyboard-typing-wav.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-digital-pepsound1.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-digital-pepsound2.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-digital-pepsound3.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-digital-threetone1.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-digital-threetone2.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-digital-twotone1.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-digital-twotone2.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-ui-rollover1.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-ui-rollover2.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-ui-rollover3.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/ui-blip/kenney-ui-rollover4.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/whoosh/fs-127197-fast-simple-chop-5-aif.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/whoosh/fs-169867-swoosh.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/whoosh/fs-264777-swoosh.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/whoosh/fs-683101-quick-woosh.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/whoosh/fs393811.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/whoosh/fs810485.ogg"
+    },
+    {
+      "status": "A",
+      "path": "assets/sfx/cc0/whoosh/fs830856.ogg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/README.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/ACCEPTANCE.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/PROOF_INDEX.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/independent-audio-audit.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/independent-audio-audit.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/independent-final-export-audit.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/independent-final-export-audit.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale-audio/audio-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/SELF_SCORE.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/audio-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/brand_board.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/cache-removal.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/composition-overview.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/defects/chart-read-hold-recheck.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/defects/manifest.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/defects/native-frame-000631.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/encode.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/final-design-validation.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/flyer.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/frames/frame_000020.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/frames/frame_000204.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/frames/frame_000240.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/frames/frame_000638.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/frames/frame_000810.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/frames/frame_001000.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/frames/frame_001427.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/look_profile.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/loudness.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/native-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/offline-execution.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/packaging-report.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/reviewed-shot-ledger.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/self-score.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/thumbnail-168x94.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/thumbnail-concepts-168x94.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/thumbnail-concepts.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/northvale/thumbnail.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/production-freeze.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/root-inspection-journal.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/source-publication.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate-audio/audio-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/SELF_SCORE.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/audio-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/brand_board.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/cache-removal.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/composition-overview.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/README.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/early-coverage-check.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/evidence.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000103.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000105.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000630.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000631.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000633.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000103.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000105.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000630.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000631.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000633.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/viewed-journal.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/encode.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/final-design-validation.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/flyer.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/frames/frame_000020.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/frames/frame_000204.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/frames/frame_000240.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/frames/frame_000638.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/frames/frame_000810.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/frames/frame_001000.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/frames/frame_001427.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/look_profile.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/loudness.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/native-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/offline-execution.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/packaging-report.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/reviewed-shot-ledger.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/self-score.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/thumbnail-168x94.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/thumbnail-concepts-168x94.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/thumbnail-concepts.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/acceptance/voltcrate/thumbnail.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/assets/REQUEST.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/assets/voice/narration.flac"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/assets/voice/timing.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/author_voice_fixture.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/bind_review.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/brand_comparison.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/brand_comparison.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/brands/northvale/NOTICE.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/brands/northvale/brand_kit.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/brands/northvale/logo.svg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/brands/voltcrate/NOTICE.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/brands/voltcrate/brand_kit.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/brands/voltcrate/logo.svg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/brief.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/demo_art.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/demo_audio.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/demo_plan.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/export_demo.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/notices/FLITE-DEBIAN-COPYRIGHT.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/notices/VOICE-PROVENANCE.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/research/sources.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/run_demo.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/run_offline.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/script.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-demo/verify_audio.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/README.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/README.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/SECTION14_ACCEPTANCE.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/SECTION15_ACCEPTANCE.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/independent-static-acceptance.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/offline-harness-self-test.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-source-snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/assets/voice/northline-narration.flac"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/assets/voice/script.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/assets/voice/timing.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/audio_demo.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/blender_plates.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/blender_scene.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/brief.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/demo_art.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/demo_plan.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/notices/FLITE-DEBIAN-COPYRIGHT.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/notices/FLITE-VOICE-PROVENANCE.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/run_demo.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/examples/documentary-grade-demo/script.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/align_words.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/asset_manifest.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/choreography_test.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/__init__.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/__main__.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/cli.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/components.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/easing.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVu-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVuSans.ttf"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVuSerif-Bold.ttf"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/examples/build_example.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/finishing.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/renderer.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/textures.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/compositor/typography.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/detect_environment.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/extract_review_evidence.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/media_tools.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/mix_audio.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/plan_timing.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/prepare_cutouts.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/quality_metrics.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/quality_triage.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/render_scene.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/sfx_kit.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/timing_test.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/validate_choreography.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/validate_shot_design.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/validate_style_mode.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/validate_timeline.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/render-sources/skills/direct-mental-world-motion/scripts/world_lookup.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/review-tools/build_review_ledger.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/review-tools/measure_final_movie.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section14-artifacts.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15-integration.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/README.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/review-tools/package_section15.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/review-tools/prepare_section15_annotations.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/review-tools/record_section15_observations.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/section15-artifacts.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/section15-final-verification.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-boundary-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-observations.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-triage.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-triage.triage/annotations_snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-triage.triage/commands.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-triage.triage/decode_pts.jsonl"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-triage.triage/ffmpeg.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-triage.triage/ffmpeg_version.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-triage.triage/frame_metrics.jsonl"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-triage.triage/manifest_snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a-section15-triage.triage/probe.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/audio-buses/ambience.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/audio-buses/sfx.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/audio-buses/sub.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000111.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000112.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000113.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000114.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000115.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000116.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000117.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000118.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000232.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000233.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000234.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/frames/frame_000235.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/evidence/index.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S01.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S02.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S03.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S04.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S05.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S06.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S07.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S08.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S09.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S10.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S11.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/masks/S12.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/section15-annotations.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-a/review/sfx-cues.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-boundary-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-observations.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-triage.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-triage.triage/annotations_snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-triage.triage/commands.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-triage.triage/decode_pts.jsonl"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-triage.triage/ffmpeg.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-triage.triage/ffmpeg_version.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-triage.triage/frame_metrics.jsonl"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-triage.triage/manifest_snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b-section15-triage.triage/probe.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/audio-buses/ambience.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/audio-buses/sfx.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/audio-buses/sub.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000111.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000112.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000113.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000114.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000115.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000116.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000117.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000118.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000232.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000233.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000234.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/frames/frame_000235.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/evidence/index.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S01.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S02.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S03.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S04.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S05.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S06.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S07.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S08.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S09.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S10.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S11.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/masks/S12.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/section15-annotations.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/section15/tier-b/review/sfx-cues.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/shared-audio/ambience.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/shared-audio/index.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/shared-audio/mix_master.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/shared-audio/mix_premaster.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/shared-audio/music.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/shared-audio/sfx.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/shared-audio/voice.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/SUMMARY.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/choreography.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/extra-validation.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/flyer-brand-engine.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/flyer-unittest-selection.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/flyer-unittest.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/motion-brand-engine.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/motion-unittest-selection.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/motion-unittest.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/offline-harness.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/results.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/source-snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/source-verification.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section14/timing.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/SUMMARY.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/choreography.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/commands.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/flyer-brand-engine.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/flyer-skill-metadata.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/flyer-unittest-results.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/flyer-unittest-selection.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/flyer-unittest.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/independent-audit.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/motion-brand-engine.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/motion-skill-metadata.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/motion-unittest-results.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/motion-unittest-selection.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/motion-unittest.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/offline-harness-results.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/offline-harness-selection.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/offline-harness.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/progress.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/results.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/run_section15_regression.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/source-snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/source-verification.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/test-artifacts.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/timing.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/art-direction.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/art-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio-score/score.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio-source/source-report.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio-summary.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/demo-audio.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/000_ffmpeg_version.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/001_decode_voice.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/002_decode_music.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/003_decode_sfx.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/004_decode_ambience.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/005_decode_sub.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/006_voice_stem.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/007_music_ducked_stem.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/008_sfx_with_sub_stem.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/009_ambience_stem.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/010_sum_stems.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/011_loudnorm_first_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/012_loudnorm_second_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/013_pcm_ebur128_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/014_aac_encode_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/015_aac_ebur128_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/016_aac_full_decode_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/017_sum_stems.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/logs/018_reconstruct_master.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/audio/mix_report.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S01-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S01-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S01-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S02-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S02-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S02-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S03-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S03-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S03-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S04-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S04-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S04-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S05-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S05-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S05-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S06-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S06-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S06-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S07-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S07-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S07-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S08-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S08-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S08-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S09-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S09-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S09-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S10-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S10-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S10-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S11-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S11-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S11-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S12-blender.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S12-input.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/S12-render.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/checkpoint.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/blender-evidence/plates.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/boundary-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/brief.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/choreography.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/contact-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/demo-plan.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/environment.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/final-reviewed-ledger.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/final-validation.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/manual-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/master/finishing.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/master/render_manifest.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/movie-measurement/audio_ebur128.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/movie-measurement/full_decode.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/movie-measurement/report.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/plan-validation.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/project-state.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/annotations.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/audio-buses/ambience.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/audio-buses/sfx.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/audio-buses/sub.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/boundaries/boundary_samples_00001.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/boundaries/boundary_samples_00004.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/boundaries/boundary_samples_00007.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/boundaries/boundary_samples_00010.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/full_shots/shot_00007_page_00001.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/full_shots/shot_00007_page_00002.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/full_shots/shot_00007_page_00003.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/full_shots/shot_00011_page_00001.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/full_shots/shot_00011_page_00002.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/overview/overview_00001.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/shots/shot_samples_00001.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/shots/shot_samples_00005.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/contact-sheets/shots/shot_samples_00009.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/evidence-index.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/extraction-audit/commands.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/extraction-audit/decode_audit.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/extraction-audit/ffmpeg.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/extraction-audit/ffmpeg_version.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/extraction-audit/ffprobe.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/extraction-audit/manifest_snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/extraction-audit/selection_filter.ffscript"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S01.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S02.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S03.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S04.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S05.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S06.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S07.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S08.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S09.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S10.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S11.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/masks/S12.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/report.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/self-score.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/sfx-cues-source.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/sfx-cues.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/triage.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/triage.triage/annotations_snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/triage.triage/commands.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/triage.triage/decode_pts.jsonl"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/triage.triage/ffmpeg.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/triage.triage/ffmpeg_version.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/triage.triage/frame_metrics.jsonl"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/triage.triage/manifest_snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/review/triage.triage/probe.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/samples/frame-000012.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/samples/frame-000127.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/samples/frame-000249.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/scene-tier-a.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/scene.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/script.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/self-score-reviewed.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/sfx-events.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/shot-ledger.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/style-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/timing-plan.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-a/word-timing.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b-master-isolation.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b-prepare-isolation.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b-preview-isolation.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/art-direction.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/art-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio-score/score.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio-source/source-report.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio-summary.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/demo-audio.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/000_ffmpeg_version.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/001_decode_voice.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/002_decode_music.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/003_decode_sfx.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/004_decode_ambience.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/005_decode_sub.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/006_voice_stem.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/007_music_ducked_stem.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/008_sfx_with_sub_stem.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/009_ambience_stem.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/010_sum_stems.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/011_loudnorm_first_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/012_loudnorm_second_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/013_pcm_ebur128_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/014_aac_encode_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/015_aac_ebur128_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/016_aac_full_decode_1.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/017_sum_stems.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/logs/018_reconstruct_master.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/audio/mix_report.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/boundary-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/brief.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/choreography.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/contact-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/demo-plan.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/environment.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/final-reviewed-ledger.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/final-validation.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/manual-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/master/finishing.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/master/render_manifest.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/movie-measurement/audio_ebur128.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/movie-measurement/full_decode.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/movie-measurement/report.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/plan-validation.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/project-state.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/annotations.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/audio-buses/ambience.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/audio-buses/sfx.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/audio-buses/sub.wav"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/boundaries/boundary_samples_00001.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/boundaries/boundary_samples_00004.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/boundaries/boundary_samples_00007.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/boundaries/boundary_samples_00010.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/full_shots/shot_00007_page_00001.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/full_shots/shot_00007_page_00002.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/full_shots/shot_00007_page_00003.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/full_shots/shot_00011_page_00001.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/full_shots/shot_00011_page_00002.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/overview/overview_00001.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/shots/shot_samples_00001.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/shots/shot_samples_00005.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/contact-sheets/shots/shot_samples_00009.jpg"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/evidence-index.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/extraction-audit/commands.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/extraction-audit/decode_audit.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/extraction-audit/ffmpeg.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/extraction-audit/ffmpeg_probe.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/extraction-audit/ffmpeg_version.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/extraction-audit/manifest_snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/extraction-audit/selection_filter.ffscript"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S01.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S02.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S03.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S04.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S05.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S06.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S07.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S08.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S09.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S10.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S11.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/masks/S12.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/report.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/self-score.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/sfx-cues-source.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/sfx-cues.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/triage.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/triage.triage/annotations_snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/triage.triage/commands.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/triage.triage/decode_pts.jsonl"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/triage.triage/ffmpeg.log"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/triage.triage/ffmpeg_version.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/triage.triage/frame_metrics.jsonl"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/triage.triage/manifest_snapshot.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/review/triage.triage/probe.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/samples/frame-000012.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/samples/frame-000127.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/samples/frame-000249.png"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/scene.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/script.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/self-score-reviewed.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/sfx-events.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/shot-ledger.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/small-preview-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/style-review.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/timing-plan.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/acceptance/tier-b/word-timing.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/art-direction.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/assets/voice/northline-narration.flac"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/assets/voice/script.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/assets/voice/timing.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/audio_demo.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/blender_plates.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/blender_scene.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/brief.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/demo_art.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/demo_plan.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/expected-outputs.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/notices/FLITE-DEBIAN-COPYRIGHT.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/notices/FLITE-VOICE-PROVENANCE.md"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/run_demo.py"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/scene.json"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/script.txt"
+    },
+    {
+      "status": "A",
+      "path": "examples/documentary-grade-demo/shot-ledger.json"
+    },
+    {
+      "status": "A",
+      "path": "requirements-tier-b.txt"
+    },
+    {
+      "status": "M",
+      "path": "skills/design-mental-world-flyers/SKILL.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/design-mental-world-flyers/agents/openai.yaml"
+    },
+    {
+      "status": "A",
+      "path": "skills/design-mental-world-flyers/references/asset-sourcing.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/design-mental-world-flyers/references/brand-framework.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/design-mental-world-flyers/references/composition-variety.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/design-mental-world-flyers/references/directing-core.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/design-mental-world-flyers/references/documentary-thumbnail-and-poster.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/design-mental-world-flyers/references/flyer-layout-manifest.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/design-mental-world-flyers/references/fresh-artwork-and-approved-style.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/design-mental-world-flyers/references/production-qa.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/design-mental-world-flyers/references/shot-specification.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/design-mental-world-flyers/references/still-finishing.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/design-mental-world-flyers/references/style-modes.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/design-mental-world-flyers/references/youtube-thumbnail.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/design-mental-world-flyers/scripts/brand_engine_test.cjs"
+    },
+    {
+      "status": "A",
+      "path": "skills/design-mental-world-flyers/scripts/check_thumbnail.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/design-mental-world-flyers/scripts/finish_still.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/design-mental-world-flyers/scripts/make_thumbnail.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/design-mental-world-flyers/tests/test_documentary_packaging.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/design-mental-world-flyers/tests/test_finish_still.py"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/SKILL.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/agents/openai.yaml"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/asset-sourcing.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/brand-framework.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/brand-look-system.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/chapter-and-title-system.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/choreography-schema.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/compositor.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/directing-core.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/documentary-components.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/documentary-grade.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/documentary-recipe.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/documentary-writing.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/final-export-evidence.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/finishing-and-delivery.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/html-plates.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/kinetic-data-craft.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/production-qa.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/production-tiers.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/quality-triage.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/reference-led-direction.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/reference-study.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/remotion-production.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/shorts-cutdowns.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/shot-specification.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/sound-design.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/style-modes.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/threejs-plates.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/timing-cli.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/tool-routing.md"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/references/transition-grammar.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/references/voice-recording-guide.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/schemas/documentary-look-profile.schema.json"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/align_words.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/asset_manifest.py"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/scripts/brand_engine_test.cjs"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/build_look_profile.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/cc0_sfx.py"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/scripts/choreography_test.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/__init__.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/__main__.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/cli.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/components.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/easing.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/README.md"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVu-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVuSans.ttf"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVuSerif-Bold.ttf"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/build_example.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/scene.json"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/finishing.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/legacy_defaults.json"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/render_parallel.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/renderer.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/textures.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/compositor/typography.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/detect_environment.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/documentary_pipeline.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/export_native_plate.py"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/scripts/extract_review_evidence.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/finish_edit.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/look_profile.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/make_brand_grade.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/make_documentary_score.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/media_tools.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/mix_audio.py"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/scripts/plan_timing.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/prepare_cutouts.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/quality_metrics.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/quality_triage.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/render_brand_board.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/render_scene.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/sfx_kit.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/sound_profile.py"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/scripts/timing_test.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/validate_look_profile.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/scripts/validate_style_mode.py"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/scripts/validate_timeline.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_alignment.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_asset_manifest.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_audio_mix.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_blender_plates.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_brand_grade.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_cc0_selection.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_components.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_compositor_io.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_compositor_render.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_cutouts.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_demo_audio.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_demo_pipeline.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_audio_review.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_demo.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_export.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_pipeline.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_readability.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_score.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_environment.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_finish_edit.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_finishing.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_look_profile.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_media_tools.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_native_plate.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_profile_render.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_quality_metrics.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_quality_triage.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_render_parallel.py"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/tests/test_review_evidence.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_sfx.py"
+    },
+    {
+      "status": "M",
+      "path": "skills/direct-mental-world-motion/tests/test_shot_design.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_sound_profile.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_style_mode.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_timing_alignment.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_title_components.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_verify_loop.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_video_fallback.py"
+    },
+    {
+      "status": "A",
+      "path": "skills/direct-mental-world-motion/tests/test_voice_guide.py"
+    },
+    {
+      "status": "A",
+      "path": "tests/repository_guard.py"
+    },
+    {
+      "status": "A",
+      "path": "tests/test_brand_single_source.py"
+    },
+    {
+      "status": "A",
+      "path": "tests/test_cc0_inventory.py"
+    },
+    {
+      "status": "A",
+      "path": "tests/test_documentary_review_binding.py"
+    },
+    {
+      "status": "A",
+      "path": "tests/test_no_connectors.py"
+    },
+    {
+      "status": "A",
+      "path": "tests/test_thumbnail_legibility.py"
+    },
+    {
+      "status": "A",
+      "path": "tests/test_vendored_notices.py"
+    },
+    {
+      "status": "A",
+      "path": "third_party/licenses/Barty-Bart-motion-graphics-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "third_party/licenses/CloudAI-X-threejs-skills-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "third_party/licenses/HeyGen-hyperframes-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "third_party/licenses/iart-data-animation-skills-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "third_party/licenses/iart-kinetic-typography-skills-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "third_party/licenses/iart-motion-design-skills-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "third_party/licenses/iart-motion-skills-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "third_party/licenses/kajisho5-ffmpeg-skill-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "third_party/licenses/openai-whisper-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "third_party/licenses/vyralcontent-content-skills-LICENSE.txt"
+    },
+    {
+      "status": "A",
+      "path": "tools/README.md"
+    },
+    {
+      "status": "A",
+      "path": "tools/run_offline_acceptance.py"
+    },
+    {
+      "status": "A",
+      "path": "tools/test_offline_acceptance.py"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/changed-files.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-audit/prior-upgrade-and-sources-audit.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-audit/prior-upgrade-and-sources-audit.md"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/README.md"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-local-links-final.result.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-local-links-final.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-local-links-final.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-local-links.result.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-local-links.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-local-links.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-proof-copies-final.result.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-proof-copies-final.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-proof-copies-final.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-proof-copies.result.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-proof-copies.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/documentation-proof-copies.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/summary.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/test_no_connectors-final.result.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/test_no_connectors-final.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/test_no_connectors-final.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/test_no_connectors.result.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/test_no_connectors.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/test_no_connectors.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/test_vendored_notices.result.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/test_vendored_notices.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/final-publication-checks/test_vendored_notices.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/README.md"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/brand_comparison.jpg"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/brand_comparison.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/northvale/audio-review.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/northvale/cache-removal.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/northvale/execution.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/northvale/export-index.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/northvale/frame_000105.png"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/northvale/frame_000260.png"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/northvale/frame_000981.png"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/northvale/frame_001055.png"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/northvale/offline.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/northvale/partial-native-review.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/production-freeze.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/retained-files.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/voltcrate/audio-review.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/voltcrate/cache-removal.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/voltcrate/execution.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/voltcrate/export-index.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/voltcrate/frame_000066.png"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/voltcrate/frame_000260.png"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/voltcrate/frame_000965.png"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/voltcrate/frame_001055.png"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/voltcrate/offline.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/first-render/voltcrate/partial-native-review.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/README.md"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/archive.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/cc0-inventory.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/cc0-inventory.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/cc0-inventory.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/flyer-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/flyer-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/flyer-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/flyer-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/flyer-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/flyer-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/flyer-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/flyer-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/flyer-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-choreography.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-choreography.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-choreography.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-tested-files.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-timing.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-timing.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-timing.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-unittest-receipt.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/motion-unittest.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/offline-harness.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/offline-harness.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/offline-harness.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/publication.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/remainder-summary.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-2/section0-policy-checks.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/README.md"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/flyer-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/flyer-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/flyer-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/flyer-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/flyer-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/flyer-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/flyer-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/flyer-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/flyer-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-choreography.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-choreography.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-choreography.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-timing.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-timing.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-timing.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/motion-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/offline-harness.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/offline-harness.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/offline-harness.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/publication.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/repository-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/repository-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/repository-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/representative-sequence-offline.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/sequence-frame-hashes.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/sequence-verification.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3/summary.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/README.md"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/flyer-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/flyer-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/flyer-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/flyer-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/flyer-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/flyer-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/flyer-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/flyer-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/flyer-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-choreography.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-choreography.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-choreography.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-timing.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-timing.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-timing.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/motion-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/offline-harness.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/offline-harness.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/offline-harness.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/repository-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/repository-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/repository-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-3a/summary.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/README.md"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/flyer-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/flyer-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/flyer-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/flyer-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/flyer-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/flyer-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/flyer-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/flyer-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/flyer-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/independent-packaging-checks.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-choreography.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-choreography.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-choreography.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-timing.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-timing.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-timing.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/motion-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/offline-harness.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/offline-harness.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/offline-harness.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/publication.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/repository-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/repository-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/repository-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/summary.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-4/visual-review.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/README.md"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/archive.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/flyer-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/flyer-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/flyer-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/flyer-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/flyer-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/flyer-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/flyer-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/flyer-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/flyer-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-choreography.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-choreography.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-choreography.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-timing.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-timing.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-timing.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/motion-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/offline-harness.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/offline-harness.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/offline-harness.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/repository-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/repository-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/repository-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-attempt-1/summary.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/README.md"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/flyer-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/flyer-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/flyer-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/flyer-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/flyer-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/flyer-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/flyer-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/flyer-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/flyer-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-choreography.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-choreography.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-choreography.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-timing.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-timing.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-timing.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/motion-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/offline-harness.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/offline-harness.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/offline-harness.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/repository-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/repository-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/repository-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5-final/summary.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/README.md"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/archive.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/flyer-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/flyer-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/flyer-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/flyer-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/flyer-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/flyer-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/flyer-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/flyer-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/flyer-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-brand-engine.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-brand-engine.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-brand-engine.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-choreography.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-choreography.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-choreography.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-metadata.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-metadata.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-metadata.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-timing.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-timing.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-timing.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/motion-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/offline-harness.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/offline-harness.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/offline-harness.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/publication.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/repository-unittest.json"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/repository-unittest.stderr.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/repository-unittest.stdout.log"
+    },
+    {
+      "status": "A",
+      "path": "validation/documentary-integration/section-5/summary.json"
+    }
+  ]
+}

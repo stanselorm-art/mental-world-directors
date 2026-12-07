@@ -1,0 +1,20 @@
+{
+  "schema": "documentary-partial-native-coverage-check/1",
+  "status": "exact_assigned_coverage_verified",
+  "scope": "Mechanical integrity and required-state coverage only; not a final craft gate and not proof that image content was viewed. The separate authored journal records viewing.",
+  "notes_sha256": "18a9b196ee7f80dec226bc18d9c98bb73a119e07f7c4fb648a4f5ffb20b9693a",
+  "index_sha256": "c6a0cceacf1fb7bfe41ab621da2f70e755901f2fe76048fe8e13f9ae104971ff",
+  "native_frame_count": 194,
+  "shot_count": 25,
+  "boundary_count": 24,
+  "failed_shots": [
+    "S04",
+    "S22"
+  ],
+  "failed_boundaries": [
+    "B03",
+    "B21"
+  ],
+  "listening": "unverified",
+  "continuous_playback": "unverified"
+}

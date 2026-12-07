@@ -1,0 +1,245 @@
+{
+  "schema": "documentary-self-score/1",
+  "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+  "status": "target_not_met_or_unverified",
+  "reviewer": "Documentary integration review team; actual observation sources retained",
+  "categories": [
+    {
+      "category": "Layering/depth",
+      "score": 3,
+      "review_status": "reviewed",
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "inspection_scope": "sampled_native_frames_and_all_shot_composition_overview",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-native-review-complete.json",
+          "sha256": "9fc2540305542c21bcb176d8545a2e5a1a1b41d31991736606482d636bc89be7"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-bound-review/final-design-validation.json",
+          "sha256": "fd6a95d12c9fbf29c2d7f3d7f2b832e306cf41f7e5cff8766f64068f9dd6de81"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/root-inspection-journal.json",
+          "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-composition-overview.json",
+          "sha256": "e9e3c915e991790095acd7eebdf75a57cc3993b6ddd3317131ff4455b9205ead"
+        }
+      ],
+      "observation": "The reviewed PNGs separate information, foreground hero and subordinate context with scale, overlap, paper treatment and depth. The complete fifty-cell overview also shows repeated left-information/right-hero/two-print arrangements. Props are geometric drawings on simulated paper.",
+      "limitation": "The imagery does not attain the photographic cutout richness described in the craft brief, and many compositions share the same arrangement.",
+      "corrective_action": "Author a wider range of spatial and subject interactions, and create or obtain permitted photographic-quality offline assets before claiming the target craft standard."
+    },
+    {
+      "category": "Camera",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "inspection_scope": "sampled_native_frames_only",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-native-review-complete.json",
+          "sha256": "9fc2540305542c21bcb176d8545a2e5a1a1b41d31991736606482d636bc89be7"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-bound-review/final-design-validation.json",
+          "sha256": "fd6a95d12c9fbf29c2d7f3d7f2b832e306cf41f7e5cff8766f64068f9dd6de81"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/root-inspection-journal.json",
+          "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-composition-overview.json",
+          "sha256": "e9e3c915e991790095acd7eebdf75a57cc3993b6ddd3317131ff4455b9205ead"
+        }
+      ],
+      "observation": "Selected native frames show framing changes and separated planes; source and render checks verify the declared camera pipeline. No normal-speed continuous playback was performed.",
+      "limitation": "Smoothness, physical camera feel and sustained depth cannot be certified from selected stills.",
+      "corrective_action": "Watch the exact hashed movie at normal speed, including all camera holds and transitions, before assigning a camera score."
+    },
+    {
+      "category": "Finishing",
+      "score": 4,
+      "review_status": "reviewed",
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "inspection_scope": "sampled_native_frames_and_actual_packaging",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-native-review-complete.json",
+          "sha256": "9fc2540305542c21bcb176d8545a2e5a1a1b41d31991736606482d636bc89be7"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-bound-review/final-design-validation.json",
+          "sha256": "fd6a95d12c9fbf29c2d7f3d7f2b832e306cf41f7e5cff8766f64068f9dd6de81"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/root-inspection-journal.json",
+          "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-composition-overview.json",
+          "sha256": "e9e3c915e991790095acd7eebdf75a57cc3993b6ddd3317131ff4455b9205ead"
+        }
+      ],
+      "observation": "The opened native samples show coherent fine paper grain, restrained green/cream/gold treatment and clean settled paper edges; the actual board, thumbnail and flyer match that treatment.",
+      "limitation": "This score covers visible sampled finishing. It does not certify temporal flicker or every frame.",
+      "corrective_action": "Review normal-speed playback for temporal finishing before approving the whole film."
+    },
+    {
+      "category": "Typography",
+      "score": 3,
+      "review_status": "reviewed",
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "inspection_scope": "sampled_native_states_and_complete_boundary_windows",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-native-review-complete.json",
+          "sha256": "9fc2540305542c21bcb176d8545a2e5a1a1b41d31991736606482d636bc89be7"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-bound-review/final-design-validation.json",
+          "sha256": "fd6a95d12c9fbf29c2d7f3d7f2b832e306cf41f7e5cff8766f64068f9dd6de81"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/root-inspection-journal.json",
+          "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-composition-overview.json",
+          "sha256": "e9e3c915e991790095acd7eebdf75a57cc3993b6ddd3317131ff4455b9205ead"
+        }
+      ],
+      "observation": "Actual native review retained unresolved held-copy findings: S22. The complete observations and frame IDs are in the bound notes; other readable states and transient overlaps remain recorded.",
+      "limitation": "At least one declared reading hold begins before the displayed text has reached a clean, sufficiently contrasted state.",
+      "corrective_action": "Align the reading hold with actual settled glyph pixels and remove highlight/count temporal averaging within that hold, then re-render and re-inspect the exact affected states and full movie."
+    },
+    {
+      "category": "Editing rhythm",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "inspection_scope": "individual_native_boundary_windows_only",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-native-review-complete.json",
+          "sha256": "9fc2540305542c21bcb176d8545a2e5a1a1b41d31991736606482d636bc89be7"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-bound-review/final-design-validation.json",
+          "sha256": "fd6a95d12c9fbf29c2d7f3d7f2b832e306cf41f7e5cff8766f64068f9dd6de81"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/root-inspection-journal.json",
+          "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-composition-overview.json",
+          "sha256": "e9e3c915e991790095acd7eebdf75a57cc3993b6ddd3317131ff4455b9205ead"
+        }
+      ],
+      "observation": "Every extracted boundary frame was inspected, and multiple dense superpositions of ordinary copy and props were documented. The same source narration and fifty-window plan bind both films, but no continuous timed playback was experienced.",
+      "limitation": "Still-frame ordering does not establish the perceived pace, emotional timing or audiovisual rhythm of the full movie.",
+      "corrective_action": "Review continuous playback with audio; simplify dense handoffs and adjust timing only while preserving reading and causal settlement obligations."
+    },
+    {
+      "category": "Sound design",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "inspection_scope": "numeric_audio_and_provenance_checks_only",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/audio-review.json",
+          "sha256": "d99e8602e04ba912de17ec4b6c1e30151901eb5bb6aa0b99a929e2af8cf278be"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/independent-audio-audit.json",
+          "sha256": "2c8bb888fcb46a7feb258045efa8134825677dbd3a6bcb8eb7b5614b207bfa5a"
+        }
+      ],
+      "observation": "Fresh final-AAC loudness, four-stem sample counts, bit-exact PCM graph replay, cue provenance and brand transforms were independently verified. Music, effects and ambience differ between brands. No listening occurred.",
+      "limitation": "Measurement and file differences cannot establish that the score, room or effects sound appropriate.",
+      "corrective_action": "Listen to the exact master and isolated stems on suitable monitoring, inspect every chapter transition and graphic cue, then score sound design."
+    },
+    {
+      "category": "Voice",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "inspection_scope": "written_script_and_numeric_audio_checks_only",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/audio-review.json",
+          "sha256": "d99e8602e04ba912de17ec4b6c1e30151901eb5bb6aa0b99a929e2af8cf278be"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/root-inspection-journal.json",
+          "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db"
+        }
+      ],
+      "observation": "Both versions contain the same committed stock local synthetic narration. Its PCM and timing provenance are verified, and the full written script was read. The available audio route returned that audio input was unsupported, so the reviewer did not hear it.",
+      "limitation": "Naturalness, pronunciation, performance and narrative authority are unverified; this is a stock synthetic fixture.",
+      "corrective_action": "Listen to the full narration and replace or direct it with a suitable permitted local recording if needed, then re-time and re-render affected work."
+    },
+    {
+      "category": "Writing",
+      "score": 4,
+      "review_status": "reviewed",
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "inspection_scope": "complete_written_script_and_fictional_sources_pack",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/script.txt",
+          "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/research/sources.md",
+          "sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/root-inspection-journal.json",
+          "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db"
+        }
+      ],
+      "observation": "The 171-word story establishes a promise, growth, a misleading completion metric, a causal rain/bridge crisis, a dispatcher comparing records, corrective actions and an earned reflective close. Its dates, people and business are explicitly fictional.",
+      "limitation": "This assesses the short fictional written script, not spoken performance or a researched long-form real-company adaptation.",
+      "corrective_action": "Apply fresh factual research and source checking when adapting the director to a real company."
+    },
+    {
+      "category": "Brand fit",
+      "score": 4,
+      "review_status": "reviewed",
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "inspection_scope": "actual_brand_board_packaging_and_seven_matching_film_frame_pairs",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-native-review-complete.json",
+          "sha256": "9fc2540305542c21bcb176d8545a2e5a1a1b41d31991736606482d636bc89be7"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-bound-review/final-design-validation.json",
+          "sha256": "fd6a95d12c9fbf29c2d7f3d7f2b832e306cf41f7e5cff8766f64068f9dd6de81"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/root-inspection-journal.json",
+          "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-composition-overview.json",
+          "sha256": "e9e3c915e991790095acd7eebdf75a57cc3993b6ddd3317131ff4455b9205ead"
+        }
+      ],
+      "observation": "The reviewed board, film samples, thumbnail and flyer consistently use Northvale green/cream/gold, Yrsa serif display, restrained paper texture and its exact N mark. Matching-frame comparison clearly separates this treatment from Voltcrate.",
+      "limitation": "Visual brand fit is reviewed. Audible character and perceived motion personality remain unverified without playback/listening.",
+      "corrective_action": "Review the complete audiovisual master against the same look profile before granting full brand approval."
+    }
+  ],
+  "target": {
+    "minimum_each_category": 4,
+    "met": false
+  },
+  "notice": "No overall Documentary Grade acceptance is assigned. Numeric scores are limited to their stated actual inspection scopes; null is unverified, not zero. The original pipeline rubric remains unchanged; this is a later review supplement."
+}

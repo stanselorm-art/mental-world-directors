@@ -1,0 +1,29 @@
+{
+  "name": "test_vendored_notices",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_vendored_notices.py",
+    "-v"
+  ],
+  "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+  "started_utc": "2026-12-07T13:04:05.894313+00:00",
+  "seconds": 0.658,
+  "returncode": 0,
+  "stdout": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_vendored_notices.stdout.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0
+  },
+  "stderr": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_vendored_notices.stderr.log",
+    "sha256": "36d4745252eb0ea2bb3a5ba3277a1b3e024bb7d4e5fa26bef91db8a442d2bd10",
+    "size_bytes": 1379
+  }
+}

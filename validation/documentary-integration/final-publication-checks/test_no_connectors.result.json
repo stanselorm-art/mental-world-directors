@@ -1,0 +1,29 @@
+{
+  "name": "test_no_connectors",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_no_connectors.py",
+    "-v"
+  ],
+  "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+  "started_utc": "2026-12-07T13:04:05.872767+00:00",
+  "seconds": 31.826,
+  "returncode": 0,
+  "stdout": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_no_connectors.stdout.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0
+  },
+  "stderr": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_no_connectors.stderr.log",
+    "sha256": "19be9b71ec2d42380cde07fad3e43ef66531ba4f227fca83433466004ea850f0",
+    "size_bytes": 1006
+  }
+}

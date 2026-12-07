@@ -1,0 +1,181 @@
+{
+  "schema": "documentary-demo-brand-comparison/1",
+  "status": "comparison_rendered_review_required",
+  "image": {
+    "path": "brand_comparison.jpg",
+    "sha256": "9b06595496e10a442e42346e3d56b83a842038024691252c4eaa2d222b43d427",
+    "size_bytes": 1862780,
+    "size": [
+      1920,
+      4256
+    ]
+  },
+  "projects": [
+    {
+      "brand": "Northvale",
+      "state_sha256": "893fd77f3e5c9b0ac8bfcef08af331033d42c8b99499a07a47201fa66e4c7109",
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "profile_sha256": "675d451637b9a4d05d25130ffa147bd07a6fdcf5a9be961100c3d1ba1799f042"
+    },
+    {
+      "brand": "Voltcrate",
+      "state_sha256": "46efd64f800b741b6730fa3085e876439687bd98c1f56421a199b1ca3af26567",
+      "movie_sha256": "394f0bb1768dba80a644bb4401a7a61466e8d36476c8b7fb3f8b36c25c80454a",
+      "profile_sha256": "a7945a0517ad1580d60f01bbc27601334f275eca842267bdef0c1716507b064b"
+    }
+  ],
+  "pairs": [
+    {
+      "frame": 20,
+      "left": {
+        "frame": 20,
+        "path": "acceptance/northvale/frames/frame_000020.png",
+        "sha256": "35f99b8cecbacd959cf42aa00c8100416d70f2da2caaf3ed8a8698975213c7cf",
+        "size_bytes": 1361595,
+        "width": 1920,
+        "height": 1080,
+        "pts": 10240
+      },
+      "right": {
+        "frame": 20,
+        "path": "acceptance/voltcrate/frames/frame_000020.png",
+        "sha256": "4e472ea318442ea29c9753dc2a04591627ea50f5fc0d6cc16dcd1a4884c144ab",
+        "size_bytes": 2007834,
+        "width": 1920,
+        "height": 1080,
+        "pts": 10240
+      }
+    },
+    {
+      "frame": 204,
+      "left": {
+        "frame": 204,
+        "path": "acceptance/northvale/frames/frame_000204.png",
+        "sha256": "4ca4aa97ff38bdc9180b963a6ad30aea1365e2a08d2c1f4d73bd00853decbb0e",
+        "size_bytes": 1492561,
+        "width": 1920,
+        "height": 1080,
+        "pts": 104448
+      },
+      "right": {
+        "frame": 204,
+        "path": "acceptance/voltcrate/frames/frame_000204.png",
+        "sha256": "c64cd6443ecb20f761c92fc509c3ced3f8702c1c89a431811098693207919f59",
+        "size_bytes": 2047852,
+        "width": 1920,
+        "height": 1080,
+        "pts": 104448
+      }
+    },
+    {
+      "frame": 240,
+      "left": {
+        "frame": 240,
+        "path": "acceptance/northvale/frames/frame_000240.png",
+        "sha256": "edf3064e3063a52fbce077419094a7079b867a9d2dc7c3a3bc61a68bdce24096",
+        "size_bytes": 1337538,
+        "width": 1920,
+        "height": 1080,
+        "pts": 122880
+      },
+      "right": {
+        "frame": 240,
+        "path": "acceptance/voltcrate/frames/frame_000240.png",
+        "sha256": "677b4f4f5a5f0e8906a22d77288e0e8f1afa628346fd32dc87e159d1ecdb811c",
+        "size_bytes": 1868207,
+        "width": 1920,
+        "height": 1080,
+        "pts": 122880
+      }
+    },
+    {
+      "frame": 638,
+      "left": {
+        "frame": 638,
+        "path": "acceptance/northvale/frames/frame_000638.png",
+        "sha256": "7c54af061452462e3c2173ed43fa980a201b3fd48cb22ccc04afcb8756a48100",
+        "size_bytes": 1489437,
+        "width": 1920,
+        "height": 1080,
+        "pts": 326656
+      },
+      "right": {
+        "frame": 638,
+        "path": "acceptance/voltcrate/frames/frame_000638.png",
+        "sha256": "b6b56fd477996ba9ad4e38afa3d3b01e74996e768d88be7f344e4fe4bad63166",
+        "size_bytes": 2000473,
+        "width": 1920,
+        "height": 1080,
+        "pts": 326656
+      }
+    },
+    {
+      "frame": 810,
+      "left": {
+        "frame": 810,
+        "path": "acceptance/northvale/frames/frame_000810.png",
+        "sha256": "af608c4a260173cdd3712b2e32213003be85443b77c9f5e0c86f5788ab76bbeb",
+        "size_bytes": 1310422,
+        "width": 1920,
+        "height": 1080,
+        "pts": 414720
+      },
+      "right": {
+        "frame": 810,
+        "path": "acceptance/voltcrate/frames/frame_000810.png",
+        "sha256": "3288b6a318cbbcf299a269aa270119f575fbf5a4b6a7272858df5f624a9d23a3",
+        "size_bytes": 1771600,
+        "width": 1920,
+        "height": 1080,
+        "pts": 414720
+      }
+    },
+    {
+      "frame": 1000,
+      "left": {
+        "frame": 1000,
+        "path": "acceptance/northvale/frames/frame_001000.png",
+        "sha256": "e8722f6216222a63c2d178f2ec945ec406a797dee236eac7fda4f68ce369cfd0",
+        "size_bytes": 1435987,
+        "width": 1920,
+        "height": 1080,
+        "pts": 512000
+      },
+      "right": {
+        "frame": 1000,
+        "path": "acceptance/voltcrate/frames/frame_001000.png",
+        "sha256": "618ab72b5813330bd57db7cf7819e86b3bf2e4d4e0e7bd9f953c29828f8d0457",
+        "size_bytes": 2032510,
+        "width": 1920,
+        "height": 1080,
+        "pts": 512000
+      }
+    },
+    {
+      "frame": 1427,
+      "left": {
+        "frame": 1427,
+        "path": "acceptance/northvale/frames/frame_001427.png",
+        "sha256": "99c1c6e4219d2f66e1b7972a0d4a7019c3f1619016730e24c999200d002fedba",
+        "size_bytes": 1377334,
+        "width": 1920,
+        "height": 1080,
+        "pts": 730624
+      },
+      "right": {
+        "frame": 1427,
+        "path": "acceptance/voltcrate/frames/frame_001427.png",
+        "sha256": "600b13b28d1bd4525f5b554252e29fe4c49eac2458e5b7bf1ed172a88a27db2d",
+        "size_bytes": 1881971,
+        "width": 1920,
+        "height": 1080,
+        "pts": 730624
+      }
+    }
+  ],
+  "scope": "Matching global frames from two actual encoded films. Native PNGs are retained; reduced cells are navigation images. Verified files and measurements do not establish visual, listening, factual or artistic acceptance.",
+  "source_report": {
+    "sha256": "f81c2ed4f24c3ddd14a4bc429e1be17df3eb3929b22f13c8db4e9f7dac810ac4",
+    "notice": "Exact original report retained with the external full evidence package. Only native-PNG paths are relocated here."
+  }
+}

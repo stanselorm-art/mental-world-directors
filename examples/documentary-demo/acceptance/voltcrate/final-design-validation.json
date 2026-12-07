@@ -1,0 +1,21 @@
+{
+  "status": "invalid",
+  "stage": "final",
+  "scope": "Supplied literal observations, complete selected native-frame coverage and unchanged final gate",
+  "shot_count": 50,
+  "declared_all_prior_pairs": 1225,
+  "boundary_count": 49,
+  "recorded_review_scopes": [
+    "sampled_frames"
+  ],
+  "errors": [
+    "S04: review decision must be pass for its stated scope; failed/unverified/missing reviews are unresolved",
+    "S22: review decision must be pass for its stated scope; failed/unverified/missing reviews are unresolved",
+    "B03: review decision must be pass for its stated scope; failed/unverified/missing reviews are unresolved",
+    "B21: review decision must be pass for its stated scope; failed/unverified/missing reviews are unresolved"
+  ],
+  "visual_quality": "not_certified",
+  "limit": "No rendered-image similarity detector or aesthetic judge is implemented. Declarations and file/hash links cannot prove that the render implements them. Inspect actual images and motion; sampled frames do not establish continuous playback quality.",
+  "movie_sha256": "394f0bb1768dba80a644bb4401a7a61466e8d36476c8b7fb3f8b36c25c80454a",
+  "source_inventory_count": 212
+}

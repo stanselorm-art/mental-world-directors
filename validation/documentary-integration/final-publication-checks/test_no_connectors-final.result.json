@@ -1,0 +1,30 @@
+{
+  "name": "test_no_connectors-final",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_no_connectors.py",
+    "-v"
+  ],
+  "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+  "started_utc": "2026-12-07T13:07:45.084565+00:00",
+  "seconds": 30.329,
+  "returncode": 0,
+  "stdout": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_no_connectors-final.stdout.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0
+  },
+  "stderr": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_no_connectors-final.stderr.log",
+    "sha256": "3478c4209b790338fdf3f7cef9a56cc264af29b06afcd6b472a5ddc15f7d37d1",
+    "size_bytes": 1006
+  },
+  "reason": "Final check after the audit-requested one-label documentation correction. Earlier exact logs remain preserved."
+}

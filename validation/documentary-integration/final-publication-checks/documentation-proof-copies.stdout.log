@@ -1,0 +1,321 @@
+{
+  "scope": "Byte-identical common audit/report aliases and actual preserved defect PNGs; crops compared to exact native RGB rectangles without claiming a new visual inspection.",
+  "checks": [
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/independent-audio-audit.md",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/independent-audio-audit.md",
+      "sha256": "14df4b96c69e7f14a4f44e8ffe8ac238afe83bd9be5636aff7f8cf16fb4ec190",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/independent-audio-audit.json",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/independent-audio-audit.json",
+      "sha256": "2c8bb888fcb46a7feb258045efa8134825677dbd3a6bcb8eb7b5614b207bfa5a",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/independent-final-export-audit.md",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/independent-final-export-audit.md",
+      "sha256": "6be7b2aac38cef551d392ee734c2fde6e99c78f8d489d8e9924c8e7cbfaf6cab",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/independent-final-export-audit.json",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/independent-final-export-audit.json",
+      "sha256": "7cc85d68a96f1b2b2ca4cc8fee91e90181b2d64a7792a5829d49d7c6bbc371d9",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.md",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/source-freeze-and-test-evidence-audit.md",
+      "sha256": "ff8cf94afb8fc3dfaa394994345535695aad69ca8297f5c935b4108cd8f16d52",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.json",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/source-freeze-and-test-evidence-audit.json",
+      "sha256": "22c344b048f53415db0da1edf50ffa517fe3f1231ba50c79a3f450b5560e7693",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/root-inspection-journal.json",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/root-inspection-journal.json",
+      "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/production-freeze.json",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/production-freeze.json",
+      "sha256": "7fcaf4b271942fe1fbdd2bb1cf2c7946471eb7b1fd874080d53fb277c80c0c0a",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/source-publication.json",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/source-publication.json",
+      "sha256": "2828c0917b1057587b13054c3e87dc7420675516207279be2da31f592d76aac5",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale-audio/audio-review.json",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/audio-review.json",
+      "sha256": "d99e8602e04ba912de17ec4b6c1e30151901eb5bb6aa0b99a929e2af8cf278be",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/cache-removal.json",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/cache-removal.json",
+      "sha256": "1ec52b4af256b68d440fbe6335e1f21ad4173c7fd3afc7eb40d0ea4d470d4368",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate-audio/audio-review.json",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/audio-review.json",
+      "sha256": "34024d08caefded34cdf8368db4e92306d20f296182711f00720f79d76bc65cb",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/cache-removal.json",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/cache-removal.json",
+      "sha256": "72c1c97b02053f4d8c0cad7616ec42099363f4ac61038bb8949f8556f85f4340",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000103.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000103.png",
+      "sha256": "447d17781a808a914d358c2f0be3162cc1037f0f28dcde3f8938f50899f3efdc",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000103.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000103.png",
+      "sha256": "dc0523bf07bb495742f227cb658a215671407e99996f2f6fa6856cd544773cac",
+      "exact_unscaled_rgb_crop": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000105.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000105.png",
+      "sha256": "34538a3cfc3016415151da0d056dbbffa23e5326956bbe00f54c702a191bfb24",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000105.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000105.png",
+      "sha256": "37ed0680322c9af3f72507e7cbe19c44dba227fb1eaa857564f155cbec777393",
+      "exact_unscaled_rgb_crop": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000630.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000630.png",
+      "sha256": "e61bd45d8c22955fbb2239f5330dd6ebac30e0d93cbfcf505f590b5ae9b8ee09",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000630.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000630.png",
+      "sha256": "65c9da31e88a584574a9fc949ba476e5e24b73826cf623d30bb9e4ec332363ce",
+      "exact_unscaled_rgb_crop": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000631.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000631.png",
+      "sha256": "f08846a68a08da3a83f93318caac22824db6e4df378672b57ccdfed41021f0d8",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000631.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000631.png",
+      "sha256": "d0942dc2b98604783403f52a20a4979783d78f1225369597387e0d86753f7488",
+      "exact_unscaled_rgb_crop": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000633.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000633.png",
+      "sha256": "96d9f2367f16eeee8cc28e283655b7b278f0d869893c7d47ea28a4cd3179c8d2",
+      "matches": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000633.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000633.png",
+      "sha256": "cc322f90832aeb5bd2596cb8065b50754fc8e0e6f398ee169c7d0164225d38bb",
+      "exact_unscaled_rgb_crop": true
+    },
+    {
+      "copy": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/defects/native-frame-000631.png",
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/review/997f855710f70db6a9d1/attempt-v2ojgc5i/review.review/frames/frame_000631.png",
+      "sha256": "644c41309fb381593b7416a64e72cdc9a5f09814396988beba16774cdbc41fd5",
+      "matches": true
+    }
+  ],
+  "errors": [],
+  "changed_file_snapshot": [
+    {
+      "path": "examples/documentary-demo/acceptance/independent-audio-audit.md",
+      "sha256": "14df4b96c69e7f14a4f44e8ffe8ac238afe83bd9be5636aff7f8cf16fb4ec190",
+      "size_bytes": 7806
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/independent-audio-audit.json",
+      "sha256": "2c8bb888fcb46a7feb258045efa8134825677dbd3a6bcb8eb7b5614b207bfa5a",
+      "size_bytes": 42818
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.md",
+      "sha256": "ff8cf94afb8fc3dfaa394994345535695aad69ca8297f5c935b4108cd8f16d52",
+      "size_bytes": 3143
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.json",
+      "sha256": "22c344b048f53415db0da1edf50ffa517fe3f1231ba50c79a3f450b5560e7693",
+      "size_bytes": 163109
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/root-inspection-journal.json",
+      "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db",
+      "size_bytes": 10655
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/production-freeze.json",
+      "sha256": "7fcaf4b271942fe1fbdd2bb1cf2c7946471eb7b1fd874080d53fb277c80c0c0a",
+      "size_bytes": 13389
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/source-publication.json",
+      "sha256": "2828c0917b1057587b13054c3e87dc7420675516207279be2da31f592d76aac5",
+      "size_bytes": 259
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale-audio/audio-review.json",
+      "sha256": "d99e8602e04ba912de17ec4b6c1e30151901eb5bb6aa0b99a929e2af8cf278be",
+      "size_bytes": 14381
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale/cache-removal.json",
+      "sha256": "1ec52b4af256b68d440fbe6335e1f21ad4173c7fd3afc7eb40d0ea4d470d4368",
+      "size_bytes": 410675
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate-audio/audio-review.json",
+      "sha256": "34024d08caefded34cdf8368db4e92306d20f296182711f00720f79d76bc65cb",
+      "size_bytes": 14368
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/cache-removal.json",
+      "sha256": "72c1c97b02053f4d8c0cad7616ec42099363f4ac61038bb8949f8556f85f4340",
+      "size_bytes": 410675
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "sha256": "5535979e3b904d60bb0c8392d8bde8b44ef24fa67ddff18cffd83a2dcc2f295a",
+      "size_bytes": 3219
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/evidence.json",
+      "sha256": "02d87d441e3564b4c6a59ff691d073a52fefb8318500156666b496302a39ce87",
+      "size_bytes": 10612
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000103.png",
+      "sha256": "dc0523bf07bb495742f227cb658a215671407e99996f2f6fa6856cd544773cac",
+      "size_bytes": 97185
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000105.png",
+      "sha256": "37ed0680322c9af3f72507e7cbe19c44dba227fb1eaa857564f155cbec777393",
+      "size_bytes": 95751
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000630.png",
+      "sha256": "65c9da31e88a584574a9fc949ba476e5e24b73826cf623d30bb9e4ec332363ce",
+      "size_bytes": 378136
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000631.png",
+      "sha256": "d0942dc2b98604783403f52a20a4979783d78f1225369597387e0d86753f7488",
+      "size_bytes": 371970
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000633.png",
+      "sha256": "cc322f90832aeb5bd2596cb8065b50754fc8e0e6f398ee169c7d0164225d38bb",
+      "size_bytes": 368319
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000103.png",
+      "sha256": "447d17781a808a914d358c2f0be3162cc1037f0f28dcde3f8938f50899f3efdc",
+      "size_bytes": 1757348
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000105.png",
+      "sha256": "34538a3cfc3016415151da0d056dbbffa23e5326956bbe00f54c702a191bfb24",
+      "size_bytes": 1735581
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000630.png",
+      "sha256": "e61bd45d8c22955fbb2239f5330dd6ebac30e0d93cbfcf505f590b5ae9b8ee09",
+      "size_bytes": 1967949
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000631.png",
+      "sha256": "f08846a68a08da3a83f93318caac22824db6e4df378672b57ccdfed41021f0d8",
+      "size_bytes": 1994382
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000633.png",
+      "sha256": "96d9f2367f16eeee8cc28e283655b7b278f0d869893c7d47ea28a4cd3179c8d2",
+      "size_bytes": 1966033
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/early-coverage-check.json",
+      "sha256": "b218c17627c9e65772bdd5fc245afed6cde796d04af30d0961bddd261beeedc9",
+      "size_bytes": 704
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/viewed-journal.json",
+      "sha256": "28cfeec309daa6f7b78916a39fb8ae050225e3f81a001a5d5f5ee0643b3510ec",
+      "size_bytes": 81079
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale/defects/chart-read-hold-recheck.json",
+      "sha256": "dfa4e6d1720e3325bb8a43bb45065cada848eeddc7ea8a785bdb10064a9865b7",
+      "size_bytes": 3899
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale/defects/native-frame-000631.png",
+      "sha256": "644c41309fb381593b7416a64e72cdc9a5f09814396988beba16774cdbc41fd5",
+      "size_bytes": 1470443
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale/defects/manifest.json",
+      "sha256": "b6fc42f1f4b26b55909f137866b6c16615c7929d1a7c300e4add6abbf8ca80ba",
+      "size_bytes": 1437
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "sha256": "2f7c271d4b7b548328a26f46b4f6f9b42900da64d319fdd74b5f181149380fd0",
+      "size_bytes": 12570
+    },
+    {
+      "path": "examples/documentary-demo/README.md",
+      "sha256": "16cb8ff76864ade959b5f679211ed1d08e6c0185071ab46236d3e659ff8eb144",
+      "size_bytes": 17116
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "5c8fa31118a1f631fb108f2c80b4aa8f32842f67866597da2be560f828661747",
+      "size_bytes": 8072
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/independent-final-export-audit.md",
+      "sha256": "6be7b2aac38cef551d392ee734c2fde6e99c78f8d489d8e9924c8e7cbfaf6cab",
+      "size_bytes": 3069
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/independent-final-export-audit.json",
+      "sha256": "7cc85d68a96f1b2b2ca4cc8fee91e90181b2d64a7792a5829d49d7c6bbc371d9",
+      "size_bytes": 21560
+    }
+  ],
+  "counts": {
+    "copies_or_crops": 24,
+    "publication_files_snapshotted": 33
+  }
+}

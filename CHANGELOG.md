@@ -10,6 +10,8 @@ Added three distinct thumbnail propositions, actual 168×94 legibility evidence,
 
 Execution receipts and limitations are retained under `validation/documentary-integration/`. A passing code check or completed pipeline remains distinct from artistic acceptance of a particular film; actual output hashes, measurements and reviewer findings govern that conclusion.
 
+Final executed results: both creator-brand films completed the offline 60.1666667-second, 1,444-frame 1080p pipeline. All 765 tests/checks and two metadata validations passed, with source hashes verified. Actual review covered 382 selected native frames per film, all fifty shots and all forty-nine complete boundaries. **The output craft target is not met:** Northvale S22 and Voltcrate S04/S22/B03/B21 retain held-copy failures; Layering/depth and Typography score 3, while Camera, Editing rhythm, Sound and Voice remain unverified. Both final gates remain invalid. See the [complete acceptance record](examples/documentary-demo/acceptance/ACCEPTANCE.md) for unchanged native proofs, reviewed rubric supplements, loudness and external-delivery limits. No merge, installed-skill republish, independent new Tier A execution, long-form or 4K qualification is claimed.
+
 ## 1.0.0-documentary.1 — 2026-12-06 (upgrade branch)
 
 This is the first recorded upgrade entry, not a backfilled release history. It describes the `documentary-grade-upgrade` branch; opening a pull request does not merge or publish an installed plugin.

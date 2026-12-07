@@ -1,0 +1,936 @@
+{
+  "schema": "documentary-independent-audio-audit/1",
+  "status": "evidence_verified_listening_unreviewed",
+  "verified_at_utc": "2026-12-07T12:24:26.486733+00:00",
+  "scope": "Read-only independent inspection of both corrected final movies and their completed postprocessor evidence. Original project files and producer reports were not modified.",
+  "auditor": {
+    "script": "/tmp/documentary_independent_audio_audit.py",
+    "sha256": "ab558706039dfd76f31bede6b59e6abd50f60a137b1afef3c5afb99c52e52668",
+    "method": "Standard-library SHA-256, RIFF/WAVE payload parsing, raw-meter log parsing, numeric bounds and project/cue/provenance record comparisons; no network or media subprocesses."
+  },
+  "cross_brand": {
+    "same_frames_and_sample_clock": true,
+    "processed_voice_pcm_identical": true,
+    "music_pcm_different": true,
+    "sfx_pcm_different": true,
+    "ambience_pcm_different": true,
+    "different_verified_look_profiles": true,
+    "shared_voice_pcm_sha256": "17d1888f1937ac11503d862d8b4919f10d58c793f0b7192bc831dfadf3412541"
+  },
+  "brands": {
+    "northvale": {
+      "brand": "northvale",
+      "status": "independent_read_only_evidence_checks_passed",
+      "producer_report": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/audio-review.json",
+        "sha256": "d99e8602e04ba912de17ec4b6c1e30151901eb5bb6aa0b99a929e2af8cf278be"
+      },
+      "movie": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/finish/df3fa2eb79e25d009806/attempt-cq6xr_4e/film.mp4",
+        "sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+        "size_bytes": 96650038
+      },
+      "state_sha256": "893fd77f3e5c9b0ac8bfcef08af331033d42c8b99499a07a47201fa66e4c7109",
+      "different_from_superseded_movie": true,
+      "supporting_artifacts_verified": 22,
+      "supporting_artifact_bytes": 55244308,
+      "supporting_artifacts": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/annotations.json",
+          "sha256": "7ab2299a5f1979c91586cff5157f55b394d1ccea316267cd64b0bed2fa926640",
+          "size_bytes": 19110
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/audio-buses/ambience.wav",
+          "sha256": "55709e106e40cb3466c31fedac1e1a19c08282662bf43e86d59ee1db1c6aa161",
+          "size_bytes": 17328044
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/audio-buses/sfx.wav",
+          "sha256": "3edb960342d2ff2908c362617f893795d187a759480911d2bb9c86c88874f63a",
+          "size_bytes": 17328044
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/audio-buses/sub.wav",
+          "sha256": "7b9dd8d40b401c717c4a07db5635cb012c3a3749401d046a4a04e7f1aa74dbf3",
+          "size_bytes": 17328044
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/binding.json",
+          "sha256": "1188ff40257200363224a0a9a6cc1714eb29879069719cc7ef7c3921edba07ea",
+          "size_bytes": 7556
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/cue-provenance.json",
+          "sha256": "abc98bc102e057fb2c9e66708bb1414164f441dc4135ebf099605f2f6eeba26c",
+          "size_bytes": 7212
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/final-movie-loudness.json",
+          "sha256": "2c5eeeab6a334e51bba7b67cf61fd2bd05ed827d7aed05960a01dff54999897c",
+          "size_bytes": 723
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/final-movie-loudness.log",
+          "sha256": "4a292c203f8c8973c70cf61a4458e3b8e5826ceef37e8c8bc832a712d7cf23b3",
+          "size_bytes": 1831
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/replay/logs/000_sum_stems.log",
+          "sha256": "f6d9f4956b36eb4c4e05e3083237f75d942ad885e9cedd08d30cc463591b9c37",
+          "size_bytes": 2072
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/replay/logs/001_reconstruct_master.log",
+          "sha256": "f1f2e19d94a86987241c962773ff64ad7e57f38dc5057161c0fac433c056d2cf",
+          "size_bytes": 1159
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/replay/replay.json",
+          "sha256": "3b74c07a4ab650b9ad4eae6e2055b0b682f019a3f2fbf7814603eedac0644c2e",
+          "size_bytes": 8992
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/sfx-cues.json",
+          "sha256": "5959130d07b672bc4131572b7dd357659a77a9568b37764bb8b55dc05aa2d306",
+          "size_bytes": 677268
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/sfx-cues.original.json",
+          "sha256": "31803fdf66a594bb6a2273b475d58886ebff777d0b3e9847759fabedf5375834",
+          "size_bytes": 676094
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/supplementary-triage.json",
+          "sha256": "1bd9df15524ae8803a7742c75dec8b1b973789c63a91a34cdb54e159c08743dd",
+          "size_bytes": 116993
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/supplementary-triage.triage/annotations_snapshot.json",
+          "sha256": "7ab2299a5f1979c91586cff5157f55b394d1ccea316267cd64b0bed2fa926640",
+          "size_bytes": 19110
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/supplementary-triage.triage/commands.json",
+          "sha256": "58ced5dab02ae316da8def21e237c8d3be3eaa9bc89d64cdc71623a559ea828b",
+          "size_bytes": 930
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/supplementary-triage.triage/decode_pts.jsonl",
+          "sha256": "0f47e1ce33ddb73f8f7a51491f000afe8b0bb173664c4622d1816c8bc1cef39e",
+          "size_bytes": 83142
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/supplementary-triage.triage/ffmpeg.log",
+          "sha256": "91aeb576b67dab444395a324d8820b41b24f5b247255732c4c1e131069eb6b84",
+          "size_bytes": 400838
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/supplementary-triage.triage/ffmpeg_version.txt",
+          "sha256": "b241942a091ee91966e5b04017a34f1f2a3bcfb1cf80a195e274db03874459d9",
+          "size_bytes": 1872
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/supplementary-triage.triage/frame_metrics.jsonl",
+          "sha256": "ae9185d7cf1275569c524ef3afddf1bf4175394b5d3caa8d3ae92fa3ad415e12",
+          "size_bytes": 362350
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/supplementary-triage.triage/manifest_snapshot.json",
+          "sha256": "85c72f1fdefbcb1ddd800b0a3a0452a11f6c681fc4f33ffc0da79f9387ba943e",
+          "size_bytes": 870048
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/supplementary-triage.triage/probe.json",
+          "sha256": "3bf786277d8c062d62e4f8aadfab90dad611925d2b426752631fde1afa91bdda",
+          "size_bytes": 2876
+        }
+      ],
+      "loudness": {
+        "integrated_lufs": -14.0,
+        "loudness_range_lu": 1.4,
+        "true_peak_dbtp": -2.7,
+        "true_peak_upper_bound_dbtp": -2.6500000000000004,
+        "report_resolution_db": 0.1,
+        "target_passed": true
+      },
+      "frames": 1444,
+      "fps": "24",
+      "sample_count": 2888000,
+      "stems": {
+        "voice": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/sound/e2668636c5297afc53df/attempt-7pigf_2h/sound/mix/voice.wav",
+          "sha256": "4ac89b5442a1d6dd9fc4c412109aa7c00de567761b361c8c6cd34af33138c0a9",
+          "pcm_sha256": "17d1888f1937ac11503d862d8b4919f10d58c793f0b7192bc831dfadf3412541",
+          "format_tag": 1,
+          "header_format_tag": 65534,
+          "channels": 2,
+          "sample_rate": 48000,
+          "bits_per_sample": 24,
+          "sample_count": 2888000,
+          "data_bytes": 17328000,
+          "data_offset": 138
+        },
+        "music": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/sound/e2668636c5297afc53df/attempt-7pigf_2h/sound/mix/music.wav",
+          "sha256": "1f539a6f9874d1ed9e961f0c48db1fb5ac445277430389ecb99102baf64158ce",
+          "pcm_sha256": "84d6c2d1489f4eec532159cf37ea024699096fce70fe77e31f6c352b432a2989",
+          "format_tag": 1,
+          "header_format_tag": 65534,
+          "channels": 2,
+          "sample_rate": 48000,
+          "bits_per_sample": 24,
+          "sample_count": 2888000,
+          "data_bytes": 17328000,
+          "data_offset": 138
+        },
+        "sfx": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/sound/e2668636c5297afc53df/attempt-7pigf_2h/sound/mix/sfx.wav",
+          "sha256": "dacdb13759c17a291b0a93fa9563d0bfa0702f065d462d32f6f18f1418bb4a14",
+          "pcm_sha256": "ab7d53e7529ba75cbb2ad9ac5df6063a95100b84eb320b92fd631b6fa30aaa1e",
+          "format_tag": 1,
+          "header_format_tag": 65534,
+          "channels": 2,
+          "sample_rate": 48000,
+          "bits_per_sample": 24,
+          "sample_count": 2888000,
+          "data_bytes": 17328000,
+          "data_offset": 138
+        },
+        "ambience": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/sound/e2668636c5297afc53df/attempt-7pigf_2h/sound/mix/ambience.wav",
+          "sha256": "ba8f898be09aa9a63a77b11052778da5daa65bca2e074083b99955d8b42f8019",
+          "pcm_sha256": "b56bcf43cd5e329c480ff83e849775f1831c72350e785adf75bad482c4241254",
+          "format_tag": 1,
+          "header_format_tag": 65534,
+          "channels": 2,
+          "sample_rate": 48000,
+          "bits_per_sample": 24,
+          "sample_count": 2888000,
+          "data_bytes": 17328000,
+          "data_offset": 138
+        }
+      },
+      "premaster": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/sound/e2668636c5297afc53df/attempt-7pigf_2h/sound/mix/mix_premaster.wav",
+        "sha256": "c0b26f3554061c9fdf17591338a2957a8f207bc456011380fba43f22d3eb50fc",
+        "pcm_sha256": "69d3fda938623a84d5c90db82933573e18b2833c158b99919b74de1d991a47c0",
+        "format_tag": 3,
+        "header_format_tag": 3,
+        "channels": 2,
+        "sample_rate": 48000,
+        "bits_per_sample": 32,
+        "sample_count": 2888000,
+        "data_bytes": 23104000,
+        "data_offset": 128
+      },
+      "master": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/sound/e2668636c5297afc53df/attempt-7pigf_2h/sound/mix/mix_master.wav",
+        "sha256": "430ab89657f0912d539b18dd128632c25748b11c6624ae41865bbcba635a651b",
+        "pcm_sha256": "fb0976f3d23fe0b8a10c3722066bb935e2e7de0df7468b58d5c5e37edc99bc8d",
+        "format_tag": 1,
+        "header_format_tag": 65534,
+        "channels": 2,
+        "sample_rate": 48000,
+        "bits_per_sample": 24,
+        "sample_count": 2888000,
+        "data_bytes": 17328000,
+        "data_offset": 138
+      },
+      "reconstruction": {
+        "performed": true,
+        "premaster_pcm_bit_exact": true,
+        "master_pcm_bit_exact": true,
+        "premaster_pcm_sha256": "69d3fda938623a84d5c90db82933573e18b2833c158b99919b74de1d991a47c0",
+        "master_pcm_sha256": "fb0976f3d23fe0b8a10c3722066bb935e2e7de0df7468b58d5c5e37edc99bc8d",
+        "sum_filter": "[0:a:0][1:a:0][2:a:0][3:a:0]amix=inputs=4:duration=longest:dropout_transition=0:normalize=0[out]",
+        "master_filter": "loudnorm=I=-14:LRA=11:TP=-1.000:measured_I=-20.54:measured_LRA=1.20:measured_TP=-9.25:measured_thresh=-30.54:offset=0.06:linear=true:dual_mono=false:print_format=json,aresample=48000,apad=whole_len=2888000,atrim=end_sample=2888000,asetpts=N/SR/TB",
+        "meaning": "Four processed stems reproduce the premaster. Applying the recorded two-pass mastering graph reproduces the PCM master. Raw stems do not sum to the normalized master."
+      },
+      "reconstruction_scope": "Producer performed the actual replay. This audit checked successful replay logs/records against independently hashed source PCM payloads; no replay was repeated.",
+      "profile": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/brand_look/51786c54da5561e68b19/attempt-awx9ay4m/direction/look_profile.json",
+        "sha256": "675d451637b9a4d05d25130ffa147bd07a6fdcf5a9be961100c3d1ba1799f042",
+        "sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        }
+      },
+      "procedural_score": {
+        "report": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/sound/e2668636c5297afc53df/attempt-7pigf_2h/sound/score/score.json",
+          "sha256": "61839854bb86209e6944befa487f9c44c5da5db02c05d9f81d04c6a777e058f0"
+        },
+        "rendered_wave": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/sound/e2668636c5297afc53df/attempt-7pigf_2h/sound/score/music-original.wav",
+          "sha256": "72f78941997dc061e1cc72bcfe743433761c5622241bb96e5a08ea7e39c5348f",
+          "pcm_sha256": "d8753d71fc2d7cd2c93a44670e9e011ee6ecade5e4087b2f37fa70acc8ae7f2b",
+          "format_tag": 1,
+          "header_format_tag": 1,
+          "channels": 2,
+          "sample_rate": 48000,
+          "bits_per_sample": 24,
+          "sample_count": 2888000,
+          "data_bytes": 17328000,
+          "data_offset": 44
+        },
+        "bpm": 100.0,
+        "beat_samples_exact": "28800",
+        "note_event_count": 126,
+        "instrument_mapping": [
+          {
+            "requested": "bowed strings",
+            "synthesis_family": "bowed_harmonics",
+            "performed_recording": false
+          },
+          {
+            "requested": "felt piano",
+            "synthesis_family": "damped_modal_keys",
+            "performed_recording": false
+          },
+          {
+            "requested": "wood percussion",
+            "synthesis_family": "wood_percussion",
+            "performed_recording": false
+          }
+        ],
+        "chapters": [
+          {
+            "id": "cold_open",
+            "start_frame": 0,
+            "energy": 0.48
+          },
+          {
+            "id": "origin",
+            "start_frame": 227,
+            "energy": 0.58
+          },
+          {
+            "id": "crisis",
+            "start_frame": 803,
+            "energy": 0.9
+          },
+          {
+            "id": "consequences",
+            "start_frame": 1139,
+            "energy": 0.55
+          },
+          {
+            "id": "reflection",
+            "start_frame": 1407,
+            "energy": 0.25
+          }
+        ],
+        "music_drops": [
+          {
+            "start_frame": 221,
+            "end_frame": 228,
+            "start_sample": 442000,
+            "end_sample": 456000
+          },
+          {
+            "start_frame": 797,
+            "end_frame": 804,
+            "start_sample": 1594000,
+            "end_sample": 1608000
+          },
+          {
+            "start_frame": 1133,
+            "end_frame": 1140,
+            "start_sample": 2266000,
+            "end_sample": 2280000
+          }
+        ],
+        "music_drop_pcm_zero_verified": true,
+        "authorship": "Original local procedural composition; no sampled song or loop",
+        "limits": [
+          "Named instruments are procedural approximations, not recorded performances.",
+          "Composition-grid evidence is not a perceptual tempo or artistic-quality assessment."
+        ]
+      },
+      "cue_events": 216,
+      "cue_source_counts": {
+        "procedural_local": 167,
+        "vendored_cc0_asset": 49
+      },
+      "event_counts": {
+        "camera_count": 50,
+        "hero_count": 50,
+        "graphic_count": 49,
+        "transition_count": 49,
+        "word_type_count": 18
+      },
+      "selected_cc0_assets": [
+        {
+          "id": "barty-kit-click",
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/assets/sfx/cc0/kit/click.ogg",
+          "sha256": "092c399d65c104856b60b489f400939828112f60e08df2a0af92d2aa22eb940a",
+          "rights": {
+            "status": "public_domain",
+            "license": "CC0 1.0",
+            "spdx_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "allows_derivatives": true,
+            "allows_commercial": true,
+            "attribution": "\"Classic Click\" by adh.dreaming (https://freesound.org/people/adh.dreaming/sounds/671105/), CC0",
+            "attribution_required": false,
+            "evidence_path": "LICENSES.md",
+            "evidence_sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
+          }
+        },
+        {
+          "id": "barty-typing-fs-323432-typing",
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/assets/sfx/cc0/typing/fs-323432-typing.ogg",
+          "sha256": "fca8597cbe2b45ef969ee1ed72be89e0324406c2a3d5b2386a8960edb8ffc650",
+          "rights": {
+            "status": "public_domain",
+            "license": "CC0 1.0",
+            "spdx_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "allows_derivatives": true,
+            "allows_commercial": true,
+            "attribution": "Alivvie via Freesound (CC0; credit optional)",
+            "attribution_required": false,
+            "evidence_path": "LICENSES.md",
+            "evidence_sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
+          }
+        },
+        {
+          "id": "barty-kit-impact",
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/assets/sfx/cc0/kit/impact.ogg",
+          "sha256": "122c88861ce3ee60f701a4cf8d526d86f7bb55010e618089d0d7ebbc7c3abdfd",
+          "rights": {
+            "status": "public_domain",
+            "license": "CC0 1.0",
+            "spdx_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "allows_derivatives": true,
+            "allows_commercial": true,
+            "attribution": "\"soft_impact3\" by peoplearehappy (https://freesound.org/people/peoplearehappy/sounds/841274/), CC0",
+            "attribution_required": false,
+            "evidence_path": "LICENSES.md",
+            "evidence_sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
+          }
+        }
+      ],
+      "cue_source_files_verified": 11,
+      "warning_count": 82,
+      "warning_codes": {
+        "near_flat_area": 50,
+        "structurally_frozen_run": 32
+      },
+      "sfx_density_status": "authored_cues_hash_verified",
+      "text_status": "unverified",
+      "logo_status": "unverified",
+      "quality_pass": null,
+      "sound_score": null,
+      "voice_score": null,
+      "listening_review": "not_performed",
+      "native_review_reextracted": false
+    },
+    "voltcrate": {
+      "brand": "voltcrate",
+      "status": "independent_read_only_evidence_checks_passed",
+      "producer_report": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/audio-review.json",
+        "sha256": "34024d08caefded34cdf8368db4e92306d20f296182711f00720f79d76bc65cb"
+      },
+      "movie": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/finish/692e94720d6d679dc53a/attempt-y2bc4bix/film.mp4",
+        "sha256": "394f0bb1768dba80a644bb4401a7a61466e8d36476c8b7fb3f8b36c25c80454a",
+        "size_bytes": 223681765
+      },
+      "state_sha256": "46efd64f800b741b6730fa3085e876439687bd98c1f56421a199b1ca3af26567",
+      "different_from_superseded_movie": true,
+      "supporting_artifacts_verified": 22,
+      "supporting_artifact_bytes": 55476626,
+      "supporting_artifacts": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/annotations.json",
+          "sha256": "bc7922dd1c12d32cb4d271f11a119f6351f45629e369433018a2f50a9e364720",
+          "size_bytes": 19110
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/audio-buses/ambience.wav",
+          "sha256": "55709e106e40cb3466c31fedac1e1a19c08282662bf43e86d59ee1db1c6aa161",
+          "size_bytes": 17328044
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/audio-buses/sfx.wav",
+          "sha256": "382325ebe4d769aa0393f0d53c0b2d4c8b168a1569001043b2c8bfef4e928a2c",
+          "size_bytes": 17328044
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/audio-buses/sub.wav",
+          "sha256": "2a4ab3d4589739b73f70ea6d0cce39c93b1483694924d415070be97c8b080903",
+          "size_bytes": 17328044
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/binding.json",
+          "sha256": "ca0f2e7edd7eebe0130fc3bebb00be055e09e6250f39e0c803ebd716b7cccb8f",
+          "size_bytes": 7557
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/cue-provenance.json",
+          "sha256": "82782ae790c6513f26c547eba35809ef711c0f6b6b549531ae899490f061b4bf",
+          "size_bytes": 8216
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/final-movie-loudness.json",
+          "sha256": "ceec6e31e7d1982385b44e830d72b51f14267b43ec7ba3ad9413d6c69d09f2a7",
+          "size_bytes": 709
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/final-movie-loudness.log",
+          "sha256": "18736d5bc73d3159fd470ad49b80b8d3d8bf2e1c5e9b05c98cb25bddbd8c3554",
+          "size_bytes": 1831
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/replay/logs/000_sum_stems.log",
+          "sha256": "fd15c67ebaa420a81683532cc97d7502fec15c792e6129741327b59f465645ba",
+          "size_bytes": 2072
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/replay/logs/001_reconstruct_master.log",
+          "sha256": "5da8b6e9ac9177d32dbcb5072929e2041a858443832b0b081125571a17bd2baf",
+          "size_bytes": 1159
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/replay/replay.json",
+          "sha256": "71574e3a48b0b84b03c515e13e1b72546aa591b9fdc623111b87aa984c9a9301",
+          "size_bytes": 8993
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/sfx-cues.json",
+          "sha256": "773111a8a6c4f96fef740c194ecb48574a2fb2b3e79bd25fe9c0f452ee9946e6",
+          "size_bytes": 794834
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/sfx-cues.original.json",
+          "sha256": "d0a5ae8bda59b3079aa56c0ec1c379694b4a7516788391c19e577772c44ab772",
+          "size_bytes": 793660
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/supplementary-triage.json",
+          "sha256": "5cb225e09f46b02503d6771b27ad52750aa9c06138c1cbc04228caccb15259fc",
+          "size_bytes": 112436
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/supplementary-triage.triage/annotations_snapshot.json",
+          "sha256": "bc7922dd1c12d32cb4d271f11a119f6351f45629e369433018a2f50a9e364720",
+          "size_bytes": 19110
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/supplementary-triage.triage/commands.json",
+          "sha256": "ba48d7fb67944bbce000bac8e26d0df31631dd2c72cce6c6071bbe450c85eaa2",
+          "size_bytes": 930
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/supplementary-triage.triage/decode_pts.jsonl",
+          "sha256": "0f47e1ce33ddb73f8f7a51491f000afe8b0bb173664c4622d1816c8bc1cef39e",
+          "size_bytes": 83142
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/supplementary-triage.triage/ffmpeg.log",
+          "sha256": "e314abaf62185d24fe7d58ac919c39dfd2d5cbcc85ee9a4cc615c54d828ae090",
+          "size_bytes": 400838
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/supplementary-triage.triage/ffmpeg_version.txt",
+          "sha256": "b241942a091ee91966e5b04017a34f1f2a3bcfb1cf80a195e274db03874459d9",
+          "size_bytes": 1872
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/supplementary-triage.triage/frame_metrics.jsonl",
+          "sha256": "2a6565f24236c071d287f2a637bedc9048e1664ef6520046d3d8d3ed7554e092",
+          "size_bytes": 362169
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/supplementary-triage.triage/manifest_snapshot.json",
+          "sha256": "e4d6414283252ed4fc4a79b7be07646f1d531ecbbb1245954fb2ba21986804a0",
+          "size_bytes": 870979
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/supplementary-triage.triage/probe.json",
+          "sha256": "9ac7247252610f78b135b202cb0c07b352caa384807ad881b3be6494f315b7e0",
+          "size_bytes": 2877
+        }
+      ],
+      "loudness": {
+        "integrated_lufs": -14.0,
+        "loudness_range_lu": 1.4,
+        "true_peak_dbtp": -2.8,
+        "true_peak_upper_bound_dbtp": -2.75,
+        "report_resolution_db": 0.1,
+        "target_passed": true
+      },
+      "frames": 1444,
+      "fps": "24",
+      "sample_count": 2888000,
+      "stems": {
+        "voice": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/sound/b6d0191f159ac4e23f09/attempt-8g_ksv4n/sound/mix/voice.wav",
+          "sha256": "4ac89b5442a1d6dd9fc4c412109aa7c00de567761b361c8c6cd34af33138c0a9",
+          "pcm_sha256": "17d1888f1937ac11503d862d8b4919f10d58c793f0b7192bc831dfadf3412541",
+          "format_tag": 1,
+          "header_format_tag": 65534,
+          "channels": 2,
+          "sample_rate": 48000,
+          "bits_per_sample": 24,
+          "sample_count": 2888000,
+          "data_bytes": 17328000,
+          "data_offset": 138
+        },
+        "music": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/sound/b6d0191f159ac4e23f09/attempt-8g_ksv4n/sound/mix/music.wav",
+          "sha256": "718c10c58c1fdc3c2f72581b68504620cf80d15c96e9673f539beb10d1f63f39",
+          "pcm_sha256": "739766dff664d6f2c06098309d950d6346a3918d44794a254ad774d3c063c550",
+          "format_tag": 1,
+          "header_format_tag": 65534,
+          "channels": 2,
+          "sample_rate": 48000,
+          "bits_per_sample": 24,
+          "sample_count": 2888000,
+          "data_bytes": 17328000,
+          "data_offset": 138
+        },
+        "sfx": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/sound/b6d0191f159ac4e23f09/attempt-8g_ksv4n/sound/mix/sfx.wav",
+          "sha256": "759ae51906d5bb9048bc947dc199adfec4778308002a1b375bf01341650888e3",
+          "pcm_sha256": "718eaa927a419ef103aa45eef278a75059a6576fc3e0a52c274a2722003fd35c",
+          "format_tag": 1,
+          "header_format_tag": 65534,
+          "channels": 2,
+          "sample_rate": 48000,
+          "bits_per_sample": 24,
+          "sample_count": 2888000,
+          "data_bytes": 17328000,
+          "data_offset": 138
+        },
+        "ambience": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/sound/b6d0191f159ac4e23f09/attempt-8g_ksv4n/sound/mix/ambience.wav",
+          "sha256": "33fb1e6fc1a71d1894ea8809dd106bb806707d3492a13e29bd9977b4fe0b03aa",
+          "pcm_sha256": "5f27ad2950f4e9ff8fdcec0476c769530c1165e3479405e115fa3a9b8b960a22",
+          "format_tag": 1,
+          "header_format_tag": 65534,
+          "channels": 2,
+          "sample_rate": 48000,
+          "bits_per_sample": 24,
+          "sample_count": 2888000,
+          "data_bytes": 17328000,
+          "data_offset": 138
+        }
+      },
+      "premaster": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/sound/b6d0191f159ac4e23f09/attempt-8g_ksv4n/sound/mix/mix_premaster.wav",
+        "sha256": "4079d6b215e7e9165db24db1e70e6cf9780ca6407a782840e7f39082bf90f5be",
+        "pcm_sha256": "bb93e6db1fc9373a9a3b8048afcedd8fa9ab4211bc3fed899220508a9cb1bd29",
+        "format_tag": 3,
+        "header_format_tag": 3,
+        "channels": 2,
+        "sample_rate": 48000,
+        "bits_per_sample": 32,
+        "sample_count": 2888000,
+        "data_bytes": 23104000,
+        "data_offset": 128
+      },
+      "master": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/sound/b6d0191f159ac4e23f09/attempt-8g_ksv4n/sound/mix/mix_master.wav",
+        "sha256": "c5dd3a53730533e0da0525166d3bd0df2aad115d61e95ce22b55bfd9a6100cee",
+        "pcm_sha256": "6f54656838da36c071dabbe21d536c0940557c023777a05c91aa3055f9643332",
+        "format_tag": 1,
+        "header_format_tag": 65534,
+        "channels": 2,
+        "sample_rate": 48000,
+        "bits_per_sample": 24,
+        "sample_count": 2888000,
+        "data_bytes": 17328000,
+        "data_offset": 138
+      },
+      "reconstruction": {
+        "performed": true,
+        "premaster_pcm_bit_exact": true,
+        "master_pcm_bit_exact": true,
+        "premaster_pcm_sha256": "bb93e6db1fc9373a9a3b8048afcedd8fa9ab4211bc3fed899220508a9cb1bd29",
+        "master_pcm_sha256": "6f54656838da36c071dabbe21d536c0940557c023777a05c91aa3055f9643332",
+        "sum_filter": "[0:a:0][1:a:0][2:a:0][3:a:0]amix=inputs=4:duration=longest:dropout_transition=0:normalize=0[out]",
+        "master_filter": "loudnorm=I=-14:LRA=11:TP=-1.000:measured_I=-20.54:measured_LRA=1.20:measured_TP=-9.20:measured_thresh=-30.54:offset=0.06:linear=true:dual_mono=false:print_format=json,aresample=48000,apad=whole_len=2888000,atrim=end_sample=2888000,asetpts=N/SR/TB",
+        "meaning": "Four processed stems reproduce the premaster. Applying the recorded two-pass mastering graph reproduces the PCM master. Raw stems do not sum to the normalized master."
+      },
+      "reconstruction_scope": "Producer performed the actual replay. This audit checked successful replay logs/records against independently hashed source PCM payloads; no replay was repeated.",
+      "profile": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/brand_look/b1a46be4762a24f58baa/attempt-zi5e8hmb/direction/look_profile.json",
+        "sha256": "a7945a0517ad1580d60f01bbc27601334f275eca842267bdef0c1716507b064b",
+        "sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        }
+      },
+      "procedural_score": {
+        "report": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/sound/b6d0191f159ac4e23f09/attempt-8g_ksv4n/sound/score/score.json",
+          "sha256": "dd0cd1fe1024927a5979c8938cd2f6cec5706de22b4c3de37156c64ae5692315"
+        },
+        "rendered_wave": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/sound/b6d0191f159ac4e23f09/attempt-8g_ksv4n/sound/score/music-original.wav",
+          "sha256": "bb310e5a67c315e93741ff6a127ad451486ea9d59812a9cf01bbec89ee1fa96a",
+          "pcm_sha256": "16aa1f7037b03b46087d51d481c49f0389419b8395f8560f195bfcef299a712d",
+          "format_tag": 1,
+          "header_format_tag": 1,
+          "channels": 2,
+          "sample_rate": 48000,
+          "bits_per_sample": 24,
+          "sample_count": 2888000,
+          "data_bytes": 17328000,
+          "data_offset": 44
+        },
+        "bpm": 140.0,
+        "beat_samples_exact": "144000/7",
+        "note_event_count": 596,
+        "instrument_mapping": [
+          {
+            "requested": "pulse synthesizer",
+            "synthesis_family": "pulse_harmonics",
+            "performed_recording": false
+          },
+          {
+            "requested": "filtered bass",
+            "synthesis_family": "filtered_bass",
+            "performed_recording": false
+          },
+          {
+            "requested": "electronic percussion",
+            "synthesis_family": "electronic_percussion",
+            "performed_recording": false
+          }
+        ],
+        "chapters": [
+          {
+            "id": "cold_open",
+            "start_frame": 0,
+            "energy": 0.48
+          },
+          {
+            "id": "origin",
+            "start_frame": 227,
+            "energy": 0.58
+          },
+          {
+            "id": "crisis",
+            "start_frame": 803,
+            "energy": 0.9
+          },
+          {
+            "id": "consequences",
+            "start_frame": 1139,
+            "energy": 0.55
+          },
+          {
+            "id": "reflection",
+            "start_frame": 1407,
+            "energy": 0.25
+          }
+        ],
+        "music_drops": [
+          {
+            "start_frame": 221,
+            "end_frame": 228,
+            "start_sample": 442000,
+            "end_sample": 456000
+          },
+          {
+            "start_frame": 797,
+            "end_frame": 804,
+            "start_sample": 1594000,
+            "end_sample": 1608000
+          },
+          {
+            "start_frame": 1133,
+            "end_frame": 1140,
+            "start_sample": 2266000,
+            "end_sample": 2280000
+          }
+        ],
+        "music_drop_pcm_zero_verified": true,
+        "authorship": "Original local procedural composition; no sampled song or loop",
+        "limits": [
+          "Named instruments are procedural approximations, not recorded performances.",
+          "Composition-grid evidence is not a perceptual tempo or artistic-quality assessment."
+        ]
+      },
+      "cue_events": 216,
+      "cue_source_counts": {
+        "procedural_local": 118,
+        "vendored_cc0_asset": 98
+      },
+      "event_counts": {
+        "camera_count": 50,
+        "hero_count": 50,
+        "graphic_count": 49,
+        "transition_count": 49,
+        "word_type_count": 18
+      },
+      "selected_cc0_assets": [
+        {
+          "id": "barty-kit-click",
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/assets/sfx/cc0/kit/click.ogg",
+          "sha256": "092c399d65c104856b60b489f400939828112f60e08df2a0af92d2aa22eb940a",
+          "rights": {
+            "status": "public_domain",
+            "license": "CC0 1.0",
+            "spdx_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "allows_derivatives": true,
+            "allows_commercial": true,
+            "attribution": "\"Classic Click\" by adh.dreaming (https://freesound.org/people/adh.dreaming/sounds/671105/), CC0",
+            "attribution_required": false,
+            "evidence_path": "LICENSES.md",
+            "evidence_sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
+          }
+        },
+        {
+          "id": "barty-kit-whoosh",
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/assets/sfx/cc0/kit/whoosh.ogg",
+          "sha256": "1a9e7021641074ddd157af0a81a727a0f5260c7fcf26b97b7a88da36c96fdc8c",
+          "rights": {
+            "status": "public_domain",
+            "license": "CC0 1.0",
+            "spdx_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "allows_derivatives": true,
+            "allows_commercial": true,
+            "attribution": "\"Whoosh\" by qubodup (https://freesound.org/people/qubodup/sounds/60013/), CC0",
+            "attribution_required": false,
+            "evidence_path": "LICENSES.md",
+            "evidence_sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
+          }
+        },
+        {
+          "id": "barty-typing-fs-323432-typing",
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/assets/sfx/cc0/typing/fs-323432-typing.ogg",
+          "sha256": "fca8597cbe2b45ef969ee1ed72be89e0324406c2a3d5b2386a8960edb8ffc650",
+          "rights": {
+            "status": "public_domain",
+            "license": "CC0 1.0",
+            "spdx_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "allows_derivatives": true,
+            "allows_commercial": true,
+            "attribution": "Alivvie via Freesound (CC0; credit optional)",
+            "attribution_required": false,
+            "evidence_path": "LICENSES.md",
+            "evidence_sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
+          }
+        },
+        {
+          "id": "barty-kit-impact",
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/assets/sfx/cc0/kit/impact.ogg",
+          "sha256": "122c88861ce3ee60f701a4cf8d526d86f7bb55010e618089d0d7ebbc7c3abdfd",
+          "rights": {
+            "status": "public_domain",
+            "license": "CC0 1.0",
+            "spdx_id": "CC0-1.0",
+            "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+            "allows_derivatives": true,
+            "allows_commercial": true,
+            "attribution": "\"soft_impact3\" by peoplearehappy (https://freesound.org/people/peoplearehappy/sounds/841274/), CC0",
+            "attribution_required": false,
+            "evidence_path": "LICENSES.md",
+            "evidence_sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
+          }
+        }
+      ],
+      "cue_source_files_verified": 12,
+      "warning_count": 72,
+      "warning_codes": {
+        "near_flat_area": 50,
+        "structurally_frozen_run": 22
+      },
+      "sfx_density_status": "authored_cues_hash_verified",
+      "text_status": "unverified",
+      "logo_status": "unverified",
+      "quality_pass": null,
+      "sound_score": null,
+      "voice_score": null,
+      "listening_review": "not_performed",
+      "native_review_reextracted": false
+    }
+  },
+  "sound_score": null,
+  "voice_score": null,
+  "quality_pass": null,
+  "listening_review": "not_performed",
+  "limitations": [
+    "No audio was heard or perceptually inspected. Sound craft and Voice performance remain unverified and unscored.",
+    "The parent attempted a local four-second audition; the tool returned \"audio content omitted because you do not support audio input\". No listening conclusion follows from that attempt.",
+    "The producer performed the actual stem summing and mastering replay. This independent audit read its successful command logs and compared recorded reconstruction hashes with independently parsed source PCM payloads; it did not repeat the media operations.",
+    "Event counts verify the authored scene/cue map, timing bounds and source provenance. They do not prove perceived synchronization, musicality, intelligibility or sound design quality.",
+    "Score tempo is an authored composition-grid value, not a perceptual BPM measurement. Named instruments are procedural approximations; no recorded instrumental performance is claimed.",
+    "Supplementary stillness and flat-layer warnings are retained for review. They do not assign a quality score or establish that a shot fails.",
+    "Supplementary text and logo contrast annotations are unavailable; those automated checks remain unverified. Separate actual visual reviews are outside this audio audit.",
+    "The final AAC meter reports one decimal place. The conservative true-peak bound adds half that resolution (0.05 dB) before comparison with the \u22121 dBTP ceiling.",
+    "No native frame evidence was re-extracted or copied by the audio verifier; original pipeline reviews and first-run outputs remain separate."
+  ]
+}

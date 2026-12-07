@@ -1,0 +1,12 @@
+test_all_109_sound_payloads_keep_their_per_file_licence_entries (test_vendored_notices.VendoredNoticeTests.test_all_109_sound_payloads_keep_their_per_file_licence_entries) ... ok
+test_all_audited_fonts_and_notices_match_the_recorded_bytes (test_vendored_notices.VendoredNoticeTests.test_all_audited_fonts_and_notices_match_the_recorded_bytes) ... ok
+test_all_baked_voice_sources_keep_synthesis_and_full_component_notices (test_vendored_notices.VendoredNoticeTests.test_all_baked_voice_sources_keep_synthesis_and_full_component_notices) ... ok
+test_an_identical_font_copy_still_needs_an_explicit_notice_association (test_vendored_notices.VendoredNoticeTests.test_an_identical_font_copy_still_needs_an_explicit_notice_association) ... ok
+test_every_retained_adoption_notice_is_complete_pinned_and_recorded (test_vendored_notices.VendoredNoticeTests.test_every_retained_adoption_notice_is_complete_pinned_and_recorded) ... ok
+test_no_font_or_sound_copy_escapes_the_complete_notice_inventory (test_vendored_notices.VendoredNoticeTests.test_no_font_or_sound_copy_escapes_the_complete_notice_inventory) ... ok
+test_unlisted_or_edited_font_payloads_and_notices_are_rejected (test_vendored_notices.VendoredNoticeTests.test_unlisted_or_edited_font_payloads_and_notices_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.591s
+
+OK
