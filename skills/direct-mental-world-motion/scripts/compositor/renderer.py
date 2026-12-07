@@ -30,6 +30,7 @@ from .profile_skin import (bind_scene, legacy_color, profile_assets,
 SCHEMA = "mental-world-compositor/1"
 TRANSITIONS = frozenset({"fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"})
 ROLES = frozenset({"background", "midground", "foreground", "atmosphere"})
+ANIMATED_COMPONENTS = frozenset({"counter", "map_route", "timeline_bar", "data_chart"})
 LAYER_DEFAULTS = {"x": 0, "y": 0, "scale": 1, "scale_x": 1, "scale_y": 1, "rotation": 0, "opacity": 1}
 CAMERA_DEFAULTS = {"x": 0, "y": 0, "z": 0, "zoom": 1, "rotation": 0, "focus_z": 0, "focus_blur": 0}
 
@@ -255,7 +256,7 @@ def source_clock(layer, frame, fps):
             elif frame >= words[-1]["end_frame"]: phases.append("words_after")
             else: dynamic = True
         else: dynamic = True
-    if kind == "component" and layer.get("component", layer.get("type")) in {"counter", "map_route", "timeline_bar", "data_chart"}:
+    if kind == "component" and layer.get("component", layer.get("type")) in ANIMATED_COMPONENTS:
         start = layer.get("start_frame", 0); end = layer.get("end_frame", start + max(1, round(float(fps)*2))) if type(start) is int else None
         if type(start) is not int or type(end) is not int or end <= start: dynamic = True
         elif frame < start: phases.append("data_before")
@@ -286,6 +287,7 @@ class Renderer:
             self.brand_grade_report = brand_drift(colors, scene.get("finishing", {}).get("grade", {}))
             if not self.brand_grade_report["passed"]: raise ValueError("Numeric grade shifts brand colors beyond DeltaE76 6")
         self.cache, self.source_metadata = OrderedDict(), {}
+        self._frame_source_keys, self.frame_evidence = None, None
         self.xx = np.arange(self.size[0], dtype=np.float32)[None, :]
         self.yy = np.arange(self.size[1], dtype=np.float32)[:, None]
 
@@ -296,6 +298,7 @@ class Renderer:
         definition_key = json.dumps(layer, sort_keys=True)
         key = definition_key + "|" + source_phase
         metadata_key = hashlib.sha256(definition_key.encode("utf-8")).hexdigest()
+        if self._frame_source_keys is not None: self._frame_source_keys.add(metadata_key)
         if not dynamic and key in self.cache:
             self.cache.move_to_end(key)
             raster, record = self.cache[key]
@@ -345,6 +348,10 @@ class Renderer:
         # Layer IDs are scoped to a shot. A content key prevents a repeated ID
         # such as "headline" from overwriting another shot's source evidence.
         metadata["raster_phase"] = "animated" if dynamic else source_phase
+        if kind == "component" and layer.get("component",layer.get("type")) not in ANIMATED_COMPONENTS:
+            # A static quote's unused generic progress value depends on which
+            # frame first populated a cache. It is not animation evidence.
+            metadata.pop("progress",None)
         self.source_metadata[metadata_key] = {"layer_id": layer["id"], "kind": kind, "metadata": metadata}
         result = associated_image(premultiply(image))
         if not dynamic:
@@ -420,6 +427,7 @@ class Renderer:
 
     def render(self, frame, *, finishing=True):
         if type(frame) is not int or not 0 <= frame < self.scene["total_frames"]: raise ValueError("Frame must be a global integer inside the film")
+        self._frame_source_keys = set()
         times, accumulator = self.sample_times(frame), None
         for time in times:
             array = self.instantaneous(time)
@@ -428,7 +436,10 @@ class Renderer:
         # RGB of premultiplied result equals composition over black, even when
         # the scene itself is translucent. Dropping straight alpha is incorrect.
         image = Image.fromarray(np.uint8(np.rint(np.clip(accumulator[..., :3]/len(times), 0, 1)*255)), "RGB")
-        return finish_frame(image, {**self.scene.get("finishing", {}), "delivery_scale": self.scale}, frame=frame, seed=self.scene.get("seed", 0)) if finishing else image
+        result = finish_frame(image, {**self.scene.get("finishing", {}), "delivery_scale": self.scale}, frame=frame, seed=self.scene.get("seed", 0)) if finishing else image
+        self.frame_evidence = {"frame": frame, "sample_times": times, "source_metadata": {key:self.source_metadata[key] for key in sorted(self._frame_source_keys)}, "scope": "Last source-plane sample per used layer; source diagnostics are not a screen-space readability or artistic review."}
+        self._frame_source_keys = None
+        return result
 
 
 def scene_assets(scene, root):

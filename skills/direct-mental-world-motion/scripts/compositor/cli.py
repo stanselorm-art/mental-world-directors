@@ -17,6 +17,7 @@ from PIL import Image
 from .renderer import Renderer, fingerprint
 from .finishing import DEFAULT_FINISHING
 from .profile_skin import profile_evidence
+from .render_parallel import write_rendered_frame, render_frames, ParallelTimeBudgetExpired
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import media_tools
 from media_tools import resolve_tool, tool_command, parse_ffmpeg_info
@@ -199,16 +200,18 @@ def encode(out,renderer,*,audio=None,ffmpeg=None,ffprobe=None,crf=16,destination
     finally:temp.unlink(missing_ok=True)
 
 
-def render_project(scene_path,out,*,start=0,end=None,chunk_frames=30,resume=False,preview=False,subframes=None,time_limit_seconds=None,encode_video=False,audio=None,ffmpeg=None,ffprobe=None,crf=16):
+def render_project(scene_path,out,*,start=0,end=None,chunk_frames=30,resume=False,preview=False,subframes=None,time_limit_seconds=None,encode_video=False,audio=None,ffmpeg=None,ffprobe=None,crf=16,workers=1):
     scene_path=Path(scene_path).resolve();scene=json.loads(scene_path.read_text());root=scene_path.parent
     scale=.25 if preview else 1
     renderer=Renderer(scene,root,scale=scale,subframes=subframes)
+    if type(workers) is not int or not 1<=workers<=8:raise ValueError('workers must be an explicit integer in 1–8')
     total=scene['total_frames'];end=total if end is None else end
     if any(type(v)is not int for v in (start,end,chunk_frames)) or not 0<=start<end<=total or not 1<=chunk_frames<=60*renderer.fps:raise ValueError('Invalid global half-open range or chunk >60s')
     if time_limit_seconds is not None and (isinstance(time_limit_seconds,bool) or not math.isfinite(time_limit_seconds) or time_limit_seconds<=0):raise ValueError('Time budget must be positive')
     out=Path(out).absolute()
     if out.is_symlink() or (out/'frames').is_symlink():raise ValueError('Output and frames directories cannot be symlinks')
     key,payload=fingerprint(scene,root,scale,renderer.subframes)
+    picture_fingerprint=key
     # Encoding audio is also an immutable input, even when kept outside scene JSON.
     audio=Path(audio).resolve() if audio else None
     if audio:
@@ -228,27 +231,33 @@ def render_project(scene_path,out,*,start=0,end=None,chunk_frames=30,resume=Fals
     out.mkdir(parents=True,exist_ok=True)
     for p in (checkpoint,out/'finishing.json',out/'render_manifest.json',out/'preview_manifest.json'):
         if p.is_symlink():raise ValueError('Output metadata cannot be a symlink')
-    report={'schema':'mental-world-render/1','fingerprint':key,'inputs':payload,'scene_path':str(scene_path),'fps':str(renderer.fps),'total_frames':total,'actual_size':list(renderer.size),'delivery_role':'preview' if preview else 'master','frames':records,'requested_range':[start,end],'chunk_frames':chunk_frames,'status':'incomplete','stop_reason':'rendering'}
+    report={'schema':'mental-world-render/1','fingerprint':key,'inputs':payload,'scene_path':str(scene_path),'fps':str(renderer.fps),'total_frames':total,'actual_size':list(renderer.size),'delivery_role':'preview' if preview else 'master','frames':records,'requested_range':[start,end],'chunk_frames':chunk_frames,'status':'incomplete','stop_reason':'rendering','execution':{'workers':workers,'checkpoint_writer':'parent','frame_tasks':'one real global frame, with unchanged temporal samples and finishing'}}
     previous_encode=old.get('encode',old.get('previous_encode'))
     if previous_encode:report['previous_encode']=previous_encode
     def checkpoint_now():
         report['completed_frame_count']=len(records)
         report['source_metadata']={**old.get('source_metadata',{}),**renderer.source_metadata}
-        report['source_metadata_scope']='Last sampled source-plane diagnostics per layer definition; not a per-frame screen-space review.'
+        report['source_metadata_scope']='Last collected source-plane diagnostics per layer definition. Each frame also records actual temporal samples and its used source diagnostics; these are not a screen-space review.'
         atomic_json(checkpoint,report)
         atomic_json(out/('preview_manifest.json' if preview else 'render_manifest.json'),report)
     report['look_profile']=profile_evidence(renderer.profile)
     atomic_json(out/'finishing.json',{'schema':'mental-world-finishing/1','fingerprint':key,'settings':resolved_finishing(renderer.scene,scale),'motion_blur':{'method':'temporal_supersampling','subframes':renderer.subframes,'shutter_frames':renderer.shutter},'brand_grade_report':renderer.brand_grade_report,'look_profile':report['look_profile']})
     checkpoint_now();deadline=time.monotonic()+time_limit_seconds if time_limit_seconds else None
     try:
-        for frame in range(start,end):
-            if deadline and time.monotonic()>=deadline:report['stop_reason']='time_budget';break
-            if str(frame) not in records:
-                im=renderer.render(frame)
-                if im.mode!='RGB' or im.size!=renderer.size:raise ValueError('Renderer returned inconsistent dimensions/mode')
-                row=atomic_frame(out/frame_name(frame),im);records[str(frame)]={**row,'file':frame_name(frame),'frame':frame}
-            if (frame-start+1)%chunk_frames==0:checkpoint_now()
-        else:report['stop_reason']='requested_range_completed'
+        if workers==1:
+            for frame in range(start,end):
+                if deadline and time.monotonic()>=deadline:report['stop_reason']='time_budget';break
+                if str(frame) not in records:
+                    records[str(frame)]=write_rendered_frame(renderer,out,frame)
+                if (frame-start+1)%chunk_frames==0:checkpoint_now()
+            else:report['stop_reason']='requested_range_completed'
+        else:
+            missing=[frame for frame in range(start,end) if str(frame) not in records]
+            for count,(frame,row) in enumerate(render_frames(scene,root,out,missing,scale=scale,subframes=renderer.subframes,workers=workers,expected_fingerprint=picture_fingerprint,deadline=deadline),1):
+                records[str(frame)]=row
+                renderer.source_metadata.update(row['evidence']['source_metadata'])
+                if count%chunk_frames==0:checkpoint_now()
+            report['stop_reason']='requested_range_completed'
         if fingerprint(scene,root,scale,renderer.subframes)[0] != fingerprint(json.loads(scene_path.read_text()),root,scale,renderer.subframes)[0]:raise ValueError('Scene input changed during rendering')
         # Verify actual asset/code hashes against the initial immutable snapshot.
         current=fingerprint(scene,root,scale,renderer.subframes)[1]
@@ -265,7 +274,7 @@ def render_project(scene_path,out,*,start=0,end=None,chunk_frames=30,resume=Fals
                     if not frame_valid(out,int(text),record,renderer.size):raise ValueError('A rendered frame changed during encoding')
             report['status']='complete'
         elif encode_video and report['stop_reason']!='time_budget':raise ValueError('Encoding requires every master frame; resume missing ranges first')
-    except TimeBudgetExpired as exc:
+    except (TimeBudgetExpired,ParallelTimeBudgetExpired) as exc:
         report['status']='incomplete';report['stop_reason']='time_budget';report['notice']=str(exc)
     except BaseException as exc:
         report['status']='incomplete';report['error']=str(exc);checkpoint_now();raise
@@ -275,10 +284,10 @@ def render_project(scene_path,out,*,start=0,end=None,chunk_frames=30,resume=Fals
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('scene');p.add_argument('--out',required=True)
-    p.add_argument('--start',type=int,default=0);p.add_argument('--end',type=int);p.add_argument('--chunk-frames',type=int,default=30);p.add_argument('--resume',action='store_true');p.add_argument('--preview',action='store_true');p.add_argument('--subframes',type=int);p.add_argument('--time-limit-seconds',type=float);p.add_argument('--encode',nargs='?',const=True,default=False);p.add_argument('--audio');p.add_argument('--ffmpeg');p.add_argument('--ffprobe');p.add_argument('--crf',type=int,default=16)
+    p.add_argument('--start',type=int,default=0);p.add_argument('--end',type=int);p.add_argument('--chunk-frames',type=int,default=30);p.add_argument('--resume',action='store_true');p.add_argument('--preview',action='store_true');p.add_argument('--subframes',type=int);p.add_argument('--time-limit-seconds',type=float);p.add_argument('--encode',nargs='?',const=True,default=False);p.add_argument('--audio');p.add_argument('--ffmpeg');p.add_argument('--ffprobe');p.add_argument('--crf',type=int,default=16);p.add_argument('--workers',type=int,default=1)
     a=p.parse_args()
     try:
-        r=render_project(a.scene,a.out,start=a.start,end=a.end,chunk_frames=a.chunk_frames,resume=a.resume,preview=a.preview,subframes=a.subframes,time_limit_seconds=a.time_limit_seconds,encode_video=a.encode,audio=a.audio,ffmpeg=a.ffmpeg,ffprobe=a.ffprobe,crf=a.crf)
+        r=render_project(a.scene,a.out,start=a.start,end=a.end,chunk_frames=a.chunk_frames,resume=a.resume,preview=a.preview,subframes=a.subframes,time_limit_seconds=a.time_limit_seconds,encode_video=a.encode,audio=a.audio,ffmpeg=a.ffmpeg,ffprobe=a.ffprobe,crf=a.crf,workers=a.workers)
         print(json.dumps({k:r[k] for k in ('status','delivery_role','actual_size','completed_frame_count','total_frames','stop_reason')},indent=2));return 0 if r['stop_reason']=='requested_range_completed' else 3
     except (ValueError,OSError,subprocess.SubprocessError) as exc:p.exit(2,f'{exc}\n')
 

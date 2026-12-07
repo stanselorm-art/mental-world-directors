@@ -90,6 +90,8 @@ Maintain this checkpoint protocol in the project output folder:
 4. Verify that completed output ranges cover `[0, total_frames)` once, with no gap, duplication or changed FPS. Assemble picture on that master clock and apply continuous sample-zero-aligned audio once; do not restart music, grain seeds or camera curves at each chunk.
 5. Review the final integrated movie and every editorial boundary. Separate previews and chunk tests do not approve the assembled film.
 
+The native renderer also supports an explicit `--workers 2` through `--workers 8` for independent real global frames. Measure memory as well as elapsed time before choosing a count; the default stays serial. Every worker preserves the exact profile, resolution, temporal samples, source assets and full finishing. Only the parent writes checkpoints and manifests. Frame hashes and temporal/source diagnostics are collected from the actual PNG render, and serial/parallel/resume regression tests require identical PNG bytes. Changing worker count on resume is allowed because it changes scheduling rather than picture inputs. See [compositor.md](compositor.md#optional-local-frame-workers).
+
 Persist checkpoints after every completed chunk so a second invocation can resume; do not wait until the entire film finishes. Keep manifests and completed output available between runs using the host's normal project-file persistence. Report any persistence limitation rather than promising recovery from files that the host may discard.
 
 ## 6. Report actual production status

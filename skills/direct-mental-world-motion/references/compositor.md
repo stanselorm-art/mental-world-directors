@@ -182,7 +182,7 @@ SVG curves are flattened locally, then revealed by arc length. Separate subpaths
 }
 ```
 
-Component diagnostics include actual text regions, numerical endpoints or route geometry as applicable. The render report's `source_metadata` preserves the last sampled source-plane diagnostics for each recorded source; it is not per-frame screen-space evidence or an artistic review. These diagnostics support inspection but do not independently establish readability, truthful sourcing or a valid read hold.
+Component diagnostics include actual text regions, numerical endpoints or route geometry as applicable. The render report's `source_metadata` preserves the last collected source-plane diagnostics for each recorded source. Each saved frame also records its actual temporal sample times and source-plane diagnostics under `frames[frame].evidence`. Neither is screen-space evidence or an artistic review. These diagnostics support inspection but do not independently establish readability, truthful sourcing or a valid read hold.
 
 ## 6. The six transition operations
 
@@ -242,9 +242,22 @@ python3 skills/direct-mental-world-motion/scripts/render_scene.py skills/direct-
 
 `--start` is inclusive and `--end` exclusive. The second command can encode because the combined verified coverage is `[0,540)`. Keep each sandbox picture pass at or below 60 seconds of picture; each `--chunk-frames` interval is also capped at 60 seconds. Choose smaller ranges/chunks after measuring the real frame cost. A checkpoint interval is not a shot boundary.
 
+### Optional local frame workers
+
+`--workers 2` through `--workers 8` render independent global frames in local Python processes; the default is `--workers 1`. Select a count after measuring the scene's time and memory use. A worker initializes the same validated profile/scene and renders all temporal samples, geometry, type, grain and finishing for its assigned frame. No duplicated hold frame, reduced resolution or missing blur sample is substituted. Static source rasters and held data endpoints are cached independently of moving camera/plane geometry.
+
+```bash
+python3 skills/direct-mental-world-motion/scripts/render_scene.py project/scene.json --out project/render --workers 6 --chunk-frames 24 --start 0 --end 1440
+python3 skills/direct-mental-world-motion/scripts/render_scene.py project/scene.json --out project/render --workers 4 --chunk-frames 24 --start 1440 --resume --encode
+```
+
+The parent process is the sole checkpoint/manifest writer. Workers write unique atomic PNGs and return their actual hashes, dimensions and frame diagnostics. The parent records completed global indices, which may arrive out of order, and performs the same final input/frame checks before encoding. Worker count does not change the picture fingerprint; a verified partial render can resume with another count or serial execution. Regressions compare PNG bytes and per-frame evidence across serial, parallel, chunked and repaired runs.
+
+On a budget stop, pending tasks are cancelled and already running atomic frame writes finish. A PNG not received and recorded by the parent remains untrusted and is rerendered on resume. POSIX hosts use local fork workers; hosts without fork use spawn through the guarded CLI entrypoint. Worker initialization errors, invalid source data and asset changes preserve an incomplete checkpoint and fail visibly.
+
 Use `--time-limit-seconds 45` to budget the run after input validation and initial checkpoint preparation. Python rendering stops between frames, finishing the currently active frame. The remaining budget is also passed to FFmpeg encoding, video/audio verification and FFprobe metadata subprocesses; a timeout interrupts those processes, preserves verified frames, removes the incomplete temporary encode and records an incomplete resumable result. The CLI exits with code 3 for a budget stop. An individual Python frame, initial hashing and checkpoint cleanup are not hard-killed at the deadline. Resume the same immutable project with `--resume`; preserve the same preview/sampling/audio options. Exit 0 means the requested range completed, so also inspect the manifest's total coverage and status before claiming a whole film.
 
-Frames are atomic PNGs under `frames/frame_00000000.png`; checkpoint records contain their actual hashes and dimensions. Resume checks each recorded PNG and rerenders missing/corrupt entries. It rejects changed fingerprints, invalid frame indices and unsafe output metadata/frames paths. An unrecorded file from an interrupted chunk is rerendered rather than trusted as evidence. Source hashes are checked again after rendering.
+Frames are atomic PNGs under `frames/frame_00000000.png`; checkpoint records contain their actual hashes, dimensions and measured frame diagnostics. Resume checks each recorded PNG and rerenders missing/corrupt entries. It rejects changed fingerprints, invalid frame indices and unsafe output metadata/frames paths. An unrecorded file from an interrupted chunk is rerendered rather than trusted as evidence. Source hashes are checked again after rendering.
 
 The output folder contains `checkpoint.json`, `finishing.json`, and `render_manifest.json` or `preview_manifest.json`. `--encode` adds `film.mp4`; `--encode final.mp4` selects another filename in that folder. An encode destination must end in `.mp4`, cannot replace its audio input or traverse a symlink, and cannot overwrite an existing file unless it is the hash-verified previous export recorded by that checkpoint. Output metadata and logs also reject symlinks. Complete verified frame coverage is required before encoding. Use `--audio assets/voice/mix_master.wav` for the actual aligned delivery mix; a scene's metadata reference alone does not select an audio input.
 
