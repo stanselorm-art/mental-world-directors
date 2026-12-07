@@ -9,6 +9,14 @@ Make a motion picture in which each subject, material, movement and transition a
 
 Use `references/documentary-grade.md` as the craft standard and `references/production-qa.md` as the completion gate. Read `references/directing-core.md`, `reference-led-direction.md` and `shot-specification.md` before directing. For complete films/remakes also read `causal-contact-and-copy.md` and `final-export-evidence.md`. For Spearix use its latest approved benchmark in `spearix-example.md` while authoring new script-specific designs.
 
+## Documentary production route
+
+When `style_mode: documentary` is explicitly selected, use **[references/documentary-recipe.md](references/documentary-recipe.md) as the main end-to-end route**: brief and factual-source status → brand look and board → research/script → voice and measured timing → assets and distinct layered shots → style frames/representative sequence → chunked picture → four-stem sound and finishing → actual-film review → master, thumbnail and flyer. This route organizes the existing gates; it does not replace the approved formula, six transition meanings, uniqueness/continuity checks or subject honesty rules. Omitted mode remains `mental_world`.
+
+Build and validate the single `direction/look_profile.json` under [references/brand-look-system.md](references/brand-look-system.md). Its craft layer is fixed; palette, fonts, material, motion, finishing amounts and sound identity come from the supplied/confirmed creator brand. A film's subject company does not automatically become its creator brand. Render the brand board and apply the actual approval already present in the brief or obtain the needed style decision before full production. Keep original logo/font rights and per-value provenance. Permission to execute a demonstration does not imply its board, motion or soundtrack has already received visual or listening review.
+
+Use [references/documentary-components.md](references/documentary-components.md) for the twelve working native graphics, their truthful content schemas, timed reading holds, sound pairings and local RGBA plate route. Read the complete film recipe before assembling individual cards; a reused component is a tool, not evidence that a shot is distinct or a completed movie meets Documentary Grade.
+
 ## 1. Establish the brief and usable local tier
 
 Read `references/production-tiers.md`; run `scripts/detect_environment.py` for the actual project. Select the highest verified usable local tier: A for supported local 3D/code rendering, B for the Python/Pillow/NumPy/FFmpeg compositor, C for a clearly labeled plan-only package when rendering is unavailable. Preserve checkpoints and report the tier actually used. A capability listing is not a rendered film; complete a finished-film request with actual media whenever the verified tools permit it.
@@ -139,9 +147,10 @@ All abbreviated reference filenames above are under `references/`.
 
 | Work | Detailed route |
 |---|---|
+| Complete documentary films | `documentary-recipe.md`, `brand-look-system.md`, `documentary-components.md` |
 | Local capabilities and rendering | `production-tiers.md`, `compositor.md`, `remotion-production.md`, `tool-routing.md` |
 | Craft and subject policy | `documentary-grade.md`, `style-modes.md`, `asset-sourcing.md` |
-| Brand/world decisions | `brand-framework.md`, `brand-cli-guide.md`, `world-catalogue.json`, `spearix-example.md` |
+| Brand/world decisions | `brand-look-system.md`, `brand-framework.md`, `brand-cli-guide.md`, `world-catalogue.json`, `spearix-example.md` |
 | Story, performance and clock | `documentary-writing.md`, `voice-recording-guide.md`, `timing-cli.md` |
 | Shot construction and motion | `directing-core.md`, `shot-specification.md`, `reference-led-direction.md`, `choreography-schema.md` |
 | Continuity and evidence | `shot-uniqueness-and-continuity.md`, `transition-grammar.md`, `causal-contact-and-copy.md`, `final-export-evidence.md` |
