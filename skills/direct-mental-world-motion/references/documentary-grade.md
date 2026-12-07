@@ -127,6 +127,22 @@ Use reusable information components with explicit data and provenance:
 
 Use ratio-specific composition guides. Conservative initial text insets are **5% on all sides for 16:9**, **7.5% left/right, 12% top and 18% bottom for 9:16**, and **6% left/right and 8% top/bottom for 4:5**. These are project starting margins, not universal platform UI guarantees. Check current supplied/accessible platform overlays and actual captions at target size; record the template or limitation. Recompose information and hero placement for each derivative instead of applying one crop.
 
+### Kinetic type, data and the final-file verification loop
+
+Follow [kinetic-data-craft.md](kinetic-data-craft.md) for the local adaptations of the approved iArt kinetic-typography, data-animation and motion-design packs. Read colors, font files, material/texture choices, easing, motion amounts and sound categories from the project's `look_profile.json`. Keep type settled during its reading budget; make chart values, units and baselines explicit; and check safe areas at motion extremes. If a loop is requested, inspect the actual last-to-first-frame join on the deterministic frame clock. A reveal or counter cannot invent supporting data, and a continuous loop does not establish a new counted shot.
+
+The adopted verification workflow freezes the **actual final movie**, collects its shot samples and complete transition windows, and records the encoded file's probe evidence. Run it after the final video and its matching shot-design ledger exist, from the repository root:
+
+```bash
+python skills/direct-mental-world-motion/scripts/quality_triage.py \
+  film.mp4 direction/shot-design.json \
+  --output review/triage.json --review-evidence
+```
+
+The optional flag keeps the existing warning-only triage behavior and adds a fresh `review/triage.review/` directory. It contains native-size lossless PNG shot samples, every boundary-window frame from the frame before the transition through its ending frame, preview contact sheets, the probe record and decode audit. The triage report references `triage.review/index.json` with its SHA-256 and exact movie/ledger hashes. Frame paths remain valid because the review directory is created at its final location. Existing review/report paths are refused; choose a fresh report name for each run. Failure diagnostics remain available and no successful integrated report is published on failure. The existing RGB-analysis timeout does not impose a wall-clock timeout on this optional extractor.
+
+Open the full-resolution frames as well as the contact sheets, inspect the complete boundary windows, play the final file when a playback interface is available, and listen when a listening interface is available. Record literal observations and required repairs against the bound file hash; repeat extraction on a corrected export. `extracted_only` certifies extraction and mapping integrity. Visual review, listening, the self-score rubric and every existing design/continuity/delivery gate remain separate required decisions. The flag does not assign an artistic pass.
+
 ## 6. Editing rhythm
 
 Place editorial changes on narration phrase boundaries, meaningful stresses and causal turns. Preserve the exact global word/phrase times, the approved total shot count and all six transition meanings. A beat grid may support timing, but it cannot replace the script's logic or force every cut onto a beat.

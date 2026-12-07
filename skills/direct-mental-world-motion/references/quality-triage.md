@@ -21,6 +21,34 @@ Use a new report path and a new evidence directory. Preserve the report with the
 
 Omitting `--annotations` permits picture measurements but leaves annotation-dependent categories unverified. Supply only annotations that describe the current movie. A clean report cannot be obtained legitimately by calling every dark region a fade, omitting visible labels from the inventory, or declaring unmotivated resets intentional. Record a real reason and inspect the resulting frames. Changing the movie, plan, annotations or masks requires fresh hashes and another scan.
 
+### Optional native review in the same run
+
+Add `--review-evidence` to run the existing full-resolution extractor on the same final movie and shot-design ledger after the warning scan. From the motion-skill directory:
+
+```bash
+python scripts/quality_triage.py output/film.mp4 direction/Shot_Design.json \
+  --annotations direction/Quality_Annotations.json \
+  --output verification/quality-triage.json --review-evidence
+```
+
+This invocation creates three linked outputs:
+
+| Output | Contents and path basis |
+| --- | --- |
+| `verification/quality-triage.json` | The unchanged warning report plus `review_evidence`, which records the index path/hash, exact movie/manifest/plan hashes, native-frame count, boundary count and sheet count. Its `index` path is relative to the report directory. |
+| `verification/quality-triage.triage/` | The ordinary native-RGB analysis logs, metrics, source snapshots and probe/command records. |
+| `verification/quality-triage.review/index.json` | The source-bound extraction index. Its frame, sheet and auxiliary file paths are relative to this `.review` directory; each frame's `manifest_artifact.path` is relative to the original shot-design manifest directory. |
+
+The `.review` directory includes lossless native-size RGB PNGs for the shot's declared action landmarks, supplemented with distinct temporal samples where needed; shots without landmarks use nominal first/middle/last samples. It also includes **every frame from each boundary's `start_frame - 1` through `end_frame`, inclusive**. Contact-sheet JPGs are comparison previews; they can show only selected boundary frames while the complete windows remain individually available as PNGs. The final-file probe, exact manifest snapshot, commands, FFmpeg version, decode log and full decoded/selected PTS audit accompany the images.
+
+The integration verifies that the index belongs to this exact movie and ledger, covers the requested shot and boundary frames, and refers to confined files with matching hashes and native PNG dimensions. It checks the manifest-relative artifact paths after extraction. Preserve the report and both companion directories in place: moving the `.review` directory independently invalidates its recorded relative paths. The directory is created at its final location, so report publication never silently leaves paths referring to a deleted staging directory.
+
+Use a **new** report name for every run. The report, `.triage` sidecar and optional `.review` directory must all be absent, including empty review directories and symlinks. A source/hash/path/decode failure before publication prevents a successful report and retains diagnostics. When extraction has started, inspect `.review/TRIAGE_FAILED.json` and any extractor failure record; an already-written index is retained as `index.failed.json` rather than offered as a completed integrated result. A failure to remove the duplicate temporary report name **after** successful publication emits `triage_cleanup_warning` on stderr and retains the valid report/index. It does not invalidate evidence that has already been published.
+
+This option adds a second full sequential decode and disk output for the selected native frames. The existing `--timeout` applies to the RGB analysis session; it does **not** impose a wall-clock timeout on the optional extractor, which retains its own PTS journal in memory. Existing source frame/pixel bounds still apply, and the integration bounds the index JSON read to 64 MiB. Budget time, memory and storage for the chosen movie and boundary windows. Use the standalone extractor shown above when an additional `--full-shots` or `--extra-frames` request is needed; those options are not flags on `quality_triage.py`.
+
+Open the full-resolution frames, inspect the complete boundary windows and play the actual movie when a playback interface is available. Listen separately when a listening interface is available, and record any unavailable inspection honestly. Compare each brand's actual font metrics, profile-derived motion and finished picture using [kinetic-data-craft.md](kinetic-data-craft.md). Bind literal observations and corrections to the output hash, then regenerate evidence after a revised export. `review_evidence.status: "extracted_only"` proves extraction/mapping integrity only. The overall report stays `triage_only`, `quality_pass` remains `null`, visual/listening review stays `not_performed`, and every existing final gate and self-score requirement remains in force. A warning-free scan or successfully extracted contact sheet grants no artistic approval.
+
 ## What a measurement means
 
 Picture brightness and text readability use different computations. Picture luma is the gamma-domain approximation `Y' = 0.2126 R' + 0.7152 G' + 0.0722 B'`, with decoded channel values normalized to 0–1. A cut delta of 0.25 means a quarter of that full range; it is not a relative 25% change from the preceding shot, exposure stops or physical luminance.
@@ -90,7 +118,7 @@ The completed report uses schema `mental-world-quality-triage/1`, `status: "tria
 
 The complete decoded PTS journal is checked against the exact FPS grid. Relative-time tolerance is `min(source_clock_tick + 0.000001 seconds, 0.5 / fps)`, retaining a quantization allowance while rejecting coarse-clock timing errors larger than half a frame. Exact frame count and increasing PTS are separate requirements; this does not claim that sampled stills prove normal-speed continuity.
 
-Python callers can import `quality_triage` from `scripts/quality_triage.py` and call `quality_triage(video, manifest, output, annotations=None, ffmpeg=None, ffprobe=None, timeout=600, max_pixels=16777216)`, supplying the options as keyword arguments. It returns the same report after publication and raises an error on failed integrity/processing. This API has the same evidence scope as the CLI.
+Python callers can import `quality_triage` from `scripts/quality_triage.py` and call `quality_triage(video, manifest, output, annotations=None, ffmpeg=None, ffprobe=None, timeout=600, max_pixels=16777216, review_evidence=False)`, supplying the options as keyword arguments. Set `review_evidence=True` to request the integrated native extraction. It returns the same report after publication and raises an error on failed integrity/processing. The default leaves extraction separate. This API has the same evidence scope as the CLI.
 
 ## Complete offline diagnostic example
 

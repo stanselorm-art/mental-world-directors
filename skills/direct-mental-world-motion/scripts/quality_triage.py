@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import argparse
 from collections import defaultdict
+from contextlib import redirect_stdout
 from copy import deepcopy
 from fractions import Fraction
 import hashlib
@@ -29,7 +30,8 @@ from PIL import Image
 
 from asset_manifest import confined_file
 from extract_review_evidence import (CONFIG_RE, FRAME_RE, SAR_RE, SIZE_RE, digest,
-                                     load_plan, probe_movie)
+                                     extract as extract_review_frames, load_plan,
+                                     probe_movie, request_frames)
 from media_tools import resolve_tool, tool_command
 from quality_metrics import frame_metrics, logo_clearspace, motion_difference, text_contrast
 from validate_shot_design import plan_digest, validate as validate_design
@@ -658,16 +660,111 @@ def _findings(result, annotation, plan, fps, design_gate, size):
     return warnings, meaningful, sfx, scopes
 
 
+def _review_identity(directory):
+    if directory.is_symlink() or not directory.is_dir():
+        raise ValueError("Review evidence directory was replaced or is not a regular directory")
+    stat = directory.stat()
+    return stat.st_dev, stat.st_ino
+
+
+def _checked_review_index(directory, identity, extracted, video, manifest, plan, fps,
+                          size, video_hash, manifest_hash, canonical_hash):
+    """Check the published extractor index and every referenced local artifact."""
+    if _review_identity(directory) != identity:
+        raise ValueError("Review evidence directory changed during extraction")
+    index_path = confined_file(directory, "index.json", "review index")
+    index, index_hash = _json(index_path)
+    if index != extracted or index.get("schema") != "mental-world-review-extraction/1" or index.get("status") != "extracted_only":
+        raise ValueError("Review index changed or does not describe completed extraction only")
+    source = index.get("source", {})
+    expected_source = {"video": Path(os.path.relpath(video, directory)).as_posix(), "video_sha256": video_hash,
+                       "manifest": Path(os.path.relpath(manifest, directory)).as_posix(), "manifest_sha256": manifest_hash,
+                       "plan_sha256": canonical_hash, "source_files_unchanged": True,
+                       "width": size[0], "height": size[1], "fps": str(fps), "total_frames": plan["total_frames"]}
+    if any(source.get(key) != value for key, value in expected_source.items()):
+        raise ValueError("Review index is not bound to the exact triaged movie and shot-design ledger")
+    requests, _, expected_shots, expected_boundaries = request_frames(plan, set(), [])
+    extraction = index.get("extraction", {})
+    expected_extraction = {"render_sha256": video_hash, "decoded_frames": plan["total_frames"],
+                           "selected_frames": len(requests), "width": size[0], "height": size[1],
+                           "full_resolution": True, "frame_format": "lossless RGB PNG", "full_shots": [], "extra_frames": []}
+    if any(extraction.get(key) != value for key, value in expected_extraction.items()):
+        raise ValueError("Review extraction must preserve native geometry and the complete requested frame set")
+    frames = index.get("frames", [])
+    if [record.get("frame") for record in frames] != requests:
+        raise ValueError("Review frame coverage differs from shot samples and complete boundary windows")
+    files = {}
+    for category in ("frames", "sheets", "files"):
+        for record in index.get(category, []):
+            name = record.get("file")
+            path = confined_file(directory, name, "review artifact")
+            if name in files or digest(path) != _hash(record.get("sha256"), "review artifact sha256"):
+                raise ValueError("Review artifact is duplicated or its hash changed")
+            files[name] = path
+    by_frame = {record["frame"]: record for record in frames}
+    for record in frames:
+        path = files[record["file"]]
+        if path.suffix != ".png" or (record.get("width"), record.get("height")) != size or record.get("bytes") != path.stat().st_size:
+            raise ValueError("Review frame must be a native-size lossless PNG with matching byte count")
+        with Image.open(path) as picture:
+            if picture.size != size or picture.format != "PNG":
+                raise ValueError("Review frame dimensions or encoding changed")
+            picture.verify()
+        expected_artifact = {"path": Path(os.path.relpath(path, manifest.parent)).as_posix(),
+                             "sha256": record["sha256"], "render_sha256": video_hash, "frame": record["frame"]}
+        if record.get("manifest_artifact") != expected_artifact:
+            raise ValueError("Review manifest artifact path or source hash is stale")
+    sheets = {record["file"]: record for record in index.get("sheets", [])}
+    required_kinds = {"shot_samples", "global_overview"} | ({"boundary_samples"} if expected_boundaries else set())
+    if not required_kinds <= {record.get("kind") for record in sheets.values()}:
+        raise ValueError("Review contact sheets are incomplete")
+    for sheet in sheets.values():
+        for cell in sheet.get("cells", []):
+            if cell.get("frame") not in by_frame or cell.get("file") != by_frame[cell["frame"]]["file"]:
+                raise ValueError("Review contact sheet refers to an unbound frame")
+    for expected in expected_shots:
+        for state in expected["states"]:
+            state["file"] = by_frame[state["frame"]]["file"]
+    for key, expected_rows in (("shots", expected_shots), ("boundaries", expected_boundaries)):
+        actual_rows = index.get(key, [])
+        if len(actual_rows) != len(expected_rows):
+            raise ValueError("Review shot/boundary coverage changed")
+        for actual, expected in zip(actual_rows, expected_rows):
+            if actual.get("contact_sheet") not in sheets or {key: value for key, value in actual.items() if key != "contact_sheet"} != expected:
+                raise ValueError("Review shot samples or boundary windows disagree with the ledger")
+    required_files = {"manifest_snapshot.json", "selection_filter.ffscript", "commands.json", "ffmpeg_version.txt", "ffmpeg.log", "decode_audit.json"}
+    auxiliary = {record["file"] for record in index.get("files", [])}
+    if not required_files <= auxiliary or not {"ffprobe.json", "ffmpeg_probe.json"} & auxiliary:
+        raise ValueError("Review extraction lacks its probe or decode records")
+    if digest(files["manifest_snapshot.json"]) != manifest_hash:
+        raise ValueError("Review manifest snapshot changed")
+    if _review_identity(directory) != identity or digest(index_path) != index_hash:
+        raise ValueError("Review evidence changed during validation")
+    return {"status": "extracted_only", "index": directory.name + "/index.json", "index_sha256": index_hash,
+            "video_sha256": video_hash, "manifest_sha256": manifest_hash, "plan_sha256": canonical_hash,
+            "native_resolution": True, "frame_format": "lossless RGB PNG", "extracted_frames": len(frames),
+            "shots": len(expected_shots), "complete_boundary_windows": len(expected_boundaries), "contact_sheets": len(sheets),
+            "scope": "Index and artifact integrity only; native frames require visual review, and sound requires listening. No artistic pass.",
+            "timeout_scope": "The triage timeout covers its RGB analysis; the optional existing extractor has no wall-clock timeout."}
+
+
 def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ffprobe=None,
-                   timeout=600, max_pixels=16777216):
+                   timeout=600, max_pixels=16777216, review_evidence=False):
     """Return a warning-only report and publish it plus its auditable sidecar."""
     if isinstance(timeout, bool) or not isinstance(timeout, (int, float)) or not math.isfinite(timeout) or not 0 < timeout <= 86400:
         raise ValueError("timeout must be positive, finite and at most 86400 seconds")
     if type(max_pixels) is not int or not 0 < max_pixels <= 100000000:
         raise ValueError("max_pixels must be a positive integer at most 100000000")
+    if type(review_evidence) is not bool:
+        raise ValueError("review_evidence must be a boolean")
     video, manifest = Path(video).expanduser().resolve(), Path(manifest).expanduser().resolve()
     output = Path(output).expanduser().absolute()
     sidecar = output.with_suffix(".triage")
+    review_dir = output.with_suffix(".review") if review_evidence else None
+    review_identity = None
+    published = False
+    if review_dir is not None and (review_dir == output or review_dir.exists() or review_dir.is_symlink()):
+        raise ValueError("Review evidence output must be a new .review directory distinct from the report")
     if output.exists() or output.is_symlink() or sidecar.exists() or sidecar.is_symlink():
         raise ValueError("Report or sidecar already exists; choose a new output path to preserve existing work")
     if output == sidecar:
@@ -690,6 +787,8 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
     if annotation["path"]: protected.add(annotation["path"])
     if output.resolve() in protected or any(sidecar.resolve() == path or sidecar.resolve() in path.parents for path in protected):
         raise ValueError("Output report/sidecar must not alias or contain source evidence")
+    if review_dir is not None and any(review_dir.resolve() == path or review_dir.resolve() in path.parents for path in protected):
+        raise ValueError("Review evidence directory must not alias or contain source evidence")
     output.parent.mkdir(parents=True, exist_ok=True)
     stage = Path(tempfile.mkdtemp(prefix="." + sidecar.name + ".processing-", dir=output.parent))
     command = tool_command(binary, ["-hide_banner", "-nostdin", "-nostats", "-xerror", "-filter_threads", "1",
@@ -712,6 +811,21 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
                                        "reason": "Known HDR/unsupported source transfer; no display-accurate SDR contrast claim is made"}
                                       for item in result["text_results"]]
         warnings, meaningful, sfx, scopes = _findings(result, annotation, plan, fps, design_gate, size)
+        review_record = None
+        if review_dir is not None:
+            # Use the final directory from the beginning: the extractor records
+            # paths relative to this directory and to the original manifest.
+            # Renaming a staged directory would invalidate the latter paths.
+            review_dir.mkdir(exist_ok=False)
+            review_identity = _review_identity(review_dir)
+            # The extractor emits progress events; leave CLI stdout as one JSON
+            # report summary, just as it is when extraction is not requested.
+            with redirect_stdout(sys.stderr):
+                extracted = extract_review_frames(argparse.Namespace(
+                    video=video, manifest=manifest, out=review_dir, full_shots="", extra_frames="",
+                    max_edge=max(size), full_resolution=True, ffmpeg=binary, ffprobe=probe_binary))
+            review_record = _checked_review_index(review_dir, review_identity, extracted, video, manifest,
+                plan, fps, size, video_hash, manifest_hash, canonical_hash)
         if digest(video) != video_hash or digest(manifest) != manifest_hash:
             raise ValueError("Movie or shot-design ledger changed during triage")
         if annotation["path"] and digest(annotation["path"]) != annotation["sha256"]:
@@ -742,18 +856,45 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
                 "No warnings is not a quality pass; full-resolution visual/boundary review and existing gates remain required."],
             "sidecar": sidecar.name,
             "files": [{"path": path.name, "sha256": digest(path)} for path in sorted(stage.iterdir()) if path.is_file()]}
+        if review_record is not None:
+            report["review_evidence"] = review_record
         _write(stage / "_report_pending.json", report)
         if output.exists() or output.is_symlink() or sidecar.exists() or sidecar.is_symlink():
             raise ValueError("Output appeared during triage; existing work was preserved")
         stage.rename(sidecar)
         try:
             os.link(sidecar / "_report_pending.json", output)
+            published = True
         except BaseException:
             shutil.rmtree(sidecar)
             raise
-        (sidecar / "_report_pending.json").unlink()
+        try:
+            (sidecar / "_report_pending.json").unlink()
+        except OSError as exc:
+            if review_record is None:
+                raise  # Keep the existing non-extraction path's behavior.
+            # Publication is committed. A duplicate temporary hard-link name is
+            # harmless; invalidating the review index here would break the
+            # already-published report's source-bound reference.
+            print(json.dumps({"event": "triage_cleanup_warning", "message": str(exc),
+                              "retained_file": str(sidecar / "_report_pending.json")}), file=sys.stderr)
         return report
     except BaseException as exc:
+        if review_identity is not None and not published:
+            try:
+                if _review_identity(review_dir) == review_identity:
+                    # Retain diagnostics in place; do not publish a completed
+                    # index from a failed integrated run or overwrite a marker.
+                    with (review_dir / "TRIAGE_FAILED.json").open("x", encoding="utf-8") as stream:
+                        json.dump({"schema": SCHEMA, "status": "failed", "error": str(exc),
+                                   "scope": "Integrated review extraction failed; no successful triage report was published."}, stream, indent=2)
+                    index = review_dir / "index.json"
+                    failed_index = review_dir / "index.failed.json"
+                    if index.is_file() and not index.is_symlink() and not failed_index.exists() and not failed_index.is_symlink():
+                        os.link(index, failed_index)
+                        index.unlink()
+            except (OSError, ValueError):
+                pass  # Preserve the original failure; never write into a replaced directory.
         if stage.exists():
             _write(stage / "FAILED.json", {"schema": SCHEMA, "status": "failed", "error": str(exc), "scope": "Incomplete triage; no successful report was published"})
             failed = stage.with_name(sidecar.name + ".failed-" + stage.name.rsplit("-", 1)[-1])
@@ -772,6 +913,7 @@ def main(argv=None):
     parser.add_argument("--ffprobe")
     parser.add_argument("--timeout", type=float, default=600)
     parser.add_argument("--max-pixels", type=int, default=16777216)
+    parser.add_argument("--review-evidence", action="store_true", help="Also extract native PNG shot samples, complete boundary windows and contact sheets into a new .review directory; never a visual or artistic pass.")
     args = vars(parser.parse_args(argv))
     try:
         report = quality_triage(**args)
