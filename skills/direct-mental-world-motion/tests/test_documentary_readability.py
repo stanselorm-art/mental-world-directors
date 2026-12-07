@@ -23,6 +23,7 @@ SCRIPTS = REPO / "skills/direct-mental-world-motion/scripts"
 sys.path.insert(0, str(SCRIPTS))
 
 from build_look_profile import build_profile
+from compositor.components import render_component
 from compositor.renderer import Renderer, associated_image, premultiply, project, warp_plane
 from look_profile import load_profile
 
@@ -108,7 +109,8 @@ class DocumentaryReadabilityTests(unittest.TestCase):
 
     def test_native_headline_and_disclosure_remain_readable_over_prints(self):
         for brand in self.cases:
-            for frame, identifier in ((105, "information"), (66, "disclosure"),
+            for frame, identifier in ((103, "information"), (104, "information"),
+                                      (105, "information"), (66, "disclosure"),
                                       (76, "disclosure"), (105, "disclosure")):
                 with self.subTest(brand=brand, frame=frame, layer=identifier):
                     mask = self.glyph_mask(brand, frame, identifier)
@@ -127,6 +129,39 @@ class DocumentaryReadabilityTests(unittest.TestCase):
             contrast = pixel_contrast(self.finished(brand, 76, backing=False),
                                       self.finished(brand, 76, backing=False, glyphs=False), mask)
             self.assertLess(float(contrast.min()), 4.5)
+
+    def test_chart_value_glyphs_stay_fixed_through_first_held_exposures(self):
+        """Moving bars must not move their final values during a reading hold.
+
+        Read the real scene's label boxes and pixels at all three shutter
+        samples of frames 630 and 631. Camera blur remains a separate spatial
+        operation; the chart bars must still produce different source pixels.
+        """
+        for brand, case in self.cases.items():
+            with self.subTest(brand=brand):
+                renderer = Renderer(case["scene"], case["root"])
+                shot = renderer.scene["shots"][21]
+                layer = next(item for item in shot["layers"] if item["id"] == "information")
+                self.assertEqual(layer["component"], "data_chart")
+                self.assertEqual(case["records"][21]["copy_start_frame"], 630)
+                times = [sample for frame in (630, 631) for sample in renderer.sample_times(frame)]
+                self.assertEqual(len(set(times)), 6)
+                images = [render_component(layer, frame=time, fps=24,
+                                           seed=case["scene"]["seed"], asset_root=case["root"])
+                          for time in times]
+                self.assertGreater(len({image.tobytes() for image in images}), 1,
+                                   "The animated bars must retain subframe motion")
+                regions = [{row["text"]: row for row in image.info["text_regions"]}
+                           for image in images]
+                for value in ("1", "12"):
+                    boxes = [row[value]["box"] for row in regions]
+                    self.assertTrue(all(box == boxes[0] for box in boxes),
+                                    f"{value} moves while its value is held for reading")
+                    x, y, width, height = boxes[0]
+                    patches = [image.crop((x, y, x + width, y + height)).tobytes()
+                               for image in images]
+                    self.assertEqual(len(set(patches)), 1,
+                                     f"{value} changes pixels inside its fixed reading box")
 
     def test_persistent_disclosure_is_identical_across_the_actual_transition(self):
         for brand, case in self.cases.items():

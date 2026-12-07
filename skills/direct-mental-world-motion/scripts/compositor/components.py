@@ -48,6 +48,10 @@ def _text(canvas,spec,text,box,*,frame,fps,asset_root,size=None,color=None,align
     selected_font=spec.get("label_font") if is_label else None
     typed={"size":[w,h],"font":selected_font or spec.get("font",spec.get("fontpath")),"font_index":spec.get("font_index",0),"font_size":size or spec.get("font_size",36),"text":text,"color":color or spec.get("color",legacy_color("component_ink")),"tracking":spec.get("tracking",0),"line_spacing":spec.get("line_spacing",1.1),"padding":3,"align":align,"vertical_align":"middle"}
     if extra: typed.update(extra)
+    # The component is already skinned. Preserve its cue semantics without
+    # resolving fonts or colours again or changing the authored copy.
+    for key in ("_profile_bound", "_profile_motion", "_profile_sound"):
+        if key in spec: typed[key] = spec[key]
     if typed.get("highlight",{}).get("style")=="scale" and typed.get("words"):
         typed["padding"]=max(8,math.ceil(typed["font_size"]*float(typed["highlight"].get("amount",.12))/2)+4)
     image=render_type(typed,frame=frame,fps=fps,asset_root=asset_root)
@@ -313,7 +317,12 @@ def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None):
         for i,(item,value) in enumerate(zip(data,values)):
             x=p+i*band+band*.15;bar_w=band*.7;top=baseline-available*(value/ceiling)*u
             if top<baseline: draw.rectangle([x,top,x+bar_w,baseline],fill=accent,outline=ink if needs_outline else None,width=line_width)
-            text(number_text(value,spec)+str(spec.get("units","")),(p+i*band,max(p+title_h,top-label_h),band,label_h),size=label,align="center")
+            # Documentary values identify the final data, not the animation
+            # fraction. Keep their glyphs anchored above the final bar while
+            # the bar retains its eased, temporally sampled growth. Moving
+            # final-value labels through a reading hold causes shutter ghosts.
+            value_top = baseline-available*(value/ceiling) if spec.get("_profile_bound") else top
+            text(number_text(value,spec)+str(spec.get("units","")),(p+i*band,max(p+title_h,value_top-label_h),band,label_h),size=label,align="center")
             text(item["label"],(p+i*band,baseline+8,band,label_h),size=label,align="center")
         canvas.info.update(values=values,baseline=0,maximum=ceiling)
     elif kind=="chapter_card":

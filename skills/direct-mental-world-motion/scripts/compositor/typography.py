@@ -150,6 +150,18 @@ def _cues(spec, text):
     return words
 
 
+def word_cue_clock(spec, frame):
+    """Resolve discrete documentary cue states at the delivered frame centre.
+
+    A centred shutter must not mix opposite ink/block states from two words:
+    that creates grey glyphs even when both individual states meet contrast.
+    Only the word's visible/active state uses this clock. Continuous emphasis
+    progress, plane/camera transforms and all shutter samples remain live.
+    Legacy text without a look profile retains fractional cue evaluation.
+    """
+    return math.floor(frame + .5) if spec.get("_profile_bound") else frame
+
+
 def render_type(spec, *, frame, fps, asset_root, look_profile=None):
     if look_profile is not None:
         spec = skin_type(spec, profile_from(look_profile, asset_root))
@@ -177,6 +189,7 @@ def render_type(spec, *, frame, fps, asset_root, look_profile=None):
     if type(wrap) is not bool or type(reveal) is not bool:
         raise ValueError("wrap and reveal_words must be boolean")
     cues = _cues(spec, text)
+    cue_frame = word_cue_clock(spec, frame)
     ascent, descent = font.getmetrics()
     line_h = (ascent+descent) * finite(spec.get("line_spacing", 1.1), "line_spacing", positive=True)
     if line_h < ascent+descent:
@@ -224,8 +237,8 @@ def render_type(spec, *, frame, fps, asset_root, look_profile=None):
         for token in line:
             if not token["blank"]:
                 word = cues[token["index"]] if cues is not None else None
-                visible = not reveal or frame >= word["start_frame"]
-                active = bool(word and word["start_frame"] <= frame < word["end_frame"])
+                visible = not reveal or cue_frame >= word["start_frame"]
+                active = bool(word and word["start_frame"] <= cue_frame < word["end_frame"])
                 box = [x,y-ascent,x+token["width"],y+descent]
                 progress = min(1., max(0., (frame-word["start_frame"])/max(1,word["end_frame"]-word["start_frame"]))) if word else 0.
                 records.append({"text":token["text"],"index":token["index"],"box":box,"visible":visible,"highlighted":active,"start_frame":word["start_frame"] if word else None,"end_frame":word["end_frame"] if word else None})
@@ -268,5 +281,6 @@ def render_type(spec, *, frame, fps, asset_root, look_profile=None):
         y += line_h
     canvas.info.update({"font_path":font_path,"font_size":spec.get("font_size",48),"font_name":font.getname(),"text":text,"words":records,"line_count":len(lines),"read_hold_seconds":.25+.3*len(records)})
     if spec.get("_profile_bound"):
-        canvas.info.update(profile_motion=spec["_profile_motion"],profile_sound=spec["_profile_sound"])
+        canvas.info.update(profile_motion=spec["_profile_motion"],profile_sound=spec["_profile_sound"],
+                           word_cue_frame=cue_frame)
     return canvas

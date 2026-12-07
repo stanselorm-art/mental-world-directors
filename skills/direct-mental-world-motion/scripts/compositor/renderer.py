@@ -22,7 +22,7 @@ from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageOps
 
 from .easing import ease, keyframes
 from .textures import texture, torn_paper_mask, apply_layer_effects
-from .typography import render_type
+from .typography import render_type, word_cue_clock
 from .components import render_component
 from .finishing import finish_frame, brand_drift
 from .profile_skin import (bind_scene, legacy_color, profile_assets,
@@ -262,8 +262,9 @@ def source_clock(layer, frame, fps):
     words = layer.get("words")
     if words:
         if isinstance(words, list) and isinstance(words[0], dict) and isinstance(words[-1], dict) and type(words[0].get("start_frame")) is int and type(words[-1].get("end_frame")) is int:
-            if frame < words[0]["start_frame"]: phases.append("words_before")
-            elif frame >= words[-1]["end_frame"]: phases.append("words_after")
+            cue_frame = word_cue_clock(layer, frame)
+            if cue_frame < words[0]["start_frame"]: phases.append("words_before")
+            elif cue_frame >= words[-1]["end_frame"]: phases.append("words_after")
             else: dynamic = True
         else: dynamic = True
     if kind == "component" and layer.get("component", layer.get("type")) in ANIMATED_COMPONENTS:
