@@ -1,0 +1,13 @@
+{
+  "name": "motion-metadata",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/home/agent/.codex/plugins/cache/openai-curated-remote/work-skill-creator/0.1.2/skills/skill-creator/scripts/quick_validate.py",
+    "skills/direct-mental-world-motion"
+  ],
+  "returncode": 0,
+  "seconds": 0.043,
+  "unittest_count": null,
+  "stdout_sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "repository-unittest",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "returncode": 0,
+  "seconds": 131.959,
+  "unittest_count": 44,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "470ab0f4e593506aedc5a937f67aec6b5f0da742134d38d3f6bd5a352bbbd9f0"
+}

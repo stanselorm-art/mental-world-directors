@@ -1,0 +1,227 @@
+{
+  "total": 55,
+  "passed": 55,
+  "results": [
+    {
+      "check": "Complete two-shot choreography with ambient motion during holds",
+      "status": "passed"
+    },
+    {
+      "check": "Declared expected shot count enforced",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalid FPS 0",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalid FPS -1",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalid FPS True",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalid FPS nan",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalid FPS inf",
+      "status": "passed"
+    },
+    {
+      "check": "Reject invalid FPS 0/1",
+      "status": "passed"
+    },
+    {
+      "check": "Exact rational FPS accepts its ceil frame budget: 30000/1001",
+      "status": "passed"
+    },
+    {
+      "check": "Exact rational FPS accepts its ceil frame budget: {'numerator': 30000, 'denominator': 1001}",
+      "status": "passed"
+    },
+    {
+      "check": "Reject a one-frame editorial gap",
+      "status": "passed"
+    },
+    {
+      "check": "Reject a one-frame overlap",
+      "status": "passed"
+    },
+    {
+      "check": "Reject counting an entrance as a shot",
+      "status": "passed"
+    },
+    {
+      "check": "Reject duplicate shot ID",
+      "status": "passed"
+    },
+    {
+      "check": "Reject missing layer meaning",
+      "status": "passed"
+    },
+    {
+      "check": "Reject entrance extending into readable hold",
+      "status": "passed"
+    },
+    {
+      "check": "Reject zero rendered held frames",
+      "status": "passed"
+    },
+    {
+      "check": "Reject hold entirely consumed by outgoing transition",
+      "status": "passed"
+    },
+    {
+      "check": "Reject word cue outside its shot",
+      "status": "passed"
+    },
+    {
+      "check": "Reject nonfinite event parameter",
+      "status": "passed"
+    },
+    {
+      "check": "Reject unsupported transition",
+      "status": "passed"
+    },
+    {
+      "check": "Reject reasonless transition",
+      "status": "passed"
+    },
+    {
+      "check": "Reject unreadable isolated copy",
+      "status": "passed"
+    },
+    {
+      "check": "Continuous readable title may span two shorter shots",
+      "status": "passed"
+    },
+    {
+      "check": "Interrupted read-group durations cannot be summed",
+      "status": "passed"
+    },
+    {
+      "check": "Changed words are not a continuous read",
+      "status": "passed"
+    },
+    {
+      "check": "Read group cannot lower member read budget",
+      "status": "passed"
+    },
+    {
+      "check": "Reject padded audio duration without declared picture tail",
+      "status": "passed"
+    },
+    {
+      "check": "Explicit justified picture tail stays outside narration duration",
+      "status": "passed"
+    },
+    {
+      "check": "Reject unexplained picture tail",
+      "status": "passed"
+    },
+    {
+      "check": "Subframe coverage uses ceil without padding one more frame",
+      "status": "passed"
+    },
+    {
+      "check": "Reject narration requiring an additional covered frame",
+      "status": "passed"
+    },
+    {
+      "check": "A declared continuous action settles after two editorial views",
+      "status": "passed"
+    },
+    {
+      "check": "Reject sequence hold before the last major action ends",
+      "status": "passed"
+    },
+    {
+      "check": "Reject missing settlement member",
+      "status": "passed"
+    },
+    {
+      "check": "Settlement cannot skip an intervening editorial view",
+      "status": "passed"
+    },
+    {
+      "check": "Explicit centered bridge retains its real pre-transition held frame",
+      "status": "passed"
+    },
+    {
+      "check": "Reject global transition window with wrong duration",
+      "status": "passed"
+    },
+    {
+      "check": "Reject transition window outside adjacent cut",
+      "status": "passed"
+    },
+    {
+      "check": "Documentary upgrade preserves the transition vocabulary: fade",
+      "status": "passed"
+    },
+    {
+      "check": "Documentary upgrade preserves the transition vocabulary: dissolve",
+      "status": "passed"
+    },
+    {
+      "check": "Documentary upgrade preserves the transition vocabulary: foreground_match_cut",
+      "status": "passed"
+    },
+    {
+      "check": "Documentary upgrade preserves the transition vocabulary: wipe",
+      "status": "passed"
+    },
+    {
+      "check": "Documentary upgrade preserves the transition vocabulary: iris",
+      "status": "passed"
+    },
+    {
+      "check": "Documentary upgrade preserves the transition vocabulary: passing",
+      "status": "passed"
+    },
+    {
+      "check": "Atmosphere cannot replace the semantic midground",
+      "status": "passed"
+    },
+    {
+      "check": "Finishing metadata cannot excuse a missing settlement hold",
+      "status": "passed"
+    },
+    {
+      "check": "Catalogue contains the supplied 300 records",
+      "status": "passed"
+    },
+    {
+      "check": "Manual Angura assignment keeps Horror",
+      "status": "passed"
+    },
+    {
+      "check": "World lookup excludes superseded Angura prediction",
+      "status": "passed"
+    },
+    {
+      "check": "World lookup respects exact approved ID",
+      "status": "passed"
+    },
+    {
+      "check": "Exact-name lookup normalises case and whitespace only",
+      "status": "passed"
+    },
+    {
+      "check": "Image availability distinguishes filename from remote reference",
+      "status": "passed"
+    },
+    {
+      "check": "Lookup never claims a referenced image was inspected",
+      "status": "passed"
+    },
+    {
+      "check": "Unknown world ID is rejected instead of guessed",
+      "status": "passed"
+    }
+  ],
+  "limit": "Checks cover deterministic structure and lookup. They do not certify a film's aesthetic quality."
+}
