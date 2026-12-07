@@ -190,7 +190,28 @@ The integration adds local finishing, sound selection and review capabilities, w
 | Optional local plates | [three.js plates](skills/direct-mental-world-motion/references/threejs-plates.md) and [seekable HTML plates](skills/direct-mental-world-motion/references/html-plates.md) document existing local rendering routes and their native Tier B counterparts. These are production guides, not bundled renderers or newly implemented CLI adapters. No account, hosted service, browser download or runtime package fetch is added. |
 | Optional speech alignment and reference study | [align_words.py](skills/direct-mental-world-motion/scripts/align_words.py) retains the existing local `faster-whisper` and `whisper.cpp` adapters, with explicit local models and licence evidence; approximate alignment remains available. OpenAI Whisper is an upstream reference, not a new required dependency. Existing local `yt-dlp` may be used only for the entitled reference-study workflow in [reference-led direction](skills/direct-mental-world-motion/references/reference-led-direction.md), with no downloaded reference media entering a deliverable. |
 
-**Section 3A is not yet implemented.** Its shared brand-look profile builder, validator, brand grade and cross-tool profile integration remain the next stage. References to that planned profile in the Section 2 guides describe the required contract; they do not claim that current tools already implement it.
+## Shared brand looks and the documentary recipe
+
+The fixed Documentary Grade craft layer is shared by every brand. Its depth ratios, motion blur, reading time, finishing order, loudness targets and review gates cannot be lowered by a brand override. The variable layer comes from `direction/look_profile.json`, schema `documentary-look-profile/1`: palette, licensed fonts, materials, grade, motion personality, component skin, exact logo, score instrumentation, sonic signature and packaging rules. See the [brand-look system](skills/direct-mental-world-motion/references/brand-look-system.md).
+
+`build_look_profile.py` resolves a supplied kit or confirmed description, bundles its exact local assets and licences, records each value's source, generates a real `.cube` grade and validates contrast, finishing bounds and original-colour ΔE. `render_brand_board.py` shows the before/after palette, type, all twelve components, texture strip and thumbnail mock. A board is a required approval gate for normal production.
+
+The [documentary recipe](skills/direct-mental-world-motion/references/documentary-recipe.md) is the main route when `style_mode: documentary` is explicitly selected. `documentary_pipeline.py` runs all fifteen stages with `project_state.json`, byte-bound source/output checkpoints and explicit brand-board, script and style-frame gates. A changed input invalidates dependent stages and their approvals. Native rendering can use one to eight local workers with identical frame bytes, bounded passes and repairable checkpoints.
+
+The [component guide](skills/direct-mental-world-motion/references/documentary-components.md) covers all twelve native graphic types, including exact-vector title stings, chapter cards and end cards. `export_native_plate.py` supplies deterministic RGBA frames and a local seekable HTML viewer using the same native pixels. It is a parity route for optional local HTML composition; it does not assert execution of an unavailable third-party browser framework.
+
+### Two-brand sixty-second demonstration
+
+[examples/documentary-demo](examples/documentary-demo/README.md) contains one original fictional Aster Relay story, a bundled labelled synthetic narration, fifty authored tableaux and two deliberately different creator kits. Northvale uses its 100 BPM heritage identity; Voltcrate uses its 140 BPM rebellious identity. The unchanged equation selects fifty shots for the same measured 60.13-second narration in both cases. Each full 1080p/24 fps movie covers 1444 frames, including only the final fractional-frame coverage required by the narration.
+
+```bash
+python examples/documentary-demo/run_demo.py --brand northvale --out outputs/northvale --workers 4 --authorize-fictional-demo
+python examples/documentary-demo/run_demo.py --brand voltcrate --out outputs/voltcrate --workers 4 --authorize-fictional-demo
+```
+
+Repeat the same command to resume. `--until styleframes` stops after the initial native frames; `--one-pass` performs one bounded render pass. The explicit fixture authorization records permission to execute the requested fictional demonstrations without pretending that a person previously approved the board or listened to the soundtrack. Omit it to exercise the normal pipeline approval gates. Production runtime does not synthesize a voice or fetch any asset. The example guide supplies the Linux kernel-network-denial invocation, exact outputs and limitations.
+
+Both creator versions use the same original props, script, voice and editorial windows. The profile changes their visual material, palette, fonts, grade, easing, exact mark and sound. Generated outputs are evidence only when actually rendered and reviewed; code availability and technical checks do not automatically satisfy the nine artistic scores.
 
 See [SOURCE_NOTES.md](SOURCE_NOTES.md) for pinned upstream revisions, retained licence notices, adoption boundaries, reference-only sources and entries explicitly not used.
 

@@ -217,3 +217,37 @@ licence. No third-party company mark is recreated. The exact supplied SVG bytes
 are retained and hashed by the look-profile builder. The invented documentary
 subject, Aster Relay, is separate from the two creator brands used to demonstrate
 different looks on the same story.
+
+## Original sixty-second documentary demonstration
+
+`examples/documentary-demo/` is newly authored project material: the fictional
+Aster Relay script, geometric paper/cutout props, editorial windows, composition
+plan and local chapter score. It does not copy a reference channel's script,
+intro, film frames, score, marks or narration. Its source pack explicitly labels
+every invented date, count and illustrative index. The picture uses simulated
+prints of original drawings, not historical photographs.
+
+The narration was authored on 2026-12-07 with the already installed CMU Flite SLT
+stock synthetic voice. The original utterance has 962080 mono 16 kHz samples,
+exactly 60.13 seconds. `assets/voice/narration.flac` is a lossless container for
+that original audio; its SHA-256 is
+`31686a16f4ad86aceb7f1d3e301c7fa076f7ee16722f02c714018ebaf66e9f06`.
+The runtime verifies the original decoded PCM hash before producing an unpadded
+48 kHz PCM24 narration master. It never obtains a model or calls a voice service.
+
+The complete installed Flite copyright/component notice is retained in
+`examples/documentary-demo/notices/FLITE-DEBIAN-COPYRIGHT.txt`, with the exact
+library and source hashes in `assets/voice/timing.json`. The accompanying
+`VOICE-PROVENANCE.md` distinguishes generated output from implementation/model
+files; no Flite library or trained voice model is redistributed. The word times
+come from the same synthesized utterance's Word/SylStructure/Segment relations.
+They remain `synthetic_timing`, without a claim of human-recording forced
+alignment, natural prosody or completed listening review.
+
+`make_documentary_score.py`, the twelve native components, the checkpointed
+pipeline and `export_native_plate.py` are original implementations. Their sound
+and picture identity come from the validated profile. Named score instruments
+are explicitly procedural approximations rather than sampled performances.
+The demo uses the already inventoried CC0 effects plus original procedural
+fallbacks; each selected event retains the source and notice hashes. No extra
+third-party source package or asset was copied for these additions.
