@@ -1,0 +1,60 @@
+{
+  "schema": "mental-world-unittest-receipt/1",
+  "command": [
+    "python3",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "skills/direct-mental-world-motion/tests",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "command_display": "python3 -B -m unittest discover -s skills/direct-mental-world-motion/tests -p 'test_*.py' -v",
+  "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+  "python_version": "Python 3.12.16",
+  "environment_overrides": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "started_utc": "2026-12-06T23:54:53.296649+00:00",
+  "finished_utc": "2026-12-06T23:57:29.544816+00:00",
+  "runtime_seconds": 156.248,
+  "unittest_runtime_seconds": 155.932,
+  "exit_code": 0,
+  "result": "OK",
+  "counts": {
+    "run": 404,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0
+  },
+  "initial_head": "1da375f70a9b3388b2f450ae8ac7d156fed72023",
+  "initial_tree": "7268385a3d7bab76e2710dfe167261bd0f61b9e9",
+  "final_head": "6c63386ebab52532308ca5a166ef994396e65754",
+  "final_tree": "4d4cdb4f0c4cf8f5af7aee235a183796d415870b",
+  "tested_file_count": 103,
+  "tested_files_manifest": "/workspace/scratch/8348ad39a651/section2-validation/motion-tested-files.json",
+  "tested_files_manifest_sha256": "33e590312af0bcbaded68df8483a85839debe96a351a7ef3c73e2cb28be5cd96",
+  "initial_code_hash_set_sha256": "4038b94e7fe67ba37d70c71318db2cf0871c18b90e74effeec6db2365af6acd2",
+  "final_code_hash_set_sha256": "4038b94e7fe67ba37d70c71318db2cf0871c18b90e74effeec6db2365af6acd2",
+  "code_unchanged_during_run": true,
+  "changed_code_files": [],
+  "log_path": "/workspace/scratch/8348ad39a651/section2-validation/motion-unittest.log",
+  "log_sha256": "fba047e22058b4e333b3eb6cbf8f111fe3fe78b921a50a9bb25bed44606be1cb",
+  "warning_counts": {
+    "ResourceWarning": 1
+  },
+  "warning_lines": [
+    "/workspace/scratch/8348ad39a651/mental-world-directors/skills/direct-mental-world-motion/scripts/extract_review_evidence.py:483: ResourceWarning: unclosed file <_io.TextIOWrapper name=5 encoding='UTF-8'>",
+    "ResourceWarning: Enable tracemalloc to get the object allocation traceback"
+  ],
+  "skip_lines": [],
+  "warning_line_counts": {
+    "ResourceWarning": 2
+  },
+  "warning_interpretation": "One unclosed-file ResourceWarning was emitted, followed by its separate tracemalloc guidance line. The complete two-line warning output is retained in warning_lines and the log."
+}

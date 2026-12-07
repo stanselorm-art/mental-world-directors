@@ -1,0 +1,40 @@
+{
+  "schema": "mental-world-section2-check/1",
+  "suite": "flyer-metadata",
+  "kind": "metadata",
+  "head": "6c63386ebab52532308ca5a166ef994396e65754",
+  "head_after": "6c63386ebab52532308ca5a166ef994396e65754",
+  "branch": "documentary-integration",
+  "working_tree_status_before": "",
+  "working_tree_status_after": "",
+  "command": [
+    "python3",
+    "/home/agent/.codex/skills/oai/skill-creator/scripts/quick_validate.py",
+    "skills/design-mental-world-flyers"
+  ],
+  "command_display": "python3 /home/agent/.codex/skills/oai/skill-creator/scripts/quick_validate.py skills/design-mental-world-flyers",
+  "command_source": "Installed skill-creator quick_validate.py; repository metadata only",
+  "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+  "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+  "started_utc": "2026-12-06T23:56:05.467878+00:00",
+  "finished_utc": "2026-12-06T23:56:05.556113+00:00",
+  "runtime_seconds": 0.075068,
+  "reported_runtime_seconds": null,
+  "exit_code": 0,
+  "count": 1,
+  "passed": 1,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "status": "passed",
+  "failure": null,
+  "result_parse_error": null,
+  "env_overrides": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "stdout_log": "/workspace/scratch/8348ad39a651/section2-validation/flyer-metadata.stdout.log",
+  "stdout_sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+  "stderr_log": "/workspace/scratch/8348ad39a651/section2-validation/flyer-metadata.stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "Repository regression/metadata check only; no installation, artistic acceptance or hosted operation."
+}

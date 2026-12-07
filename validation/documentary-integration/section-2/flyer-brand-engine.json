@@ -1,0 +1,39 @@
+{
+  "schema": "mental-world-section2-check/1",
+  "suite": "flyer-brand-engine",
+  "kind": "brand",
+  "head": "6c63386ebab52532308ca5a166ef994396e65754",
+  "head_after": "6c63386ebab52532308ca5a166ef994396e65754",
+  "branch": "documentary-integration",
+  "working_tree_status_before": "",
+  "working_tree_status_after": "",
+  "command": [
+    "node",
+    "skills/design-mental-world-flyers/scripts/brand_engine_test.cjs"
+  ],
+  "command_display": "node skills/design-mental-world-flyers/scripts/brand_engine_test.cjs",
+  "command_source": "README.md Run the checks",
+  "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+  "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node",
+  "started_utc": "2026-12-06T23:56:05.519839+00:00",
+  "finished_utc": "2026-12-06T23:56:06.120876+00:00",
+  "runtime_seconds": 0.592262,
+  "reported_runtime_seconds": null,
+  "exit_code": 0,
+  "count": 10,
+  "passed": 10,
+  "failed": 0,
+  "errors": 0,
+  "skipped": 0,
+  "status": "passed",
+  "failure": null,
+  "result_parse_error": null,
+  "env_overrides": {
+    "PYTHONDONTWRITEBYTECODE": "1"
+  },
+  "stdout_log": "/workspace/scratch/8348ad39a651/section2-validation/flyer-brand-engine.stdout.log",
+  "stdout_sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+  "stderr_log": "/workspace/scratch/8348ad39a651/section2-validation/flyer-brand-engine.stderr.log",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "scope": "Repository regression/metadata check only; no installation, artistic acceptance or hosted operation."
+}
