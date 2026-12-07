@@ -43,6 +43,22 @@ At 140 BPM and 48 kHz, a beat spans exactly `144000/7` samples. The integer spac
 
 Shape the music around the argument: establish a restrained opening, grow density/register as evidence accumulates, create space before a consequential figure, and release tension at the payoff. Sparse or half-time passages retain the underlying beat clock. Cut placement still follows the actual narration and causal turns; not every spoken word or picture boundary belongs on a beat. Preserve meaningful quiet without leaving required visual actions unmapped.
 
+### Brand-driven procedural chapter score
+
+`scripts/make_documentary_score.py` writes a real 48 kHz stereo PCM24 score and a complete note/event report. Its validated `look_profile.json` supplies BPM, genre, instrumentation, timbre, rhythmic subdivision, density, sonic-signature notes and room. The timeline supplies narrative chapter starts and energy, a title-sting frame, and explicitly silent music-drop intervals. No company name is used to select a sound. Bowed harmonics, damped modal keys, pulse harmonics, filtered bass and wood/electronic percussion are original procedural approximations; the report never describes them as recorded orchestral performances.
+
+For a 60-second, 24 fps example, save this complete timeline as `score-timeline.json`. Replace its authored chapter positions with the actual project's positions; do not change narration timing to match this illustration.
+
+```json
+{"fps":"24","total_frames":1440,"seed":61027,"sting_frame":168,"chapters":[{"id":"opening","start_frame":0,"energy":0.35},{"id":"origin","start_frame":240,"energy":0.55},{"id":"crisis","start_frame":816,"energy":0.85},{"id":"repair","start_frame":1152,"energy":0.45}],"music_drops":[[236,244],[812,820],[1148,1156]]}
+```
+
+```bash
+python3 scripts/make_documentary_score.py --look-profile /absolute/project/direction/look_profile.json --timeline /absolute/project/score-timeline.json --out /absolute/project/assets/music/score.wav
+```
+
+The report records exact rational beat spacing, every rendered note, instrument mapping, clipped final tails, chapter energy, silence intervals, finite room reflections and the applied linear peak scaling. The returned sample count equals the picture clock. Music drops happen after the room reflections, so their declared interval is actually silent. The note grid establishes composition timing; it does not replace listening, independently measured tempo or artistic review. User-supplied licensed music remains the preferred route when it better serves the film.
+
 ## 3. Place events on the source and picture clocks
 
 For each declared camera move, transition, type pop and graphic action, record an event ID, its visual/word ID, source category/file, timing landmark, gain, duration and rights/seed. Several simultaneous graphics may share one designed event when their cause and audible gesture are shared; list every covered visual ID explicitly. Do not invent additional identical clicks merely to increase a count.
@@ -115,7 +131,7 @@ The source tier does not change the placement's cue frame, peak/start convention
 
 The sound assignment cannot redefine an operation. `foreground_match_cut` still transfers the foreground, `dissolve` still blends complete compositions, and `passing` still uses incoming scene elements. Protect exact copy and the fixed timeline as required by [transition-grammar.md](transition-grammar.md).
 
-### Type and nine information components
+### Type and twelve information components
 
 | Placement key | Category | Duration | Gain | Offset / anchor | Cue landmark and meaning |
 | --- | --- | ---: | ---: | --- | --- |
@@ -129,6 +145,9 @@ The sound assignment cannot redefine an operation. `foreground_match_cut` still 
 | `graphic.comparison_split` | `impact` | 0.3 s | −22 dB | 0 / peak | The comparison becomes intelligible; use a small impact, not a competing explosion. |
 | `graphic.lower_third` | `paper_rustle` | 0.25 s | −24 dB | 0 / peak | The label settles; keep the speaker/topic and narration dominant. |
 | `graphic.data_chart` | `mechanical_click` | 0.12 s | −25 dB | 0 / peak | A consequential data point or final relationship is revealed. |
+| `graphic.chapter_card` | `page_turn` | 0.4 s | −23 dB | 0 / peak | The new chapter's material and rule settle after the music drop. |
+| `graphic.title_sting` | `impact` | 0.35 s | −20 dB | 0 / peak | The exact creator mark/title arrives; author a separate riser and profile sonic signature when they serve the reveal. |
+| `graphic.end_card` | `sub_hit` | 0.4 s | −23 dB | 0 / peak | Restrained closing weight under the exact mark and final proposition. |
 
 Choose one foreground sonic priority at a time. A shared reveal may combine a short transient, midrange body and designated sub; reduce other concurrent accents and let the tails clear the next phrase. A riser should resolve into its actual reveal rather than ending at a random beat. Match document/metal/glass/material actions to their visible cause, and use room tone to maintain the world through quiet reading intervals.
 

@@ -77,7 +77,7 @@ class SynthesisTests(unittest.TestCase):
     def test_placement_map_covers_existing_camera_transition_and_component_ids(self):
         cameras = {"parallax_push", "lateral_drift", "rack_focus", "whip_pan", "snap_zoom", "orbit_reveal", "tilt_reveal", "map_flyover", "document_slide", "photo_flip", "push_through_layer"}
         transitions = {"fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"}
-        graphics = {"document_callout", "newspaper_headline", "quote_card", "map_route", "counter", "timeline_bar", "comparison_split", "lower_third", "data_chart"}
+        graphics = {"document_callout", "newspaper_headline", "quote_card", "map_route", "counter", "timeline_bar", "comparison_split", "lower_third", "data_chart", "chapter_card", "title_sting", "end_card"}
         expected = {"camera." + value for value in cameras} | {"transition." + value for value in transitions} | {"graphic." + value for value in graphics} | {"type.pop"}
         self.assertEqual(set(sfx_kit.DEFAULT_PLACEMENTS), expected)
         self.assertEqual(sfx_kit.DEFAULT_PLACEMENTS["camera.whip_pan"]["offset_frames"], -2)

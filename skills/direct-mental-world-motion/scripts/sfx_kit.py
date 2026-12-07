@@ -65,6 +65,9 @@ _PLACEMENTS = {
     "graphic.comparison_split": ("impact", .3, -22, 0, "peak"),
     "graphic.lower_third": ("paper_rustle", .25, -24, 0, "peak"),
     "graphic.data_chart": ("mechanical_click", .12, -25, 0, "peak"),
+    "graphic.chapter_card": ("page_turn", .4, -23, 0, "peak"),
+    "graphic.title_sting": ("impact", .35, -20, 0, "peak"),
+    "graphic.end_card": ("sub_hit", .4, -23, 0, "peak"),
 }
 DEFAULT_PLACEMENTS = {name: dict(zip(("category", "duration", "gain_db", "offset_frames", "anchor"), values))
                       for name, values in _PLACEMENTS.items()}
