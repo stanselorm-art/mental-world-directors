@@ -23,7 +23,7 @@ Keep composition HTML, scripts, styles, fonts, data and images local. Do not reu
 
 ## 2. Bind the brand and content once
 
-Use `direction/look_profile.json` with schema `documentary-look-profile/1` as the only source of brand styling. The Section 3A builder/validator supplies that contract; this Section 2 guide does not claim an already implemented profile switch in the CLI.
+Use `direction/look_profile.json` with schema `documentary-look-profile/1` as the only source of brand styling. The builder, validator, native renderer and working plate exporter implement this binding. A native scene selects it with `look_profile`; an interchange specification uses the same local path and the exporter validates all profile assets before drawing.
 
 Resolve palette roles, licensed font paths, texture/material choices, component skin, easing/move speed, transition preferences, finishing amounts and sound character from the same validated profile used by the film. A project preparation step may embed those resolved values into local CSS variables or a local JSON object, but it must retain the profile path/hash and be regenerated when the profile changes. Do not maintain an independent theme file with manually copied brand values.
 
@@ -48,6 +48,56 @@ Match word emphasis to the actual aligned starts within the existing two-frame t
 For a browser-rendered transition, keep the six existing semantic meanings and explicit boundary ownership. An attractive full-screen effect from a catalogue is not an additional transition meaning or evidence of shot uniqueness.
 
 ## 4. Export and verify alpha
+
+### Working native-pixel handoff
+
+The local `export_native_plate.py` adapter uses the actual compositor's
+`render_component` and `render_type` functions. It produces real RGBA PNGs,
+`plate_checkpoint.json`, `plate_manifest.json` and `index.html`. There is no
+second CSS theme or browser-font substitution. Use a complete
+`documentary-native-plate/1` specification such as the example in
+[documentary-components.md](documentary-components.md#exact-native-rgba-plates-for-local-html3d-composition).
+
+```bash
+python3 skills/direct-mental-world-motion/scripts/export_native_plate.py project/plates/route.json --out project/plates/route
+python3 skills/direct-mental-world-motion/scripts/export_native_plate.py project/plates/route.json --out project/plates/route --resume
+```
+
+The outer `start_frame`/`end_frame` defines an exported global half-open range,
+up to sixty seconds of picture. The inner native `spec` retains its own exact
+animation and word intervals, so transition handles and held endpoints export
+without retiming. Integer/rational FPS and seed are preserved. `kind` is
+`component` or `text`; `spec.size` is the exact alpha-plane resolution.
+
+Every frame is actually rendered at its requested global time, saved atomically
+as RGBA PNG and recorded with its hash, dimensions and source diagnostics.
+Resume verifies those files and repairs missing or corrupt frames. A changed
+profile, asset, source specification, native code or vector decoder refuses
+reuse. The sequence is **source-space** material/type; the film's common grade,
+grain, vignette and other finishing run once after final composition.
+
+The transparent local viewer exposes an explicit completion barrier:
+
+```javascript
+await window.__PLATE_READY__;
+await window.renderFrame(120);
+```
+
+`renderFrame` and its `seekToFrame` alias accept only exported integer global
+frames. The function loads that exact PNG, awaits its decode and rejects an
+out-of-range or superseded request. It uses no wall clock, animation tick,
+remote font, hosted code or soundtrack. A local Tier A renderer can await this
+function before capture or consume the PNG sequence through its supported
+image/texture-sequence route. Inspect alpha conventions and final color handling
+in that actual renderer. The adapter does not claim that a particular optional
+HyperFrames/browser/three.js installation was executed.
+
+Tests compare decoded RGBA bytes to direct native source output at start,
+mid-action, settled and held global frames, including reverse/repeated requests.
+A separate local JavaScript harness executes the viewer's seek contract; it is
+identified as a seek test, not a browser screenshot or alpha-capture review.
+
+### Optional installed framework exports
 
 The pinned framework source documents these local export formats:
 
@@ -107,14 +157,16 @@ Reuse the actual components in `scripts/compositor/components.py` and exact-font
 | Comparison | `comparison_split` | Comparable units, periods and source values |
 | Lower third | `lower_third` | Same identity/caption and safe-area placement |
 | Data chart | `data_chart` | Existing nonnegative zero-baseline bars; use this supported form for both versions |
-| Chapter or title | Separate `text`, `shape` and `texture` layers | Exact copy/logo, readable hold and authored profile-driven transition |
+| Chapter card | `chapter_card` | Exact chapter identifier/title, profile numeral/display/text roles and global rule reveal |
+| Original title sting | `title_sting` | Exact supplied vector, profile-base backing tile, brand settlement and protected reading hold |
+| End card | `end_card` | Exact supplied vector, approved closing copy/CTA and a clean final hold |
 | Timed captions | `text` with `words` and `highlight` | Same aligned times, transcript positions, read hold and highlight style |
 
 Route support is limited to the documented SVG path commands and GeoJSON LineString/MultiLineString; do not imply a geographic projection engine. For unsupported data visualization or map geometry, precompute honest local geometry from approved data or choose a supported representation. The renderer must never silently discard unsupported data.
 
 Set appearance explicitly from the validated profile. Do not rely on historic component fallback colours or fonts when producing a branded film. Both paths must use the same palette roles, actual font files, spacing/skin, motion personality and finish. The same fixed requirements for depth, atmosphere, timing, blur, readable type, sound coverage and review apply.
 
-Compare the same start, mid-action and settled frames, plus complete boundaries. Check wording, numeric endpoints, spatial relationships, font identity and emphasis timing. Browser text rasterization may differ from Pillow; appearance must agree at the intended viewing scale without claiming byte-identical pixels.
+Compare the same start, mid-action and settled frames, plus complete boundaries. Check wording, numeric endpoints, spatial relationships, font identity and emphasis timing. A separately authored browser graphic can rasterize text differently from Pillow; appearance must agree at the intended viewing scale without claiming byte-identical pixels. The native PNG handoff does supply byte-identical decoded source-plane pixels at the same global frame. Subsequent Tier A transforms, alpha interpretation, color handling, temporal sampling and final finishing still require review.
 
 ## 7. Record evidence and limitations
 
@@ -122,7 +174,7 @@ Keep the authored HTML/CSS/JS, the local asset and font manifests, the profile h
 
 Check deterministic seeking at repeated and reverse-order times, all graphic endpoints and readability at native and phone preview sizes. Review the integrated exported movie, not only the browser preview. Use [quality-triage.md](quality-triage.md) and [final-export-evidence.md](final-export-evidence.md) with unchanged uniqueness, continuity and contact requirements.
 
-Distinguish source-verified support from executed verification. No claim that HyperFrames was installed, ran offline or produced a correct plate follows from this document. Report unsupported sequence imports, missing local tools, unsettled async work, unreviewed motion and unverified alpha rather than replacing them with a nominal pass.
+Distinguish source-verified framework support from executed native verification. The native exporter and its RGBA/seek tests are executable local code. No claim that HyperFrames was installed, ran offline or produced a correct plate follows from that native verification. Report unsupported sequence imports, missing local tools, unsettled async work, unreviewed motion and unverified browser alpha rather than replacing them with a nominal pass.
 
 ## 8. Sources and licence
 
