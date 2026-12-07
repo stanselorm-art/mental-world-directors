@@ -181,6 +181,33 @@ Keep supplied assets under `assets/photos`, `assets/cutouts`, `assets/textures`,
 
 The integration adds local finishing, sound selection and review capabilities, with documented optional routes for richer plates and speech alignment. Existing Tier B production remains complete without the optional tools.
 
+### Complete integration source inventory
+
+This table records every requested source and the three separately approved iArt craft packs. Detailed pinned revisions, inspected paths, asset hashes and retained notices are in [SOURCE_NOTES.md](SOURCE_NOTES.md). An adopted technique is rewritten into this repository's local implementation; it does not make the upstream repository a runtime dependency. Only the explicitly inventoried CC0 sounds are vendored from these integration sources. The upstream licences do not assign a blanket licence to this repository.
+
+| Repository or requested item | Licence evidence | Status and material used |
+| --- | --- | --- |
+| `kajisho5/ffmpeg-skill` | MIT | Adopted: probe/edit/verify workflow, edit contract, supplied captions and final-file review concepts. No upstream executable copied. |
+| `Barty-Bart/motion-graphics` | MIT; Geist fonts OFL; Lucide icons ISC; bundled sounds CC0-1.0 | Adopted: local motion craft and 109 inventoried CC0 sounds with their notice. Font/icon assets and runtime-only Mixkit material are excluded. |
+| `CloudAI-X/threejs-skills` | MIT | Adopted: optional local camera, texture and post-processing guidance. No code, model or dependency copied. |
+| `heygen-com/hyperframes` | Apache-2.0 | Adopted: local deterministic seeking, readiness, captions/data and alpha-export concepts. Hosted applications, accounts and integrations are excluded. |
+| `iart-ai/motion-skills` | MIT | Adopted: final-movie probing, native-frame extraction and contact-sheet verification concepts. No installer or remote service adopted. |
+| `iart-ai/kinetic-typography-skills` | MIT | Adopted after the documented relocation approval: settled type, purposeful reveals, reading holds and local-font readiness guidance. |
+| `iart-ai/data-animation-skills` | MIT | Adopted after the documented relocation approval: separate data/format/reveal state, truthful counters and stable final-value holds. |
+| `iart-ai/motion-design-skills` | MIT | Adopted after the documented relocation approval: purposeful easing, safe areas, secondary backgrounds and deterministic timing guidance. |
+| `openai/whisper` | MIT | Adopted knowledge only: optional installed-local word timestamps. No package or model bundled; approximate alignment remains available. |
+| `vyralcontent/content-skills` | MIT | Adopted: truthful hooks, causal writing and complete short-form payoffs with an authorized long-form bridge. |
+| `mattypark/Motion-graphics-skill` | No permission licence; README states all rights reserved | Reference only. No code, prose or assets copied; the different installation account and hosted voice workflow are excluded. |
+| `zhuyansen/awesome-claude-video-skills` | CC0-1.0 for the list's original contribution; GitHub classifier `NOASSERTION` | Reference-only research index. Linked projects retain separate rights; nothing is vendored. |
+| `yt-dlp/yt-dlp` | Source Unlicense; some distributions include GPLv3+, ISC and MIT material | Reference only: an existing local tool may study an entitled reference. No reference footage, sound or subtitles enter production. |
+| `LPengYang/MotionClone` | No licence file observed | Not used: excluded model-generation workflow and unverified reuse permission. |
+| `Bujiazi/MotionClone` | Exact name redirects to the same repository as `LPengYang/MotionClone` | Not used; no independent fork or alternative project was substituted. |
+| `ychol-kr/claude-ffmpeg-skill` | Exact-name request returned 404; licence unverified | Unverified, not used. No alternative name guessed. |
+| `kurbaltaev/ghost-editor` | Exact-name request returned 404; licence unverified | Unverified, not used. No alternative name guessed. |
+| `agncidaniel/claude-shorts` | Exact-name request returned 404; licence unverified | Unverified, not used. No alternative name guessed. |
+| `impertio-studio/threejs-claude-skill-package` | Exact-name request returned 404; licence unverified | Unverified, not used. No alternative name guessed. |
+| `segment-zero-style` | No public repository or licence supplied | Unverified, not used. No privately distributed media or implementation acquired. |
+
 | Capability | Available behaviour and guide |
 | --- | --- |
 | Final editing and captions | [finish_edit.py](skills/direct-mental-world-motion/scripts/finish_edit.py) plans and applies contiguous frame-exact cuts to a supported constant-frame-rate master, burns supplied ASS captions with local fonts, fully decodes the result and writes encoded-audio measurements plus an offline endpoint review page. See [finishing and delivery](skills/direct-mental-world-motion/references/finishing-and-delivery.md). |
