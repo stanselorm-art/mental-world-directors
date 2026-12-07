@@ -1,0 +1,79 @@
+{
+  "schema": "documentary-demo-offline-execution/1",
+  "status": "scope_completed",
+  "arguments": [
+    "--brand",
+    "northvale",
+    "--out",
+    "/tmp/documentary-pipeline-final-smoke",
+    "--workers",
+    "4",
+    "--authorize-fictional-demo",
+    "--until",
+    "sequence"
+  ],
+  "harness_sha256": "3bdf8c6ba745ecb3c2267ed6ae352cf0a9e5934478b5a3b6ca6cae36b31e3a2e",
+  "source_harness_sha256": "9d2afad2a8177445f7f84917057a07604fa8944bd87e93d07e18254224c3c4c2",
+  "allowed_executables": [
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+      "sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5"
+    },
+    {
+      "path": "/usr/bin/ffmpeg",
+      "sha256": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a"
+    },
+    {
+      "path": "/usr/bin/ffprobe",
+      "sha256": "cefc5f81c0b18429cdbf8fa5a89e1e9c759235e10f93f9b329ff1b2fdff26f46"
+    }
+  ],
+  "limit": "Fresh project and inherited Linux syscall denial in the existing sandbox; not a new machine or independent workstation test.",
+  "network_restriction": {
+    "mechanism": "libseccomp native syscall filter",
+    "library": "libseccomp.so.2",
+    "denied_syscalls": [
+      "socket",
+      "socketpair",
+      "connect",
+      "bind",
+      "listen",
+      "accept",
+      "accept4",
+      "sendto",
+      "recvfrom",
+      "sendmsg",
+      "recvmsg",
+      "sendmmsg",
+      "recvmmsg",
+      "getpeername",
+      "getsockname",
+      "setsockopt",
+      "getsockopt",
+      "io_uring_setup",
+      "io_uring_enter",
+      "io_uring_register"
+    ],
+    "unavailable_native_syscalls": [
+      "socketcall"
+    ],
+    "errno": "EPERM",
+    "inherited_by_children": true,
+    "scope": "This process and descendants only; no host configuration is changed."
+  },
+  "self_test": {
+    "parent_socket_errno": 1,
+    "child_socket_errno": 1,
+    "external_connection_attempted": false
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 205.436,
+  "process_audit": {
+    "allowed_counts": {
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12": 1,
+      "/usr/bin/ffmpeg": 7,
+      "/usr/bin/ffprobe": 2
+    },
+    "denied": []
+  }
+}
