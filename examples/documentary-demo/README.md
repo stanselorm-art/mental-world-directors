@@ -74,3 +74,16 @@ The source modules are concrete and editable:
 Successful rendering establishes that code executed. Numeric loudness establishes a measured technical property. Neither proves a persuasive film, natural voice or excellent soundtrack. Record actual observations against the final encoded movie and the nine-category rubric. Keep listening, continuous playback, factual adaptation and an independent local-machine Tier A run unverified until they actually occur. Below-target observations must name their limitation and corrective action; do not convert missing inspection into a 4/5 score.
 
 The included profile and native-plate exporter also work on a prepared Tier A workstation. Optional HTML/three.js/Blender work requires its own execution and evidence; this demo command uses the same native compositor wherever it runs. It does not automatically execute an optional framework just because that framework is documented.
+
+### Bind an actual native-frame review
+
+`bind_review.py` reads a completed, verified project and a separate `documentary-native-review/1` notes document. Its module documentation gives the full notes contract. The reviewer supplies every decision, literal observation, actually inspected frame ID and shot key frame. Inspect every indexed shot state and every frame in each complete boundary window. Default contact sheets are navigation previews and can omit a frame from a long boundary window; the native PNG index is authoritative for coverage.
+
+```bash
+python examples/documentary-demo/bind_review.py \
+  --project outputs/northvale \
+  --notes outputs/northvale-review-notes.json \
+  --out outputs/northvale-bound-review
+```
+
+The helper verifies exact movie, plan, source, index and PNG hashes, then writes a separate `reviewed-shot-ledger.json` and the unchanged final design validator's result. It never changes the pipeline's original ledger or generates review decisions. Missing observations are rejected; `fail` and `unverified` decisions are retained and cannot pass the final gate. The recorded scope is `sampled_frames`; normal-speed playback, listening and overall artistic acceptance are not inferred. Keep the notes, bound ledger and validation together with the delivered project.
