@@ -1,0 +1,76 @@
+# The Promise of Tomorrow — two creator looks, one fictional story
+
+This is an original 60.13-second fictional documentary about Aster Relay, a small delivery business whose completion metric hides customer harm. Northvale and Voltcrate are fictional **creator brands**, not the film's subject. The same 171-word script, narration and fifty editorial windows are used for both versions. All dates, events, companies and figures are explicitly invented in [research/sources.md](research/sources.md).
+
+The demonstration exercises the production pipeline with actual procedural illustrations, twelve available information components, three chapter cards, an exact-logo title sting and end card, word-timed type, physical depth, temporal blur, profile finishing, a chapter-aware score, vendored CC0 effects and procedural foley. Its pictures are simulated paper/cutout collages of original drawings. They are never represented as archival photographs.
+
+## Prerequisites and local scope
+
+Use the repository's already installed Tier B baseline: Python 3.11+, Pillow, NumPy and native FFmpeg with PNG, libx264, AAC, librsvg and the documented audio filters. FFprobe is optional. Exact SVG logo rasterization needs that FFmpeg build's existing librsvg support; the tool fails explicitly if unavailable. No package, model, font, recording, browser or artwork is downloaded during execution. The bundled font and SFX notices are recorded in the repository source inventory.
+
+The narrator is a **stock local synthetic voice**. The runtime only verifies and decodes the committed lossless recording; Flite/Piper or a speech model is not needed. Its word times are the actual synthesis intervals, not independent forced alignment. The voice is unpadded when measuring formula T. Its exact source is 962080 samples at 16 kHz, or 2886240 samples after 48 kHz conversion.
+
+| Property | Both films |
+| --- | --- |
+| Native picture | 1920 × 1080, 24 fps, 1444 frames |
+| Picture duration | 60.1666667 seconds; only the final fractional-frame coverage exceeds narration |
+| Narration | Exact same 171 words and 60.13-second source |
+| Shot count | 50 from the unchanged approved equation |
+| Sound delivery | Four equal-length 48 kHz stereo PCM24 stems; actual final movie loudness measured |
+| Creator identity | Northvale kit at 100 BPM; Voltcrate kit at 140 BPM |
+| Network/user assets | Neither required |
+
+## Run or resume
+
+From the repository root, choose a new output directory for each brand:
+
+```bash
+python examples/documentary-demo/run_demo.py --brand northvale --out outputs/northvale --workers 4 --authorize-fictional-demo
+python examples/documentary-demo/run_demo.py --brand voltcrate --out outputs/voltcrate --workers 4 --authorize-fictional-demo
+```
+
+The flag records explicit permission to execute this requested fictional fixture. It **does not record human visual approval**. Without the flag the normal pipeline stops for the brand board, script and style frames. Use the documented pipeline approval CLI with the displayed digest to record a real approval after inspection. A changed input invalidates its dependent stages and approvals.
+
+For planning and the initial native frames:
+
+```bash
+python examples/documentary-demo/run_demo.py --brand northvale --out outputs/northvale --workers 4 --authorize-fictional-demo --until styleframes
+```
+
+For one bounded render pass, add `--one-pass`; exit code 75 means a checkpointed incomplete run or an approval/input gate, not delivery success. Repeating the same command resumes verified output. The default loop continues across bounded 45-second picture passes and prints progress after each checkpoint. Do not change source, assets or profile during a render. A changed source starts new dependent work; it never silently combines old frames with new ones.
+
+Each project lives under its chosen output directory. `project_state.json` records all fifteen stages: brief, brand look, research, script, voice, timing, assets, ledger, style frames, representative sequence, full picture, sound, finishing, review and delivery. The state lists actual relative artifact paths and hashes. Work directories are content-bound attempts under `pipeline-work/`; their names are intentionally not fixed aliases. Keep them with the state for a later resume.
+
+## Prove a network-free execution on Linux
+
+The existing Linux sandbox can enforce inherited network denial with an already installed libseccomp. Each invocation preserves a separate evidence JSON outside the project directory:
+
+```bash
+python examples/documentary-demo/run_offline.py --evidence outputs/northvale-offline-01.json -- --brand northvale --out outputs/northvale --workers 4 --authorize-fictional-demo
+python examples/documentary-demo/run_offline.py --evidence outputs/voltcrate-offline-01.json -- --brand voltcrate --out outputs/voltcrate --workers 4 --authorize-fictional-demo
+```
+
+The harness denies network syscalls in the parent and descendants, proves parent/child socket creation returns EPERM, and permits only the current Python, FFmpeg and optional FFprobe executables. It does not attempt an external connection. It changes no host network setting and installs nothing. This demonstrates a fresh project in the existing capability-restricted host; it is not a claim that a separate clean operating system or workstation was provisioned.
+
+## Stages and outputs
+
+The source modules are concrete and editable:
+
+- `demo_plan.py` validates the committed utterance and applies the unchanged timing helper to fifty exact editorial windows. It derives the ledger and reading-time contract from actual component copy, not headline labels.
+- `demo_art.py` builds one hundred original physical props and fifty depth tableaux from the active profile. Foreground camera translation is 1.667 times midground, background is 0.5 times; atmosphere is separate. A continuous global camera curve preserves the fiction disclosure and the carried two-shot chart.
+- `demo_audio.py` verifies lossless source PCM, builds the chapter-aware score and mapped CC0/procedural effects, processes the profile room and renders the four-stem mix. The score uses the same BPM as the formula.
+- `run_demo.py` registers authored demo handlers with the real checkpointed pipeline. It renders seven native style frames, a twelve-second representative picture sequence, full finished frames, sound, a measured H.264/AAC master and native review evidence.
+- `run_offline.py` records the actual restricted execution.
+- `author_voice_fixture.py` is an optional, separately disclosed fixture-authoring utility for an already installed Flite environment. It is never called by production.
+
+`brand_look` produces `look_profile.json`, self-contained fonts/logo/LUT assets and the twelve-component board. `ledger` produces the scene, actual props, fifty-shot ledger, directed timing, choreography and validation reports. `render` preserves finished PNG frames, temporal/source evidence and resume hashes. `sound` preserves original score/cue reports, four processed stems, premaster/master, normalization graph and reconstruction evidence. `finish` preserves the actual movie, full decoded frame/audio verification and measurements taken from that final movie.
+
+`review` extracts native PNG samples for every shot and complete boundary windows, plus navigation contact sheets and machine triage. Its default self-score leaves uninspected categories unverified. A later real review can be supplied through `--rubric` and `--annotations`; these must bind the exact finished movie and evidence hashes. Changing review input reruns review/delivery without treating an old approval as current.
+
+`deliver` creates three distinct thumbnail propositions and 168 × 94 previews, selects the recommended 1280 × 720 version, recomposes its hero into a 1080 × 1350 flyer, and retains editable vector/type source, profile-bound packaging checks and a delivery inventory. The source companion is `skills/design-mental-world-flyers/scripts/make_thumbnail.py`. No company-specific colour, font, material or sound is embedded in the component/packaging implementations.
+
+## Review honestly
+
+Successful rendering establishes that code executed. Numeric loudness establishes a measured technical property. Neither proves a persuasive film, natural voice or excellent soundtrack. Record actual observations against the final encoded movie and the nine-category rubric. Keep listening, continuous playback, factual adaptation and an independent local-machine Tier A run unverified until they actually occur. Below-target observations must name their limitation and corrective action; do not convert missing inspection into a 4/5 score.
+
+The included profile and native-plate exporter also work on a prepared Tier A workstation. Optional HTML/three.js/Blender work requires its own execution and evidence; this demo command uses the same native compositor wherever it runs. It does not automatically execute an optional framework just because that framework is documented.

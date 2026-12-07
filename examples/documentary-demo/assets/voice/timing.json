@@ -1,0 +1,1421 @@
+{
+  "schema": "documentary-demo-synthetic-voice/1",
+  "script_sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c",
+  "script": "At Aster Relay, every parcel came with a promise: tomorrow. The promise made this tiny delivery company famous. It nearly made the company disappear.\n\nIn twenty eighteen, three riders connected one riverside market. Their secret was not speed. It was a shared route sheet, and customers who knew the people carrying their goods. Every evening, the riders checked the book against the parcels left on the shelf.\n\nBy twenty twenty one, Aster served twelve districts. Orders multiplied. Managers watched one number: deliveries completed. Refunds lived on another page.\n\nThen a night of heavy rain closed the bridge. Parcels piled up. The dashboard stayed green because late deliveries still counted as completed.\n\nA dispatcher put two sheets side by side. Twelve districts. One fragile crossing. Growth had hidden the cost of keeping the promise.\n\nAster stopped expanding. It added a second route, published delays, and paid the refunds it owed. Recovery was slower than the launch. But the lesson lasted: a useful number should reveal a problem before the customer has to.\n",
+  "voice_file": "narration.flac",
+  "voice_sha256": "31686a16f4ad86aceb7f1d3e301c7fa076f7ee16722f02c714018ebaf66e9f06",
+  "engine": "Already installed CMU Flite SLT stock synthetic voice",
+  "engine_libraries": {
+    "/usr/lib/x86_64-linux-gnu/libflite_cmulex.so.2.2": "0bbf45f1cdc8f045ea04723494e6f870fe695f9926e75a4c8c2c9916e3970bb8",
+    "/usr/lib/x86_64-linux-gnu/libflite_usenglish.so.2.2": "bd46f4507c4cfd14a470ea4775778518af55d7ce9a688c77606607c3414b0357",
+    "/usr/lib/x86_64-linux-gnu/libflite_cmu_us_slt.so.2.2": "bc025b00db2d651a244f66e85d80a234284921e8d141d96e3189d75839a7980a",
+    "/usr/lib/x86_64-linux-gnu/libflite.so.2.2": "490ffd91ee67acbe4279a6b736dafdacba7a88211985960282e27c0d2d7c6eaf"
+  },
+  "timing_basis": "synthetic_timing",
+  "timing_method": "Word \u2192 SylStructure \u2192 Segment start/end from the same synthesized utterance",
+  "source_pcm": {
+    "sample_rate": 16000,
+    "channels": 1,
+    "sample_width": 2,
+    "sample_count": 962080,
+    "payload_sha256": "8b55145fde4a597f6cd0de6138ddccfd2f6d6fe7c9b0a3488ac8a045ba168c2e"
+  },
+  "duration_seconds": 60.13,
+  "words": [
+    {
+      "normalized_text": "at",
+      "start": 0.2094283401966095,
+      "end": 0.37403786182403564,
+      "first_syllable_stress": "1",
+      "index": 0,
+      "text": "At"
+    },
+    {
+      "normalized_text": "aster",
+      "start": 0.37403786182403564,
+      "end": 0.7197204828262329,
+      "first_syllable_stress": "1",
+      "index": 1,
+      "text": "Aster"
+    },
+    {
+      "normalized_text": "relay",
+      "start": 0.7197204828262329,
+      "end": 1.2189899682998657,
+      "first_syllable_stress": "1",
+      "index": 2,
+      "text": "Relay,"
+    },
+    {
+      "normalized_text": "every",
+      "start": 1.4484786987304688,
+      "end": 1.8177416324615479,
+      "first_syllable_stress": "1",
+      "index": 3,
+      "text": "every"
+    },
+    {
+      "normalized_text": "parcel",
+      "start": 1.8177416324615479,
+      "end": 2.3236982822418213,
+      "first_syllable_stress": "1",
+      "index": 4,
+      "text": "parcel"
+    },
+    {
+      "normalized_text": "came",
+      "start": 2.3236982822418213,
+      "end": 2.6279304027557373,
+      "first_syllable_stress": "1",
+      "index": 5,
+      "text": "came"
+    },
+    {
+      "normalized_text": "with",
+      "start": 2.6279304027557373,
+      "end": 2.801563024520874,
+      "first_syllable_stress": "1",
+      "index": 6,
+      "text": "with"
+    },
+    {
+      "normalized_text": "a",
+      "start": 2.801563024520874,
+      "end": 2.8368031978607178,
+      "first_syllable_stress": "0",
+      "index": 7,
+      "text": "a"
+    },
+    {
+      "normalized_text": "promise",
+      "start": 2.8368031978607178,
+      "end": 3.3453116416931152,
+      "first_syllable_stress": "1",
+      "index": 8,
+      "text": "promise:"
+    },
+    {
+      "normalized_text": "tomorrow",
+      "start": 3.4452872276306152,
+      "end": 4.017099380493164,
+      "first_syllable_stress": "0",
+      "index": 9,
+      "text": "tomorrow."
+    },
+    {
+      "normalized_text": "the",
+      "start": 4.202450275421143,
+      "end": 4.295462131500244,
+      "first_syllable_stress": "0",
+      "index": 10,
+      "text": "The"
+    },
+    {
+      "normalized_text": "promise",
+      "start": 4.295462131500244,
+      "end": 4.804019451141357,
+      "first_syllable_stress": "1",
+      "index": 11,
+      "text": "promise"
+    },
+    {
+      "normalized_text": "made",
+      "start": 4.804019451141357,
+      "end": 5.121711254119873,
+      "first_syllable_stress": "1",
+      "index": 12,
+      "text": "made"
+    },
+    {
+      "normalized_text": "this",
+      "start": 5.121711254119873,
+      "end": 5.311678409576416,
+      "first_syllable_stress": "1",
+      "index": 13,
+      "text": "this"
+    },
+    {
+      "normalized_text": "tiny",
+      "start": 5.311678409576416,
+      "end": 5.739675045013428,
+      "first_syllable_stress": "1",
+      "index": 14,
+      "text": "tiny"
+    },
+    {
+      "normalized_text": "delivery",
+      "start": 5.739675045013428,
+      "end": 6.1795430183410645,
+      "first_syllable_stress": "0",
+      "index": 15,
+      "text": "delivery"
+    },
+    {
+      "normalized_text": "company",
+      "start": 6.1795430183410645,
+      "end": 6.753015518188477,
+      "first_syllable_stress": "1",
+      "index": 16,
+      "text": "company"
+    },
+    {
+      "normalized_text": "famous",
+      "start": 6.753015518188477,
+      "end": 7.235876083374023,
+      "first_syllable_stress": "1",
+      "index": 17,
+      "text": "famous."
+    },
+    {
+      "normalized_text": "it",
+      "start": 7.356916427612305,
+      "end": 7.4918904304504395,
+      "first_syllable_stress": "1",
+      "index": 18,
+      "text": "It"
+    },
+    {
+      "normalized_text": "nearly",
+      "start": 7.4918904304504395,
+      "end": 7.838085174560547,
+      "first_syllable_stress": "1",
+      "index": 19,
+      "text": "nearly"
+    },
+    {
+      "normalized_text": "made",
+      "start": 7.838085174560547,
+      "end": 8.10312557220459,
+      "first_syllable_stress": "1",
+      "index": 20,
+      "text": "made"
+    },
+    {
+      "normalized_text": "the",
+      "start": 8.10312557220459,
+      "end": 8.181446075439453,
+      "first_syllable_stress": "0",
+      "index": 21,
+      "text": "the"
+    },
+    {
+      "normalized_text": "company",
+      "start": 8.181446075439453,
+      "end": 8.65347671508789,
+      "first_syllable_stress": "1",
+      "index": 22,
+      "text": "company"
+    },
+    {
+      "normalized_text": "disappear",
+      "start": 8.65347671508789,
+      "end": 9.339438438415527,
+      "first_syllable_stress": "1",
+      "index": 23,
+      "text": "disappear."
+    },
+    {
+      "normalized_text": "in",
+      "start": 9.444314956665039,
+      "end": 9.615395545959473,
+      "first_syllable_stress": "0",
+      "index": 24,
+      "text": "In"
+    },
+    {
+      "normalized_text": "twenty",
+      "start": 9.615395545959473,
+      "end": 10.096009254455566,
+      "first_syllable_stress": "1",
+      "index": 25,
+      "text": "twenty"
+    },
+    {
+      "normalized_text": "eighteen",
+      "start": 10.096009254455566,
+      "end": 10.548834800720215,
+      "first_syllable_stress": "0",
+      "index": 26,
+      "text": "eighteen,"
+    },
+    {
+      "normalized_text": "three",
+      "start": 10.653985023498535,
+      "end": 10.955706596374512,
+      "first_syllable_stress": "1",
+      "index": 27,
+      "text": "three"
+    },
+    {
+      "normalized_text": "riders",
+      "start": 10.955706596374512,
+      "end": 11.359944343566895,
+      "first_syllable_stress": "1",
+      "index": 28,
+      "text": "riders"
+    },
+    {
+      "normalized_text": "connected",
+      "start": 11.359944343566895,
+      "end": 11.983307838439941,
+      "first_syllable_stress": "0",
+      "index": 29,
+      "text": "connected"
+    },
+    {
+      "normalized_text": "one",
+      "start": 11.983307838439941,
+      "end": 12.202421188354492,
+      "first_syllable_stress": "1",
+      "index": 30,
+      "text": "one"
+    },
+    {
+      "normalized_text": "riverside",
+      "start": 12.202421188354492,
+      "end": 12.778477668762207,
+      "first_syllable_stress": "1",
+      "index": 31,
+      "text": "riverside"
+    },
+    {
+      "normalized_text": "market",
+      "start": 12.778477668762207,
+      "end": 13.181955337524414,
+      "first_syllable_stress": "1",
+      "index": 32,
+      "text": "market."
+    },
+    {
+      "normalized_text": "their",
+      "start": 13.284326553344727,
+      "end": 13.408968925476074,
+      "first_syllable_stress": "1",
+      "index": 33,
+      "text": "Their"
+    },
+    {
+      "normalized_text": "secret",
+      "start": 13.408968925476074,
+      "end": 13.869474411010742,
+      "first_syllable_stress": "1",
+      "index": 34,
+      "text": "secret"
+    },
+    {
+      "normalized_text": "was",
+      "start": 13.869474411010742,
+      "end": 14.04666519165039,
+      "first_syllable_stress": "1",
+      "index": 35,
+      "text": "was"
+    },
+    {
+      "normalized_text": "not",
+      "start": 14.04666519165039,
+      "end": 14.355138778686523,
+      "first_syllable_stress": "1",
+      "index": 36,
+      "text": "not"
+    },
+    {
+      "normalized_text": "speed",
+      "start": 14.355138778686523,
+      "end": 14.710943222045898,
+      "first_syllable_stress": "1",
+      "index": 37,
+      "text": "speed."
+    },
+    {
+      "normalized_text": "it",
+      "start": 14.83036994934082,
+      "end": 14.961042404174805,
+      "first_syllable_stress": "1",
+      "index": 38,
+      "text": "It"
+    },
+    {
+      "normalized_text": "was",
+      "start": 14.961042404174805,
+      "end": 15.158698081970215,
+      "first_syllable_stress": "1",
+      "index": 39,
+      "text": "was"
+    },
+    {
+      "normalized_text": "a",
+      "start": 15.158698081970215,
+      "end": 15.20869255065918,
+      "first_syllable_stress": "0",
+      "index": 40,
+      "text": "a"
+    },
+    {
+      "normalized_text": "shared",
+      "start": 15.20869255065918,
+      "end": 15.545799255371094,
+      "first_syllable_stress": "1",
+      "index": 41,
+      "text": "shared"
+    },
+    {
+      "normalized_text": "route",
+      "start": 15.545799255371094,
+      "end": 15.731795310974121,
+      "first_syllable_stress": "1",
+      "index": 42,
+      "text": "route"
+    },
+    {
+      "normalized_text": "sheet",
+      "start": 15.731795310974121,
+      "end": 16.00295639038086,
+      "first_syllable_stress": "1",
+      "index": 43,
+      "text": "sheet,"
+    },
+    {
+      "normalized_text": "and",
+      "start": 16.105363845825195,
+      "end": 16.27299690246582,
+      "first_syllable_stress": "1",
+      "index": 44,
+      "text": "and"
+    },
+    {
+      "normalized_text": "customers",
+      "start": 16.27299690246582,
+      "end": 16.970134735107422,
+      "first_syllable_stress": "1",
+      "index": 45,
+      "text": "customers"
+    },
+    {
+      "normalized_text": "who",
+      "start": 16.970134735107422,
+      "end": 17.140291213989258,
+      "first_syllable_stress": "1",
+      "index": 46,
+      "text": "who"
+    },
+    {
+      "normalized_text": "knew",
+      "start": 17.140291213989258,
+      "end": 17.31186294555664,
+      "first_syllable_stress": "1",
+      "index": 47,
+      "text": "knew"
+    },
+    {
+      "normalized_text": "the",
+      "start": 17.31186294555664,
+      "end": 17.401647567749023,
+      "first_syllable_stress": "0",
+      "index": 48,
+      "text": "the"
+    },
+    {
+      "normalized_text": "people",
+      "start": 17.401647567749023,
+      "end": 17.80507469177246,
+      "first_syllable_stress": "1",
+      "index": 49,
+      "text": "people"
+    },
+    {
+      "normalized_text": "carrying",
+      "start": 17.80507469177246,
+      "end": 18.42328453063965,
+      "first_syllable_stress": "1",
+      "index": 50,
+      "text": "carrying"
+    },
+    {
+      "normalized_text": "their",
+      "start": 18.42328453063965,
+      "end": 18.558780670166016,
+      "first_syllable_stress": "1",
+      "index": 51,
+      "text": "their"
+    },
+    {
+      "normalized_text": "goods",
+      "start": 18.558780670166016,
+      "end": 18.83211326599121,
+      "first_syllable_stress": "1",
+      "index": 52,
+      "text": "goods."
+    },
+    {
+      "normalized_text": "every",
+      "start": 18.93456268310547,
+      "end": 19.326568603515625,
+      "first_syllable_stress": "1",
+      "index": 53,
+      "text": "Every"
+    },
+    {
+      "normalized_text": "evening",
+      "start": 19.326568603515625,
+      "end": 19.740337371826172,
+      "first_syllable_stress": "1",
+      "index": 54,
+      "text": "evening,"
+    },
+    {
+      "normalized_text": "the",
+      "start": 19.83680534362793,
+      "end": 19.936355590820312,
+      "first_syllable_stress": "0",
+      "index": 55,
+      "text": "the"
+    },
+    {
+      "normalized_text": "riders",
+      "start": 19.936355590820312,
+      "end": 20.30528450012207,
+      "first_syllable_stress": "1",
+      "index": 56,
+      "text": "riders"
+    },
+    {
+      "normalized_text": "checked",
+      "start": 20.30528450012207,
+      "end": 20.65286636352539,
+      "first_syllable_stress": "1",
+      "index": 57,
+      "text": "checked"
+    },
+    {
+      "normalized_text": "the",
+      "start": 20.65286636352539,
+      "end": 20.725439071655273,
+      "first_syllable_stress": "0",
+      "index": 58,
+      "text": "the"
+    },
+    {
+      "normalized_text": "book",
+      "start": 20.725439071655273,
+      "end": 20.95502281188965,
+      "first_syllable_stress": "1",
+      "index": 59,
+      "text": "book"
+    },
+    {
+      "normalized_text": "against",
+      "start": 20.95502281188965,
+      "end": 21.396406173706055,
+      "first_syllable_stress": "0",
+      "index": 60,
+      "text": "against"
+    },
+    {
+      "normalized_text": "the",
+      "start": 21.396406173706055,
+      "end": 21.44745635986328,
+      "first_syllable_stress": "0",
+      "index": 61,
+      "text": "the"
+    },
+    {
+      "normalized_text": "parcels",
+      "start": 21.44745635986328,
+      "end": 22.04021644592285,
+      "first_syllable_stress": "1",
+      "index": 62,
+      "text": "parcels"
+    },
+    {
+      "normalized_text": "left",
+      "start": 22.04021644592285,
+      "end": 22.32184600830078,
+      "first_syllable_stress": "1",
+      "index": 63,
+      "text": "left"
+    },
+    {
+      "normalized_text": "on",
+      "start": 22.32184600830078,
+      "end": 22.444149017333984,
+      "first_syllable_stress": "1",
+      "index": 64,
+      "text": "on"
+    },
+    {
+      "normalized_text": "the",
+      "start": 22.444149017333984,
+      "end": 22.505434036254883,
+      "first_syllable_stress": "0",
+      "index": 65,
+      "text": "the"
+    },
+    {
+      "normalized_text": "shelf",
+      "start": 22.505434036254883,
+      "end": 23.0074405670166,
+      "first_syllable_stress": "1",
+      "index": 66,
+      "text": "shelf."
+    },
+    {
+      "normalized_text": "by",
+      "start": 23.110637664794922,
+      "end": 23.260662078857422,
+      "first_syllable_stress": "1",
+      "index": 67,
+      "text": "By"
+    },
+    {
+      "normalized_text": "twenty",
+      "start": 23.260662078857422,
+      "end": 23.649526596069336,
+      "first_syllable_stress": "1",
+      "index": 68,
+      "text": "twenty"
+    },
+    {
+      "normalized_text": "twenty",
+      "start": 23.649526596069336,
+      "end": 24.013160705566406,
+      "first_syllable_stress": "1",
+      "index": 69,
+      "text": "twenty"
+    },
+    {
+      "normalized_text": "one",
+      "start": 24.013160705566406,
+      "end": 24.331741333007812,
+      "first_syllable_stress": "1",
+      "index": 70,
+      "text": "one,"
+    },
+    {
+      "normalized_text": "aster",
+      "start": 24.45425796508789,
+      "end": 24.832550048828125,
+      "first_syllable_stress": "1",
+      "index": 71,
+      "text": "Aster"
+    },
+    {
+      "normalized_text": "served",
+      "start": 24.832550048828125,
+      "end": 25.212726593017578,
+      "first_syllable_stress": "1",
+      "index": 72,
+      "text": "served"
+    },
+    {
+      "normalized_text": "twelve",
+      "start": 25.212726593017578,
+      "end": 25.526512145996094,
+      "first_syllable_stress": "1",
+      "index": 73,
+      "text": "twelve"
+    },
+    {
+      "normalized_text": "districts",
+      "start": 25.526512145996094,
+      "end": 26.112756729125977,
+      "first_syllable_stress": "1",
+      "index": 74,
+      "text": "districts."
+    },
+    {
+      "normalized_text": "orders",
+      "start": 26.219419479370117,
+      "end": 26.68354606628418,
+      "first_syllable_stress": "1",
+      "index": 75,
+      "text": "Orders"
+    },
+    {
+      "normalized_text": "multiplied",
+      "start": 26.68354606628418,
+      "end": 27.364538192749023,
+      "first_syllable_stress": "1",
+      "index": 76,
+      "text": "multiplied."
+    },
+    {
+      "normalized_text": "managers",
+      "start": 27.487211227416992,
+      "end": 28.087886810302734,
+      "first_syllable_stress": "1",
+      "index": 77,
+      "text": "Managers"
+    },
+    {
+      "normalized_text": "watched",
+      "start": 28.087886810302734,
+      "end": 28.44579315185547,
+      "first_syllable_stress": "1",
+      "index": 78,
+      "text": "watched"
+    },
+    {
+      "normalized_text": "one",
+      "start": 28.44579315185547,
+      "end": 28.741743087768555,
+      "first_syllable_stress": "1",
+      "index": 79,
+      "text": "one"
+    },
+    {
+      "normalized_text": "number",
+      "start": 28.741743087768555,
+      "end": 29.292009353637695,
+      "first_syllable_stress": "1",
+      "index": 80,
+      "text": "number:"
+    },
+    {
+      "normalized_text": "deliveries",
+      "start": 29.526004791259766,
+      "end": 30.1165771484375,
+      "first_syllable_stress": "0",
+      "index": 81,
+      "text": "deliveries"
+    },
+    {
+      "normalized_text": "completed",
+      "start": 30.1165771484375,
+      "end": 30.73055648803711,
+      "first_syllable_stress": "0",
+      "index": 82,
+      "text": "completed."
+    },
+    {
+      "normalized_text": "refunds",
+      "start": 30.851993560791016,
+      "end": 31.310710906982422,
+      "first_syllable_stress": "0",
+      "index": 83,
+      "text": "Refunds"
+    },
+    {
+      "normalized_text": "lived",
+      "start": 31.310710906982422,
+      "end": 31.55529022216797,
+      "first_syllable_stress": "1",
+      "index": 84,
+      "text": "lived"
+    },
+    {
+      "normalized_text": "on",
+      "start": 31.55529022216797,
+      "end": 31.746789932250977,
+      "first_syllable_stress": "1",
+      "index": 85,
+      "text": "on"
+    },
+    {
+      "normalized_text": "another",
+      "start": 31.746789932250977,
+      "end": 32.15156936645508,
+      "first_syllable_stress": "0",
+      "index": 86,
+      "text": "another"
+    },
+    {
+      "normalized_text": "page",
+      "start": 32.15156936645508,
+      "end": 32.64940643310547,
+      "first_syllable_stress": "1",
+      "index": 87,
+      "text": "page."
+    },
+    {
+      "normalized_text": "then",
+      "start": 32.745872497558594,
+      "end": 32.938785552978516,
+      "first_syllable_stress": "1",
+      "index": 88,
+      "text": "Then"
+    },
+    {
+      "normalized_text": "a",
+      "start": 32.938785552978516,
+      "end": 32.997718811035156,
+      "first_syllable_stress": "0",
+      "index": 89,
+      "text": "a"
+    },
+    {
+      "normalized_text": "night",
+      "start": 32.997718811035156,
+      "end": 33.34306335449219,
+      "first_syllable_stress": "1",
+      "index": 90,
+      "text": "night"
+    },
+    {
+      "normalized_text": "of",
+      "start": 33.34306335449219,
+      "end": 33.44535827636719,
+      "first_syllable_stress": "1",
+      "index": 91,
+      "text": "of"
+    },
+    {
+      "normalized_text": "heavy",
+      "start": 33.44535827636719,
+      "end": 33.700897216796875,
+      "first_syllable_stress": "1",
+      "index": 92,
+      "text": "heavy"
+    },
+    {
+      "normalized_text": "rain",
+      "start": 33.700897216796875,
+      "end": 33.986934661865234,
+      "first_syllable_stress": "1",
+      "index": 93,
+      "text": "rain"
+    },
+    {
+      "normalized_text": "closed",
+      "start": 33.986934661865234,
+      "end": 34.3708381652832,
+      "first_syllable_stress": "1",
+      "index": 94,
+      "text": "closed"
+    },
+    {
+      "normalized_text": "the",
+      "start": 34.3708381652832,
+      "end": 34.444881439208984,
+      "first_syllable_stress": "0",
+      "index": 95,
+      "text": "the"
+    },
+    {
+      "normalized_text": "bridge",
+      "start": 34.444881439208984,
+      "end": 34.832435607910156,
+      "first_syllable_stress": "1",
+      "index": 96,
+      "text": "bridge."
+    },
+    {
+      "normalized_text": "parcels",
+      "start": 34.93563461303711,
+      "end": 35.35466384887695,
+      "first_syllable_stress": "1",
+      "index": 97,
+      "text": "Parcels"
+    },
+    {
+      "normalized_text": "piled",
+      "start": 35.35466384887695,
+      "end": 35.79589080810547,
+      "first_syllable_stress": "1",
+      "index": 98,
+      "text": "piled"
+    },
+    {
+      "normalized_text": "up",
+      "start": 35.79589080810547,
+      "end": 36.06083679199219,
+      "first_syllable_stress": "1",
+      "index": 99,
+      "text": "up."
+    },
+    {
+      "normalized_text": "the",
+      "start": 36.1566047668457,
+      "end": 36.243839263916016,
+      "first_syllable_stress": "0",
+      "index": 100,
+      "text": "The"
+    },
+    {
+      "normalized_text": "dashboard",
+      "start": 36.243839263916016,
+      "end": 36.84720230102539,
+      "first_syllable_stress": "1",
+      "index": 101,
+      "text": "dashboard"
+    },
+    {
+      "normalized_text": "stayed",
+      "start": 36.84720230102539,
+      "end": 37.127471923828125,
+      "first_syllable_stress": "1",
+      "index": 102,
+      "text": "stayed"
+    },
+    {
+      "normalized_text": "green",
+      "start": 37.127471923828125,
+      "end": 37.40658187866211,
+      "first_syllable_stress": "1",
+      "index": 103,
+      "text": "green"
+    },
+    {
+      "normalized_text": "because",
+      "start": 37.40658187866211,
+      "end": 37.663673400878906,
+      "first_syllable_stress": "0",
+      "index": 104,
+      "text": "because"
+    },
+    {
+      "normalized_text": "late",
+      "start": 37.663673400878906,
+      "end": 37.919029235839844,
+      "first_syllable_stress": "1",
+      "index": 105,
+      "text": "late"
+    },
+    {
+      "normalized_text": "deliveries",
+      "start": 37.919029235839844,
+      "end": 38.45905685424805,
+      "first_syllable_stress": "0",
+      "index": 106,
+      "text": "deliveries"
+    },
+    {
+      "normalized_text": "still",
+      "start": 38.45905685424805,
+      "end": 38.693885803222656,
+      "first_syllable_stress": "1",
+      "index": 107,
+      "text": "still"
+    },
+    {
+      "normalized_text": "counted",
+      "start": 38.693885803222656,
+      "end": 39.19795608520508,
+      "first_syllable_stress": "1",
+      "index": 108,
+      "text": "counted"
+    },
+    {
+      "normalized_text": "as",
+      "start": 39.19795608520508,
+      "end": 39.32255172729492,
+      "first_syllable_stress": "1",
+      "index": 109,
+      "text": "as"
+    },
+    {
+      "normalized_text": "completed",
+      "start": 39.32255172729492,
+      "end": 40.025634765625,
+      "first_syllable_stress": "0",
+      "index": 110,
+      "text": "completed."
+    },
+    {
+      "normalized_text": "a",
+      "start": 40.14506149291992,
+      "end": 40.17847442626953,
+      "first_syllable_stress": "0",
+      "index": 111,
+      "text": "A"
+    },
+    {
+      "normalized_text": "dispatcher",
+      "start": 40.17847442626953,
+      "end": 40.74030303955078,
+      "first_syllable_stress": "0",
+      "index": 112,
+      "text": "dispatcher"
+    },
+    {
+      "normalized_text": "put",
+      "start": 40.74030303955078,
+      "end": 41.03720474243164,
+      "first_syllable_stress": "1",
+      "index": 113,
+      "text": "put"
+    },
+    {
+      "normalized_text": "two",
+      "start": 41.03720474243164,
+      "end": 41.31243896484375,
+      "first_syllable_stress": "1",
+      "index": 114,
+      "text": "two"
+    },
+    {
+      "normalized_text": "sheets",
+      "start": 41.31243896484375,
+      "end": 41.708736419677734,
+      "first_syllable_stress": "1",
+      "index": 115,
+      "text": "sheets"
+    },
+    {
+      "normalized_text": "side",
+      "start": 41.708736419677734,
+      "end": 42.05743408203125,
+      "first_syllable_stress": "1",
+      "index": 116,
+      "text": "side"
+    },
+    {
+      "normalized_text": "by",
+      "start": 42.05743408203125,
+      "end": 42.23443603515625,
+      "first_syllable_stress": "1",
+      "index": 117,
+      "text": "by"
+    },
+    {
+      "normalized_text": "side",
+      "start": 42.23443603515625,
+      "end": 42.66073226928711,
+      "first_syllable_stress": "1",
+      "index": 118,
+      "text": "side."
+    },
+    {
+      "normalized_text": "twelve",
+      "start": 42.78687286376953,
+      "end": 43.04764938354492,
+      "first_syllable_stress": "1",
+      "index": 119,
+      "text": "Twelve"
+    },
+    {
+      "normalized_text": "districts",
+      "start": 43.04764938354492,
+      "end": 43.666404724121094,
+      "first_syllable_stress": "1",
+      "index": 120,
+      "text": "districts."
+    },
+    {
+      "normalized_text": "one",
+      "start": 43.77210235595703,
+      "end": 43.94004821777344,
+      "first_syllable_stress": "1",
+      "index": 121,
+      "text": "One"
+    },
+    {
+      "normalized_text": "fragile",
+      "start": 43.94004821777344,
+      "end": 44.40670394897461,
+      "first_syllable_stress": "1",
+      "index": 122,
+      "text": "fragile"
+    },
+    {
+      "normalized_text": "crossing",
+      "start": 44.40670394897461,
+      "end": 44.97909927368164,
+      "first_syllable_stress": "1",
+      "index": 123,
+      "text": "crossing."
+    },
+    {
+      "normalized_text": "growth",
+      "start": 45.08576583862305,
+      "end": 45.39492416381836,
+      "first_syllable_stress": "1",
+      "index": 124,
+      "text": "Growth"
+    },
+    {
+      "normalized_text": "had",
+      "start": 45.39492416381836,
+      "end": 45.5726318359375,
+      "first_syllable_stress": "1",
+      "index": 125,
+      "text": "had"
+    },
+    {
+      "normalized_text": "hidden",
+      "start": 45.5726318359375,
+      "end": 45.80941390991211,
+      "first_syllable_stress": "1",
+      "index": 126,
+      "text": "hidden"
+    },
+    {
+      "normalized_text": "the",
+      "start": 45.80941390991211,
+      "end": 45.86785888671875,
+      "first_syllable_stress": "0",
+      "index": 127,
+      "text": "the"
+    },
+    {
+      "normalized_text": "cost",
+      "start": 45.86785888671875,
+      "end": 46.262596130371094,
+      "first_syllable_stress": "1",
+      "index": 128,
+      "text": "cost"
+    },
+    {
+      "normalized_text": "of",
+      "start": 46.262596130371094,
+      "end": 46.35179138183594,
+      "first_syllable_stress": "1",
+      "index": 129,
+      "text": "of"
+    },
+    {
+      "normalized_text": "keeping",
+      "start": 46.35179138183594,
+      "end": 46.80861282348633,
+      "first_syllable_stress": "1",
+      "index": 130,
+      "text": "keeping"
+    },
+    {
+      "normalized_text": "the",
+      "start": 46.80861282348633,
+      "end": 46.86612319946289,
+      "first_syllable_stress": "0",
+      "index": 131,
+      "text": "the"
+    },
+    {
+      "normalized_text": "promise",
+      "start": 46.86612319946289,
+      "end": 47.31795883178711,
+      "first_syllable_stress": "1",
+      "index": 132,
+      "text": "promise."
+    },
+    {
+      "normalized_text": "aster",
+      "start": 47.44096374511719,
+      "end": 47.81925964355469,
+      "first_syllable_stress": "1",
+      "index": 133,
+      "text": "Aster"
+    },
+    {
+      "normalized_text": "stopped",
+      "start": 47.81925964355469,
+      "end": 48.32041931152344,
+      "first_syllable_stress": "1",
+      "index": 134,
+      "text": "stopped"
+    },
+    {
+      "normalized_text": "expanding",
+      "start": 48.32041931152344,
+      "end": 49.17863464355469,
+      "first_syllable_stress": "0",
+      "index": 135,
+      "text": "expanding."
+    },
+    {
+      "normalized_text": "it",
+      "start": 49.285682678222656,
+      "end": 49.43159103393555,
+      "first_syllable_stress": "1",
+      "index": 136,
+      "text": "It"
+    },
+    {
+      "normalized_text": "added",
+      "start": 49.43159103393555,
+      "end": 49.674652099609375,
+      "first_syllable_stress": "1",
+      "index": 137,
+      "text": "added"
+    },
+    {
+      "normalized_text": "a",
+      "start": 49.674652099609375,
+      "end": 49.71046447753906,
+      "first_syllable_stress": "0",
+      "index": 138,
+      "text": "a"
+    },
+    {
+      "normalized_text": "second",
+      "start": 49.71046447753906,
+      "end": 50.13825225830078,
+      "first_syllable_stress": "1",
+      "index": 139,
+      "text": "second"
+    },
+    {
+      "normalized_text": "route",
+      "start": 50.13825225830078,
+      "end": 50.30000305175781,
+      "first_syllable_stress": "1",
+      "index": 140,
+      "text": "route,"
+    },
+    {
+      "normalized_text": "published",
+      "start": 50.400882720947266,
+      "end": 50.93258285522461,
+      "first_syllable_stress": "1",
+      "index": 141,
+      "text": "published"
+    },
+    {
+      "normalized_text": "delays",
+      "start": 50.93258285522461,
+      "end": 51.37989807128906,
+      "first_syllable_stress": "0",
+      "index": 142,
+      "text": "delays,"
+    },
+    {
+      "normalized_text": "and",
+      "start": 51.47895431518555,
+      "end": 51.635528564453125,
+      "first_syllable_stress": "1",
+      "index": 143,
+      "text": "and"
+    },
+    {
+      "normalized_text": "paid",
+      "start": 51.635528564453125,
+      "end": 51.98368835449219,
+      "first_syllable_stress": "1",
+      "index": 144,
+      "text": "paid"
+    },
+    {
+      "normalized_text": "the",
+      "start": 51.98368835449219,
+      "end": 52.05461883544922,
+      "first_syllable_stress": "0",
+      "index": 145,
+      "text": "the"
+    },
+    {
+      "normalized_text": "refunds",
+      "start": 52.05461883544922,
+      "end": 52.55738067626953,
+      "first_syllable_stress": "0",
+      "index": 146,
+      "text": "refunds"
+    },
+    {
+      "normalized_text": "it",
+      "start": 52.55738067626953,
+      "end": 52.6508674621582,
+      "first_syllable_stress": "1",
+      "index": 147,
+      "text": "it"
+    },
+    {
+      "normalized_text": "owed",
+      "start": 52.6508674621582,
+      "end": 52.90909957885742,
+      "first_syllable_stress": "1",
+      "index": 148,
+      "text": "owed."
+    },
+    {
+      "normalized_text": "recovery",
+      "start": 53.035240173339844,
+      "end": 53.604129791259766,
+      "first_syllable_stress": "0",
+      "index": 149,
+      "text": "Recovery"
+    },
+    {
+      "normalized_text": "was",
+      "start": 53.604129791259766,
+      "end": 53.80665588378906,
+      "first_syllable_stress": "1",
+      "index": 150,
+      "text": "was"
+    },
+    {
+      "normalized_text": "slower",
+      "start": 53.80665588378906,
+      "end": 54.351707458496094,
+      "first_syllable_stress": "1",
+      "index": 151,
+      "text": "slower"
+    },
+    {
+      "normalized_text": "than",
+      "start": 54.351707458496094,
+      "end": 54.56055450439453,
+      "first_syllable_stress": "1",
+      "index": 152,
+      "text": "than"
+    },
+    {
+      "normalized_text": "the",
+      "start": 54.56055450439453,
+      "end": 54.61263656616211,
+      "first_syllable_stress": "0",
+      "index": 153,
+      "text": "the"
+    },
+    {
+      "normalized_text": "launch",
+      "start": 54.61263656616211,
+      "end": 55.189544677734375,
+      "first_syllable_stress": "1",
+      "index": 154,
+      "text": "launch."
+    },
+    {
+      "normalized_text": "but",
+      "start": 55.30138397216797,
+      "end": 55.47396469116211,
+      "first_syllable_stress": "1",
+      "index": 155,
+      "text": "But"
+    },
+    {
+      "normalized_text": "the",
+      "start": 55.47396469116211,
+      "end": 55.54867935180664,
+      "first_syllable_stress": "0",
+      "index": 156,
+      "text": "the"
+    },
+    {
+      "normalized_text": "lesson",
+      "start": 55.54867935180664,
+      "end": 55.999595642089844,
+      "first_syllable_stress": "1",
+      "index": 157,
+      "text": "lesson"
+    },
+    {
+      "normalized_text": "lasted",
+      "start": 55.999595642089844,
+      "end": 56.51746368408203,
+      "first_syllable_stress": "1",
+      "index": 158,
+      "text": "lasted:"
+    },
+    {
+      "normalized_text": "a",
+      "start": 56.63689041137695,
+      "end": 56.69232940673828,
+      "first_syllable_stress": "0",
+      "index": 159,
+      "text": "a"
+    },
+    {
+      "normalized_text": "useful",
+      "start": 56.69232940673828,
+      "end": 57.20256042480469,
+      "first_syllable_stress": "1",
+      "index": 160,
+      "text": "useful"
+    },
+    {
+      "normalized_text": "number",
+      "start": 57.20256042480469,
+      "end": 57.49589538574219,
+      "first_syllable_stress": "1",
+      "index": 161,
+      "text": "number"
+    },
+    {
+      "normalized_text": "should",
+      "start": 57.49589538574219,
+      "end": 57.777469635009766,
+      "first_syllable_stress": "1",
+      "index": 162,
+      "text": "should"
+    },
+    {
+      "normalized_text": "reveal",
+      "start": 57.777469635009766,
+      "end": 58.12008285522461,
+      "first_syllable_stress": "0",
+      "index": 163,
+      "text": "reveal"
+    },
+    {
+      "normalized_text": "a",
+      "start": 58.12008285522461,
+      "end": 58.152740478515625,
+      "first_syllable_stress": "0",
+      "index": 164,
+      "text": "a"
+    },
+    {
+      "normalized_text": "problem",
+      "start": 58.152740478515625,
+      "end": 58.642784118652344,
+      "first_syllable_stress": "1",
+      "index": 165,
+      "text": "problem"
+    },
+    {
+      "normalized_text": "before",
+      "start": 58.642784118652344,
+      "end": 59.02528762817383,
+      "first_syllable_stress": "0",
+      "index": 166,
+      "text": "before"
+    },
+    {
+      "normalized_text": "the",
+      "start": 59.02528762817383,
+      "end": 59.10239028930664,
+      "first_syllable_stress": "0",
+      "index": 167,
+      "text": "the"
+    },
+    {
+      "normalized_text": "customer",
+      "start": 59.10239028930664,
+      "end": 59.62872314453125,
+      "first_syllable_stress": "1",
+      "index": 168,
+      "text": "customer"
+    },
+    {
+      "normalized_text": "has",
+      "start": 59.62872314453125,
+      "end": 59.855621337890625,
+      "first_syllable_stress": "1",
+      "index": 169,
+      "text": "has"
+    },
+    {
+      "normalized_text": "to",
+      "start": 59.855621337890625,
+      "end": 59.94834518432617,
+      "first_syllable_stress": "0",
+      "index": 170,
+      "text": "to."
+    }
+  ],
+  "notice_sha256": "77d13a5e6cbe7277b4721033f9ad15707241c2832baa8c74ec823c9ee5ebf71c",
+  "runtime_synthesis_required": false,
+  "limits": [
+    "Stock compact synthetic narration, not a human recording or imitated narrator.",
+    "Engine timestamps are not independent perceptual forced alignment.",
+    "No human listening or performance score is asserted by this utility."
+  ],
+  "source_authoring_command": [
+    "/usr/bin/ffmpeg",
+    "-hide_banner",
+    "-nostdin",
+    "-v",
+    "error",
+    "-n",
+    "-i",
+    "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/assets/voice-authoring-_ge8ltjv/source.wav",
+    "-c:a",
+    "flac",
+    "-compression_level",
+    "8",
+    "-sample_fmt",
+    "s16",
+    "-map_metadata",
+    "-1",
+    "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/assets/voice-authoring-_ge8ltjv/narration.flac"
+  ],
+  "network_used": false
+}
