@@ -12,6 +12,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 from PIL import Image, ImageDraw
 
@@ -61,6 +62,28 @@ class ReviewEvidenceTests(unittest.TestCase):
     def run_helper(self, out, *options, manifest=None):
         return subprocess.run([sys.executable, str(SCRIPT), str(self.video), str(manifest or self.manifest),
                                "--out", str(out), "--max-edge", "160", *options], capture_output=True, text=True)
+
+    def test_decoder_releases_its_pipe_on_success_and_failed_frame_audit(self):
+        command = ["ffmpeg", "-hide_banner", "-nostdin", "-i", str(self.video),
+                   "-vf", "showinfo@decoded,showinfo@selected", "-f", "null", "-"]
+        original = subprocess.Popen
+        children = []
+
+        def start(*args, **kwargs):
+            child = original(*args, **kwargs)
+            children.append(child)
+            return child
+
+        with mock.patch.object(helper.subprocess, "Popen", side_effect=start):
+            decoded, selected, _, _ = helper.decode_and_extract(
+                command, self.root / "pipe-success.log", 18, (320, 180))
+            self.assertEqual((len(decoded), len(selected)), (18, 18))
+            with self.assertRaisesRegex(ValueError, "dimensions"):
+                helper.decode_and_extract(command, self.root / "pipe-failure.log", 18, (640, 360))
+        self.assertEqual(len(children), 2)
+        for child in children:
+            self.assertIsNotNone(child.poll())
+            self.assertTrue(child.stderr.closed)
 
     def test_exact_frame_mapping_landscape_short_shots_and_sheets(self):
         before = hashlib.sha256(self.video.read_bytes()).hexdigest()

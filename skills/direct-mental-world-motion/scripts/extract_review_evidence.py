@@ -323,6 +323,11 @@ def decode_and_extract(command: list[str], log_path: Path, total: int, size: tup
             process.kill()
             process.wait()
             raise
+        finally:
+            # Waiting reaps the child but does not close its Python pipe wrapper.
+            # Release it on both a successful decode and a failed audit so long
+            # review sessions do not accumulate descriptors or cleanup warnings.
+            process.stderr.close()
     if time_base is None or frame_rate is None or time_base <= 0:
         raise ValueError("FFmpeg input time-base/frame-rate audit is missing or invalid")
     return decoded, selected, time_base, frame_rate
