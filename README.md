@@ -177,6 +177,23 @@ Keep supplied assets under `assets/photos`, `assets/cutouts`, `assets/textures`,
 
 **Do not add hosted AI generation services, APIs, MCPs or connectors.** Production uses local free tools and supplied/licensed assets. An already built-in host image capability may be used only when appropriate and available; a complete procedural or supplied-asset path remains available. Runtime code never acquires a model, browser, font, package or stock asset implicitly. This policy also applies when optional examples in an upstream project's documentation describe a hosted service.
 
+## Section 2 integration additions
+
+The integration adds local finishing, sound selection and review capabilities, with documented optional routes for richer plates and speech alignment. Existing Tier B production remains complete without the optional tools.
+
+| Capability | Available behaviour and guide |
+| --- | --- |
+| Final editing and captions | [finish_edit.py](skills/direct-mental-world-motion/scripts/finish_edit.py) plans and applies contiguous frame-exact cuts to a supported constant-frame-rate master, burns supplied ASS captions with local fonts, fully decodes the result and writes encoded-audio measurements plus an offline endpoint review page. See [finishing and delivery](skills/direct-mental-world-motion/references/finishing-and-delivery.md). |
+| Local sound selection | The optional `sfx_kit.py events --cc0-inventory assets/sfx/cc0/inventory.json` route validates the [109 bundled CC0 OGG files](assets/sfx/cc0/inventory.json). Validated user assets take priority, followed by an explicitly mapped CC0 sound, then procedural synthesis for an absent category such as paper. Invalid selected assets fail clearly. [Sound design](skills/direct-mental-world-motion/references/sound-design.md) explains the provenance, cue and tail handling. |
+| Review evidence | [quality_triage.py --review-evidence](skills/direct-mental-world-motion/scripts/quality_triage.py) combines measured triage with native shot frames, complete boundary-window extraction and contact sheets. The output records evidence; visual judgement, playback and listening remain separate required reviews. See [quality triage](skills/direct-mental-world-motion/references/quality-triage.md). |
+| Type, data and cutdowns | [Kinetic type and data craft](skills/direct-mental-world-motion/references/kinetic-data-craft.md) specifies readable changes, honest numeric animation and safe areas. [Shorts cutdowns](skills/direct-mental-world-motion/references/shorts-cutdowns.md) explains original hooks and authored vertical derivatives. |
+| Optional local plates | [three.js plates](skills/direct-mental-world-motion/references/threejs-plates.md) and [seekable HTML plates](skills/direct-mental-world-motion/references/html-plates.md) document existing local rendering routes and their native Tier B counterparts. These are production guides, not bundled renderers or newly implemented CLI adapters. No account, hosted service, browser download or runtime package fetch is added. |
+| Optional speech alignment and reference study | [align_words.py](skills/direct-mental-world-motion/scripts/align_words.py) retains the existing local `faster-whisper` and `whisper.cpp` adapters, with explicit local models and licence evidence; approximate alignment remains available. OpenAI Whisper is an upstream reference, not a new required dependency. Existing local `yt-dlp` may be used only for the entitled reference-study workflow in [reference-led direction](skills/direct-mental-world-motion/references/reference-led-direction.md), with no downloaded reference media entering a deliverable. |
+
+**Section 3A is not yet implemented.** Its shared brand-look profile builder, validator, brand grade and cross-tool profile integration remain the next stage. References to that planned profile in the Section 2 guides describe the required contract; they do not claim that current tools already implement it.
+
+See [SOURCE_NOTES.md](SOURCE_NOTES.md) for pinned upstream revisions, retained licence notices, adoption boundaries, reference-only sources and entries explicitly not used.
+
 ## Run the checks
 
 From the repository root:

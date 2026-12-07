@@ -20,6 +20,16 @@ Set the brief's `style_mode` under [style-modes.md](style-modes.md) before borro
 
 For Spearix, preserve Angura Kei × Divine Machinery, Magician → Ruler → Outlaw and the existing identity. An editorial treatment may combine engraved objects, plum/wine print, torn stock and controlled mechanisms. This is an authored adaptation, not permission to replace the identity with a template's colors or fonts.
 
+### Optional local reference-video study
+
+In Tier A, an existing local `yt-dlp` installation may help obtain a reference video for frame and timing study when the user is entitled to access it and the access method is authorized. It is optional, is never installed automatically and is not a production dependency. Do not add a hosted service or bypass a source's access controls to make a reference available.
+
+Keep study media outside the production asset directories. Record the source URL, observed duration, local file hash, access basis and the portions actually inspected. Examine the video and audio needed for each claim: sampled frames support composition observations, while movement, timing, transitions and sound require corresponding playback evidence. Keep inaccessible or unobserved details unknown.
+
+Translate observations into original direction: hierarchy, reading intervals, camera behaviour, material response and transition timing. Do not place the downloaded reference's footage, stills, audio or subtitles into a deliverable through this workflow. If the tool or source is unavailable, use a user-supplied reference or annotated frames, state the resulting evidence limits and continue work supported by the available evidence.
+
+The [yt-dlp source repository](https://github.com/yt-dlp/yt-dlp/blob/8a9aca7067428e6f51179854f51da86d2c8dfab9/LICENSE) uses the Unlicense; its [release bundles can include other licences](https://github.com/yt-dlp/yt-dlp/blob/8a9aca7067428e6f51179854f51da86d2c8dfab9/README.md#license). Neither licence grants rights to downloaded media. No yt-dlp distribution or reference media is bundled with this skill.
+
 ## 2. Finished frame before animation
 
 Begin each major visual family with a finished style frame. It must stand alone as a coherent image and express one script idea. Choose three representative frames before mass production: the opening, the hardest conceptual comparison and a quieter or contrasting energy state. An arbitrary sample that avoids the difficult material is insufficient.
