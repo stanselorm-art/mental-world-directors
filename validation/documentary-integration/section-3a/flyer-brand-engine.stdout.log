@@ -1,0 +1,11 @@
+PASS Exact Spearix palette and ordered hue preset
+PASS Confirmed font classification distinguishes exact order from full coverage
+PASS Four-world aesthetic union is flagged; manual Angura description stays suppressed
+PASS Missing ordered dual preset remains unavailable
+PASS Source aliases and round-half-up world defaults
+PASS Blended-world brightness and source-neutral midpoint
+PASS Explicit custom hues are retained and labelled
+PASS Invalid input does not silently repair state
+PASS Documentary metadata never changes the approved brand calculation
+PASS Alternating brands cannot contaminate a later Spearix result
+Completed 10 checks.
