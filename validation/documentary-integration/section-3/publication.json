@@ -1,0 +1,80 @@
+{
+  "schema": "documentary-source-publication/1",
+  "repository": "stanselorm-art/mental-world-directors",
+  "branch": "documentary-integration",
+  "tested_local_commit": "e642444a315d75eaa90e8eda298d602e4e3ddfb0",
+  "published_code_commit": "1f0db6ccdca453a13f42f5f08d906c4c452d03c4",
+  "published_evidence_commit": "8c0e334e0ca7ec4de1c8295e974a30f0c86bb166",
+  "commits": [
+    {
+      "local": "311abb2e8aafd0aeb98707e5bb81a68e887e82ce",
+      "remote": "2f582d445c4d260a6312f60511e5590878c49007",
+      "tree": "bbac52ec99db29b40b4c2b5efc8412624fe595ce",
+      "message": "Record the complete passing Section 3A verification matrix"
+    },
+    {
+      "local": "c811a3814e045e617d4091271834a005f17a87c5",
+      "remote": "f799fd60ba6ba0a2eb93fb291ad7dc1f58b94a1f",
+      "tree": "b1e015f4dafff7899741888aff2dfb11fe5e2c0b",
+      "message": "Bind every glow tint and procedural edge to the approved profile"
+    },
+    {
+      "local": "573005eb63589fae7096e4244a0e12dd9b0b8f53",
+      "remote": "d7685e182339c6d1434c8d2be5ca9cfb8210ba1d",
+      "tree": "ee29b8d9ca1e421400c1a97efc50aa9f9015dc8d",
+      "message": "Render independent frames in parallel with verified resumable checkpoints"
+    },
+    {
+      "local": "176faa685d8b8c2db00cacf245c2d20d2d1bb900",
+      "remote": "fba29338c506fca7384f280d6256f8ad2feee5a0",
+      "tree": "b39b8bcb394496eba90466071e0eda4f66bc4a03",
+      "message": "Run documentary recipe with hashed checkpoints and explicit review gates"
+    },
+    {
+      "local": "a8aa5943c669887ca568313a1230451a40f38a87",
+      "remote": "5aad06957ff2b2d273ce9484eb5880d44c82cffa",
+      "tree": "63fafb761a1cf5aa5c538f8d99515590e53831a7",
+      "message": "Compose brand-driven chapter scores and map title-system sound cues"
+    },
+    {
+      "local": "1f75a5388ff5dce0c088fc9c0a71ea2272cb6859",
+      "remote": "4676e3c6db5a82cf4d0da2d759b0d3c2e51c8e76",
+      "tree": "cb5b5f4fdc49e79bb35fac5492b022cf519fb70a",
+      "message": "Add exact-logo title stings chapter cards and brand end cards"
+    },
+    {
+      "local": "f9203325a0866424875723bc0f70da5dc9c7aec4",
+      "remote": "34a9803c9f8ab63128ac59a1df86af43b59fd45c",
+      "tree": "01a1fc2ac55bcf98e45f2e6df03549af92cee997",
+      "message": "Export deterministic native alpha plates for optional local HTML scenes"
+    },
+    {
+      "local": "29681349eaeae65d1efd604f626f1c81152d3613",
+      "remote": "e60a0005c3673ad7a5553ce3b80f0996f8c59668",
+      "tree": "ac8601abc03f08f02b35eb04326b1410cc9d5f79",
+      "message": "Document all twelve documentary components and the complete directing route"
+    },
+    {
+      "local": "41c4b41387be038c0ce9eb5adeaaf2931fecd28e",
+      "remote": "7810ae0a3aedafc0034ccde4c6fcb6102c6b4d0a",
+      "tree": "806e541325c492db139ba682483f35e81261b96d",
+      "message": "Forward validated local worker counts through pipeline rendering stages"
+    },
+    {
+      "local": "ef0512be7284b4d2e92dd5a9ab48aace1e04de08",
+      "remote": "ab5bace22850da89646f2bc491f8111565b104e8",
+      "tree": "c335a3db406ba3cfbbb29d0fcd90eac7c304b514"
+    },
+    {
+      "local": "e642444a315d75eaa90e8eda298d602e4e3ddfb0",
+      "remote": "1f0db6ccdca453a13f42f5f08d906c4c452d03c4",
+      "tree": "84150dc3812f6d35374abb7f41b3986c66792afa"
+    },
+    {
+      "local": "6e9a99413f1427355e480c896439e46187f3892c",
+      "remote": "8c0e334e0ca7ec4de1c8295e974a30f0c86bb166",
+      "tree": "ec10d1ded880d648ac7e5a755e4b011c7cf0bf3b"
+    }
+  ],
+  "verification": "For every row, the GitHub-created tree SHA was checked against the exact local commit tree. After publishing, fetched GitHub HEAD, local HEAD and the index had identical trees before advancing the local branch. Different commit IDs reflect GitHub commit metadata; source bytes are identical. The regression source snapshot independently binds every tested source file."
+}

@@ -300,5 +300,5 @@
     "413": "86cf7d874bd8af5cb7fe0b554350c9a1b1091a54b21283ae616917fc75b62538",
     "414": "c592b8868b494c8728717c803556edd2335a59612b19ecd015517dfe95515c0d"
   },
-  "notice": "Executed12-secondnativepicturesequence; fullsequencecheckpoint retainedwithsourceproject. This compactrecordpreservesall288actualframehashes withoutduplicatingper-frameinternalmetadata."
+  "notice": "Executed twelve-second native picture sequence. The full sequence checkpoint remains with its source project. This compact record preserves all 288 actual frame hashes without duplicating per-frame internal metadata."
 }
