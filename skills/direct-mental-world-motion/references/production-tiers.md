@@ -33,7 +33,7 @@ For Tier C, provide the complete script-to-shot ledger, the approved formula cal
 
 **Brand calculation is a separate capability.** The unchanged brand engine requires Node. In Tier B without Node, use user-confirmed identity values or a previously computed, verified engine record, recording its provenance. Do not approximate the brand engine in Python, guess missing preset hues or call an uncomputed palette engine-verified. Missing brand decisions remain explicit inputs to resolve.
 
-Use local free tools and assets the user supplies or has licensed. Never add, request or route production through a hosted AI generation API, account, MCP or connector. A host-native image tool may be optional only when already built into the assistant; supplied images and locally authored procedural art must remain a complete alternative. Detection must not install packages, acquire accounts, download models or invoke a network-backed `npx` install.
+Produce films and matching stills offline with local free tools, rights-cleared supplied assets and locally authored procedural art. Do not use, add, request or route production through a hosted AI generation service, API, account, MCP or connector, even when the host already exposes it. Detection must not install packages, acquire accounts, download models or invoke a network-backed `npx` install.
 
 ## 2. Resolve local tools without downloads
 

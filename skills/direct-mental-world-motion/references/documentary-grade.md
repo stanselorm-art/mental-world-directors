@@ -22,7 +22,7 @@ Before rendering, record `style_mode` and its applicable opt-in/subject evidence
 
 Documentary person images must remain authentic to their recorded source and depicted conduct. Do not fabricate photographs of real people or make a composite imply that they performed an unsupported action. Clearly label illustrative reconstructions without treating the label as permission to fabricate a real-person photograph. The shot still needs meaningful background, midground and foreground roles and authored motion-graphics construction; ordinary B-roll remains excluded in both modes.
 
-Use local tools and supplied/licensed assets. An already built-in host image capability is optional; a complete supplied-asset or procedural route must remain available. Do not add, request or recommend a hosted AI generation service, API, MCP or connector. Optional local models require local files and an honest fallback. Never download a model merely because a package can resolve its name.
+Produce visuals offline with local tools, original procedural artwork and rights-cleared supplied assets. Do not use, add, request or recommend a hosted AI generation service, API, MCP or connector, even when the host already exposes it. Optional local models for the existing alignment, cutout and voice routes require local files and an honest fallback. Never download a model merely because a package can resolve its name.
 
 ## 2. Visual density and depth
 

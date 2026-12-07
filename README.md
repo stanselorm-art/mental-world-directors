@@ -175,7 +175,7 @@ The [executed acceptance packet](examples/documentary-grade-demo/acceptance/SECT
 
 Keep supplied assets under `assets/photos`, `assets/cutouts`, `assets/textures`, `assets/music`, `assets/sfx`, `assets/voice`, `assets/fonts` and `assets/logos`, with the rights/hash manifest described in [asset-sourcing.md](skills/direct-mental-world-motion/references/asset-sourcing.md). Include the exact script and `assets/voice/Voiceover_Master.wav`. A file path or public URL is not permission to use the material; record source, creator, licence, derivative/commercial permissions and evidence. Keep the original photographs and masks alongside derived cutouts.
 
-**Do not add hosted AI generation services, APIs, MCPs or connectors.** Production uses local free tools and supplied/licensed assets. An already built-in host image capability may be used only when appropriate and available; a complete procedural or supplied-asset path remains available. Runtime code never acquires a model, browser, font, package or stock asset implicitly. This policy also applies when optional examples in an upstream project's documentation describe a hosted service.
+**Do not use or add hosted AI generation services, APIs, MCPs or connectors, including hosted image generation already exposed by the host.** Production runs offline with local free tools, original procedural visuals and rights-cleared supplied assets. Runtime code never acquires a model, browser, font, package or stock asset implicitly. This policy also applies when optional examples in an upstream project's documentation describe a hosted service.
 
 ## Section 2 integration additions
 
@@ -205,6 +205,7 @@ python3 -B skills/direct-mental-world-motion/scripts/timing_test.py
 python3 -B skills/direct-mental-world-motion/scripts/choreography_test.py
 python3 -B -m unittest discover -s skills/direct-mental-world-motion/tests -p 'test_*.py' -v
 python3 -B -m unittest discover -s skills/design-mental-world-flyers/tests -p 'test_*.py' -v
+python3 -B -m unittest discover -s tests -p 'test_*.py' -v
 python3 skills/design-mental-world-flyers/scripts/check_flyer.py --help
 ```
 

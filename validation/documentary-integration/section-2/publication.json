@@ -1,0 +1,77 @@
+{
+  "schema": "mental-world-git-publication/1",
+  "repository": "stanselorm-art/mental-world-directors",
+  "branch": "documentary-integration",
+  "source_base_commit": "62c844c28b5a8a1cc53fae47fdcc15f124bcd2b0",
+  "unchanged_main_commit": "0c5132503e14d6236927a82a00e51cb7671c0372",
+  "scope": "Mapping of local adoption and regression-archive commits to GitHub commits. GitHub records commit metadata independently; every published tree was verified byte-identical. The enclosing policy/evidence-update commit is outside this mapping.",
+  "commits": [
+    {
+      "local_commit_sha": "5fbfb057a537e5f4fdade8ed693cc92a7b97162c",
+      "github_commit_sha": "1bb7997063e416ce0d3ce76e44c4aa438a5598a9",
+      "tree_sha": "de90b3e194992013815f056bf59ca6cee68ed1b8",
+      "tree_verified": true,
+      "message": "Section 2: vendor verified CC0 sounds and adapt motion craft",
+      "url": "https://github.com/stanselorm-art/mental-world-directors/commit/1bb7997063e416ce0d3ce76e44c4aa438a5598a9"
+    },
+    {
+      "local_commit_sha": "b8db434a7b0fdf5dbde968326620381e9e1f784f",
+      "github_commit_sha": "4b9f6bded1374077414a1a3696e155cca8505a38",
+      "tree_sha": "d756e2535dae08f63965f071daa7fbefe259059c",
+      "tree_verified": true,
+      "message": "Section 2: document optional local three.js plates",
+      "url": "https://github.com/stanselorm-art/mental-world-directors/commit/4b9f6bded1374077414a1a3696e155cca8505a38"
+    },
+    {
+      "local_commit_sha": "d5110c1fd959cba255423bc3ea8b42754b2056da",
+      "github_commit_sha": "481a750515be31eec9fc03e64ccb9ba322155850",
+      "tree_sha": "e32523fb66fc0a913e93347124a0fb4766078b9d",
+      "tree_verified": true,
+      "message": "Section 2: document deterministic local HTML plates",
+      "url": "https://github.com/stanselorm-art/mental-world-directors/commit/481a750515be31eec9fc03e64ccb9ba322155850"
+    },
+    {
+      "local_commit_sha": "2a52a07d69c5a5a66719d84da3a261d82539dcae",
+      "github_commit_sha": "1ee90d02815c94d2fdfa494ae04c3d94350c097f",
+      "tree_sha": "dcb0eedb30bb2d45841d5ef128e5f061b3a0234c",
+      "tree_verified": true,
+      "message": "Section 2: integrate local kinetic craft and review evidence",
+      "url": "https://github.com/stanselorm-art/mental-world-directors/commit/1ee90d02815c94d2fdfa494ae04c3d94350c097f"
+    },
+    {
+      "local_commit_sha": "4be8d3e93eba9191d21bcbd0897105d9e2eaae6a",
+      "github_commit_sha": "4c80d21c2d5d36516df496a60b8b96b7f2ee4406",
+      "tree_sha": "635e25985a5f00fc386f5ad1b922605d9f162459",
+      "tree_verified": true,
+      "message": "Section 2: clarify offline word-alignment options",
+      "url": "https://github.com/stanselorm-art/mental-world-directors/commit/4c80d21c2d5d36516df496a60b8b96b7f2ee4406"
+    },
+    {
+      "local_commit_sha": "1da375f70a9b3388b2f450ae8ac7d156fed72023",
+      "github_commit_sha": "2672286cbfee20eacc1bb5f128e17100d9bc503b",
+      "tree_sha": "7268385a3d7bab76e2710dfe167261bd0f61b9e9",
+      "tree_verified": true,
+      "message": "Section 2: adapt truthful hooks and documentary cutdowns",
+      "url": "https://github.com/stanselorm-art/mental-world-directors/commit/2672286cbfee20eacc1bb5f128e17100d9bc503b"
+    },
+    {
+      "local_commit_sha": "6c63386ebab52532308ca5a166ef994396e65754",
+      "github_commit_sha": "1c343f01dc1c5584175d9c4b5c5a7559b2a378e7",
+      "tree_sha": "4d4cdb4f0c4cf8f5af7aee235a183796d415870b",
+      "tree_verified": true,
+      "message": "Section 2: record source decisions and local-only integration scope",
+      "url": "https://github.com/stanselorm-art/mental-world-directors/commit/1c343f01dc1c5584175d9c4b5c5a7559b2a378e7"
+    },
+    {
+      "local_commit_sha": "8dbc54e85ff4344e57776ce11e5050c4cbd34428",
+      "github_commit_sha": "2032f0d26bd3a71e1ea1d936a50ecfc1e5c6e945",
+      "tree_sha": "1e5d4747bf9c9c50ec7e8b7cba7f4d2e6981320b",
+      "tree_verified": true,
+      "message": "Section 2: record full regression results and known limits",
+      "url": "https://github.com/stanselorm-art/mental-world-directors/commit/2032f0d26bd3a71e1ea1d936a50ecfc1e5c6e945"
+    }
+  ],
+  "tested_local_commit": "6c63386ebab52532308ca5a166ef994396e65754",
+  "tested_github_commit": "1c343f01dc1c5584175d9c4b5c5a7559b2a378e7",
+  "tested_tree_sha": "4d4cdb4f0c4cf8f5af7aee235a183796d415870b"
+}

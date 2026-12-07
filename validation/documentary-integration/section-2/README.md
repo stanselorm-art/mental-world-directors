@@ -54,6 +54,29 @@ python3 /home/agent/.codex/skills/oai/skill-creator/scripts/quick_validate.py sk
 
 These runs did not include the optional original-HTML or sample-audio parity inputs. The skill checks validate repository metadata, not installation state or runtime artistic behavior.
 
+## GitHub publication and final policy check
+
+The commit identifiers in the original receipts describe the local test checkout.
+The authenticated GitHub publication creates its own commit metadata while
+preserving each exact file tree. [publication.json](publication.json) maps those
+local commits to their GitHub commits and verified tree hashes. The final tested
+tree is available in GitHub commit
+[`1c343f01dc1c5584175d9c4b5c5a7559b2a378e7`](https://github.com/stanselorm-art/mental-world-directors/commit/1c343f01dc1c5584175d9c4b5c5a7559b2a378e7).
+
+After the full regression run, eight Markdown documents were corrected to
+remove the legacy exception for host-native generation and enforce Section 0's
+offline production rule. README also gained the already-tested root inventory
+command. [section0-policy-checks.json](section0-policy-checks.json) records both
+metadata validations passing again, the one existing companion-selection test
+that depends on the skill document passing again, the policy scan, a clean
+source diff whitespace check and all 103 tested Python files remaining unchanged.
+These are targeted checks of the final documentation correction, not a second
+full-suite run or additional unique regression cases.
+
+The original 31 evidence files remain byte-for-byte unchanged. The policy check
+receipt is an additional preserved source file; the publication mapping is a new
+record. Their hashes and the updated README hash are retained in `archive.json`.
+
 ## Known limit retained in the evidence
 
 The full motion run emitted **one nonfatal `ResourceWarning`** from `scripts/extract_review_evidence.py:483` about an unclosed stderr text stream. Its separate `tracemalloc` guidance line is also preserved; those two lines represent one warning event. The suite still completed with exit code 0 and no failed, errored or skipped tests. The warning is recorded without claiming it was repaired.

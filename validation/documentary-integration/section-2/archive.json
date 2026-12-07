@@ -25,19 +25,21 @@
     "original_evidence_bytes_preserved": true,
     "source_code_diff_since_tested_commit": [],
     "source_code_diff_scope": "Tracked .py/.js/.cjs/.mjs/.ts/.tsx/.sh files; all 103 manifest files also matched by bytes and SHA-256.",
-    "excluded_changes": "Concurrent offline-only policy documentation corrections after the test run are outside the tested tree and require separately recorded checks.",
+    "excluded_changes": "The original suite covers the tested tree. Later policy-only Markdown corrections were checked separately in section0-policy-checks.json; tested Python code remains unchanged.",
     "archival_whitespace_exception": {
       "filename": "motion-timing.stdout.log",
       "line": 280,
       "finding": "new blank line at EOF",
       "reason": "Preserve exact original captured evidence bytes and SHA-256; no whitespace settings changed."
-    }
+    },
+    "post_run_policy_check_receipt": "section0-policy-checks.json",
+    "publication_mapping": "publication.json"
   },
   "self_hash_policy": "This manifest excludes its own hash; its bytes are bound by the containing Git tree.",
   "files": {
     "README.md": {
-      "sha256": "4a8c05e325b0f9b8a6514641cfbd897e4720de2da404d0aa95fd90d090b4a950",
-      "bytes": 9113,
+      "sha256": "2bd8964518b8acb9ab120a69d184852448148e0fbe925525299e713d3d404f75",
+      "bytes": 10589,
       "original_location": null,
       "origin": "authored_archive_readme"
     },
@@ -226,6 +228,19 @@
       "bytes": 17055,
       "original_location": "/workspace/scratch/8348ad39a651/section2-validation/remainder-summary.json",
       "origin": "copied_evidence"
+    },
+    "publication.json": {
+      "sha256": "f2d046636981c3fdf2af5313e47a657265a292c6089796583e4cea3ceb1d9726",
+      "bytes": 4301,
+      "original_location": null,
+      "origin": "authored_git_publication_mapping"
+    },
+    "section0-policy-checks.json": {
+      "sha256": "1b57ea1b455e50e9e438d1ecc16c862be953b2534dcafdef1be0a2cc08bd69e5",
+      "bytes": 1949,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/section0-policy-checks.json",
+      "origin": "preserved_post_run_policy_checks"
     }
-  }
+  },
+  "additional_policy_check_files": 1
 }
