@@ -395,7 +395,7 @@ def _output_guard(out, inputs):
 
 def mix_audio(voice, music, sfx, ambience, out, *, samples=None, duration=None,
               sub=None, voice_prepared=False, ffmpeg=None, ffprobe=None,
-              voice_gain_db=0, music_gain_db=-12, sfx_gain_db=-3, ambience_gain_db=-18):
+              voice_gain_db=None, music_gain_db=None, sfx_gain_db=None, ambience_gain_db=None, look_profile=None):
     """Process supplied local sources, render four stems, measure and replay.
 
     ``samples`` is an exact 48 kHz integer count; ``duration`` may be decimal or
@@ -408,8 +408,11 @@ def mix_audio(voice, music, sfx, ambience, out, *, samples=None, duration=None,
     count = sample_count(samples, duration)
     if not isinstance(voice_prepared, bool):
         raise ValueError("voice_prepared must be boolean")
-    gain_values = {name: _number(value, name + "_gain_db", -96, 24) for name, value in
-                   zip(STEMS, (voice_gain_db, music_gain_db, sfx_gain_db, ambience_gain_db))}
+    from sound_profile import load_sound_profile, resolve_mix_gains
+    sound, profile_binding = load_sound_profile(look_profile) if look_profile is not None else (None, None)
+    supplied_gains = dict(zip(STEMS, (voice_gain_db, music_gain_db, sfx_gain_db, ambience_gain_db)))
+    gain_values = {name: _number(value, name + "_gain_db", -96, 24)
+                   for name, value in resolve_mix_gains(supplied_gains, sound).items()}
     inputs = {name: Path(value).expanduser().resolve() for name, value in
               zip(STEMS, (voice, music, sfx, ambience))}
     if sub is not None:
@@ -496,6 +499,11 @@ def mix_audio(voice, music, sfx, ambience, out, *, samples=None, duration=None,
         for name, source in inputs.items():
             if file_hash(source) != report["inputs"][name]["sha256"]:
                 raise AudioMixError(f"{name} input bytes changed during mixing; output provenance is invalid")
+        if profile_binding is not None:
+            from sound_profile import recheck_sound_profile
+            recheck_sound_profile(profile_binding)
+            report["look_profile"] = profile_binding
+            report["music_bpm"] = {"declared_in_profile": sound["bpm"], "measured": False}
         report["sources_unchanged"] = True
         report["outputs"] = {"master": "mix_master.wav", "aac_test_encode": "mix_aac_320k.m4a",
                              "premaster": "mix_premaster.wav", "report": "mix_report.json"}
@@ -530,8 +538,9 @@ def main(argv=None):
     parser.add_argument("--voice-prepared", action="store_true", help="Skip voice chain for an already prepared narration")
     parser.add_argument("--ffmpeg", help="Native FFmpeg executable path")
     parser.add_argument("--ffprobe", help="Optional native FFprobe executable path")
-    for name, default in zip(STEMS, (0, -12, -3, -18)):
-        parser.add_argument("--" + name + "-gain-db", type=float, default=default)
+    parser.add_argument("--look-profile", type=Path, help="Validated profile owning all four mix gains")
+    for name in STEMS:
+        parser.add_argument("--" + name + "-gain-db", type=float, default=None)
     args = vars(parser.parse_args(argv))
     try:
         report = mix_audio(**args)

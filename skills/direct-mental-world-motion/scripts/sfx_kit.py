@@ -397,7 +397,7 @@ def _destination(path):
     return path.parent.resolve() / path.name
 
 
-def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None, cc0_inventory=None):
+def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None, cc0_inventory=None, look_profile=None):
     """Render explicit events into three buses and an honest sample-level cue map.
 
     `events` is a dict or local JSON path. Large timelines use memory-mapped
@@ -407,6 +407,10 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None, cc0_i
     An explicit cc0_inventory enables verified bundled sounds after supplied
     category assets and before synthesis. Omitting it preserves the old route.
     """
+    sound, profile_binding = None, None
+    if look_profile is not None:
+        from sound_profile import load_sound_profile
+        sound, profile_binding = load_sound_profile(look_profile)
     source_path = None
     if isinstance(events, (str, Path)):
         source_path = Path(events).expanduser().resolve()
@@ -478,6 +482,9 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None, cc0_i
                 parameters = event.get("parameters", {})
                 if not isinstance(parameters, dict):
                     raise ValueError("parameters must be a JSON object")
+                requested_parameters = copy.deepcopy(parameters)
+                if sound is not None:
+                    parameters = {**parameters, **sound.get("sfx_parameters", {}).get(category, {})}
                 source = _select_asset(loaded, category, event.get("asset_id"))
                 cc0_source = select_cc0_asset(cc0_loaded, category) if source is None and cc0_loaded is not None else None
                 if source is None and cc0_source is None:
@@ -510,6 +517,12 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None, cc0_i
                                       "selection_method": "Declared category-alias order, then upstream default-kit order, then asset ID",
                                       "decode": decode, "ignored_procedural_parameters": parameters,
                                       "sub_split_hz": 120 if category in {"impact", "sub_hit"} else None}
+                if sound is not None:
+                    from sound_profile import colour_layers
+                    layers, transform = colour_layers(layers, sound, SAMPLE_RATE)
+                    provenance["brand_sound"] = {"profile_sha256": profile_binding["sha256"],
+                                                "requested_parameters": requested_parameters,
+                                                "effective_parameters": parameters, "transform": transform}
                 layers = {name: _pan(value, pan) * (10 ** (gain / 20)) for name, value in layers.items()}
                 combined = np.sum(list(layers.values()), axis=0, dtype=np.float32)
                 peak_index, peak_value = _peak(combined)
@@ -595,6 +608,10 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None, cc0_i
                                            "validated_assets": len(cc0_loaded["assets"]),
                                            "selected_assets": sorted(selected_cc0_assets),
                                            "source_preference": ["validated_user_asset", "mapped_vendored_cc0", "procedural_local"]}
+            if profile_binding is not None:
+                from sound_profile import recheck_sound_profile
+                recheck_sound_profile(profile_binding)
+                report["look_profile"] = profile_binding
             (temporary / "cues.json").write_text(json.dumps(report, indent=2, ensure_ascii=False, allow_nan=False) + "\n", encoding="utf-8")
             published = []
             try:
@@ -628,6 +645,7 @@ def main():
     events_parser.add_argument("--output-dir", required=True)
     events_parser.add_argument("--assets", help="Validated local asset manifest; category matches take priority over synthesis")
     events_parser.add_argument("--cc0-inventory", help="Opt-in local CC0 inventory; used after validated supplied assets and before synthesis")
+    events_parser.add_argument("--look-profile", help="Validated local profile controlling SFX timbre and reflections")
     events_parser.add_argument("--ffmpeg", help="Existing native decoder path; never a shell shim")
     commands.add_parser("placements", help="Print the27 camera/transition/type/graphic placement defaults")
     args = parser.parse_args()
@@ -636,7 +654,7 @@ def main():
             print(json.dumps(DEFAULT_PLACEMENTS, indent=2))
             return 0
         if args.command == "events":
-            report = render_events(args.events, args.output_dir, asset_manifest=args.assets, ffmpeg=args.ffmpeg, cc0_inventory=args.cc0_inventory)
+            report = render_events(args.events, args.output_dir, asset_manifest=args.assets, ffmpeg=args.ffmpeg, cc0_inventory=args.cc0_inventory, look_profile=args.look_profile)
             print(json.dumps({"status": report["status"], "sample_count": report["sample_count"], "events": len(report["events"]), "files": report["files"]}, indent=2))
             return 0
         parameters = json.loads(Path(args.parameters).read_text()) if args.parameters else {}
