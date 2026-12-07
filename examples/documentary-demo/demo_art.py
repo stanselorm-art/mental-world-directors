@@ -94,6 +94,9 @@ def prop(kind, profile, *, variant=0, size=(900, 620), cutout=False):
     canvas = Image.new("RGBA", size) if cutout else material_plane(size, spec, variant + 91)
     draw = ImageDraw.Draw(canvas)
     ink, paper, accent = palette["paper_ink"], palette["paper"], palette["primary_accent"]
+    # Unfilled strokes and silhouettes need the base/ink contrast pair when
+    # exposed as a cutout; contours on filled paper faces keep paper/paper_ink.
+    exposed = palette["ink"] if cutout else ink
     shade = colour_mix(paper, ink, .18); dark = colour_mix(paper, ink, .70)
     width_line = max(3, round(profile["component_skin"]["line_width"] * 2))
     def box(points, fill, outline=ink, line=width_line):
@@ -152,15 +155,17 @@ def prop(kind, profile, *, variant=0, size=(900, 620), cutout=False):
                 for k in range(4): box([(x+k*.055,.27),(x+(k+1)*.055,.27),(x+(k+1)*.055,.49),(x+k*.055,.49)],accent if k%2 else paper)
                 line([(x-.02,.49),(x+.24,.49)])
         else:
-            for y in (.27,.57,.87): line([(.08,y),(.92,y)],ink,width_line*3)
+            for y in (.27,.57,.87): line([(.08,y),(.92,y)],exposed,width_line*3)
             for x,y in ((.18,.13),(.48,.12),(.34,.42),(.67,.43),(.12,.72)):
                 parcel(x,y,.16)
     elif kind == "bicycle":
         # Three actual bikes, not three differently named copies of one plane.
+        # Exposed linework sits directly on the scene base in a cutout. Paper
+        # ink remains appropriate only when an opaque paper print is behind it.
         for offset in (0,.29,.58):
-            for x in (.08+offset,.25+offset): ellipse((x-.06,.54,x+.06,.74),None,ink,width_line)
+            for x in (.08+offset,.25+offset): ellipse((x-.06,.54,x+.06,.74),None,exposed,width_line)
             line([(.08+offset,.64),(.15+offset,.42),(.25+offset,.64),(.08+offset,.64),(.21+offset,.44),(.25+offset,.64)],accent,width_line)
-            line([(.14+offset,.40),(.18+offset,.40)]);line([(.21+offset,.44),(.24+offset,.36),(.27+offset,.36)])
+            line([(.14+offset,.40),(.18+offset,.40)],exposed);line([(.21+offset,.44),(.24+offset,.36),(.27+offset,.36)],exposed)
     elif kind in {"route", "districts", "bridge"}:
         if kind == "districts":
             for row in range(3):
@@ -169,14 +174,14 @@ def prop(kind, profile, *, variant=0, size=(900, 620), cutout=False):
                     box([(x,y),(x+.15,y),(x+.15,y+.18),(x,y+.18)],accent if (row+column+variant)%5==0 else shade)
         elif kind == "route":
             line([(.08,.75),(.28,.58),(.47,.67),(.65,.27),(.90,.16)],accent,width_line*3)
-            line([(.12,.23),(.37,.34),(.55,.50),(.77,.64),(.90,.78)],dark,width_line)
+            line([(.12,.23),(.37,.34),(.55,.50),(.77,.64),(.90,.78)],exposed if cutout else dark,width_line)
             for x,y in ((.08,.75),(.47,.67),(.90,.16)):
                 ellipse((x-.025,y-.04,x+.025,y+.04),paper,ink,width_line)
         else:
             for shift in (0,.14,.28):
                 line([(.05,.55+shift),(.25,.50+shift),(.5,.58+shift),(.74,.52+shift),(.95,.60+shift)],shade,width_line*2)
-            line([(.12,.46),(.87,.46)],ink,width_line*3)
-            for x in (.19,.78): line([(x,.24),(x,.79)],ink,width_line*3)
+            line([(.12,.46),(.87,.46)],exposed,width_line*3)
+            for x in (.19,.78): line([(x,.24),(x,.79)],exposed,width_line*3)
             line([(.19,.24),(.48,.43),(.78,.24)],accent,width_line*2)
             if variant in (27,28,29,30,37):
                 line([(.46,.36),(.56,.56)],palette["warning"],width_line*4)
@@ -184,7 +189,7 @@ def prop(kind, profile, *, variant=0, size=(900, 620), cutout=False):
     elif kind in {"people", "handshake"}:
         if kind == "people":
             for x,y,scale in ((.27,.30,.8),(.51,.21,1),(.75,.33,.7)):
-                ellipse((x-.07*scale,y-.10*scale,x+.07*scale,y+.10*scale),ink,ink)
+                ellipse((x-.07*scale,y-.10*scale,x+.07*scale,y+.10*scale),exposed,exposed)
                 box([(x-.12*scale,y+.14*scale),(x+.12*scale,y+.14*scale),(x+.17*scale,y+.50*scale),(x-.17*scale,y+.50*scale)],accent if scale==1 else shade)
         else:
             box([(.04,.61),(.30,.45),(.47,.49),(.52,.65),(.33,.76),(.08,.84)],shade)
@@ -216,7 +221,7 @@ def prop(kind, profile, *, variant=0, size=(900, 620), cutout=False):
     elif kind == "barrier":
         box([(.10,.34),(.90,.34),(.90,.57),(.10,.57)],paper)
         for x in (.12,.32,.52,.72): box([(x,.34),(x+.12,.34),(x+.02,.57),(x-.08,.57)],accent)
-        line([(.23,.58),(.17,.88)],ink,width_line*3);line([(.77,.58),(.83,.88)],ink,width_line*3)
+        line([(.23,.58),(.17,.88)],exposed,width_line*3);line([(.77,.58),(.83,.88)],exposed,width_line*3)
     elif kind == "rain":
         rng=np.random.default_rng(variant+26)
         for x,y in rng.uniform(.12,.88,(30,2)):
@@ -256,6 +261,41 @@ def component_content(index, blueprint, start, end):
     elif component == "title_sting": value.update(size=[1300,560],font_size=113,require_logo=True,end_frame=min(end,start+8))
     elif component == "end_card": value.update(size=[1200,500],font_size=105,require_logo=True,end_frame=min(end,start+4))
     return value
+
+
+def text_backing(layer, profile, asset_root):
+    """Protect bare copy with compact, opaque, profile-base reading surfaces.
+
+    Exact font layout supplies one padded rectangle per text row. Keeping the
+    original source-plane size and every transform makes the matte and glyphs
+    project together through the shared camera, including disclosure handoffs.
+    The stable surface covers the whole phrase while word cues remain unchanged.
+    Component cards already provide their own paper and do not use this helper.
+    """
+    if layer.get("kind") != "text":
+        raise ValueError("Only bare text needs this reading surface")
+    raster = render_type(layer, frame=0, fps=24, asset_root=asset_root,
+                         look_profile=profile)
+    rows = {}
+    for word in raster.info["words"]:
+        left, top, right, bottom = word["box"]
+        row = rows.setdefault((top, bottom), [left, top, right, bottom])
+        row[0], row[2] = min(row[0], left), max(row[2], right)
+    if not rows:
+        raise ValueError("A reading surface requires visible copy")
+    padding = max(3, math.ceil(raster.info["font_size"] * .12))
+    width, height = raster.size
+    geometry = ("role", "size", "x", "y", "z", "scale", "scale_x", "scale_y",
+                "rotation", "opacity", "keyframes", "easing")
+    backing = {key: deepcopy(layer[key]) for key in geometry if key in layer}
+    backing.update(id=layer["id"] + "-backing", kind="shape", fill_role="base",
+                   primitives=[{"shape": "rectangle", "fill_role": "base",
+                                "box": [max(0, math.floor(left - padding)),
+                                        max(0, math.floor(top - padding)),
+                                        min(width - 1, math.ceil(right + padding)),
+                                        min(height - 1, math.ceil(bottom + padding))]}
+                               for left, top, right, bottom in rows.values()])
+    return backing
 
 
 def build_scene(plan, profile_path, directory):
@@ -330,8 +370,12 @@ def build_scene(plan, profile_path, directory):
             previous=scene["shots"][-1]
             carried=deepcopy(next(l for l in previous["layers"] if l["id"]=="information"))
             content=carried
+        layers = [background, primary]
+        if content["kind"] == "text":
+            layers.append(text_backing(content, profile, root))
+        layers.extend([content, atmosphere, text_backing(disclosure, profile, root), disclosure])
         scene["shots"].append({"id":shot["id"],"start_frame":start,"end_frame":end,"camera":camera,
-                               "layers":[background,primary,content,atmosphere,disclosure]})
+                               "layers":layers})
         records.append({"id":shot["id"],"headline":text,"component":component,"hero":hero,"context":context,
                         "composition":f"layout {layout+1}: hero at {hx},{hy}; information at {cx},{cy}; context at {bx},{by}",
                         "meaning":meaning,"motif_group":hero,"subject_roles":[hero+" foreground proposition",context+" contextual evidence",component+" information mechanism"],
