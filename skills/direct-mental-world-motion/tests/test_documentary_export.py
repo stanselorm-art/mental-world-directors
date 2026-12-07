@@ -7,6 +7,7 @@ No production project, source asset or existing evidence is modified.
 from __future__ import annotations
 
 from copy import deepcopy
+from dataclasses import replace
 from fractions import Fraction
 import hashlib
 import importlib.util
@@ -18,6 +19,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest import mock
 import zipfile
@@ -151,6 +153,202 @@ class StateIntegrityTests(unittest.TestCase):
             self.assertTrue(export.local_path(Path.cwd()).is_absolute())
         with self.assertRaises(ValueError):
             export._member("C:/movie/film.mp4")
+
+
+def tier_a_earlier_fixture(ctx):
+    if ctx.stage == "brand_look":
+        return StageResult({"look_profile": ctx.input("profile")})
+    if ctx.stage == "timing":
+        return StageResult({"plan": ctx.write_json("plan.json", {}),
+                            "timing": ctx.write_json("timing.json", {})})
+    return StageResult({"fixture": ctx.write_json("fixture.json", {"stage": ctx.stage})})
+
+
+class TierAToolExportTests(unittest.TestCase):
+    """Real pipeline/ledger bindings, with explicitly mocked local 3D output."""
+    def setUp(self):
+        from build_look_profile import build_profile
+        self.temporary = tempfile.TemporaryDirectory(prefix="documentary-export-tier-a-")
+        self.addCleanup(self.temporary.cleanup)
+        self.base = Path(self.temporary.name)
+        self.root = self.base / "project"; self.root.mkdir()
+        # The external file is never run. A worker mock supplies small original
+        # proof fixtures so this test requires no installed Blender executable.
+        self.tool = self.base / "explicit-local-blender"
+        self.tool.write_bytes(b"Bound synthetic unit fixture; never launched by these tests.\n")
+        self.tool.chmod(0o755)
+        self.profile = self.root / "direction/look_profile.json"
+        build_profile(REPO / "examples/documentary-demo/brands/northvale/brand_kit.json",
+                      output=self.profile, project_bpm=100)
+
+        def load(name, filename):
+            spec = importlib.util.spec_from_file_location(name, REPO / "examples/documentary-demo" / filename)
+            module = importlib.util.module_from_spec(spec)
+            sys.modules[name] = module
+            spec.loader.exec_module(module)
+            return module
+
+        plates = load("documentary_export_tier_a_fixture", "tier_a.py")
+        runner = load("documentary_export_runner_fixture", "run_demo.py")
+        status = {"available": True, "path": str(self.tool), "version": "4.3.2",
+                  "version_tuple": [4, 3, 2], "error": None, "sha256": export.sha256(self.tool)}
+
+        def native_art(plan, profile, directory):
+            directory.mkdir(exist_ok=True)
+            (directory / "props").mkdir(exist_ok=True)
+            scene = {"width": 1920, "height": 1080, "fps": "24", "shots": [], "transitions": []}
+            directions = []
+            for index in range(50):
+                sid = f"S{index + 1:02d}"
+                scene["shots"].append({"id": sid, "layers": [{"id": "information", "text": "ORIGINAL"}]})
+                directions.append({"id": sid, "layers": {"background": "native context"}, "composition": "native layout"})
+            assets = {"assets": [], "scope": "Binding fixture; no rendered-film quality claim"}
+            for name, value in (("scene.json", scene), ("art-direction.json", directions), ("procedural-assets.json", assets)):
+                save(directory / name, value)
+            return scene, directions, assets
+
+        def mock_worker(command, **options):
+            request = export.read_json(command[-1])
+            profile = export.read_json(request["profile"])
+            image = Image.new("RGBA", tuple(request["size"]))
+            ImageDraw.Draw(image).rectangle((100, 80, 300, 250), fill=profile["palette"]["primary_accent"])
+            image.save(request["output"])
+            Path(request["blend"]).write_bytes(b"BLENDER-unit-binding-fixture")
+            save(request["report"], {"motif": request["motif"], "size": request["size"],
+                "profile_sha256": request["profile_sha256"], "palette": profile["palette"],
+                "textures": profile["textures"], "geometry_objects": 10, "engine": "CYCLES", "device": "CPU",
+                "motion_scope": "static_geometry_compositor_motion"})
+            options["stdout"].write(b"Mocked worker proof; no Blender or artistic verification claimed.\n")
+            return subprocess.CompletedProcess(command, 0)
+
+        stages = {stage: {"handler": "earlier_fixture"} for stage in STAGES[:STAGES.index("ledger")]}
+        stages["brand_look"]["inputs"] = {"profile": str(self.profile)}
+        stages["ledger"] = {"handler": "demo_ledger", "options": {"tier": "A"}, "inputs": {"blender": str(self.tool)}}
+        config = {"schema": "documentary-pipeline/1", "purpose": "fictional_demo", "options": {"tier": "A"},
+                  "source_files": [str(REPO / "examples/documentary-demo" / name)
+                                   for name in ("tier_a.py", "blender_scene.py")], "stages": stages}
+        with mock.patch.dict(sys.modules, {"tier_a": plates, "demo_art": SimpleNamespace(build_scene=native_art),
+                                          "demo_plan": SimpleNamespace(build_manifests=lambda *args, **kwargs: ({}, {}, {}, {}))}), \
+             mock.patch.object(plates, "existing_blender", return_value=status), \
+             mock.patch.object(plates.subprocess, "run", side_effect=mock_worker):
+            pipeline = Pipeline(self.root, config, handlers={"earlier_fixture": tier_a_earlier_fixture,
+                                                           "demo_ledger": runner.demo_ledger}, execution_authorization=AUTHORIZATION)
+            for _ in range(3):
+                state = pipeline.run(until="ledger")
+            self.assertEqual(state["stages"]["ledger"]["status"], "complete")
+        self.state = export.read_json(self.root / "project_state.json")
+        self.proof_path = self.root / self.state["stages"]["ledger"]["artifacts"]["local_3d_plates"]["path"]
+        self.proof = export.read_json(self.proof_path)
+
+    def write_state(self, state):
+        """Keep checksums coherent so negative tests reach semantic bindings."""
+        upstream = {}
+        for stage in STAGES[:STAGES.index("ledger") + 1]:
+            row = state["stages"][stage]
+            row["declared"].update(stage_config=deepcopy(state["config"]["stages"][stage]),
+                                   project_options=deepcopy(state["config"]["options"]), upstream=deepcopy(upstream))
+            row["declared_digest"] = _digest(row["declared"])
+            keys = ("stage", "declared_digest", "tracked_sources", "artifacts", "metadata", "progress", "complete")
+            row["checkpoint_digest"] = _digest({key: row[key] for key in keys})
+            if "approval" in row:
+                row["approval"]["checkpoint_digest"] = row["checkpoint_digest"]
+            upstream[stage] = row["checkpoint_digest"]
+        state["state_digest"] = _digest({key: value for key, value in state.items() if key != "state_digest"})
+        save(self.root / "project_state.json", state)
+
+    def change_proof(self, change):
+        proof, state = deepcopy(self.proof), deepcopy(self.state)
+        change(proof)
+        proof["fingerprint"] = hashlib.sha256(json.dumps(proof["inputs"], sort_keys=True, allow_nan=False).encode()).hexdigest()
+        save(self.proof_path, proof)
+        for record in state["stages"]["ledger"]["artifacts"].values():
+            if record["path"] == self.proof_path.relative_to(self.root).as_posix():
+                record.update(sha256=export.sha256(self.proof_path), size_bytes=self.proof_path.stat().st_size)
+        self.write_state(state)
+
+    def test_actual_ledger_accepts_only_bound_runtime_metadata_without_execution(self):
+        before = (self.root / "project_state.json").read_bytes()
+        with mock.patch.object(subprocess, "run", side_effect=AssertionError("Exporter must not invoke Blender")):
+            project = export.read_project(self.root, require="ledger")
+            project.assert_unchanged()
+        self.assertEqual(len(project.runtime_tools), 1)
+        tool = project.runtime_tools[0]
+        self.assertEqual((tool["path"], tool["sha256"], tool["size_bytes"]),
+                         (str(self.tool), export.sha256(self.tool), self.tool.stat().st_size))
+        self.assertFalse(tool["bundled"])
+        self.assertTrue(any(record["path"] == str(self.tool) for record in project.source_inputs))
+        self.assertEqual(before, (self.root / "project_state.json").read_bytes())
+
+    def test_same_size_tool_substitution_fails_read_and_final_recheck(self):
+        project = export.read_project(self.root, require="ledger")
+        original = self.tool.read_bytes()
+        self.tool.write_bytes(bytes([original[0] ^ 1]) + original[1:])
+        for verify in (lambda: export.read_project(self.root, require="ledger"), project.assert_unchanged):
+            with self.assertRaisesRegex(ValueError, "bytes changed"):
+                verify()
+
+    def test_matching_exporter_checkout_can_verify_explicit_original_producer_paths(self):
+        alternate = self.base / "matching-checkout/examples/documentary-demo"
+        alternate.mkdir(parents=True)
+        for name in ("tier_a.py", "blender_scene.py"):
+            shutil.copyfile(REPO / "examples/documentary-demo" / name, alternate / name)
+        with mock.patch.object(export, "HERE", alternate), mock.patch.object(sys, "path", sys.path[:]), \
+             mock.patch.object(subprocess, "run", side_effect=AssertionError("Do not invoke an archived worker command")):
+            project = export.read_project(self.root, require="ledger", repository=REPO)
+            self.assertEqual(project.runtime_tools[0]["path"], str(self.tool))
+            with (alternate / "blender_scene.py").open("a") as stream:
+                stream.write("\n# Different runtime worker\n")
+            with self.assertRaisesRegex(ValueError, "local worker"):
+                export.read_project(self.root, require="ledger", repository=REPO)
+
+    def test_tier_b_and_unrelated_external_sources_remain_forbidden(self):
+        state = deepcopy(self.state)
+        state["config"]["options"]["tier"] = "B"
+        self.write_state(state)
+        with self.assertRaisesRegex(ValueError, "outside"):
+            export.read_project(self.root, require="ledger")
+        for stage in ("script", "ledger"):
+            with self.subTest(stage=stage):
+                state = deepcopy(self.state)
+                outside = self.base / "unrelated-asset.txt"; outside.write_text("Not a runtime tool")
+                record = {"path": str(outside), "sha256": export.sha256(outside), "size_bytes": outside.stat().st_size}
+                state["config"]["stages"][stage].setdefault("inputs", {})["external_asset"] = str(outside)
+                state["stages"][stage]["declared"]["sources"]["external_asset"] = record
+                state["stages"][stage]["tracked_sources"][str(outside)] = record
+                self.write_state(state)
+                with self.assertRaisesRegex(ValueError, "outside"):
+                    export.read_project(self.root, require="ledger")
+
+    def test_coherently_rehashed_wrong_tool_profile_worker_or_command_proof_rejects(self):
+        changes = {
+            "tool_hash": lambda proof: proof["inputs"]["blender"].update(sha256="0" * 64),
+            "tool_path": lambda proof: proof["inputs"]["blender"].update(path=str(self.base / "different-tool")),
+            "tool_version": lambda proof: proof["inputs"]["blender"].update(version="3.6.0", version_tuple=[3, 6, 0]),
+            "profile": lambda proof: proof["inputs"].update(profile_sha256="0" * 64),
+            "worker": lambda proof: proof["inputs"].update(worker_sha256="0" * 64),
+            "command": lambda proof: proof["plates"][0]["command"].__setitem__(0, str(self.base / "different-tool")),
+            "partial": lambda proof: proof.update(complete=False),
+        }
+        for name, change in changes.items():
+            with self.subTest(binding=name):
+                self.change_proof(change)
+                with self.assertRaises(ValueError):
+                    export.read_project(self.root, require="ledger")
+
+    def test_missing_active_tool_proof_or_plate_cannot_be_substituted_by_on_disk_files(self):
+        for missing in ("proof", "plate"):
+            with self.subTest(missing=missing):
+                state = deepcopy(self.state)
+                rows = state["stages"]["ledger"]["artifacts"]
+                if missing == "proof":
+                    rows.pop("local_3d_plates")
+                else:
+                    for role in list(rows):
+                        if rows[role]["path"].endswith("/dispatch_depot.png"):
+                            rows.pop(role)
+                self.write_state(state)
+                with self.assertRaisesRegex(ValueError, "proof|unbound"):
+                    export.read_project(self.root, require="ledger")
 
 
 class StreamingZipTests(unittest.TestCase):
@@ -410,6 +608,30 @@ class ActualMediaExportTests(unittest.TestCase):
                 export._review_index(self.project)
         finally:
             path.write_bytes(original)
+
+    def test_runtime_tool_metadata_is_exported_but_executable_is_never_bundled(self):
+        # Reader authentication is exercised by TierAToolExportTests. Here a
+        # verified small media project isolates the archive-planning contract.
+        tool = self.base / "local-tool-not-for-distribution"
+        tool.write_bytes(b"EXECUTABLE-BYTES-MUST-NOT-BE-BUNDLED\n" + bytes(range(128)))
+        record = {"path": str(tool), "sha256": export.sha256(tool), "size_bytes": tool.stat().st_size}
+        metadata = {"tool": "blender", "stage": "ledger", **record, "version": "4.3.2", "bundled": False}
+        project = replace(self.project, sources=[*self.project.sources, record],
+                          source_inputs=[*self.project.source_inputs, record], runtime_tools=[metadata])
+        target = self.base / "runtime-metadata-download"
+        result = export.export_project(project, target, include_native_review=False)
+        found_metadata = None
+        for parts in result["archives"].values():
+            for part in parts:
+                with zipfile.ZipFile(target / part["path"]) as archive:
+                    for name in archive.namelist():
+                        data = archive.read(name)
+                        self.assertNotEqual(hashlib.sha256(data).hexdigest(), record["sha256"])
+                        if name == "project/runtime-sources.json":
+                            found_metadata = json.loads(data)
+        self.assertEqual(found_metadata["verified_runtime_tools"], [metadata])
+        with self.assertRaisesRegex(ValueError, "metadata-only"):
+            export.export_project(project, self.base / "forbidden-runtime-copy", extra_evidence=[tool])
 
 
 if __name__ == "__main__":

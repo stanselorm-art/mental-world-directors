@@ -31,6 +31,7 @@ from copy import deepcopy
 from dataclasses import dataclass, field
 from fractions import Fraction
 import hashlib
+import importlib.util
 from io import BytesIO
 import json
 import os
@@ -174,6 +175,8 @@ class VerifiedProject:
     ``source_inputs`` also includes generated inputs inside the project. Records
     contain path, sha256 and size_bytes; source code is verified, never executed
     from a state record. ``state_sha256`` hashes the original state file bytes.
+    ``runtime_tools`` identifies narrowly verified executable dependencies;
+    they remain source-hashed metadata and are never archive payloads.
     """
     root: Path
     repository: Path
@@ -184,6 +187,7 @@ class VerifiedProject:
     source_inputs: list
     required_stage: str
     _artifacts: dict = field(repr=False)
+    runtime_tools: list = field(default_factory=list)
 
     def artifact(self, stage, role):
         try:
@@ -202,6 +206,94 @@ class VerifiedProject:
                 continue
             _verify_record(self.root, record, confined=not Path(record["path"]).is_absolute())
             checked.add(path)
+
+
+def _tier_a_runtime_tool(root, repository, config, row, artifacts, files, verify):
+    """Verify the one explicit Blender dependency without executing/copying it.
+
+    This is an exception for the original demo's bound ledger worker, not an
+    additional external-source search root. Its complete active plate proof,
+    exact profile and trusted local worker source must all agree with the tool.
+    """
+    stage_config = config["stages"]["ledger"]
+    declared = row["declared"]
+    handler = declared["handler"]
+    producer = repository / "examples/documentary-demo"
+    if (config.get("purpose") != "fictional_demo" or config.get("options", {}).get("tier") != "A" or
+            stage_config.get("handler") != "demo_ledger" or stage_config.get("options", {}).get("tier") != "A" or
+            local_path(handler.get("source"), root) != producer / "run_demo.py" or
+            handler.get("callable", "").rsplit(".", 1)[-1] != "demo_ledger" or
+            row.get("metadata", {}).get("tier") != "A" or row["metadata"].get("local_blender_executed") is not True):
+        raise ValueError("External Blender metadata requires the explicit original Tier A ledger")
+    configured = stage_config.get("inputs", {}).get("blender")
+    if not isinstance(configured, str) or not Path(configured).is_absolute():
+        raise ValueError("Tier A Blender must be the explicitly selected absolute executable")
+    record = declared["sources"].get("blender")
+    tool = verify(record)
+    if tool != local_path(configured, root):
+        raise ValueError("Tier A Blender differs from its requested executable")
+    tracked = [value for value in row["tracked_sources"].values() if local_path(value["path"], root) == tool]
+    if len(tracked) != 1 or any(tracked[0][key] != record[key] for key in ("sha256", "size_bytes")):
+        raise ValueError("Tier A Blender lacks its exact tracked tool record")
+    proof_path = artifacts["ledger"].get("local_3d_plates")
+    if proof_path is None:
+        raise ValueError("Tier A Blender lacks its active local 3D plate proof")
+    proof = read_json(proof_path)
+    if not isinstance(proof, dict) or not isinstance(proof.get("inputs"), dict):
+        raise ValueError("Malformed Tier A plate proof inputs")
+    inputs = proof.get("inputs", {})
+    status = inputs.get("blender", {})
+    if not isinstance(status, dict):
+        raise ValueError("Malformed Tier A Blender tool proof")
+    version = status.get("version_tuple")
+    if (not isinstance(version, list) or len(version) != 3 or any(type(item) is not int for item in version) or
+            tuple(version) < (4, 2, 0) or status.get("version") != ".".join(map(str, version)) or
+            status.get("available") is not True or status.get("error") is not None or
+            local_path(status.get("path"), root) != tool or status.get("sha256") != record["sha256"]):
+        raise ValueError("Tier A plate proof differs from the bound Blender tool")
+    for name, key in (("tier_a.py", "launcher_sha256"), ("blender_scene.py", "worker_sha256")):
+        source = producer / name
+        declared_source = [value for value in declared["sources"].values() if local_path(value["path"], root) == source]
+        tracked_source = [value for value in row["tracked_sources"].values() if local_path(value["path"], root) == source]
+        if (len(declared_source) != 1 or len(tracked_source) != 1 or
+                verify(declared_source[0]) != source or verify(tracked_source[0]) != source or
+                inputs.get(key) != declared_source[0]["sha256"] or inputs.get(key) != sha256(HERE / name)):
+            raise ValueError("Tier A plate proof differs from its declared/tracked local worker")
+    profile_path = artifacts["brand_look"].get("look_profile")
+    if profile_path is None or inputs.get("profile_sha256") != sha256(profile_path):
+        raise ValueError("Tier A plate proof differs from the active look profile")
+    profile = read_json(profile_path)
+    if any(inputs.get(key) != profile.get(key) for key in ("palette", "textures", "motion")):
+        raise ValueError("Tier A plate proof differs from its profile settings")
+    fingerprint = hashlib.sha256(json.dumps(inputs, sort_keys=True, allow_nan=False).encode()).hexdigest()
+    if proof.get("fingerprint") != fingerprint:
+        raise ValueError("Tier A plate proof input fingerprint changed")
+    # Load only this checkout's known verifier. No source path from the state
+    # is imported, and validate_plate() only reads local proof/artifact bytes.
+    spec = importlib.util.spec_from_file_location("_documentary_export_tier_a", HERE / "tier_a.py")
+    worker = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(worker)
+    # Command paths describe the explicitly selected producing checkout. The
+    # verifier code still comes from this checkout and its hashes matched above.
+    worker.HERE = producer
+    plates = proof.get("plates")
+    if (proof.get("schema") != worker.SCHEMA or proof.get("complete") is not True or proof.get("tier") != "A" or
+            proof.get("status") != "rendered_review_required" or not isinstance(plates, list) or
+            any(not isinstance(plate, dict) for plate in plates) or
+            inputs.get("size") != list(worker.PLATE_SIZE) or inputs.get("motifs") != list(worker.MOTIFS) or
+            [plate.get("motif") for plate in plates] != list(worker.MOTIFS)):
+        raise ValueError("Tier A tool metadata needs all three completed original plates")
+    for plate in plates:
+        worker.validate_plate(proof_path.parent, plate, inputs)
+        for item in plate["artifacts"]:
+            path = local_path(item["path"], proof_path.parent, confined=True)
+            active = files.get(path.relative_to(root).as_posix())
+            if active is None or (active["sha256"], active["size_bytes"]) != (item["sha256"], item["bytes"]):
+                raise ValueError("Tier A tool proof references an unbound plate artifact")
+    return {"tool": "blender", "stage": "ledger", **record, "path": str(tool),
+            "version": status["version"], "version_tuple": version,
+            "proof": deepcopy(files[proof_path.relative_to(root).as_posix()]),
+            "bundled": False, "scope": "Verified runtime dependency metadata; the exporter never runs or copies the executable"}
 
 
 def read_project(root, *, require="deliver", repository=None):
@@ -231,7 +323,7 @@ def read_project(root, *, require="deliver", repository=None):
     if config.get("purpose", "production") not in {"production", "fictional_demo"}:
         raise ValueError("Unknown project purpose")
     required = STAGES[:STAGES.index(require) + 1]
-    files, sources, artifacts, upstream = {}, {}, {}, {}
+    files, sources, artifacts, upstream, runtime_tools = {}, {}, {}, {}, []
     checked = {}
 
     def verify(record, confined=False):
@@ -276,7 +368,11 @@ def read_project(root, *, require="deliver", repository=None):
         for record in [*declared_sources.values(), *row["tracked_sources"].values()]:
             path = verify(record)
             if not path.is_relative_to(root) and not path.is_relative_to(repository):
-                raise ValueError("Source is outside the explicitly selected project/repository")
+                selected_tool = stage_config.get("inputs", {}).get("blender")
+                if (stage != "ledger" or config.get("options", {}).get("tier") != "A" or
+                        stage_config.get("options", {}).get("tier") != "A" or not selected_tool or
+                        path != local_path(selected_tool, root)):
+                    raise ValueError("Source is outside the explicitly selected project/repository")
             sources[str(path)] = {**record, "path": str(path)}
         handler = declared.get("handler", {})
         code = local_path(handler.get("source"), root)
@@ -299,6 +395,10 @@ def read_project(root, *, require="deliver", repository=None):
                 raise ValueError("Artifact aliases disagree")
             files[relative] = deepcopy(record)
             artifacts[stage][role] = path
+        if (stage == "ledger" and config.get("options", {}).get("tier") == "A" and
+                stage_config.get("options", {}).get("tier") == "A" and
+                stage_config.get("inputs", {}).get("blender") is not None):
+            runtime_tools.append(_tier_a_runtime_tool(root, repository, config, row, artifacts, files, verify))
         if stage in GATES:
             approval = row.get("approval", {})
             if approval.get("checkpoint_digest") != row["checkpoint_digest"]:
@@ -319,7 +419,7 @@ def read_project(root, *, require="deliver", repository=None):
     inputs = [sources[key] for key in sorted(sources)]
     return VerifiedProject(root, repository, state, state_sha, files,
                            [record for record in inputs if not Path(record["path"]).is_relative_to(root)],
-                           inputs, require, artifacts)
+                           inputs, require, artifacts, runtime_tools)
 
 
 def _project(value, required):
@@ -704,6 +804,7 @@ def export_project(project, output_dir, *, max_zip_bytes=DEFAULT_ZIP_LIMIT,
     write_json(output / "_INCOMPLETE.json", {"schema": "documentary-demo-export/1", "state_sha256": project.state_sha256})
     try:
         groups = {"audio": [], "editable-project": [], "native-review": []}
+        tool_paths = {local_path(record["path"]) for record in project.runtime_tools}
         inventory, exclusions = [], []
         roles = {}
         for stage, entries in project._artifacts.items():
@@ -715,6 +816,8 @@ def export_project(project, output_dir, *, max_zip_bytes=DEFAULT_ZIP_LIMIT,
                 exclusions.append({**record, "reason": "Reproducible render/sequence PNG cache; original remains in its source project"})
                 continue
             path = project.root / relative
+            if path in tool_paths:
+                raise ValueError("Runtime executables are metadata-only and cannot be packaged as artifacts")
             if path == movie:
                 continue
             category = "native-review" if relative.startswith(review_prefix) else "audio" if any(role.startswith("sound.") for role in roles[relative]) or (path.suffix.lower() == ".wav" and any(role.startswith("voice.") for role in roles[relative])) else "editable-project"
@@ -732,6 +835,8 @@ def export_project(project, output_dir, *, max_zip_bytes=DEFAULT_ZIP_LIMIT,
         extras = []
         for index, value in enumerate(extra_evidence):
             path = local_path(value)
+            if path in tool_paths:
+                raise ValueError("Runtime executables are metadata-only and cannot be bundled as extra evidence")
             name = re.sub(r"[^A-Za-z0-9._-]", "_", path.name)
             member = f"project/extra-evidence/{index + 1:03d}-{name}"
             entry = _entry(member, source=path)
@@ -740,7 +845,8 @@ def export_project(project, output_dir, *, max_zip_bytes=DEFAULT_ZIP_LIMIT,
         sources = {"schema": "documentary-demo-export-sources/1", "repository": "https://github.com/stanselorm-art/mental-world-directors",
                    "source_commit": source_commit, "commit_scope": "Caller-supplied checkout reference; individual runtime/input file hashes were verified against the completed state",
                    "verified_external_sources": project.sources, "all_verified_source_inputs": project.source_inputs,
-                   "source_copy": "Git repository code is not duplicated; use the matching checkout and installed local dependencies"}
+                   "verified_runtime_tools": project.runtime_tools,
+                   "source_copy": "Git repository code and runtime executables are not duplicated; use the matching checkout and installed local dependencies"}
         groups["editable-project"].append(_entry("project/runtime-sources.json", data=_json_bytes(sources)))
         readme = f"""# Editable generated documentary project
 
@@ -752,6 +858,7 @@ The separate film.mp4 is the exact finished master; its hash is in export-index.
 
 Open scene.portable.json. It is a path-only derivative of the original scene; relocation.json records each changed path and both hashes. All profile assets, exact fonts/logo/LUT, original props, research, timing, packaging SVGs and sound files keep their original bytes under original/.
 Use the matching stanselorm-art/mental-world-directors checkout and its already installed Python/Pillow/NumPy/FFmpeg environment. No runtime code or software installer is included here. runtime-sources.json records the exact verified source hashes and caller-supplied commit reference ({source_commit or 'not supplied'}).
+For Tier A, it also records the exact local Blender dependency as metadata only. Generated plates and editable .blend files are preserved; the Blender executable is not bundled or invoked during export.
 From this project directory, set PYTHONPATH to that checkout's skills/direct-mental-world-motion/scripts directory, then run:
 
     python -m compositor scene.portable.json --out new-render --audio {relocation['master_audio']} --encode
