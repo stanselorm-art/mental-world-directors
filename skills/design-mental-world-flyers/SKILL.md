@@ -65,6 +65,8 @@ Render cinematic artwork with reserved copy space from rights-cleared supplied a
 
 When the optional motion companion is locally available, use `scripts/finish_still.py` with `references/still-finishing.md` to reuse its exact texture, type and finishing modules; record the dependency, settings and grade-only brand drift. For YouTube thumbnails follow `references/youtube-thumbnail.md`: 1280×720, one authorized hero, at most four visible words and actual inspection of the saved 168×94 preview. Neither the shared renderer nor its metrics approves beauty or readability.
 
+For a documentary's brand-matched promotional package, use `references/documentary-thumbnail-and-poster.md` and `scripts/make_thumbnail.py`. Resolve `direction/look_profile.json` first, then author three distinct propositions and one recommendation. The builder produces all three 1280×720 concepts and exact 168×94 previews, the selected thumbnail, a recomposed 1080×1350 flyer, editable SVGs and source notices. Every colour, exact font, material, finish and frozen motion treatment comes from that profile; sound identity is retained as metadata without creating audio for a still. The original hero and logo bytes remain separate from editable type and geometry.
+
 Keep exact text and original logos separately controllable wherever possible. Do not ask a generator to recreate a protected logo or substitute a lookalike font. Check every generated character; correct the actual text layer when needed.
 
 Keep editable text, geometry, masks and image layers. Supply a self-contained SVG, layered design file or honestly labelled editable source. Embed/package assets and licensed fonts. A PNG is not editable artwork; an SVG/PDF is not a native Photoshop/Illustrator document.
@@ -81,6 +83,8 @@ For a series, inspect all rendered members together in a contact sheet as well a
 
 Use `scripts/check_flyer.py` with `references/flyer-layout-manifest.md` for objective dimensions, declared copy/fonts/assets and missing-field checks. The checker does not establish beauty, truth or visual readability. Use `references/production-qa.md` as the final gate.
 
+For the documentary package, also run `scripts/check_thumbnail.py` against each actual full image, small preview and glyph-mask manifest. It independently regenerates the exact font geometry, checks the complete 2–4-word inventory and measures the saved pixels. Keep its numerical status separate from your actual preview inspection; `rendered_review_required` is not a visual acceptance.
+
 Export sRGB PNG for digital use plus editable source. For print, establish physical size, bleed, safe area, effective resolution and the printer's profile. Do not label unprofiled RGB or approximate CMYK as print-certified. Use an available PDF skill when helpful; otherwise use installed local PDF tools and inspect the actual pages. Missing PDF tooling must be reported, not replaced by a false delivery claim.
 
 Save deliverables to the project output folder and give the user the paths. Use the host's normal file-delivery method. Show the finished flyer where supported and provide editable source with concise reasoning: symbol, layers, brand choices, production tier and limitations. Keep complete copy/specification and provenance with the files. Do not stop at a prompt or moodboard when rendering is available and a finished flyer was requested; label Tier C as planning, never a finished flyer.
@@ -89,6 +93,7 @@ Save deliverables to the project output folder and give the user the paths. Use 
 
 - `references/asset-sourcing.md`: standalone local tiers, offline supplied/procedural artwork and rights/provenance.
 - `references/still-finishing.md`, `references/youtube-thumbnail.md`: optional shared local finishing, complete offline example, thumbnail hierarchy and exact mobile preview review.
+- `references/documentary-thumbnail-and-poster.md`: one validated brand profile, three distinct documentary propositions, matching editable 4:5 flyer and actual glyph/preview checks.
 - `references/style-modes.md`: default inanimate subjects, opt-in documentary photographs, rights/context records and reconstruction labels.
 - `references/directing-core.md`: symbolic method and composition.
 - `references/brand-framework.md`, `brand-cli-guide.md`: exact source logic and lookup.
