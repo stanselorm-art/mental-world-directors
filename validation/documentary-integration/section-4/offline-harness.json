@@ -1,0 +1,20 @@
+{
+  "name": "offline-harness",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tools",
+    "-p",
+    "test_offline_acceptance.py",
+    "-v"
+  ],
+  "returncode": 0,
+  "seconds": 0.503,
+  "unittest_count": 4,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "78d798f94f4f689f81d38f7fd799555e372827861cd5d82c116fc2ce2e1a3f74"
+}

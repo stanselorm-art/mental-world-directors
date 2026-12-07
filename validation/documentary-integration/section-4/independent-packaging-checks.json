@@ -1,0 +1,108 @@
+[
+  {
+    "brand": "northvale",
+    "concept": "hidden-cost",
+    "status": "valid",
+    "errors": [],
+    "min_native_contrast": 11.2905,
+    "min_preview_contrast": 7.3668,
+    "min_word_ink_height": 13,
+    "preview_margins": [
+      9,
+      12,
+      83,
+      16
+    ],
+    "manual_review_required": true
+  },
+  {
+    "brand": "northvale",
+    "concept": "broken-promise",
+    "status": "valid",
+    "errors": [],
+    "min_native_contrast": 11.5972,
+    "min_preview_contrast": 6.9184,
+    "min_word_ink_height": 11,
+    "preview_margins": [
+      89,
+      18,
+      8,
+      21
+    ],
+    "manual_review_required": true
+  },
+  {
+    "brand": "northvale",
+    "concept": "success-hides",
+    "status": "valid",
+    "errors": [],
+    "min_native_contrast": 11.6231,
+    "min_preview_contrast": 6.415,
+    "min_word_ink_height": 11,
+    "preview_margins": [
+      28,
+      7,
+      29,
+      56
+    ],
+    "manual_review_required": true
+  },
+  {
+    "brand": "northvale",
+    "flyer_status": "passed",
+    "errors": []
+  },
+  {
+    "brand": "voltcrate",
+    "concept": "hidden-cost",
+    "status": "valid",
+    "errors": [],
+    "min_native_contrast": 11.4655,
+    "min_preview_contrast": 7.2274,
+    "min_word_ink_height": 13,
+    "preview_margins": [
+      9,
+      15,
+      107,
+      15
+    ],
+    "manual_review_required": true
+  },
+  {
+    "brand": "voltcrate",
+    "concept": "broken-promise",
+    "status": "valid",
+    "errors": [],
+    "min_native_contrast": 12.3198,
+    "min_preview_contrast": 7.391,
+    "min_word_ink_height": 13,
+    "preview_margins": [
+      89,
+      15,
+      20,
+      15
+    ],
+    "manual_review_required": true
+  },
+  {
+    "brand": "voltcrate",
+    "concept": "success-hides",
+    "status": "valid",
+    "errors": [],
+    "min_native_contrast": 14.2667,
+    "min_preview_contrast": 8.6357,
+    "min_word_ink_height": 9,
+    "preview_margins": [
+      47,
+      9,
+      47,
+      55
+    ],
+    "manual_review_required": true
+  },
+  {
+    "brand": "voltcrate",
+    "flyer_status": "passed",
+    "errors": []
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "name": "flyer-unittest",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "skills/design-mental-world-flyers/tests",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "returncode": 0,
+  "seconds": 85.369,
+  "unittest_count": 30,
+  "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "stderr_sha256": "036bcc1259c1c80ff63023c3a0d38c0aa26977416e7ea379c3f41b4f38b4ca8b"
+}
