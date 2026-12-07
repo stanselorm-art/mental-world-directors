@@ -1,0 +1,5 @@
+{"stage": "preview", "pass": 1, "completed_frames": 1, "total_frames": 349, "status": "incomplete"}
+{"stage": "preview", "pass": 1, "completed_frames": 2, "total_frames": 349, "status": "incomplete"}
+{"event": "extracting", "expected_decoded_frames": 32}
+{"event": "extracting", "expected_decoded_frames": 32}
+{"event": "extracting", "expected_decoded_frames": 32}

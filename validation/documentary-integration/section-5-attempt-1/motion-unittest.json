@@ -1,0 +1,20 @@
+{
+  "name": "motion-unittest",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "skills/direct-mental-world-motion/tests",
+    "-p",
+    "test_*.py",
+    "-v"
+  ],
+  "returncode": 1,
+  "seconds": 212.207,
+  "unittest_count": 527,
+  "stdout_sha256": "f780cc18cea4adb4373b787b72b94d756a099cb0b41ea37ae04fe8b2ca59018b",
+  "stderr_sha256": "7f3182611f7bf84ba3642867fa99032b8fb7d67cacfcb2a10cce2687c5e5fd16"
+}

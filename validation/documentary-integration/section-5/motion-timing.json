@@ -1,0 +1,13 @@
+{
+  "name": "motion-timing",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "skills/direct-mental-world-motion/scripts/timing_test.py"
+  ],
+  "returncode": 0,
+  "seconds": 0.34,
+  "unittest_count": null,
+  "stdout_sha256": "e5646c348ed4e9550e5d8a8055aba2aeb986e39327bbb1071f7bc27f2a4a6131",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}
