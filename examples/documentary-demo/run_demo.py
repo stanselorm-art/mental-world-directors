@@ -141,10 +141,11 @@ def demo_deliver(ctx):
         {"id": "broken-promise", "headline": "ONE BROKEN PROMISE", "proposition": "One missed promise can undermine the whole company", "composition": "hero_left"},
         {"id": "success-hides", "headline": "WHAT SUCCESS HIDES", "proposition": "A successful-looking metric conceals customer harm", "composition": "hero_center"}],
         "recommended_concept": "hidden-cost",
-        "hero": {"path": str(hero), "sha256": file_hash(hero), "source": "original_procedural", "rights": "Original project artwork"},
+        "hero": {"path": str(hero), "sha256": file_hash(hero), "source": "original_procedural", "rights": "Original project artwork", "kind": "object", "visible_text": []},
         "flyer": {"title": "The Promise of Tomorrow", "subtitle": "A fictional documentary about the price of a promise.", "footer": "ASTER RELAY / FICTIONAL STORY"}}
     ctx.write_json("packaging-brief.json", brief)
-    packaging = build_package(brief, profile_path, ctx.output("packaging"), motion_skill=MOTION)
+    package_root = ctx.output("packaging")
+    packaging = build_package(brief, profile_path, package_root, motion_skill=MOTION)
     files = []
     for stage in STAGES[:-1]:
         for role, record in ctx._pipeline.state["stages"][stage]["artifacts"].items():
@@ -154,6 +155,11 @@ def demo_deliver(ctx):
                 "review": ctx._pipeline.state["stages"]["review"]["metadata"],
                 "notice": "Executed fictional-demo authorization does not assert prior brand-board, script or style-frame visual approval. Artistic and listening limits remain in the review."}
     return StageResult({"manifest": ctx.write_json("delivery-manifest.json", delivery),
+                        "thumbnail": package_root / packaging["outputs"]["thumbnail"],
+                        "thumbnail_preview": package_root / packaging["outputs"]["thumbnail_preview"],
+                        "flyer": package_root / packaging["outputs"]["flyer"],
+                        "flyer_source": package_root / packaging["outputs"]["flyer_source"],
+                        "packaging_report": package_root / "package-report.json",
                         **ctx.collect(ctx.workdir, "delivery_file")},
                        metadata={"scope": "Finished film, stems, project, research, brand board and complete packaging with bound technical evidence; inspect unresolved rubric limitations."})
 
