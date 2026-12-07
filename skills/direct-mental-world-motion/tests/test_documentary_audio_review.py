@@ -157,6 +157,41 @@ class DocumentaryAudioReviewTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "literal authored meaning"):
             review.authored_annotations("a" * 64, self.ledger, self.scene, art, {"path": "cue.json", "sha256": "b" * 64})
 
+    def test_import_preserves_earlier_demo_module_resolution(self):
+        # Use a clean interpreter to exercise actual search order and cache
+        # identity without repairing either with mocks inside the assertion.
+        code = '''
+import importlib.util
+from pathlib import Path
+import sys
+repo = Path(sys.argv[1])
+older = repo / "examples/documentary-grade-demo"
+newer = repo / "examples/documentary-demo"
+sys.path.insert(0, str(older))
+spec = importlib.util.spec_from_file_location("review_import_regression", newer / "verify_audio.py")
+module = importlib.util.module_from_spec(spec)
+sys.modules[spec.name] = module
+spec.loader.exec_module(module)
+assert str(newer) not in sys.path
+import export_demo
+assert module.VerifiedProject is export_demo.VerifiedProject
+import demo_art, demo_plan
+assert Path(demo_art.__file__).resolve() == older / "demo_art.py"
+assert Path(demo_plan.__file__).resolve() == older / "demo_plan.py"
+assert callable(demo_art.build_art) and demo_plan.BOUNDS[-1] == 349
+import run_demo
+try:
+    run_demo.prepare_project(older / "forbidden-test-output")
+except ValueError as exc:
+    assert "separate project output" in str(exc)
+else:
+    raise AssertionError("The existing demo's output protection was bypassed")
+assert not (older / "forbidden-test-output").exists()
+'''
+        result = subprocess.run([sys.executable, "-B", "-c", code, str(REPO)],
+                                capture_output=True, text=True, timeout=60)
+        self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+
 
 if __name__ == "__main__":
     unittest.main()

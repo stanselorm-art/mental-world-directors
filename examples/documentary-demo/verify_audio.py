@@ -34,9 +34,27 @@ import sys
 
 HERE = Path(__file__).resolve().parent
 SCRIPTS = HERE.parents[1] / "skills/direct-mental-world-motion/scripts"
-for folder in (HERE, SCRIPTS):
-    if str(folder) not in sys.path:
-        sys.path.insert(0, str(folder))
+if str(SCRIPTS) not in sys.path:
+    sys.path.insert(0, str(SCRIPTS))
+
+# Load this exact sibling without adding its whole directory to the process's
+# search path. The older documentary-grade-demo has different demo_art and
+# demo_plan modules; importing this review helper must not redirect their later
+# imports. Keep the conventional export_demo identity for VerifiedProject
+# instances supplied by callers, and refuse an unrelated module under that name.
+_export_path = HERE / "export_demo.py"
+if "export_demo" in sys.modules:
+    if Path(sys.modules["export_demo"].__file__).resolve() != _export_path:
+        raise ValueError("A different export_demo module is already loaded")
+else:
+    _export_spec = importlib.util.spec_from_file_location("export_demo", _export_path)
+    _export_module = importlib.util.module_from_spec(_export_spec)
+    sys.modules[_export_spec.name] = _export_module
+    try:
+        _export_spec.loader.exec_module(_export_module)
+    except BaseException:
+        sys.modules.pop(_export_spec.name, None)
+        raise
 
 from export_demo import (VerifiedProject, read_project, read_json, write_json,
                          sha256, local_path, _fresh_directory, _media, _verified_copy)
