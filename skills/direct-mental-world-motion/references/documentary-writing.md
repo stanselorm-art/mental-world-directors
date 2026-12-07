@@ -30,6 +30,24 @@ Track open questions explicitly. For each one, record the words/image that opens
 
 Prefer a small number of related questions. A useful sequence is: **What is blocking the order? → What actually causes that block? → Does the proposed change prevent the same failure?** Each answer should make the next question more specific. If the ending could be attached unchanged to any company or topic, strengthen the causal payoff.
 
+### Develop different hooks, then check the promise
+
+When the user authorizes script development, propose a small set of opening arguments that differ in what they ask the viewer to understand. Rewording one sentence several times does not create different propositions. Keep the same evidence boundary for every option:
+
+| Opening approach | What earns attention | Acceptance question |
+| --- | --- | --- |
+| Consequence first | Show an already-supported outcome before explaining its cause. | Does the following passage explain that exact outcome, including its limits? |
+| Contradiction | Place two supported observations together that appear inconsistent. | Does the film resolve the apparent conflict without hiding a qualification? |
+| Mechanism question | Show a consequential process whose decisive step is not yet understood. | Is the answer present in the source material and actually demonstrated later? |
+
+Choose the strongest truthful option for the audience and the approved brand voice. Match the opening image, spoken line and short foreground phrase so each advances the same promise. They may add complementary information; they must not imply different quantities, actors or causes. A title sting follows the opening argument rather than delaying the audience's first reason to care. Do not remove an approved identity treatment merely because a generic short-form template discourages logos.
+
+Check the middle as a causal chain. For each beat, name what changed, why it changed and which next question that change makes necessary. If two neighboring beats only repeat the same claim, combine them or supply the missing evidence; a camera move alone cannot repair a stalled argument. Keep necessary performance pauses and complete-copy reading holds. Tight editing removes repetition and irrelevant setup without compressing speech until it becomes difficult to understand.
+
+Maintain an open-loop record with the opening passage, promised answer, supporting claim IDs, payoff passage and status. Close every promised question within the film, or explicitly state what remains unknown and why. A derivative short must deliver its own bounded answer before inviting the viewer to the longer treatment; it cannot depend on an unseen film for an essential correction. Follow [shorts-cutdowns.md](shorts-cutdowns.md) when preparing that derivative.
+
+These hook, escalation and promise/payoff practices are adapted in original wording from `vyralcontent/content-skills` at commit `349e495d97029a3e6303a7510e3f39c73f36d8fe`, especially `skills/viral-short-form/references/hooks.md` and `retention.md`. Its MIT notice is retained in [vyralcontent-content-skills-LICENSE.txt](../../../third_party/licenses/vyralcontent-content-skills-LICENSE.txt). No platform-ranking claim, growth promise, monetization statistic or source example is adopted.
+
 ## 3. Write for the ear and for visible action
 
 Give each sentence one main idea. Use active verbs and concrete nouns. Read the draft aloud, or identify an actual human read-through when a listening interface is unavailable. Short sentences can land a contrast; an occasional longer sentence can connect a cause and consequence. Sentence length alone does not establish clarity.
