@@ -1,0 +1,311 @@
+"""Brand roles shared by the native renderer, information cards and packaging.
+
+No brand identities live in this module. Legacy colours are retained verbatim
+in a separate data file; a Documentary Grade scene uses only its validated
+``look_profile.json``. Authored content, data scales, cue times and cut meanings
+are preserved. Changing a look cannot change what an information graphic says.
+"""
+from __future__ import annotations
+
+from copy import deepcopy
+import hashlib
+import json
+import math
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFilter
+
+from .easing import ease, keyframes
+from .textures import texture, torn_paper_mask, rng_for
+
+_LEGACY = json.loads(Path(__file__).with_name("legacy_defaults.json").read_text())
+COMPONENT_FONT_ROLES = {
+    "document_callout": "text", "newspaper_headline": "display",
+    "quote_card": "text", "map_route": "text", "counter": "numerals",
+    "timeline_bar": "text", "comparison_split": "display",
+    "lower_third": "text", "data_chart": "numerals",
+}
+HIGHLIGHT_STYLES = {"swipe": "underline", "box": "block", "scale_pop": "scale", "glow": "glow"}
+
+
+def legacy_color(role):
+    return _LEGACY[role]
+
+
+def profile_from(value, root=None):
+    """Accept a validated runtime profile or a local profile path, never a URL."""
+    if isinstance(value, dict):
+        if "_runtime" not in value:
+            raise ValueError("An in-memory profile must come from load_profile(path)")
+        return value
+    if not isinstance(value, (str, Path)) or "://" in str(value):
+        raise ValueError("look_profile must name a local JSON file")
+    from look_profile import load_profile
+    return load_profile((Path(root or ".") / value).resolve())
+
+
+def profile_assets(profile):
+    """All local identity inputs, including font rights and grade verification."""
+    runtime = profile["_runtime"]; root = Path(runtime["root"])
+    paths = {Path(runtime["profile_path"]).resolve()}
+    paths.update(Path(value).resolve() for value in runtime.get("assets", []))
+    for font in profile["fonts"].values():
+        for field in ("path", "license_path"):
+            paths.add((root / font[field]).resolve())
+    for field in ("lut_path", "preview_path", "report_path"):
+        value = profile.get("grade", {}).get(field)
+        if value:
+            paths.add((root / value).resolve())
+    for path in paths:
+        if not path.is_file():
+            raise ValueError(f"Profile asset does not exist: {path}")
+    return sorted(paths)
+
+
+def profile_evidence(profile):
+    if profile is None:
+        return None
+    return {
+        "profile_path": profile["_runtime"]["profile_path"],
+        "profile_sha256": profile["_runtime"]["sha256"],
+        "brand": profile["brand"],
+        "fonts": profile["_runtime"]["fonts"],
+        "assets": {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in profile_assets(profile)},
+        "style_authority": "look_profile.json; scene styling is replaced by palette and font roles",
+        "motion_scope": "Brand progress curves within fixed global cue intervals; exact cue and cut frames retained",
+    }
+
+
+def _font_path(profile, role):
+    if role not in profile["fonts"]:
+        raise ValueError(f"Unknown profile font role: {role}")
+    return str(profile["_runtime"]["fonts"][role])
+
+
+def _colour(profile, role):
+    if role not in profile["palette"]:
+        raise ValueError(f"Unknown profile palette role: {role}")
+    return profile["palette"][role]
+
+
+def _role_colour(profile, role, authored=None):
+    """Keep authored coverage while replacing its RGB with a palette role."""
+    color = _colour(profile, role)
+    if authored is None:
+        return color
+    try:
+        alpha = ImageColor.getcolor(authored, "RGBA")[3] if isinstance(authored, str) else authored[3] if len(authored) == 4 else 255
+    except (TypeError, ValueError, IndexError):
+        alpha = 255
+    return list(ImageColor.getrgb(color)) + [int(alpha)] if alpha != 255 else color
+
+
+def _contrast(a, b):
+    def light(value):
+        rgb = np.asarray(ImageColor.getrgb(value), dtype=np.float64) / 255
+        linear = np.where(rgb <= .04045, rgb / 12.92, ((rgb + .055) / 1.055) ** 2.4)
+        return float(linear @ np.array([.2126, .7152, .0722]))
+    x, y = sorted((light(a), light(b)))
+    return (y + .05) / (x + .05)
+
+
+def skin_type(spec, profile, *, font_role=None, color_role=None):
+    """Resolve exact local font files and palette roles, including timed emphasis."""
+    out = deepcopy(spec); skin = profile["component_skin"]
+    role = font_role or spec.get("font_role", "display")
+    out.pop("fontpath", None)
+    out.update(font=_font_path(profile, role), font_index=0,
+               color=_colour(profile, color_role or spec.get("color_role", "ink")),
+               tracking=skin["tracking"], line_spacing=skin["line_spacing"])
+    if "words" in out or "highlight" in out:
+        out["highlight"] = {
+            "style": HIGHLIGHT_STYLES[profile["motion"]["highlight_style"]],
+            "color": profile["palette"]["primary_accent"],
+            "text_color": profile["palette"]["accent_ink"],
+            "width": skin["line_width"], "padding": 2,
+            "amount": profile["motion"]["overshoot"],
+            "radius": max(1, skin["line_width"] * 1.5),
+        }
+    out["_profile_bound"] = True
+    out["_profile_motion"] = deepcopy(profile["motion"])
+    out["_profile_sound"] = deepcopy(profile["sound"])
+    return out
+
+
+def skin_component(spec, profile):
+    """Reskin every component without changing its exact source data or copy."""
+    kind = spec.get("component", spec.get("type"))
+    role = spec.get("font_role", COMPONENT_FONT_ROLES.get(kind, "display"))
+    out = skin_type(spec, profile, font_role=role, color_role="paper_ink")
+    palette, skin, materials = profile["palette"], profile["component_skin"], profile["textures"]
+    out.update(paper=True, paper_color=palette["paper"], accent=palette["primary_accent"],
+               secondary_accent=palette["secondary_accent"], label_font=_font_path(profile, "text"),
+               numeral_font=_font_path(profile, "numerals"), padding=skin["padding"],
+               line_width=skin["line_width"], stroke_width=skin["line_width"] * 2,
+               corner_radius=skin["corner_radius"], icon_style=skin["icon_style"],
+               texture_strength=materials["strength"], paper_kind=materials["paper_kind"],
+               surface=materials["surface"], edge=materials["edge"], grain_character=materials["grain_character"],
+               _profile_motion=deepcopy(profile["motion"]))
+    # Decorative accent may be light. Small text uses an actual contrasting
+    # role from this same profile instead of inventing a darker brand colour.
+    out["accent_text"] = palette["primary_accent"] if _contrast(palette["primary_accent"], palette["paper"]) >= 4.5 else palette["paper_ink"]
+    out["_accent_needs_outline"] = _contrast(palette["primary_accent"], palette["paper"]) < 3
+    return out
+
+
+def motion_progress(value, motion, *, spatial=False):
+    """Brand velocity inside a fixed interval, with exact endpoints.
+
+    A monotone fractional-linear time map responds to speed without deleting
+    reading holds or moving stressed-word cuts. Overshoot is spatial only:
+    counters, routes, alpha, scale, zoom and charts remain bounded and truthful.
+    """
+    t = min(1., max(0., float(value)))
+    if t in (0., 1.):
+        return t
+    speed = float(motion["speed"])
+    mapped = speed * t / (1 + (speed - 1) * t)
+    result = ease(motion["easing"], mapped)
+    if spatial:
+        result += float(motion["overshoot"]) * math.sin(math.pi * mapped)
+    else:
+        result = min(1., max(0., result))
+    return result
+
+
+def profile_keyframes(spec, frame, defaults):
+    motion = spec.get("_profile_motion")
+    if motion is None:
+        return keyframes(spec, frame, defaults)
+    result = {key: float(spec.get(key, value)) for key, value in defaults.items()}
+    for key in defaults:
+        points = [row for row in spec.get("keyframes", []) if key in row]
+        if not points:
+            continue
+        if frame <= points[0]["frame"]:
+            result[key] = float(points[0][key]); continue
+        if frame >= points[-1]["frame"]:
+            result[key] = float(points[-1][key]); continue
+        for before, after in zip(points, points[1:]):
+            if before["frame"] <= frame <= after["frame"]:
+                t = (frame - before["frame"]) / (after["frame"] - before["frame"])
+                u = motion_progress(t, motion, spatial=key in {"x", "y", "rotation"})
+                result[key] = float(before[key]) + (float(after[key]) - float(before[key])) * u
+                break
+    return result
+
+
+def material_plane(size, spec, seed):
+    """Procedural licensed-free material driven entirely by the look profile.
+
+    Paper kinds alter fibre/print structure; surfaces alter spatial reflection.
+    These are material simulations, never a downloaded texture or brand asset.
+    """
+    color = spec["paper_color"]; strength = float(spec["texture_strength"])
+    paper_kind = spec["paper_kind"]; surface = spec["surface"]
+    kind = "card" if paper_kind == "glossy" else "paper"
+    plane = texture(kind, size, seed=int(seed), options={"color": color, "strength": strength})
+    pixels = np.asarray(plane, dtype=np.float32).copy()
+    h, w = pixels.shape[:2]; y, x = np.mgrid[:h, :w].astype(np.float32)
+    u, v = x / max(1, w - 1), y / max(1, h - 1)
+    rng = rng_for(int(seed), "brand-material-" + paper_kind + "-" + surface)
+    field = np.zeros((h, w), dtype=np.float32)
+    if paper_kind == "newsprint":
+        field += (np.cos(x * math.pi / 2) * np.cos(y * math.pi / 2) - .1) * .2
+    elif paper_kind == "kraft":
+        field += rng.normal(0, .5, (h, 1)).astype(np.float32)
+    elif paper_kind == "parchment":
+        field += .25 * np.sin(u * math.pi * 3 + v * math.pi) * np.cos(v * math.pi * 2)
+    elif paper_kind == "glossy":
+        field += np.exp(-((u - v * .25 - .65) / .12) ** 2) * .8
+    else:
+        raise ValueError("Unsupported profile paper kind")
+    if surface == "concrete":
+        field += rng.normal(0, .65, (h, w)).astype(np.float32)
+    elif surface == "velvet":
+        field -= .55 * np.sqrt(np.minimum(1, ((u - .5) ** 2 + (v - .5) ** 2) * 2))
+        field += .2 * np.sin(y * .8)
+    elif surface == "metal":
+        field += .7 * np.cos((u + v * .18) * math.pi * 2) + rng.normal(0, .3, (h, 1)).astype(np.float32)
+    elif surface == "glass":
+        field += .8 * np.exp(-((u + v * .4 - .8) / .08) ** 2) - .1
+    elif surface != "paper":
+        raise ValueError("Unsupported profile surface")
+    if spec["grain_character"] == "coarse":
+        coarse = rng.uniform(0, 255, (max(2, h // 4), max(2, w // 4))).astype(np.uint8)
+        field += (np.asarray(Image.fromarray(coarse).resize(size, Image.Resampling.BILINEAR), np.float32) / 255 - .5) * 1.5
+    pixels[..., :3] = np.clip(pixels[..., :3] + field[..., None] * strength * 255, 0, 255)
+    return Image.fromarray(np.uint8(np.rint(pixels)), "RGBA")
+
+
+def apply_card_edge(image, spec, seed):
+    radius = float(spec.get("corner_radius", 0)); edge = spec.get("edge", "clean")
+    mask = Image.new("L", image.size, 255)
+    if edge == "torn":
+        width = float(spec.get("line_width", 1))
+        mask = torn_paper_mask(image.size, int(seed), {"margin": width + 2, "roughness": max(1, width), "spacing": 12, "feather": .5})
+    elif radius or edge == "die_cut":
+        mask = Image.new("L", image.size)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, image.width - 1, image.height - 1), radius=max(radius, 2 if edge == "die_cut" else 0), fill=255)
+    image.putalpha(ImageChops.multiply(image.getchannel("A"), mask))
+    return image
+
+
+def bind_scene(scene, asset_root):
+    """Return (effective scene, profile). Legacy scenes are returned untouched."""
+    if "look_profile" not in scene:
+        return scene, None
+    profile = profile_from(scene["look_profile"], asset_root)
+    out = deepcopy(scene); palette = profile["palette"]; skin = profile["component_skin"]
+    out.update(background=palette["base"], finishing=deepcopy(profile["finishing"]), brand_colors=deepcopy(profile["brand_colors"]))
+    # Every production profile retains temporal supersampling. Preview scale
+    # changes output resolution, never the underlying craft stack.
+    blur = out.setdefault("motion_blur", {})
+    blur["subframes"] = max(3, min(5, blur.get("subframes", 3)))
+    blur["shutter"] = .5
+    for shot in out["shots"]:
+        camera = shot.setdefault("camera", {})
+        camera["_profile_motion"] = deepcopy(profile["motion"])
+        camera["easing"] = profile["motion"]["easing"]
+        for row in camera.get("keyframes", []): row["easing"] = profile["motion"]["easing"]
+        for index, layer in enumerate(shot["layers"]):
+            kind = layer.get("kind", "shape")
+            if kind == "component":
+                layer = skin_component(layer, profile)
+            elif kind == "text":
+                layer = skin_type(layer, profile)
+            elif kind == "image" and layer.get("asset_role") == "brand_logo":
+                logo = profile["_runtime"].get("logo_path")
+                if not logo: raise ValueError("The look profile does not contain a licensed logo asset")
+                layer["path"] = logo
+            elif kind == "texture":
+                texture_kind = layer.get("texture", "paper")
+                role = layer.get("color_role", "base" if layer.get("role") == "background" else "ink")
+                layer["options"] = {**layer.get("options", {}), "color": _colour(profile, role), "base_color": _colour(profile, role), "strength": profile["textures"]["strength"], "dot_color": palette["primary_accent"]}
+                if texture_kind in {"paper", "card", "halftone"}:
+                    layer["_profile_material"] = {**profile["textures"], "paper_color": _colour(profile, role), "texture_strength": profile["textures"]["strength"]}
+            elif kind == "shape":
+                default_role = {"background": "base", "midground": "secondary_accent", "foreground": "primary_accent", "atmosphere": "ink"}[layer["role"]]
+                for item in layer.get("primitives", [layer]):
+                    item["fill"] = _role_colour(profile, item.get("fill_role", layer.get("fill_role", default_role)), item.get("fill"))
+                    if item.get("stroke") or "stroke_role" in item:
+                        item["stroke"] = _role_colour(profile, item.get("stroke_role", "ink"), item.get("stroke"))
+                    item["stroke_width"] = skin["line_width"]
+                    if item.get("shape") == "rounded_rectangle": item["radius"] = skin["corner_radius"]
+            if "surface_texture" in layer:
+                layer["surface_texture"] = {"kind": "card" if profile["textures"]["paper_kind"] == "glossy" else "paper", "options": {"strength": profile["textures"]["strength"]}}
+            effects = layer.get("effects", {})
+            shadow = layer.get("shadow", effects.get("shadow"))
+            if shadow:
+                shadow.update(color=palette["base"], opacity=skin["shadow_opacity"])
+            if effects.get("glow"):
+                effects["glow"].update(color=palette["primary_accent"])
+            layer["_profile_motion"] = deepcopy(profile["motion"])
+            layer["easing"] = profile["motion"]["easing"]
+            for row in layer.get("keyframes", []): row["easing"] = profile["motion"]["easing"]
+            shot["layers"][index] = layer
+    for transition in out.get("transitions", []):
+        transition["field"] = palette["base"]
+        transition["_profile_motion"] = deepcopy(profile["motion"])
+    return out, profile

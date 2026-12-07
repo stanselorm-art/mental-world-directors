@@ -12,7 +12,8 @@ from pathlib import Path
 import re
 import unicodedata
 
-from PIL import Image, ImageColor, ImageDraw, ImageFont
+from PIL import Image, ImageColor, ImageDraw, ImageFont, ImageFilter
+from .profile_skin import legacy_color, profile_from, skin_type
 
 
 def finite(value, name, *, positive=False):
@@ -36,8 +37,8 @@ def plane_size(spec):
     return tuple(size)
 
 
-def rgba(value, default="#ffffff"):
-    value = default if value is None else value
+def rgba(value, default=None):
+    value = (default if default is not None else legacy_color("text_ink")) if value is None else value
     if isinstance(value, str):
         try:
             return ImageColor.getcolor(value, "RGBA")
@@ -149,7 +150,9 @@ def _cues(spec, text):
     return words
 
 
-def render_type(spec, *, frame, fps, asset_root):
+def render_type(spec, *, frame, fps, asset_root, look_profile=None):
+    if look_profile is not None:
+        spec = skin_type(spec, profile_from(look_profile, asset_root))
     if not isinstance(spec, dict):
         raise ValueError("Text spec must be an object")
     frame = finite(frame, "frame"); finite(fps, "fps", positive=True)
@@ -206,14 +209,14 @@ def render_type(spec, *, frame, fps, asset_root):
         raise ValueError(f"Text overflow: {len(lines)} lines need {required_h:.1f}px, available {inner_h:.1f}px")
     y = top + {"top":0, "middle":(inner_h-required_h)/2, "bottom":inner_h-required_h}[vertical] + ascent
     canvas = Image.new("RGBA", (width,height)); draw = ImageDraw.Draw(canvas)
-    color = rgba(spec.get("color", "#ffffff"))
+    color = rgba(spec.get("color", legacy_color("text_ink")))
     highlight = spec.get("highlight", {})
     if not isinstance(highlight, dict):
         raise ValueError("highlight must be an object")
     style = highlight.get("style", "underline")
-    if not isinstance(style,str) or style not in {"block", "underline", "scale"}:
-        raise ValueError("Highlight style must be block, underline or scale")
-    accent = rgba(highlight.get("color", "#d6a15f"))
+    if not isinstance(style,str) or style not in {"block", "underline", "scale", "glow"}:
+        raise ValueError("Highlight style must be block, underline, scale or glow")
+    accent = rgba(highlight.get("color", legacy_color("text_highlight")))
     records=[]
     for line in lines:
         length = sum(token["width"] for token in line) + tracking*max(0,len(line)-1)
@@ -235,6 +238,12 @@ def render_type(spec, *, frame, fps, asset_root):
                         if pad<0 or box[0]-pad<0 or box[2]+pad>width:
                             raise ValueError("Highlight block overflows the plane; add padding or recompose")
                         draw.rectangle([box[0]-pad,box[1],box[2]+pad,box[3]],fill=accent)
+                    if active and style == "glow":
+                        radius=finite(highlight.get("radius",3),"highlight glow radius",positive=True)
+                        if radius>24: raise ValueError("Highlight glow radius must not exceed 24 pixels")
+                        glow=Image.new("RGBA",canvas.size)
+                        draw_text(ImageDraw.Draw(glow),(x,y),token["text"],font,accent,tracking)
+                        canvas.alpha_composite(glow.filter(ImageFilter.GaussianBlur(radius)))
                     if active and style == "scale":
                         amount=finite(highlight.get("amount",.12),"highlight scale")
                         if not 0 <= amount <= .25:
@@ -258,4 +267,6 @@ def render_type(spec, *, frame, fps, asset_root):
             x += token["width"]+tracking
         y += line_h
     canvas.info.update({"font_path":font_path,"font_size":spec.get("font_size",48),"font_name":font.getname(),"text":text,"words":records,"line_count":len(lines),"read_hold_seconds":.25+.3*len(records)})
+    if spec.get("_profile_bound"):
+        canvas.info.update(profile_motion=spec["_profile_motion"],profile_sound=spec["_profile_sound"])
     return canvas

@@ -16,6 +16,7 @@ import time
 from PIL import Image
 from .renderer import Renderer, fingerprint
 from .finishing import DEFAULT_FINISHING
+from .profile_skin import profile_evidence
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 import media_tools
 from media_tools import resolve_tool, tool_command, parse_ffmpeg_info
@@ -236,7 +237,8 @@ def render_project(scene_path,out,*,start=0,end=None,chunk_frames=30,resume=Fals
         report['source_metadata_scope']='Last sampled source-plane diagnostics per layer definition; not a per-frame screen-space review.'
         atomic_json(checkpoint,report)
         atomic_json(out/('preview_manifest.json' if preview else 'render_manifest.json'),report)
-    atomic_json(out/'finishing.json',{'schema':'mental-world-finishing/1','fingerprint':key,'settings':resolved_finishing(scene,scale),'motion_blur':{'method':'temporal_supersampling','subframes':renderer.subframes,'shutter_frames':renderer.shutter},'brand_grade_report':renderer.brand_grade_report})
+    report['look_profile']=profile_evidence(renderer.profile)
+    atomic_json(out/'finishing.json',{'schema':'mental-world-finishing/1','fingerprint':key,'settings':resolved_finishing(renderer.scene,scale),'motion_blur':{'method':'temporal_supersampling','subframes':renderer.subframes,'shutter_frames':renderer.shutter},'brand_grade_report':renderer.brand_grade_report,'look_profile':report['look_profile']})
     checkpoint_now();deadline=time.monotonic()+time_limit_seconds if time_limit_seconds else None
     try:
         for frame in range(start,end):

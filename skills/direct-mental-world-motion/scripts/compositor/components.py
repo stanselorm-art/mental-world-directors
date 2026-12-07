@@ -15,6 +15,8 @@ from PIL import Image, ImageDraw
 
 from .textures import texture
 from .typography import finite, plane_size, render_type, rgba, load_font
+from .profile_skin import (legacy_color, profile_from, skin_component,
+                           material_plane, apply_card_edge, motion_progress)
 
 COMPONENTS=frozenset({"document_callout","newspaper_headline","quote_card","map_route","counter","timeline_bar","comparison_split","lower_third","data_chart"})
 
@@ -23,7 +25,8 @@ def progress(spec, frame, fps):
     start=spec.get("start_frame",0); end=spec.get("end_frame",start+max(1,round(fps*2)))
     if type(start) is not int or type(end) is not int or start<0 or end<=start:
         raise ValueError("Animation needs integer global start_frame and exclusive end_frame > start")
-    return min(1.,max(0.,(frame-start)/max(1,end-start-1))) if end-start>1 else float(frame>=start)
+    value=min(1.,max(0.,(frame-start)/max(1,end-start-1))) if end-start>1 else float(frame>=start)
+    return motion_progress(value,spec["_profile_motion"]) if "_profile_motion" in spec else value
 
 
 def number_text(value,spec):
@@ -41,7 +44,9 @@ def _text(canvas,spec,text,box,*,frame,fps,asset_root,size=None,color=None,align
     x,y,w,h=map(round,box)
     if min(w,h)<=0 or x<0 or y<0 or x+w>canvas.width or y+h>canvas.height:
         raise ValueError("Component text box is outside its plane")
-    typed={"size":[w,h],"font":spec.get("font",spec.get("fontpath")),"font_index":spec.get("font_index",0),"font_size":size or spec.get("font_size",36),"text":text,"color":color or spec.get("color","#192c35"),"tracking":spec.get("tracking",0),"line_spacing":spec.get("line_spacing",1.1),"padding":3,"align":align,"vertical_align":"middle"}
+    is_label=size is not None and size==spec.get("label_size",max(12,round(spec.get("font_size",36)*.55)))
+    selected_font=spec.get("label_font") if is_label else None
+    typed={"size":[w,h],"font":selected_font or spec.get("font",spec.get("fontpath")),"font_index":spec.get("font_index",0),"font_size":size or spec.get("font_size",36),"text":text,"color":color or spec.get("color",legacy_color("component_ink")),"tracking":spec.get("tracking",0),"line_spacing":spec.get("line_spacing",1.1),"padding":3,"align":align,"vertical_align":"middle"}
     if extra: typed.update(extra)
     image=render_type(typed,frame=frame,fps=fps,asset_root=asset_root)
     canvas.alpha_composite(image,(x,y))
@@ -152,7 +157,9 @@ def partial_route(paths,fraction):
     return visible
 
 
-def render_component(spec,*,frame,fps,seed,asset_root):
+def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None):
+    if look_profile is not None:
+        spec=skin_component(spec,profile_from(look_profile,asset_root))
     frame=finite(frame,"frame");fps=finite(fps,"fps",positive=True)
     w,h=plane_size(spec);kind=spec.get("component",spec.get("type"))
     if not isinstance(kind,str) or kind not in COMPONENTS: raise ValueError(f"Unknown component: {kind}")
@@ -163,16 +170,20 @@ def render_component(spec,*,frame,fps,seed,asset_root):
     p=finite(spec.get("padding",24),"component padding")
     if p<4 or 2*p>=min(w,h): raise ValueError("Component padding needs drawable space and at least four pixels")
     if type(spec.get("paper",True)) is not bool: raise ValueError("paper must be boolean")
-    canvas=texture("paper",(w,h),seed=int(seed),options={"color":spec.get("paper_color","#ece2d0"),"strength":spec.get("texture_strength",.035)}) if spec.get("paper",True) else Image.new("RGBA",(w,h))
-    draw=ImageDraw.Draw(canvas);accent=rgba(spec.get("accent","#b06f27"));ink=rgba(spec.get("color","#192c35"))
-    small_font,_=load_font(dict(spec,font_size=label),asset_root);label_h=sum(small_font.getmetrics())+8
+    canvas=(material_plane((w,h),spec,int(seed)) if spec.get("_profile_bound") else texture("paper",(w,h),seed=int(seed),options={"color":spec.get("paper_color",legacy_color("component_paper")),"strength":spec.get("texture_strength",.035)})) if spec.get("paper",True) else Image.new("RGBA",(w,h))
+    draw=ImageDraw.Draw(canvas);accent=rgba(spec.get("accent",legacy_color("component_accent")));ink=rgba(spec.get("color",legacy_color("component_ink")))
+    accent_text=rgba(spec.get("accent_text",accent));line_width=max(1,round(spec.get("line_width",2)))
+    needs_outline=bool(spec.get("_accent_needs_outline",False))
+    small_spec=dict(spec,font_size=label)
+    if spec.get("label_font"): small_spec.update(font=spec["label_font"])
+    small_font,_=load_font(small_spec,asset_root);label_h=sum(small_font.getmetrics())+8
     main_font,_=load_font(dict(spec,font_size=fs),asset_root);main_h=sum(main_font.getmetrics())+8
     u=progress(spec,frame,fps); inner_w=w-2*p;inner_h=h-2*p
     def text(value,box,**kw): _text(canvas,spec,value,box,frame=frame,fps=fps,asset_root=asset_root,**kw)
     if kind=="document_callout":
         title=spec.get("title","");source=spec.get("source","")
         y=p
-        if title: text(title,(p,y,inner_w,label_h),size=label,color=accent);y+=label_h+8
+        if title: text(title,(p,y,inner_w,label_h),size=label,color=accent_text);y+=label_h+8
         available=h-p-y-(label_h+8 if source else 0)
         draw.rectangle([p-9,y,p-5,y+available],fill=accent)
         extra={key:spec[key] for key in ("words","highlight","reveal_words") if key in spec}
@@ -181,7 +192,7 @@ def render_component(spec,*,frame,fps,seed,asset_root):
     elif kind=="newspaper_headline":
         masthead=spec.get("masthead","FICTIONAL NEWS");date=spec.get("date","")
         text(masthead,(p,p,inner_w,label_h),size=label,align="center")
-        y=p+label_h+8;draw.line((p,y,w-p,y),fill=ink,width=2);y+=12
+        y=p+label_h+8;draw.line((p,y,w-p,y),fill=accent if spec.get("_profile_bound") else ink,width=line_width);y+=12
         deck=spec.get("deck","");footer=(label_h+8 if date else 0)+(main_h if deck else 0)
         text(spec.get("text",""),(p,y,inner_w,h-p-y-footer),align="center")
         if deck: text(deck,(p,h-p-footer,inner_w,main_h),size=label)
@@ -190,7 +201,7 @@ def render_component(spec,*,frame,fps,seed,asset_root):
         attr=spec.get("attribution","");footer=label_h+16 if attr else 0
         draw.rectangle([p-10,p,p-5,h-p-footer],fill=accent)
         text(spec.get("text",""),(p,p,inner_w,inner_h-footer))
-        if attr: text(attr,(p,h-p-label_h,inner_w,label_h),size=label,color=accent)
+        if attr: text(attr,(p,h-p-label_h,inner_w,label_h),size=label,color=accent_text)
     elif kind=="counter":
         start=finite(spec.get("from",spec.get("start_value",spec.get("start",0))),"counter from")
         end=finite(spec.get("to",spec.get("end_value",spec.get("end",100))),"counter to")
@@ -198,6 +209,7 @@ def render_component(spec,*,frame,fps,seed,asset_root):
         visible=str(spec.get("prefix",""))+number_text(value,spec)+str(spec.get("suffix",""))
         text(visible,(p,p,inner_w,inner_h-(label_h+12 if spec.get("label") else 0)),align="center")
         if spec.get("label"): text(spec["label"],(p,h-p-label_h,inner_w,label_h),size=label,align="center")
+        if spec.get("_profile_bound"): draw.line((p,p,w-p,p),fill=accent,width=line_width)
         canvas.info.update(value=value,display_text=visible)
     elif kind=="map_route":
         title_h=label_h+8 if spec.get("title") else 0
@@ -206,16 +218,23 @@ def render_component(spec,*,frame,fps,seed,asset_root):
         stroke=max(1,round(finite(spec.get("stroke_width",6),"route stroke",positive=True)))
         for path in paths: draw.line(path,fill=(*ink[:3],65),width=max(1,stroke//3),joint="curve")
         visible=partial_route(paths,u)
-        for path in visible: draw.line(path,fill=accent,width=stroke,joint="curve")
+        for path in visible:
+            if needs_outline: draw.line(path,fill=ink,width=stroke+2*line_width,joint="curve")
+            draw.line(path,fill=accent,width=stroke,joint="curve")
         if visible:
-            x,y=visible[-1][-1];r=stroke*1.15;draw.ellipse([x-r,y-r,x+r,y+r],fill=accent)
+            x,y=visible[-1][-1];r=stroke*1.15
+            if needs_outline: draw.ellipse([x-r-line_width,y-r-line_width,x+r+line_width,y+r+line_width],outline=ink,width=line_width)
+            draw.ellipse([x-r,y-r,x+r,y+r],fill=accent if spec.get("icon_style","solid")=="solid" else None,outline=accent,width=line_width)
         canvas.info.update(route_source=source,route_progress=u,visible_paths=visible)
     elif kind=="timeline_bar":
         events=spec.get("events")
         if not isinstance(events,list) or not events: raise ValueError("Timeline needs event objects")
         low=finite(spec.get("min",0),"timeline min");high=finite(spec.get("max",1),"timeline max")
         if high<=low: raise ValueError("Timeline max must exceed min")
-        y=p+inner_h*.37;draw.line((p,y,w-p,y),fill=ink,width=2);draw.line((p,y,p+inner_w*u,y),fill=accent,width=7)
+        y=p+inner_h*.37;draw.line((p,y,w-p,y),fill=ink,width=line_width)
+        active_width=max(1,round(line_width*3.5))
+        if needs_outline: draw.line((p,y,p+inner_w*u,y),fill=ink,width=active_width+2*line_width)
+        draw.line((p,y,p+inner_w*u,y),fill=accent,width=active_width)
         positions=[]
         for event in events:
             if not isinstance(event,dict) or not isinstance(event.get("label"),str): raise ValueError("Timeline events need labels")
@@ -223,16 +242,18 @@ def render_component(spec,*,frame,fps,seed,asset_root):
             if not 0<=at<=1: raise ValueError("Timeline event lies outside its declared scale")
             positions.append(at)
         for i,(event,at) in enumerate(zip(events,positions)):
-            x=p+inner_w*at;draw.ellipse([x-5,y-5,x+5,y+5],fill=accent if at<=u else ink)
+            x=p+inner_w*at;point_color=accent if at<=u else ink
+            if needs_outline and at<=u: draw.ellipse([x-5-line_width,y-5-line_width,x+5+line_width,y+5+line_width],outline=ink,width=line_width)
+            draw.ellipse([x-5,y-5,x+5,y+5],fill=point_color if spec.get("icon_style","solid")=="solid" else None,outline=point_color,width=line_width)
             band=inner_w/max(1,len(events));left=min(w-p-band,max(p,x-band/2))
             text(event["label"],(left,y+15,band,h-p-y-15),size=label,align="center")
         canvas.info["event_positions"]=positions
     elif kind=="comparison_split":
-        half=(inner_w-24)/2;draw.line((w/2,p,w/2,h-p),fill=accent,width=2)
+        half=(inner_w-24)/2;draw.line((w/2,p,w/2,h-p),fill=accent,width=line_width)
         for name,x in (("left",p),("right",p+half+24)):
             item=spec.get(name)
             if not isinstance(item,dict) or not isinstance(item.get("label"),str): raise ValueError("Comparison sides need label objects")
-            text(item["label"],(x,p,half,label_h),size=label,color=accent)
+            text(item["label"],(x,p,half,label_h),size=label,color=accent_text)
             value=item.get("text")
             if value is None: value=number_text(item.get("value",0),spec)+str(spec.get("units",""))
             text(value,(x,p+label_h+12,half,inner_h-label_h-12),align="center")
@@ -240,7 +261,7 @@ def render_component(spec,*,frame,fps,seed,asset_root):
         subtitle=spec.get("subtitle","");footer=label_h+8 if subtitle else 0
         draw.rectangle((p-12,p,p-6,h-p),fill=accent)
         text(spec.get("text",""),(p,p,inner_w,inner_h-footer))
-        if subtitle: text(subtitle,(p,h-p-label_h,inner_w,label_h),size=label,color=accent)
+        if subtitle: text(subtitle,(p,h-p-label_h,inner_w,label_h),size=label,color=accent_text)
     elif kind=="data_chart":
         data=spec.get("data")
         if not isinstance(data,list) or not data: raise ValueError("Chart needs nonempty data")
@@ -256,13 +277,20 @@ def render_component(spec,*,frame,fps,seed,asset_root):
         if title_h: text(spec["title"],(p,p,inner_w,label_h),size=label)
         chart_top=p+title_h+label_h;baseline=h-p-label_h-8;available=baseline-chart_top
         if available<=0: raise ValueError("Chart plane is too short for its labels")
-        draw.line((p,baseline,w-p,baseline),fill=ink,width=2)
+        draw.line((p,baseline,w-p,baseline),fill=ink,width=line_width)
         band=inner_w/len(data)
         for i,(item,value) in enumerate(zip(data,values)):
             x=p+i*band+band*.15;bar_w=band*.7;top=baseline-available*(value/ceiling)*u
-            if top<baseline: draw.rectangle([x,top,x+bar_w,baseline],fill=accent)
+            if top<baseline: draw.rectangle([x,top,x+bar_w,baseline],fill=accent,outline=ink if needs_outline else None,width=line_width)
             text(number_text(value,spec)+str(spec.get("units","")),(p+i*band,max(p+title_h,top-label_h),band,label_h),size=label,align="center")
             text(item["label"],(p+i*band,baseline+8,band,label_h),size=label,align="center")
         canvas.info.update(values=values,baseline=0,maximum=ceiling)
+    if spec.get("_profile_bound"):
+        apply_card_edge(canvas,spec,int(seed))
+        canvas.info["profile_skin"]={key:spec[key] for key in ("paper_color","color","accent","font","label_font","numeral_font","paper_kind","surface","edge","grain_character","line_width","corner_radius","icon_style")}
+        canvas.info["profile_motion"]=spec["_profile_motion"]
+        canvas.info["profile_sound"]=spec["_profile_sound"]
+        canvas.info["sound_scope"]="Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline."
+        canvas.info["graphic_contrast"]={"accent_preserved":spec["accent"],"ink_casing":needs_outline,"threshold":3,"casing_color":spec["color"] if needs_outline else None}
     canvas.info.update(component=kind,progress=u)
     return canvas

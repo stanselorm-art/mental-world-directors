@@ -10,9 +10,11 @@ from __future__ import annotations
 from collections import OrderedDict
 from fractions import Fraction
 import hashlib
+from io import BytesIO
 import json
 import math
 from pathlib import Path
+import subprocess
 
 import numpy as np
 from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageOps
@@ -22,6 +24,8 @@ from .textures import texture, torn_paper_mask, apply_layer_effects
 from .typography import render_type
 from .components import render_component
 from .finishing import finish_frame, brand_drift
+from .profile_skin import (bind_scene, legacy_color, profile_assets,
+                           profile_keyframes, material_plane, motion_progress)
 
 SCHEMA = "mental-world-compositor/1"
 TRANSITIONS = frozenset({"fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"})
@@ -80,7 +84,7 @@ def composite(destination, source, mode="normal"):
 
 
 def project(layer, camera, frame, width, height):
-    transform, view = keyframes(layer, frame, LAYER_DEFAULTS), keyframes(camera, frame, CAMERA_DEFAULTS)
+    transform, view = profile_keyframes(layer, frame, LAYER_DEFAULTS), profile_keyframes(camera, frame, CAMERA_DEFAULTS)
     focal = float(camera.get("focal_length", 1200))
     denominator = focal+float(layer.get("z", 0))-view["z"]
     if focal <= 0 or denominator <= 0 or view["zoom"] <= 0:
@@ -120,7 +124,7 @@ def shape_plane(spec):
     size = tuple(spec.get("size", [256, 256])); canvas = Image.new("RGBA", size); draw = ImageDraw.Draw(canvas)
     for item in spec.get("primitives", [spec]):
         kind = item.get("shape", "rectangle"); box = item.get("box", [2, 2, size[0]-3, size[1]-3])
-        fill, stroke = rgba(item.get("fill", "#d6a15f")), rgba(item["stroke"]) if item.get("stroke") else None
+        fill, stroke = rgba(item.get("fill", legacy_color("shape_fill"))), rgba(item["stroke"]) if item.get("stroke") else None
         width = int(item.get("stroke_width", 2))
         if width <= 0: raise ValueError("Shape stroke_width must be positive")
         if kind in {"rect", "rectangle"}: draw.rectangle(box, fill=fill, outline=stroke, width=width)
@@ -133,6 +137,29 @@ def shape_plane(spec):
     return canvas
 
 
+def open_local_image(path, size=None):
+    """Decode an image or rasterize an exact standalone SVG with local librsvg."""
+    path = Path(path)
+    if path.suffix.lower() != ".svg":
+        with Image.open(path) as opened: return ImageOps.exif_transpose(opened).convert("RGBA")
+    from look_profile import validate_svg
+    from media_tools import resolve_tool, tool_command
+    validate_svg(path)
+    executable = resolve_tool("ffmpeg", required=True)
+    args = ["-hide_banner", "-loglevel", "error", "-nostdin", "-protocol_whitelist", "file,pipe"]
+    if size: args += ["-width", str(size[0]), "-height", str(size[1]), "-keep_ar", "1"]
+    args += ["-c:v", "librsvg", "-i", str(path), "-frames:v", "1", "-f", "image2pipe", "-c:v", "png", "pipe:1"]
+    try:
+        result = subprocess.run(tool_command(executable, args), stdin=subprocess.DEVNULL, capture_output=True, timeout=30, shell=False)
+    except subprocess.TimeoutExpired as exc:
+        raise ValueError("Local SVG rasterization exceeded 30 seconds") from exc
+    if result.returncode:
+        raise ValueError("Local FFmpeg/librsvg cannot rasterize the supplied exact SVG: " + result.stderr.decode(errors="replace")[-1200:])
+    with Image.open(BytesIO(result.stdout)) as opened: image = opened.convert("RGBA")
+    image.info["vector_source"] = {"path": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "renderer": "local FFmpeg/librsvg", "font_text_allowed": False}
+    return image
+
+
 def validate_scene(scene):
     if not isinstance(scene, dict) or scene.get("schema") != SCHEMA: raise ValueError(f"Scene schema must be {SCHEMA}")
     json.dumps(scene, allow_nan=False)
@@ -143,7 +170,7 @@ def validate_scene(scene):
     except (ValueError, ZeroDivisionError) as exc: raise ValueError("FPS must be a positive rational number") from exc
     if fps <= 0: raise ValueError("FPS must be positive")
     if type(scene.get("seed", 0)) is not int: raise ValueError("Scene seed must be an integer")
-    rgba(scene.get("background", "#111820"))
+    rgba(scene.get("background", legacy_color("background")))
     def motion(item, defaults, label):
         if not isinstance(item, dict): raise ValueError(f"{label} must be an object")
         rows = item.get("keyframes", [])
@@ -199,7 +226,7 @@ def validate_scene(scene):
         if cut != before["end_frame"] or not (instantaneous or before["start_frame"] <= start < cut < end <= after["end_frame"]): raise ValueError("Transition window must fit adjacent shots and straddle the cut; match cuts may be instantaneous")
         if start < last_end: raise ValueError("Transition windows cannot overlap")
         last_end = end
-        rgba(item.get("field", scene.get("background", "#111820")))
+        rgba(item.get("field", scene.get("background", legacy_color("background"))))
         if item["type"] == "wipe" and item.get("direction", "right") not in {"left", "right", "up", "down"}: raise ValueError("Invalid wipe direction")
         if item["type"] == "passing":
             if item.get("direction", "right") not in {"left", "right"}: raise ValueError("Passing supports horizontal directions")
@@ -210,15 +237,45 @@ def validate_scene(scene):
     return fps
 
 
+def source_clock(layer, frame, fps):
+    """Classify raster animation separately from continuously sampled geometry.
+
+    Exact word/highlight intervals and animated data remain live. Static copy,
+    static cards and held data endpoints can reuse a raster while their plane
+    and camera still move independently at every temporal sample.
+    """
+    kind = layer.get("kind", "shape")
+    if kind == "texture": return bool(layer.get("animated", False)), "texture"
+    if kind not in {"text", "component"}: return False, "static"
+    phases = []; dynamic = False
+    words = layer.get("words")
+    if words:
+        if isinstance(words, list) and isinstance(words[0], dict) and isinstance(words[-1], dict) and type(words[0].get("start_frame")) is int and type(words[-1].get("end_frame")) is int:
+            if frame < words[0]["start_frame"]: phases.append("words_before")
+            elif frame >= words[-1]["end_frame"]: phases.append("words_after")
+            else: dynamic = True
+        else: dynamic = True
+    if kind == "component" and layer.get("component", layer.get("type")) in {"counter", "map_route", "timeline_bar", "data_chart"}:
+        start = layer.get("start_frame", 0); end = layer.get("end_frame", start + max(1, round(float(fps)*2))) if type(start) is int else None
+        if type(start) is not int or type(end) is not int or end <= start: dynamic = True
+        elif frame < start: phases.append("data_before")
+        elif frame >= end-1: phases.append("data_after")
+        else: dynamic = True
+    return dynamic, "/".join(phases) or "static"
+
+
 class Renderer:
     def __init__(self, scene, asset_root, *, scale=1, subframes=None):
-        self.scene, self.fps, self.root = scene, validate_scene(scene), Path(asset_root).resolve()
+        self.root = Path(asset_root).resolve()
+        scene, self.profile = bind_scene(scene, self.root)
+        self.scene, self.fps = scene, validate_scene(scene)
         self.scale = finite(scale, "Delivery scale")
         if not 0 < self.scale <= 1: raise ValueError("Delivery scale must be in (0,1]")
         self.width, self.height = scene["width"], scene["height"]
         self.size = max(2, round(self.width*self.scale)), max(2, round(self.height*self.scale))
         self.subframes = subframes if subframes is not None else scene.get("motion_blur", {}).get("subframes", 3)
         if type(self.subframes) is not int or not 1 <= self.subframes <= 16: raise ValueError("Use 1–16 temporal samples; final delivery uses 3–5")
+        if self.profile is not None and not 3 <= self.subframes <= 5: raise ValueError("Documentary Grade profiles require 3–5 temporal samples")
         self.shutter = finite(scene.get("motion_blur", {}).get("shutter", .5), "Shutter")
         if not 0 <= self.shutter <= 1: raise ValueError("Shutter must be 0–1 frame")
         self.brand_grade_report = None
@@ -235,14 +292,24 @@ class Renderer:
     def source(self, layer, frame):
         """Return a packed associated-alpha plane, retaining source diagnostics."""
         kind = layer.get("kind", "shape")
-        dynamic = kind in {"text", "component"} or kind == "texture" and layer.get("animated", False)
-        key = json.dumps(layer, sort_keys=True)
+        dynamic, source_phase = source_clock(layer, frame, self.fps)
+        definition_key = json.dumps(layer, sort_keys=True)
+        key = definition_key + "|" + source_phase
+        metadata_key = hashlib.sha256(definition_key.encode("utf-8")).hexdigest()
         if not dynamic and key in self.cache:
-            self.cache.move_to_end(key); return self.cache[key]
+            self.cache.move_to_end(key)
+            raster, record = self.cache[key]
+            self.source_metadata[metadata_key] = record
+            return raster
         if kind == "shape": image = shape_plane(layer)
-        elif kind == "texture": image = texture(layer.get("texture", "paper"), tuple(layer.get("size", [self.width, self.height])), seed=layer.get("seed", self.scene.get("seed", 0)), frame=frame if dynamic else 0, options=layer.get("options"))
+        elif kind == "texture":
+            if "_profile_material" in layer:
+                image = material_plane(tuple(layer.get("size", [self.width, self.height])),layer["_profile_material"],layer.get("seed",self.scene.get("seed",0)))
+            else:
+                image = texture(layer.get("texture", "paper"), tuple(layer.get("size", [self.width, self.height])), seed=layer.get("seed", self.scene.get("seed", 0)), frame=frame if dynamic else 0, options=layer.get("options"))
         elif kind == "image":
-            with Image.open(self.root/layer["path"]) as opened: image = ImageOps.exif_transpose(opened).convert("RGBA")
+            image = open_local_image(self.root/layer["path"], layer.get("size"))
+            image_metadata = dict(image.info)
             if "size" in layer:
                 size, fit = tuple(layer["size"]), layer.get("fit", "contain")
                 if fit == "cover": image = ImageOps.fit(image, size, method=Image.Resampling.LANCZOS)
@@ -251,13 +318,14 @@ class Renderer:
                     part = ImageOps.contain(image, size, Image.Resampling.LANCZOS); image = Image.new("RGBA", size)
                     image.alpha_composite(part, ((size[0]-part.width)//2, (size[1]-part.height)//2))
                 else: raise ValueError("Image fit must be contain, cover or stretch")
+            image.info.update(image_metadata)
         elif kind == "text": image = render_type(layer, frame=frame, fps=float(self.fps), asset_root=self.root)
         else: image = render_component(layer, frame=frame, fps=float(self.fps), seed=layer.get("seed", self.scene.get("seed", 0)), asset_root=self.root)
         metadata = dict(image.info)
         surface = layer.get("surface_texture")
         if surface:
             if not isinstance(surface, dict) or surface.get("kind", "paper") not in {"paper", "card", "halftone"}: raise ValueError("surface_texture needs a paper, card or halftone object")
-            tex = texture(surface.get("kind", "paper"), image.size, seed=surface.get("seed", layer.get("seed", 0)), options={**surface.get("options", {}), "color": "#808080"})
+            tex = texture(surface.get("kind", "paper"), image.size, seed=surface.get("seed", layer.get("seed", 0)), options={**surface.get("options", {}), "color": legacy_color("neutral_modulation")})
             modulation = np.clip(np.asarray(tex.convert("L"), dtype=np.float32)/128, .92, 1.08)
             a = np.asarray(image.convert("RGBA")).copy(); a[..., :3] = np.uint8(np.rint(np.clip(a[..., :3]*modulation[..., None], 0, 255)))
             image = Image.fromarray(a, "RGBA"); metadata["surface_texture"] = surface
@@ -274,18 +342,18 @@ class Renderer:
         if effects: image = apply_layer_effects(image, effects)
         # Layer IDs are scoped to a shot. A content key prevents a repeated ID
         # such as "headline" from overwriting another shot's source evidence.
-        metadata_key = hashlib.sha256(key.encode("utf-8")).hexdigest()
+        metadata["raster_phase"] = "animated" if dynamic else source_phase
         self.source_metadata[metadata_key] = {"layer_id": layer["id"], "kind": kind, "metadata": metadata}
         result = associated_image(premultiply(image))
         if not dynamic:
-            self.cache[key] = result
+            self.cache[key] = (result, self.source_metadata[metadata_key])
             while len(self.cache) > 24: self.cache.popitem(last=False)
         return result
 
     def shot(self, shot, frame, *, only_layer=None, exclude_layer=None):
         canvas = np.zeros((self.size[1], self.size[0], 4), dtype=np.float32)
         if only_layer is None:
-            color = np.array(rgba(self.scene.get("background", "#111820")), np.float32)/255
+            color = np.array(rgba(self.scene.get("background", legacy_color("background"))), np.float32)/255
             color[:3] *= color[3]; canvas[:] = color
         for layer in sorted(shot["layers"], key=lambda item: -float(item.get("z", 0))):
             if only_layer is not None and layer["id"] != only_layer or layer["id"] == exclude_layer: continue
@@ -310,10 +378,13 @@ class Renderer:
             before, after = shots[index:index+2]; kind = item["type"]
             if kind == "foreground_match_cut": return self.shot(before if frame < cut else after, frame)
             u = .5*(frame-start)/(cut-start) if frame < cut else .5+.5*(frame-cut)/(end-cut)
+            if "_profile_motion" in item:
+                # Retain the exact field/iris midpoint at the authored cut.
+                u = .5*motion_progress(2*u,item["_profile_motion"]) if u < .5 else .5+.5*motion_progress(2*u-1,item["_profile_motion"])
             outgoing = self.shot(before, frame)
             incoming = self.shot(after, frame, exclude_layer=item.get("passing_layer") if kind == "passing" else None)
             if kind == "dissolve": return outgoing*(1-u)+incoming*u
-            color = np.array(rgba(item.get("field", self.scene.get("background", "#111820"))), np.float32)/255; color[:3] *= color[3]
+            color = np.array(rgba(item.get("field", self.scene.get("background", legacy_color("background")))), np.float32)/255; color[:3] *= color[3]
             if kind == "fade": return outgoing*(1-2*u)+color*2*u if u < .5 else color*(2-2*u)+incoming*(2*u-1)
             if kind == "iris":
                 anchor = item.get("anchor", [.5, .5]); distance = np.sqrt((self.xx-anchor[0]*self.size[0])**2+(self.yy-anchor[1]*self.size[1])**2)
@@ -361,6 +432,8 @@ class Renderer:
 def scene_assets(scene, root):
     """Only actual source fields are paths: SVG map geometry is never a file."""
     paths = set(); root = Path(root)
+    scene, profile = bind_scene(scene, root)
+    if profile is not None: paths.update(profile_assets(profile))
     def add(value):
         if not isinstance(value, str) or not value: raise ValueError("Local asset paths must be nonempty strings")
         if "://" in value: raise ValueError("Remote assets are not supported; supply a local licensed file")
@@ -372,6 +445,8 @@ def scene_assets(scene, root):
             if layer.get("kind") == "image": add(layer.get("path"))
             if "font" in layer: add(layer["font"])
             if "fontpath" in layer: add(layer["fontpath"])
+            if "label_font" in layer: add(layer["label_font"])
+            if "numeral_font" in layer: add(layer["numeral_font"])
             mask = layer.get("mask")
             if isinstance(mask, str): add(mask)
             elif isinstance(mask, dict) and "path" in mask: add(mask["path"])
@@ -383,7 +458,16 @@ def scene_assets(scene, root):
 def fingerprint(scene, root, scale, subframes):
     from . import __version__
     import PIL
+    code_paths = sorted(Path(__file__).parent.glob("*.py")) + [Path(__file__).with_name("legacy_defaults.json")]
+    if "look_profile" in scene:
+        code_paths.extend(p for p in (Path(__file__).parents[1]/"look_profile.py",Path(__file__).parents[1]/"make_brand_grade.py") if p.is_file())
+        code_paths.append(Path(__file__).parents[2]/"schemas/documentary-look-profile.schema.json")
+    assets = scene_assets(scene, root)
     payload = {"scene": scene, "scale": scale, "subframes": subframes, "renderer": __version__, "pillow": PIL.__version__, "numpy": np.__version__,
-               "assets": {str(path): hashlib.sha256(path.read_bytes()).hexdigest() for path in scene_assets(scene, root)},
-               "code": {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in sorted(Path(__file__).parent.glob("*.py"))}}
+               "assets": {str(path): hashlib.sha256(path.read_bytes()).hexdigest() for path in assets},
+               "code": {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in code_paths}}
+    if any(path.suffix.lower() == ".svg" for path in assets):
+        from media_tools import resolve_tool
+        executable = Path(resolve_tool("ffmpeg", required=True))
+        payload["svg_rasterizer"] = {"path": str(executable), "sha256": hashlib.sha256(executable.read_bytes()).hexdigest()}
     return hashlib.sha256(json.dumps(payload, sort_keys=True, separators=(",", ":"), allow_nan=False).encode()).hexdigest(), payload
