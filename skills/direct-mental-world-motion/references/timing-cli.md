@@ -186,6 +186,25 @@ The optional adapters require an existing local model, its licence evidence and 
 
 Primary implementation references are the [faster-whisper word-timestamp documentation](https://github.com/SYSTRAN/faster-whisper#word-level-timestamps) and [whisper.cpp's experimental word-timestamp documentation](https://github.com/ggml-org/whisper.cpp#word-level-timestamp-experimental). The upstream examples can include model downloads; those examples do not override this skill's already-local-files policy. The [faster-whisper constructor source](https://github.com/SYSTRAN/faster-whisper/blob/master/faster_whisper/transcribe.py) is the reference for local-files-only loading behavior.
 
+### OpenAI Whisper knowledge and supported offline routes
+
+The upstream [OpenAI Whisper implementation](https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/whisper/transcribe.py) exposes word timestamps from cross-attention and dynamic time warping. This is useful recognition evidence, subject to the complete-script comparison and review rules above. It is not a promise that a supplied sentence was spoken. This reference adopts that local timing technique; it adds no required recognition runtime or model.
+
+Use the supported `faster-whisper` or `whisper-cpp` commands above when their installed runtime and compatible local model are already available. They are the optional local alternatives to the original Whisper runtime. Runtime speed and accuracy depend on the particular model, hardware, language and recording; measure them on the actual project before making a performance claim.
+
+| Available local material | Supported production action |
+| --- | --- |
+| Complete converted faster-whisper model directory, installed package and licence evidence | Select `--engine faster-whisper` with that exact directory and its local licence file. The adapter uses local-files-only loading and records the model files. |
+| Compatible whisper.cpp `.bin` model, installed native CLI and licence evidence | Select `--engine whisper-cpp`, passing the exact executable, model and licence paths. Keep its raw word-level output. |
+| An original OpenAI Whisper checkpoint or an externally exported transcript only | Preserve it as separate research/review evidence. This CLI has no `--engine whisper` option and no arbitrary recognized-word JSON import. Do not relabel that file as a validated alignment artifact. Use the approximate route until a supported local runtime/model is supplied or a separately reviewed adapter is implemented. |
+| No compatible installed recognition runtime/model | Select `--engine approximate`; keep its uncertainty label and perform the required speech review. |
+
+The upstream [model loader](https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/whisper/__init__.py) accepts either a model name or a checkpoint path. A model name can trigger a weight download. If the original runtime is used separately for an authorized local investigation, require an existing checkpoint path and local dependencies; never substitute a model name, fetch missing files, or treat a cached package as proof that a model exists. An original checkpoint, a converted faster-whisper directory and a whisper.cpp model are different formats. Passing one to another engine does not convert it.
+
+Preserve the original recognition output, model/runtime identity, exact audio hash, script revision and any manual corrections. Keep unverified recognition separate from the hash-bound artifacts produced by `align_words.py`. The normal importer continues to accept only its supported schema and evidence; no documentation example relaxes that contract, changes narration duration or alters the approved shot-count formula.
+
+Source: `openai/whisper`, commit `86098128c0b4f24f0e2aa2994de830614b474227`, MIT. The original notice is retained in [openai-whisper-LICENSE.txt](../../../third_party/licenses/openai-whisper-LICENSE.txt); adoption scope is recorded in the repository's `SOURCE_NOTES.md`. No upstream implementation or model weights are bundled by this addition.
+
 ### Approximate energy/phrase/syllable timing
 
 When compatible local recognition is unavailable, the fallback analyzes audio energy to find candidate phrase regions, then distributes the known script words proportionally using a written-word syllable heuristic. It uses 20 ms analysis windows with DC-removed RMS, an energy threshold, 180 ms short-gap merging and 20 ms candidate-region padding clipped to the measured audio endpoints. This padding changes estimated region boundaries, never the narration file or formula duration. Every resulting word and phrase remains **`approximate_alignment`**. Energy establishes activity and rough pauses; it does not recognize words, prove the transcript, identify semantic stress or choose the correct dramatic cut. The written-word weighting is an English-language heuristic; inspect other languages manually instead of implying language-independent syllable recognition.
