@@ -1,8 +1,8 @@
 """Original procedural documentary props and deliberately varied depth tableaux.
 
 No photograph, external artwork, system font or brand constant is used. The
-illustrations are explicitly fictional, laid out like physical print/cutout
-collages. Every colour, material, font, motion and sound choice is profile-bound.
+illustrations are explicitly fictional material miniatures, assembled as
+independent silhouettes in editorial depth tableaux. Every colour, material, font, motion and sound choice is profile-bound.
 """
 from __future__ import annotations
 
@@ -13,14 +13,11 @@ import math
 from pathlib import Path
 import sys
 
-import numpy as np
-from PIL import Image, ImageColor, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[2]
 SCRIPTS = ROOT / "skills/direct-mental-world-motion/scripts"
 sys.path.insert(0, str(SCRIPTS))
 from look_profile import load_profile
-from compositor.profile_skin import skin_component, material_plane, apply_card_edge
 from compositor.typography import render_type
 from compositor.renderer import Renderer
 
@@ -82,161 +79,53 @@ BLUEPRINTS = [
 ]
 
 
-def colour_mix(a, b, amount):
-    aa, bb = np.array(ImageColor.getrgb(a)), np.array(ImageColor.getrgb(b))
-    return tuple(np.rint(aa * (1 - amount) + bb * amount).astype(int))
+# The layout is a story decision. Named tableaux replace the former six-shot
+# modulo loop: a route needs lateral room, a count needs an isolated specimen,
+# and a ledger needs a close physical relationship with its opposite page.
+# Values are neutral composition geometry, never company styling. A profile
+# continues to own pigments, materials, fonts, light finish and motion easing.
+# (hero x/y/width, information x/y, context x/y/width, context/hero angle)
+TABLEAUX = {
+    "artifact-right": (1300, 610, 1050, 555, 460, 840, 650, 1630, -7, -3),
+    "artifact-left": (600, 620, 1050, 1360, 460, 1220, 650, 1580, 6, 3),
+    "upper-evidence": (1270, 720, 1030, 555, 330, 490, 730, 1370, -6, 2),
+    "lower-evidence": (1280, 365, 1070, 570, 760, 470, 440, 1260, 7, -3),
+    "central-specimen": (960, 680, 1170, 960, 265, 450, 700, 1480, -8, 0),
+    "lateral-network": (1110, 710, 1470, 585, 325, 1440, 405, 1160, -6, 0),
+    "open-book": (1270, 650, 1110, 555, 400, 460, 790, 1130, 8, -5),
+    "counterpoint": (590, 680, 1050, 1350, 405, 1380, 790, 1070, -9, 4),
+    "overlook": (1000, 465, 1230, 960, 805, 440, 650, 1190, 7, 0),
+    "portrait": (1320, 660, 990, 565, 470, 590, 730, 1560, -5, -2),
+    "crossing": (1320, 650, 1160, 560, 410, 580, 820, 1340, 5, 1),
+    "title-field": (1520, 760, 1220, 960, 560, 380, 340, 1510, -9, -5),
+}
+SHOT_TABLEAUX = [
+    "artifact-right", "artifact-left", "central-specimen", "upper-evidence", "counterpoint",
+    "title-field", "title-field", "artifact-right", "lateral-network", "counterpoint",
+    "lower-evidence", "open-book", "portrait", "artifact-left", "upper-evidence",
+    "counterpoint", "open-book", "lower-evidence", "lateral-network", "overlook",
+    "artifact-left", "artifact-right", "artifact-right", "counterpoint", "central-specimen",
+    "upper-evidence", "open-book", "overlook", "title-field", "crossing",
+    "lower-evidence", "artifact-left", "central-specimen", "counterpoint", "portrait",
+    "upper-evidence", "overlook", "crossing", "artifact-left", "counterpoint",
+    "title-field", "lateral-network", "upper-evidence", "artifact-right", "overlook",
+    "lower-evidence", "open-book", "counterpoint", "central-specimen", "title-field",
+]
 
 
 def prop(kind, profile, *, variant=0, size=(900, 620), cutout=False):
-    """Draw an original physical prop; all visible colour comes from the profile."""
-    width, height = size; palette = profile["palette"]
-    spec = skin_component({"component": "document_callout", "size": list(size)}, profile)
-    canvas = Image.new("RGBA", size) if cutout else material_plane(size, spec, variant + 91)
-    draw = ImageDraw.Draw(canvas)
-    ink, paper, accent = palette["paper_ink"], palette["paper"], palette["primary_accent"]
-    # Unfilled strokes and silhouettes need the base/ink contrast pair when
-    # exposed as a cutout; contours on filled paper faces keep paper/paper_ink.
-    exposed = palette["ink"] if cutout else ink
-    shade = colour_mix(paper, ink, .18); dark = colour_mix(paper, ink, .70)
-    width_line = max(3, round(profile["component_skin"]["line_width"] * 2))
-    def box(points, fill, outline=ink, line=width_line):
-        draw.polygon([(round(x * width), round(y * height)) for x, y in points], fill=fill, outline=outline, width=line)
-    def line(points, fill=ink, stroke=width_line):
-        draw.line([(round(x * width), round(y * height)) for x, y in points], fill=fill, width=stroke, joint="curve")
-    def ellipse(bounds, fill=None, outline=ink, stroke=width_line):
-        draw.ellipse(tuple(round(v * (width if i % 2 == 0 else height)) for i, v in enumerate(bounds)), fill=fill, outline=outline, width=stroke)
-    def parcel(x, y, scale=.55):
-        points=[(x,y),(x+scale*.7,y-scale*.18),(x+scale,y),(x+scale*.3,y+scale*.2)]
-        box(points,paper)
-        box([points[0],points[3],(points[3][0],y+scale*.65),(x,y+scale*.45)],shade)
-        box([points[3],points[2],(x+scale,y+scale*.45),(points[3][0],y+scale*.65)],dark)
-        line([(x+scale*.35,y-scale*.09),(x+scale*.64,y+scale*.1),(x+scale*.64,y+scale*.55)],accent,width_line*3)
-        box([(x+scale*.46,y+scale*.26),(x+scale*.86,y+scale*.13),(x+scale*.86,y+scale*.29),(x+scale*.46,y+scale*.42)],paper,line=max(1,width_line//2))
-    if kind in {"parcel", "parcel_stack"}:
-        if kind == "parcel": parcel(.18,.28,.65)
-        else:
-            for x,y,s in [(.12,.49,.33),(.45,.47,.37),(.32,.19,.43),(.62,.66,.23)]: parcel(x,y,s)
-    elif kind == "clock":
-        ellipse((.24,.10,.76,.86),paper,ink,width_line*2)
-        ellipse((.28,.16,.72,.80),None,accent,width_line)
-        for i in range(12):
-            angle=2*math.pi*i/12
-            line([(.5+.18*math.sin(angle),.48-.29*math.cos(angle)),(.5+.20*math.sin(angle),.48-.32*math.cos(angle))])
-        angle=math.radians(30+(variant*17)%300)
-        line([(.5,.48),(.5+.14*math.sin(angle),.48-.23*math.cos(angle))],ink,width_line*3)
-        line([(.5,.48),(.64,.60)],accent,width_line*2);ellipse((.48,.45,.52,.51),accent,accent)
-    elif kind in {"ledger", "checklist", "notice", "ticket"}:
-        if kind == "ledger":
-            box([(.08,.20),(.46,.12),(.5,.22),(.55,.12),(.92,.20),(.92,.84),(.55,.76),(.5,.86),(.46,.76),(.08,.84)],paper)
-            line([(.5,.23),(.5,.84)],accent,width_line*2)
-            ranges=[(.14,.43),(.57,.86)]
-        else:
-            box([(.15,.10),(.83,.10),(.83,.88),(.15,.88)],paper)
-            ranges=[(.23,.74)]
-        for left,right in ranges:
-            for row in range(6):
-                y=.28+row*.075;line([(left,y),(right,y)],shade,max(2,width_line//2))
-                if kind == "checklist" or row == variant % 6:
-                    line([(left+.01,y-.012),(left+.025,y+.012),(left+.055,y-.035)],accent,width_line)
-        if kind == "notice":
-            box([(.28,.24),(.70,.24),(.70,.48),(.28,.48)],accent)
-            line([(.49,.28),(.49,.39)],ink,width_line*2);ellipse((.478,.42,.502,.45),ink,ink)
-        if kind == "ticket":
-            for index in range(15):
-                line([(.25+index*.028,.63),(.25+index*.028,.78)],ink,max(2,(index%3+1)*2))
-    elif kind in {"warehouse", "market", "shelf"}:
-        if kind == "warehouse":
-            box([(.10,.40),(.50,.14),(.90,.40),(.90,.88),(.10,.88)],shade)
-            box([(.07,.41),(.50,.10),(.93,.41),(.89,.46),(.50,.20),(.11,.46)],accent)
-            for x in (.20,.43,.66): box([(x,.50),(x+.14,.50),(x+.14,.83),(x,.83)],paper)
-        elif kind == "market":
-            for x in (.10,.39,.68):
-                box([(x,.40),(x+.22,.40),(x+.22,.85),(x,.85)],shade)
-                for k in range(4): box([(x+k*.055,.27),(x+(k+1)*.055,.27),(x+(k+1)*.055,.49),(x+k*.055,.49)],accent if k%2 else paper)
-                line([(x-.02,.49),(x+.24,.49)])
-        else:
-            for y in (.27,.57,.87): line([(.08,y),(.92,y)],exposed,width_line*3)
-            for x,y in ((.18,.13),(.48,.12),(.34,.42),(.67,.43),(.12,.72)):
-                parcel(x,y,.16)
-    elif kind == "bicycle":
-        # Three actual bikes, not three differently named copies of one plane.
-        # Exposed linework sits directly on the scene base in a cutout. Paper
-        # ink remains appropriate only when an opaque paper print is behind it.
-        for offset in (0,.29,.58):
-            for x in (.08+offset,.25+offset): ellipse((x-.06,.54,x+.06,.74),None,exposed,width_line)
-            line([(.08+offset,.64),(.15+offset,.42),(.25+offset,.64),(.08+offset,.64),(.21+offset,.44),(.25+offset,.64)],accent,width_line)
-            line([(.14+offset,.40),(.18+offset,.40)],exposed);line([(.21+offset,.44),(.24+offset,.36),(.27+offset,.36)],exposed)
-    elif kind in {"route", "districts", "bridge"}:
-        if kind == "districts":
-            for row in range(3):
-                for column in range(4):
-                    x=.13+column*.19;y=.14+row*.24
-                    box([(x,y),(x+.15,y),(x+.15,y+.18),(x,y+.18)],accent if (row+column+variant)%5==0 else shade)
-        elif kind == "route":
-            line([(.08,.75),(.28,.58),(.47,.67),(.65,.27),(.90,.16)],accent,width_line*3)
-            line([(.12,.23),(.37,.34),(.55,.50),(.77,.64),(.90,.78)],exposed if cutout else dark,width_line)
-            for x,y in ((.08,.75),(.47,.67),(.90,.16)):
-                ellipse((x-.025,y-.04,x+.025,y+.04),paper,ink,width_line)
-        else:
-            for shift in (0,.14,.28):
-                line([(.05,.55+shift),(.25,.50+shift),(.5,.58+shift),(.74,.52+shift),(.95,.60+shift)],shade,width_line*2)
-            line([(.12,.46),(.87,.46)],exposed,width_line*3)
-            for x in (.19,.78): line([(x,.24),(x,.79)],exposed,width_line*3)
-            line([(.19,.24),(.48,.43),(.78,.24)],accent,width_line*2)
-            if variant in (27,28,29,30,37):
-                line([(.46,.36),(.56,.56)],palette["warning"],width_line*4)
-                line([(.56,.36),(.46,.56)],palette["warning"],width_line*4)
-    elif kind in {"people", "handshake"}:
-        if kind == "people":
-            for x,y,scale in ((.27,.30,.8),(.51,.21,1),(.75,.33,.7)):
-                ellipse((x-.07*scale,y-.10*scale,x+.07*scale,y+.10*scale),exposed,exposed)
-                box([(x-.12*scale,y+.14*scale),(x+.12*scale,y+.14*scale),(x+.17*scale,y+.50*scale),(x-.17*scale,y+.50*scale)],accent if scale==1 else shade)
-        else:
-            box([(.04,.61),(.30,.45),(.47,.49),(.52,.65),(.33,.76),(.08,.84)],shade)
-            box([(.96,.20),(.73,.36),(.56,.32),(.48,.47),(.71,.60),(.93,.49)],accent)
-            parcel(.38,.25,.28)
-    elif kind == "dashboard":
-        box([(.08,.15),(.92,.15),(.92,.84),(.08,.84)],dark)
-        ellipse((.28,.24,.72,.75),paper,ink,width_line*2)
-        for i in range(7):
-            angle=-math.pi*.75+i*math.pi*1.5/6
-            line([(.5+.16*math.sin(angle),.5-.23*math.cos(angle)),(.5+.18*math.sin(angle),.5-.27*math.cos(angle))],ink,width_line)
-        line([(.5,.5),(.65,.34)],accent,width_line*3)
-        ellipse((.12,.22,.16,.28),accent,accent)
-    elif kind == "envelope":
-        box([(.14,.24),(.86,.24),(.86,.81),(.14,.81)],paper)
-        line([(.14,.24),(.50,.60),(.86,.24)],accent,width_line*2)
-        line([(.14,.81),(.41,.53)]);line([(.86,.81),(.59,.53)])
-        ellipse((.64,.32,.77,.49),None,palette["warning"],width_line*2)
-    elif kind == "coins":
-        for x,levels in ((.23,3),(.47,5),(.71,2)):
-            for row in range(levels):
-                y=.77-row*.09
-                draw.rounded_rectangle((int((x-.11)*width),int((y-.06)*height),int((x+.11)*width),int((y+.04)*height)),radius=12,fill=accent,outline=ink,width=width_line)
-                ellipse((x-.11,y-.10,x+.11,y+.01),paper,ink,width_line)
-    elif kind == "stamp":
-        box([(.31,.14),(.69,.14),(.63,.48),(.79,.59),(.79,.77),(.21,.77),(.21,.59),(.37,.48)],shade)
-        box([(.18,.78),(.82,.78),(.82,.85),(.18,.85)],accent)
-        line([(.39,.54),(.47,.64),(.64,.43)],ink,width_line*3)
-    elif kind == "barrier":
-        box([(.10,.34),(.90,.34),(.90,.57),(.10,.57)],paper)
-        for x in (.12,.32,.52,.72): box([(x,.34),(x+.12,.34),(x+.02,.57),(x-.08,.57)],accent)
-        line([(.23,.58),(.17,.88)],exposed,width_line*3);line([(.77,.58),(.83,.88)],exposed,width_line*3)
-    elif kind == "rain":
-        rng=np.random.default_rng(variant+26)
-        for x,y in rng.uniform(.12,.88,(30,2)):
-            line([(x,y),(x-.035,y+.11)],accent if y>.5 else shade,width_line)
-        ellipse((.24,.10,.54,.34),shade,shade);ellipse((.40,.05,.75,.35),shade,shade)
-    else:
-        raise ValueError(f"Unimplemented authored prop: {kind}")
-    if not cutout:
-        # Photo-print edge and asymmetric mounting tabs are original geometry.
-        inset=max(12,width_line*2)
-        draw.rectangle((inset,inset,width-inset-1,height-inset-1),outline=colour_mix(paper,ink,.25),width=max(1,width_line//2))
-        apply_card_edge(canvas,spec,variant+91)
-    canvas.info.update(provenance="Original procedural fictional illustration",kind=kind,
-                       profile_sha256=profile["_runtime"]["sha256"])
-    return canvas
+    """Build an original shaded material study using the active brand profile."""
+    # The demo is also imported by filename in independent test environments.
+    # Its small sibling module is an authored part of the same source bundle.
+    from importlib.util import module_from_spec, spec_from_file_location
+    module_name = "documentary_procedural_objects"
+    if module_name not in sys.modules:
+        spec = spec_from_file_location(module_name, Path(__file__).with_name("procedural_objects.py"))
+        module = module_from_spec(spec)
+        sys.modules[module_name] = module
+        spec.loader.exec_module(module)
+    return sys.modules[module_name].render_object(kind, profile, variant=variant,
+                                                  size=size, cutout=cutout)
 
 
 def component_content(index, blueprint, start, end):
@@ -323,17 +212,18 @@ def build_scene(plan, profile_path, directory):
     for index,(shot,blueprint) in enumerate(zip(plan["shots"],BLUEPRINTS)):
         start,end=shot["start_frame"],shot["end_frame"]
         text,hero,context,component,meaning=blueprint
-        layout=index%6
-        # Six different spatial relations, not colour-only camera variants.
-        positions=[(1330,570,460,650,1050,300),(1180,650,490,390,1450,250),
-                   (1300,440,520,710,520,270),(1240,600,500,430,1550,690),
-                   (1360,610,450,480,1150,245),(1260,460,500,690,440,270)]
-        hx,hy,cx,cy,bx,by=positions[layout]
-        cx=max(cx,460)  # Preserve the same 5% inset for wide card text.
-        hero_path=save_prop(hero,index,"hero",cutout=layout in (1,4))
-        context_path=save_prop(context,index,"context")
-        background=placed("context","background","image",(620,426),bx,by,1200,path=context_path,rotation=(-9 if index%2 else 8),opacity=.52)
-        primary=placed("hero","midground","image",(870,599),hx,hy,0,path=hero_path,rotation=(-4 if index%2 else 4),effects={"shadow":{"blur":14,"offset":[11,16],"opacity":profile["component_skin"]["shadow_opacity"]}})
+        layout=SHOT_TABLEAUX[index]
+        hx,hy,hero_width,cx,cy,bx,by,context_width,context_angle,hero_angle=TABLEAUX[layout]
+        # Independent silhouettes make actual negative space and occlusion, not
+        # a repeated pair of mounted paper rectangles. Oversized distant models
+        # supply a causal setting while the lit specimen occupies the midground.
+        hero_path=save_prop(hero,index,"hero",cutout=True)
+        context_path=save_prop(context,index,"context",cutout=True)
+        background=placed("context","background","image",(context_width,round(context_width*620/900)),bx,by,1200,
+                          path=context_path,rotation=context_angle,opacity=.24,focus_blur=1.1)
+        primary=placed("hero","midground","image",(hero_width,round(hero_width*620/900)),hx,hy,0,
+                       path=hero_path,rotation=hero_angle,
+                       effects={"shadow":{"blur":22,"offset":[14,22],"opacity":profile["component_skin"]["shadow_opacity"]}})
         entry=4 if end-start>=23 else 2
         primary["keyframes"]=[{"frame":start,"x":primary["x"]-28,"rotation":primary["rotation"]-2},
                               {"frame":start+entry,"x":primary["x"],"rotation":primary["rotation"]},
@@ -347,7 +237,7 @@ def build_scene(plan, profile_path, directory):
             spec=component_content(index,blueprint,start,end)
             if component in {"title_sting","chapter_card","end_card"}:
                 cx,cy=960,560
-                primary.update(opacity=.36);background.update(opacity=.3)
+                primary.update(opacity=.44);background.update(opacity=.18)
             content=placed("information","foreground","component",spec.pop("size"),cx,cy,-480,**spec)
         # Actual synthesis word cues animate selected exact headline tokens.
         visible=text.split(); timed=[]
@@ -377,8 +267,8 @@ def build_scene(plan, profile_path, directory):
         scene["shots"].append({"id":shot["id"],"start_frame":start,"end_frame":end,"camera":camera,
                                "layers":layers})
         records.append({"id":shot["id"],"headline":text,"component":component,"hero":hero,"context":context,
-                        "composition":f"layout {layout+1}: hero at {hx},{hy}; information at {cx},{cy}; context at {bx},{by}",
-                        "meaning":meaning,"motif_group":hero,"subject_roles":[hero+" foreground proposition",context+" contextual evidence",component+" information mechanism"],
+                        "composition":f"{layout}: hero at {hx},{hy}, width {hero_width}; information at {cx},{cy}; context at {bx},{by}, width {context_width}",
+                        "meaning":meaning,"tableau":layout,"motif_group":hero,"subject_roles":[hero+" foreground proposition",context+" contextual evidence",component+" information mechanism"],
                         "read_copy":text,"action_end_frame":start+entry,"timed_words":timed,
                         "layers":{"background":context+" locates the causal setting","midground":hero+" carries the physical story action","foreground":text+" exposes the editorial proposition"}})
     # Profile preferences choose only among operations with a valid causal handoff.
@@ -430,8 +320,10 @@ def build_scene(plan, profile_path, directory):
     records[22]["copy_start_frame"]=scene["shots"][22]["start_frame"]
     path=root/"scene.json";path.write_text(json.dumps(scene,indent=2)+'\n')
     manifest={"schema":"documentary-demo-procedural-assets/1","profile_sha256":profile["_runtime"]["sha256"],
-              "artwork":"Original fictional geometric illustrations; simulated prints, never historical photographs",
-              "assets":generated,"generator_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest()}
+              "artwork":"Original fictional shaded material illustrations; simulated prints, never historical photographs",
+              "assets":generated,"generator_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+              "generator_sources":{name:hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
+                                   for name in ("demo_art.py","procedural_objects.py")}}
     (root/"procedural-assets.json").write_text(json.dumps(manifest,indent=2)+'\n')
     (root/"art-direction.json").write_text(json.dumps(records,indent=2)+'\n')
     Renderer(scene,root)  # Validate profile, exact dimensions, roles and assets now.

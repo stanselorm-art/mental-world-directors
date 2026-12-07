@@ -74,12 +74,29 @@ class DocumentaryReadabilityTests(unittest.TestCase):
             cls.cases[brand] = dict(profile=profile, scene=scene, root=root,
                                     records=records, reports=reports)
 
-    def finished(self, brand, frame, *, backing=True, glyphs=True, hero=True):
-        key = (brand, frame, backing, glyphs, hero)
+    def finished(self, brand, frame, *, backing=True, glyphs=True, hero=True,
+                 bright_context=None):
+        key = (brand, frame, backing, glyphs, hero, bright_context)
         if key not in self.images:
             case = self.cases[brand]
             renderer = Renderer(case["scene"], case["root"])
             for shot in renderer.scene["shots"]:
+                if bright_context and shot["start_frame"] <= frame < shot["end_frame"]:
+                    # Keep a controlled bright context under the actual copy,
+                    # independent of the current illustration's negative space.
+                    # Its palette and projection come from the real scene.
+                    index = next(i for i, layer in enumerate(shot["layers"])
+                                 if layer["id"] == bright_context + "-backing")
+                    paper = deepcopy(shot["layers"][index])
+                    width, height = paper["size"]
+                    # This fixture is inserted after bind_scene(), so use the
+                    # resolved profile colour as well as its semantic role.
+                    ink = case["profile"]["palette"]["ink"]
+                    paper.update(id="readability-control-" + bright_context, fill_role="ink", fill=ink,
+                                 primitives=[{"shape": "rectangle", "fill_role": "ink",
+                                              "fill": ink,
+                                              "box": [0, 0, width - 1, height - 1]}])
+                    shot["layers"].insert(index, paper)
                 if not backing:
                     shot["layers"] = [layer for layer in shot["layers"] if not layer["id"].endswith("-backing")]
                 if not hero:
@@ -118,17 +135,24 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                     contrast = pixel_contrast(self.finished(brand, frame),
                                               self.finished(brand, frame, glyphs=False), mask)
                     self.assertGreaterEqual(float(contrast.min()), 4.5)
-        # A negative control removes only the new matte, preserving the exact
-        # fonts, camera, finishing and text. It must reproduce the old defect.
+        # A controlled bright paper plane reproduces the original failure even
+        # when the authored art moves away from the copy. Removing only the
+        # matte must fail; retaining it must protect the same finished pixels.
         mask = self.glyph_mask("northvale", 105, "information")
-        contrast = pixel_contrast(self.finished("northvale", 105, backing=False),
-                                  self.finished("northvale", 105, backing=False, glyphs=False), mask)
+        contrast = pixel_contrast(self.finished("northvale", 105, backing=False, bright_context="information"),
+                                  self.finished("northvale", 105, backing=False, glyphs=False, bright_context="information"), mask)
         self.assertLess(float(np.quantile(contrast, .01)), 3)
+        protected = pixel_contrast(self.finished("northvale", 105, bright_context="information"),
+                                   self.finished("northvale", 105, glyphs=False, bright_context="information"), mask)
+        self.assertGreaterEqual(float(protected.min()), 4.5)
         for brand in self.cases:
             mask = self.glyph_mask(brand, 76, "disclosure")
-            contrast = pixel_contrast(self.finished(brand, 76, backing=False),
-                                      self.finished(brand, 76, backing=False, glyphs=False), mask)
+            contrast = pixel_contrast(self.finished(brand, 76, backing=False, bright_context="disclosure"),
+                                      self.finished(brand, 76, backing=False, glyphs=False, bright_context="disclosure"), mask)
             self.assertLess(float(contrast.min()), 4.5)
+            protected = pixel_contrast(self.finished(brand, 76, bright_context="disclosure"),
+                                       self.finished(brand, 76, glyphs=False, bright_context="disclosure"), mask)
+            self.assertGreaterEqual(float(protected.min()), 4.5)
 
     def test_chart_value_glyphs_stay_fixed_through_first_held_exposures(self):
         """Moving bars must not move their final values during a reading hold.
