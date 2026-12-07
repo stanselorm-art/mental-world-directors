@@ -11,14 +11,14 @@ from decimal import Decimal, ROUND_HALF_UP
 import math
 import re
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageOps
 
 from .textures import texture
 from .typography import finite, plane_size, render_type, rgba, load_font
 from .profile_skin import (legacy_color, profile_from, skin_component,
                            material_plane, apply_card_edge, motion_progress)
 
-COMPONENTS=frozenset({"document_callout","newspaper_headline","quote_card","map_route","counter","timeline_bar","comparison_split","lower_third","data_chart"})
+COMPONENTS=frozenset({"document_callout","newspaper_headline","quote_card","map_route","counter","timeline_bar","comparison_split","lower_third","data_chart","chapter_card","title_sting","end_card"})
 
 
 def progress(spec, frame, fps):
@@ -48,6 +48,8 @@ def _text(canvas,spec,text,box,*,frame,fps,asset_root,size=None,color=None,align
     selected_font=spec.get("label_font") if is_label else None
     typed={"size":[w,h],"font":selected_font or spec.get("font",spec.get("fontpath")),"font_index":spec.get("font_index",0),"font_size":size or spec.get("font_size",36),"text":text,"color":color or spec.get("color",legacy_color("component_ink")),"tracking":spec.get("tracking",0),"line_spacing":spec.get("line_spacing",1.1),"padding":3,"align":align,"vertical_align":"middle"}
     if extra: typed.update(extra)
+    if typed.get("highlight",{}).get("style")=="scale" and typed.get("words"):
+        typed["padding"]=max(8,math.ceil(typed["font_size"]*float(typed["highlight"].get("amount",.12))/2)+4)
     image=render_type(typed,frame=frame,fps=fps,asset_root=asset_root)
     canvas.alpha_composite(image,(x,y))
     canvas.info.setdefault("text_regions",[]).append({"text":text,"box":[x,y,w,h],"font_path":image.info["font_path"],"font_size":typed["font_size"],"words":image.info["words"]})
@@ -157,12 +159,41 @@ def partial_route(paths,fraction):
     return visible
 
 
+def _logo_panel(canvas,spec,box,u,seed):
+    """Place the exact supplied vector on a profile-base material tile."""
+    from .renderer import open_local_image
+    logo=spec.get("_profile_logo")
+    if not logo: return None
+    x,y,w,h=map(round,box)
+    panel_spec={**spec,"paper_color":spec["_logo_background"]}
+    panel=material_plane((w,h),panel_spec,int(seed))
+    apply_card_edge(panel,panel_spec,int(seed))
+    target=max(1,round(w*.64)),max(1,round(h*.64))
+    mark=open_local_image(logo["path"],target)
+    evidence=mark.info.get("vector_source")
+    if not evidence or evidence["sha256"]!=logo["sha256"]:
+        raise ValueError("Title marks must match the exact licensed profile SVG")
+    mark=ImageOps.contain(mark,target,Image.Resampling.LANCZOS)
+    mark.putalpha(mark.getchannel("A").point(lambda alpha:round(alpha*u)))
+    motion=spec.get("_profile_motion")
+    travel=u+(float(motion["overshoot"])*math.sin(math.pi*u) if motion else 0)
+    displacement=(1-travel)*w*.1
+    mark_x,mark_y=round((w-mark.width)/2+displacement),round((h-mark.height)/2)
+    panel.alpha_composite(mark,(mark_x,mark_y))
+    canvas.alpha_composite(panel,(x,y))
+    return {**evidence,"panel_box":[x,y,w,h],"mark_box":[x+mark_x,y+mark_y,mark.width,mark.height],"opacity":u}
+
+
 def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None):
     if look_profile is not None:
         spec=skin_component(spec,profile_from(look_profile,asset_root))
     frame=finite(frame,"frame");fps=finite(fps,"fps",positive=True)
     w,h=plane_size(spec);kind=spec.get("component",spec.get("type"))
     if not isinstance(kind,str) or kind not in COMPONENTS: raise ValueError(f"Unknown component: {kind}")
+    if kind in {"chapter_card","title_sting","end_card"}:
+        if not isinstance(spec.get("text"),str) or not spec["text"].strip(): raise ValueError(f"{kind} needs exact nonempty title text")
+        for field in ("subtitle","cta","chapter_label"):
+            if field in spec and not isinstance(spec[field],str): raise ValueError(f"{field} must be exact string copy")
     fs=spec.get("font_size",36)
     if type(fs) is not int or fs<=0: raise ValueError("font_size must be a positive integer")
     label=spec.get("label_size",max(12,round(fs*.55)))
@@ -285,6 +316,45 @@ def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None):
             text(number_text(value,spec)+str(spec.get("units","")),(p+i*band,max(p+title_h,top-label_h),band,label_h),size=label,align="center")
             text(item["label"],(p+i*band,baseline+8,band,label_h),size=label,align="center")
         canvas.info.update(values=values,baseline=0,maximum=ceiling)
+    elif kind=="chapter_card":
+        number=spec.get("chapter_number")
+        if not ((type(number)is int and number>0) or (isinstance(number,str) and number.strip())):
+            raise ValueError("chapter_card requires an exact chapter_number string or positive integer")
+        number_font=spec.get("numeral_font",spec.get("font",spec.get("fontpath")))
+        number_size=max(fs,round(fs*1.25));number_spec={"font":number_font,"font_size":number_size,"font_index":spec.get("font_index",0)}
+        number_metrics,_=load_font(number_spec,asset_root);header_h=sum(number_metrics.getmetrics())+8
+        number_w=max(fs*2.4,inner_w*.18)
+        text(spec.get("chapter_label","CHAPTER"),(p,p,inner_w-number_w-12,header_h),size=label)
+        text(str(number),(w-p-number_w,p,number_w,header_h),size=number_size,align="right",extra={"font":number_font})
+        rule_y=p+header_h+8
+        if needs_outline: draw.line((p,rule_y,p+inner_w*u,rule_y),fill=ink,width=line_width*3)
+        draw.line((p,rule_y,p+inner_w*u,rule_y),fill=accent,width=line_width)
+        subtitle=spec.get("subtitle","");footer=label_h+8 if subtitle else 0
+        text(spec.get("text",""),(p,rule_y+12,inner_w,h-p-rule_y-12-footer))
+        if subtitle: text(subtitle,(p,h-p-label_h,inner_w,label_h),size=label)
+        canvas.info["chapter_number"]=number
+    elif kind in {"title_sting","end_card"}:
+        require_logo=spec.get("require_logo",False)
+        if type(require_logo)is not bool: raise ValueError("require_logo must be boolean")
+        logo=spec.get("_profile_logo")
+        if require_logo and not logo: raise ValueError("This title requires an exact licensed logo in look_profile.json")
+        subtitle=spec.get("subtitle","");cta=spec.get("cta","") if kind=="end_card" else ""
+        footer=(label_h+8 if subtitle else 0)+(label_h+12 if cta else 0)
+        left=p;content_w=inner_w
+        if logo:
+            side=max(1,round(min(inner_h*.8,inner_w*.29)))
+            evidence=_logo_panel(canvas,spec,(p,p+(inner_h-side)/2,side,side),u,seed)
+            left=p+side+max(18,p*.75);content_w=w-p-left
+            canvas.info["logo_source"]=evidence
+        title_h=inner_h-footer-18
+        extra={key:spec[key] for key in ("words","highlight","reveal_words") if key in spec}
+        text(spec.get("text",""),(left,p,content_w,title_h),extra=extra)
+        rule_y=p+title_h+8
+        if needs_outline: draw.line((left,rule_y,left+content_w*u,rule_y),fill=ink,width=line_width*3)
+        draw.line((left,rule_y,left+content_w*u,rule_y),fill=accent,width=line_width)
+        if subtitle: text(subtitle,(left,rule_y+10,content_w,label_h),size=label)
+        if cta: text(cta,(left,h-p-label_h,content_w,label_h),size=label,color=accent_text)
+        canvas.info["title_system"]={"kind":kind,"exact_logo_present":bool(logo),"logo_policy":"Exact profile vector, unchanged RGB; material, placement and opacity are procedural. No mark is reconstructed from text."}
     if spec.get("_profile_bound"):
         apply_card_edge(canvas,spec,int(seed))
         canvas.info["profile_skin"]={key:spec[key] for key in ("paper_color","color","accent","font","label_font","numeral_font","paper_kind","surface","edge","grain_character","line_width","corner_radius","icon_style")}
@@ -293,4 +363,5 @@ def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None):
         canvas.info["sound_scope"]="Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline."
         canvas.info["graphic_contrast"]={"accent_preserved":spec["accent"],"ink_casing":needs_outline,"threshold":3,"casing_color":spec["color"] if needs_outline else None}
     canvas.info.update(component=kind,progress=u)
+    canvas.info["sound_event"]="graphic."+kind
     return canvas

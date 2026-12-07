@@ -25,6 +25,7 @@ COMPONENT_FONT_ROLES = {
     "quote_card": "text", "map_route": "text", "counter": "numerals",
     "timeline_bar": "text", "comparison_split": "display",
     "lower_third": "text", "data_chart": "numerals",
+    "chapter_card": "display", "title_sting": "display", "end_card": "display",
 }
 HIGHLIGHT_STYLES = {"swipe": "underline", "box": "block", "scale_pop": "scale", "glow": "glow"}
 
@@ -151,6 +152,9 @@ def skin_component(spec, profile):
     # role from this same profile instead of inventing a darker brand colour.
     out["accent_text"] = palette["primary_accent"] if _contrast(palette["primary_accent"], palette["paper"]) >= 4.5 else palette["paper_ink"]
     out["_accent_needs_outline"] = _contrast(palette["primary_accent"], palette["paper"]) < 3
+    logo = profile["brand"].get("logo") if isinstance(profile["brand"],dict) else None
+    out["_profile_logo"] = {**logo,"path":profile["_runtime"]["logo_path"]} if logo and profile["_runtime"].get("logo_path") else None
+    out["_logo_background"] = palette["base"]
     return out
 
 

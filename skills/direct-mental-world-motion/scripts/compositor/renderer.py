@@ -9,6 +9,7 @@ that explicit tolerance rather than claiming a floating-point image sampler.
 from __future__ import annotations
 from collections import OrderedDict
 from fractions import Fraction
+from functools import lru_cache
 import hashlib
 from io import BytesIO
 import json
@@ -30,7 +31,7 @@ from .profile_skin import (bind_scene, legacy_color, profile_assets,
 SCHEMA = "mental-world-compositor/1"
 TRANSITIONS = frozenset({"fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"})
 ROLES = frozenset({"background", "midground", "foreground", "atmosphere"})
-ANIMATED_COMPONENTS = frozenset({"counter", "map_route", "timeline_bar", "data_chart"})
+ANIMATED_COMPONENTS = frozenset({"counter", "map_route", "timeline_bar", "data_chart", "chapter_card", "title_sting", "end_card"})
 LAYER_DEFAULTS = {"x": 0, "y": 0, "scale": 1, "scale_x": 1, "scale_y": 1, "rotation": 0, "opacity": 1}
 CAMERA_DEFAULTS = {"x": 0, "y": 0, "z": 0, "zoom": 1, "rotation": 0, "focus_z": 0, "focus_blur": 0}
 
@@ -143,6 +144,13 @@ def open_local_image(path, size=None):
     path = Path(path)
     if path.suffix.lower() != ".svg":
         with Image.open(path) as opened: return ImageOps.exif_transpose(opened).convert("RGBA")
+    return _rasterize_svg(str(path.resolve()),tuple(size) if size else None,hashlib.sha256(path.read_bytes()).hexdigest()).copy()
+
+
+@lru_cache(maxsize=32)
+def _rasterize_svg(filename, size, source_sha256):
+    """Cache exact vector pixels, not their subsequently animated placement."""
+    path=Path(filename)
     from look_profile import validate_svg
     from media_tools import resolve_tool, tool_command
     validate_svg(path)
@@ -157,7 +165,9 @@ def open_local_image(path, size=None):
     if result.returncode:
         raise ValueError("Local FFmpeg/librsvg cannot rasterize the supplied exact SVG: " + result.stderr.decode(errors="replace")[-1200:])
     with Image.open(BytesIO(result.stdout)) as opened: image = opened.convert("RGBA")
-    image.info["vector_source"] = {"path": str(path), "sha256": hashlib.sha256(path.read_bytes()).hexdigest(), "renderer": "local FFmpeg/librsvg", "font_text_allowed": False}
+    if hashlib.sha256(path.read_bytes()).hexdigest()!=source_sha256:
+        raise ValueError("SVG source changed during local rasterization")
+    image.info["vector_source"] = {"path": str(path), "sha256": source_sha256, "renderer": "local FFmpeg/librsvg", "font_text_allowed": False}
     return image
 
 

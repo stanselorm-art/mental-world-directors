@@ -2,8 +2,8 @@
 """Render a complete local brand-board proof from look_profile.json.
 
 The board is an approval artifact, not approval itself. It includes original
-and numeric-graded palette patches, actual licensed font specimens, the nine
-native information components, a material strip, motion/sound settings and a
+and numeric-graded palette patches, actual licensed font specimens, all twelve
+native information/title components, a material strip, motion/sound settings and a
 thumbnail mock. No service, network, system-font fallback or downloaded asset
 is used. All rendered style is resolved from the same profile as a film.
 """
@@ -59,6 +59,9 @@ def component_samples():
         {"component":"comparison_split","left":{"label":"BEFORE","value":12},"right":{"label":"AFTER","value":42},"font_size":56},
         {"component":"lower_third","text":"Alex Morgan","subtitle":"Fictional project coordinator"},
         {"component":"data_chart","title":"SHARED OUTPUT / INDEX","data":[{"label":"A","value":12},{"label":"B","value":28},{"label":"C","value":42}],"max":50},
+        {"component":"chapter_card","chapter_number":"02","text":"Turning point","subtitle":"One decision. A wider effect."},
+        {"component":"title_sting","text":"A shared future","subtitle":"An original fictional film."},
+        {"component":"end_card","text":"Keep the future open","cta":"Explore the project"},
     ]
 
 
@@ -94,7 +97,8 @@ def thumbnail_mock(profile, size=(640,360), seed=17):
 
 def board_image(profile, *, seed=0):
     profile=profile_from(profile)
-    width,height=1800,2700; margin=84; gap=26; usable=width-2*margin
+    samples=component_samples(); extra_rows=max(0,(len(samples)+2)//3-3); extra_height=extra_rows*343
+    width,height=1800,2700+extra_height; margin=84; gap=26; usable=width-2*margin
     palette=profile["palette"]; skin=profile["component_skin"]
     canvas=Image.new("RGBA",(width,height),palette["base"]); draw=ImageDraw.Draw(canvas)
     regions=[]
@@ -121,16 +125,16 @@ def board_image(profile, *, seed=0):
     label(f"Top: original  ·  Bottom: numeric grade  ·  Original brand colours: max ΔE76 {drift['maximum_delta_e']:.2f} / limit 6",(margin,695,usable,45),22)
     label("02   EXACT LOCAL TYPOGRAPHY",(margin,765,usable,52),29,"display")
     tw=round((usable-2*gap)/3)
-    samples={"display":"Aa. Story takes shape.","text":"Details make the story.","numerals":"0123456789"}
+    type_samples={"display":"Aa. Story takes shape.","text":"Details make the story.","numerals":"0123456789"}
     for index,role in enumerate(("display","text","numerals")):
         x=margin+index*(tw+gap); font=profile["fonts"][role]
         label(role.upper()+" / "+font.get("family",Path(font["path"]).stem),(x,835,tw,45),20)
-        label(samples[role],(x,887,tw,85),48,role)
+        label(type_samples[role],(x,887,tw,85),48,role)
         label(font["license"]+" · actual supplied font file",(x,979,tw,38),18)
     divider(1044)
     label("03   INFORMATION COMPONENTS / SAME CONTENT, BRAND SKIN",(margin,1068,usable,55),29,"display")
     cards=[]; cell_w=round((usable-gap*2)/3); cell_h=277
-    for index,item in enumerate(component_samples()):
+    for index,item in enumerate(samples):
         row,col=divmod(index,3); x=margin+col*(cell_w+gap); y=1143+row*343
         label(f"{index+1:02d}  "+item["component"].replace("_"," ").upper(),(x,y,cell_w,40),18)
         spec={"size":[cell_w,cell_h],"font_size":32,"label_size":18,"start_frame":0,"end_frame":61,**item}
@@ -139,22 +143,22 @@ def board_image(profile, *, seed=0):
         finished=finish_frame(back.convert("RGB"),profile["finishing"],frame=60,seed=seed+index)
         canvas.alpha_composite(finished.convert("RGBA"),(x,y+48))
         cards.append({"component":item["component"],"box":[x,y+48,cell_w,cell_h],"sha256":hashlib.sha256(finished.tobytes()).hexdigest(),"source_metadata":part.info})
-    label("04   MATERIAL + PACKAGING",(margin,2188,usable,55),29,"display")
+    label("04   MATERIAL + PACKAGING",(margin,2188+extra_height,usable,55),29,"display")
     material_spec=skin_component({"component":"document_callout","size":[760,120]},profile)
     material=material_plane((760,120),material_spec,seed+40)
     apply_card_edge(material,material_spec,seed+40)
-    canvas.alpha_composite(material,(margin,2260))
-    label(profile["textures"]["paper_kind"]+" / "+profile["textures"]["surface"]+" / "+profile["textures"]["edge"]+" edge / "+profile["textures"]["grain_character"]+" grain",(margin,2393,760,44),22)
+    canvas.alpha_composite(material,(margin,2260+extra_height))
+    label(profile["textures"]["paper_kind"]+" / "+profile["textures"]["surface"]+" / "+profile["textures"]["edge"]+" edge / "+profile["textures"]["grain_character"]+" grain",(margin,2393+extra_height,760,44),22)
     motion=profile["motion"]; sound=profile["sound"]
     easing="custom Bézier" if isinstance(motion["easing"],list) else motion["easing"].replace("ease_","").replace("_"," ")
-    label(f"MOTION  {easing} · speed {motion['speed']:g} · overshoot {motion['overshoot']:g}",(margin,2450,780,55),20)
+    label(f"MOTION  {easing} · speed {motion['speed']:g} · overshoot {motion['overshoot']:g}",(margin,2450+extra_height,780,55),20)
     sound_summary=(f"{sound['genre']} / {sound['timbre']} / {sound['reverb_space']} / {sound['bpm']:g} BPM" if "genre" in sound else sound.get("identity","Profile-defined local sound"))
     if isinstance(sound_summary,(dict,list)): sound_summary=json.dumps(sound_summary,ensure_ascii=False)
-    label("SOUND  "+str(sound_summary),(margin,2507,780,55),20)
+    label("SOUND  "+str(sound_summary),(margin,2507+extra_height,780,55),20)
     thumb=thumbnail_mock(profile,(640,360),seed+50)
-    canvas.alpha_composite(thumb.convert("RGBA"),(width-margin-640,2250))
-    label("THUMBNAIL MOCK / THREE WORDS",(width-margin-640,2614,640,34),18)
-    label("Review the look before production. This board does not certify editorial quality or human approval.",(margin,2635,920,44),18)
+    canvas.alpha_composite(thumb.convert("RGBA"),(width-margin-640,2250+extra_height))
+    label("THUMBNAIL MOCK / THREE WORDS",(width-margin-640,2614+extra_height,640,34),18)
+    label("Review the look before production. This board does not certify editorial quality or human approval.",(margin,2635+extra_height,920,44),18)
     metadata={"schema":"documentary-brand-board/1","size":[width,height],"brand":profile["brand"],"profile":profile_evidence(profile),"swatches":swatches,"grade_measurement":drift,"components":cards,"type_regions":regions,"thumbnail_sha256":hashlib.sha256(thumb.tobytes()).hexdigest(),"approval":"pending_human_review","scope":"Components and thumbnail use the real profile finishing stack. Swatch comparison isolates numeric grade. The board is not an approval record."}
     return canvas.convert("RGB"),metadata
 

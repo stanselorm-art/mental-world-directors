@@ -135,7 +135,7 @@ class ProfilePixelTests(unittest.TestCase):
 
     def test_board_uses_every_component_exact_font_and_graded_swatches(self):
         image,report=board_image(self.profile,seed=22)
-        self.assertEqual(image.size,(1800,2700))
+        self.assertEqual(image.size,(1800,3043))
         self.assertEqual({row["component"] for row in report["components"]},COMPONENTS)
         paths=set(self.profile["_runtime"]["fonts"].values())
         self.assertEqual({row["font_path"] for row in report["type_regions"]},paths)

@@ -34,6 +34,7 @@ Use schema **`mental-world-compositor/1`**. All asset paths resolve from the sce
 | Top-level field | Contract |
 |---|---|
 | `schema` | Exact schema identifier. |
+| `look_profile` | Local `documentary-look-profile/1` JSON path, relative to the scene. Required for Documentary Grade brand work; see the binding rule below. |
 | `width`, `height` | Positive integer master dimensions; H.264 4:2:0 export requires even dimensions. |
 | `fps` | Positive integer, decimal or exact rational string, such as `"30000/1001"`. |
 | `total_frames` | Positive integer count; the final output frame is `total_frames - 1`. |
@@ -44,6 +45,19 @@ Use schema **`mental-world-compositor/1`**. All asset paths resolve from the sce
 | `finishing` | Explicit overrides of the recorded finishing defaults. |
 | `shots` | Nonempty ordered list, covering `[0, total_frames)` exactly once. |
 | `transitions` | Exactly `len(shots) - 1` adjacent handoff records. |
+
+When `look_profile` is present, its validated palette, exact fonts, materials,
+motion/easing, component skin, sound metadata and finishing override scene
+styling. All content, quantitative values, cue frames, camera geometry and the
+six transition meanings remain authored. `fill_role`, `stroke_role` and
+`color_role` may select an existing palette role; `font_role` selects display,
+text or numerals. Every supplied font/notice, original logo, LUT, chart, profile
+and schema is bound into the resume fingerprint. Brand progress curves change
+velocity inside approved intervals; their endpoints and stressed-word cuts do
+not move. Overshoot is spatial only; opacity and factual data stay bounded.
+Profile mode retains 3–5 temporal samples and a half-frame shutter. The numeric
+defaults described elsewhere in this reference remain the legacy no-profile
+behavior; they do not define a branded film's look.
 
 Each shot needs a unique `id`, integer `start_frame`, exclusive `end_frame`, a `camera` object and `layers`. Every shot must contain the roles **`background`**, **`midground`**, **`foreground`** and **`atmosphere`**. Several layers may share a role, but layer IDs must be unique within the shot. Store authored meanings and hero identity beside these fields; the renderer cannot infer whether a background expresses the world or a midground actually explains the message.
 
@@ -103,13 +117,21 @@ Common layer properties are `id`, `role`, `kind`, `z`, transform values, `keyfra
 
 | `kind` | Source fields |
 |---|---|
-| `image` | Local `path`; optional `size:[w,h]` and `fit:"contain"`, `"cover"` or `"stretch"`. EXIF orientation is applied. Preserve the intended aspect ratio. |
+| `image` | Local `path`, or `asset_role:"brand_logo"` to bind the exact profile vector; optional `size:[w,h]` and `fit:"contain"`, `"cover"` or `"stretch"`. EXIF orientation is applied. Preserve the intended aspect ratio. |
 | `shape` | `size` plus one shape or a `primitives` array. Supported shapes: rectangle/rect, rounded_rectangle, circle/ellipse, line, polygon, arc. Use `box`, `points`, `fill`, `stroke`, `stroke_width`, `radius`, `start`, `end` as appropriate. |
 | `texture` | `texture` family, `size`, integer `seed`, `options`, and `animated:true` for frame-varying atmosphere. |
 | `text` | Exact-font fields in the next section. |
 | `component` | `component` name and its explicit data fields. |
 
 Shape `box` coordinates are local `[left,top,right,bottom]`; polygon `points` are local `[x,y]` pairs. Lines accept the Pillow line coordinate form. An opaque fill is the default, so specify an alpha-zero fill for a ring with only a stroke. Images are converted to RGBA; this operation is not an ICC color-management workflow. Prepare photographs in the project's intended sRGB working space before compositing.
+
+A brand-logo image layer may omit `path`: the profile supplies its exact licensed
+SVG. Standalone SVGs are rasterized with the already available local FFmpeg
+`librsvg` decoder. The validator rejects external resources, active content and
+live SVG font text. The renderer preserves source bytes and records their hash;
+it never reconstructs or recolors a mark. Native rasterization is cached by
+source hash and requested size. The FFmpeg binary hash is also included in
+picture fingerprints when SVG assets are present.
 
 Textures are `paper`, `card`, `halftone`, `grain`, `dust`, `scratches`, and `light_leak`. Common options include `color`/`base_color`, `opacity` and `strength`. Halftone has `spacing`, `radius`, `angle`, `dot_color`; particles have `count`, `velocity`, `radius`/`width`, `blur`; light leaks use normalized `center`/`radius` and pixel `drift_px_per_frame`. Paper/card surfaces stay stable; grain evolves per global frame, and particles retain seeded identity while drifting.
 
@@ -152,7 +174,7 @@ The following text plane highlights the exact word `record` at global frame 108.
 }
 ```
 
-Highlight styles are `underline`, `block`, and `scale`. Underline `width` is thickness in source pixels (`thickness` is also accepted). Blocks can use `padding` and `text_color`. Scale emphasis uses `amount` in `[0,0.25]` and decays through the word window; reserve enough plane padding for its largest state. Cues are animation inputs, not evidence of audio alignment. Keep the original alignment method, audio hash and scheduled ±2-frame comparison in the project. The typography diagnostics report word boxes, visible/highlighted state, loaded font identity and minimum read-hold seconds.
+Highlight styles are `underline`, `block`, `scale` and `glow`. Underline `width` is thickness in source pixels (`thickness` is also accepted). Blocks can use `padding` and `text_color`. Scale emphasis uses `amount` in `[0,0.25]` and decays through the word window; reserve enough plane padding for its largest state. Glow uses a bounded local blur of the actual glyph alpha. Profile styles `swipe`, `box`, `scale_pop` and `glow` map to these actual implementations with profile colors. Cues are animation inputs, not evidence of audio alignment. Keep the original alignment method, audio hash and scheduled ±2-frame comparison in the project. The typography diagnostics report word boxes, visible/highlighted state, loaded font identity and minimum read-hold seconds.
 
 ### Reusable graphics
 
@@ -169,6 +191,16 @@ Each component uses `kind:"component"`, `component`, `size`, `font`, `font_size`
 | `comparison_split` | `left,right` objects with `label` and `text` or `value`; optional `units`, `decimals` | Use comparable units and source periods. |
 | `lower_third` | `text`, `subtitle` | Check its real transformed bounds against format-specific safe areas. |
 | `data_chart` | `data:[{"label":"A","value":2}]`, optional `title`, `max`, `units`, `decimals` | This implementation is a nonnegative zero-baseline bar chart; its maximum cannot crop supplied values. |
+| `chapter_card` | Required exact `chapter_number` string or positive integer and nonempty `text`; optional `chapter_label` (default `CHAPTER`) and `subtitle` | Native display/text/numeral roles and revealed rule; chronology comes from the approved script. |
+| `title_sting` | Required nonempty `text`, optional `subtitle`, boolean `require_logo` | Exact supplied profile SVG settles on a profile-base tile. Without a logo, render typography only or refuse when `require_logo:true`. |
+| `end_card` | Required nonempty `text`, optional `subtitle`, `cta`, boolean `require_logo` | Same exact-vector policy, bounded profile motion and a readable final hold. No URL or identity is invented. |
+
+The three title-system components settle at `end_frame - 1`, then hold; these
+timing fields do not hide the plane. Use explicit shorter reveal windows inside
+short title or end-card shots. See [chapter-and-title-system.md](chapter-and-title-system.md)
+for complete examples, original sting construction, exact-logo evidence,
+lower-third placement and sound intentions. Every profile component records its
+`graphic.*` event and profile sound settings for the shared placement map.
 
 SVG curves are flattened locally, then revealed by arc length. Separate subpaths remain separate; no false connector is drawn between them. GeoJSON latitude direction is flipped by default; generic SVG/point y is not. The renderer is not a geographic projection engine. Use correctly projected supplied coordinates, or clearly identify a fictional diagram.
 
