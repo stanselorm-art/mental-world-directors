@@ -216,11 +216,15 @@ def repair_style(profile, *, contrast_target=4.7):
     """
     changes = []
     for front, back in CONTRAST_PAIRS:
-        result, record = tint_for_contrast(profile["palette"][front], profile["palette"][back], contrast_target)
+        background = profile["palette"][back]
+        achievable = max(contrast_ratio("#000000", background), contrast_ratio("#FFFFFF", background))
+        target = contrast_target if achievable >= contrast_target else 4.5
+        result, record = tint_for_contrast(profile["palette"][front], background, target)
         if record:
             pointer = "/palette/" + front
             profile["palette"][front] = result
             record["pointer"] = pointer
+            record["requested_headroom"] = contrast_target
             record["reason"] = "Readable text role; the exact supplied brand colour remains in the protected originals"
             changes.append(record)
             _mark(profile, pointer, record["reason"])

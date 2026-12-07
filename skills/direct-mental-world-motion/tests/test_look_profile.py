@@ -116,6 +116,14 @@ class LookProfileTests(unittest.TestCase):
         self.assertLess(delta["quantized_hue_delta_degrees"], 2)
         self.assertNotEqual(before, after)
 
+    def test_mid_luminance_accent_uses_real_minimum_when_headroom_is_impossible(self):
+        kit = {"name": "Midtone", "fictional": True, "palette": {"primary_accent": "#757575", "accent_ink": "#757575"}}
+        profile = build_profile(kit, output=self.output)
+        self.assertGreaterEqual(contrast_ratio(profile["palette"]["accent_ink"], profile["palette"]["primary_accent"]), 4.5)
+        adjustment = next(row for row in profile["adjustments"] if row.get("pointer") == "/palette/accent_ink")
+        self.assertEqual(adjustment["minimum"], 4.5)
+        self.assertTrue(load_profile(self.output))
+
     def test_no_grain_override_is_clamped_and_full_reason_retained(self):
         profile = build_profile(output=self.output, overrides=[{"pointer": "/finishing/grain/strength", "value": 0, "reason": "User asked for a very clean image"}])
         self.assertEqual(profile["finishing"]["grain"]["strength"], .005)

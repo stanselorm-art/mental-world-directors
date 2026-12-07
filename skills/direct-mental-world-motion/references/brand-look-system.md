@@ -142,7 +142,7 @@ The three primary reading pairs are `ink/base`, `paper_ink/paper` and `accent_in
 
 Repair changes **HSL lightness only**, preserving float hue and saturation before quantization. It searches the full lightness interval and selects the nearest passing tint. The adjustment records original and derived hex, background, contrast before/after, hue, saturation, lightness delta and the actual hue error introduced by 8-bit rounding. A saturated approved swatch is not relabelled as the repaired tint: the original remains in `brand_colors` and the original-kit snapshot.
 
-The builder aims at 4.7:1 before grading, then verifies 4.5:1 after the numeric and actual LUT routes. It reduces grade strength if necessary. This protects flat role pairs; final spatial effects, images, local lighting and text at motion extremes still require real-frame inspection.
+The builder aims at 4.7:1 before grading, then verifies 4.5:1 after the numeric and actual LUT routes. A mid-luminance background can make 4.7:1 physically unattainable even with black or white ink; that case uses the actual 4.5:1 craft minimum and records the limited headroom. It reduces grade strength if necessary. This protects flat role pairs; final spatial effects, images, local lighting and text at motion extremes still require real-frame inspection.
 
 ### Typography and rights
 
