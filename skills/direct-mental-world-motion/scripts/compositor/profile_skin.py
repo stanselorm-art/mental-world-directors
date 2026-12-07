@@ -294,13 +294,24 @@ def bind_scene(scene, asset_root):
                     item["stroke_width"] = skin["line_width"]
                     if item.get("shape") == "rounded_rectangle": item["radius"] = skin["corner_radius"]
             if "surface_texture" in layer:
-                layer["surface_texture"] = {"kind": "card" if profile["textures"]["paper_kind"] == "glossy" else "paper", "options": {"strength": profile["textures"]["strength"]}}
+                layer["surface_texture"] = {"kind": "card" if profile["textures"]["paper_kind"] == "glossy" else "paper", "options": {"strength": profile["textures"]["strength"]}, "profile_material": {**profile["textures"], "paper_color": legacy_color("neutral_modulation"), "texture_strength": profile["textures"]["strength"]}}
             effects = layer.get("effects", {})
-            shadow = layer.get("shadow", effects.get("shadow"))
-            if shadow:
-                shadow.update(color=palette["base"], opacity=skin["shadow_opacity"])
-            if effects.get("glow"):
-                effects["glow"].update(color=palette["primary_accent"])
+            if not isinstance(effects, dict): raise ValueError("effects must be an object")
+            for shadow in (layer.get("shadow"), effects.get("shadow")):
+                if shadow:
+                    if not isinstance(shadow, dict): raise ValueError("shadow must be an effect object")
+                    shadow.update(color=palette["base"], opacity=skin["shadow_opacity"])
+            for name in ("glow", "outer_glow", "inner_glow", "rim_light"):
+                effect = effects.get(name)
+                if effect:
+                    if not isinstance(effect, dict): raise ValueError(f"{name} must be an effect object")
+                    effect["color"] = palette["ink" if name == "rim_light" else "primary_accent"]
+            mask = layer.get("mask")
+            has_torn_mask = isinstance(mask, dict) and mask.get("kind") == "torn_paper"
+            if has_torn_mask or effects.get("torn_paper"):
+                if has_torn_mask: layer.pop("mask")
+                effects.pop("torn_paper", None)
+                layer["_profile_edge"] = {"edge": profile["textures"]["edge"], "corner_radius": skin["corner_radius"], "line_width": skin["line_width"]}
             layer["_profile_motion"] = deepcopy(profile["motion"])
             layer["easing"] = profile["motion"]["easing"]
             for row in layer.get("keyframes", []): row["easing"] = profile["motion"]["easing"]

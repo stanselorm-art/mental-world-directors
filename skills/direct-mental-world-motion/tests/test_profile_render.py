@@ -209,6 +209,26 @@ class ProfileIntegrationTests(unittest.TestCase):
                 fingerprint(self.scene,self.scene_path.parent,1,3)
             path.write_bytes(original)
 
+    def test_effect_aliases_and_procedural_edges_obey_profile(self):
+        scene=deepcopy(self.scene);layer=scene["shots"][0]["layers"][1]
+        layer.update(shape="rectangle",size=[90,60],surface_texture={"kind":"halftone","options":{"strength":.5}},mask={"kind":"torn_paper","options":{"margin":15,"roughness":10}})
+        layer["effects"]={name:{"color":"#FF0000","radius":2,"opacity":.4} for name in ("glow","outer_glow","inner_glow","rim_light","shadow")}
+        layer["effects"]["torn_paper"]={"margin":15,"roughness":10}
+        renderer=Renderer(scene,self.scene_path.parent);actual=renderer.scene["shots"][0]["layers"][1];profile=renderer.profile
+        self.assertNotIn("mask",actual);self.assertNotIn("torn_paper",actual["effects"])
+        self.assertEqual(actual["_profile_edge"]["edge"],profile["textures"]["edge"])
+        self.assertEqual(actual["surface_texture"]["profile_material"]["surface"],profile["textures"]["surface"])
+        for name in ("glow","outer_glow","inner_glow"):
+            self.assertEqual(actual["effects"][name]["color"],profile["palette"]["primary_accent"])
+        self.assertEqual(actual["effects"]["rim_light"]["color"],profile["palette"]["ink"])
+        self.assertEqual(actual["effects"]["shadow"]["color"],profile["palette"]["base"])
+        pixels=np.asarray(renderer.source(actual,0))
+        self.assertFalse(np.any(pixels[...,0].astype(int)>pixels[...,1].astype(int)+2))
+        # A clean profile removes the old procedural 15px tear; its actual
+        # silhouette still reaches this interior pixel beside the corner.
+        plain=deepcopy(actual);plain.pop("effects");plain.pop("surface_texture")
+        self.assertEqual(renderer.source(plain,0).getpixel((6,6))[3],255)
+
     def test_manifest_records_effective_profile_finish_and_fixed_blur(self):
         report=render_project(self.scene_path,self.root/"render",end=1)
         settings=json.loads((self.root/"render"/"finishing.json").read_text())

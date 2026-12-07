@@ -25,7 +25,7 @@ from .typography import render_type
 from .components import render_component
 from .finishing import finish_frame, brand_drift
 from .profile_skin import (bind_scene, legacy_color, profile_assets,
-                           profile_keyframes, material_plane, motion_progress)
+                           profile_keyframes, material_plane, motion_progress, apply_card_edge)
 
 SCHEMA = "mental-world-compositor/1"
 TRANSITIONS = frozenset({"fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"})
@@ -325,7 +325,7 @@ class Renderer:
         surface = layer.get("surface_texture")
         if surface:
             if not isinstance(surface, dict) or surface.get("kind", "paper") not in {"paper", "card", "halftone"}: raise ValueError("surface_texture needs a paper, card or halftone object")
-            tex = texture(surface.get("kind", "paper"), image.size, seed=surface.get("seed", layer.get("seed", 0)), options={**surface.get("options", {}), "color": legacy_color("neutral_modulation")})
+            tex = (material_plane(image.size, surface["profile_material"], surface.get("seed",layer.get("seed",0))) if "profile_material" in surface else texture(surface.get("kind", "paper"), image.size, seed=surface.get("seed", layer.get("seed", 0)), options={**surface.get("options", {}), "color": legacy_color("neutral_modulation")}))
             modulation = np.clip(np.asarray(tex.convert("L"), dtype=np.float32)/128, .92, 1.08)
             a = np.asarray(image.convert("RGBA")).copy(); a[..., :3] = np.uint8(np.rint(np.clip(a[..., :3]*modulation[..., None], 0, 255)))
             image = Image.fromarray(a, "RGBA"); metadata["surface_texture"] = surface
@@ -337,6 +337,8 @@ class Renderer:
                 if not path: raise ValueError("Mask needs a local path or torn_paper kind")
                 with Image.open(self.root/path) as opened: alpha = opened.convert("L").resize(image.size, Image.Resampling.LANCZOS)
             image.putalpha(Image.fromarray(np.uint8(np.rint(np.asarray(image.getchannel("A"), dtype=np.float32)*np.asarray(alpha)/255)), "L"))
+        if "_profile_edge" in layer:
+            apply_card_edge(image,layer["_profile_edge"],layer.get("seed",self.scene.get("seed",0)))
         effects = dict(layer.get("effects", {}))
         if layer.get("shadow"): effects["shadow"] = layer["shadow"]
         if effects: image = apply_layer_effects(image, effects)
