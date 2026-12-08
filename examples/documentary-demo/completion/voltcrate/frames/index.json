@@ -1,0 +1,155 @@
+{
+  "schema": "documentary-demo-showcase/1",
+  "status": "extracted_only",
+  "source": {
+    "movie": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/finish/dd721e16bec76a37dc1b/attempt-rnbjklbr/film.mp4",
+    "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+    "ledger": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/ledger/5c08d71bef6c774e1874/attempt-il9f3j7h/shot-ledger.json",
+    "ledger_sha256": "2c4ad1f115182480adda7fe6fc3146a725a8acdf5640ee0a917d49dbd73c80c3"
+  },
+  "fps": "24",
+  "total_frames": 1444,
+  "native_size": [
+    1920,
+    1080
+  ],
+  "requested_frames": [
+    20,
+    204,
+    240,
+    638,
+    810,
+    1000,
+    1427
+  ],
+  "decoded_frames": 1444,
+  "frames": [
+    {
+      "frame": 20,
+      "path": "frame_000020.png",
+      "sha256": "3d87d886f50caa6a40632203b3238eed59592fd18d3241758ab844698f6b12c3",
+      "size_bytes": 1824558,
+      "width": 1920,
+      "height": 1080,
+      "pts": 10240
+    },
+    {
+      "frame": 204,
+      "path": "frame_000204.png",
+      "sha256": "2ca5bc32fb4176711690d63b6ce685cf1c0bd39cb8bdc26ddf4a263319000920",
+      "size_bytes": 2167354,
+      "width": 1920,
+      "height": 1080,
+      "pts": 104448
+    },
+    {
+      "frame": 240,
+      "path": "frame_000240.png",
+      "sha256": "653bb047a40ec70e32c02f148a72553268fc453c00fedc1a7900cb14996c9fe5",
+      "size_bytes": 1965089,
+      "width": 1920,
+      "height": 1080,
+      "pts": 122880
+    },
+    {
+      "frame": 638,
+      "path": "frame_000638.png",
+      "sha256": "5abaea8e40b82fbde7fc07540b52b32031f912b7c82bd2f85d94d43e408dd5f5",
+      "size_bytes": 2022736,
+      "width": 1920,
+      "height": 1080,
+      "pts": 326656
+    },
+    {
+      "frame": 810,
+      "path": "frame_000810.png",
+      "sha256": "381a85a1004e3e969a36abbb8b84097977ae82a988fa0b81ca9a36f921375812",
+      "size_bytes": 1864191,
+      "width": 1920,
+      "height": 1080,
+      "pts": 414720
+    },
+    {
+      "frame": 1000,
+      "path": "frame_001000.png",
+      "sha256": "8041a38276dda239c72717607e6227929a61bb37f15ec428a0be0580721501fa",
+      "size_bytes": 1888608,
+      "width": 1920,
+      "height": 1080,
+      "pts": 512000
+    },
+    {
+      "frame": 1427,
+      "path": "frame_001427.png",
+      "sha256": "2db42778b4c3b77f4bffa720e8d769828d71473883fc0ed94ddba6f5b193fe09",
+      "size_bytes": 1938847,
+      "width": 1920,
+      "height": 1080,
+      "pts": 730624
+    }
+  ],
+  "context": {
+    "project_state_sha256": "d4fdaeccb0736cba9bcacde6822c448b44960f18f314bf8451d825cac7421af5",
+    "profile_sha256": "a8315367daa7c0216b70338c26f1e66f55c97acb8650f32288b330a7f61e7031"
+  },
+  "method": "Fresh full sequential decode of the final movie; select(n), exact PTS audit, no seek, crop, scale or re-render",
+  "scope": "Verified files and measurements do not establish visual, listening, factual or artistic acceptance.",
+  "output": "/workspace/scratch/88533087315f/documentary-final/deliverables/comparison/right",
+  "evidence": [
+    {
+      "path": "commands.json",
+      "sha256": "b36e47d6524e52a08e6e4f2dc8017a6482f08a0d6f62cbd298f439261ef2ac2d",
+      "size_bytes": 1293
+    },
+    {
+      "path": "decode-audit.json",
+      "sha256": "12aaf1cd55b81ded393413aba186e2b274b89dbc04e0c636b03377cce332e1d8",
+      "size_bytes": 127135
+    },
+    {
+      "path": "decode.log",
+      "sha256": "949fa7550231d73ae4f88feb3b1920ebde2926529f69563820888fa33db10381",
+      "size_bytes": 411684
+    },
+    {
+      "path": "frame_000020.png",
+      "sha256": "3d87d886f50caa6a40632203b3238eed59592fd18d3241758ab844698f6b12c3",
+      "size_bytes": 1824558
+    },
+    {
+      "path": "frame_000204.png",
+      "sha256": "2ca5bc32fb4176711690d63b6ce685cf1c0bd39cb8bdc26ddf4a263319000920",
+      "size_bytes": 2167354
+    },
+    {
+      "path": "frame_000240.png",
+      "sha256": "653bb047a40ec70e32c02f148a72553268fc453c00fedc1a7900cb14996c9fe5",
+      "size_bytes": 1965089
+    },
+    {
+      "path": "frame_000638.png",
+      "sha256": "5abaea8e40b82fbde7fc07540b52b32031f912b7c82bd2f85d94d43e408dd5f5",
+      "size_bytes": 2022736
+    },
+    {
+      "path": "frame_000810.png",
+      "sha256": "381a85a1004e3e969a36abbb8b84097977ae82a988fa0b81ca9a36f921375812",
+      "size_bytes": 1864191
+    },
+    {
+      "path": "frame_001000.png",
+      "sha256": "8041a38276dda239c72717607e6227929a61bb37f15ec428a0be0580721501fa",
+      "size_bytes": 1888608
+    },
+    {
+      "path": "frame_001427.png",
+      "sha256": "2db42778b4c3b77f4bffa720e8d769828d71473883fc0ed94ddba6f5b193fe09",
+      "size_bytes": 1938847
+    },
+    {
+      "path": "probe.json",
+      "sha256": "751999dddcd4839f58e422aa05348e1137bb036602e02667560bff1bf1bab9c1",
+      "size_bytes": 2903
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "supersedes": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-native-spot-journal-01.json",
+    "sha256": "a8d348c7c1ffce8917ff310b146b856ded97a1c1f9245375dd411b22b84e62e3",
+    "frame": 389,
+    "claim": "The slash and initial FI were absent from the disclosure."
+  },
+  "reason": "That initial observation was not reproducible when A389 was reopened alone. It was an inspection/display inconsistency, not established missing source pixels. A388 and A390 were also reopened separately. A read-only pixel/OCR recheck confirms the complete disclosure in all three unchanged PNGs.",
+  "single_image_reopened_frames": [
+    389,
+    388,
+    390
+  ],
+  "pixel_evidence": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-disclosure-pixel-recheck.json",
+    "sha256": "0a13cb2fb869878b6a08c4e01ae8c24516ade826477e833b19f7a55503551431"
+  },
+  "corrected_observation": "Frame389 retains the complete ASTER RELAY / FICTIONAL STORY disclosure. The source PNG has unchanged SHA256 d967bcff9d940498443e72d2c8a740d7c054eb35e392b92f1baee9bb616db8f9. The initial missing-glyph failure is retracted; no source image or production output was modified.",
+  "no_verified_disclosure_defect": true
+}

@@ -1,0 +1,10 @@
+{
+  "integrated_lufs": -14.0,
+  "loudness_range_lu": 1.4,
+  "true_peak_dbtp": -2.8,
+  "meter": "FFmpeg ebur128 peak=true",
+  "report_resolution_db": 0.1,
+  "true_peak_upper_bound_dbtp": -2.75,
+  "passed": true,
+  "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845"
+}

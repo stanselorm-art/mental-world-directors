@@ -244,6 +244,8 @@ Both creator versions use the same original props, script, voice and editorial w
 
 See [SOURCE_NOTES.md](SOURCE_NOTES.md) for pinned upstream revisions, retained licence notices, adoption boundaries, reference-only sources and entries explicitly not used.
 
+The [current completion report](examples/documentary-demo/completion/COMPLETION.md) records the two finished brand films, an actual local Blender version, 803 passing code checks plus two metadata validations, fresh audio measurements, and the complete selected-frame reviews. Both brand films pass their stated sampled-frame design checks; below-target material/entry polish and unverified continuous playback/listening prevent an overall Documentary Grade certificate. The report preserves historical findings and explicit review corrections. The public packet retains exact compact reports and clearly labelled navigation previews; full-resolution films, PNGs, profile snapshots and large review records remain in the separately delivered verified archives. The [external-evidence inventory](examples/documentary-demo/completion/external-evidence.json) records the omitted file identities and links the exact-copy and preview manifests. JPEG previews do not extend the original native-frame review or certify craft.
+
 The demo's [comparison and export guide](examples/documentary-demo/README.md#compare-and-export-the-completed-movies) explains exact final-movie frame selection, source/checkpoint verification, independent ZIP parts for stems and generated editable assets, and the separate path-only portable scene. Native review observations can be bound to the unchanged final design gate; missing inspection never creates a passing rubric score.
 
 ## Run the checks

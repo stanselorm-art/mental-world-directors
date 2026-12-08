@@ -1,0 +1,514 @@
+{
+  "schema": "documentary-final-profile-comparison/1",
+  "source_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+  "scope": "Exact produced profile values, not a perceptual judgment of movie or sound. Grade figures are grade-only patch measurements.",
+  "profiles": [
+    {
+      "brand": "northvale",
+      "profile": {
+        "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/brand_look/854a63789fdca024c834/attempt-sjtnppvp/direction/look_profile.json",
+        "sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474"
+      },
+      "palette": {
+        "base": "#0C2923",
+        "ink": "#F5EDD5",
+        "primary_accent": "#C7A55B",
+        "secondary_accent": "#AAB59B",
+        "warning": "#AF5D4B",
+        "paper": "#EBDFC4",
+        "paper_ink": "#183A30",
+        "accent_ink": "#0C2923"
+      },
+      "fonts": {
+        "display": {
+          "family": "Yrsa",
+          "style": "Bold",
+          "license": "OFL-1.1",
+          "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+          "license_sha256": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca"
+        },
+        "text": {
+          "family": "Lato",
+          "style": "Regular",
+          "license": "OFL-1.1",
+          "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+          "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97"
+        },
+        "numerals": {
+          "family": "Yrsa",
+          "style": "Bold",
+          "license": "OFL-1.1",
+          "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+          "license_sha256": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca"
+        }
+      },
+      "textures": {
+        "paper_kind": "parchment",
+        "surface": "velvet",
+        "edge": "clean",
+        "grain_character": "fine",
+        "strength": 0.035
+      },
+      "motion": {
+        "easing": "ease_in_out_quint",
+        "overshoot": 0,
+        "speed": 0.75,
+        "highlight_style": "swipe",
+        "transition_seconds": 0.5
+      },
+      "transitions": [
+        "dissolve",
+        "foreground_match_cut",
+        "fade"
+      ],
+      "finishing": {
+        "grade": {
+          "lift": [
+            -0.0027349577324714547,
+            -0.0027349577324714547,
+            -0.0027349577324714547
+          ],
+          "gamma": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "gain": [
+            1.0055,
+            1.0055,
+            1.0055
+          ],
+          "saturation": 0.9934,
+          "shadow_tint": [
+            -0.0003478805647058824,
+            0.00010247237647058823,
+            9.295905882352943e-06
+          ],
+          "highlight_tint": [
+            0.00017700734117647024,
+            -9.345600000000113e-06,
+            -0.0004286397176470587
+          ]
+        },
+        "bloom": {
+          "threshold": 0.86,
+          "radius": 6,
+          "strength": 0.04
+        },
+        "halation": {
+          "radius": 6,
+          "strength": 0.025,
+          "color": "#C7A55B"
+        },
+        "vignette": {
+          "strength": 0.14,
+          "roundness": 1.5
+        },
+        "grain": {
+          "strength": 0.006,
+          "size": 0.8,
+          "luminance_weight": 0.7
+        },
+        "aberration_px": 0,
+        "light_leak": null,
+        "dust": null,
+        "scratches": null,
+        "sharpen": {
+          "radius": 0.7,
+          "percent": 15,
+          "threshold": 2
+        },
+        "denoise": 0,
+        "delivery_scale": 1
+      },
+      "sound": {
+        "genre": "chamber documentary score",
+        "instruments": [
+          "bowed strings",
+          "felt piano",
+          "wood percussion"
+        ],
+        "timbre": "organic",
+        "reverb_space": "small hall",
+        "bpm": 100,
+        "voice_gain_db": 0,
+        "music_gain_db": -17,
+        "sfx_gain_db": -5,
+        "ambience_gain_db": -24,
+        "sfx_brightness": 0.3,
+        "sfx_pitch": 0.85,
+        "reverb_delay_ms": 74,
+        "reverb_decay": 0.22,
+        "score_density": 0.35,
+        "sting_notes": [
+          0,
+          7,
+          12,
+          4
+        ],
+        "rhythm_division": 1,
+        "sfx_parameters": {
+          "paper_rustle": {
+            "brightness": 0.35
+          },
+          "mechanical_click": {
+            "frequency": 1200
+          }
+        }
+      },
+      "grade": {
+        "maximum_numeric_delta_e": 0.8386311258980725,
+        "maximum_cube_delta_e": 0.7361044482412257,
+        "threshold": 6,
+        "numeric_passed": true,
+        "cube_passed": true,
+        "lut_sha256": "acd85213be10d4a868ea8e4e52b07397caf8e675b934761e3cf2eb58cf326b38"
+      },
+      "craft": {
+        "depth_layers_minimum": 3,
+        "atmosphere_layers_minimum": 1,
+        "parallax": {
+          "background": [
+            0.3,
+            0.6
+          ],
+          "midground": 1,
+          "foreground": [
+            1.6,
+            2.5
+          ]
+        },
+        "eased_camera": true,
+        "motion_blur": {
+          "subframes": [
+            3,
+            5
+          ],
+          "shutter_frames": 0.5
+        },
+        "visual_change_seconds": [
+          2,
+          4
+        ],
+        "cuts_on_stressed_words": true,
+        "word_cue_tolerance_frames": 2,
+        "reading_time": {
+          "base_seconds": 0.25,
+          "seconds_per_word": 0.3
+        },
+        "safe_areas": {
+          "landscape": [
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ],
+          "portrait": [
+            0.075,
+            0.12,
+            0.075,
+            0.18
+          ],
+          "flyer": [
+            0.06,
+            0.08,
+            0.06,
+            0.08
+          ]
+        },
+        "contrast_minimum": 4.5,
+        "grade_delta_e_maximum": 6,
+        "finishing_order": [
+          "motion_blur",
+          "grade",
+          "bloom_halation",
+          "vignette",
+          "animated_grain",
+          "optional_world_effects",
+          "delivery_sharpen_denoise"
+        ],
+        "sfx_per_graphic_move_minimum": 1,
+        "loudness_lufs": -14,
+        "loudness_tolerance_lu": 1,
+        "true_peak_dbtp_maximum": -1,
+        "review_gates": [
+          "brand_board",
+          "script",
+          "style_frames",
+          "representative_sequence",
+          "all_shots_and_boundaries",
+          "picture_sound_delivery"
+        ],
+        "rubric_minimum": 4,
+        "rubric_unverified_is_pass": false,
+        "preserve_shot_formula": true,
+        "preserve_six_transition_meanings": true
+      }
+    },
+    {
+      "brand": "voltcrate",
+      "profile": {
+        "path": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/brand_look/74f63a81e20f7b419c7c/attempt-fa2wex13/direction/look_profile.json",
+        "sha256": "a8315367daa7c0216b70338c26f1e66f55c97acb8650f32288b330a7f61e7031"
+      },
+      "palette": {
+        "base": "#0D0F0E",
+        "ink": "#F4F2DB",
+        "primary_accent": "#DBFF00",
+        "secondary_accent": "#FF2BA6",
+        "warning": "#FF5D45",
+        "paper": "#ECECD7",
+        "paper_ink": "#10140A",
+        "accent_ink": "#10140A"
+      },
+      "fonts": {
+        "display": {
+          "family": "Open Sans Condensed",
+          "style": "Bold",
+          "license": "Apache-2.0",
+          "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+          "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54"
+        },
+        "text": {
+          "family": "Lato",
+          "style": "Regular",
+          "license": "OFL-1.1",
+          "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+          "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97"
+        },
+        "numerals": {
+          "family": "Open Sans Condensed",
+          "style": "Bold",
+          "license": "Apache-2.0",
+          "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+          "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54"
+        }
+      },
+      "textures": {
+        "paper_kind": "newsprint",
+        "surface": "metal",
+        "edge": "torn",
+        "grain_character": "coarse",
+        "strength": 0.075
+      },
+      "motion": {
+        "easing": "ease_out_cubic",
+        "overshoot": 0.08,
+        "speed": 1.45,
+        "highlight_style": "box",
+        "transition_seconds": 0.3
+      },
+      "transitions": [
+        "foreground_match_cut",
+        "wipe",
+        "passing"
+      ],
+      "finishing": {
+        "grade": {
+          "lift": [
+            -0.003968253968253954,
+            -0.003968253968253954,
+            -0.003968253968253954
+          ],
+          "gamma": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "gain": [
+            1.008,
+            1.008,
+            1.008
+          ],
+          "saturation": 1.005,
+          "shadow_tint": [
+            -1.4142117647058817e-05,
+            4.68141176470589e-06,
+            -4.730352941176464e-06
+          ],
+          "highlight_tint": [
+            1.4270117647058725e-05,
+            1.4270117647058725e-05,
+            -0.0001833769411764708
+          ]
+        },
+        "bloom": {
+          "threshold": 0.88,
+          "radius": 4,
+          "strength": 0.065
+        },
+        "halation": {
+          "radius": 4,
+          "strength": 0.035,
+          "color": "#DBFF00"
+        },
+        "vignette": {
+          "strength": 0.21,
+          "roundness": 1.65
+        },
+        "grain": {
+          "strength": 0.018,
+          "size": 1.3,
+          "luminance_weight": 0.7
+        },
+        "aberration_px": 0.35,
+        "light_leak": null,
+        "dust": {
+          "color": "#F4F2DB",
+          "strength": 1,
+          "opacity": 0.07,
+          "count": 18,
+          "velocity": [
+            0.08,
+            -0.12
+          ],
+          "radius": 2,
+          "blur": 0.35
+        },
+        "scratches": {
+          "color": "#F4F2DB",
+          "strength": 1,
+          "opacity": 0.045,
+          "count": 2,
+          "velocity": [
+            0.13,
+            0
+          ],
+          "width": 1,
+          "blur": 0
+        },
+        "sharpen": {
+          "radius": 0.7,
+          "percent": 15,
+          "threshold": 2
+        },
+        "denoise": 0,
+        "delivery_scale": 1
+      },
+      "sound": {
+        "genre": "electronic documentary score",
+        "instruments": [
+          "pulse synthesizer",
+          "filtered bass",
+          "electronic percussion"
+        ],
+        "timbre": "digital",
+        "reverb_space": "tight room",
+        "bpm": 140,
+        "voice_gain_db": 0,
+        "music_gain_db": -18,
+        "sfx_gain_db": -7,
+        "ambience_gain_db": -25,
+        "sfx_brightness": 0.85,
+        "sfx_pitch": 1.2,
+        "reverb_delay_ms": 22,
+        "reverb_decay": 0.1,
+        "score_density": 0.65,
+        "sting_notes": [
+          0,
+          12,
+          7,
+          15
+        ],
+        "rhythm_division": 2,
+        "sfx_parameters": {
+          "paper_rustle": {
+            "brightness": 0.8
+          },
+          "mechanical_click": {
+            "frequency": 2400
+          }
+        }
+      },
+      "grade": {
+        "maximum_numeric_delta_e": 0.701859126264141,
+        "maximum_cube_delta_e": 0.701859126264141,
+        "threshold": 6,
+        "numeric_passed": true,
+        "cube_passed": true,
+        "lut_sha256": "968eddf67c4080d09ce794490967e8cc9da83b6cdcc0aba6bbf816c66b4a0fd1"
+      },
+      "craft": {
+        "depth_layers_minimum": 3,
+        "atmosphere_layers_minimum": 1,
+        "parallax": {
+          "background": [
+            0.3,
+            0.6
+          ],
+          "midground": 1,
+          "foreground": [
+            1.6,
+            2.5
+          ]
+        },
+        "eased_camera": true,
+        "motion_blur": {
+          "subframes": [
+            3,
+            5
+          ],
+          "shutter_frames": 0.5
+        },
+        "visual_change_seconds": [
+          2,
+          4
+        ],
+        "cuts_on_stressed_words": true,
+        "word_cue_tolerance_frames": 2,
+        "reading_time": {
+          "base_seconds": 0.25,
+          "seconds_per_word": 0.3
+        },
+        "safe_areas": {
+          "landscape": [
+            0.05,
+            0.05,
+            0.05,
+            0.05
+          ],
+          "portrait": [
+            0.075,
+            0.12,
+            0.075,
+            0.18
+          ],
+          "flyer": [
+            0.06,
+            0.08,
+            0.06,
+            0.08
+          ]
+        },
+        "contrast_minimum": 4.5,
+        "grade_delta_e_maximum": 6,
+        "finishing_order": [
+          "motion_blur",
+          "grade",
+          "bloom_halation",
+          "vignette",
+          "animated_grain",
+          "optional_world_effects",
+          "delivery_sharpen_denoise"
+        ],
+        "sfx_per_graphic_move_minimum": 1,
+        "loudness_lufs": -14,
+        "loudness_tolerance_lu": 1,
+        "true_peak_dbtp_maximum": -1,
+        "review_gates": [
+          "brand_board",
+          "script",
+          "style_frames",
+          "representative_sequence",
+          "all_shots_and_boundaries",
+          "picture_sound_delivery"
+        ],
+        "rubric_minimum": 4,
+        "rubric_unverified_is_pass": false,
+        "preserve_shot_formula": true,
+        "preserve_six_transition_meanings": true
+      }
+    }
+  ],
+  "fixed_craft_equal": true
+}

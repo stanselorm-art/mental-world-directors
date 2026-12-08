@@ -1,0 +1,248 @@
+{
+  "schema": "documentary-final-production/1",
+  "brand": "voltcrate",
+  "runtime_source_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+  "tested_source_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+  "test_evidence_commit": "d82e8d3a8e36a1fa9e9dd1f2eb5ff73f91fcf524",
+  "state_sha256": "d4fdaeccb0736cba9bcacde6822c448b44960f18f314bf8451d825cac7421af5",
+  "state_revision": 90,
+  "status": "complete",
+  "stages": {
+    "brief": "complete",
+    "brand_look": "complete",
+    "research": "complete",
+    "script": "complete",
+    "voice": "complete",
+    "timing": "complete",
+    "assets": "complete",
+    "ledger": "complete",
+    "styleframes": "complete",
+    "sequence": "complete",
+    "render": "complete",
+    "sound": "complete",
+    "finish": "complete",
+    "review": "complete",
+    "deliver": "complete"
+  },
+  "movie": {
+    "path": "pipeline-work/finish/dd721e16bec76a37dc1b/attempt-rnbjklbr/film.mp4",
+    "sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+    "size_bytes": 228693490
+  },
+  "native_review": {
+    "selected_frames": 382,
+    "shots": 50,
+    "boundaries": 49
+  },
+  "audio_stems": {
+    "voice": {
+      "path": "pipeline-work/sound/b4069517f0621ef26f84/attempt-jjg0uzu8/sound/mix/voice.wav",
+      "sha256": "4ac89b5442a1d6dd9fc4c412109aa7c00de567761b361c8c6cd34af33138c0a9",
+      "size_bytes": 17328138
+    },
+    "music": {
+      "path": "pipeline-work/sound/b4069517f0621ef26f84/attempt-jjg0uzu8/sound/mix/music.wav",
+      "sha256": "718c10c58c1fdc3c2f72581b68504620cf80d15c96e9673f539beb10d1f63f39",
+      "size_bytes": 17328138
+    },
+    "sfx": {
+      "path": "pipeline-work/sound/b4069517f0621ef26f84/attempt-jjg0uzu8/sound/mix/sfx.wav",
+      "sha256": "759ae51906d5bb9048bc947dc199adfec4778308002a1b375bf01341650888e3",
+      "size_bytes": 17328138
+    },
+    "ambience": {
+      "path": "pipeline-work/sound/b4069517f0621ef26f84/attempt-jjg0uzu8/sound/mix/ambience.wav",
+      "sha256": "33fb1e6fc1a71d1894ea8809dd106bb806707d3492a13e29bd9977b4fe0b03aa",
+      "size_bytes": 17328138
+    }
+  },
+  "exact_copied_evidence": [
+    {
+      "path": "encode.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/finish/dd721e16bec76a37dc1b/attempt-rnbjklbr/encode.json",
+      "sha256": "77bbe6e1ea7406407f8e242071bd62d65db6a1c53a70d7df15225c56a7643ea6",
+      "bytes": 7905
+    },
+    {
+      "path": "loudness.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/finish/dd721e16bec76a37dc1b/attempt-rnbjklbr/loudness.json",
+      "sha256": "bc68386af2b981fd1132b3a1b23580a505879b1b81e5640442c1e692248b2d52",
+      "bytes": 298
+    },
+    {
+      "path": "look_profile.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/brand_look/74f63a81e20f7b419c7c/attempt-fa2wex13/direction/look_profile.json",
+      "sha256": "a8315367daa7c0216b70338c26f1e66f55c97acb8650f32288b330a7f61e7031",
+      "bytes": 165319
+    },
+    {
+      "path": "pipeline-self-score.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/review/9579776edf52b9b75e83/attempt-io6gc07o/self-score.json",
+      "sha256": "f61fda1125aaa833ab38176bee19a5d593b2db2964f068ac4ec9b2da0d8483b1",
+      "bytes": 4273
+    },
+    {
+      "path": "pipeline-triage.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/review/9579776edf52b9b75e83/attempt-io6gc07o/review.json",
+      "sha256": "77d9730e4f76efd24f76815be8eb1ea2eb12908b5280cd309dcfb8b747dddc3f",
+      "bytes": 69748
+    },
+    {
+      "path": "native-index.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/review/9579776edf52b9b75e83/attempt-io6gc07o/review.review/index.json",
+      "sha256": "fdcd9ba5bcf6c1da440cf7f46b7e655094e99c224c44f809641b01a999bd858f",
+      "bytes": 570608
+    },
+    {
+      "path": "project-state.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/project_state.json",
+      "sha256": "d4fdaeccb0736cba9bcacde6822c448b44960f18f314bf8451d825cac7421af5",
+      "bytes": 1260000
+    },
+    {
+      "path": "audio/audio-review.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+      "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d",
+      "bytes": 14694
+    },
+    {
+      "path": "audio/binding.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/binding.json",
+      "sha256": "3468284b5218f3f493a00bc2ad8676cfcdcf5f58e6ed956c57d35ed1f309ca9c",
+      "bytes": 7609
+    },
+    {
+      "path": "audio/cue-provenance.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/cue-provenance.json",
+      "sha256": "0d5be30229a890c1750b2d5d590fc6be1e26f4cd61fe47ae8a7b21da78ca53f4",
+      "bytes": 8467
+    },
+    {
+      "path": "audio/final-movie-loudness.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/final-movie-loudness.json",
+      "sha256": "a5b51e470f10f084a95ed72cf1b5639787917dc246cf1af614a8b533d4e79abd",
+      "bytes": 722
+    },
+    {
+      "path": "audio/final-movie-loudness.log",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/final-movie-loudness.log",
+      "sha256": "ebcba398f5cab860c01b0c4134eb0a36df08f2e866324169163740fd9067f0b0",
+      "bytes": 1844
+    },
+    {
+      "path": "audio/replay/replay.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/replay/replay.json",
+      "sha256": "7dff892d9472dc671b69191bace67859f98251b7a97c5126b991a430aa4c7222",
+      "bytes": 9136
+    },
+    {
+      "path": "audio/offline-execution.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-offline.json",
+      "sha256": "ecb3de831306e015b786ad8ac27ccc86f8c16a9756dc3c417c5f1e57cf0590d8",
+      "bytes": 3995
+    },
+    {
+      "path": "brand_board.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/voltcrate/brand_board.png",
+      "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+      "bytes": 4374088
+    },
+    {
+      "path": "thumbnail.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/voltcrate/thumbnail.png",
+      "sha256": "942bca8f140975fecbbee1d2ba89c9af5833654f60af429b16686c576db59394",
+      "bytes": 1735160
+    },
+    {
+      "path": "thumbnail-168x94.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/voltcrate/thumbnail-168x94.png",
+      "sha256": "355ac76c5edcf94e43eb45d54aa5a4c691e01fc7a90e91af8c14cc8f17afa792",
+      "bytes": 25740
+    },
+    {
+      "path": "flyer.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/voltcrate/flyer.png",
+      "sha256": "a88cc97f5ba0f8764eb093047c0a34e5ba416e9e29558d4bfa3008df5e43ab0b",
+      "bytes": 2806686
+    },
+    {
+      "path": "packaging-report.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/deliver/2cfa7e94b5baec9c41c8/attempt-mckmw5tz/packaging/package-report.json",
+      "sha256": "24d4fde3e64a72320617c14dacaff288fbb11f95439bda482ee127ff8260940a",
+      "bytes": 16596
+    },
+    {
+      "path": "frames/frame_000020.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/comparison/right/frame_000020.png",
+      "sha256": "3d87d886f50caa6a40632203b3238eed59592fd18d3241758ab844698f6b12c3",
+      "bytes": 1824558
+    },
+    {
+      "path": "frames/frame_000204.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/comparison/right/frame_000204.png",
+      "sha256": "2ca5bc32fb4176711690d63b6ce685cf1c0bd39cb8bdc26ddf4a263319000920",
+      "bytes": 2167354
+    },
+    {
+      "path": "frames/frame_000240.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/comparison/right/frame_000240.png",
+      "sha256": "653bb047a40ec70e32c02f148a72553268fc453c00fedc1a7900cb14996c9fe5",
+      "bytes": 1965089
+    },
+    {
+      "path": "frames/frame_000638.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/comparison/right/frame_000638.png",
+      "sha256": "5abaea8e40b82fbde7fc07540b52b32031f912b7c82bd2f85d94d43e408dd5f5",
+      "bytes": 2022736
+    },
+    {
+      "path": "frames/frame_000810.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/comparison/right/frame_000810.png",
+      "sha256": "381a85a1004e3e969a36abbb8b84097977ae82a988fa0b81ca9a36f921375812",
+      "bytes": 1864191
+    },
+    {
+      "path": "frames/frame_001000.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/comparison/right/frame_001000.png",
+      "sha256": "8041a38276dda239c72717607e6227929a61bb37f15ec428a0be0580721501fa",
+      "bytes": 1888608
+    },
+    {
+      "path": "frames/frame_001427.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/comparison/right/frame_001427.png",
+      "sha256": "2db42778b4c3b77f4bffa720e8d769828d71473883fc0ed94ddba6f5b193fe09",
+      "bytes": 1938847
+    },
+    {
+      "path": "frames/index.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/deliverables/comparison/right/index.json",
+      "sha256": "9100d5026e7a6b64e9b32542d222c10969270abe1ab17f7705d791b68f1dffd6",
+      "bytes": 4804
+    },
+    {
+      "path": "native-review.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+      "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f",
+      "bytes": 84633
+    },
+    {
+      "path": "self-score.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/self-score.json",
+      "sha256": "865d40d0a19d9e7116eb51c5d564f760f6de0a4a8310f96f6d74fc925345e368",
+      "bytes": 21592
+    },
+    {
+      "path": "reviewed-shot-ledger.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/reviewed-shot-ledger.json",
+      "sha256": "d93410c491f7fed8455bd6004cb1b7cfd644bf667eab9d9fed84fa01c708c56a",
+      "bytes": 1354821
+    },
+    {
+      "path": "final-design-validation.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+      "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9",
+      "bytes": 723
+    }
+  ],
+  "scope": "Completed technical production. Original absolute paths are provenance; full native PNGs, audio and portable editable assets are separately delivered. A closed state is not an artistic pass or a portable resumable checkpoint. No continuous-playback or listening certification is assigned."
+}

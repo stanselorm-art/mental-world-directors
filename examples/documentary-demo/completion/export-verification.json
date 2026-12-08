@@ -1,0 +1,306 @@
+{
+  "schema": "documentary-final-export-summary/1",
+  "scope": "Exact summary of the three verified export indexes. Each original complete index and its member hashes is delivered with the media. Export code reopens every archive before writing its successful index. This summary does not add an independent second archive readback claim.",
+  "manual_review_scope": {
+    "northvale": "382 selected native frames, 50 shots, 49 complete boundary windows; current amended supplement authoritative",
+    "voltcrate": "382 selected native frames, 50 shots, 49 complete boundary windows",
+    "northvale-tier-a": "12 selected native frames; exported 382-frame packet not fully inspected"
+  },
+  "northvale_amendment": "The editable archive contains earlier review extras. The separately delivered corrected review-evidence ZIP and canonical completion/northvale files are authoritative later observations. Original history remains preserved.",
+  "productions": [
+    {
+      "production": "northvale",
+      "index_sha256": "3773c7eff359120975cfc07b5af87d82c62a57fa33696fa35aa82d1840c7ab37",
+      "status": "exported_verified_review_limits_preserved",
+      "source_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+      "project_state_sha256": "f52ece50ce2961edc4a38ab71c080c0dc7f56fbdc2b466fced3c08e4ce4c2ded",
+      "movie": {
+        "path": "film.mp4",
+        "sha256": "7be7d5fa2d81cab3bc78cde90a152177aa0eceac4aeebd0b46c8d7cbd7afb337",
+        "size_bytes": 90593423
+      },
+      "archives": [
+        {
+          "kind": "audio",
+          "path": "audio-01-of-02.zip",
+          "sha256": "f3da446214f4fac4db042697e9b7e2917b5d9a7fa78d7c7c40827b7a294569dd",
+          "size_bytes": 116215584,
+          "part": 1,
+          "parts": 2,
+          "member_count": 37
+        },
+        {
+          "kind": "audio",
+          "path": "audio-02-of-02.zip",
+          "sha256": "2944d9501c9bfb8e3cbfb716f556393c3704978811dfd5b3f45b4410d8554752",
+          "size_bytes": 7711437,
+          "part": 2,
+          "parts": 2,
+          "member_count": 1
+        },
+        {
+          "kind": "editable-project",
+          "path": "editable-project.zip",
+          "sha256": "d7195600b74fc3009823fe249ade2b021c634784a81d876312f95a8541fc37f3",
+          "size_bytes": 98055450,
+          "part": 1,
+          "parts": 1,
+          "member_count": 243
+        },
+        {
+          "kind": "native-review",
+          "path": "native-review-01-of-03.zip",
+          "sha256": "b42c8bc72f0d3ec7162569177bfef223b7d092d32102dba9b6ab2d0df6b39b2c",
+          "size_bytes": 204963747,
+          "part": 1,
+          "parts": 3,
+          "member_count": 154
+        },
+        {
+          "kind": "native-review",
+          "path": "native-review-02-of-03.zip",
+          "sha256": "d8a69d746ac09c9161219205adf806cc510927c5bfc9555c87894f5801a771ff",
+          "size_bytes": 205491769,
+          "part": 2,
+          "parts": 3,
+          "member_count": 151
+        },
+        {
+          "kind": "native-review",
+          "path": "native-review-03-of-03.zip",
+          "sha256": "3950f89fc2401b6413f5eb50af5dacafde8b73fc8a8a78a96f1e6ca07c685774",
+          "size_bytes": 117230378,
+          "part": 3,
+          "parts": 3,
+          "member_count": 117
+        }
+      ],
+      "native_review_exported": {
+        "included": true,
+        "shots": 50,
+        "boundaries": 49,
+        "frames": 382
+      },
+      "max_zip_bytes": 209715200,
+      "portable_scene": {
+        "schema": "documentary-demo-project-relocation/1",
+        "original_scene": {
+          "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/ledger/edb3fb479fc41b451f0f/attempt-edni2nkx/art/scene.json",
+          "sha256": "22cd14e489a237aa7a1c6e45a1b74916a48411f6714adcf56e08454f43814a74"
+        },
+        "portable_scene": {
+          "path": "scene.portable.json",
+          "sha256": "89e8bb4de2a695ec47aa1687e69ea63a082e44acbaf9eafbc59f872e52f02db2"
+        },
+        "master_audio": "original/pipeline-work/sound/a0ecf610666c0ea70cbb/attempt-e6aw1smt/sound/mix/mix_master.wav",
+        "scope": "Path-only scene derivative. All original reports/state/assets remain byte-identical. The moved state cannot resume; rerender into a fresh directory with the matching repository runtime.",
+        "path_change_count": 101,
+        "path_change_details": "Retained in the original saved export-index.json and portable-scene mapping."
+      },
+      "cache_exclusions": {
+        "files": 1732,
+        "size_bytes": 4298121188,
+        "deleted_from_source": false
+      }
+    },
+    {
+      "production": "voltcrate",
+      "index_sha256": "8a7e1316c524dafcc43988fc7ba41d9b5edf409b31a16d0b588440c1f9c54f93",
+      "status": "exported_verified_review_limits_preserved",
+      "source_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+      "project_state_sha256": "d4fdaeccb0736cba9bcacde6822c448b44960f18f314bf8451d825cac7421af5",
+      "movie": {
+        "path": "film.mp4",
+        "sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+        "size_bytes": 228693490
+      },
+      "archives": [
+        {
+          "kind": "audio",
+          "path": "audio-01-of-02.zip",
+          "sha256": "c61a9d24133455aa59e8f0ce18cbba0b3b60bc2ea33ff1e3e8976b14856a2d83",
+          "size_bytes": 114665959,
+          "part": 1,
+          "parts": 2,
+          "member_count": 37
+        },
+        {
+          "kind": "audio",
+          "path": "audio-02-of-02.zip",
+          "sha256": "fdb1be91183478318e7911597a3b8c40dd3312a9e0f85e34b18ed025427676a3",
+          "size_bytes": 7711437,
+          "part": 2,
+          "parts": 2,
+          "member_count": 1
+        },
+        {
+          "kind": "editable-project",
+          "path": "editable-project.zip",
+          "sha256": "66ff58831f4067ca208b61c2c433808ebd9122347fbb6b504849c3691fad3756",
+          "size_bytes": 134577453,
+          "part": 1,
+          "parts": 1,
+          "member_count": 243
+        },
+        {
+          "kind": "native-review",
+          "path": "native-review-01-of-04.zip",
+          "sha256": "1674eb5104e879e1e02df088c02206e14febe908511527af0c00eae6c087853f",
+          "size_bytes": 204463408,
+          "part": 1,
+          "parts": 4,
+          "member_count": 117
+        },
+        {
+          "kind": "native-review",
+          "path": "native-review-02-of-04.zip",
+          "sha256": "e021e3845b3e2486cffc61a97c994d236c9e0f3493309201beb25d25f9f32d1c",
+          "size_bytes": 205675637,
+          "part": 2,
+          "parts": 4,
+          "member_count": 114
+        },
+        {
+          "kind": "native-review",
+          "path": "native-review-03-of-04.zip",
+          "sha256": "01d65760e204931a5da8ac44000cc135ab38884a785268e32122f838b5eea3a6",
+          "size_bytes": 205312432,
+          "part": 3,
+          "parts": 4,
+          "member_count": 113
+        },
+        {
+          "kind": "native-review",
+          "path": "native-review-04-of-04.zip",
+          "sha256": "3e87489c0a667d71c624bca3a4c069dc4fb6b96f234dbc1f2042d7e05fd32fca",
+          "size_bytes": 83414239,
+          "part": 4,
+          "parts": 4,
+          "member_count": 78
+        }
+      ],
+      "native_review_exported": {
+        "included": true,
+        "shots": 50,
+        "boundaries": 49,
+        "frames": 382
+      },
+      "max_zip_bytes": 209715200,
+      "portable_scene": {
+        "schema": "documentary-demo-project-relocation/1",
+        "original_scene": {
+          "path": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/ledger/5c08d71bef6c774e1874/attempt-il9f3j7h/art/scene.json",
+          "sha256": "d3f818d322da8970115246ba4c5dd6691d9728424cf0863c95cf2d8379b5f17c"
+        },
+        "portable_scene": {
+          "path": "scene.portable.json",
+          "sha256": "4f73cb8b5752d1f9b998a0e7d2d32d02a84c4c0679c0ce3b99b3bd69ea97d046"
+        },
+        "master_audio": "original/pipeline-work/sound/b4069517f0621ef26f84/attempt-jjg0uzu8/sound/mix/mix_master.wav",
+        "scope": "Path-only scene derivative. All original reports/state/assets remain byte-identical. The moved state cannot resume; rerender into a fresh directory with the matching repository runtime.",
+        "path_change_count": 101,
+        "path_change_details": "Retained in the original saved export-index.json and portable-scene mapping."
+      },
+      "cache_exclusions": {
+        "files": 1732,
+        "size_bytes": 4892065288,
+        "deleted_from_source": false
+      }
+    },
+    {
+      "production": "northvale-tier-a",
+      "index_sha256": "8338afcf0d994157275fa6c28f4602b923f7a1dafa281a0e9ac53bab8a388e0e",
+      "status": "exported_verified_review_limits_preserved",
+      "source_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+      "project_state_sha256": "a987b34093ea5cebca441fe19dc6e3043c2edb9e34abead5ed957051129b8e9b",
+      "movie": {
+        "path": "film.mp4",
+        "sha256": "f4219b77542e3cdfe6ad43e46814ec8d33d407d3ea479e1e62c5a0e4278f782f",
+        "size_bytes": 91026378
+      },
+      "archives": [
+        {
+          "kind": "audio",
+          "path": "audio-01-of-02.zip",
+          "sha256": "ff9c8b3f3b859a2bb4b04c49711dea25b625c035415ed39e358908e2c2e3ffa7",
+          "size_bytes": 116215638,
+          "part": 1,
+          "parts": 2,
+          "member_count": 37
+        },
+        {
+          "kind": "audio",
+          "path": "audio-02-of-02.zip",
+          "sha256": "c77a578ff7bf5d58fdcf0a3d93cca47cb8b009e32334ced9f076b91b0319f584",
+          "size_bytes": 7711437,
+          "part": 2,
+          "parts": 2,
+          "member_count": 1
+        },
+        {
+          "kind": "editable-project",
+          "path": "editable-project.zip",
+          "sha256": "a6cc89bb0b756585c735a5d6c8ab6f64f69572d0134a0a9e51a85809c835f280",
+          "size_bytes": 102574002,
+          "part": 1,
+          "parts": 1,
+          "member_count": 258
+        },
+        {
+          "kind": "native-review",
+          "path": "native-review-01-of-03.zip",
+          "sha256": "6fbf5b24def142eae56d172918e34c35c7495b2e0664976470b57e8af5805bd6",
+          "size_bytes": 205391449,
+          "part": 1,
+          "parts": 3,
+          "member_count": 152
+        },
+        {
+          "kind": "native-review",
+          "path": "native-review-02-of-03.zip",
+          "sha256": "01c258a6cbc34ca8a479466cc50e2a5cb738b889c2fb6d52ffdc4fe8db29cf6a",
+          "size_bytes": 205845997,
+          "part": 2,
+          "parts": 3,
+          "member_count": 147
+        },
+        {
+          "kind": "native-review",
+          "path": "native-review-03-of-03.zip",
+          "sha256": "12876b575d59d5a6efff3b928bf6660d7701c40332424d0ac0d244d8df96e6bf",
+          "size_bytes": 126473185,
+          "part": 3,
+          "parts": 3,
+          "member_count": 123
+        }
+      ],
+      "native_review_exported": {
+        "included": true,
+        "shots": 50,
+        "boundaries": 49,
+        "frames": 382
+      },
+      "max_zip_bytes": 209715200,
+      "portable_scene": {
+        "schema": "documentary-demo-project-relocation/1",
+        "original_scene": {
+          "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/ledger/f13df6260058fd2896cc/attempt-b8a0xlvx/art/scene.json",
+          "sha256": "6bd230819538bd071a6fafa8ca3fe3c94eb9863a1af4e0e16d01e62b93b2b303"
+        },
+        "portable_scene": {
+          "path": "scene.portable.json",
+          "sha256": "3f9a598b9216cf39f25940b7776eaa1bbb33132c8273e2110d23176ea0f36eb7"
+        },
+        "master_audio": "original/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/mix_master.wav",
+        "scope": "Path-only scene derivative. All original reports/state/assets remain byte-identical. The moved state cannot resume; rerender into a fresh directory with the matching repository runtime.",
+        "path_change_count": 117,
+        "path_change_details": "Retained in the original saved export-index.json and portable-scene mapping."
+      },
+      "cache_exclusions": {
+        "files": 1732,
+        "size_bytes": 4320758293,
+        "deleted_from_source": false
+      }
+    }
+  ]
+}

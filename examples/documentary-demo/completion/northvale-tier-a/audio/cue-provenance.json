@@ -1,0 +1,151 @@
+{
+  "schema": "documentary-demo-cue-provenance-review/1",
+  "status": "local_source_bytes_verified",
+  "cue_file": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/cues/cues.json",
+    "sha256": "d5372a87bb0fd81b17772b9702c48f1b4676b562271dddd6b530766bf76e6123",
+    "size_bytes": 677822
+  },
+  "profile": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/brand_look/254f05223643b4fe8a27/attempt-cmychuyy/direction/look_profile.json",
+    "sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474",
+    "size_bytes": 161611
+  },
+  "events": 216,
+  "source_kinds": [
+    "procedural_local",
+    "vendored_cc0_asset"
+  ],
+  "buses": {
+    "sfx": {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/cues/sfx.wav",
+      "sha256": "3edb960342d2ff2908c362617f893795d187a759480911d2bb9c86c88874f63a",
+      "size_bytes": 17328044,
+      "sample_count": 2888000
+    },
+    "sub": {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/cues/sub.wav",
+      "sha256": "7b9dd8d40b401c717c4a07db5635cb012c3a3749401d046a4a04e7f1aa74dbf3",
+      "size_bytes": 17328044,
+      "sample_count": 2888000
+    },
+    "ambience": {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/cues/ambience.wav",
+      "sha256": "55709e106e40cb3466c31fedac1e1a19c08282662bf43e86d59ee1db1c6aa161",
+      "size_bytes": 17328044,
+      "sample_count": 2888000
+    }
+  },
+  "selected_cc0_assets": [
+    {
+      "id": "barty-kit-click",
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/assets/sfx/cc0/kit/click.ogg",
+      "sha256": "092c399d65c104856b60b489f400939828112f60e08df2a0af92d2aa22eb940a",
+      "rights": {
+        "status": "public_domain",
+        "license": "CC0 1.0",
+        "spdx_id": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "allows_derivatives": true,
+        "allows_commercial": true,
+        "attribution": "\"Classic Click\" by adh.dreaming (https://freesound.org/people/adh.dreaming/sounds/671105/), CC0",
+        "attribution_required": false,
+        "evidence_path": "LICENSES.md",
+        "evidence_sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
+      }
+    },
+    {
+      "id": "barty-typing-fs-323432-typing",
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/assets/sfx/cc0/typing/fs-323432-typing.ogg",
+      "sha256": "fca8597cbe2b45ef969ee1ed72be89e0324406c2a3d5b2386a8960edb8ffc650",
+      "rights": {
+        "status": "public_domain",
+        "license": "CC0 1.0",
+        "spdx_id": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "allows_derivatives": true,
+        "allows_commercial": true,
+        "attribution": "Alivvie via Freesound (CC0; credit optional)",
+        "attribution_required": false,
+        "evidence_path": "LICENSES.md",
+        "evidence_sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
+      }
+    },
+    {
+      "id": "barty-kit-impact",
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/assets/sfx/cc0/kit/impact.ogg",
+      "sha256": "122c88861ce3ee60f701a4cf8d526d86f7bb55010e618089d0d7ebbc7c3abdfd",
+      "rights": {
+        "status": "public_domain",
+        "license": "CC0 1.0",
+        "spdx_id": "CC0-1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "allows_derivatives": true,
+        "allows_commercial": true,
+        "attribution": "\"soft_impact3\" by peoplearehappy (https://freesound.org/people/peoplearehappy/sounds/841274/), CC0",
+        "attribution_required": false,
+        "evidence_path": "LICENSES.md",
+        "evidence_sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
+      }
+    }
+  ],
+  "source_files": [
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/cues/cues.json",
+      "sha256": "d5372a87bb0fd81b17772b9702c48f1b4676b562271dddd6b530766bf76e6123",
+      "size_bytes": 677822
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/brand_look/254f05223643b4fe8a27/attempt-cmychuyy/direction/look_profile.json",
+      "sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474",
+      "size_bytes": 161611
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/cues/sfx.wav",
+      "sha256": "3edb960342d2ff2908c362617f893795d187a759480911d2bb9c86c88874f63a",
+      "size_bytes": 17328044
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/cues/sub.wav",
+      "sha256": "7b9dd8d40b401c717c4a07db5635cb012c3a3749401d046a4a04e7f1aa74dbf3",
+      "size_bytes": 17328044
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/cues/ambience.wav",
+      "sha256": "55709e106e40cb3466c31fedac1e1a19c08282662bf43e86d59ee1db1c6aa161",
+      "size_bytes": 17328044
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/skills/direct-mental-world-motion/scripts/sfx_kit.py",
+      "sha256": "950a9cede129d591b23c29ed5d37c4d53a4eead797b298695a507efb5edca2c1",
+      "size_bytes": 43066
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/assets/sfx/cc0/inventory.json",
+      "sha256": "d3b7c056c4d274a1d2c1cb76075c153e603b1322fa2e066f0f0e563696c21f15",
+      "size_bytes": 206667
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/assets/sfx/cc0/kit/click.ogg",
+      "sha256": "092c399d65c104856b60b489f400939828112f60e08df2a0af92d2aa22eb940a",
+      "size_bytes": 6288
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/assets/sfx/cc0/LICENSES.md",
+      "sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7",
+      "size_bytes": 19850
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/assets/sfx/cc0/typing/fs-323432-typing.ogg",
+      "sha256": "fca8597cbe2b45ef969ee1ed72be89e0324406c2a3d5b2386a8960edb8ffc650",
+      "size_bytes": 61078
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/assets/sfx/cc0/kit/impact.ogg",
+      "sha256": "122c88861ce3ee60f701a4cf8d526d86f7bb55010e618089d0d7ebbc7c3abdfd",
+      "size_bytes": 5606
+    }
+  ],
+  "listening_review": "not_performed",
+  "scope": "Verified source bytes, licence declarations, profile transforms and sample bounds; no acoustic event detection, perceptual suitability or authentication of a rights grant."
+}

@@ -1,0 +1,29 @@
+{
+  "integrated_lufs": -14.0,
+  "loudness_range_lu": 1.4,
+  "true_peak_dbtp": -2.7,
+  "meter": "FFmpeg ebur128 peak=true",
+  "report_resolution_db": 0.1,
+  "true_peak_upper_bound_dbtp": -2.6500000000000004,
+  "movie_sha256": "f4219b77542e3cdfe6ad43e46814ec8d33d407d3ea479e1e62c5a0e4278f782f",
+  "command": [
+    "/usr/bin/ffmpeg",
+    "-hide_banner",
+    "-nostdin",
+    "-protocol_whitelist",
+    "file,pipe",
+    "-i",
+    "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/finish/ba95579f2234fca79f98/attempt-1z8ogq1x/film.mp4",
+    "-map",
+    "0:a:0",
+    "-vn",
+    "-sn",
+    "-dn",
+    "-af",
+    "ebur128=peak=true:framelog=verbose",
+    "-f",
+    "null",
+    "-"
+  ],
+  "passed": true
+}

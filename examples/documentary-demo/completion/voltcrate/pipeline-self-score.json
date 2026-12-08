@@ -1,0 +1,98 @@
+{
+  "schema": "documentary-self-score/1",
+  "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+  "status": "unverified",
+  "categories": [
+    {
+      "category": "Layering/depth",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [],
+      "observation": "No human inspection recorded by this pipeline.",
+      "limitation": "Inspection is required before assigning a score.",
+      "corrective_action": "Review the actual finished movie and bound evidence."
+    },
+    {
+      "category": "Camera",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [],
+      "observation": "No human inspection recorded by this pipeline.",
+      "limitation": "Inspection is required before assigning a score.",
+      "corrective_action": "Review the actual finished movie and bound evidence."
+    },
+    {
+      "category": "Finishing",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [],
+      "observation": "No human inspection recorded by this pipeline.",
+      "limitation": "Inspection is required before assigning a score.",
+      "corrective_action": "Review the actual finished movie and bound evidence."
+    },
+    {
+      "category": "Typography",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [],
+      "observation": "No human inspection recorded by this pipeline.",
+      "limitation": "Inspection is required before assigning a score.",
+      "corrective_action": "Review the actual finished movie and bound evidence."
+    },
+    {
+      "category": "Editing rhythm",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [],
+      "observation": "No human inspection recorded by this pipeline.",
+      "limitation": "Inspection is required before assigning a score.",
+      "corrective_action": "Review the actual finished movie and bound evidence."
+    },
+    {
+      "category": "Sound design",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [],
+      "observation": "No human inspection recorded by this pipeline.",
+      "limitation": "Inspection is required before assigning a score.",
+      "corrective_action": "Review the actual finished movie and bound evidence."
+    },
+    {
+      "category": "Voice",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [],
+      "observation": "No human inspection recorded by this pipeline.",
+      "limitation": "Inspection is required before assigning a score.",
+      "corrective_action": "Review the actual finished movie and bound evidence."
+    },
+    {
+      "category": "Writing",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [],
+      "observation": "No human inspection recorded by this pipeline.",
+      "limitation": "Inspection is required before assigning a score.",
+      "corrective_action": "Review the actual finished movie and bound evidence."
+    },
+    {
+      "category": "Brand fit",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [],
+      "observation": "No human inspection recorded by this pipeline.",
+      "limitation": "Inspection is required before assigning a score.",
+      "corrective_action": "Review the actual finished movie and bound evidence."
+    }
+  ],
+  "notice": "Pipeline completion records executed work and source integrity; it is not visual, factual, listening or artistic acceptance."
+}

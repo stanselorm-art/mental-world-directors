@@ -1,8 +1,12 @@
-# Documentary Grade integration — executed acceptance, 2026-12-07
+# Historical Documentary Grade acceptance — baseline 59c6db1
 
-**The implementation is complete; the Documentary Grade output target is NOT MET.** Both brand versions finished the real offline pipeline and technical delivery checks. Actual native-frame review preserves unresolved typography failures, geometric nonphotographic imagery and repeated composition patterns. Neither film is an overall craft pass, and neither invalid final gate has been weakened.
+**Historical evidence. For the completed correction run, see [the current completion report](../completion/COMPLETION.md).**
 
-This is the final evidence supplement for the `documentary-integration` branch. It does not merge the branch or republish either installed skill. Full movies, stems, editable projects and native-review archives are delivered externally; no MP4 or media ZIP belongs in this repository evidence folder.
+This page keeps the original baseline media and findings. The later completion packet uses explicitly labelled JPEG navigation previews for its current films and lists its separately delivered full-resolution records in [external-evidence.json](../completion/external-evidence.json). Those new previews do not replace the historical native files linked below or change the scope of the earlier inspection.
+
+**At this baseline, the implementation was complete and the Documentary Grade output target was NOT MET.** Both brand versions finished the real offline pipeline and technical delivery checks. Actual native-frame review preserves unresolved typography failures, geometric nonphotographic imagery and repeated composition patterns. Neither film is an overall craft pass, and neither invalid final gate has been weakened.
+
+This preserves the original baseline evidence supplement for the `documentary-integration` branch. It does not merge the branch or republish either installed skill. Full movies, stems, editable projects and native-review archives are delivered externally; no MP4 or media ZIP belongs in this repository evidence folder.
 
 ## What actually executed
 
@@ -26,7 +30,7 @@ Each stem has 2,888,000 samples and starts at sample zero. The actual premaster/
 
 ## Boards, comparison, native frames and packaging
 
-The seven-pair [brand_comparison.jpg](../brand_comparison.jpg) and its [hash/PTS sidecar](../brand_comparison.json) compare exact matching frames, including the late end card. Reduced comparison sheets are navigation previews; native frame files retain 1920 × 1080 pixels.
+The seven-pair [brand_comparison.jpg](historical-comparison/brand_comparison.jpg) and its [hash/PTS sidecar](historical-comparison/brand_comparison.json) compare exact matching frames, including the late end card. Reduced comparison sheets are navigation previews; native frame files retain 1920 × 1080 pixels.
 
 | Evidence | Northvale | Voltcrate |
 | --- | --- | --- |

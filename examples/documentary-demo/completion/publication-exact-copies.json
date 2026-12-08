@@ -1,0 +1,440 @@
+{
+  "schema": "documentary-publication-exact-copies/1",
+  "count": 62,
+  "records": [
+    {
+      "path": "examples/documentary-demo/acceptance/historical-comparison/brand_comparison.jpg",
+      "sha256": "9b06595496e10a442e42346e3d56b83a842038024691252c4eaa2d222b43d427",
+      "bytes": 1862780,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": true
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/historical-comparison/brand_comparison.json",
+      "sha256": "7b192ffe6ae627107e635f4188121fca914af58e0a0b0c79f148dd06baa3c3a4",
+      "bytes": 5831,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": true
+    },
+    {
+      "path": "examples/documentary-demo/completion/export-verification.json",
+      "sha256": "4db852f944c6faa52c3f08a1176d8f3f9950fc05accf95a3329e0422dbccfb0b",
+      "bytes": 12222,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/final-packaging-comparison-review.json",
+      "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360",
+      "bytes": 3049,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/audio/audio-review.json",
+      "sha256": "e9785523b1212cc09fca962e7c53f8492d2c86a7ffb9cacc9286d1015e39f376",
+      "bytes": 14721,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/audio/binding.json",
+      "sha256": "1ae91e238aa6953919642008f02b0d8415e1071948b4542409db8bab3f2fab58",
+      "bytes": 7636,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/audio/cue-provenance.json",
+      "sha256": "a4e1fd79c4f4b6a23ec5453b245dc47e56efcf437ef597e7cd93740a4b24506e",
+      "bytes": 7511,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/audio/final-movie-loudness.json",
+      "sha256": "aa7768c27e5b55370904eb1fbda083690f5f5167ca41b2652703ee7400d40f50",
+      "bytes": 743,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/audio/final-movie-loudness.log",
+      "sha256": "06a619fd0eab0d188dfefd1c8806eef02b6f0a6378385bf4848e437d45ad74db",
+      "bytes": 1851,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/audio/offline-execution.json",
+      "sha256": "ee2f108c7be54ccc54d8534d0e78fb352737868d0a0467f5ee62df3cbe2a501a",
+      "bytes": 4009,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/audio/replay/replay.json",
+      "sha256": "e5e1ea17a7bdbaa94f8528193ffb10d650cbda71f7cb187236d762f6ae68aed3",
+      "bytes": 9212,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/disclosure-pixel-recheck.json",
+      "sha256": "0a13cb2fb869878b6a08c4e01ae8c24516ade826477e833b19f7a55503551431",
+      "bytes": 2308,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/encode.json",
+      "sha256": "e4bf3f30aac666f20b58f0d03ff19835f57d2a099c00166ada63276b8a35279e",
+      "bytes": 7960,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/loudness.json",
+      "sha256": "dadfcac1c18041ae558545356cf2225db5d37d3d7e66fe2eedc9b76ac894fb3b",
+      "bytes": 312,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/native-spot-review-amendment.json",
+      "sha256": "5041416ac0d966f2b77f67c1b1138ed289192a7ada831fefa9b14938e859db8a",
+      "bytes": 1281,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/native-spot-review.json",
+      "sha256": "82dc175b73f93569649b03cc9da0d88c547a66fcb1df69f6cf1e9901adadde0f",
+      "bytes": 12807,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/pipeline-self-score.json",
+      "sha256": "ed5fd59ce5c70f0b0948165c717ced0fd526ec9adee709e93f1f8091367078ba",
+      "bytes": 4273,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/production.json",
+      "sha256": "a8b4b6d41950806686425e083b4bf315a2f4eb3cc2238f7281d3e1ec5eb7422b",
+      "bytes": 11887,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/amendment-binding.json",
+      "sha256": "cd2c81585192a22acd2bf25d5c1afba23eb0f335eb82c603375ba603bd90d2f3",
+      "bytes": 8619,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/audio/audio-review.json",
+      "sha256": "e5f17c048e613a4b7a1272cd4c7055ca07c9ad567d992ddcd8ac10106e658327",
+      "bytes": 14707,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/audio/binding.json",
+      "sha256": "67b246f30b326c21e71c868f72fca5d69ce5cfcfa4a28b8e5872ab36c14d2ae4",
+      "bytes": 7608,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/audio/cue-provenance.json",
+      "sha256": "d30c4ac3319a1a9415521d13c984ff9830e7f0b9ba029abfc79a92638cecd420",
+      "bytes": 7441,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/audio/final-movie-loudness.json",
+      "sha256": "0f302e38cc05d5ccb9295aaa5595c7908e4faf5c311cc12dc5f37efdfedea972",
+      "bytes": 736,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/audio/final-movie-loudness.log",
+      "sha256": "d951acd2f0a97d16cd1a912b5d377de5c9cd7f327e1235c888409f9294763059",
+      "bytes": 1844,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/audio/offline-execution.json",
+      "sha256": "a07b7dabc72823ded518ee3d7a301d90f6db6289aa2f6d8d8b02007b3b018ae6",
+      "bytes": 3995,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/audio/replay/replay.json",
+      "sha256": "9c58cab56c0cabde7f11217043e0a1a1e5d89c28db469f11c83ee694c13e249e",
+      "bytes": 9135,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/b12-observation-correction-001.json",
+      "sha256": "9c321dcc213af10d1f7c7d561167c1065d24342b489403b9a3ca42b3932688ce",
+      "bytes": 8620,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/brand_board.png",
+      "sha256": "e57d9c1dd5d07816d54a65060aeb501cec36390eb86d810558746522c481ea18",
+      "bytes": 3287973,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": true
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/early-native-review-amended.json",
+      "sha256": "67338a3dbd60772540eeb0557255fb80211db0561259ab98a667c15de9550afa",
+      "bytes": 24027,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/encode.json",
+      "sha256": "799c44cff8b60def3ceb99df2582e82bd2334cd736cc695307f6ba0a93f37c23",
+      "bytes": 7904,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/final-design-validation.json",
+      "sha256": "2254efe7ff04363fbed83ebae57b17b8f2b89a3aab8e657b9fdf1994b1c5f8d8",
+      "bytes": 765,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/frames/index.json",
+      "sha256": "ed52aefb8cc5c25fcad51230fa2f6db08ee13f900fed535a13c71ee93600b1f0",
+      "bytes": 4803,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/loudness.json",
+      "sha256": "0e0d642014247f31b1cdaa2bde2dff98eb172231a7f6607e82f47a89aa9874f5",
+      "bytes": 312,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/packaging-report.json",
+      "sha256": "94eb95479b0b73f05adf1137800e01a82eba7bafbe133fceb2270a47b4775aea",
+      "bytes": 16238,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/pipeline-self-score.json",
+      "sha256": "1e50459e583995021aa7d35221d4dcee199fe40c51e1eed3cafe0739344f182e",
+      "bytes": 4273,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/production.json",
+      "sha256": "ed9ba25a134280008738960ff6b723507b7c50cbc4ced641fefdd07c1b68fea5",
+      "bytes": 18613,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/review-history/amendment-v1/amendment-binding.json",
+      "sha256": "3debc8f3dd6017350addbf0587687599deca5ddf584ee4481377012ae0944357",
+      "bytes": 8467,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/review-history/amendment-v1/final-design-validation.json",
+      "sha256": "6cf326692f5f48eca529f570c48d3be252c75c163eb0921533352d54582ebd77",
+      "bytes": 723,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/review-history/amendment-v1/self-score.json",
+      "sha256": "068e122807df67de20a8a96a996482f1d6a630152f06016f1d3a3c6f382a6acb",
+      "bytes": 20226,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/review-history/final-design-validation.json",
+      "sha256": "701048187910a10b58ac63688f630d1192026fced204956b74af527d30f6e290",
+      "bytes": 839,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/review-history/self-score.json",
+      "sha256": "acc660c5453ffc9aa33b55a07c74a5f9256d7144cb1f4ccde56804864f6f8736",
+      "bytes": 18487,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/scope-wording-correction-002.json",
+      "sha256": "812e9381a2a857736cfee51fcad3a5e65da810ce8c549c515c2ea3a478697a98",
+      "bytes": 3425,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/self-score.json",
+      "sha256": "498d89993d21a111a918f3c6953d1abcaab1fc375db59cf9e2f1f8897c15d882",
+      "bytes": 20993,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/thumbnail-168x94.png",
+      "sha256": "e0fcdb032d9c8bc96ad0133b516085600051e2d20239917dcbc0ccf7fc9cff44",
+      "bytes": 20801,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/profile-comparison.json",
+      "sha256": "51a6b354978a0209033cf78be7bf6433ff0ea0a69c58cbd41ffab07bbfad60a6",
+      "bytes": 13732,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/audio/audio-review.json",
+      "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d",
+      "bytes": 14694,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/audio/binding.json",
+      "sha256": "3468284b5218f3f493a00bc2ad8676cfcdcf5f58e6ed956c57d35ed1f309ca9c",
+      "bytes": 7609,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/audio/cue-provenance.json",
+      "sha256": "0d5be30229a890c1750b2d5d590fc6be1e26f4cd61fe47ae8a7b21da78ca53f4",
+      "bytes": 8467,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/audio/final-movie-loudness.json",
+      "sha256": "a5b51e470f10f084a95ed72cf1b5639787917dc246cf1af614a8b533d4e79abd",
+      "bytes": 722,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/audio/final-movie-loudness.log",
+      "sha256": "ebcba398f5cab860c01b0c4134eb0a36df08f2e866324169163740fd9067f0b0",
+      "bytes": 1844,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/audio/offline-execution.json",
+      "sha256": "ecb3de831306e015b786ad8ac27ccc86f8c16a9756dc3c417c5f1e57cf0590d8",
+      "bytes": 3995,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/audio/replay/replay.json",
+      "sha256": "7dff892d9472dc671b69191bace67859f98251b7a97c5126b991a430aa4c7222",
+      "bytes": 9136,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/brand_board.png",
+      "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+      "bytes": 4374088,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": true
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/encode.json",
+      "sha256": "77bbe6e1ea7406407f8e242071bd62d65db6a1c53a70d7df15225c56a7643ea6",
+      "bytes": 7905,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/final-design-validation.json",
+      "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9",
+      "bytes": 723,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/frames/index.json",
+      "sha256": "9100d5026e7a6b64e9b32542d222c10969270abe1ab17f7705d791b68f1dffd6",
+      "bytes": 4804,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/loudness.json",
+      "sha256": "bc68386af2b981fd1132b3a1b23580a505879b1b81e5640442c1e692248b2d52",
+      "bytes": 298,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/packaging-report.json",
+      "sha256": "24d4fde3e64a72320617c14dacaff288fbb11f95439bda482ee127ff8260940a",
+      "bytes": 16596,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/pipeline-self-score.json",
+      "sha256": "f61fda1125aaa833ab38176bee19a5d593b2db2964f068ac4ec9b2da0d8483b1",
+      "bytes": 4273,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/production.json",
+      "sha256": "a3d889fc13141a4dfbc30705977d99d003c744fc377e516c64024c02bb860bdf",
+      "bytes": 11357,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/self-score.json",
+      "sha256": "865d40d0a19d9e7116eb51c5d564f760f6de0a4a8310f96f6d74fc925345e368",
+      "bytes": 21592,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/thumbnail-168x94.png",
+      "sha256": "355ac76c5edcf94e43eb45d54aa5a4c691e01fc7a90e91af8c14cc8f17afa792",
+      "bytes": 25740,
+      "scope": "Exact original evidence bytes",
+      "existing_remote_blob": false
+    }
+  ]
+}
