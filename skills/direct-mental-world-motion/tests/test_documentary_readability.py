@@ -120,10 +120,10 @@ class DocumentaryReadabilityTests(unittest.TestCase):
             profile = load_profile(profile_path)
             plan, raw = planning.build_demo_plan(voice, bpm=bpm)
             root = cls.root / brand / "scene"
-            scene, records, _ = art.build_scene(plan, profile_path, root)
+            scene, records, assets = art.build_scene(plan, profile_path, root)
             _, _, _, reports = planning.build_manifests(plan, raw, scene, records, asset_root=root)
             cls.cases[brand] = dict(profile=profile, scene=scene, root=root,
-                                    records=records, reports=reports)
+                                    records=records, reports=reports, assets=assets)
 
     def finished(self, brand, frame, *, backing=True, glyphs=True, hero=True,
                  bright_context=None):
@@ -302,6 +302,14 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                 without = deepcopy(case["scene"])
                 without["shots"][incoming]["layers"] = [layer for layer in without["shots"][incoming]["layers"]
                     if layer["id"] not in {"information", "information-backing"}]
+                # A missing reading plane can orphan a protection ID in either
+                # adjacent boundary. Keep every still-owned protection entry;
+                # remove only names whose layer was actually deleted here.
+                for index, affected in enumerate(without["transitions"]):
+                    adjacent = {layer["id"] for shot in without["shots"][index:index + 2]
+                                for layer in shot["layers"]}
+                    affected["protected_layers"] = [name for name in affected["protected_layers"]
+                                                      if name in adjacent]
                 absent = Renderer(without, case["root"])
                 broken = deepcopy(case["scene"])
                 broken["transitions"][incoming-1]["protected_layers"] = [name for name in broken["transitions"][incoming-1]["protected_layers"]
@@ -345,6 +353,20 @@ class DocumentaryReadabilityTests(unittest.TestCase):
         for brand, case in self.cases.items():
             with self.subTest(brand=brand):
                 profile = case["profile"]
+                renderer = Renderer(case["scene"], case["root"])
+                shot = renderer.scene["shots"][7]
+                layer = next(layer for layer in shot["layers"] if layer["id"] == "hero")
+                # Contrast against the adjacent backing is a settled-object
+                # measurement. A fractional sample may still be in a transfer
+                # even when the integer frame equals that transfer's end.
+                frame = next(frame for frame in range(case["records"][7]["action_end_frame"],
+                                                       shot["end_frame"])
+                             if all(not boundary["start_frame"] <= sample < boundary["end_frame"]
+                                    for sample in renderer.sample_times(frame)
+                                    for boundary in renderer.scene["transitions"]))
+                asset = next(item for item in case["assets"]["assets"]
+                             if item["path"] == layer["path"])
+                variant = asset["continuous_object_variant"]
                 dark_profile = deepcopy(profile)
                 dark_profile["palette"]["ink"] = profile["palette"]["paper_ink"]
                 # Identify the ink before the source's spatial antialiasing.
@@ -357,8 +379,10 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                     native.append(np.asarray(instance.image).copy())
                     return finish(instance)
                 with mock.patch.object(studio, "finish", capture_native):
-                    repaired = art.prop("bicycle", profile, variant=7, cutout=True)
-                    previous = art.prop("bicycle", dark_profile, variant=7, cutout=True)
+                    repaired = art.prop("bicycle", profile, variant=variant, cutout=True)
+                    previous = art.prop("bicycle", dark_profile, variant=variant, cutout=True)
+                with Image.open(case["root"] / layer["path"]) as actual_source:
+                    np.testing.assert_array_equal(np.asarray(repaired), np.asarray(actual_source.convert("RGBA")))
                 delta = np.any(native[0][..., :3] != native[1][..., :3], axis=2)
                 # The regression concerns the exposed rightmost wheel against
                 # the scene base. Derive its ellipse from bicycle() geometry.
@@ -376,12 +400,9 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                 coverage = coverage.resize(repaired.size, Image.Resampling.LANCZOS)
                 source = Image.new("RGBA", repaired.size, (255, 255, 255, 0))
                 source.putalpha(coverage)
-                renderer = Renderer(case["scene"], case["root"])
-                shot = renderer.scene["shots"][7]
-                layer = next(layer for layer in shot["layers"] if layer["id"] == "hero")
                 source = source.resize(tuple(layer["size"]), Image.Resampling.LANCZOS)
                 samples = []
-                for time in renderer.sample_times(260):
+                for time in renderer.sample_times(frame):
                     transform = project(layer, shot["camera"], time, 1920, 1080)
                     plane, x, y = warp_plane(associated_image(premultiply(source)), transform, (1920, 1080))
                     alpha = np.zeros((1080, 1920), np.float32)
@@ -389,8 +410,8 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                     samples.append(alpha)
                 mask = np.mean(samples, axis=0) >= .99
                 self.assertGreater(np.count_nonzero(mask), 300)
-                contrast = pixel_contrast(self.finished(brand, 260),
-                                          self.finished(brand, 260, hero=False), mask)
+                contrast = pixel_contrast(self.finished(brand, frame),
+                                          self.finished(brand, frame, hero=False), mask)
                 self.assertGreaterEqual(float(np.quantile(contrast, .01)), 3)
                 # The actual old dark-ink choice must still fail the same
                 # geometric samples and 3:1 gate after all final finishing.
@@ -400,8 +421,8 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                 old_hero = next(layer for layer in old_scene["shots"][7]["layers"]
                                 if layer["id"] == "hero")
                 old_hero["path"] = str(old_path)
-                old_frame = np.asarray(Renderer(old_scene, case["root"]).render(260))
-                old_contrast = pixel_contrast(old_frame, self.finished(brand, 260, hero=False), mask)
+                old_frame = np.asarray(Renderer(old_scene, case["root"]).render(frame))
+                old_contrast = pixel_contrast(old_frame, self.finished(brand, frame, hero=False), mask)
                 self.assertLess(float(np.quantile(old_contrast, .01)), 3)
 
     def test_cutout_strokes_change_without_recolouring_paper_face_details(self):

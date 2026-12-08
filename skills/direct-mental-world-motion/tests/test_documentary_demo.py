@@ -293,8 +293,15 @@ class DocumentaryDemoIntegrationTests(unittest.TestCase):
         for layer in broken["shots"][11]["layers"]:
             if layer["id"] in {"information", "information-backing"}:
                 layer.pop("keyframes")
-        overlapping = np.asarray(Renderer(broken, case["root"]).render(frame))
-        self.assertGreater(np.count_nonzero(np.any(actual != overlapping, axis=2)), 1000)
+        # The profile's eased wipe has already passed this card at the
+        # cut. Probe the preceding complete-copy hold, where removing its
+        # protection must actually erase/slice the outgoing proposition.
+        before_frame = frame - 1
+        held = np.asarray(Renderer(case["scene"], case["root"]).render(before_frame))
+        missing = np.asarray(Renderer(without, case["root"]).render(before_frame))
+        self.assertGreater(np.count_nonzero(np.any(held != missing, axis=2)), 1000)
+        overlapping = np.asarray(Renderer(broken, case["root"]).render(before_frame))
+        self.assertGreater(np.count_nonzero(np.any(held != overlapping, axis=2)), 1000)
 
     def test_native_finished_frames_resolve_distinct_real_brand_assets(self):
         pixels = []
