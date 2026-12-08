@@ -1,0 +1,96 @@
+{
+  "schema": "documentary-portable-initial-render-results/1",
+  "iteration": "V1 initial renders, before the requested texture and morph revision",
+  "overall_status": "not_artistically_accepted",
+  "material_runtime_code_commit": "ef835317a3e65ee88c55944c544ddb236df2d65c",
+  "picture_clock": {
+    "width": 1920,
+    "height": 1080,
+    "frames_per_second": 24,
+    "frame_count": 1444,
+    "duration_seconds": 60.166666666666664
+  },
+  "brands": [
+    {
+      "name": "Northvale",
+      "audio_measurements": {
+        "integrated_lufs": -14.0,
+        "loudness_range_lu": 1.4,
+        "true_peak_dbtp": -2.7,
+        "samples": 2888000
+      },
+      "review": {
+        "strict_status": "not_accepted",
+        "native_gate": "invalid",
+        "unresolved_boundaries": [
+          "B20",
+          "B23"
+        ],
+        "recorded_scores_out_of_five": {
+          "Layering/depth": 3,
+          "Camera": null,
+          "Finishing": 3,
+          "Typography": null,
+          "Editing rhythm": null,
+          "Sound design": null,
+          "Voice": null,
+          "Writing": 4,
+          "Brand fit": null
+        },
+        "scope": "Selected native stills and written script; the two visual scores use methods insufficient for whole-film acceptance.",
+        "recorded_normal_speed_playback_seconds": 0,
+        "recorded_listening_seconds": 0
+      }
+    },
+    {
+      "name": "Voltcrate",
+      "audio_measurements": {
+        "integrated_lufs": -14.0,
+        "loudness_range_lu": 1.4,
+        "true_peak_dbtp": -2.8,
+        "samples": 2888000
+      },
+      "review": {
+        "artistic_status": "unverified",
+        "recorded_scores_out_of_five": {
+          "Layering/depth": null,
+          "Camera": null,
+          "Finishing": null,
+          "Typography": null,
+          "Editing rhythm": null,
+          "Sound design": null,
+          "Voice": null,
+          "Writing": null,
+          "Brand fit": null
+        },
+        "scope": "Seven showcase stills and four packaging images observed; complete native-set inspection, continuous playback and listening not performed.",
+        "recorded_normal_speed_playback_seconds": 0,
+        "recorded_listening_seconds": 0
+      }
+    }
+  ],
+  "comparison": {
+    "file": "brand_comparison.jpg",
+    "description": "Seven matching moments from the initial films, using the same script and unpadded narration with different brand profiles.",
+    "selected_encoded_frames": [
+      20,
+      204,
+      240,
+      638,
+      810,
+      1000,
+      1427
+    ],
+    "status": "comparison_rendered_review_required"
+  },
+  "user_requested_revision": {
+    "brand": "Northvale",
+    "feedback": "there is not enough background texture\nand the transitions are not smooth, one shot doesn't morph into another shot",
+    "scope": "Specific critique; no full category ratings or review coverage are inferred."
+  },
+  "limits": [
+    "Technical measurements and completed exports do not establish Documentary Grade quality.",
+    "The original unverified pipeline rubrics remain distinct from the later Northvale observations.",
+    "These results concern the initial films only; no revision 2 render or acceptance result is claimed."
+  ]
+}
