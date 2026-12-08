@@ -13,6 +13,8 @@ import math
 from pathlib import Path
 import sys
 
+from PIL import Image, ImageColor
+
 
 ROOT = Path(__file__).resolve().parents[2]
 SCRIPTS = ROOT / "skills/direct-mental-world-motion/scripts"
@@ -128,6 +130,24 @@ def prop(kind, profile, *, variant=0, size=(900, 620), cutout=False):
                                                   size=size, cutout=cutout)
 
 
+def recede_material(image, profile, depth):
+    """Recede a physical surface into brand-coloured air without ghosting it.
+
+    Depth is a neutral staging distance. The profile's base colour supplies
+    the atmosphere and its light/shadow strength controls retained contrast.
+    Preserve every alpha sample, including antialiased edges and cast shadows:
+    a distant opaque face still occludes the object behind it.
+    """
+    if not 0 <= depth <= 1:
+        raise ValueError("Material recession depth must be between zero and one")
+    material = image.convert("RGBA")
+    retained = 1 - depth * (1 - profile["component_skin"]["shadow_opacity"])
+    air = Image.new("RGB", material.size, ImageColor.getrgb(profile["palette"]["base"]))
+    result = Image.blend(air, material.convert("RGB"), retained).convert("RGBA")
+    result.putalpha(material.getchannel("A"))
+    return result
+
+
 def component_content(index, blueprint, start, end):
     text, hero, context, component, meaning = blueprint
     value={"component":component,"size":[700,390],"font_size":70,"label_size":32,
@@ -188,44 +208,50 @@ def text_backing(layer, profile, asset_root):
 
 
 def separate_transition_copy(scene):
-    """Keep different propositions from colliding across dissolves and wipes.
+    """Keep complete propositions on opaque surfaces outside world handoffs.
 
-    Reading holds end at the transition's first integer frame. Clear only the
-    outgoing information plane (and its reading surface) between that frame's
-    shutter interval and the preceding complete frame. The camera, physical
-    objects and atmosphere retain the profile's transition. Incoming copy then
-    enters with the new image field, without an outgoing word behind it.
+    Clear the outgoing information before a dissolve/wipe starts, then admit
+    the entire incoming phrase and its backing at the first protected reading
+    frame. Otherwise a whole-shot dissolve makes even an opaque reading matte
+    translucent, and a wipe slices otherwise correct words. World, hero and
+    atmosphere still perform the original profile-driven transition unchanged.
 
-    Exact carried information, such as the S22/S23 chart, is one reading group.
-    Its identical plane stays present on both sides and clears only when the
-    whole group ends. The always-present fictional disclosure is never touched.
+    The quarter-frame opacity ramps fall between the shutter samples of two
+    adjacent integer frames. They use the profile's easing without exposing a
+    partially faded or masked glyph during any of those samples. Incoming
+    holds have already been budgeted from transition end, including short
+    counters and aligned first-word cues. Exact carried information, such as
+    the S22/S23 chart, is a single uninterrupted group. Disclosure stays visible.
     """
     shots = scene["shots"]
-    group = []
+    contents = [next(layer for layer in shot["layers"] if layer["id"] == "information")
+                for shot in shots]
+    for shot in shots:
+        if any(layer.get("keyframes") for layer in shot["layers"]
+               if layer["id"] in {"information", "information-backing"}):
+            raise ValueError("Copy handoff needs an explicitly reconciled information motion curve")
+    group_start = 0
     for index, shot in enumerate(shots):
-        content = next(layer for layer in shot["layers"] if layer["id"] == "information")
-        group.append(shot)
-        if index == len(shots) - 1:
-            break
-        following = next(layer for layer in shots[index + 1]["layers"] if layer["id"] == "information")
-        if content == following:
+        if index + 1 < len(shots) and contents[index] == contents[index + 1]:
             continue
-        transition = scene["transitions"][index]
-        if transition["type"] in {"dissolve", "wipe"}:
-            # These two quarter-frame points lie between the actual samples of
-            # adjacent frames for the declared 0.5-frame shutter. Neither the
-            # last protected reading frame nor the first transition frame fades
-            # only part of a glyph through temporal supersampling.
-            first = transition["start_frame"]
-            for member in group:
+        incoming = scene["transitions"][group_start - 1] if group_start else None
+        outgoing = scene["transitions"][index] if index + 1 < len(shots) else None
+        curve = []
+        if incoming and incoming["type"] in {"dissolve", "wipe"}:
+            first = incoming["end_frame"]
+            curve.extend([{"frame": first - .75, "opacity": 0},
+                          {"frame": first - .5, "opacity": 1}])
+        if outgoing and outgoing["type"] in {"dissolve", "wipe"}:
+            first = outgoing["start_frame"]
+            curve.extend([{"frame": first - .75, "opacity": 1},
+                          {"frame": first - .5, "opacity": 0}])
+            outgoing["copy_handoff"] = "complete_copy_outside_world_transition; exact carried copy retained"
+        if curve:
+            for member in shots[group_start:index + 1]:
                 for layer in member["layers"]:
                     if layer["id"] in {"information", "information-backing"}:
-                        if layer.get("keyframes"):
-                            raise ValueError("Copy handoff needs an explicitly reconciled information motion curve")
-                        layer["keyframes"] = [{"frame": first - .75, "opacity": 1},
-                                              {"frame": first - .5, "opacity": 0}]
-            transition["copy_handoff"] = "outgoing_cleared_before_incoming; exact carried copy retained"
-        group = []
+                        layer["keyframes"] = deepcopy(curve)
+        group_start = index + 1
 
 
 def build_scene(plan, profile_path, directory):
@@ -244,11 +270,14 @@ def build_scene(plan, profile_path, directory):
         factor=1200/(1200+z)
         return {"id":identifier,"role":role,"kind":kind,"size":list(size),"z":z,
                 "x":960+(x-960)/factor,"y":540+(y-540)/factor,"scale":1/factor,**options}
-    def save_prop(kind,index,which,cutout=False):
+    def save_prop(kind,index,which,cutout=False,depth=0):
         image=prop(kind,profile,variant=index,size=(900,620),cutout=cutout)
+        if depth:
+            image=recede_material(image,profile,depth)
         path=assets/f"{index+1:02d}-{which}-{kind}.png";image.save(path,compress_level=3)
         generated.append({"path":str(path.relative_to(root)),"sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
-                          "source":"original_procedural","kind":kind,"profile_sha256":profile["_runtime"]["sha256"]})
+                          "source":"original_procedural","kind":kind,"profile_sha256":profile["_runtime"]["sha256"],
+                          "material_recession_depth":depth,"alpha_preserved":True})
         return str(path.relative_to(root))
     for index,(shot,blueprint) in enumerate(zip(plan["shots"],BLUEPRINTS)):
         start,end=shot["start_frame"],shot["end_frame"]
@@ -258,10 +287,11 @@ def build_scene(plan, profile_path, directory):
         # Independent silhouettes make actual negative space and occlusion, not
         # a repeated pair of mounted paper rectangles. Oversized distant models
         # supply a causal setting while the lit specimen occupies the midground.
-        hero_path=save_prop(hero,index,"hero",cutout=True)
-        context_path=save_prop(context,index,"context",cutout=True)
+        hero_path=save_prop(hero,index,"hero",cutout=True,
+                            depth=.23 if component in {"title_sting","chapter_card","end_card"} else 0)
+        context_path=save_prop(context,index,"context",cutout=True,depth=.65)
         background=placed("context","background","image",(context_width,round(context_width*620/900)),bx,by,1200,
-                          path=context_path,rotation=context_angle,opacity=.24,focus_blur=1.1)
+                          path=context_path,rotation=context_angle,opacity=1,focus_blur=2.4)
         primary=placed("hero","midground","image",(hero_width,round(hero_width*620/900)),hx,hy,0,
                        path=hero_path,rotation=hero_angle,
                        effects={"shadow":{"blur":22,"offset":[14,22],"opacity":profile["component_skin"]["shadow_opacity"]}})
@@ -278,7 +308,6 @@ def build_scene(plan, profile_path, directory):
             spec=component_content(index,blueprint,start,end)
             if component in {"title_sting","chapter_card","end_card"}:
                 cx,cy=960,560
-                primary.update(opacity=.44);background.update(opacity=.18)
             content=placed("information","foreground","component",spec.pop("size"),cx,cy,-480,**spec)
         # Actual synthesis word cues animate selected exact headline tokens.
         visible=text.split(); timed=[]
@@ -339,6 +368,22 @@ def build_scene(plan, profile_path, directory):
     # Short editorial windows keep the required reading interval by narrowing
     # their transitions, never by shortening copy or changing the timing formula.
     halves=[row["cut_frame"]-row["start_frame"] for row in scene["transitions"]]
+    for index,(shot,record) in enumerate(zip(scene["shots"],records)):
+        if not index:
+            continue
+        content=next(layer for layer in shot["layers"] if layer["id"]=="information")
+        if content.get("component")=="counter" and content.get("from")!=content.get("to"):
+            # Retain a visible intermediate count before its exact final-value
+            # cue. A transition must not hide the complete numeric animation.
+            halves[index-1]=min(halves[index-1],1)
+        if record["timed_words"]:
+            first=record["timed_words"][0]
+            latest=min(first["start_frame"]+profile["craft"]["word_cue_tolerance_frames"],
+                       first["end_frame"]-1)
+            available=latest-shot["start_frame"]
+            if available<1:
+                raise ValueError(f"{shot['id']}: first emphasized word has no complete post-transition exposure")
+            halves[index-1]=min(halves[index-1],available)
     for index,(shot,record) in enumerate(zip(scene["shots"],records)):
         if index in (21,22):
             continue  # exact labels carry continuously across both tableaux
