@@ -1,0 +1,502 @@
+{
+  "schema": "documentary-navigation-previews/1",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "brand": "voltcrate",
+  "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes.",
+  "size_limit_bytes": 150000,
+  "spec": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/voltcrate-preview-spec.json",
+    "sha256": "08a8010bf11f2b652ab3a376aff51056269902d6fa250af4f4048742fa01c5de"
+  },
+  "helper": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/build_navigation_previews.py",
+    "sha256": "19a7e1fdaad705395a6fd018c2c374a02764719fbe16ed6f0c2fb3bfbda8c2d4"
+  },
+  "images": [
+    {
+      "kind": "thumbnail",
+      "source": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/deliver/a2e44845b335ad063fef/attempt-v0960n72/packaging/thumbnail.png",
+        "sha256": "5a013ec92d840591a56761cd52c83bbebb09d97cdbcd3093e86c3aa361fb3a2a",
+        "size_bytes": 1720543,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "git_blob_sha": "584e9e0fe0cbca030bb2694aaabbf3d3e25080cd"
+      },
+      "preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate/thumbnail-preview.jpg",
+        "sha256": "b3c8ee6263568bab59cc3db38a5e5de9d12470a5c77cbe2e1dd6b9576a88b63f",
+        "size_bytes": 91471,
+        "dimensions": [
+          960,
+          540
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "f47e06c9ae4c152628834b1e2a7c05df3f1583da"
+      },
+      "conversion": {
+        "library": "Pillow",
+        "library_version": "13.0.0",
+        "mode": "RGB",
+        "quality": 80,
+        "optimize": true,
+        "progressive": false,
+        "subsampling": 2,
+        "resize_filter": "LANCZOS",
+        "maximum_preview_bytes": 150000,
+        "operation": "Byte-identical copy of previously verified preview",
+        "reused_preview_manifest": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate-packaging/thumbnail-reuse-manifest.json"
+      },
+      "attempts": [
+        {
+          "dimensions": [
+            1280,
+            720
+          ],
+          "size_bytes": 180870
+        },
+        {
+          "dimensions": [
+            960,
+            540
+          ],
+          "size_bytes": 91471
+        }
+      ],
+      "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes."
+    },
+    {
+      "kind": "flyer",
+      "source": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/deliver/a2e44845b335ad063fef/attempt-v0960n72/packaging/flyer.png",
+        "sha256": "8e8def8d78d21c6d98283218c12f254a35fd554329d4340ef3e03ab2d2f2bbe1",
+        "size_bytes": 2774169,
+        "dimensions": [
+          1080,
+          1350
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "git_blob_sha": "6695f0d02cbaffbbaef2c17f9d342904a438484c"
+      },
+      "preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate/flyer-preview.jpg",
+        "sha256": "6fc75d90a2bbb3fe0b08811b7c0c6d94aa2b6be3820495be0d5b041a7d4db5f7",
+        "size_bytes": 147082,
+        "dimensions": [
+          800,
+          1000
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "2ed3dde65e96d1ea068f5f1d17a629875d53a3d3"
+      },
+      "conversion": {
+        "library": "Pillow",
+        "library_version": "13.0.0",
+        "mode": "RGB",
+        "quality": 80,
+        "optimize": true,
+        "progressive": false,
+        "subsampling": 2,
+        "resize_filter": "LANCZOS",
+        "maximum_preview_bytes": 150000,
+        "operation": "Byte-identical copy of previously verified preview",
+        "reused_preview_manifest": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate-packaging/flyer-reuse-manifest.json"
+      },
+      "attempts": [
+        {
+          "dimensions": [
+            1080,
+            1350
+          ],
+          "size_bytes": 298585
+        },
+        {
+          "dimensions": [
+            960,
+            1200
+          ],
+          "size_bytes": 217271
+        },
+        {
+          "dimensions": [
+            864,
+            1080
+          ],
+          "size_bytes": 171686
+        },
+        {
+          "dimensions": [
+            800,
+            1000
+          ],
+          "size_bytes": 147082
+        }
+      ],
+      "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes."
+    },
+    {
+      "kind": "frame",
+      "source": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000020.png",
+        "sha256": "232c985bb1bf966d489ea09fdb62a6be9d2f2efc4415a89175d8644af56ecad4",
+        "size_bytes": 2334676,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "git_blob_sha": "29dfb0fb5a95a6be10ea4ad1a6691681ae14f562"
+      },
+      "preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate/frame-000020-preview.jpg",
+        "sha256": "1e62feee9b91333d6f9cad009e313851b1f64baaa72685b751d0dac2322624a3",
+        "size_bytes": 125791,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "f6425693fad2e5f36a3dfee26acbaf96daf8d7aa"
+      },
+      "conversion": {
+        "library": "Pillow",
+        "library_version": "13.0.0",
+        "mode": "RGB",
+        "quality": 80,
+        "optimize": true,
+        "progressive": false,
+        "subsampling": 2,
+        "resize_filter": "LANCZOS",
+        "maximum_preview_bytes": 150000,
+        "operation": "JPEG export of exact verified source; no new content"
+      },
+      "attempts": [
+        {
+          "dimensions": [
+            1280,
+            720
+          ],
+          "size_bytes": 125791
+        }
+      ],
+      "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes."
+    },
+    {
+      "kind": "frame",
+      "source": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000204.png",
+        "sha256": "60aba1de71e6ede616b4d34fb52dd290c6fa5855ae3ee2e0b38548b1660e1619",
+        "size_bytes": 2545586,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "git_blob_sha": "7934bd7fa32b373ad8e972757fe1c48caedf1a13"
+      },
+      "preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate/frame-000204-preview.jpg",
+        "sha256": "ceedb34ecd7a72ed0e3361d5fe59006c4dcb11882b8cf13891ed8740157ab129",
+        "size_bytes": 89971,
+        "dimensions": [
+          960,
+          540
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "fead36996b317368aa3e742f202ef09098063192"
+      },
+      "conversion": {
+        "library": "Pillow",
+        "library_version": "13.0.0",
+        "mode": "RGB",
+        "quality": 80,
+        "optimize": true,
+        "progressive": false,
+        "subsampling": 2,
+        "resize_filter": "LANCZOS",
+        "maximum_preview_bytes": 150000,
+        "operation": "JPEG export of exact verified source; no new content"
+      },
+      "attempts": [
+        {
+          "dimensions": [
+            1280,
+            720
+          ],
+          "size_bytes": 151186
+        },
+        {
+          "dimensions": [
+            960,
+            540
+          ],
+          "size_bytes": 89971
+        }
+      ],
+      "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes."
+    },
+    {
+      "kind": "frame",
+      "source": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000240.png",
+        "sha256": "421fa0712eb7a9d443bbd6430eaceb7e3c72c6445db852fe6b7ba9a50b18bff3",
+        "size_bytes": 2467229,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "git_blob_sha": "ce9d9d994e7b386482eb34f2605507605827211e"
+      },
+      "preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate/frame-000240-preview.jpg",
+        "sha256": "15b12970b51b07211ebb4c315fa6ccaaa7a5cda496de4cc5f247f29bbfe48237",
+        "size_bytes": 146625,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "92e886a51f4ce33f015365fe07418bc072ff6ff3"
+      },
+      "conversion": {
+        "library": "Pillow",
+        "library_version": "13.0.0",
+        "mode": "RGB",
+        "quality": 80,
+        "optimize": true,
+        "progressive": false,
+        "subsampling": 2,
+        "resize_filter": "LANCZOS",
+        "maximum_preview_bytes": 150000,
+        "operation": "JPEG export of exact verified source; no new content"
+      },
+      "attempts": [
+        {
+          "dimensions": [
+            1280,
+            720
+          ],
+          "size_bytes": 146625
+        }
+      ],
+      "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes."
+    },
+    {
+      "kind": "frame",
+      "source": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000638.png",
+        "sha256": "a7cfe4453a489a31af2778d7b0113a884f609ec07e68136011a000fdcabe4edb",
+        "size_bytes": 2572192,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "git_blob_sha": "f3fe4e540b9801c8a904be1bb68680ed378a8fa6"
+      },
+      "preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate/frame-000638-preview.jpg",
+        "sha256": "739e9b4ca8e43c38e57aa1340bbc839f189926758411d8724a900862d028fc0c",
+        "size_bytes": 144916,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "36c7cbfa805df6975cacc23a15da8d1e578c9922"
+      },
+      "conversion": {
+        "library": "Pillow",
+        "library_version": "13.0.0",
+        "mode": "RGB",
+        "quality": 80,
+        "optimize": true,
+        "progressive": false,
+        "subsampling": 2,
+        "resize_filter": "LANCZOS",
+        "maximum_preview_bytes": 150000,
+        "operation": "JPEG export of exact verified source; no new content"
+      },
+      "attempts": [
+        {
+          "dimensions": [
+            1280,
+            720
+          ],
+          "size_bytes": 144916
+        }
+      ],
+      "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes."
+    },
+    {
+      "kind": "frame",
+      "source": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000810.png",
+        "sha256": "5939303ae79236ae781428277edab8530062c73d41fc311218f21ccf3bf61c6c",
+        "size_bytes": 2474451,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "git_blob_sha": "059c8545c08ab2e368d7bead5a701040b06fbdb0"
+      },
+      "preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate/frame-000810-preview.jpg",
+        "sha256": "17f2385ca4096da85c057f71943d6e5de6daf5417058561e5561abfc95e0baca",
+        "size_bytes": 148389,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "84a7dd0ba71b14fa9a9bd2d5a9133028217b34c9"
+      },
+      "conversion": {
+        "library": "Pillow",
+        "library_version": "13.0.0",
+        "mode": "RGB",
+        "quality": 80,
+        "optimize": true,
+        "progressive": false,
+        "subsampling": 2,
+        "resize_filter": "LANCZOS",
+        "maximum_preview_bytes": 150000,
+        "operation": "JPEG export of exact verified source; no new content"
+      },
+      "attempts": [
+        {
+          "dimensions": [
+            1280,
+            720
+          ],
+          "size_bytes": 148389
+        }
+      ],
+      "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes."
+    },
+    {
+      "kind": "frame",
+      "source": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_001000.png",
+        "sha256": "8576eebfeeb5637c1845a7e7deb7451bc2728a6db009d0f96b733e2e0bd25be9",
+        "size_bytes": 2327619,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "git_blob_sha": "da784b2ff08ddf470e7193d3a16318e4e92c5314"
+      },
+      "preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate/frame-001000-preview.jpg",
+        "sha256": "05c1b075d9bdbd38f0d33b16cd56af17b66b5d1f6cdc3dc34fd8434902125bc1",
+        "size_bytes": 129293,
+        "dimensions": [
+          1280,
+          720
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "6c7ac333b48a36671bb634f16696b442f4645d6f"
+      },
+      "conversion": {
+        "library": "Pillow",
+        "library_version": "13.0.0",
+        "mode": "RGB",
+        "quality": 80,
+        "optimize": true,
+        "progressive": false,
+        "subsampling": 2,
+        "resize_filter": "LANCZOS",
+        "maximum_preview_bytes": 150000,
+        "operation": "JPEG export of exact verified source; no new content"
+      },
+      "attempts": [
+        {
+          "dimensions": [
+            1280,
+            720
+          ],
+          "size_bytes": 129293
+        }
+      ],
+      "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes."
+    },
+    {
+      "kind": "frame",
+      "source": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_001427.png",
+        "sha256": "f49ffcbaf1f1989ee6b631e938e5a175617e8d7a50648772d836c6b0e38103a0",
+        "size_bytes": 2452770,
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "mode": "RGB",
+        "format": "PNG",
+        "git_blob_sha": "704933270a54e19a29c4785802457b0f270c1f2d"
+      },
+      "preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate/frame-001427-preview.jpg",
+        "sha256": "7af01bdf28976bd2f33838eb60988f47d0ad18f441da8d5b3a2da52c3ac72da4",
+        "size_bytes": 91925,
+        "dimensions": [
+          960,
+          540
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "32534964159282ead9a01be4892c37cdb0850766"
+      },
+      "conversion": {
+        "library": "Pillow",
+        "library_version": "13.0.0",
+        "mode": "RGB",
+        "quality": 80,
+        "optimize": true,
+        "progressive": false,
+        "subsampling": 2,
+        "resize_filter": "LANCZOS",
+        "maximum_preview_bytes": 150000,
+        "operation": "JPEG export of exact verified source; no new content"
+      },
+      "attempts": [
+        {
+          "dimensions": [
+            1280,
+            720
+          ],
+          "size_bytes": 152941
+        },
+        {
+          "dimensions": [
+            960,
+            540
+          ],
+          "size_bytes": 91925
+        }
+      ],
+      "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes."
+    }
+  ]
+}

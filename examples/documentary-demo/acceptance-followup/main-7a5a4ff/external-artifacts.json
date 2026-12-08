@@ -1,0 +1,244 @@
+{
+  "schema": "documentary-publication-standalone-artifacts/1",
+  "brands": {
+    "northvale": {
+      "schema": "documentary-standalone-export-index/1",
+      "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+      "project_state_sha256": "26507daf498fe0900b33d0dfcd00c9c0492154dd542df6d551a051205a5a9bff",
+      "movie": {
+        "path": "film.mp4",
+        "sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+        "size_bytes": 89861519
+      },
+      "archives": {
+        "audio": [
+          {
+            "path": "audio-01-of-02.zip",
+            "sha256": "30af564106e83f33bc94b4650faea065ec1dfb4490fe3d2e945f36184ef92b78",
+            "size_bytes": 117120766,
+            "part": 1,
+            "parts": 2,
+            "members": 37
+          },
+          {
+            "path": "audio-02-of-02.zip",
+            "sha256": "d62014b533823a5401f740ede9b4605b40cee6d063dacd1d86a947e8284312fb",
+            "size_bytes": 7711437,
+            "part": 2,
+            "parts": 2,
+            "members": 1
+          }
+        ],
+        "editable-project": [
+          {
+            "path": "editable-project.zip",
+            "sha256": "2bfe3af751ec068abfe567041c4366f848eb360ed35c8556e80f495d60463b6e",
+            "size_bytes": 89901502,
+            "part": 1,
+            "parts": 1,
+            "members": 252
+          }
+        ],
+        "native-review": [
+          {
+            "path": "native-review-01-of-06.zip",
+            "sha256": "ba4575e790709677e90c668a9aa3c61a09e59ff30afc70b2b99ef3ccb40329cd",
+            "size_bytes": 204318280,
+            "part": 1,
+            "parts": 6,
+            "members": 121
+          },
+          {
+            "path": "native-review-02-of-06.zip",
+            "sha256": "19bda088898f12b480529239f1a95cf1d62c2b5516a6cb6fb32fa2cfb776ef1b",
+            "size_bytes": 205783384,
+            "part": 2,
+            "parts": 6,
+            "members": 121
+          },
+          {
+            "path": "native-review-03-of-06.zip",
+            "sha256": "449a8c7ce69d503b40b4db308a5cd909766ea3a73aef35918779d51f5612d0a9",
+            "size_bytes": 206212669,
+            "part": 3,
+            "parts": 6,
+            "members": 116
+          },
+          {
+            "path": "native-review-04-of-06.zip",
+            "sha256": "3f352c49b2e8cb25a909699184d2767a4715f1548b654dd0fec35618ed77a0c3",
+            "size_bytes": 205478648,
+            "part": 4,
+            "parts": 6,
+            "members": 123
+          },
+          {
+            "path": "native-review-05-of-06.zip",
+            "sha256": "ee26eb46e364ba39b8d33955bae9e8b23a57935570219e44c32f8264ba78f748",
+            "size_bytes": 204648390,
+            "part": 5,
+            "parts": 6,
+            "members": 117
+          },
+          {
+            "path": "native-review-06-of-06.zip",
+            "sha256": "f0f1693c1f36a5784b20315633fffe2a7f69bf79c2f94995b880a84d698fe441",
+            "size_bytes": 173201902,
+            "part": 6,
+            "parts": 6,
+            "members": 131
+          }
+        ]
+      },
+      "full_project_state": {
+        "archive": "editable-project.zip",
+        "member": "project/original/project_state.json",
+        "sha256": "26507daf498fe0900b33d0dfcd00c9c0492154dd542df6d551a051205a5a9bff",
+        "size_bytes": 1346768
+      },
+      "original_export_index": {
+        "path": "export-index.json",
+        "sha256": "e247de94e9cfe08aba80c206a07d39edd2f0275fae43f026912d93500faa60f8",
+        "size_bytes": 350463
+      },
+      "native_review": {
+        "included": true,
+        "shots": 50,
+        "boundaries": 49,
+        "frames": 689
+      },
+      "cache_exclusions": {
+        "files": 1732,
+        "size_bytes": 4830533472,
+        "deleted_from_source": false
+      },
+      "stored_in_this_repository_directory": false,
+      "scope": "The exact standalone film and ZIPs were rehashed. Archive inventories match the completed noncache artifacts; the full state member was read back. Each original export verified all ZIP member hashes. The complete original export-index.json remains alongside those standalone downloads.",
+      "local_pipeline_state": "retained_complete"
+    },
+    "voltcrate": {
+      "schema": "documentary-standalone-export-index/1",
+      "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+      "project_state_sha256": "2790ee44e8f06256946a5ccd404c86fc34955d3130df2e3b9352a8b2aee9ffed",
+      "movie": {
+        "path": "film.mp4",
+        "sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+        "size_bytes": 209635478
+      },
+      "archives": {
+        "audio": [
+          {
+            "path": "audio-01-of-02.zip",
+            "sha256": "f477d675c173c2bc9155c945595ed868a50ac308ebc09d789847fb4071e599a9",
+            "size_bytes": 114230216,
+            "part": 1,
+            "parts": 2,
+            "members": 37
+          },
+          {
+            "path": "audio-02-of-02.zip",
+            "sha256": "586122a3f579f8f4f4d217e97645874c229cbc598fc96d28518fcd38c11f7556",
+            "size_bytes": 7711437,
+            "part": 2,
+            "parts": 2,
+            "members": 1
+          }
+        ],
+        "editable-project": [
+          {
+            "path": "editable-project-01-of-02.zip",
+            "sha256": "24c78b940be51fd2d4d69ca59e3125ec823d01862c637b1e559ad954ca008198",
+            "size_bytes": 120181690,
+            "part": 1,
+            "parts": 2,
+            "members": 406
+          },
+          {
+            "path": "editable-project-02-of-02.zip",
+            "sha256": "043a24703d772c5ed8ef10b11fd40d3ae9a8377270d7d3ad666b2dcdd69c9c02",
+            "size_bytes": 9641347,
+            "part": 2,
+            "parts": 2,
+            "members": 16
+          }
+        ],
+        "native-review": [
+          {
+            "path": "native-review-01-of-06.zip",
+            "sha256": "789bcb4d9b4ea1d4bf1f95264df008eb6970ac54f15f1606b0bb3f3fad7f9f16",
+            "size_bytes": 204873610,
+            "part": 1,
+            "parts": 6,
+            "members": 91
+          },
+          {
+            "path": "native-review-02-of-06.zip",
+            "sha256": "d53f4086bf8527470216802bff99687ca66493072dd596de5e157d3b8aca1d75",
+            "size_bytes": 204827803,
+            "part": 2,
+            "parts": 6,
+            "members": 88
+          },
+          {
+            "path": "native-review-03-of-06.zip",
+            "sha256": "1f4f57c798e374e5480813ffb47486cdb9a1abe07d8fd1ad16069359c193b3f1",
+            "size_bytes": 205798758,
+            "part": 3,
+            "parts": 6,
+            "members": 88
+          },
+          {
+            "path": "native-review-04-of-06.zip",
+            "sha256": "df47d4900c1acb60035650bf66598634d4f425138b13bf5e346fb803c2381f1d",
+            "size_bytes": 206344713,
+            "part": 4,
+            "parts": 6,
+            "members": 88
+          },
+          {
+            "path": "native-review-05-of-06.zip",
+            "sha256": "0bd8ca8924a16205104e18fd6584737fa21fd7f24b7d97b41fde562286c6a2f2",
+            "size_bytes": 205348795,
+            "part": 5,
+            "parts": 6,
+            "members": 85
+          },
+          {
+            "path": "native-review-06-of-06.zip",
+            "sha256": "72f4664493509680d0a0169980a3a515954b47f840e3fbed3945c0b87929896b",
+            "size_bytes": 29654502,
+            "part": 6,
+            "parts": 6,
+            "members": 44
+          }
+        ]
+      },
+      "full_project_state": {
+        "archive": "editable-project-02-of-02.zip",
+        "member": "project/original/project_state.json",
+        "sha256": "2790ee44e8f06256946a5ccd404c86fc34955d3130df2e3b9352a8b2aee9ffed",
+        "size_bytes": 1467215
+      },
+      "original_export_index": {
+        "path": "export-index.json",
+        "sha256": "9851d6ad73650cf1de3b485bd52fa0a4756ce62f0c2057ae09003ab09c13f06d",
+        "size_bytes": 370834
+      },
+      "native_review": {
+        "included": true,
+        "shots": 50,
+        "boundaries": 49,
+        "frames": 444
+      },
+      "cache_exclusions": {
+        "files": 1732,
+        "size_bytes": 5330598201,
+        "deleted_from_source": false
+      },
+      "stored_in_this_repository_directory": false,
+      "scope": "The exact standalone film and ZIPs were rehashed. Archive inventories match the completed noncache artifacts; the full state member was read back. Each original export verified all ZIP member hashes. The complete original export-index.json remains alongside those standalone downloads.",
+      "local_pipeline_state": "retained_complete"
+    }
+  },
+  "notice": "Only this hash/size index is in Git. Movies and ZIP bytes are separate deliverables; obtain their companion original export-index.json as well."
+}

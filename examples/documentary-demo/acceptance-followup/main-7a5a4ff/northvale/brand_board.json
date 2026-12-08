@@ -1,0 +1,3609 @@
+{
+  "schema": "documentary-brand-board/1",
+  "size": [
+    1800,
+    3043
+  ],
+  "brand": {
+    "name": "Northvale",
+    "fictional": true,
+    "archetypes": [
+      "Ruler",
+      "Sage",
+      "Caregiver"
+    ],
+    "worlds": [
+      "Neutral"
+    ],
+    "journey": null,
+    "logo": {
+      "path": "look_profile.assets/logos/logo-63503dd39c73.svg",
+      "sha256": "63503dd39c732421404ae2c441905c0b3aad8ded113e8515ce10adbfc358f32e",
+      "license": "LicenseRef-Original-Project",
+      "license_path": "look_profile.assets/logos/logo-8bc215939e96-LICENSE.txt",
+      "license_sha256": "8bc215939e966abfca7d3369d3b310db4d3900e28f459cbe01970b054d3bd9de",
+      "source": "Original procedural vector authored for this fictional repository demonstration; no external mark or artwork used"
+    },
+    "identity_source": "kit"
+  },
+  "profile": {
+    "profile_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.json",
+    "profile_sha256": "ea2ceab7d023454c49afba13f1e78808b56d31d71b6c9c5fef31c3d7461faafb",
+    "brand": {
+      "name": "Northvale",
+      "fictional": true,
+      "archetypes": [
+        "Ruler",
+        "Sage",
+        "Caregiver"
+      ],
+      "worlds": [
+        "Neutral"
+      ],
+      "journey": null,
+      "logo": {
+        "path": "look_profile.assets/logos/logo-63503dd39c73.svg",
+        "sha256": "63503dd39c732421404ae2c441905c0b3aad8ded113e8515ce10adbfc358f32e",
+        "license": "LicenseRef-Original-Project",
+        "license_path": "look_profile.assets/logos/logo-8bc215939e96-LICENSE.txt",
+        "license_sha256": "8bc215939e966abfca7d3369d3b310db4d3900e28f459cbe01970b054d3bd9de",
+        "source": "Original procedural vector authored for this fictional repository demonstration; no external mark or artwork used"
+      },
+      "identity_source": "kit"
+    },
+    "fonts": {
+      "display": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+      "text": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "numerals": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf"
+    },
+    "assets": {
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-84881a969454-LICENSE.txt": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-84881a969454-LICENSE.txt": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-1e6ccc54aa0b-LICENSE.txt": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/grade/brand_grade.cube": "acd85213be10d4a868ea8e4e52b07397caf8e675b934761e3cf2eb58cf326b38",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/grade/brand_grade.json": "6ff4a65af61205ea32cb0d5c5ab75e435d7b920209edb63e3cf3dfe473204d44",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/grade/brand_grade.png": "89d290308d84b52b44a080212ff66abab6ee5668fff982255b805ee4caa442de",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/logos/logo-63503dd39c73.svg": "63503dd39c732421404ae2c441905c0b3aad8ded113e8515ce10adbfc358f32e",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/logos/logo-8bc215939e96-LICENSE.txt": "8bc215939e966abfca7d3369d3b310db4d3900e28f459cbe01970b054d3bd9de",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/sources/brand-kit.json": "67dcda5c25e5c296b43c4db7c2bc31484176b41181b3b088a6c15a5b97889f98",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/sources/font-catalog.json": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.json": "ea2ceab7d023454c49afba13f1e78808b56d31d71b6c9c5fef31c3d7461faafb"
+    },
+    "style_authority": "look_profile.json; scene styling is replaced by palette and font roles",
+    "motion_scope": "Brand progress curves within fixed global cue intervals; exact cue and cut frames retained"
+  },
+  "swatches": [
+    {
+      "role": "base",
+      "before": [
+        12,
+        41,
+        35
+      ],
+      "after": [
+        11,
+        41,
+        34
+      ],
+      "box": [
+        84,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "ink",
+      "before": [
+        245,
+        237,
+        213
+      ],
+      "after": [
+        246,
+        238,
+        214
+      ],
+      "box": [
+        291,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "primary_accent",
+      "before": [
+        199,
+        165,
+        91
+      ],
+      "after": [
+        199,
+        165,
+        91
+      ],
+      "box": [
+        498,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "secondary_accent",
+      "before": [
+        170,
+        181,
+        155
+      ],
+      "after": [
+        170,
+        181,
+        155
+      ],
+      "box": [
+        705,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "warning",
+      "before": [
+        175,
+        93,
+        75
+      ],
+      "after": [
+        175,
+        93,
+        75
+      ],
+      "box": [
+        912,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "paper",
+      "before": [
+        235,
+        223,
+        196
+      ],
+      "after": [
+        236,
+        224,
+        196
+      ],
+      "box": [
+        1119,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "paper_ink",
+      "before": [
+        24,
+        58,
+        48
+      ],
+      "after": [
+        24,
+        58,
+        48
+      ],
+      "box": [
+        1326,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "accent_ink",
+      "before": [
+        12,
+        41,
+        35
+      ],
+      "after": [
+        11,
+        41,
+        34
+      ],
+      "box": [
+        1533,
+        486,
+        181,
+        146
+      ]
+    }
+  ],
+  "grade_measurement": {
+    "method": "CIELAB Delta E 1976 (DeltaE76)",
+    "illuminant": "D65",
+    "color_space": "sRGB",
+    "threshold": 6.0,
+    "maximum_delta_e": 0.8386311258980725,
+    "passed": true,
+    "patches": [
+      {
+        "before": "#0C2923",
+        "after": "#0B2922",
+        "delta_e": 0.8386311258980725
+      },
+      {
+        "before": "#F5EDD5",
+        "after": "#F6EED6",
+        "delta_e": 0.3495274862776635
+      },
+      {
+        "before": "#C7A55B",
+        "after": "#C7A55B",
+        "delta_e": 0.0
+      },
+      {
+        "before": "#AAB59B",
+        "after": "#AAB59B",
+        "delta_e": 0.0
+      },
+      {
+        "before": "#AF5D4B",
+        "after": "#AF5D4B",
+        "delta_e": 0.0
+      },
+      {
+        "before": "#EBDFC4",
+        "after": "#ECE0C4",
+        "delta_e": 0.6024973599562158
+      },
+      {
+        "before": "#183A30",
+        "after": "#183A30",
+        "delta_e": 0.0
+      }
+    ],
+    "scope": "Numeric grade on quantized 8-bit test patches only; spatial effects and grain require final-frame review."
+  },
+  "components": [
+    {
+      "component": "document_callout",
+      "box": [
+        84,
+        1191,
+        527,
+        277
+      ],
+      "sha256": "cfb1b067dc78e962360d5d132cc71a7ad2730f413507d2ed83f9f33caaea7df8",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "FIELD NOTE / 01",
+            "box": [
+              28,
+              28,
+              471,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "FIELD",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  55.546875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "NOTE",
+                "index": 1,
+                "box": [
+                  62.15625,
+                  4.0,
+                  114.328125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "/",
+                "index": 2,
+                "box": [
+                  120.9375,
+                  4.0,
+                  129.078125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "01",
+                "index": 3,
+                "box": [
+                  135.6875,
+                  4.0,
+                  157.5625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "Small actions build a shared future.",
+            "box": [
+              28,
+              66,
+              471,
+              145
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "Small",
+                "index": 0,
+                "box": [
+                  3.0,
+                  29.6,
+                  81.671875,
+                  68.6
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "actions",
+                "index": 1,
+                "box": [
+                  91.859375,
+                  29.6,
+                  198.0625,
+                  68.6
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "build",
+                "index": 2,
+                "box": [
+                  208.25,
+                  29.6,
+                  281.171875,
+                  68.6
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "a",
+                "index": 3,
+                "box": [
+                  291.359375,
+                  29.6,
+                  307.265625,
+                  68.6
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "shared",
+                "index": 4,
+                "box": [
+                  317.453125,
+                  29.6,
+                  416.53125,
+                  68.6
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "future.",
+                "index": 5,
+                "box": [
+                  3.0,
+                  76.4,
+                  103.453125,
+                  115.4
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "Fictional demonstration",
+            "box": [
+              28,
+              219,
+              471,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "Fictional",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  78.296875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "demonstration",
+                "index": 1,
+                "box": [
+                  84.90625,
+                  4.0,
+                  212.3125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "document_callout",
+        "progress": 1.0,
+        "sound_event": "graphic.document_callout"
+      }
+    },
+    {
+      "component": "newspaper_headline",
+      "box": [
+        637,
+        1191,
+        527,
+        277
+      ],
+      "sha256": "f76d7358d71e06d296ecc454750754d9310ea88b6fe989c3b6935cca2bcecce5",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "THE LOCAL RECORD",
+            "box": [
+              28,
+              28,
+              471,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "THE",
+                "index": 0,
+                "box": [
+                  140.90625,
+                  4.0,
+                  177.671875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "LOCAL",
+                "index": 1,
+                "box": [
+                  184.28125,
+                  4.0,
+                  245.40625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "RECORD",
+                "index": 2,
+                "box": [
+                  252.015625,
+                  4.0,
+                  330.09375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "A future\nbuilt together",
+            "box": [
+              28,
+              78,
+              471,
+              133
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "A",
+                "index": 0,
+                "box": [
+                  178.3515625,
+                  30.200000000000003,
+                  197.0390625,
+                  63.2
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "future",
+                "index": 1,
+                "box": [
+                  205.0546875,
+                  30.200000000000003,
+                  292.6484375,
+                  63.2
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "built",
+                "index": 2,
+                "box": [
+                  139.765625,
+                  69.80000000000001,
+                  205.53125,
+                  102.80000000000001
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "together",
+                "index": 3,
+                "box": [
+                  213.546875,
+                  69.80000000000001,
+                  331.234375,
+                  102.80000000000001
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "FICTIONAL EDITION",
+            "box": [
+              28,
+              219,
+              471,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "FICTIONAL",
+                "index": 0,
+                "box": [
+                  281.921875,
+                  4.0,
+                  382.4375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "EDITION",
+                "index": 1,
+                "box": [
+                  389.046875,
+                  4.0,
+                  468.0,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "newspaper_headline",
+        "progress": 1.0,
+        "sound_event": "graphic.newspaper_headline"
+      }
+    },
+    {
+      "component": "quote_card",
+      "box": [
+        1190,
+        1191,
+        527,
+        277
+      ],
+      "sha256": "3d496a89b63d3160b20db5e52146c86ad22ce9042de67e89392d5fb22ee72046",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "Progress begins with what we notice.",
+            "box": [
+              28,
+              28,
+              471,
+              175
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "Progress",
+                "index": 0,
+                "box": [
+                  3.0,
+                  44.599999999999994,
+                  131.890625,
+                  83.6
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "begins",
+                "index": 1,
+                "box": [
+                  142.078125,
+                  44.599999999999994,
+                  237.9375,
+                  83.6
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "with",
+                "index": 2,
+                "box": [
+                  248.125,
+                  44.599999999999994,
+                  313.28125,
+                  83.6
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "what",
+                "index": 3,
+                "box": [
+                  323.46875,
+                  44.599999999999994,
+                  396.84375,
+                  83.6
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "we",
+                "index": 4,
+                "box": [
+                  407.03125,
+                  44.599999999999994,
+                  450.0625,
+                  83.6
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "notice.",
+                "index": 5,
+                "box": [
+                  3.0,
+                  91.39999999999999,
+                  103.875,
+                  130.39999999999998
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "A fictional participant",
+            "box": [
+              28,
+              219,
+              471,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "A",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  15.1875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "fictional",
+                "index": 1,
+                "box": [
+                  21.796875,
+                  4.0,
+                  93.234375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "participant",
+                "index": 2,
+                "box": [
+                  99.84375,
+                  4.0,
+                  194.65625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "quote_card",
+        "progress": 1.0,
+        "sound_event": "graphic.quote_card"
+      }
+    },
+    {
+      "component": "map_route",
+      "box": [
+        84,
+        1534,
+        527,
+        277
+      ],
+      "sha256": "33f115bd9ede17b1cb5ff5019c4d6cf9d1a292b24a232777b0266037fec8a0e5",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "CENTRE TO RIVER",
+            "box": [
+              28,
+              28,
+              471,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "CENTRE",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  76.46875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "TO",
+                "index": 1,
+                "box": [
+                  83.078125,
+                  4.0,
+                  109.109375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "RIVER",
+                "index": 2,
+                "box": [
+                  115.71875,
+                  4.0,
+                  169.90625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "route_source": "path",
+        "route_progress": 1.0,
+        "visible_paths": [
+          [
+            [
+              103.96642771804062,
+              239.0
+            ],
+            [
+              183.7332138590203,
+              239.0
+            ],
+            [
+              193.60815113500598,
+              238.45179808841098
+            ],
+            [
+              202.34676224611707,
+              236.85782556750297
+            ],
+            [
+              210.02791816009557,
+              234.2940322580645
+            ],
+            [
+              216.7304898446834,
+              230.8363679808841
+            ],
+            [
+              222.53334826762244,
+              226.5607825567503
+            ],
+            [
+              227.51536439665472,
+              221.5432258064516
+            ],
+            [
+              231.7554091995221,
+              215.85964755077657
+            ],
+            [
+              235.33235364396654,
+              209.58599761051374
+            ],
+            [
+              238.32506869773,
+              202.7982258064516
+            ],
+            [
+              240.81242532855435,
+              195.57228195937873
+            ],
+            [
+              242.8732945041816,
+              187.98411589008361
+            ],
+            [
+              244.58654719235363,
+              180.10967741935485
+            ],
+            [
+              246.03105436081242,
+              172.0249163679809
+            ],
+            [
+              247.28568697729986,
+              163.80578255675027
+            ],
+            [
+              248.42931600955794,
+              155.5282258064516
+            ],
+            [
+              249.54081242532854,
+              147.26819593787337
+            ],
+            [
+              250.69904719235365,
+              139.10164277180405
+            ],
+            [
+              251.98289127837515,
+              131.10451612903225
+            ],
+            [
+              253.471215651135,
+              123.35276583034647
+            ],
+            [
+              255.24289127837514,
+              115.92234169653524
+            ],
+            [
+              257.37678912783747,
+              108.8891935483871
+            ],
+            [
+              259.951780167264,
+              102.32927120669056
+            ],
+            [
+              263.0467353643967,
+              96.31852449223416
+            ],
+            [
+              266.7405256869773,
+              90.93290322580646
+            ],
+            [
+              271.1120221027479,
+              86.24835722819594
+            ],
+            [
+              276.24009557945044,
+              82.34083632019116
+            ],
+            [
+              282.20361708482676,
+              79.28629032258064
+            ],
+            [
+              289.08145758661885,
+              77.16066905615293
+            ],
+            [
+              296.9524880525687,
+              76.03992234169654
+            ],
+            [
+              305.89557945041815,
+              76.0
+            ],
+            [
+              315.9896027479092,
+              77.11685185185185
+            ],
+            [
+              327.3134289127837,
+              79.46642771804062
+            ],
+            [
+              423.0335722819594,
+              159.2332138590203
+            ]
+          ]
+        ],
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "map_route",
+        "progress": 1.0,
+        "sound_event": "graphic.map_route"
+      }
+    },
+    {
+      "component": "counter",
+      "box": [
+        637,
+        1534,
+        527,
+        277
+      ],
+      "sha256": "53af8f8c6ebaed373fa5155d05daccde2ac89c5ee562dd1b951f81414f38c028",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "42",
+            "box": [
+              28,
+              28,
+              471,
+              179
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+            "font_size": 84,
+            "words": [
+              {
+                "text": "42",
+                "index": 0,
+                "box": [
+                  196.40625,
+                  47.0,
+                  274.59375,
+                  132.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "shared actions",
+            "box": [
+              28,
+              219,
+              471,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "shared",
+                "index": 0,
+                "box": [
+                  172.0546875,
+                  4.0,
+                  229.9765625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "actions",
+                "index": 1,
+                "box": [
+                  236.5859375,
+                  4.0,
+                  298.9453125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "value": 42.0,
+        "display_text": "42",
+        "numeral_frame": 60,
+        "numeral_progress": 1.0,
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "counter",
+        "progress": 1.0,
+        "sound_event": "graphic.counter"
+      }
+    },
+    {
+      "component": "timeline_bar",
+      "box": [
+        1190,
+        1534,
+        527,
+        277
+      ],
+      "sha256": "edc950e489d1c95cefd3bb112113fd5c60134fdfd5168effd80a281c265e2a03",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "START",
+            "box": [
+              28,
+              125,
+              157,
+              124
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "START",
+                "index": 0,
+                "box": [
+                  49.2578125,
+                  51.0,
+                  107.7421875,
+                  73.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "BUILD",
+            "box": [
+              185,
+              125,
+              157,
+              124
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "BUILD",
+                "index": 0,
+                "box": [
+                  50.0703125,
+                  51.0,
+                  106.9296875,
+                  73.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "SHARE",
+            "box": [
+              342,
+              125,
+              157,
+              124
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "SHARE",
+                "index": 0,
+                "box": [
+                  47.8125,
+                  51.0,
+                  109.1875,
+                  73.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "event_positions": [
+          0.0,
+          0.5,
+          1.0
+        ],
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "timeline_bar",
+        "progress": 1.0,
+        "sound_event": "graphic.timeline_bar"
+      }
+    },
+    {
+      "component": "comparison_split",
+      "box": [
+        84,
+        1877,
+        527,
+        277
+      ],
+      "sha256": "f3a6cbf6360ff6a856d3b3228707b2e9e6ead29d6aeece4a7f856c8869de22d0",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "BEFORE",
+            "box": [
+              28,
+              28,
+              224,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "BEFORE",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  76.28125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "12",
+            "box": [
+              28,
+              70,
+              224,
+              179
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+            "font_size": 56,
+            "words": [
+              {
+                "text": "12",
+                "index": 0,
+                "box": [
+                  87.8125,
+                  61.0,
+                  136.1875,
+                  118.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "AFTER",
+            "box": [
+              276,
+              28,
+              224,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "AFTER",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  61.65625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "42",
+            "box": [
+              276,
+              70,
+              224,
+              179
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+            "font_size": 56,
+            "words": [
+              {
+                "text": "42",
+                "index": 0,
+                "box": [
+                  85.7734375,
+                  61.0,
+                  138.2265625,
+                  118.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "comparison_split",
+        "progress": 1.0,
+        "sound_event": "graphic.comparison_split"
+      }
+    },
+    {
+      "component": "lower_third",
+      "box": [
+        637,
+        1877,
+        527,
+        277
+      ],
+      "sha256": "69c5a149b444fdfbc031d0755a80813c29bd49207b6fe5139d19abc075452b75",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "Alex Morgan",
+            "box": [
+              28,
+              28,
+              471,
+              183
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "Alex",
+                "index": 0,
+                "box": [
+                  3.0,
+                  72.0,
+                  68.03125,
+                  111.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "Morgan",
+                "index": 1,
+                "box": [
+                  78.21875,
+                  72.0,
+                  193.125,
+                  111.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "Fictional project coordinator",
+            "box": [
+              28,
+              219,
+              471,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "Fictional",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  78.296875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "project",
+                "index": 1,
+                "box": [
+                  84.90625,
+                  4.0,
+                  146.609375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "coordinator",
+                "index": 2,
+                "box": [
+                  153.21875,
+                  4.0,
+                  255.359375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "lower_third",
+        "progress": 1.0,
+        "sound_event": "graphic.lower_third"
+      }
+    },
+    {
+      "component": "data_chart",
+      "box": [
+        1190,
+        1877,
+        527,
+        277
+      ],
+      "sha256": "231944516d9c8d1c7ec1659fee1274a1b314f07ea803e6e11e3b802b12303a60",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "SHARED OUTPUT / INDEX",
+            "box": [
+              28,
+              28,
+              471,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "SHARED",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  79.0625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "OUTPUT",
+                "index": 1,
+                "box": [
+                  85.671875,
+                  4.0,
+                  163.609375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "/",
+                "index": 2,
+                "box": [
+                  170.21875,
+                  4.0,
+                  178.359375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "INDEX",
+                "index": 3,
+                "box": [
+                  184.96875,
+                  4.0,
+                  243.53125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "12",
+            "box": [
+              28,
+              153,
+              157,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "12",
+                "index": 0,
+                "box": [
+                  67.5625,
+                  4.0,
+                  89.4375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "A",
+            "box": [
+              28,
+              219,
+              157,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "A",
+                "index": 0,
+                "box": [
+                  72.40625,
+                  4.0,
+                  84.59375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "28",
+            "box": [
+              185,
+              117,
+              157,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "28",
+                "index": 0,
+                "box": [
+                  67.5625,
+                  4.0,
+                  89.4375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "B",
+            "box": [
+              185,
+              219,
+              157,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "B",
+                "index": 0,
+                "box": [
+                  72.6796875,
+                  4.0,
+                  84.3203125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "42",
+            "box": [
+              342,
+              84,
+              157,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "42",
+                "index": 0,
+                "box": [
+                  67.5625,
+                  4.0,
+                  89.4375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "C",
+            "box": [
+              342,
+              219,
+              157,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "C",
+                "index": 0,
+                "box": [
+                  72.484375,
+                  4.0,
+                  84.515625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "values": [
+          12.0,
+          28.0,
+          42.0
+        ],
+        "baseline": 0,
+        "maximum": 50.0,
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "data_chart",
+        "progress": 1.0,
+        "sound_event": "graphic.data_chart"
+      }
+    },
+    {
+      "component": "chapter_card",
+      "box": [
+        84,
+        2220,
+        527,
+        277
+      ],
+      "sha256": "73f2bb4a3cb1bef07800edef3c980c24bdaf0cc1e11b1f2cf53fdbcf5fd4db2d",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "CHAPTER",
+            "box": [
+              28,
+              28,
+              374,
+              49
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "CHAPTER",
+                "index": 0,
+                "box": [
+                  3.0,
+                  13.5,
+                  90.078125,
+                  35.5
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "02",
+            "box": [
+              414,
+              28,
+              85,
+              49
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+            "font_size": 40,
+            "words": [
+              {
+                "text": "02",
+                "index": 0,
+                "box": [
+                  42.484375,
+                  4.0,
+                  82.0,
+                  45.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "Turning point",
+            "box": [
+              28,
+              97,
+              471,
+              114
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "Turning",
+                "index": 0,
+                "box": [
+                  3.0,
+                  40.5,
+                  117.3125,
+                  73.5
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "point",
+                "index": 1,
+                "box": [
+                  125.328125,
+                  40.5,
+                  198.546875,
+                  73.5
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "One decision. A wider effect.",
+            "box": [
+              28,
+              219,
+              471,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "One",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  38.953125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "decision.",
+                "index": 1,
+                "box": [
+                  45.5625,
+                  4.0,
+                  122.65625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "A",
+                "index": 2,
+                "box": [
+                  129.265625,
+                  4.0,
+                  141.453125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "wider",
+                "index": 3,
+                "box": [
+                  148.0625,
+                  4.0,
+                  196.640625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "effect.",
+                "index": 4,
+                "box": [
+                  203.25,
+                  4.0,
+                  260.171875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "chapter_number": "02",
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "chapter_card",
+        "progress": 1.0,
+        "sound_event": "graphic.chapter_card"
+      }
+    },
+    {
+      "component": "title_sting",
+      "box": [
+        637,
+        2220,
+        527,
+        277
+      ],
+      "sha256": "c617e2c29a739f6d4c4815be76b50a46798d1746aeba67c4453559592d1c0d88",
+      "source_metadata": {
+        "logo_source": {
+          "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/logos/logo-63503dd39c73.svg",
+          "sha256": "63503dd39c732421404ae2c441905c0b3aad8ded113e8515ce10adbfc358f32e",
+          "renderer": "local FFmpeg/librsvg",
+          "font_text_allowed": false,
+          "panel_box": [
+            28,
+            70,
+            137,
+            137
+          ],
+          "mark_box": [
+            52,
+            94,
+            88,
+            88
+          ],
+          "opacity": 1.0
+        },
+        "text_regions": [
+          {
+            "text": "A shared future",
+            "box": [
+              186,
+              28,
+              313,
+              165
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "A",
+                "index": 0,
+                "box": [
+                  3.0,
+                  66.0,
+                  21.6875,
+                  99.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "shared",
+                "index": 1,
+                "box": [
+                  29.703125,
+                  66.0,
+                  122.375,
+                  99.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "future",
+                "index": 2,
+                "box": [
+                  130.390625,
+                  66.0,
+                  217.984375,
+                  99.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "An original fictional film.",
+            "box": [
+              186,
+              211,
+              313,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "An",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  26.234375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "original",
+                "index": 1,
+                "box": [
+                  32.84375,
+                  4.0,
+                  97.828125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "fictional",
+                "index": 2,
+                "box": [
+                  104.4375,
+                  4.0,
+                  175.875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "film.",
+                "index": 3,
+                "box": [
+                  182.484375,
+                  4.0,
+                  220.421875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "title_system": {
+          "kind": "title_sting",
+          "exact_logo_present": true,
+          "logo_policy": "Exact profile vector, unchanged RGB; material, placement and opacity are procedural. No mark is reconstructed from text."
+        },
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "title_sting",
+        "progress": 1.0,
+        "sound_event": "graphic.title_sting"
+      }
+    },
+    {
+      "component": "end_card",
+      "box": [
+        1190,
+        2220,
+        527,
+        277
+      ],
+      "sha256": "2a86063a16587b43b4cf785fbb3e328f1223511b30801d193b3c8750b5158860",
+      "source_metadata": {
+        "logo_source": {
+          "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/logos/logo-63503dd39c73.svg",
+          "sha256": "63503dd39c732421404ae2c441905c0b3aad8ded113e8515ce10adbfc358f32e",
+          "renderer": "local FFmpeg/librsvg",
+          "font_text_allowed": false,
+          "panel_box": [
+            28,
+            70,
+            137,
+            137
+          ],
+          "mark_box": [
+            52,
+            94,
+            88,
+            88
+          ],
+          "opacity": 1.0
+        },
+        "text_regions": [
+          {
+            "text": "Keep the future open",
+            "box": [
+              186,
+              28,
+              313,
+              161
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "Keep",
+                "index": 0,
+                "box": [
+                  3.0,
+                  64.0,
+                  69.234375,
+                  97.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "the",
+                "index": 1,
+                "box": [
+                  77.25,
+                  64.0,
+                  121.15625,
+                  97.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "future",
+                "index": 2,
+                "box": [
+                  129.171875,
+                  64.0,
+                  216.765625,
+                  97.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "open",
+                "index": 3,
+                "box": [
+                  224.78125,
+                  64.0,
+                  290.4375,
+                  97.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "Explore the project",
+            "box": [
+              186,
+              219,
+              313,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "Explore",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  68.953125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "the",
+                "index": 1,
+                "box": [
+                  75.5625,
+                  4.0,
+                  103.5625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "project",
+                "index": 2,
+                "box": [
+                  110.171875,
+                  4.0,
+                  171.875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "title_system": {
+          "kind": "end_card",
+          "exact_logo_present": true,
+          "logo_policy": "Exact profile vector, unchanged RGB; material, placement and opacity are procedural. No mark is reconstructed from text."
+        },
+        "profile_skin": {
+          "paper_color": "#EBDFC4",
+          "color": "#183A30",
+          "accent": "#C7A55B",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+          "paper_kind": "parchment",
+          "surface": "velvet",
+          "edge": "clean",
+          "grain_character": "fine",
+          "line_width": 2,
+          "corner_radius": 3,
+          "icon_style": "line"
+        },
+        "profile_motion": {
+          "easing": "ease_in_out_quint",
+          "overshoot": 0,
+          "speed": 0.75,
+          "highlight_style": "swipe",
+          "transition_seconds": 0.5
+        },
+        "profile_sound": {
+          "genre": "chamber documentary score",
+          "instruments": [
+            "bowed strings",
+            "felt piano",
+            "wood percussion"
+          ],
+          "timbre": "organic",
+          "reverb_space": "small hall",
+          "bpm": 100,
+          "voice_gain_db": 0,
+          "music_gain_db": -17,
+          "sfx_gain_db": -5,
+          "ambience_gain_db": -24,
+          "sfx_brightness": 0.3,
+          "sfx_pitch": 0.85,
+          "reverb_delay_ms": 74,
+          "reverb_decay": 0.22,
+          "score_density": 0.35,
+          "sting_notes": [
+            0,
+            7,
+            12,
+            4
+          ],
+          "rhythm_division": 1,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.35
+            },
+            "mechanical_click": {
+              "frequency": 1200
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#C7A55B",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#183A30"
+        },
+        "component": "end_card",
+        "progress": 1.0,
+        "sound_event": "graphic.end_card"
+      }
+    }
+  ],
+  "type_regions": [
+    {
+      "text": "DOCUMENTARY GRADE  /  BRAND LOOK STUDY",
+      "box": [
+        84,
+        64,
+        1632,
+        45
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 23
+    },
+    {
+      "text": "Northvale",
+      "box": [
+        84,
+        124,
+        1632,
+        138
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+      "font_size": 104
+    },
+    {
+      "text": "One craft standard. A complete visual and sonic identity from this brand.",
+      "box": [
+        84,
+        270,
+        1632,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 28
+    },
+    {
+      "text": "01   PALETTE / BEFORE + AFTER GRADE",
+      "box": [
+        84,
+        370,
+        1632,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+      "font_size": 29
+    },
+    {
+      "text": "base",
+      "box": [
+        84,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#0C2923",
+      "box": [
+        84,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "ink",
+      "box": [
+        291,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#F5EDD5",
+      "box": [
+        291,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "accent 01",
+      "box": [
+        498,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#C7A55B",
+      "box": [
+        498,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "accent 02",
+      "box": [
+        705,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#AAB59B",
+      "box": [
+        705,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "warning",
+      "box": [
+        912,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#AF5D4B",
+      "box": [
+        912,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "paper",
+      "box": [
+        1119,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#EBDFC4",
+      "box": [
+        1119,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "paper ink",
+      "box": [
+        1326,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#183A30",
+      "box": [
+        1326,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "accent ink",
+      "box": [
+        1533,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#0C2923",
+      "box": [
+        1533,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "Top: original  ·  Bottom: numeric grade  ·  Original brand colours: max ΔE76 0.84 / limit 6",
+      "box": [
+        84,
+        695,
+        1632,
+        45
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 22
+    },
+    {
+      "text": "02   EXACT LOCAL TYPOGRAPHY",
+      "box": [
+        84,
+        765,
+        1632,
+        52
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+      "font_size": 29
+    },
+    {
+      "text": "DISPLAY / Yrsa",
+      "box": [
+        84,
+        835,
+        527,
+        45
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 20
+    },
+    {
+      "text": "Aa. Story takes shape.",
+      "box": [
+        84,
+        887,
+        527,
+        85
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+      "font_size": 48
+    },
+    {
+      "text": "OFL-1.1 · actual supplied font file",
+      "box": [
+        84,
+        979,
+        527,
+        38
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "TEXT / Lato",
+      "box": [
+        637,
+        835,
+        527,
+        45
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 20
+    },
+    {
+      "text": "Details make the story.",
+      "box": [
+        637,
+        887,
+        527,
+        85
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 48
+    },
+    {
+      "text": "OFL-1.1 · actual supplied font file",
+      "box": [
+        637,
+        979,
+        527,
+        38
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "NUMERALS / Yrsa",
+      "box": [
+        1190,
+        835,
+        527,
+        45
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 20
+    },
+    {
+      "text": "0123456789",
+      "box": [
+        1190,
+        887,
+        527,
+        85
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "font_size": 48
+    },
+    {
+      "text": "OFL-1.1 · actual supplied font file",
+      "box": [
+        1190,
+        979,
+        527,
+        38
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "03   INFORMATION COMPONENTS / SAME CONTENT, BRAND SKIN",
+      "box": [
+        84,
+        1068,
+        1632,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+      "font_size": 29
+    },
+    {
+      "text": "01  DOCUMENT CALLOUT",
+      "box": [
+        84,
+        1143,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "02  NEWSPAPER HEADLINE",
+      "box": [
+        637,
+        1143,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "03  QUOTE CARD",
+      "box": [
+        1190,
+        1143,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "04  MAP ROUTE",
+      "box": [
+        84,
+        1486,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "05  COUNTER",
+      "box": [
+        637,
+        1486,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "06  TIMELINE BAR",
+      "box": [
+        1190,
+        1486,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "07  COMPARISON SPLIT",
+      "box": [
+        84,
+        1829,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "08  LOWER THIRD",
+      "box": [
+        637,
+        1829,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "09  DATA CHART",
+      "box": [
+        1190,
+        1829,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "10  CHAPTER CARD",
+      "box": [
+        84,
+        2172,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "11  TITLE STING",
+      "box": [
+        637,
+        2172,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "12  END CARD",
+      "box": [
+        1190,
+        2172,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "04   MATERIAL + PACKAGING",
+      "box": [
+        84,
+        2531,
+        1632,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+      "font_size": 29
+    },
+    {
+      "text": "parchment / velvet / clean edge / fine grain",
+      "box": [
+        84,
+        2736,
+        760,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 22
+    },
+    {
+      "text": "MOTION  in out quint · speed 0.75 · overshoot 0",
+      "box": [
+        84,
+        2793,
+        780,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 20
+    },
+    {
+      "text": "SOUND  chamber documentary score / organic / small hall / 100 BPM",
+      "box": [
+        84,
+        2850,
+        780,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 20
+    },
+    {
+      "text": "THUMBNAIL MOCK / THREE WORDS",
+      "box": [
+        1076,
+        2957,
+        640,
+        34
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "Review the look before production. This board does not certify editorial quality or human approval.",
+      "box": [
+        84,
+        2978,
+        920,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    }
+  ],
+  "thumbnail_sha256": "07d8f8545aed7d5993ed8d104425c204d4a280e4e0577239b262a0ffefe9e3b0",
+  "approval": "pending_human_review",
+  "scope": "Components and thumbnail use the real profile finishing stack. Swatch comparison isolates numeric grade. The board is not an approval record.",
+  "output": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/northvale/pipeline-work/brand_look/7cb7fd12f14f17280733/attempt-8v7fjejz/direction/brand_board.png",
+  "sha256": "e57d9c1dd5d07816d54a65060aeb501cec36390eb86d810558746522c481ea18"
+}

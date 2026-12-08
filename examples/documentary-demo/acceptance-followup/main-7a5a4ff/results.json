@@ -1,0 +1,884 @@
+{
+  "schema": "documentary-fresh-render-publication/1",
+  "status": "both_full_films_rendered_verified_perceptual_review_not_asserted",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "source_tree": "301d0b9cc90b769645f0e0c66033c7cac406362a",
+  "assembled_at_utc": "2026-12-08T21:57:35.056382+00:00",
+  "brands": {
+    "northvale": {
+      "brand": "Northvale",
+      "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+      "state_sha256": "26507daf498fe0900b33d0dfcd00c9c0492154dd542df6d551a051205a5a9bff",
+      "profile_sha256": "ea2ceab7d023454c49afba13f1e78808b56d31d71b6c9c5fef31c3d7461faafb",
+      "frames": 1444,
+      "fps": "24",
+      "size": [
+        1920,
+        1080
+      ],
+      "loudness": {
+        "integrated_lufs": -14.0,
+        "loudness_range_lu": 1.4,
+        "true_peak_dbtp": -2.7,
+        "meter": "FFmpeg ebur128 peak=true",
+        "report_resolution_db": 0.1,
+        "true_peak_upper_bound_dbtp": -2.6500000000000004,
+        "passed": true,
+        "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2"
+      },
+      "rubric": {
+        "status": "unverified",
+        "categories": [
+          {
+            "category": "Layering/depth",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Camera",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Finishing",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Typography",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Editing rhythm",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Sound design",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Voice",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Writing",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Brand fit",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "de4b4691512bca97a0ca0f1229aec4fe4d6be5c7497d3d5e2d235907495dc4f2",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          }
+        ]
+      },
+      "profile_assets_included": true,
+      "review_metadata": {
+        "unresolved_rubric_categories": [
+          "Layering/depth",
+          "Camera",
+          "Finishing",
+          "Typography",
+          "Editing rhythm",
+          "Sound design",
+          "Voice",
+          "Writing",
+          "Brand fit"
+        ],
+        "warning_count": 76,
+        "artistic_acceptance": "not_automatically_assigned",
+        "scope": "Executed technical triage and extracted actual evidence. Recorded human review, uniqueness, continuity, factuality and listening remain separate decisions."
+      }
+    },
+    "voltcrate": {
+      "brand": "Voltcrate",
+      "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+      "state_sha256": "2790ee44e8f06256946a5ccd404c86fc34955d3130df2e3b9352a8b2aee9ffed",
+      "profile_sha256": "ff20e16319d002557c0c9ff18394ee978db460cf4ee4e67718a4932e0597b69b",
+      "frames": 1444,
+      "fps": "24",
+      "size": [
+        1920,
+        1080
+      ],
+      "loudness": {
+        "integrated_lufs": -14.0,
+        "loudness_range_lu": 1.4,
+        "true_peak_dbtp": -2.8,
+        "meter": "FFmpeg ebur128 peak=true",
+        "report_resolution_db": 0.1,
+        "true_peak_upper_bound_dbtp": -2.75,
+        "passed": true,
+        "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084"
+      },
+      "rubric": {
+        "status": "unverified",
+        "categories": [
+          {
+            "category": "Layering/depth",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Camera",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Finishing",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Typography",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Editing rhythm",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Sound design",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Voice",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Writing",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          },
+          {
+            "category": "Brand fit",
+            "score": null,
+            "review_status": "unverified",
+            "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+            "evidence": [],
+            "observation": "No human inspection recorded by this pipeline.",
+            "limitation": "Inspection is required before assigning a score.",
+            "corrective_action": "Review the actual finished movie and bound evidence."
+          }
+        ]
+      },
+      "profile_assets_included": true,
+      "review_metadata": {
+        "unresolved_rubric_categories": [
+          "Layering/depth",
+          "Camera",
+          "Finishing",
+          "Typography",
+          "Editing rhythm",
+          "Sound design",
+          "Voice",
+          "Writing",
+          "Brand fit"
+        ],
+        "warning_count": 23,
+        "artistic_acceptance": "not_automatically_assigned",
+        "scope": "Executed technical triage and extracted actual evidence. Recorded human review, uniqueness, continuity, factuality and listening remain separate decisions."
+      }
+    }
+  },
+  "comparison": {
+    "northvale": {
+      "source_index": {
+        "path": "northvale/frames/index.json",
+        "sha256": "fc1ffd00c476145840f452da308b5c0f71674e39f35d0feb322985eb7f671505",
+        "size_bytes": 4805
+      },
+      "decoded_frames": 1444,
+      "native_size": [
+        1920,
+        1080
+      ],
+      "retained_diagnostics": [
+        {
+          "path": "commands.json",
+          "sha256": "b9c3971fb0177dfcfd747751c1dcc064fc23e2cc3cca1b2b6c829efabd47cce5",
+          "size_bytes": 1294
+        },
+        {
+          "path": "probe.json",
+          "sha256": "f30f6708c853d9d2392278b02c6248f0125460ff1e48eb1b460990bb76fc4e5e",
+          "size_bytes": 2904
+        },
+        {
+          "path": "decode-audit.json",
+          "sha256": "12aaf1cd55b81ded393413aba186e2b274b89dbc04e0c636b03377cce332e1d8",
+          "size_bytes": 127135
+        },
+        {
+          "path": "decode.log",
+          "sha256": "9273f550cebbf1cf0d39f71a75337b4f71662498a115177f0c1d2e3f971f8816",
+          "size_bytes": 411684
+        }
+      ],
+      "diagnostics_stored_in_this_repository_directory": false
+    },
+    "voltcrate": {
+      "source_index": {
+        "path": "voltcrate/frames/index.json",
+        "sha256": "7dfb4d3cfbcbb95fe6951f9d9036c1bf9f04e991cc1841f6677343716100240a",
+        "size_bytes": 4806
+      },
+      "decoded_frames": 1444,
+      "native_size": [
+        1920,
+        1080
+      ],
+      "retained_diagnostics": [
+        {
+          "path": "commands.json",
+          "sha256": "25fe90116b8b3dc7f02f013e7290784ab33ecce0a8088f56afb74fb8b4e3efbd",
+          "size_bytes": 1295
+        },
+        {
+          "path": "probe.json",
+          "sha256": "798f4ddeb10c8cb2074da9c44e87ebec38d574e7afc090af2cfa49eacf95b75a",
+          "size_bytes": 2905
+        },
+        {
+          "path": "decode-audit.json",
+          "sha256": "12aaf1cd55b81ded393413aba186e2b274b89dbc04e0c636b03377cce332e1d8",
+          "size_bytes": 127135
+        },
+        {
+          "path": "decode.log",
+          "sha256": "25609f53538cedc4367a462af5281bb350148f0bca72d8da2c67dca65ad9121a",
+          "size_bytes": 411685
+        }
+      ],
+      "diagnostics_stored_in_this_repository_directory": false
+    }
+  },
+  "offline": {
+    "northvale": {
+      "receipts": [
+        {
+          "path": "northvale/offline/01-northvale-offline-deliver-04.json",
+          "sha256": "92f07cc363cf9890a6044bde3c99a99ab621776119655150789273d6f96ced79",
+          "size_bytes": 2234,
+          "status": "scope_completed",
+          "execution_outcome": "completed_delivery",
+          "until": "deliver",
+          "exit_code": 0,
+          "elapsed_seconds": 679.026,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": true
+        },
+        {
+          "path": "northvale/offline/02-northvale-offline-finish-01.json",
+          "sha256": "6da652f22de26720e303658414621e5272546c87a51d59c0ec3579655b8cda6e",
+          "size_bytes": 2002,
+          "status": "restrictions_verified",
+          "execution_outcome": "interrupted_or_unfinished_receipt",
+          "until": "finish",
+          "exit_code": null,
+          "elapsed_seconds": null,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": false,
+          "process_audit_denials": null,
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "northvale/offline/03-northvale-offline-finish-02.json",
+          "sha256": "6da652f22de26720e303658414621e5272546c87a51d59c0ec3579655b8cda6e",
+          "size_bytes": 2002,
+          "status": "restrictions_verified",
+          "execution_outcome": "interrupted_or_unfinished_receipt",
+          "until": "finish",
+          "exit_code": null,
+          "elapsed_seconds": null,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": false,
+          "process_audit_denials": null,
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "northvale/offline/04-northvale-offline-finish-03.json",
+          "sha256": "359ca2f7ab5415602392601289f721f356aee109341653c5eed16c6c52d76c9f",
+          "size_bytes": 2265,
+          "status": "scope_completed",
+          "execution_outcome": "completed_requested_scope",
+          "until": "finish",
+          "exit_code": 0,
+          "elapsed_seconds": 2773.865,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": true
+        }
+      ],
+      "scope": "Original invocation receipts are preserved, including interrupted or failed attempts. Each row identifies recorded network checks and whether the final process audit exists. Only a successful complete-delivery invocation establishes completion; interrupted receipts are not relabelled as success. This is the existing sandbox, not a new machine or artistic approval."
+    },
+    "voltcrate": {
+      "receipts": [
+        {
+          "path": "voltcrate/offline/01-voltcrate-offline-deliver-05.json",
+          "sha256": "aa0b36c775b7a588996fca8a719112127ad4d646f1c3ca578f047964f136cc44",
+          "size_bytes": 2234,
+          "status": "scope_completed",
+          "execution_outcome": "completed_delivery",
+          "until": "deliver",
+          "exit_code": 0,
+          "elapsed_seconds": 486.164,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": true
+        },
+        {
+          "path": "voltcrate/offline/02-voltcrate-offline-finish-02.json",
+          "sha256": "2d3ed1c8bf7c87017d4136eb54af219a84bad57d4521db3a44afea75202d74fd",
+          "size_bytes": 2002,
+          "status": "restrictions_verified",
+          "execution_outcome": "interrupted_or_unfinished_receipt",
+          "until": "finish",
+          "exit_code": null,
+          "elapsed_seconds": null,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": false,
+          "process_audit_denials": null,
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/03-voltcrate-offline-finish-03.json",
+          "sha256": "94acf37c985e2f17949db6956debe2251e5ea43f7bc211d8a39f09ca068ed362",
+          "size_bytes": 2002,
+          "status": "restrictions_verified",
+          "execution_outcome": "interrupted_or_unfinished_receipt",
+          "until": "finish",
+          "exit_code": null,
+          "elapsed_seconds": null,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": false,
+          "process_audit_denials": null,
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/04-voltcrate-offline-finish-04.json",
+          "sha256": "5bb34a829e91557f7823a48983f6bac0eae6b6d2150533cb2868e03705f9f27f",
+          "size_bytes": 2283,
+          "status": "scope_completed",
+          "execution_outcome": "completed_requested_scope",
+          "until": "finish",
+          "exit_code": 0,
+          "elapsed_seconds": 161.888,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": true
+        },
+        {
+          "path": "voltcrate/offline/05-voltcrate-offline-pass-001.json",
+          "sha256": "522542bf4a230dc0be827c70b54ccb0b6fce2f9217a850ba5c825a249069f742",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 90.649,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/06-voltcrate-offline-pass-002.json",
+          "sha256": "179104d015c5fe4c1a742f23c93f14e7da7b381cf8695cacdadb2c973b2cec57",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 71.225,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/07-voltcrate-offline-pass-003.json",
+          "sha256": "b24b727ff263f74f2c66a02196bef8abc04b0e8eb1089ef0afda3ba802c7bc12",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 89.858,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/08-voltcrate-offline-pass-004.json",
+          "sha256": "a55177b2f20fbda66e836518d84e581e692bb4c5d529c95113c2f0ec15b9b0d7",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 81.609,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/09-voltcrate-offline-pass-005.json",
+          "sha256": "b128d012247be7e45af39888d29cb6ff9b6bd18ed65877fc7199d34e9282b9b5",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 85.268,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/10-voltcrate-offline-pass-006.json",
+          "sha256": "cade429ebc021effae0edf6e6d83f6efd71bb21a43058c77b62b28737a428ccb",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 83.391,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/11-voltcrate-offline-pass-007.json",
+          "sha256": "0bb468ebb4995321d3d16ac546b13ff5e4d0d127e353e27805eb12163adfca1d",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 83.253,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/12-voltcrate-offline-pass-008.json",
+          "sha256": "19d7df38658bb0a07cbb589c1222404750825b82d23ee5f0a87a72374e8745a0",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 86.668,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/13-voltcrate-offline-pass-009.json",
+          "sha256": "84c17ac6249674e062e09d131634002707edaf217aab348aa6abd3c6d92f1192",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 89.166,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/14-voltcrate-offline-pass-010.json",
+          "sha256": "63b3b7c9e725db821b8463871fbdbf4e10b1225a670bf4960909caf760de9a57",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 87.849,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/15-voltcrate-offline-pass-011.json",
+          "sha256": "06e07d464060a66eab7adb2c29e4c018f8d2c8a09ed25547e946426d28c8f910",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 77.022,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/16-voltcrate-offline-pass-012.json",
+          "sha256": "246a45525fbc776db8d75e43031e413d54ad36062b71e5bd319b1e26171b7e54",
+          "size_bytes": 2230,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 79.4,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/17-voltcrate-offline-pass-013.json",
+          "sha256": "fc99eef83fe8c8854d86eb421f82de8e13ef220b62fdfc2b9c0d1847a557c9f4",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 85.206,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/18-voltcrate-offline-pass-014.json",
+          "sha256": "5210bc4364b8e35c0cb32a3e8c4175c6b02a2ece27a69732bd84782619a04df6",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 82.072,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/19-voltcrate-offline-pass-015.json",
+          "sha256": "57ec6f0089450da3bc7bb77efa6d8bf4da274e23dac71041531374cfe4117d57",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 90.708,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/20-voltcrate-offline-pass-016.json",
+          "sha256": "4afefd4893989c20c16558ff6d5d5d23f237a56c098eb71c4ebb5ef77414f288",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 94.344,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/21-voltcrate-offline-pass-017.json",
+          "sha256": "b0637c09e534b593bc2c12929cc0997fa005c911c3c5775c2b0ddcb5ae69de97",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 93.85,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/22-voltcrate-offline-pass-018.json",
+          "sha256": "e146a2e7812ea54e08cf19eb69c36b881b118ccb6dc3eb9911a4259b69ca3233",
+          "size_bytes": 2233,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 102.598,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/23-voltcrate-offline-pass-019.json",
+          "sha256": "3d926273f1e51f3656d18aa87519b8abe47608ddcfb7dcdc0de5f4d74057afd9",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 85.78,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/24-voltcrate-offline-pass-020.json",
+          "sha256": "d723a4cf3f941fa3b0daf874690e2c2a52993e495cc1e502f60ed909226080cb",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 83.277,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/25-voltcrate-offline-pass-021.json",
+          "sha256": "dd082384be7bcda227ce6ccc7404cd327153bedb6bc3b7d91e6fc39b0cda87b0",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 88.175,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/26-voltcrate-offline-pass-022.json",
+          "sha256": "70e9cc890697851d520231e71f2167fe899dae84be354e8cda2c742ab64ba8b8",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 86.701,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/27-voltcrate-offline-pass-023.json",
+          "sha256": "009090579cd96828ff83803cb2ef935311a9acf3c23cb681b65a2475f6f5e669",
+          "size_bytes": 2232,
+          "status": "checkpointed_incomplete",
+          "execution_outcome": "checkpointed_incomplete",
+          "until": "render",
+          "exit_code": 75,
+          "elapsed_seconds": 83.954,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": false
+        },
+        {
+          "path": "voltcrate/offline/28-voltcrate-offline-pass-024.json",
+          "sha256": "6d24fdc25a8c0fd1c7d455eef5d94f6f97a0181c96d3b498dab1f1e77099681a",
+          "size_bytes": 2223,
+          "status": "scope_completed",
+          "execution_outcome": "completed_requested_scope",
+          "until": "render",
+          "exit_code": 0,
+          "elapsed_seconds": 80.072,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": true
+        },
+        {
+          "path": "voltcrate/offline/29-voltcrate-offline-styleframes-01.json",
+          "sha256": "3649e941fd56e6eace92d1f2f98e037beceded3c29f11bac91c5a4576c2d3067",
+          "size_bytes": 2268,
+          "status": "scope_completed",
+          "execution_outcome": "completed_requested_scope",
+          "until": "styleframes",
+          "exit_code": 0,
+          "elapsed_seconds": 176.185,
+          "network_denial_self_tests_recorded": true,
+          "process_audit_finalized": true,
+          "process_audit_denials": [],
+          "receipt_scope_completed": true
+        }
+      ],
+      "scope": "Original invocation receipts are preserved, including interrupted or failed attempts. Each row identifies recorded network checks and whether the final process audit exists. Only a successful complete-delivery invocation establishes completion; interrupted receipts are not relabelled as success. This is the existing sandbox, not a new machine or artistic approval."
+    }
+  },
+  "tests": [
+    {
+      "path": "tests/01-summary.json",
+      "sha256": "d848d25eefcb4c940e44ac2ebe344a50a30f6f7dc619c95309f7f982231d8fdd",
+      "size_bytes": 4177,
+      "recognized_summary": {
+        "tests": 63,
+        "skipped": 0,
+        "suites": 5
+      },
+      "scope": "Exact original test record. Counts from distinct reports are not summed because their test selections may overlap."
+    }
+  ],
+  "execution_notes": [
+    {
+      "path": "execution/01-execution-thread-settings.json",
+      "sha256": "6bfc3dc0f1805e4565b3d885483b5db3ed01730ea5bf4c068d9908dd40039265",
+      "size_bytes": 818
+    },
+    {
+      "path": "execution/02-execution-storage-settings.json",
+      "sha256": "1205d56d8c118406627bda514d544c5c594365da4a32232efd7f80f9aaf5555a",
+      "size_bytes": 1465
+    },
+    {
+      "path": "execution/03-execution-voltcrate-workers.json",
+      "sha256": "e577b783d8cf280081caf313e41696bf4d3d46ac5367c831ebff856679bc9a50",
+      "size_bytes": 1281
+    },
+    {
+      "path": "execution/04-execution-voltcrate-workers-4.json",
+      "sha256": "ddfea9931e5b4c5bef0d34d3399674b1a405f2be73c2e2e15d0fd84d8409902b",
+      "size_bytes": 976
+    },
+    {
+      "path": "execution/05-recovery-receipt.json",
+      "sha256": "f754b8e3f4dfe036d086eb79a8c6f1f06c299b36cf3800e5175977256e4b5f1d",
+      "size_bytes": 16027
+    },
+    {
+      "path": "execution/06-execution-inactive-attempt-relocation.json",
+      "sha256": "95c4c17c52b90db7f0e70d749bae2a0e6f5d4d8a258b88557a3696916c7e6936",
+      "size_bytes": 2754
+    },
+    {
+      "path": "execution/07-execution-final-test-logs.json",
+      "sha256": "f6281f48e30857ddb6053f93901f6cd4d9e1da2341f610a9080d07686ed754a1",
+      "size_bytes": 13673
+    },
+    {
+      "path": "execution/08-execution-northvale-still-inspection.json",
+      "sha256": "a2e54f09c9f652bce20e4b93bc212162a6d2134a1250951b667fff9a0d88d679",
+      "size_bytes": 9335
+    },
+    {
+      "path": "execution/09-execution-voltcrate-still-inspection.json",
+      "sha256": "a7dc024f37f1ccd8ec6d7115cabfa408866dbbba6728e425a7259fef6c8b8865",
+      "size_bytes": 10703
+    }
+  ],
+  "scope": "Rendered and technically verified evidence does not establish visual, listening, factual, or artistic acceptance. No prior film's inspection count or score is transferred to these movie bytes."
+}

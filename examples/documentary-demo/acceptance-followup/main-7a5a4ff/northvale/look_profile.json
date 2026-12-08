@@ -1,0 +1,3831 @@
+{
+  "schema": "documentary-look-profile/1",
+  "brand": {
+    "name": "Northvale",
+    "fictional": true,
+    "archetypes": [
+      "Ruler",
+      "Sage",
+      "Caregiver"
+    ],
+    "worlds": [
+      "Neutral"
+    ],
+    "journey": null,
+    "logo": {
+      "path": "look_profile.assets/logos/logo-63503dd39c73.svg",
+      "sha256": "63503dd39c732421404ae2c441905c0b3aad8ded113e8515ce10adbfc358f32e",
+      "license": "LicenseRef-Original-Project",
+      "license_path": "look_profile.assets/logos/logo-8bc215939e96-LICENSE.txt",
+      "license_sha256": "8bc215939e966abfca7d3369d3b310db4d3900e28f459cbe01970b054d3bd9de",
+      "source": "Original procedural vector authored for this fictional repository demonstration; no external mark or artwork used"
+    },
+    "identity_source": "kit"
+  },
+  "palette": {
+    "base": "#0C2923",
+    "ink": "#F5EDD5",
+    "primary_accent": "#C7A55B",
+    "secondary_accent": "#AAB59B",
+    "warning": "#AF5D4B",
+    "paper": "#EBDFC4",
+    "paper_ink": "#183A30",
+    "accent_ink": "#0C2923"
+  },
+  "brand_colors": [
+    "#0C2923",
+    "#F5EDD5",
+    "#C7A55B",
+    "#AAB59B",
+    "#AF5D4B",
+    "#EBDFC4",
+    "#183A30"
+  ],
+  "fonts": {
+    "display": {
+      "path": "look_profile.assets/fonts/display-4b4576484f8e.ttf",
+      "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+      "license": "OFL-1.1",
+      "license_path": "look_profile.assets/fonts/display-84881a969454-LICENSE.txt",
+      "license_sha256": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca",
+      "source": "Unmodified preinstalled font Yrsa-Bold.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+      "family": "Yrsa",
+      "style": "Bold",
+      "font_version": "Version 2.004; ttfautohint (v1.8.3)",
+      "copyright": "Copyright 2015 The Yrsa-Rasa Project Authors (https://github.com/rosettatype/yrsa-rasa/)"
+    },
+    "text": {
+      "path": "look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+      "license": "OFL-1.1",
+      "license_path": "look_profile.assets/fonts/text-1e6ccc54aa0b-LICENSE.txt",
+      "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+      "source": "Unmodified preinstalled font Lato-Regular.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+      "family": "Lato",
+      "style": "Regular",
+      "font_version": "Version 2.015; 2015-08-06; http://www.latofonts.com/",
+      "copyright": "Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL). "
+    },
+    "numerals": {
+      "path": "look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+      "license": "OFL-1.1",
+      "license_path": "look_profile.assets/fonts/numerals-84881a969454-LICENSE.txt",
+      "license_sha256": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca",
+      "source": "Unmodified preinstalled font Yrsa-Bold.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+      "family": "Yrsa",
+      "style": "Bold",
+      "font_version": "Version 2.004; ttfautohint (v1.8.3)",
+      "copyright": "Copyright 2015 The Yrsa-Rasa Project Authors (https://github.com/rosettatype/yrsa-rasa/)"
+    }
+  },
+  "textures": {
+    "paper_kind": "parchment",
+    "surface": "velvet",
+    "edge": "clean",
+    "grain_character": "fine",
+    "strength": 0.035
+  },
+  "finishing": {
+    "grade": {
+      "lift": [
+        -0.0027349577324714547,
+        -0.0027349577324714547,
+        -0.0027349577324714547
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.0055,
+        1.0055,
+        1.0055
+      ],
+      "saturation": 0.9934,
+      "shadow_tint": [
+        -0.0003478805647058824,
+        0.00010247237647058823,
+        9.295905882352943e-06
+      ],
+      "highlight_tint": [
+        0.00017700734117647024,
+        -9.345600000000113e-06,
+        -0.0004286397176470587
+      ]
+    },
+    "bloom": {
+      "threshold": 0.86,
+      "radius": 6,
+      "strength": 0.04
+    },
+    "halation": {
+      "radius": 6,
+      "strength": 0.025,
+      "color": "#C7A55B"
+    },
+    "vignette": {
+      "strength": 0.14,
+      "roundness": 1.5
+    },
+    "grain": {
+      "strength": 0.006,
+      "size": 0.8,
+      "luminance_weight": 0.7
+    },
+    "aberration_px": 0,
+    "light_leak": null,
+    "dust": null,
+    "scratches": null,
+    "sharpen": {
+      "radius": 0.7,
+      "percent": 15,
+      "threshold": 2
+    },
+    "denoise": 0,
+    "delivery_scale": 1
+  },
+  "grade": {
+    "schema": "documentary-brand-grade/1",
+    "options": {
+      "strength": 0.22,
+      "contrast": 1.025,
+      "gamma": 1.0,
+      "saturation": 0.97,
+      "shadow_strength": 0.018,
+      "highlight_strength": 0.018,
+      "lut_size": 17
+    },
+    "parameters": {
+      "lift": [
+        -0.0027349577324714547,
+        -0.0027349577324714547,
+        -0.0027349577324714547
+      ],
+      "gamma": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "gain": [
+        1.0055,
+        1.0055,
+        1.0055
+      ],
+      "saturation": 0.9934,
+      "shadow_tint": [
+        -0.0003478805647058824,
+        0.00010247237647058823,
+        9.295905882352943e-06
+      ],
+      "highlight_tint": [
+        0.00017700734117647024,
+        -9.345600000000113e-06,
+        -0.0004286397176470587
+      ]
+    },
+    "requested_strength": 0.22,
+    "applied_strength": 0.22,
+    "adjustments": [],
+    "numeric_drift": {
+      "route": "numeric_grade",
+      "method": "CIELAB DeltaE76",
+      "illuminant": "D65",
+      "color_space": "normalized sRGB",
+      "threshold": 6.0,
+      "maximum_delta_e": 0.8386311258980725,
+      "maximum_quantized_delta_e": 0.8386311258980725,
+      "maximum_continuous_delta_e": 0.2367912629490192,
+      "passed": true,
+      "patches": [
+        {
+          "label": "base",
+          "source_hex": "#0C2923",
+          "origin": "palette",
+          "before": "#0C2923",
+          "after": "#0B2922",
+          "delta_e": 0.8386311258980725,
+          "continuous_delta_e": 0.2367912629490192
+        },
+        {
+          "label": "ink",
+          "source_hex": "#F5EDD5",
+          "origin": "palette",
+          "before": "#F5EDD5",
+          "after": "#F6EED6",
+          "delta_e": 0.3495274862776635,
+          "continuous_delta_e": 0.21277631318808685
+        },
+        {
+          "label": "primary_accent",
+          "source_hex": "#C7A55B",
+          "origin": "palette",
+          "before": "#C7A55B",
+          "after": "#C7A55B",
+          "delta_e": 0.0,
+          "continuous_delta_e": 0.0858737196990396
+        },
+        {
+          "label": "secondary_accent",
+          "source_hex": "#AAB59B",
+          "origin": "palette",
+          "before": "#AAB59B",
+          "after": "#AAB59B",
+          "delta_e": 0.0,
+          "continuous_delta_e": 0.10096186049636693
+        },
+        {
+          "label": "warning",
+          "source_hex": "#AF5D4B",
+          "origin": "palette",
+          "before": "#AF5D4B",
+          "after": "#AF5D4B",
+          "delta_e": 0.0,
+          "continuous_delta_e": 0.06652410752468703
+        },
+        {
+          "label": "paper",
+          "source_hex": "#EBDFC4",
+          "origin": "palette",
+          "before": "#EBDFC4",
+          "after": "#ECE0C4",
+          "delta_e": 0.6024973599562158,
+          "continuous_delta_e": 0.18821302491834663
+        },
+        {
+          "label": "paper_ink",
+          "source_hex": "#183A30",
+          "origin": "palette",
+          "before": "#183A30",
+          "after": "#183A30",
+          "delta_e": 0.0,
+          "continuous_delta_e": 0.18862502124688985
+        },
+        {
+          "label": "accent_ink",
+          "source_hex": "#0C2923",
+          "origin": "palette",
+          "before": "#0C2923",
+          "after": "#0B2922",
+          "delta_e": 0.8386311258980725,
+          "continuous_delta_e": 0.2367912629490192
+        }
+      ],
+      "scope": "Grade-only color patches, including 8-bit quantization; no spatial finish, logo-position or encoded-film quality claim."
+    },
+    "lut_drift": {
+      "route": "exported_cube_trilinear",
+      "method": "CIELAB DeltaE76",
+      "illuminant": "D65",
+      "color_space": "normalized sRGB",
+      "threshold": 6.0,
+      "maximum_delta_e": 0.7361044482412257,
+      "maximum_quantized_delta_e": 0.7361044482412257,
+      "maximum_continuous_delta_e": 0.23291786138283851,
+      "passed": true,
+      "patches": [
+        {
+          "label": "base",
+          "source_hex": "#0C2923",
+          "origin": "palette",
+          "before": "#0C2923",
+          "after": "#0C2922",
+          "delta_e": 0.7361044482412257,
+          "continuous_delta_e": 0.23291786138283851
+        },
+        {
+          "label": "ink",
+          "source_hex": "#F5EDD5",
+          "origin": "palette",
+          "before": "#F5EDD5",
+          "after": "#F5EED6",
+          "delta_e": 0.4634840732485836,
+          "continuous_delta_e": 0.2093029537415829
+        },
+        {
+          "label": "primary_accent",
+          "source_hex": "#C7A55B",
+          "origin": "palette",
+          "before": "#C7A55B",
+          "after": "#C7A55B",
+          "delta_e": 0.0,
+          "continuous_delta_e": 0.0858694221710653
+        },
+        {
+          "label": "secondary_accent",
+          "source_hex": "#AAB59B",
+          "origin": "palette",
+          "before": "#AAB59B",
+          "after": "#AAB59B",
+          "delta_e": 0.0,
+          "continuous_delta_e": 0.10096438274255717
+        },
+        {
+          "label": "warning",
+          "source_hex": "#AF5D4B",
+          "origin": "palette",
+          "before": "#AF5D4B",
+          "after": "#AF5D4B",
+          "delta_e": 0.0,
+          "continuous_delta_e": 0.06653535991332739
+        },
+        {
+          "label": "paper",
+          "source_hex": "#EBDFC4",
+          "origin": "palette",
+          "before": "#EBDFC4",
+          "after": "#ECE0C4",
+          "delta_e": 0.6024973599562158,
+          "continuous_delta_e": 0.18821357928864763
+        },
+        {
+          "label": "paper_ink",
+          "source_hex": "#183A30",
+          "origin": "palette",
+          "before": "#183A30",
+          "after": "#183A30",
+          "delta_e": 0.0,
+          "continuous_delta_e": 0.1886295143918497
+        },
+        {
+          "label": "accent_ink",
+          "source_hex": "#0C2923",
+          "origin": "palette",
+          "before": "#0C2923",
+          "after": "#0C2922",
+          "delta_e": 0.7361044482412257,
+          "continuous_delta_e": 0.23291786138283851
+        }
+      ],
+      "scope": "Grade-only color patches, including 8-bit quantization; no spatial finish, logo-position or encoded-film quality claim."
+    },
+    "protected_original_hexes": [
+      "#0C2923",
+      "#F5EDD5",
+      "#C7A55B",
+      "#AAB59B",
+      "#AF5D4B",
+      "#EBDFC4",
+      "#183A30"
+    ],
+    "color_space": "normalized sRGB",
+    "interpolation": "trilinear",
+    "sample_order": "red-fastest; table axes blue, green, red, RGB-channel",
+    "lut_path": "look_profile.assets/grade/brand_grade.cube",
+    "preview_path": "look_profile.assets/grade/brand_grade.png",
+    "report_path": "look_profile.assets/grade/brand_grade.json",
+    "measurement": {
+      "passed": true,
+      "threshold": 6.0,
+      "maximum_delta_e": 0.8386311258980725,
+      "numeric_drift": {
+        "route": "numeric_grade",
+        "method": "CIELAB DeltaE76",
+        "illuminant": "D65",
+        "color_space": "normalized sRGB",
+        "threshold": 6.0,
+        "maximum_delta_e": 0.8386311258980725,
+        "maximum_quantized_delta_e": 0.8386311258980725,
+        "maximum_continuous_delta_e": 0.2367912629490192,
+        "passed": true,
+        "patches": [
+          {
+            "label": "base",
+            "source_hex": "#0C2923",
+            "origin": "palette",
+            "before": "#0C2923",
+            "after": "#0B2922",
+            "delta_e": 0.8386311258980725,
+            "continuous_delta_e": 0.2367912629490192
+          },
+          {
+            "label": "ink",
+            "source_hex": "#F5EDD5",
+            "origin": "palette",
+            "before": "#F5EDD5",
+            "after": "#F6EED6",
+            "delta_e": 0.3495274862776635,
+            "continuous_delta_e": 0.21277631318808685
+          },
+          {
+            "label": "primary_accent",
+            "source_hex": "#C7A55B",
+            "origin": "palette",
+            "before": "#C7A55B",
+            "after": "#C7A55B",
+            "delta_e": 0.0,
+            "continuous_delta_e": 0.0858737196990396
+          },
+          {
+            "label": "secondary_accent",
+            "source_hex": "#AAB59B",
+            "origin": "palette",
+            "before": "#AAB59B",
+            "after": "#AAB59B",
+            "delta_e": 0.0,
+            "continuous_delta_e": 0.10096186049636693
+          },
+          {
+            "label": "warning",
+            "source_hex": "#AF5D4B",
+            "origin": "palette",
+            "before": "#AF5D4B",
+            "after": "#AF5D4B",
+            "delta_e": 0.0,
+            "continuous_delta_e": 0.06652410752468703
+          },
+          {
+            "label": "paper",
+            "source_hex": "#EBDFC4",
+            "origin": "palette",
+            "before": "#EBDFC4",
+            "after": "#ECE0C4",
+            "delta_e": 0.6024973599562158,
+            "continuous_delta_e": 0.18821302491834663
+          },
+          {
+            "label": "paper_ink",
+            "source_hex": "#183A30",
+            "origin": "palette",
+            "before": "#183A30",
+            "after": "#183A30",
+            "delta_e": 0.0,
+            "continuous_delta_e": 0.18862502124688985
+          },
+          {
+            "label": "accent_ink",
+            "source_hex": "#0C2923",
+            "origin": "palette",
+            "before": "#0C2923",
+            "after": "#0B2922",
+            "delta_e": 0.8386311258980725,
+            "continuous_delta_e": 0.2367912629490192
+          }
+        ],
+        "scope": "Grade-only color patches, including 8-bit quantization; no spatial finish, logo-position or encoded-film quality claim."
+      },
+      "lut_drift": {
+        "route": "exported_cube_trilinear",
+        "method": "CIELAB DeltaE76",
+        "illuminant": "D65",
+        "color_space": "normalized sRGB",
+        "threshold": 6.0,
+        "maximum_delta_e": 0.7361044482412257,
+        "maximum_quantized_delta_e": 0.7361044482412257,
+        "maximum_continuous_delta_e": 0.23291786138283851,
+        "passed": true,
+        "patches": [
+          {
+            "label": "base",
+            "source_hex": "#0C2923",
+            "origin": "palette",
+            "before": "#0C2923",
+            "after": "#0C2922",
+            "delta_e": 0.7361044482412257,
+            "continuous_delta_e": 0.23291786138283851
+          },
+          {
+            "label": "ink",
+            "source_hex": "#F5EDD5",
+            "origin": "palette",
+            "before": "#F5EDD5",
+            "after": "#F5EED6",
+            "delta_e": 0.4634840732485836,
+            "continuous_delta_e": 0.2093029537415829
+          },
+          {
+            "label": "primary_accent",
+            "source_hex": "#C7A55B",
+            "origin": "palette",
+            "before": "#C7A55B",
+            "after": "#C7A55B",
+            "delta_e": 0.0,
+            "continuous_delta_e": 0.0858694221710653
+          },
+          {
+            "label": "secondary_accent",
+            "source_hex": "#AAB59B",
+            "origin": "palette",
+            "before": "#AAB59B",
+            "after": "#AAB59B",
+            "delta_e": 0.0,
+            "continuous_delta_e": 0.10096438274255717
+          },
+          {
+            "label": "warning",
+            "source_hex": "#AF5D4B",
+            "origin": "palette",
+            "before": "#AF5D4B",
+            "after": "#AF5D4B",
+            "delta_e": 0.0,
+            "continuous_delta_e": 0.06653535991332739
+          },
+          {
+            "label": "paper",
+            "source_hex": "#EBDFC4",
+            "origin": "palette",
+            "before": "#EBDFC4",
+            "after": "#ECE0C4",
+            "delta_e": 0.6024973599562158,
+            "continuous_delta_e": 0.18821357928864763
+          },
+          {
+            "label": "paper_ink",
+            "source_hex": "#183A30",
+            "origin": "palette",
+            "before": "#183A30",
+            "after": "#183A30",
+            "delta_e": 0.0,
+            "continuous_delta_e": 0.1886295143918497
+          },
+          {
+            "label": "accent_ink",
+            "source_hex": "#0C2923",
+            "origin": "palette",
+            "before": "#0C2923",
+            "after": "#0C2922",
+            "delta_e": 0.7361044482412257,
+            "continuous_delta_e": 0.23291786138283851
+          }
+        ],
+        "scope": "Grade-only color patches, including 8-bit quantization; no spatial finish, logo-position or encoded-film quality claim."
+      },
+      "lut_matches_parameters": true,
+      "maximum_grid_channel_error": 4.999694547258571e-10,
+      "maximum_numeric_lut_delta_e": 0.08992755483794683,
+      "lut_size": 17,
+      "lut_sha256": "acd85213be10d4a868ea8e4e52b07397caf8e675b934761e3cf2eb58cf326b38",
+      "interpolation": "trilinear",
+      "scope": "Grade-only color protection and transform agreement. Spatial finishing and actual encoded media need separate review."
+    },
+    "lut_sha256": "acd85213be10d4a868ea8e4e52b07397caf8e675b934761e3cf2eb58cf326b38",
+    "preview_sha256": "89d290308d84b52b44a080212ff66abab6ee5668fff982255b805ee4caa442de",
+    "preview_font": {
+      "source": "explicit local profile font",
+      "file": "display-4b4576484f8e.ttf",
+      "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+      "brand_specimen": true
+    },
+    "preview_layout": {
+      "width": 1280,
+      "height": 992,
+      "patch_boxes": [
+        {
+          "label": "base",
+          "before_box": [
+            300,
+            165,
+            590,
+            228
+          ],
+          "after_box": [
+            630,
+            165,
+            920,
+            228
+          ]
+        },
+        {
+          "label": "ink",
+          "before_box": [
+            300,
+            257,
+            590,
+            320
+          ],
+          "after_box": [
+            630,
+            257,
+            920,
+            320
+          ]
+        },
+        {
+          "label": "primary_accent",
+          "before_box": [
+            300,
+            349,
+            590,
+            412
+          ],
+          "after_box": [
+            630,
+            349,
+            920,
+            412
+          ]
+        },
+        {
+          "label": "secondary_accent",
+          "before_box": [
+            300,
+            441,
+            590,
+            504
+          ],
+          "after_box": [
+            630,
+            441,
+            920,
+            504
+          ]
+        },
+        {
+          "label": "warning",
+          "before_box": [
+            300,
+            533,
+            590,
+            596
+          ],
+          "after_box": [
+            630,
+            533,
+            920,
+            596
+          ]
+        },
+        {
+          "label": "paper",
+          "before_box": [
+            300,
+            625,
+            590,
+            688
+          ],
+          "after_box": [
+            630,
+            625,
+            920,
+            688
+          ]
+        },
+        {
+          "label": "paper_ink",
+          "before_box": [
+            300,
+            717,
+            590,
+            780
+          ],
+          "after_box": [
+            630,
+            717,
+            920,
+            780
+          ]
+        },
+        {
+          "label": "accent_ink",
+          "before_box": [
+            300,
+            809,
+            590,
+            872
+          ],
+          "after_box": [
+            630,
+            809,
+            920,
+            872
+          ]
+        }
+      ]
+    },
+    "report_sha256": "6ff4a65af61205ea32cb0d5c5ab75e435d7b920209edb63e3cf3dfe473204d44"
+  },
+  "motion": {
+    "easing": "ease_in_out_quint",
+    "overshoot": 0,
+    "speed": 0.75,
+    "highlight_style": "swipe",
+    "transition_seconds": 0.5
+  },
+  "transition_preferences": [
+    "dissolve",
+    "foreground_match_cut",
+    "fade"
+  ],
+  "component_skin": {
+    "corner_radius": 3,
+    "line_width": 2,
+    "padding": 28,
+    "tracking": 1,
+    "line_spacing": 1.2,
+    "icon_style": "line",
+    "shadow_opacity": 0.22
+  },
+  "sound": {
+    "genre": "chamber documentary score",
+    "instruments": [
+      "bowed strings",
+      "felt piano",
+      "wood percussion"
+    ],
+    "timbre": "organic",
+    "reverb_space": "small hall",
+    "bpm": 100,
+    "voice_gain_db": 0,
+    "music_gain_db": -17,
+    "sfx_gain_db": -5,
+    "ambience_gain_db": -24,
+    "sfx_brightness": 0.3,
+    "sfx_pitch": 0.85,
+    "reverb_delay_ms": 74,
+    "reverb_decay": 0.22,
+    "score_density": 0.35,
+    "sting_notes": [
+      0,
+      7,
+      12,
+      4
+    ],
+    "rhythm_division": 1,
+    "sfx_parameters": {
+      "paper_rustle": {
+        "brightness": 0.35
+      },
+      "mechanical_click": {
+        "frequency": 1200
+      }
+    }
+  },
+  "thumbnail": {
+    "background_role": "base",
+    "text_role": "ink",
+    "accent_role": "primary_accent",
+    "hero_treatment": "paper_object",
+    "max_words": 4,
+    "display_weight": "heavy"
+  },
+  "craft": {
+    "depth_layers_minimum": 3,
+    "atmosphere_layers_minimum": 1,
+    "parallax": {
+      "background": [
+        0.3,
+        0.6
+      ],
+      "midground": 1,
+      "foreground": [
+        1.6,
+        2.5
+      ]
+    },
+    "eased_camera": true,
+    "motion_blur": {
+      "subframes": [
+        3,
+        5
+      ],
+      "shutter_frames": 0.5
+    },
+    "visual_change_seconds": [
+      2,
+      4
+    ],
+    "cuts_on_stressed_words": true,
+    "word_cue_tolerance_frames": 2,
+    "reading_time": {
+      "base_seconds": 0.25,
+      "seconds_per_word": 0.3
+    },
+    "safe_areas": {
+      "landscape": [
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "portrait": [
+        0.075,
+        0.12,
+        0.075,
+        0.18
+      ],
+      "flyer": [
+        0.06,
+        0.08,
+        0.06,
+        0.08
+      ]
+    },
+    "contrast_minimum": 4.5,
+    "grade_delta_e_maximum": 6,
+    "finishing_order": [
+      "motion_blur",
+      "grade",
+      "bloom_halation",
+      "vignette",
+      "animated_grain",
+      "optional_world_effects",
+      "delivery_sharpen_denoise"
+    ],
+    "sfx_per_graphic_move_minimum": 1,
+    "loudness_lufs": -14,
+    "loudness_tolerance_lu": 1,
+    "true_peak_dbtp_maximum": -1,
+    "review_gates": [
+      "brand_board",
+      "script",
+      "style_frames",
+      "representative_sequence",
+      "all_shots_and_boundaries",
+      "picture_sound_delivery"
+    ],
+    "rubric_minimum": 4,
+    "rubric_unverified_is_pass": false,
+    "preserve_shot_formula": true,
+    "preserve_six_transition_meanings": true
+  },
+  "provenance": {
+    "/brand/name": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied identity; a missing logo remains absent"
+    },
+    "/brand/fictional": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied identity; a missing logo remains absent"
+    },
+    "/brand/archetypes/0": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied identity; a missing logo remains absent"
+    },
+    "/brand/archetypes/1": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied identity; a missing logo remains absent"
+    },
+    "/brand/archetypes/2": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied identity; a missing logo remains absent"
+    },
+    "/brand/worlds/0": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied identity; a missing logo remains absent"
+    },
+    "/brand/journey": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied identity; a missing logo remains absent"
+    },
+    "/brand/logo/path": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied SVG vector and local rights notice; never retyped or redrawn"
+    },
+    "/brand/logo/sha256": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied SVG vector and local rights notice; never retyped or redrawn"
+    },
+    "/brand/logo/license": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied SVG vector and local rights notice; never retyped or redrawn"
+    },
+    "/brand/logo/license_path": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied SVG vector and local rights notice; never retyped or redrawn"
+    },
+    "/brand/logo/license_sha256": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied SVG vector and local rights notice; never retyped or redrawn"
+    },
+    "/brand/logo/source": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied SVG vector and local rights notice; never retyped or redrawn"
+    },
+    "/brand/identity_source": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied identity; a missing logo remains absent"
+    },
+    "/palette/base": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/palette/ink": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/palette/primary_accent": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/palette/secondary_accent": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/palette/warning": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/palette/paper": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/palette/paper_ink": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/palette/accent_ink": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/brand_colors/0": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact original approved colours retained even when a readable tint is derived"
+    },
+    "/brand_colors/1": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact original approved colours retained even when a readable tint is derived"
+    },
+    "/brand_colors/2": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact original approved colours retained even when a readable tint is derived"
+    },
+    "/brand_colors/3": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact original approved colours retained even when a readable tint is derived"
+    },
+    "/brand_colors/4": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact original approved colours retained even when a readable tint is derived"
+    },
+    "/brand_colors/5": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact original approved colours retained even when a readable tint is derived"
+    },
+    "/brand_colors/6": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact original approved colours retained even when a readable tint is derived"
+    },
+    "/fonts/display/path": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/display/sha256": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/display/license": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/display/license_path": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/display/license_sha256": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/display/source": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/display/family": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/display/style": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/display/font_version": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/display/copyright": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/text/path": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/text/sha256": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/text/license": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/text/license_path": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/text/license_sha256": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/text/source": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/text/family": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/text/style": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/text/font_version": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/text/copyright": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/numerals/path": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/numerals/sha256": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/numerals/license": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/numerals/license_path": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/numerals/license_sha256": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/numerals/source": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/numerals/family": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/numerals/style": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/numerals/font_version": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/fonts/numerals/copyright": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Explicit supplied brand font, with its original local licence notice"
+    },
+    "/textures/paper_kind": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/textures/surface": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/textures/edge": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/textures/grain_character": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/textures/strength": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/grade/lift/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/lift/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/lift/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/gamma/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/gamma/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/gamma/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/gain/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/gain/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/gain/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/saturation": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/shadow_tint/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/shadow_tint/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/shadow_tint/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/highlight_tint/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/highlight_tint/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/grade/highlight_tint/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/finishing/bloom/threshold": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/bloom/radius": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/bloom/strength": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/halation/radius": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/halation/strength": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/halation/color": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/vignette/strength": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/vignette/roundness": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/grain/strength": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/grain/size": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/grain/luminance_weight": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/aberration_px": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/light_leak": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/dust": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/scratches": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/finishing/sharpen/radius": {
+      "kind": "default",
+      "reference": "references/brand-look-system.md",
+      "reason": "Explicit neutral Documentary Grade default; no unsupported brand fact is inferred"
+    },
+    "/finishing/sharpen/percent": {
+      "kind": "default",
+      "reference": "references/brand-look-system.md",
+      "reason": "Explicit neutral Documentary Grade default; no unsupported brand fact is inferred"
+    },
+    "/finishing/sharpen/threshold": {
+      "kind": "default",
+      "reference": "references/brand-look-system.md",
+      "reason": "Explicit neutral Documentary Grade default; no unsupported brand fact is inferred"
+    },
+    "/finishing/denoise": {
+      "kind": "default",
+      "reference": "references/brand-look-system.md",
+      "reason": "Explicit neutral Documentary Grade default; no unsupported brand fact is inferred"
+    },
+    "/finishing/delivery_scale": {
+      "kind": "default",
+      "reference": "references/brand-look-system.md",
+      "reason": "Explicit neutral Documentary Grade default; no unsupported brand fact is inferred"
+    },
+    "/grade/schema": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/options/strength": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied grade intent, constrained by measured colour preservation"
+    },
+    "/grade/options/contrast": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied grade intent, constrained by measured colour preservation"
+    },
+    "/grade/options/gamma": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied grade intent, constrained by measured colour preservation"
+    },
+    "/grade/options/saturation": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied grade intent, constrained by measured colour preservation"
+    },
+    "/grade/options/shadow_strength": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied grade intent, constrained by measured colour preservation"
+    },
+    "/grade/options/highlight_strength": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied grade intent, constrained by measured colour preservation"
+    },
+    "/grade/options/lut_size": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Supplied grade intent, constrained by measured colour preservation"
+    },
+    "/grade/parameters/lift/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/lift/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/lift/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/gamma/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/gamma/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/gamma/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/gain/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/gain/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/gain/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/saturation": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/shadow_tint/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/shadow_tint/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/shadow_tint/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/highlight_tint/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/highlight_tint/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/parameters/highlight_tint/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/requested_strength": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/applied_strength": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/adjustments": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/route": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/method": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/illuminant": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/color_space": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/threshold": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/maximum_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/maximum_quantized_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/maximum_continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/passed": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/0/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/0/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/0/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/0/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/0/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/0/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/0/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/1/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/1/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/1/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/1/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/1/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/1/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/1/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/2/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/2/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/2/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/2/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/2/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/2/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/2/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/3/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/3/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/3/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/3/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/3/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/3/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/3/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/4/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/4/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/4/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/4/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/4/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/4/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/4/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/5/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/5/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/5/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/5/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/5/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/5/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/5/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/6/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/6/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/6/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/6/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/6/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/6/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/6/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/7/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/7/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/7/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/7/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/7/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/7/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/patches/7/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/numeric_drift/scope": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/route": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/method": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/illuminant": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/color_space": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/threshold": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/maximum_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/maximum_quantized_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/maximum_continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/passed": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/0/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/0/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/0/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/0/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/0/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/0/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/0/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/1/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/1/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/1/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/1/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/1/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/1/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/1/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/2/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/2/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/2/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/2/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/2/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/2/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/2/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/3/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/3/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/3/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/3/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/3/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/3/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/3/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/4/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/4/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/4/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/4/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/4/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/4/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/4/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/5/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/5/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/5/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/5/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/5/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/5/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/5/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/6/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/6/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/6/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/6/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/6/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/6/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/6/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/7/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/7/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/7/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/7/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/7/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/7/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/patches/7/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_drift/scope": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/protected_original_hexes/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/protected_original_hexes/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/protected_original_hexes/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/protected_original_hexes/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/protected_original_hexes/4": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/protected_original_hexes/5": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/protected_original_hexes/6": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/color_space": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/interpolation": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/sample_order": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_path": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_path": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/report_path": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/passed": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/threshold": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/maximum_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/route": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/method": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/illuminant": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/color_space": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/threshold": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/maximum_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/maximum_quantized_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/maximum_continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/passed": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/0/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/0/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/0/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/0/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/0/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/0/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/0/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/1/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/1/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/1/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/1/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/1/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/1/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/1/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/2/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/2/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/2/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/2/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/2/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/2/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/2/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/3/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/3/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/3/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/3/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/3/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/3/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/3/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/4/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/4/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/4/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/4/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/4/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/4/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/4/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/5/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/5/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/5/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/5/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/5/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/5/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/5/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/6/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/6/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/6/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/6/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/6/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/6/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/6/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/7/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/7/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/7/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/7/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/7/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/7/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/patches/7/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/numeric_drift/scope": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/route": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/method": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/illuminant": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/color_space": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/threshold": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/maximum_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/maximum_quantized_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/maximum_continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/passed": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/0/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/0/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/0/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/0/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/0/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/0/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/0/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/1/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/1/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/1/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/1/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/1/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/1/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/1/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/2/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/2/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/2/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/2/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/2/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/2/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/2/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/3/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/3/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/3/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/3/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/3/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/3/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/3/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/4/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/4/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/4/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/4/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/4/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/4/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/4/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/5/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/5/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/5/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/5/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/5/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/5/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/5/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/6/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/6/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/6/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/6/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/6/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/6/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/6/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/7/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/7/source_hex": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/7/origin": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/7/before": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/7/after": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/7/delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/patches/7/continuous_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_drift/scope": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_matches_parameters": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/maximum_grid_channel_error": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/maximum_numeric_lut_delta_e": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_size": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/lut_sha256": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/interpolation": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/measurement/scope": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/lut_sha256": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_sha256": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_font/source": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_font/file": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_font/sha256": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_font/brand_specimen": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/width": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/height": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/0/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/0/before_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/0/before_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/0/before_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/0/before_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/0/after_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/0/after_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/0/after_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/0/after_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/1/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/1/before_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/1/before_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/1/before_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/1/before_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/1/after_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/1/after_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/1/after_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/1/after_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/2/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/2/before_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/2/before_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/2/before_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/2/before_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/2/after_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/2/after_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/2/after_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/2/after_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/3/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/3/before_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/3/before_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/3/before_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/3/before_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/3/after_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/3/after_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/3/after_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/3/after_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/4/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/4/before_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/4/before_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/4/before_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/4/before_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/4/after_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/4/after_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/4/after_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/4/after_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/5/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/5/before_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/5/before_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/5/before_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/5/before_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/5/after_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/5/after_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/5/after_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/5/after_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/6/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/6/before_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/6/before_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/6/before_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/6/before_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/6/after_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/6/after_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/6/after_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/6/after_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/7/label": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/7/before_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/7/before_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/7/before_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/7/before_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/7/after_box/0": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/7/after_box/1": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/7/after_box/2": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/preview_layout/patch_boxes/7/after_box/3": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/grade/report_sha256": {
+      "kind": "derived",
+      "reference": "scripts/make_brand_grade.py",
+      "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"
+    },
+    "/motion/easing": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/motion/overshoot": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/motion/speed": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/motion/highlight_style": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/motion/transition_seconds": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/transition_preferences/0": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/transition_preferences/1": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/transition_preferences/2": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/component_skin/corner_radius": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/component_skin/line_width": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/component_skin/padding": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/component_skin/tracking": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/component_skin/line_spacing": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/component_skin/icon_style": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/component_skin/shadow_opacity": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/genre": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/instruments/0": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/instruments/1": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/instruments/2": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/timbre": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/reverb_space": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/bpm": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/voice_gain_db": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/music_gain_db": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/sfx_gain_db": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/ambience_gain_db": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/sfx_brightness": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/sfx_pitch": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/reverb_delay_ms": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/reverb_decay": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/score_density": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/sting_notes/0": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/sting_notes/1": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/sting_notes/2": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/sting_notes/3": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/rhythm_division": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/sfx_parameters/paper_rustle/brightness": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/sound/sfx_parameters/mechanical_click/frequency": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/thumbnail/background_role": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/thumbnail/text_role": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/thumbnail/accent_role": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/thumbnail/hero_treatment": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/thumbnail/max_words": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/thumbnail/display_weight": {
+      "kind": "kit",
+      "reference": "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "reason": "Exact supplied brand-layer value"
+    },
+    "/craft/depth_layers_minimum": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/atmosphere_layers_minimum": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/parallax/background/0": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/parallax/background/1": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/parallax/midground": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/parallax/foreground/0": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/parallax/foreground/1": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/eased_camera": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/motion_blur/subframes/0": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/motion_blur/subframes/1": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/motion_blur/shutter_frames": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/visual_change_seconds/0": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/visual_change_seconds/1": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/cuts_on_stressed_words": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/word_cue_tolerance_frames": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/reading_time/base_seconds": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/reading_time/seconds_per_word": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/landscape/0": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/landscape/1": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/landscape/2": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/landscape/3": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/portrait/0": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/portrait/1": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/portrait/2": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/portrait/3": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/flyer/0": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/flyer/1": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/flyer/2": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/safe_areas/flyer/3": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/contrast_minimum": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/grade_delta_e_maximum": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/finishing_order/0": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/finishing_order/1": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/finishing_order/2": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/finishing_order/3": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/finishing_order/4": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/finishing_order/5": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/finishing_order/6": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/sfx_per_graphic_move_minimum": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/loudness_lufs": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/loudness_tolerance_lu": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/true_peak_dbtp_maximum": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/review_gates/0": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/review_gates/1": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/review_gates/2": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/review_gates/3": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/review_gates/4": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/review_gates/5": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/rubric_minimum": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/rubric_unverified_is_pass": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/preserve_shot_formula": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    },
+    "/craft/preserve_six_transition_meanings": {
+      "kind": "craft",
+      "reference": "references/documentary-grade.md",
+      "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"
+    }
+  },
+  "overrides": [],
+  "adjustments": [],
+  "source_resolution": {
+    "method": "supplied_kit",
+    "original_palette": {
+      "base": "#0C2923",
+      "ink": "#F5EDD5",
+      "primary_accent": "#C7A55B",
+      "secondary_accent": "#AAB59B",
+      "warning": "#AF5D4B",
+      "paper": "#EBDFC4",
+      "paper_ink": "#183A30",
+      "accent_ink": "#0C2923"
+    },
+    "snapshots": [
+      {
+        "kind": "brand-kit",
+        "path": "look_profile.assets/sources/brand-kit.json",
+        "sha256": "67dcda5c25e5c296b43c4db7c2bc31484176b41181b3b088a6c15a5b97889f98"
+      },
+      {
+        "kind": "font-catalog",
+        "path": "look_profile.assets/sources/font-catalog.json",
+        "sha256": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5"
+      }
+    ],
+    "font_substitutions": [],
+    "notice": "Supplied kit wins; missing style values receive documented defaults",
+    "descriptor_ignored": false,
+    "brand_role": "creator",
+    "subject": "Aster Relay, a fictional delivery company in an original demonstration story"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "schema": "documentary-demo-offline-execution/1",
+  "status": "checkpointed_incomplete",
+  "arguments": [
+    "--brand",
+    "voltcrate",
+    "--out",
+    "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate",
+    "--workers",
+    "4",
+    "--authorize-fictional-demo",
+    "--one-pass",
+    "--until",
+    "render"
+  ],
+  "tier": "B",
+  "harness_sha256": "ba430a1177624a7a8134738d240ac76398dc997f4d2f24866ea14f4fc6485481",
+  "source_harness_sha256": "9d2afad2a8177445f7f84917057a07604fa8944bd87e93d07e18254224c3c4c2",
+  "allowed_executables": [
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+      "sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5"
+    },
+    {
+      "path": "/usr/bin/ffmpeg",
+      "sha256": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983"
+    },
+    {
+      "path": "/usr/bin/ffprobe",
+      "sha256": "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1"
+    }
+  ],
+  "limit": "Fresh project and inherited Linux syscall denial in the existing sandbox; not a new machine or independent workstation test.",
+  "network_restriction": {
+    "mechanism": "libseccomp native syscall filter",
+    "library": "libseccomp.so.2",
+    "denied_syscalls": [
+      "socket",
+      "socketpair",
+      "connect",
+      "bind",
+      "listen",
+      "accept",
+      "accept4",
+      "sendto",
+      "recvfrom",
+      "sendmsg",
+      "recvmsg",
+      "sendmmsg",
+      "recvmmsg",
+      "getpeername",
+      "getsockname",
+      "setsockopt",
+      "getsockopt",
+      "io_uring_setup",
+      "io_uring_enter",
+      "io_uring_register"
+    ],
+    "unavailable_native_syscalls": [
+      "socketcall"
+    ],
+    "errno": "EPERM",
+    "inherited_by_children": true,
+    "scope": "This process and descendants only; no host configuration is changed."
+  },
+  "self_test": {
+    "parent_socket_errno": 1,
+    "child_socket_errno": 1,
+    "external_connection_attempted": false
+  },
+  "exit_code": 75,
+  "elapsed_seconds": 89.166,
+  "process_audit": {
+    "allowed_counts": {
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12": 1
+    },
+    "denied": []
+  }
+}

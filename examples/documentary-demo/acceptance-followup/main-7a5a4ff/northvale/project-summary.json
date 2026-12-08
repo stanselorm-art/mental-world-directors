@@ -1,0 +1,250 @@
+{
+  "schema": "documentary-completed-project-summary/1",
+  "source_project_state_sha256": "26507daf498fe0900b33d0dfcd00c9c0492154dd542df6d551a051205a5a9bff",
+  "source_project_state_size_bytes": 1346768,
+  "status": "complete",
+  "revision": 164,
+  "stages": [
+    {
+      "stage": "brief",
+      "status": "complete",
+      "declared_digest": "e8dbf545f5aa9d1c4b4ff5dc8197f8b1c7975e6a49631ae005220988155de47d",
+      "checkpoint_digest": "044ef59e25c19825dd924068bc33c9263c524db6ec99fa4e95e49cda2fb4a94a",
+      "artifact_count": 1,
+      "approval": null
+    },
+    {
+      "stage": "brand_look",
+      "status": "complete",
+      "declared_digest": "7cb7fd12f14f172807337805a237c3c89b88fbb36636fa0356389fc0afe38b1c",
+      "checkpoint_digest": "1964210397b830d873c2c77ebc55c0a47d1b0a5d9c13533479994286b29c6ff5",
+      "artifact_count": 16,
+      "approval": {
+        "status": "execution_authorized_unreviewed",
+        "checkpoint_digest": "1964210397b830d873c2c77ebc55c0a47d1b0a5d9c13533479994286b29c6ff5",
+        "authorization": {
+          "scope": "fictional_demo_execution",
+          "actor": "user",
+          "statement": "Run the same original fictional documentary with both specified brand kits; continue, finish everything and commit."
+        },
+        "review_status": "not_reviewed",
+        "notice": "Permission to execute this fictional fixture does not assert prior board/script/frame approval or quality acceptance."
+      }
+    },
+    {
+      "stage": "research",
+      "status": "complete",
+      "declared_digest": "7e9db14b4ee6a81092f86ab8a8bea1607750dd21cb8c07f24f0f0cd7a9f1ef51",
+      "checkpoint_digest": "126a9391cc302e0f252ea7e645e3bb587f6b1defa5019543c1dbfd903659de8d",
+      "artifact_count": 2,
+      "approval": null
+    },
+    {
+      "stage": "script",
+      "status": "complete",
+      "declared_digest": "65bd0c7ec40d4110b31dfff11fb6aa8576f3bb38a75c138ba262bca230a701ad",
+      "checkpoint_digest": "dcd265eff82726c3c1b9bffdaf9e75ad9379f9d023d398394eb243cd96b208eb",
+      "artifact_count": 1,
+      "approval": {
+        "status": "execution_authorized_unreviewed",
+        "checkpoint_digest": "dcd265eff82726c3c1b9bffdaf9e75ad9379f9d023d398394eb243cd96b208eb",
+        "authorization": {
+          "scope": "fictional_demo_execution",
+          "actor": "user",
+          "statement": "Run the same original fictional documentary with both specified brand kits; continue, finish everything and commit."
+        },
+        "review_status": "not_reviewed",
+        "notice": "Permission to execute this fictional fixture does not assert prior board/script/frame approval or quality acceptance."
+      }
+    },
+    {
+      "stage": "voice",
+      "status": "complete",
+      "declared_digest": "c07ba147e8047ccc616b8592bb36c574945833c9f61743501741f8476d5f35b1",
+      "checkpoint_digest": "8154ede976f23b92d8e9da007d88a40d66c2f4c5638857e71643e390e063d746",
+      "artifact_count": 10,
+      "approval": null
+    },
+    {
+      "stage": "timing",
+      "status": "complete",
+      "declared_digest": "c9e5473412d56243871da17d54d651b2b7341496d1f1b8c6c724465844a19ba1",
+      "checkpoint_digest": "44d38aea86ceaa42efe85053a86a9b9ab19a15c5f7bd46588026a27d42321448",
+      "artifact_count": 3,
+      "approval": null
+    },
+    {
+      "stage": "assets",
+      "status": "complete",
+      "declared_digest": "a1eec9ac51b1f4d874fe56e284a8f081c06b44fe782b791c98a0b048b7e5b520",
+      "checkpoint_digest": "e6534a4c8131116bfde5ad16c58e11bd5f05f0ff9586c1c4602a4d94b67ea436",
+      "artifact_count": 2,
+      "approval": null
+    },
+    {
+      "stage": "ledger",
+      "status": "complete",
+      "declared_digest": "84f258436e9b8f124aac867ab1a6959790111ebfad19b099265b84558cc04996",
+      "checkpoint_digest": "fbed34be631106a6b9ad2e7391e1749aeae97f4702497f762a90020e49f6b8ee",
+      "artifact_count": 108,
+      "approval": null
+    },
+    {
+      "stage": "styleframes",
+      "status": "complete",
+      "declared_digest": "b4014c41cff2a5cf936bf655fde79b6222de55295f3ead69f1f976cd69909c91",
+      "checkpoint_digest": "9af0acf5f2c7e3c3cb697f836b7956d6405fc06ee2086b40c9b420d29552fed2",
+      "artifact_count": 8,
+      "approval": {
+        "status": "execution_authorized_unreviewed",
+        "checkpoint_digest": "9af0acf5f2c7e3c3cb697f836b7956d6405fc06ee2086b40c9b420d29552fed2",
+        "authorization": {
+          "scope": "fictional_demo_execution",
+          "actor": "user",
+          "statement": "Run the same original fictional documentary with both specified brand kits; continue, finish everything and commit."
+        },
+        "review_status": "not_reviewed",
+        "notice": "Permission to execute this fictional fixture does not assert prior board/script/frame approval or quality acceptance."
+      }
+    },
+    {
+      "stage": "sequence",
+      "status": "complete",
+      "declared_digest": "18a985928682faa0c2920b004971af72a3c1e3cefbe6d69e94851600310f4208",
+      "checkpoint_digest": "09d01dc0be2da2b42e2ba505f89b9839341918a7285a1a81e5e16170c89da638",
+      "artifact_count": 292,
+      "approval": null
+    },
+    {
+      "stage": "render",
+      "status": "complete",
+      "declared_digest": "90e1d4b21f17808adf65743fbfbf742ac5d77510059801ea1d767836ea72b649",
+      "checkpoint_digest": "c902c24c4535bb79971a2e73fe35091fefc7b1c2ed72f9758c6f14d561a65471",
+      "artifact_count": 1447,
+      "approval": null
+    },
+    {
+      "stage": "sound",
+      "status": "complete",
+      "declared_digest": "6d6c11053bf083d25d4e692c0429e169d808d40cdbf435646d19a9d67e040f48",
+      "checkpoint_digest": "aa69d045bc9295d18cc68dc27fd1103f8783914ca1392a2f3f0519cdd8131c56",
+      "artifact_count": 45,
+      "approval": null
+    },
+    {
+      "stage": "finish",
+      "status": "complete",
+      "declared_digest": "ad2a8e9169e4d0d7c2b7ff3546d6e6dabbc5fbcc9400f9fdffcd336ebc3bcdbf",
+      "checkpoint_digest": "0f67b0dffe71f92b7899374d7f17d4b072572be54a144ba6e19f8088e2465cce",
+      "artifact_count": 4,
+      "approval": null
+    },
+    {
+      "stage": "review",
+      "status": "complete",
+      "declared_digest": "b6d01e9c3e135003f5cd6c372631f9df56a1e5bfe4aaefa8f9edabb6d17f0a01",
+      "checkpoint_digest": "8f45068a28678dd70ef8093752166e4d5472d7a665c848e1a10ea609f4623102",
+      "artifact_count": 738,
+      "approval": null
+    },
+    {
+      "stage": "deliver",
+      "status": "complete",
+      "declared_digest": "c5a500b0cef887d44d0667aeee9b7e4f5bf93caf600ee77d1fe55f6f55162303",
+      "checkpoint_digest": "d0043733275d5c177c523c67c8ff2cdc079b49bafc51f464c6ef0184b8bdd9c5",
+      "artifact_count": 71,
+      "approval": null
+    }
+  ],
+  "review_metadata": {
+    "unresolved_rubric_categories": [
+      "Layering/depth",
+      "Camera",
+      "Finishing",
+      "Typography",
+      "Editing rhythm",
+      "Sound design",
+      "Voice",
+      "Writing",
+      "Brand fit"
+    ],
+    "warning_count": 76,
+    "artistic_acceptance": "not_automatically_assigned",
+    "scope": "Executed technical triage and extracted actual evidence. Recorded human review, uniqueness, continuity, factuality and listening remain separate decisions."
+  },
+  "local_pipeline_state": "retained_complete",
+  "archive_verification": null,
+  "profile_assets": {
+    "included": true,
+    "size_bytes": 1236421,
+    "files": [
+      {
+        "path": "northvale/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+        "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+        "size_bytes": 150624
+      },
+      {
+        "path": "northvale/look_profile.assets/fonts/display-84881a969454-LICENSE.txt",
+        "sha256": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca",
+        "size_bytes": 5614
+      },
+      {
+        "path": "northvale/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+        "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+        "size_bytes": 150624
+      },
+      {
+        "path": "northvale/look_profile.assets/fonts/numerals-84881a969454-LICENSE.txt",
+        "sha256": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca",
+        "size_bytes": 5614
+      },
+      {
+        "path": "northvale/look_profile.assets/fonts/text-1e6ccc54aa0b-LICENSE.txt",
+        "sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+        "size_bytes": 5157
+      },
+      {
+        "path": "northvale/look_profile.assets/fonts/text-6f6940be0835.ttf",
+        "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+        "size_bytes": 657212
+      },
+      {
+        "path": "northvale/look_profile.assets/grade/brand_grade.cube",
+        "sha256": "acd85213be10d4a868ea8e4e52b07397caf8e675b934761e3cf2eb58cf326b38",
+        "size_bytes": 177017
+      },
+      {
+        "path": "northvale/look_profile.assets/grade/brand_grade.json",
+        "sha256": "6ff4a65af61205ea32cb0d5c5ab75e435d7b920209edb63e3cf3dfe473204d44",
+        "size_bytes": 14345
+      },
+      {
+        "path": "northvale/look_profile.assets/grade/brand_grade.png",
+        "sha256": "89d290308d84b52b44a080212ff66abab6ee5668fff982255b805ee4caa442de",
+        "size_bytes": 62464
+      },
+      {
+        "path": "northvale/look_profile.assets/logos/logo-63503dd39c73.svg",
+        "sha256": "63503dd39c732421404ae2c441905c0b3aad8ded113e8515ce10adbfc358f32e",
+        "size_bytes": 223
+      },
+      {
+        "path": "northvale/look_profile.assets/logos/logo-8bc215939e96-LICENSE.txt",
+        "sha256": "8bc215939e966abfca7d3369d3b310db4d3900e28f459cbe01970b054d3bd9de",
+        "size_bytes": 622
+      },
+      {
+        "path": "northvale/look_profile.assets/sources/brand-kit.json",
+        "sha256": "67dcda5c25e5c296b43c4db7c2bc31484176b41181b3b088a6c15a5b97889f98",
+        "size_bytes": 3139
+      },
+      {
+        "path": "northvale/look_profile.assets/sources/font-catalog.json",
+        "sha256": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5",
+        "size_bytes": 3766
+      }
+    ]
+  },
+  "scope": "Explicit compact derivative. The unchanged full state and all noncache active artifacts are preserved in the standalone editable/native-review archives, not this summary. Original state is an audit snapshot, not a relocated resumable checkpoint.",
+  "notice": "Rendered and technically verified evidence does not establish visual, listening, factual, or artistic acceptance. No prior film's inspection count or score is transferred to these movie bytes."
+}

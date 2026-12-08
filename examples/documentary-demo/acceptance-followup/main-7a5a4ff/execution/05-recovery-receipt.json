@@ -1,0 +1,325 @@
+{
+  "schema": "documentary-running-render-recovery/1",
+  "status": "actual_render_result_saved",
+  "mode": "execute_original_handler_once",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "aggregate_runtime_sha256": "a0c20e05cb5d8c30b7bfbd1be60982f440df5e66daf1dcca9f5272f5625a5c7f",
+  "project": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate",
+  "operator_quiescence_statement": "The earlier executable session is absent, all known project writers are stopped, and state and frame bytes have remained stable since the interruption; no other project writer will be started during this bounded pass.",
+  "quiescence_limit": "Operator assertion plus observed stable files and native optimistic state-hash check; not proof of global process absence or an adversarial exclusive lock.",
+  "auxiliary_source": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/recover_running_render.py",
+    "sha256": "bb38af668e80c2f56b2fbee541fc750c5e4df2d22dbafaa696e942edd71eff7b",
+    "size_bytes": 31653
+  },
+  "snapshot_helper": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/run_review_offline.py",
+    "sha256": "9a2d0897e30f9bdf1e6995f7faf58b0c3267731c39aaf60cbb80d1896a2bf1ba",
+    "size_bytes": 15759
+  },
+  "canonical_posthandler": {
+    "method": "Exact AST equality with Pipeline.run try-body after the original registered handler call",
+    "ast_sha256": "e189173ec744d9f0100bcba379d6018ad3ad53c5254e79dc4f6c3e056c977de2",
+    "source": {
+      "path": "/workspace/scratch/4442db1c0c13/mental-world-directors/skills/direct-mental-world-motion/scripts/documentary_pipeline.py",
+      "sha256": "9ee074f75df6513d2c5d198ca630f3575fd7d693ff887aa3b1220433d4aa4155",
+      "size_bytes": 60694
+    }
+  },
+  "started_at_utc": "2026-12-08T20:53:51.164427+00:00",
+  "project_state_written": true,
+  "native_save_attempted": true,
+  "notice": "Explicit auxiliary operator repair, not a run_offline.py receipt or a claim that Pipeline.run resumed a running record. No review score, approval, or overall film completion is inferred.",
+  "allowed_executables": [
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+      "sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5",
+      "size_bytes": 31028464
+    },
+    {
+      "path": "/usr/bin/ffmpeg",
+      "sha256": "51ed6e2755d9e0a99607670e0783784be02bde417c933e7fc41ec5693b450983",
+      "size_bytes": 371080
+    },
+    {
+      "path": "/usr/bin/ffprobe",
+      "sha256": "026397cbb06826b42acfaf121526b77b4b08645ef4dd394a43ac0d0b8233f5b1",
+      "size_bytes": 206504
+    }
+  ],
+  "network_restriction": {
+    "mechanism": "libseccomp native syscall filter",
+    "library": "libseccomp.so.2",
+    "denied_syscalls": [
+      "socket",
+      "socketpair",
+      "connect",
+      "bind",
+      "listen",
+      "accept",
+      "accept4",
+      "sendto",
+      "recvfrom",
+      "sendmsg",
+      "recvmsg",
+      "sendmmsg",
+      "recvmmsg",
+      "getpeername",
+      "getsockname",
+      "setsockopt",
+      "getsockopt",
+      "io_uring_setup",
+      "io_uring_enter",
+      "io_uring_register"
+    ],
+    "unavailable_native_syscalls": [
+      "socketcall"
+    ],
+    "errno": "EPERM",
+    "inherited_by_children": true,
+    "scope": "This process and descendants only; no host configuration is changed."
+  },
+  "self_test": {
+    "parent_socket_errno": 1,
+    "child_socket_errno": 1,
+    "external_connection_attempted": false,
+    "child_returncode": 0
+  },
+  "before_state": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/project_state.json",
+    "sha256": "805e9547c7721a4bdb7c0449352433c3165beaf53b7c8e3ba0aac79ded0b46b7",
+    "size_bytes": 683684
+  },
+  "cache_preflight": {
+    "scene": {
+      "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/ledger/1b71cb1e2be4e5b684a4/attempt-adabajhm/art/scene.json",
+      "sha256": "753a954c7969b38245fa24e1344597f6d950a4717582d6bf466ae39add599b67",
+      "size_bytes": 401676
+    },
+    "fingerprint": "c3b400e78cfac1822165830759d2a5274d6854bb043ce30b73ea243ace457d19",
+    "existing_checkpointed_frames": 698,
+    "unrecorded_files": [
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000698.png",
+        "sha256": "49d6eeee5565d4d29f0c5ecd57f13e152833e9737072ec960963da4e6c9ee714",
+        "size_bytes": 3126664
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000699.png",
+        "sha256": "bf99576b1eec6648c168b39165eef9d22094dfc69ad6fcdf9a08c667d42afb73",
+        "size_bytes": 3124483
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000700.png",
+        "sha256": "11eabee47fb9d97122bf2645931b3dc389d7e356fcd762df0588e412af0e741c",
+        "size_bytes": 3126915
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000701.png",
+        "sha256": "d7fcf5cf8992176e83af13964c51a2943f7f3fee4009b10f6e1a0ced3485d068",
+        "size_bytes": 3131806
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000702.png",
+        "sha256": "d424e4cd181864a9495984518a19aa7a0ab48333ca275631d466463971a9cc3a",
+        "size_bytes": 3129337
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000703.png",
+        "sha256": "928978a7da6ac87584094e8fae7d1faeb999c000071e20714276e41eaed9e4ee",
+        "size_bytes": 3129029
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000704.png",
+        "sha256": "1e3c6796fc1199842f98273ead065b1c8e127730fed7c4085137bf04e679a25e",
+        "size_bytes": 3129978
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000705.png",
+        "sha256": "9ff201ce29622429b2ba892cd0c1526a721dfad1c33f1fc7f89a53946c2ee89c",
+        "size_bytes": 3131048
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000706.png",
+        "sha256": "1e3b3e741dbb74d109a774468a2c92becadb1b33eadffaee6c8e0c2016ea6b20",
+        "size_bytes": 3130349
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000707.png",
+        "sha256": "1a8e53b72d036ad1de33201f702503118fd04d80841d59cbb6ab2cc353b86221",
+        "size_bytes": 3127147
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000708.png",
+        "sha256": "66bdfece968cf01e5e7c38771fb9556d39b0fd16f1ec11a2b56277b8f4ac80d9",
+        "size_bytes": 3133160
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000709.png",
+        "sha256": "f2a811126d06e3b0f96e53be74ade619146b859aad4dd5a0d5e17f1e6ed2b568",
+        "size_bytes": 3134339
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000710.png",
+        "sha256": "beccc4909545b85679ffeaef61913d9fe466be438bea46e01701001978ec4286",
+        "size_bytes": 3130231
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000711.png",
+        "sha256": "8b059587abac8e85d143e242472a9157287545d4fc4736ba59d1d627b7a9b704",
+        "size_bytes": 3133756
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000712.png",
+        "sha256": "c1c80c5cadbdeeaf314e2d2ca14f9a8abff30344c17d145b60bc4304eb6d1447",
+        "size_bytes": 3127105
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000713.png",
+        "sha256": "1a8d33485ed18c4d84a5f239a3afef6fd29ed364aaf8a10b1a0d73bbf6d5a831",
+        "size_bytes": 3135606
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000714.png",
+        "sha256": "adfd871fd76aae416c5e661001e41b04992b1c3e613cea68b196b6dd19e7279c",
+        "size_bytes": 3136250
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000715.png",
+        "sha256": "fb3108c693d888c89421eae73a28e802b33377c8811add5d54beebdbd0cf0c72",
+        "size_bytes": 3136537
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000716.png",
+        "sha256": "1c506c5ae40d203207fedfd7052916019b97a89018465ff820ac887ea921d1ae",
+        "size_bytes": 3135170
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000718.png",
+        "sha256": "e16bdeb168990b967822af29bf56b23b7763ffb013f34d3941f1a4e130d13fe1",
+        "size_bytes": 3127932
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/frame_00000719.png",
+        "sha256": "7d5abf214671e6cec923c9f722ff548e6017c61318d676bdcad2879fcc3b1b35",
+        "size_bytes": 3132281
+      },
+      {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/frames/tmp5plkhpe5.png",
+        "sha256": "21bde8e7a2bcac8fd518b6e448e6fb9e77e21c1e301453ba3735621321b3d48f",
+        "size_bytes": 2425305
+      }
+    ],
+    "native_size": [
+      1920,
+      1080
+    ],
+    "fps": "24",
+    "total_frames": 1444
+  },
+  "before_snapshot_manifest": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/recovery/voltcrate-147-executed/before-snapshots.json",
+    "sha256": "91756f23b8d4878ad31eca121b3b48e41cfc08bd9cc5d93e5258a6b0029ed119",
+    "size_bytes": 34421
+  },
+  "stable_before_observation": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/recovery/voltcrate-147-executed/stable-before-footprint.json",
+    "sha256": "b5034116b28256c6ae04ec7b7c8f3b15e4727c7bff40abfab0abd84119cd5a84",
+    "size_bytes": 174380
+  },
+  "quarantine": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/recovery/voltcrate-147-executed/quarantine-result.json",
+    "sha256": "66b4ec6bf45524b5bcdcf1ad2c0f37b8207d6be481cbf28bfd8f615c94bf8d46",
+    "size_bytes": 1455
+  },
+  "handler_result": {
+    "complete": false,
+    "metadata": {
+      "native_size": [
+        1920,
+        1080
+      ],
+      "scope": "Finished native picture frames only; sound and final delivery encoding have separate checkpoints."
+    },
+    "progress": {
+      "completed_frames": 730,
+      "total_frames": 1444,
+      "stop_reason": "time_budget"
+    }
+  },
+  "after_state": {
+    "original": {
+      "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/project_state.json",
+      "sha256": "42e15e3ed9973776e4d5c0f2a6ad923f9f2e1b5a327d9ec5cbb9681a3faabc0c",
+      "size_bytes": 947027
+    },
+    "snapshot": {
+      "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/recovery/voltcrate-147-executed/after/project_state.json",
+      "sha256": "42e15e3ed9973776e4d5c0f2a6ad923f9f2e1b5a327d9ec5cbb9681a3faabc0c",
+      "size_bytes": 947027
+    }
+  },
+  "after_metadata": [
+    {
+      "original": {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/checkpoint.json",
+        "sha256": "ff59f8055d6be3afb43584e5ddb4150c1b33671702e628e3aba90fbebdea33f3",
+        "size_bytes": 8800266
+      },
+      "snapshot": {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/recovery/voltcrate-147-executed/after/checkpoint.json",
+        "sha256": "ff59f8055d6be3afb43584e5ddb4150c1b33671702e628e3aba90fbebdea33f3",
+        "size_bytes": 8800266
+      }
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/render_manifest.json",
+        "sha256": "ff59f8055d6be3afb43584e5ddb4150c1b33671702e628e3aba90fbebdea33f3",
+        "size_bytes": 8800266
+      },
+      "snapshot": {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/recovery/voltcrate-147-executed/after/render_manifest.json",
+        "sha256": "ff59f8055d6be3afb43584e5ddb4150c1b33671702e628e3aba90fbebdea33f3",
+        "size_bytes": 8800266
+      }
+    },
+    {
+      "original": {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau/picture/finishing.json",
+        "sha256": "433060d10ef199f0ad27092a603c559f2edd985946faee4dbefea79b907e8671",
+        "size_bytes": 8734
+      },
+      "snapshot": {
+        "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/recovery/voltcrate-147-executed/after/finishing.json",
+        "sha256": "433060d10ef199f0ad27092a603c559f2edd985946faee4dbefea79b907e8671",
+        "size_bytes": 8734
+      }
+    }
+  ],
+  "render_status": "incomplete",
+  "pipeline_status": "incomplete",
+  "next_stage": "render",
+  "completed_frame_count": 730,
+  "newly_checkpointed_frames": 32,
+  "exit_code": 0,
+  "elapsed_seconds": 93.974,
+  "finished_at_utc": "2026-12-08T20:55:25.139093+00:00",
+  "process_audit": {
+    "allowed_counts": {
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12": 1
+    },
+    "denied": [],
+    "scope": "Original existing executable audit in this Python process; kernel network denial also inherited by descendants."
+  },
+  "process_journal": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/recovery/voltcrate-147-executed/process-audit.jsonl",
+    "sha256": "38d6105d83e5fee1d173f0f0489904987f0c3e63036d00d5dbceef0a97d1c9af",
+    "size_bytes": 190
+  },
+  "observed_auxiliary_source_after": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/recover_running_render.py",
+    "sha256": "bb38af668e80c2f56b2fbee541fc750c5e4df2d22dbafaa696e942edd71eff7b",
+    "size_bytes": 31653
+  }
+}

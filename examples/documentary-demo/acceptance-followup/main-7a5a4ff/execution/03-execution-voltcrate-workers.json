@@ -1,0 +1,39 @@
+{
+  "schema": "documentary-execution-options/1",
+  "argv": [
+    "/usr/bin/bwrap",
+    "--bind",
+    "/",
+    "/",
+    "--dev-bind",
+    "/dev",
+    "/dev",
+    "--bind",
+    "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff",
+    "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff",
+    "--",
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-u",
+    "/workspace/scratch/4442db1c0c13/mental-world-directors/examples/documentary-demo/run_offline.py",
+    "--evidence",
+    "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/voltcrate-offline-finish-02.json",
+    "--",
+    "--brand",
+    "voltcrate",
+    "--out",
+    "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate",
+    "--workers",
+    "2",
+    "--authorize-fictional-demo",
+    "--until",
+    "finish"
+  ],
+  "environment_overrides": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "worker_selection": "Two workers selected before the first sequence/render stage to bound memory while another conversation remains active. Completed styleframe prefix is retained only if the normal verifier accepts it."
+}

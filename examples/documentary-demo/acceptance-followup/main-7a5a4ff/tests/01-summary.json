@@ -1,0 +1,146 @@
+{
+  "source_reference": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "runtime_sha256": "a0c20e05cb5d8c30b7bfbd1be60982f440df5e66daf1dcca9f5272f5625a5c7f",
+  "started_utc": "2026-12-08T21:28:09.046133+00:00",
+  "suites": [
+    {
+      "suite": "test_look_profile",
+      "tests": 30,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "elapsed_seconds": 18.393,
+      "passed": true,
+      "exit_code": 0,
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "skills/direct-mental-world-motion/tests",
+        "-p",
+        "test_look_profile.py",
+        "-v"
+      ],
+      "log": {
+        "path": "/workspace/scratch/4442db1c0c13/b-final-tests/test_look_profile.log",
+        "sha256": "35b14c6031fbb7813d5131307ceec2df12bc08aa135a031324c10e26a65cbc02",
+        "size_bytes": 4890
+      }
+    },
+    {
+      "suite": "test_compositor_transfers",
+      "tests": 13,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "elapsed_seconds": 0.878,
+      "passed": true,
+      "exit_code": 0,
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "skills/direct-mental-world-motion/tests",
+        "-p",
+        "test_compositor_transfers.py",
+        "-v"
+      ],
+      "log": {
+        "path": "/workspace/scratch/4442db1c0c13/b-final-tests/test_compositor_transfers.log",
+        "sha256": "a80fabf331af08378472b4e1bb4e79e18ab9f95556d2d8aa1749294dee51c677",
+        "size_bytes": 2430
+      }
+    },
+    {
+      "suite": "test_documentary_temporal_type",
+      "tests": 8,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "elapsed_seconds": 5.529,
+      "passed": true,
+      "exit_code": 0,
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "skills/direct-mental-world-motion/tests",
+        "-p",
+        "test_documentary_temporal_type.py",
+        "-v"
+      ],
+      "log": {
+        "path": "/workspace/scratch/4442db1c0c13/b-final-tests/test_documentary_temporal_type.log",
+        "sha256": "fd2486f8a940f832529104644d6ede9f72e6690f2dcf9282e0ec0e774949e35a",
+        "size_bytes": 1679
+      }
+    },
+    {
+      "suite": "test_documentary_backgrounds",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "elapsed_seconds": 8.758,
+      "passed": true,
+      "exit_code": 0,
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "skills/direct-mental-world-motion/tests",
+        "-p",
+        "test_documentary_backgrounds.py",
+        "-v"
+      ],
+      "log": {
+        "path": "/workspace/scratch/4442db1c0c13/b-final-tests/test_documentary_backgrounds.log",
+        "sha256": "d10f38a93d15861aa297c7d9a1b9f3a08a4e48ae2a4b1fed10eeced31cb7ef15",
+        "size_bytes": 1270
+      }
+    },
+    {
+      "suite": "test_documentary_object_materials",
+      "tests": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "elapsed_seconds": 4.816,
+      "passed": true,
+      "exit_code": 0,
+      "argv": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "skills/direct-mental-world-motion/tests",
+        "-p",
+        "test_documentary_object_materials.py",
+        "-v"
+      ],
+      "log": {
+        "path": "/workspace/scratch/4442db1c0c13/b-final-tests/test_documentary_object_materials.log",
+        "sha256": "c94bcb008bac1e0253873858a90b19601cc7b822c6cbb0d49dda8c6ccaa64409",
+        "size_bytes": 1272
+      }
+    }
+  ],
+  "runtime_unchanged": true,
+  "finished_utc": "2026-12-08T21:28:47.477619+00:00",
+  "total_tests": 63
+}

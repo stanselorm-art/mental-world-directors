@@ -1,0 +1,548 @@
+{
+  "schema": "documentary-brand-grade/1",
+  "options": {
+    "strength": 0.2,
+    "contrast": 1.04,
+    "gamma": 1.0,
+    "saturation": 1.025,
+    "shadow_strength": 0.012,
+    "highlight_strength": 0.012,
+    "lut_size": 17
+  },
+  "parameters": {
+    "lift": [
+      -0.003968253968253954,
+      -0.003968253968253954,
+      -0.003968253968253954
+    ],
+    "gamma": [
+      1.0,
+      1.0,
+      1.0
+    ],
+    "gain": [
+      1.008,
+      1.008,
+      1.008
+    ],
+    "saturation": 1.005,
+    "shadow_tint": [
+      -1.4142117647058817e-05,
+      4.68141176470589e-06,
+      -4.730352941176464e-06
+    ],
+    "highlight_tint": [
+      1.4270117647058725e-05,
+      1.4270117647058725e-05,
+      -0.0001833769411764708
+    ]
+  },
+  "requested_strength": 0.2,
+  "applied_strength": 0.2,
+  "adjustments": [],
+  "numeric_drift": {
+    "route": "numeric_grade",
+    "method": "CIELAB DeltaE76",
+    "illuminant": "D65",
+    "color_space": "normalized sRGB",
+    "threshold": 6.0,
+    "maximum_delta_e": 0.701859126264141,
+    "maximum_quantized_delta_e": 0.701859126264141,
+    "maximum_continuous_delta_e": 0.5114150776747411,
+    "passed": true,
+    "patches": [
+      {
+        "label": "base",
+        "source_hex": "#0D0F0E",
+        "origin": "palette",
+        "before": "#0D0F0E",
+        "after": "#0C0E0D",
+        "delta_e": 0.34248794188312365,
+        "continuous_delta_e": 0.3088758823659449
+      },
+      {
+        "label": "ink",
+        "source_hex": "#F4F2DB",
+        "origin": "palette",
+        "before": "#F4F2DB",
+        "after": "#F5F3DC",
+        "delta_e": 0.34853842226629445,
+        "continuous_delta_e": 0.35852138201769196
+      },
+      {
+        "label": "primary_accent",
+        "source_hex": "#DBFF00",
+        "origin": "palette",
+        "before": "#DBFF00",
+        "after": "#DCFF00",
+        "delta_e": 0.4087943095668857,
+        "continuous_delta_e": 0.2797357462538085
+      },
+      {
+        "label": "secondary_accent",
+        "source_hex": "#FF2BA6",
+        "origin": "palette",
+        "before": "#FF2BA6",
+        "after": "#FF2AA7",
+        "delta_e": 0.701859126264141,
+        "continuous_delta_e": 0.5114150776747411
+      },
+      {
+        "label": "warning",
+        "source_hex": "#FF5D45",
+        "origin": "palette",
+        "before": "#FF5D45",
+        "after": "#FF5D44",
+        "delta_e": 0.5137044463324466,
+        "continuous_delta_e": 0.3595180199024071
+      },
+      {
+        "label": "paper",
+        "source_hex": "#ECECD7",
+        "origin": "palette",
+        "before": "#ECECD7",
+        "after": "#EDEDD8",
+        "delta_e": 0.3502917505369389,
+        "continuous_delta_e": 0.3381822139120207
+      },
+      {
+        "label": "paper_ink",
+        "source_hex": "#10140A",
+        "origin": "palette",
+        "before": "#10140A",
+        "after": "#0F1309",
+        "delta_e": 0.48015839819424516,
+        "continuous_delta_e": 0.3898473702101716
+      },
+      {
+        "label": "accent_ink",
+        "source_hex": "#10140A",
+        "origin": "palette",
+        "before": "#10140A",
+        "after": "#0F1309",
+        "delta_e": 0.48015839819424516,
+        "continuous_delta_e": 0.3898473702101716
+      }
+    ],
+    "scope": "Grade-only color patches, including 8-bit quantization; no spatial finish, logo-position or encoded-film quality claim."
+  },
+  "lut_drift": {
+    "route": "exported_cube_trilinear",
+    "method": "CIELAB DeltaE76",
+    "illuminant": "D65",
+    "color_space": "normalized sRGB",
+    "threshold": 6.0,
+    "maximum_delta_e": 0.701859126264141,
+    "maximum_quantized_delta_e": 0.701859126264141,
+    "maximum_continuous_delta_e": 0.5114022023245315,
+    "passed": true,
+    "patches": [
+      {
+        "label": "base",
+        "source_hex": "#0D0F0E",
+        "origin": "palette",
+        "before": "#0D0F0E",
+        "after": "#0C0E0D",
+        "delta_e": 0.34248794188312365,
+        "continuous_delta_e": 0.28775362149959816
+      },
+      {
+        "label": "ink",
+        "source_hex": "#F4F2DB",
+        "origin": "palette",
+        "before": "#F4F2DB",
+        "after": "#F5F3DC",
+        "delta_e": 0.34853842226629445,
+        "continuous_delta_e": 0.256749986242926
+      },
+      {
+        "label": "primary_accent",
+        "source_hex": "#DBFF00",
+        "origin": "palette",
+        "before": "#DBFF00",
+        "after": "#DCFF00",
+        "delta_e": 0.4087943095668857,
+        "continuous_delta_e": 0.27973621740372395
+      },
+      {
+        "label": "secondary_accent",
+        "source_hex": "#FF2BA6",
+        "origin": "palette",
+        "before": "#FF2BA6",
+        "after": "#FF2AA7",
+        "delta_e": 0.701859126264141,
+        "continuous_delta_e": 0.5114022023245315
+      },
+      {
+        "label": "warning",
+        "source_hex": "#FF5D45",
+        "origin": "palette",
+        "before": "#FF5D45",
+        "after": "#FF5D44",
+        "delta_e": 0.5137044463324466,
+        "continuous_delta_e": 0.35952498781756603
+      },
+      {
+        "label": "paper",
+        "source_hex": "#ECECD7",
+        "origin": "palette",
+        "before": "#ECECD7",
+        "after": "#EDEDD8",
+        "delta_e": 0.3502917505369389,
+        "continuous_delta_e": 0.33818815889018944
+      },
+      {
+        "label": "paper_ink",
+        "source_hex": "#10140A",
+        "origin": "palette",
+        "before": "#10140A",
+        "after": "#0F1309",
+        "delta_e": 0.48015839819424516,
+        "continuous_delta_e": 0.47415622590255313
+      },
+      {
+        "label": "accent_ink",
+        "source_hex": "#10140A",
+        "origin": "palette",
+        "before": "#10140A",
+        "after": "#0F1309",
+        "delta_e": 0.48015839819424516,
+        "continuous_delta_e": 0.47415622590255313
+      }
+    ],
+    "scope": "Grade-only color patches, including 8-bit quantization; no spatial finish, logo-position or encoded-film quality claim."
+  },
+  "protected_original_hexes": [
+    "#0D0F0E",
+    "#F4F2DB",
+    "#DBFF00",
+    "#FF2BA6",
+    "#FF5D45",
+    "#ECECD7",
+    "#10140A"
+  ],
+  "color_space": "normalized sRGB",
+  "interpolation": "trilinear",
+  "sample_order": "red-fastest; table axes blue, green, red, RGB-channel",
+  "lut_path": "brand_grade.cube",
+  "preview_path": "brand_grade.png",
+  "report_path": "brand_grade.json",
+  "measurement": {
+    "passed": true,
+    "threshold": 6.0,
+    "maximum_delta_e": 0.701859126264141,
+    "numeric_drift": {
+      "route": "numeric_grade",
+      "method": "CIELAB DeltaE76",
+      "illuminant": "D65",
+      "color_space": "normalized sRGB",
+      "threshold": 6.0,
+      "maximum_delta_e": 0.701859126264141,
+      "maximum_quantized_delta_e": 0.701859126264141,
+      "maximum_continuous_delta_e": 0.5114150776747411,
+      "passed": true,
+      "patches": [
+        {
+          "label": "base",
+          "source_hex": "#0D0F0E",
+          "origin": "palette",
+          "before": "#0D0F0E",
+          "after": "#0C0E0D",
+          "delta_e": 0.34248794188312365,
+          "continuous_delta_e": 0.3088758823659449
+        },
+        {
+          "label": "ink",
+          "source_hex": "#F4F2DB",
+          "origin": "palette",
+          "before": "#F4F2DB",
+          "after": "#F5F3DC",
+          "delta_e": 0.34853842226629445,
+          "continuous_delta_e": 0.35852138201769196
+        },
+        {
+          "label": "primary_accent",
+          "source_hex": "#DBFF00",
+          "origin": "palette",
+          "before": "#DBFF00",
+          "after": "#DCFF00",
+          "delta_e": 0.4087943095668857,
+          "continuous_delta_e": 0.2797357462538085
+        },
+        {
+          "label": "secondary_accent",
+          "source_hex": "#FF2BA6",
+          "origin": "palette",
+          "before": "#FF2BA6",
+          "after": "#FF2AA7",
+          "delta_e": 0.701859126264141,
+          "continuous_delta_e": 0.5114150776747411
+        },
+        {
+          "label": "warning",
+          "source_hex": "#FF5D45",
+          "origin": "palette",
+          "before": "#FF5D45",
+          "after": "#FF5D44",
+          "delta_e": 0.5137044463324466,
+          "continuous_delta_e": 0.3595180199024071
+        },
+        {
+          "label": "paper",
+          "source_hex": "#ECECD7",
+          "origin": "palette",
+          "before": "#ECECD7",
+          "after": "#EDEDD8",
+          "delta_e": 0.3502917505369389,
+          "continuous_delta_e": 0.3381822139120207
+        },
+        {
+          "label": "paper_ink",
+          "source_hex": "#10140A",
+          "origin": "palette",
+          "before": "#10140A",
+          "after": "#0F1309",
+          "delta_e": 0.48015839819424516,
+          "continuous_delta_e": 0.3898473702101716
+        },
+        {
+          "label": "accent_ink",
+          "source_hex": "#10140A",
+          "origin": "palette",
+          "before": "#10140A",
+          "after": "#0F1309",
+          "delta_e": 0.48015839819424516,
+          "continuous_delta_e": 0.3898473702101716
+        }
+      ],
+      "scope": "Grade-only color patches, including 8-bit quantization; no spatial finish, logo-position or encoded-film quality claim."
+    },
+    "lut_drift": {
+      "route": "exported_cube_trilinear",
+      "method": "CIELAB DeltaE76",
+      "illuminant": "D65",
+      "color_space": "normalized sRGB",
+      "threshold": 6.0,
+      "maximum_delta_e": 0.701859126264141,
+      "maximum_quantized_delta_e": 0.701859126264141,
+      "maximum_continuous_delta_e": 0.5114022023245315,
+      "passed": true,
+      "patches": [
+        {
+          "label": "base",
+          "source_hex": "#0D0F0E",
+          "origin": "palette",
+          "before": "#0D0F0E",
+          "after": "#0C0E0D",
+          "delta_e": 0.34248794188312365,
+          "continuous_delta_e": 0.28775362149959816
+        },
+        {
+          "label": "ink",
+          "source_hex": "#F4F2DB",
+          "origin": "palette",
+          "before": "#F4F2DB",
+          "after": "#F5F3DC",
+          "delta_e": 0.34853842226629445,
+          "continuous_delta_e": 0.256749986242926
+        },
+        {
+          "label": "primary_accent",
+          "source_hex": "#DBFF00",
+          "origin": "palette",
+          "before": "#DBFF00",
+          "after": "#DCFF00",
+          "delta_e": 0.4087943095668857,
+          "continuous_delta_e": 0.27973621740372395
+        },
+        {
+          "label": "secondary_accent",
+          "source_hex": "#FF2BA6",
+          "origin": "palette",
+          "before": "#FF2BA6",
+          "after": "#FF2AA7",
+          "delta_e": 0.701859126264141,
+          "continuous_delta_e": 0.5114022023245315
+        },
+        {
+          "label": "warning",
+          "source_hex": "#FF5D45",
+          "origin": "palette",
+          "before": "#FF5D45",
+          "after": "#FF5D44",
+          "delta_e": 0.5137044463324466,
+          "continuous_delta_e": 0.35952498781756603
+        },
+        {
+          "label": "paper",
+          "source_hex": "#ECECD7",
+          "origin": "palette",
+          "before": "#ECECD7",
+          "after": "#EDEDD8",
+          "delta_e": 0.3502917505369389,
+          "continuous_delta_e": 0.33818815889018944
+        },
+        {
+          "label": "paper_ink",
+          "source_hex": "#10140A",
+          "origin": "palette",
+          "before": "#10140A",
+          "after": "#0F1309",
+          "delta_e": 0.48015839819424516,
+          "continuous_delta_e": 0.47415622590255313
+        },
+        {
+          "label": "accent_ink",
+          "source_hex": "#10140A",
+          "origin": "palette",
+          "before": "#10140A",
+          "after": "#0F1309",
+          "delta_e": 0.48015839819424516,
+          "continuous_delta_e": 0.47415622590255313
+        }
+      ],
+      "scope": "Grade-only color patches, including 8-bit quantization; no spatial finish, logo-position or encoded-film quality claim."
+    },
+    "lut_matches_parameters": true,
+    "maximum_grid_channel_error": 4.999695102370083e-10,
+    "maximum_numeric_lut_delta_e": 0.1670858892527736,
+    "lut_size": 17,
+    "lut_sha256": "968eddf67c4080d09ce794490967e8cc9da83b6cdcc0aba6bbf816c66b4a0fd1",
+    "interpolation": "trilinear",
+    "scope": "Grade-only color protection and transform agreement. Spatial finishing and actual encoded media need separate review."
+  },
+  "lut_sha256": "968eddf67c4080d09ce794490967e8cc9da83b6cdcc0aba6bbf816c66b4a0fd1",
+  "preview_sha256": "8a457cdc0c1c7f042aca796b1bdec4a045c00cf8065e8bc93c63d136d177f27b",
+  "preview_font": {
+    "source": "explicit local profile font",
+    "file": "display-a859a4380187.ttf",
+    "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+    "brand_specimen": true
+  },
+  "preview_layout": {
+    "width": 1280,
+    "height": 992,
+    "patch_boxes": [
+      {
+        "label": "base",
+        "before_box": [
+          300,
+          165,
+          590,
+          228
+        ],
+        "after_box": [
+          630,
+          165,
+          920,
+          228
+        ]
+      },
+      {
+        "label": "ink",
+        "before_box": [
+          300,
+          257,
+          590,
+          320
+        ],
+        "after_box": [
+          630,
+          257,
+          920,
+          320
+        ]
+      },
+      {
+        "label": "primary_accent",
+        "before_box": [
+          300,
+          349,
+          590,
+          412
+        ],
+        "after_box": [
+          630,
+          349,
+          920,
+          412
+        ]
+      },
+      {
+        "label": "secondary_accent",
+        "before_box": [
+          300,
+          441,
+          590,
+          504
+        ],
+        "after_box": [
+          630,
+          441,
+          920,
+          504
+        ]
+      },
+      {
+        "label": "warning",
+        "before_box": [
+          300,
+          533,
+          590,
+          596
+        ],
+        "after_box": [
+          630,
+          533,
+          920,
+          596
+        ]
+      },
+      {
+        "label": "paper",
+        "before_box": [
+          300,
+          625,
+          590,
+          688
+        ],
+        "after_box": [
+          630,
+          625,
+          920,
+          688
+        ]
+      },
+      {
+        "label": "paper_ink",
+        "before_box": [
+          300,
+          717,
+          590,
+          780
+        ],
+        "after_box": [
+          630,
+          717,
+          920,
+          780
+        ]
+      },
+      {
+        "label": "accent_ink",
+        "before_box": [
+          300,
+          809,
+          590,
+          872
+        ],
+        "after_box": [
+          630,
+          809,
+          920,
+          872
+        ]
+      }
+    ]
+  }
+}

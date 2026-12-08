@@ -1,0 +1,94 @@
+{
+  "schema": "documentary-navigation-previews/1",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "brand": "comparison",
+  "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes.",
+  "size_limit_bytes": 150000,
+  "spec": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/comparison-preview-spec.json",
+    "sha256": "07835f1842f3b2ebda631da3995b337a4f75375a58507fdbdc1cc0b9868c5033"
+  },
+  "helper": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/build_navigation_previews.py",
+    "sha256": "19a7e1fdaad705395a6fd018c2c374a02764719fbe16ed6f0c2fb3bfbda8c2d4"
+  },
+  "images": [
+    {
+      "kind": "comparison",
+      "source": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/brand-comparison/brand_comparison.jpg",
+        "sha256": "ee9c6176b5314171556ec6a8be83ca921549bb4e4ce159fcbe4442f290eb3f54",
+        "size_bytes": 2436431,
+        "dimensions": [
+          1920,
+          4256
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "0d0251584288b022e9283629b367b300ac62e02d"
+      },
+      "preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/comparison/brand-comparison-preview.jpg",
+        "sha256": "cd66fe902aabc4c7e7f40f31491f759c68f8f016cdc3683f545afd6358d64fb1",
+        "size_bytes": 134198,
+        "dimensions": [
+          600,
+          1330
+        ],
+        "mode": "RGB",
+        "format": "JPEG",
+        "git_blob_sha": "0557b53919346bd9bf2d9cf1eacdec296ae1cd18"
+      },
+      "conversion": {
+        "library": "Pillow",
+        "library_version": "13.0.0",
+        "mode": "RGB",
+        "quality": 80,
+        "optimize": true,
+        "progressive": false,
+        "subsampling": 2,
+        "resize_filter": "LANCZOS",
+        "maximum_preview_bytes": 150000,
+        "operation": "JPEG export of exact verified source; no new content"
+      },
+      "attempts": [
+        {
+          "dimensions": [
+            1260,
+            2793
+          ],
+          "size_bytes": 495993
+        },
+        {
+          "dimensions": [
+            1080,
+            2394
+          ],
+          "size_bytes": 375123
+        },
+        {
+          "dimensions": [
+            960,
+            2128
+          ],
+          "size_bytes": 302283
+        },
+        {
+          "dimensions": [
+            780,
+            1729
+          ],
+          "size_bytes": 210822
+        },
+        {
+          "dimensions": [
+            600,
+            1330
+          ],
+          "size_bytes": 134198
+        }
+      ],
+      "scope": "Lossy display derivatives for repository navigation only. These previews are not native originals or native-quality proof. Exact source images remain unchanged and must be delivered separately with their recorded hashes."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "documentary-storage-checkpoint/1",
+  "created_utc": "2026-12-08T18:58:43.032075+00:00",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "northvale_state_revision": 94,
+  "northvale_completed_frames": 684,
+  "status": "paused_between_bounded_render_passes",
+  "reason": "Separate active render shares primary scratch disk; preserve current work on separate already writable disk.",
+  "logical_root": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff",
+  "physical_root": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff",
+  "preservation": "Copy every file, verify SHA-256 and size, then present the same logical paths through an unprivileged existing bwrap bind mount. Production source and pipeline state are not rewritten.",
+  "copy_inventory_sha256": "79ce7f997e7652cee35012b5eaf13d6553a5f0f462df7f015ad5e9efae9da453",
+  "copy_verified_file_count": 1302,
+  "copy_verified_bytes": 2906636275,
+  "completed_prefixes_verified": true,
+  "logical_paths_preserved": true,
+  "source_unchanged": true,
+  "native_render_caches_retained": true,
+  "storage_checkpoint_is_not_a_library_save": true,
+  "namespace_device_mapping": "The existing /dev is presented unchanged; no new device or host permission is granted.",
+  "initial_preflight_failure": "The first namespace omitted /dev mapping, so libseccomp discovery failed before any render. Both prefixes passed under the corrected standard device mapping."
+}

@@ -1,0 +1,73 @@
+{
+  "schema": "documentary-sampled-still-inspection/1",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "brand": "voltcrate",
+  "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+  "inspection_date": "2026-12-08",
+  "inspection_method": "Assistant visual inspection of actual images using view_image; full exact observations retained below.",
+  "status": "no_concrete_defect_identified_in_inspected_stills",
+  "original_note": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/voltcrate-visual-inspection.md",
+    "sha256": "2c2f53c74c928b2b731fb62233b5227f4fb0145d3eb9360acec70a11d5eb47ad",
+    "size_bytes": 6768
+  },
+  "observations_markdown": "# Voltcrate — final still-image inspection\n\nInspected on 2026-12-08 using `view_image`: the actual final brand board, delivery thumbnail, actual 168 × 94 preview, 4:5 flyer, and all seven decoded showcase PNGs listed below. No image was generated, edited, re-rendered or substituted during this inspection. The flyer was opened separately after the first multi-image tool result omitted its display.\n\n## Source and scope\n\n- Render source: `7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef`.\n- Physical project: `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate`.\n- `project_state.json` was read as revision **207**, status **complete**, next stage **null**. Its SHA-256 is `2790ee44e8f06256946a5ccd404c86fc34955d3130df2e3b9352a8b2aee9ffed`. Board and packaging paths were resolved from its actual stage artifact records.\n- The finished movie was rehashed as `e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084`, **209,635,478 bytes**, matching the finished artifact record.\n- The existing showcase receipt records **scope_completed**, exit code **0**, source unchanged. Its index records **1920 × 1080**, **24 fps**, **1,444 sequentially decoded frames**, with samples at **20, 204, 240, 638, 810, 1000 and 1427**, bound to the same movie and completed state. Each of the seven supplied PNGs was rehashed against that index. This inspection did not perform another full movie decode.\n- This is a visual inspection of **11 still images**. It does not establish continuous motion, timing/read duration, sound/listening, factual accuracy, every-frame coverage or full-film artistic acceptance. **No rubric scores were assigned or changed.**\n\n## Findings\n\n**No concrete foreground text clipping, unreadable essential wording or conflicting brand treatment was identified in the inspected images.**\n\n| Image | Direct observation |\n|---|---|\n| Brand board, 1800 × 3043 | The brand heading, eight palette roles, typography samples, section labels and all 12 component examples fit their panels. Lime, pink, off-white and near-black recur throughout; the torn paper edges and coarse grain remain consistent. The condensed display/numeral samples and wider body text are visibly distinct. |\n| Final thumbnail, 1280 × 720 | All three words, “THE HIDDEN COST,” fit on separate lines with clear separation from the parcel. Off-white type on the dark texture has strong contrast. The lime tape and graphic lines agree with the board. |\n| Actual 168 × 94 preview | “THE HIDDEN COST” remains readable at the supplied small size, and the parcel silhouette remains recognizable. Small barcode-like decoration loses detail but does not carry essential wording. |\n| Flyer, 1080 × 1350 | The two-line title, two-line description, “ASTER RELAY / FICTIONAL STORY” footer and Voltcrate lightning mark fit inside the canvas. The dark grain, off-white parcel/type and lime accents agree with the thumbnail and board. |\n| Frame 20 | The full “ASTER RELAY” callout fits on its torn paper card. The fictional-story header is complete and readable. The parcel, lime tape and surrounding warehouse illustration remain visually distinct from the callout. |\n| Frame 204 | Both lines of “THE PROMISE OF TOMORROW” and the complete lightning mark fit inside the title card. The long first line retains a right margin. The pink clock rim supplies the secondary accent without obscuring the title. |\n| Frame 240 | The complete 01 numeral and ORIGIN heading fit inside their chapter card. The lime/black rule, torn paper and condensed display type agree with the board. |\n| Frame 638 | DISTRICTS, the values 1 and 12, and year labels 2018/2021 are readable and remain inside the chart card. The label text does not collide with the bars or baseline. This single frame is not a test of the chart's animation or data timing. |\n| Frame 810 | The complete 02 numeral and CRISIS heading fit inside their chapter card. The fictional-story header remains legible. The background bridge and warning graphic are partly covered by the foreground card; no foreground wording is cut off. |\n| Frame 1000 | DISTRICTS/CROSSINGS and the 12/1 values fit clearly in the two-column card. The lime divider separates the values without crossing the text. |\n| Frame 1427 | Both lines of “MAKE PROBLEMS VISIBLE” and the complete lightning mark fit inside the closing card. No title or mark clipping was found. |\n\nBackground scene objects extend beyond some movie-frame edges: the warehouse at frames 20/240, the clock at frame 204, and the parcel at frame 1427. Foreground cards also overlap background objects. Those observations do not crop the essential foreground wording or mark in the inspected samples. The grain and paper treatments are visibly stylized; these still observations do not establish realism, temporal stability, camera rhythm or a Documentary Grade artistic pass. No concrete corrective change is identified from this limited still-image inspection.\n\n## Exact physical paths inspected\n\n1. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/brand_board.png`\n2. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/deliver/a2e44845b335ad063fef/attempt-v0960n72/packaging/thumbnail.png`\n3. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/deliver/a2e44845b335ad063fef/attempt-v0960n72/packaging/thumbnail-168x94.png`\n4. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/deliver/a2e44845b335ad063fef/attempt-v0960n72/packaging/flyer.png`\n5. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000020.png`\n6. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000204.png`\n7. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000240.png`\n8. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000638.png`\n9. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000810.png`\n10. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_001000.png`\n11. `/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_001427.png`\n\nOnly this inspection note and its supplemental JSON record were written. Repository source, project state, rubrics and generated artifacts were not modified. No render, listening test, playback review or image-editing operation was performed.\n",
+  "images": [
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/brand_board.png",
+      "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+      "size_bytes": 4374088
+    },
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/deliver/a2e44845b335ad063fef/attempt-v0960n72/packaging/thumbnail.png",
+      "sha256": "5a013ec92d840591a56761cd52c83bbebb09d97cdbcd3093e86c3aa361fb3a2a",
+      "size_bytes": 1720543
+    },
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/deliver/a2e44845b335ad063fef/attempt-v0960n72/packaging/thumbnail-168x94.png",
+      "sha256": "87c045834c1929d614682ac85bac5c125e27680f6a82e410695f1cd455f2a3f0",
+      "size_bytes": 25727
+    },
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/deliver/a2e44845b335ad063fef/attempt-v0960n72/packaging/flyer.png",
+      "sha256": "8e8def8d78d21c6d98283218c12f254a35fd554329d4340ef3e03ab2d2f2bbe1",
+      "size_bytes": 2774169
+    },
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000020.png",
+      "sha256": "232c985bb1bf966d489ea09fdb62a6be9d2f2efc4415a89175d8644af56ecad4",
+      "size_bytes": 2334676
+    },
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000204.png",
+      "sha256": "60aba1de71e6ede616b4d34fb52dd290c6fa5855ae3ee2e0b38548b1660e1619",
+      "size_bytes": 2545586
+    },
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000240.png",
+      "sha256": "421fa0712eb7a9d443bbd6430eaceb7e3c72c6445db852fe6b7ba9a50b18bff3",
+      "size_bytes": 2467229
+    },
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000638.png",
+      "sha256": "a7cfe4453a489a31af2778d7b0113a884f609ec07e68136011a000fdcabe4edb",
+      "size_bytes": 2572192
+    },
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000810.png",
+      "sha256": "5939303ae79236ae781428277edab8530062c73d41fc311218f21ccf3bf61c6c",
+      "size_bytes": 2474451
+    },
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_001000.png",
+      "sha256": "8576eebfeeb5637c1845a7e7deb7451bc2728a6db009d0f96b733e2e0bd25be9",
+      "size_bytes": 2327619
+    },
+    {
+      "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_001427.png",
+      "sha256": "f49ffcbaf1f1989ee6b631e938e5a175617e8d7a50648772d836c6b0e38103a0",
+      "size_bytes": 2452770
+    }
+  ],
+  "scope": "11 still images only; no continuous playback, listening, frame-duration, factual or full-film artistic acceptance. No rubric scores assigned."
+}

@@ -1,0 +1,17 @@
+{
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "brand": "comparison",
+  "comparison_evidence": {
+    "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/brand-comparison/brand_comparison.json",
+    "sha256": "b827b64a78ce7d750005ee27a3dbd9adb97cff6ee5fd4a393bf6bad8cd8e9f1f",
+    "scope": "Matching global frames from two actual encoded films. Native PNGs are retained; reduced cells are navigation images. Verified files and measurements do not establish visual, listening, factual or artistic acceptance."
+  },
+  "images": [
+    {
+      "source": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/brand-comparison/brand_comparison.jpg",
+      "source_sha256": "ee9c6176b5314171556ec6a8be83ca921549bb4e4ce159fcbe4442f290eb3f54",
+      "kind": "comparison",
+      "filename": "brand-comparison-preview.jpg"
+    }
+  ]
+}

@@ -1,0 +1,3609 @@
+{
+  "schema": "documentary-brand-board/1",
+  "size": [
+    1800,
+    3043
+  ],
+  "brand": {
+    "name": "Voltcrate",
+    "fictional": true,
+    "archetypes": [
+      "Outlaw",
+      "Hero",
+      "Jester"
+    ],
+    "worlds": [
+      "X-Punk"
+    ],
+    "journey": null,
+    "logo": {
+      "path": "look_profile.assets/logos/logo-05c1bdeb3725.svg",
+      "sha256": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+      "license": "LicenseRef-Original-Project",
+      "license_path": "look_profile.assets/logos/logo-32f9fae301cd-LICENSE.txt",
+      "license_sha256": "32f9fae301cd61cfb785f7456e669e85aa067682fb5868911e0ba101a5916390",
+      "source": "Original procedural vector authored for this fictional repository demonstration; no external mark or artwork used"
+    },
+    "identity_source": "kit"
+  },
+  "profile": {
+    "profile_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.json",
+    "profile_sha256": "ff20e16319d002557c0c9ff18394ee978db460cf4ee4e67718a4932e0597b69b",
+    "brand": {
+      "name": "Voltcrate",
+      "fictional": true,
+      "archetypes": [
+        "Outlaw",
+        "Hero",
+        "Jester"
+      ],
+      "worlds": [
+        "X-Punk"
+      ],
+      "journey": null,
+      "logo": {
+        "path": "look_profile.assets/logos/logo-05c1bdeb3725.svg",
+        "sha256": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+        "license": "LicenseRef-Original-Project",
+        "license_path": "look_profile.assets/logos/logo-32f9fae301cd-LICENSE.txt",
+        "license_sha256": "32f9fae301cd61cfb785f7456e669e85aa067682fb5868911e0ba101a5916390",
+        "source": "Original procedural vector authored for this fictional repository demonstration; no external mark or artwork used"
+      },
+      "identity_source": "kit"
+    },
+    "fonts": {
+      "display": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+      "text": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "numerals": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf"
+    },
+    "assets": {
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-3ea7a58a137e-LICENSE.txt": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-3ea7a58a137e-LICENSE.txt": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-1e6ccc54aa0b-LICENSE.txt": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/grade/brand_grade.cube": "968eddf67c4080d09ce794490967e8cc9da83b6cdcc0aba6bbf816c66b4a0fd1",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/grade/brand_grade.json": "74443eed5f7ef38ba2e42aad1f470aad66e9a93f8a7d7066f4318e92fe3f971c",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/grade/brand_grade.png": "8a457cdc0c1c7f042aca796b1bdec4a045c00cf8065e8bc93c63d136d177f27b",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/logos/logo-05c1bdeb3725.svg": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/logos/logo-32f9fae301cd-LICENSE.txt": "32f9fae301cd61cfb785f7456e669e85aa067682fb5868911e0ba101a5916390",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/sources/brand-kit.json": "451f4895d3195a6326f9d035fa4fbf141ef9a09ff735e13aeec5eb8a71656589",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/sources/font-catalog.json": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5",
+      "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.json": "ff20e16319d002557c0c9ff18394ee978db460cf4ee4e67718a4932e0597b69b"
+    },
+    "style_authority": "look_profile.json; scene styling is replaced by palette and font roles",
+    "motion_scope": "Brand progress curves within fixed global cue intervals; exact cue and cut frames retained"
+  },
+  "swatches": [
+    {
+      "role": "base",
+      "before": [
+        13,
+        15,
+        14
+      ],
+      "after": [
+        12,
+        14,
+        13
+      ],
+      "box": [
+        84,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "ink",
+      "before": [
+        244,
+        242,
+        219
+      ],
+      "after": [
+        245,
+        243,
+        220
+      ],
+      "box": [
+        291,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "primary_accent",
+      "before": [
+        219,
+        255,
+        0
+      ],
+      "after": [
+        220,
+        255,
+        0
+      ],
+      "box": [
+        498,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "secondary_accent",
+      "before": [
+        255,
+        43,
+        166
+      ],
+      "after": [
+        255,
+        42,
+        167
+      ],
+      "box": [
+        705,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "warning",
+      "before": [
+        255,
+        93,
+        69
+      ],
+      "after": [
+        255,
+        93,
+        68
+      ],
+      "box": [
+        912,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "paper",
+      "before": [
+        236,
+        236,
+        215
+      ],
+      "after": [
+        237,
+        237,
+        216
+      ],
+      "box": [
+        1119,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "paper_ink",
+      "before": [
+        16,
+        20,
+        10
+      ],
+      "after": [
+        15,
+        19,
+        9
+      ],
+      "box": [
+        1326,
+        486,
+        181,
+        146
+      ]
+    },
+    {
+      "role": "accent_ink",
+      "before": [
+        16,
+        20,
+        10
+      ],
+      "after": [
+        15,
+        19,
+        9
+      ],
+      "box": [
+        1533,
+        486,
+        181,
+        146
+      ]
+    }
+  ],
+  "grade_measurement": {
+    "method": "CIELAB Delta E 1976 (DeltaE76)",
+    "illuminant": "D65",
+    "color_space": "sRGB",
+    "threshold": 6.0,
+    "maximum_delta_e": 0.701859126264141,
+    "passed": true,
+    "patches": [
+      {
+        "before": "#0D0F0E",
+        "after": "#0C0E0D",
+        "delta_e": 0.34248794188312365
+      },
+      {
+        "before": "#F4F2DB",
+        "after": "#F5F3DC",
+        "delta_e": 0.34853842226629445
+      },
+      {
+        "before": "#DBFF00",
+        "after": "#DCFF00",
+        "delta_e": 0.4087943095668857
+      },
+      {
+        "before": "#FF2BA6",
+        "after": "#FF2AA7",
+        "delta_e": 0.701859126264141
+      },
+      {
+        "before": "#FF5D45",
+        "after": "#FF5D44",
+        "delta_e": 0.5137044463324466
+      },
+      {
+        "before": "#ECECD7",
+        "after": "#EDEDD8",
+        "delta_e": 0.3502917505369389
+      },
+      {
+        "before": "#10140A",
+        "after": "#0F1309",
+        "delta_e": 0.48015839819424516
+      }
+    ],
+    "scope": "Numeric grade on quantized 8-bit test patches only; spatial effects and grain require final-frame review."
+  },
+  "components": [
+    {
+      "component": "document_callout",
+      "box": [
+        84,
+        1191,
+        527,
+        277
+      ],
+      "sha256": "b08aedb7b5c8802df569552e9f5d1c232713171fa9af626643eb1bcc13b55d3c",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "FIELD NOTE / 01",
+            "box": [
+              24,
+              24,
+              479,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "FIELD",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  51.546875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "NOTE",
+                "index": 1,
+                "box": [
+                  56.15625,
+                  4.0,
+                  104.75,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "/",
+                "index": 2,
+                "box": [
+                  109.359375,
+                  4.0,
+                  117.5,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "01",
+                "index": 3,
+                "box": [
+                  122.109375,
+                  4.0,
+                  142.984375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "Small actions build a shared future.",
+            "box": [
+              24,
+              62,
+              479,
+              153
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "Small",
+                "index": 0,
+                "box": [
+                  3.0,
+                  35.55,
+                  77.3125,
+                  74.55
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "actions",
+                "index": 1,
+                "box": [
+                  85.5,
+                  35.55,
+                  186.265625,
+                  74.55
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "build",
+                "index": 2,
+                "box": [
+                  194.453125,
+                  35.55,
+                  263.375,
+                  74.55
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "a",
+                "index": 3,
+                "box": [
+                  271.5625,
+                  35.55,
+                  287.46875,
+                  74.55
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "shared",
+                "index": 4,
+                "box": [
+                  295.65625,
+                  35.55,
+                  389.078125,
+                  74.55
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "future.",
+                "index": 5,
+                "box": [
+                  3.0,
+                  78.45,
+                  96.796875,
+                  117.45
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "Fictional demonstration",
+            "box": [
+              24,
+              223,
+              479,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "Fictional",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  70.59375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "demonstration",
+                "index": 1,
+                "box": [
+                  75.203125,
+                  4.0,
+                  190.6875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "document_callout",
+        "progress": 1.0,
+        "sound_event": "graphic.document_callout"
+      }
+    },
+    {
+      "component": "newspaper_headline",
+      "box": [
+        637,
+        1191,
+        527,
+        277
+      ],
+      "sha256": "c438b94135ae9238516c818cf53a9c9a787a7ddb7a2254e4c13f31e38dba5b00",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "THE LOCAL RECORD",
+            "box": [
+              24,
+              24,
+              479,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "THE",
+                "index": 0,
+                "box": [
+                  152.9765625,
+                  4.0,
+                  187.7421875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "LOCAL",
+                "index": 1,
+                "box": [
+                  192.3515625,
+                  4.0,
+                  248.8671875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "RECORD",
+                "index": 2,
+                "box": [
+                  253.4765625,
+                  4.0,
+                  326.0234375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "A future\nbuilt together",
+            "box": [
+              24,
+              74,
+              479,
+              141
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "A",
+                "index": 0,
+                "box": [
+                  188.0625,
+                  23.25,
+                  205.15625,
+                  68.25
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "future",
+                "index": 1,
+                "box": [
+                  213.0625,
+                  23.25,
+                  290.9375,
+                  68.25
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "built",
+                "index": 2,
+                "box": [
+                  152.8046875,
+                  72.75,
+                  210.6640625,
+                  117.75
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "together",
+                "index": 3,
+                "box": [
+                  218.5703125,
+                  72.75,
+                  326.1953125,
+                  117.75
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "FICTIONAL EDITION",
+            "box": [
+              24,
+              223,
+              479,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "FICTIONAL",
+                "index": 0,
+                "box": [
+                  305.921875,
+                  4.0,
+                  398.4375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "EDITION",
+                "index": 1,
+                "box": [
+                  403.046875,
+                  4.0,
+                  476.0,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "newspaper_headline",
+        "progress": 1.0,
+        "sound_event": "graphic.newspaper_headline"
+      }
+    },
+    {
+      "component": "quote_card",
+      "box": [
+        1190,
+        1191,
+        527,
+        277
+      ],
+      "sha256": "9fa4fc72a1664cdbed273827741c5d40fa95a4dbcf7e336e696cd3b31ae75028",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "Progress begins with what we notice.",
+            "box": [
+              24,
+              24,
+              479,
+              183
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "Progress",
+                "index": 0,
+                "box": [
+                  3.0,
+                  50.55,
+                  123.203125,
+                  89.55
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "begins",
+                "index": 1,
+                "box": [
+                  131.390625,
+                  50.55,
+                  222.25,
+                  89.55
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "with",
+                "index": 2,
+                "box": [
+                  230.4375,
+                  50.55,
+                  292.59375,
+                  89.55
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "what",
+                "index": 3,
+                "box": [
+                  300.78125,
+                  50.55,
+                  370.953125,
+                  89.55
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "we",
+                "index": 4,
+                "box": [
+                  379.140625,
+                  50.55,
+                  420.953125,
+                  89.55
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "notice.",
+                "index": 5,
+                "box": [
+                  3.0,
+                  93.45,
+                  97.875,
+                  132.45
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "A fictional participant",
+            "box": [
+              24,
+              223,
+              479,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "A",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  15.1875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "fictional",
+                "index": 1,
+                "box": [
+                  19.796875,
+                  4.0,
+                  83.25,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "participant",
+                "index": 2,
+                "box": [
+                  87.859375,
+                  4.0,
+                  172.875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "quote_card",
+        "progress": 1.0,
+        "sound_event": "graphic.quote_card"
+      }
+    },
+    {
+      "component": "map_route",
+      "box": [
+        84,
+        1534,
+        527,
+        277
+      ],
+      "sha256": "a9563e9812b295f842b8494ce75c7e149f8fff925d5ee7ee75a9501436a41abb",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "CENTRE TO RIVER",
+            "box": [
+              24,
+              24,
+              479,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "CENTRE",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  71.46875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "TO",
+                "index": 1,
+                "box": [
+                  76.078125,
+                  4.0,
+                  100.53125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "RIVER",
+                "index": 2,
+                "box": [
+                  105.140625,
+                  4.0,
+                  155.328125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "route_source": "path",
+        "route_progress": 1.0,
+        "visible_paths": [
+          [
+            [
+              96.13655913978494,
+              243.0
+            ],
+            [
+              179.81827956989247,
+              243.0
+            ],
+            [
+              190.17787634408603,
+              242.4248924731183
+            ],
+            [
+              199.34537634408602,
+              240.752688172043
+            ],
+            [
+              207.40352150537632,
+              238.06306451612903
+            ],
+            [
+              214.43505376344086,
+              234.43569892473118
+            ],
+            [
+              220.52271505376342,
+              229.95026881720432
+            ],
+            [
+              225.74924731182796,
+              224.68645161290323
+            ],
+            [
+              230.19739247311827,
+              218.7239247311828
+            ],
+            [
+              233.94989247311827,
+              212.14236559139786
+            ],
+            [
+              237.08948924731183,
+              205.02145161290323
+            ],
+            [
+              239.69892473118279,
+              197.44086021505376
+            ],
+            [
+              241.86094086021504,
+              189.48026881720432
+            ],
+            [
+              243.65827956989247,
+              181.21935483870968
+            ],
+            [
+              245.1736827956989,
+              172.73779569892474
+            ],
+            [
+              246.4898924731183,
+              164.1152688172043
+            ],
+            [
+              247.6896505376344,
+              155.43145161290323
+            ],
+            [
+              248.85569892473117,
+              146.76602150537633
+            ],
+            [
+              250.07077956989247,
+              138.19865591397848
+            ],
+            [
+              251.41763440860214,
+              129.80903225806452
+            ],
+            [
+              252.97900537634408,
+              121.67682795698926
+            ],
+            [
+              254.83763440860216,
+              113.88172043010752
+            ],
+            [
+              257.0762634408602,
+              106.50338709677419
+            ],
+            [
+              259.7776344086021,
+              99.62150537634409
+            ],
+            [
+              263.02448924731186,
+              93.31575268817204
+            ],
+            [
+              266.8995698924731,
+              87.66580645161291
+            ],
+            [
+              271.48561827956985,
+              82.7513440860215
+            ],
+            [
+              276.86537634408603,
+              78.65204301075269
+            ],
+            [
+              283.1215860215054,
+              75.4475806451613
+            ],
+            [
+              290.33698924731186,
+              73.21763440860215
+            ],
+            [
+              298.5943279569892,
+              72.04188172043011
+            ],
+            [
+              307.9763440860215,
+              72.0
+            ],
+            [
+              318.56577956989247,
+              73.17166666666667
+            ],
+            [
+              330.445376344086,
+              75.63655913978495
+            ],
+            [
+              430.86344086021506,
+              159.31827956989247
+            ]
+          ]
+        ],
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "map_route",
+        "progress": 1.0,
+        "sound_event": "graphic.map_route"
+      }
+    },
+    {
+      "component": "counter",
+      "box": [
+        637,
+        1534,
+        527,
+        277
+      ],
+      "sha256": "42aa84f531769af5b49501ba040353540f56de836def880c38042d6382b12c32",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "42",
+            "box": [
+              24,
+              24,
+              479,
+              187
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+            "font_size": 84,
+            "words": [
+              {
+                "text": "42",
+                "index": 0,
+                "box": [
+                  200.609375,
+                  36.0,
+                  278.390625,
+                  151.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "shared actions",
+            "box": [
+              24,
+              223,
+              479,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "shared",
+                "index": 0,
+                "box": [
+                  182.578125,
+                  4.0,
+                  235.125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "actions",
+                "index": 1,
+                "box": [
+                  239.734375,
+                  4.0,
+                  296.421875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "value": 42.0,
+        "display_text": "42",
+        "numeral_frame": 60,
+        "numeral_progress": 1.0,
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "counter",
+        "progress": 1.0,
+        "sound_event": "graphic.counter"
+      }
+    },
+    {
+      "component": "timeline_bar",
+      "box": [
+        1190,
+        1534,
+        527,
+        277
+      ],
+      "sha256": "350c921d25b4bc8cdfe3e7e0679a617ddc8dd1a58c34f3cbbe98f11891b9b67c",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "START",
+            "box": [
+              24,
+              124,
+              160,
+              129
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "START",
+                "index": 0,
+                "box": [
+                  53.6015625,
+                  53.5,
+                  106.3984375,
+                  75.5
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "BUILD",
+            "box": [
+              184,
+              124,
+              160,
+              129
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "BUILD",
+                "index": 0,
+                "box": [
+                  53.5703125,
+                  53.5,
+                  106.4296875,
+                  75.5
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "SHARE",
+            "box": [
+              343,
+              124,
+              160,
+              129
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "SHARE",
+                "index": 0,
+                "box": [
+                  51.3125,
+                  53.5,
+                  108.6875,
+                  75.5
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "event_positions": [
+          0.0,
+          0.5,
+          1.0
+        ],
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "timeline_bar",
+        "progress": 1.0,
+        "sound_event": "graphic.timeline_bar"
+      }
+    },
+    {
+      "component": "comparison_split",
+      "box": [
+        84,
+        1877,
+        527,
+        277
+      ],
+      "sha256": "3d4019a8627278099f394279bc08b33a4f0092519271689961cdb90c133db55b",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "BEFORE",
+            "box": [
+              24,
+              24,
+              228,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "BEFORE",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  71.171875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "12",
+            "box": [
+              24,
+              66,
+              228,
+              187
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+            "font_size": 56,
+            "words": [
+              {
+                "text": "12",
+                "index": 0,
+                "box": [
+                  88.078125,
+                  55.0,
+                  139.921875,
+                  132.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "AFTER",
+            "box": [
+              276,
+              24,
+              228,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "AFTER",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  57.65625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "42",
+            "box": [
+              276,
+              66,
+              228,
+              187
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+            "font_size": 56,
+            "words": [
+              {
+                "text": "42",
+                "index": 0,
+                "box": [
+                  88.078125,
+                  55.0,
+                  139.921875,
+                  132.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "comparison_split",
+        "progress": 1.0,
+        "sound_event": "graphic.comparison_split"
+      }
+    },
+    {
+      "component": "lower_third",
+      "box": [
+        637,
+        1877,
+        527,
+        277
+      ],
+      "sha256": "ff067dd4b1ed75ec034be589b5518ecd040290024ff229d8b77a8dbc29850b84",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "Alex Morgan",
+            "box": [
+              24,
+              24,
+              479,
+              191
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "Alex",
+                "index": 0,
+                "box": [
+                  3.0,
+                  76.0,
+                  64.765625,
+                  115.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "Morgan",
+                "index": 1,
+                "box": [
+                  72.953125,
+                  76.0,
+                  181.984375,
+                  115.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "Fictional project coordinator",
+            "box": [
+              24,
+              223,
+              479,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "Fictional",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  70.59375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "project",
+                "index": 1,
+                "box": [
+                  75.203125,
+                  4.0,
+                  130.53125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "coordinator",
+                "index": 2,
+                "box": [
+                  135.140625,
+                  4.0,
+                  226.625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "lower_third",
+        "progress": 1.0,
+        "sound_event": "graphic.lower_third"
+      }
+    },
+    {
+      "component": "data_chart",
+      "box": [
+        1190,
+        1877,
+        527,
+        277
+      ],
+      "sha256": "585dee7a85689a14679a7cdfb0b19f847f261173d71ee9d89c3299bc2be91120",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "SHARED OUTPUT / INDEX",
+            "box": [
+              24,
+              24,
+              479,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "SHARED",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  74.0625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "OUTPUT",
+                "index": 1,
+                "box": [
+                  78.671875,
+                  4.0,
+                  151.609375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "/",
+                "index": 2,
+                "box": [
+                  156.21875,
+                  4.0,
+                  164.359375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "INDEX",
+                "index": 3,
+                "box": [
+                  168.96875,
+                  4.0,
+                  223.53125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "12",
+            "box": [
+              24,
+              155,
+              160,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "12",
+                "index": 0,
+                "box": [
+                  69.5625,
+                  4.0,
+                  90.4375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "A",
+            "box": [
+              24,
+              223,
+              160,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "A",
+                "index": 0,
+                "box": [
+                  73.90625,
+                  4.0,
+                  86.09375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "28",
+            "box": [
+              184,
+              116,
+              160,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "28",
+                "index": 0,
+                "box": [
+                  69.5625,
+                  4.0,
+                  90.4375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "B",
+            "box": [
+              184,
+              223,
+              160,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "B",
+                "index": 0,
+                "box": [
+                  74.1796875,
+                  4.0,
+                  85.8203125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "42",
+            "box": [
+              343,
+              82,
+              160,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "42",
+                "index": 0,
+                "box": [
+                  69.5625,
+                  4.0,
+                  90.4375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "C",
+            "box": [
+              343,
+              223,
+              160,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "C",
+                "index": 0,
+                "box": [
+                  73.984375,
+                  4.0,
+                  86.015625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "values": [
+          12.0,
+          28.0,
+          42.0
+        ],
+        "baseline": 0,
+        "maximum": 50.0,
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "data_chart",
+        "progress": 1.0,
+        "sound_event": "graphic.data_chart"
+      }
+    },
+    {
+      "component": "chapter_card",
+      "box": [
+        84,
+        2220,
+        527,
+        277
+      ],
+      "sha256": "abc592c7cc33687ac66ed164b9d91a11258d7bd5b1017a9058b4e976076cda51",
+      "source_metadata": {
+        "text_regions": [
+          {
+            "text": "CHAPTER",
+            "box": [
+              24,
+              24,
+              381,
+              63
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "CHAPTER",
+                "index": 0,
+                "box": [
+                  3.0,
+                  20.5,
+                  84.078125,
+                  42.5
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "02",
+            "box": [
+              417,
+              24,
+              86,
+              63
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+            "font_size": 40,
+            "words": [
+              {
+                "text": "02",
+                "index": 0,
+                "box": [
+                  45.96875,
+                  4.0,
+                  83.0,
+                  59.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "Turning point",
+            "box": [
+              24,
+              107,
+              479,
+              108
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "Turning",
+                "index": 0,
+                "box": [
+                  3.0,
+                  31.5,
+                  98.0,
+                  76.5
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "point",
+                "index": 1,
+                "box": [
+                  105.90625,
+                  31.5,
+                  171.9375,
+                  76.5
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "One decision. A wider effect.",
+            "box": [
+              24,
+              223,
+              479,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "One",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  36.765625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "decision.",
+                "index": 1,
+                "box": [
+                  41.375,
+                  4.0,
+                  110.46875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "A",
+                "index": 2,
+                "box": [
+                  115.078125,
+                  4.0,
+                  127.265625,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "wider",
+                "index": 3,
+                "box": [
+                  131.875,
+                  4.0,
+                  176.453125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "effect.",
+                "index": 4,
+                "box": [
+                  181.0625,
+                  4.0,
+                  230.953125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "chapter_number": "02",
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "chapter_card",
+        "progress": 1.0,
+        "sound_event": "graphic.chapter_card"
+      }
+    },
+    {
+      "component": "title_sting",
+      "box": [
+        637,
+        2220,
+        527,
+        277
+      ],
+      "sha256": "a60558d6ea97ae78b6afb79e7de62ebf3dee92fbaf1d578a0a5da10366650456",
+      "source_metadata": {
+        "logo_source": {
+          "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/logos/logo-05c1bdeb3725.svg",
+          "sha256": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+          "renderer": "local FFmpeg/librsvg",
+          "font_text_allowed": false,
+          "panel_box": [
+            24,
+            69,
+            139,
+            139
+          ],
+          "mark_box": [
+            49,
+            94,
+            89,
+            89
+          ],
+          "opacity": 1.0
+        },
+        "text_regions": [
+          {
+            "text": "A shared future",
+            "box": [
+              181,
+              24,
+              322,
+              173
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "A",
+                "index": 0,
+                "box": [
+                  3.0,
+                  64.0,
+                  20.09375,
+                  109.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "shared",
+                "index": 1,
+                "box": [
+                  28.0,
+                  64.0,
+                  112.5,
+                  109.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "future",
+                "index": 2,
+                "box": [
+                  120.40625,
+                  64.0,
+                  198.28125,
+                  109.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "An original fictional film.",
+            "box": [
+              181,
+              215,
+              322,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "An",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  25.203125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "original",
+                "index": 1,
+                "box": [
+                  29.8125,
+                  4.0,
+                  87.796875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "fictional",
+                "index": 2,
+                "box": [
+                  92.40625,
+                  4.0,
+                  155.859375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "film.",
+                "index": 3,
+                "box": [
+                  160.46875,
+                  4.0,
+                  194.09375,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "title_system": {
+          "kind": "title_sting",
+          "exact_logo_present": true,
+          "logo_policy": "Exact profile vector, unchanged RGB; material, placement and opacity are procedural. No mark is reconstructed from text."
+        },
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "title_sting",
+        "progress": 1.0,
+        "sound_event": "graphic.title_sting"
+      }
+    },
+    {
+      "component": "end_card",
+      "box": [
+        1190,
+        2220,
+        527,
+        277
+      ],
+      "sha256": "8ba3e5a411ea9add6dd81126b4ed525cf731d6be63380b564fea41b9b8098bdd",
+      "source_metadata": {
+        "logo_source": {
+          "path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/logos/logo-05c1bdeb3725.svg",
+          "sha256": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+          "renderer": "local FFmpeg/librsvg",
+          "font_text_allowed": false,
+          "panel_box": [
+            24,
+            69,
+            139,
+            139
+          ],
+          "mark_box": [
+            49,
+            94,
+            89,
+            89
+          ],
+          "opacity": 1.0
+        },
+        "text_regions": [
+          {
+            "text": "Keep the future open",
+            "box": [
+              181,
+              24,
+              322,
+              169
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+            "font_size": 32,
+            "words": [
+              {
+                "text": "Keep",
+                "index": 0,
+                "box": [
+                  3.0,
+                  62.0,
+                  64.5625,
+                  107.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "the",
+                "index": 1,
+                "box": [
+                  72.46875,
+                  62.0,
+                  113.78125,
+                  107.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "future",
+                "index": 2,
+                "box": [
+                  121.6875,
+                  62.0,
+                  199.5625,
+                  107.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "open",
+                "index": 3,
+                "box": [
+                  207.46875,
+                  62.0,
+                  270.09375,
+                  107.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          },
+          {
+            "text": "Explore the project",
+            "box": [
+              181,
+              223,
+              322,
+              30
+            ],
+            "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "font_size": 18,
+            "words": [
+              {
+                "text": "Explore",
+                "index": 0,
+                "box": [
+                  3.0,
+                  4.0,
+                  62.578125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "the",
+                "index": 1,
+                "box": [
+                  67.1875,
+                  4.0,
+                  93.1875,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              },
+              {
+                "text": "project",
+                "index": 2,
+                "box": [
+                  97.796875,
+                  4.0,
+                  153.125,
+                  26.0
+                ],
+                "visible": true,
+                "highlighted": false,
+                "start_frame": null,
+                "end_frame": null
+              }
+            ]
+          }
+        ],
+        "title_system": {
+          "kind": "end_card",
+          "exact_logo_present": true,
+          "logo_policy": "Exact profile vector, unchanged RGB; material, placement and opacity are procedural. No mark is reconstructed from text."
+        },
+        "profile_skin": {
+          "paper_color": "#ECECD7",
+          "color": "#10140A",
+          "accent": "#DBFF00",
+          "font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+          "label_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+          "numeral_font": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+          "paper_kind": "newsprint",
+          "surface": "metal",
+          "edge": "torn",
+          "grain_character": "coarse",
+          "line_width": 5,
+          "corner_radius": 0,
+          "icon_style": "solid"
+        },
+        "profile_motion": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "profile_sound": {
+          "genre": "electronic documentary score",
+          "instruments": [
+            "pulse synthesizer",
+            "filtered bass",
+            "electronic percussion"
+          ],
+          "timbre": "digital",
+          "reverb_space": "tight room",
+          "bpm": 140,
+          "voice_gain_db": 0,
+          "music_gain_db": -18,
+          "sfx_gain_db": -7,
+          "ambience_gain_db": -25,
+          "sfx_brightness": 0.85,
+          "sfx_pitch": 1.2,
+          "reverb_delay_ms": 22,
+          "reverb_decay": 0.1,
+          "score_density": 0.65,
+          "sting_notes": [
+            0,
+            12,
+            7,
+            15
+          ],
+          "rhythm_division": 2,
+          "sfx_parameters": {
+            "paper_rustle": {
+              "brightness": 0.8
+            },
+            "mechanical_click": {
+              "frequency": 2400
+            }
+          }
+        },
+        "sound_scope": "Sound identity for this component's placement-map cues; PCM is rendered by the shared sound pipeline.",
+        "graphic_contrast": {
+          "accent_preserved": "#DBFF00",
+          "ink_casing": true,
+          "threshold": 3,
+          "casing_color": "#10140A"
+        },
+        "component": "end_card",
+        "progress": 1.0,
+        "sound_event": "graphic.end_card"
+      }
+    }
+  ],
+  "type_regions": [
+    {
+      "text": "DOCUMENTARY GRADE  /  BRAND LOOK STUDY",
+      "box": [
+        84,
+        64,
+        1632,
+        45
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 23
+    },
+    {
+      "text": "Voltcrate",
+      "box": [
+        84,
+        124,
+        1632,
+        138
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+      "font_size": 96
+    },
+    {
+      "text": "One craft standard. A complete visual and sonic identity from this brand.",
+      "box": [
+        84,
+        270,
+        1632,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 28
+    },
+    {
+      "text": "01   PALETTE / BEFORE + AFTER GRADE",
+      "box": [
+        84,
+        370,
+        1632,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+      "font_size": 29
+    },
+    {
+      "text": "base",
+      "box": [
+        84,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#0D0F0E",
+      "box": [
+        84,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "ink",
+      "box": [
+        291,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#F4F2DB",
+      "box": [
+        291,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "accent 01",
+      "box": [
+        498,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#DBFF00",
+      "box": [
+        498,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "accent 02",
+      "box": [
+        705,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#FF2BA6",
+      "box": [
+        705,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "warning",
+      "box": [
+        912,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#FF5D45",
+      "box": [
+        912,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "paper",
+      "box": [
+        1119,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#ECECD7",
+      "box": [
+        1119,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "paper ink",
+      "box": [
+        1326,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#10140A",
+      "box": [
+        1326,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "accent ink",
+      "box": [
+        1533,
+        435,
+        181,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 19
+    },
+    {
+      "text": "#10140A",
+      "box": [
+        1533,
+        642,
+        181,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "Top: original  ·  Bottom: numeric grade  ·  Original brand colours: max ΔE76 0.70 / limit 6",
+      "box": [
+        84,
+        695,
+        1632,
+        45
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 22
+    },
+    {
+      "text": "02   EXACT LOCAL TYPOGRAPHY",
+      "box": [
+        84,
+        765,
+        1632,
+        52
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+      "font_size": 29
+    },
+    {
+      "text": "DISPLAY / Open Sans Condensed",
+      "box": [
+        84,
+        835,
+        527,
+        45
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 20
+    },
+    {
+      "text": "Aa. Story takes shape.",
+      "box": [
+        84,
+        887,
+        527,
+        85
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+      "font_size": 48
+    },
+    {
+      "text": "Apache-2.0 · actual supplied font file",
+      "box": [
+        84,
+        979,
+        527,
+        38
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "TEXT / Lato",
+      "box": [
+        637,
+        835,
+        527,
+        45
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 20
+    },
+    {
+      "text": "Details make the story.",
+      "box": [
+        637,
+        887,
+        527,
+        85
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 48
+    },
+    {
+      "text": "OFL-1.1 · actual supplied font file",
+      "box": [
+        637,
+        979,
+        527,
+        38
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "NUMERALS / Open Sans Condensed",
+      "box": [
+        1190,
+        835,
+        527,
+        45
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 20
+    },
+    {
+      "text": "0123456789",
+      "box": [
+        1190,
+        887,
+        527,
+        85
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+      "font_size": 48
+    },
+    {
+      "text": "Apache-2.0 · actual supplied font file",
+      "box": [
+        1190,
+        979,
+        527,
+        38
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "03   INFORMATION COMPONENTS / SAME CONTENT, BRAND SKIN",
+      "box": [
+        84,
+        1068,
+        1632,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+      "font_size": 29
+    },
+    {
+      "text": "01  DOCUMENT CALLOUT",
+      "box": [
+        84,
+        1143,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "02  NEWSPAPER HEADLINE",
+      "box": [
+        637,
+        1143,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "03  QUOTE CARD",
+      "box": [
+        1190,
+        1143,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "04  MAP ROUTE",
+      "box": [
+        84,
+        1486,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "05  COUNTER",
+      "box": [
+        637,
+        1486,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "06  TIMELINE BAR",
+      "box": [
+        1190,
+        1486,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "07  COMPARISON SPLIT",
+      "box": [
+        84,
+        1829,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "08  LOWER THIRD",
+      "box": [
+        637,
+        1829,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "09  DATA CHART",
+      "box": [
+        1190,
+        1829,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "10  CHAPTER CARD",
+      "box": [
+        84,
+        2172,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "11  TITLE STING",
+      "box": [
+        637,
+        2172,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "12  END CARD",
+      "box": [
+        1190,
+        2172,
+        527,
+        40
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "04   MATERIAL + PACKAGING",
+      "box": [
+        84,
+        2531,
+        1632,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+      "font_size": 29
+    },
+    {
+      "text": "newsprint / metal / torn edge / coarse grain",
+      "box": [
+        84,
+        2736,
+        760,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 22
+    },
+    {
+      "text": "MOTION  out cubic · speed 1.45 · overshoot 0.08",
+      "box": [
+        84,
+        2793,
+        780,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 20
+    },
+    {
+      "text": "SOUND  electronic documentary score / digital / tight room / 140 BPM",
+      "box": [
+        84,
+        2850,
+        780,
+        55
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 20
+    },
+    {
+      "text": "THUMBNAIL MOCK / THREE WORDS",
+      "box": [
+        1076,
+        2957,
+        640,
+        34
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    },
+    {
+      "text": "Review the look before production. This board does not certify editorial quality or human approval.",
+      "box": [
+        84,
+        2978,
+        920,
+        44
+      ],
+      "font_path": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "font_size": 18
+    }
+  ],
+  "thumbnail_sha256": "19f88172c3ccb47d1e0e866efba28f4953c80a9fd9b65a63ef2cdeecd418a84e",
+  "approval": "pending_human_review",
+  "scope": "Components and thumbnail use the real profile finishing stack. Swatch comparison isolates numeric grade. The board is not an approval record.",
+  "output": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/brand_look/0cdbd4e56ce65c13449f/attempt-a9d1rs3u/direction/brand_board.png",
+  "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d"
+}

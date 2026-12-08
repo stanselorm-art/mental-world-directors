@@ -1,0 +1,155 @@
+{
+  "schema": "documentary-demo-showcase/1",
+  "status": "extracted_only",
+  "source": {
+    "movie": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/finish/8bc77dd6deb21328adfc/attempt-lftdf5cf/film.mp4",
+    "movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+    "ledger": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/projects/voltcrate/pipeline-work/ledger/1b71cb1e2be4e5b684a4/attempt-adabajhm/shot-ledger.json",
+    "ledger_sha256": "cf260d692daa15116949e9787ab0a1c7300c4656b77d4349658e1a5e35485d64"
+  },
+  "fps": "24",
+  "total_frames": 1444,
+  "native_size": [
+    1920,
+    1080
+  ],
+  "requested_frames": [
+    20,
+    204,
+    240,
+    638,
+    810,
+    1000,
+    1427
+  ],
+  "decoded_frames": 1444,
+  "frames": [
+    {
+      "frame": 20,
+      "path": "frame_000020.png",
+      "sha256": "232c985bb1bf966d489ea09fdb62a6be9d2f2efc4415a89175d8644af56ecad4",
+      "size_bytes": 2334676,
+      "width": 1920,
+      "height": 1080,
+      "pts": 10240
+    },
+    {
+      "frame": 204,
+      "path": "frame_000204.png",
+      "sha256": "60aba1de71e6ede616b4d34fb52dd290c6fa5855ae3ee2e0b38548b1660e1619",
+      "size_bytes": 2545586,
+      "width": 1920,
+      "height": 1080,
+      "pts": 104448
+    },
+    {
+      "frame": 240,
+      "path": "frame_000240.png",
+      "sha256": "421fa0712eb7a9d443bbd6430eaceb7e3c72c6445db852fe6b7ba9a50b18bff3",
+      "size_bytes": 2467229,
+      "width": 1920,
+      "height": 1080,
+      "pts": 122880
+    },
+    {
+      "frame": 638,
+      "path": "frame_000638.png",
+      "sha256": "a7cfe4453a489a31af2778d7b0113a884f609ec07e68136011a000fdcabe4edb",
+      "size_bytes": 2572192,
+      "width": 1920,
+      "height": 1080,
+      "pts": 326656
+    },
+    {
+      "frame": 810,
+      "path": "frame_000810.png",
+      "sha256": "5939303ae79236ae781428277edab8530062c73d41fc311218f21ccf3bf61c6c",
+      "size_bytes": 2474451,
+      "width": 1920,
+      "height": 1080,
+      "pts": 414720
+    },
+    {
+      "frame": 1000,
+      "path": "frame_001000.png",
+      "sha256": "8576eebfeeb5637c1845a7e7deb7451bc2728a6db009d0f96b733e2e0bd25be9",
+      "size_bytes": 2327619,
+      "width": 1920,
+      "height": 1080,
+      "pts": 512000
+    },
+    {
+      "frame": 1427,
+      "path": "frame_001427.png",
+      "sha256": "f49ffcbaf1f1989ee6b631e938e5a175617e8d7a50648772d836c6b0e38103a0",
+      "size_bytes": 2452770,
+      "width": 1920,
+      "height": 1080,
+      "pts": 730624
+    }
+  ],
+  "context": {
+    "project_state_sha256": "2790ee44e8f06256946a5ccd404c86fc34955d3130df2e3b9352a8b2aee9ffed",
+    "profile_sha256": "ff20e16319d002557c0c9ff18394ee978db460cf4ee4e67718a4932e0597b69b"
+  },
+  "method": "Fresh full sequential decode of the final movie; select(n), exact PTS audit, no seek, crop, scale or re-render",
+  "scope": "Verified files and measurements do not establish visual, listening, factual or artistic acceptance.",
+  "output": "/workspace/scratch/4442db1c0c13/render-work/main-7a5a4ff/brand-comparison/right",
+  "evidence": [
+    {
+      "path": "commands.json",
+      "sha256": "25fe90116b8b3dc7f02f013e7290784ab33ecce0a8088f56afb74fb8b4e3efbd",
+      "size_bytes": 1295
+    },
+    {
+      "path": "decode-audit.json",
+      "sha256": "12aaf1cd55b81ded393413aba186e2b274b89dbc04e0c636b03377cce332e1d8",
+      "size_bytes": 127135
+    },
+    {
+      "path": "decode.log",
+      "sha256": "25609f53538cedc4367a462af5281bb350148f0bca72d8da2c67dca65ad9121a",
+      "size_bytes": 411685
+    },
+    {
+      "path": "frame_000020.png",
+      "sha256": "232c985bb1bf966d489ea09fdb62a6be9d2f2efc4415a89175d8644af56ecad4",
+      "size_bytes": 2334676
+    },
+    {
+      "path": "frame_000204.png",
+      "sha256": "60aba1de71e6ede616b4d34fb52dd290c6fa5855ae3ee2e0b38548b1660e1619",
+      "size_bytes": 2545586
+    },
+    {
+      "path": "frame_000240.png",
+      "sha256": "421fa0712eb7a9d443bbd6430eaceb7e3c72c6445db852fe6b7ba9a50b18bff3",
+      "size_bytes": 2467229
+    },
+    {
+      "path": "frame_000638.png",
+      "sha256": "a7cfe4453a489a31af2778d7b0113a884f609ec07e68136011a000fdcabe4edb",
+      "size_bytes": 2572192
+    },
+    {
+      "path": "frame_000810.png",
+      "sha256": "5939303ae79236ae781428277edab8530062c73d41fc311218f21ccf3bf61c6c",
+      "size_bytes": 2474451
+    },
+    {
+      "path": "frame_001000.png",
+      "sha256": "8576eebfeeb5637c1845a7e7deb7451bc2728a6db009d0f96b733e2e0bd25be9",
+      "size_bytes": 2327619
+    },
+    {
+      "path": "frame_001427.png",
+      "sha256": "f49ffcbaf1f1989ee6b631e938e5a175617e8d7a50648772d836c6b0e38103a0",
+      "size_bytes": 2452770
+    },
+    {
+      "path": "probe.json",
+      "sha256": "798f4ddeb10c8cb2074da9c44e87ebec38d574e7afc090af2cfa49eacf95b75a",
+      "size_bytes": 2905
+    }
+  ]
+}

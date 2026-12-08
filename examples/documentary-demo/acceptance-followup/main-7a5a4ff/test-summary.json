@@ -1,0 +1,17 @@
+{
+  "schema": "documentary-publication-test-records/1",
+  "reports": [
+    {
+      "path": "tests/01-summary.json",
+      "sha256": "d848d25eefcb4c940e44ac2ebe344a50a30f6f7dc619c95309f7f982231d8fdd",
+      "size_bytes": 4177,
+      "recognized_summary": {
+        "tests": 63,
+        "skipped": 0,
+        "suites": 5
+      },
+      "scope": "Exact original test record. Counts from distinct reports are not summed because their test selections may overlap."
+    }
+  ],
+  "scope": "Technical regression evidence only. Original source references and limitations remain in each exact copied record."
+}

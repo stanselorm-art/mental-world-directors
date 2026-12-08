@@ -1,0 +1,23 @@
+{
+  "schema": "documentary-execution-tuning/1",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "source_changed": false,
+  "workers": 4,
+  "environment": {
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1"
+  },
+  "reason": "Avoid nine OpenBLAS threads per process competing across four renderer workers. One actual representative-frame raw RGB check matched; no full-film equivalence claim.",
+  "prior_run_stop": "Intentional SIGINT after a completed bounded render checkpoint; preserve the original interrupted execution receipt.",
+  "state_at_restart": {
+    "status": "incomplete",
+    "revision": 46,
+    "next_stage": "render",
+    "render_progress": {
+      "completed_frames": 84,
+      "total_frames": 1444,
+      "stop_reason": "time_budget"
+    }
+  }
+}

@@ -1,0 +1,850 @@
+{
+  "schema": "documentary-compact-navigation-files/1",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "671fa137772fd135030c0e7e4c7646520ee738d289fc02921b247850f992a83f",
+      "size_bytes": 10363,
+      "origin": "explicit_derived_summary"
+    },
+    {
+      "path": "SOURCE_NOTES.md",
+      "sha256": "daff7328a2809f9f6f1e7d0441adb0bc5928b145bbeb42e950cd8eac158da93e",
+      "size_bytes": 2113,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "brand-comparison-preview.jpg",
+      "sha256": "cd66fe902aabc4c7e7f40f31491f759c68f8f016cdc3683f545afd6358d64fb1",
+      "size_bytes": 134198,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "brand_comparison.jpg",
+      "conversion_manifest": "comparison-preview-manifest.json"
+    },
+    {
+      "path": "brand_comparison.json",
+      "sha256": "b827b64a78ce7d750005ee27a3dbd9adb97cff6ee5fd4a393bf6bad8cd8e9f1f",
+      "size_bytes": 5278,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "compact-edition.json",
+      "sha256": "a970b4ea5c4c41d15ca6b7d2c0487472a4129bded79e6868a69b62847df3d0c4",
+      "size_bytes": 2288,
+      "origin": "explicit_derived_summary"
+    },
+    {
+      "path": "comparison-preview-manifest.json",
+      "sha256": "efbce123358a4eeaf913a78311c2f731802f6297e6439cda7a0bdad856e02250",
+      "size_bytes": 3032,
+      "origin": "exact_preview_manifest_bytes"
+    },
+    {
+      "path": "comparison-relocation.json",
+      "sha256": "806747fbcfc0b3e14c57ab4796c2af5337793d8212eedac833f18f1fef2bde6f",
+      "size_bytes": 3798,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "execution/01-execution-thread-settings.json",
+      "sha256": "6bfc3dc0f1805e4565b3d885483b5db3ed01730ea5bf4c068d9908dd40039265",
+      "size_bytes": 818,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "execution/02-execution-storage-settings.json",
+      "sha256": "1205d56d8c118406627bda514d544c5c594365da4a32232efd7f80f9aaf5555a",
+      "size_bytes": 1465,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "execution/03-execution-voltcrate-workers.json",
+      "sha256": "e577b783d8cf280081caf313e41696bf4d3d46ac5367c831ebff856679bc9a50",
+      "size_bytes": 1281,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "execution/04-execution-voltcrate-workers-4.json",
+      "sha256": "ddfea9931e5b4c5bef0d34d3399674b1a405f2be73c2e2e15d0fd84d8409902b",
+      "size_bytes": 976,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "execution/05-recovery-receipt.json",
+      "sha256": "f754b8e3f4dfe036d086eb79a8c6f1f06c299b36cf3800e5175977256e4b5f1d",
+      "size_bytes": 16027,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "execution/06-execution-inactive-attempt-relocation.json",
+      "sha256": "95c4c17c52b90db7f0e70d749bae2a0e6f5d4d8a258b88557a3696916c7e6936",
+      "size_bytes": 2754,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "execution/07-execution-final-test-logs.json",
+      "sha256": "f6281f48e30857ddb6053f93901f6cd4d9e1da2341f610a9080d07686ed754a1",
+      "size_bytes": 13673,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "execution/08-execution-northvale-still-inspection.json",
+      "sha256": "a2e54f09c9f652bce20e4b93bc212162a6d2134a1250951b667fff9a0d88d679",
+      "size_bytes": 9335,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "execution/09-execution-voltcrate-still-inspection.json",
+      "sha256": "a7dc024f37f1ccd8ec6d7115cabfa408866dbbba6728e425a7259fef6c8b8865",
+      "size_bytes": 10703,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "external-artifacts.json",
+      "sha256": "79ce2e0370db8cf39aa2ae778ef1d163007deca259c1c6c8f500fa2f722677c3",
+      "size_bytes": 8779,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "full-publication-files.json",
+      "sha256": "a9f59677ae21a570d160243cdc75e25d10d6aaf7745639a64889d5122cdf7d78",
+      "size_bytes": 27174,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "native-assets.json",
+      "sha256": "944ddc7fd6737dc67d8e0bdfeca79771771e161cf0f41fd1de6e893e2fec9a63",
+      "size_bytes": 16940,
+      "origin": "explicit_derived_summary"
+    },
+    {
+      "path": "northvale/DOWNLOADS.md",
+      "sha256": "8cd79048a009315223bd5d3048eca31fa5b0d6ff7fc10a14a2a127369130d558",
+      "size_bytes": 4419,
+      "origin": "exact_saved_download_catalogue_bytes"
+    },
+    {
+      "path": "northvale/brand_board.json",
+      "sha256": "491a6b5c8b7cc6f4751a7b97cd361048dabc465a69ab18e22bcd2efb537d8f26",
+      "size_bytes": 115838,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/brand_board.png",
+      "sha256": "e57d9c1dd5d07816d54a65060aeb501cec36390eb86d810558746522c481ea18",
+      "size_bytes": 3287973,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/encode.json",
+      "sha256": "24c4c4b9a7706cc63554441d17c83ac02397e9282027be7bfca2323888dbebc4",
+      "size_bytes": 7912,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/flyer-preview.jpg",
+      "sha256": "479bcb2464a32706226b919fa4dc8a9fa1e3d333884c74785580bc046a5b256d",
+      "size_bytes": 143688,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "northvale/flyer-4x5.png",
+      "conversion_manifest": "northvale/navigation-preview-manifest.json"
+    },
+    {
+      "path": "northvale/frames/frame-000020-preview.jpg",
+      "sha256": "d9b7e7d901b9a761e4b24753b12304b73bd43ff9bb3d29834e0d94e13d1ec7fe",
+      "size_bytes": 74084,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "northvale/frames/frame_000020.png",
+      "conversion_manifest": "northvale/navigation-preview-manifest.json"
+    },
+    {
+      "path": "northvale/frames/frame-000204-preview.jpg",
+      "sha256": "4027bb0352c5ef903a31845842087d59a98e5880c22815afa8ec6aca2a599db0",
+      "size_bytes": 95519,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "northvale/frames/frame_000204.png",
+      "conversion_manifest": "northvale/navigation-preview-manifest.json"
+    },
+    {
+      "path": "northvale/frames/frame-000240-preview.jpg",
+      "sha256": "e7e18c65ecc8fdc76691035b36279518ebdbd5c8020092d83ee25693ea93cb54",
+      "size_bytes": 86861,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "northvale/frames/frame_000240.png",
+      "conversion_manifest": "northvale/navigation-preview-manifest.json"
+    },
+    {
+      "path": "northvale/frames/frame-000638-preview.jpg",
+      "sha256": "54ef237b565143015b6bc38910c1d211415203f2967885d993b2d4b6e9b3e91a",
+      "size_bytes": 91794,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "northvale/frames/frame_000638.png",
+      "conversion_manifest": "northvale/navigation-preview-manifest.json"
+    },
+    {
+      "path": "northvale/frames/frame-000810-preview.jpg",
+      "sha256": "c9f224c3161f0c634400b31be4b2f41777c617fdbcca5582f15d4d7c95a2d57a",
+      "size_bytes": 84468,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "northvale/frames/frame_000810.png",
+      "conversion_manifest": "northvale/navigation-preview-manifest.json"
+    },
+    {
+      "path": "northvale/frames/frame-001000-preview.jpg",
+      "sha256": "fe5fdfd182c015327935aa6e59c48939a904e826bb55ce3ac89e6d41aae1cc30",
+      "size_bytes": 77070,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "northvale/frames/frame_001000.png",
+      "conversion_manifest": "northvale/navigation-preview-manifest.json"
+    },
+    {
+      "path": "northvale/frames/frame-001427-preview.jpg",
+      "sha256": "f17477d44602c713008ef9cc4fad7aecbd30d3b09f2a259504cbaba808c1820a",
+      "size_bytes": 91801,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "northvale/frames/frame_001427.png",
+      "conversion_manifest": "northvale/navigation-preview-manifest.json"
+    },
+    {
+      "path": "northvale/frames/index.json",
+      "sha256": "fc1ffd00c476145840f452da308b5c0f71674e39f35d0feb322985eb7f671505",
+      "size_bytes": 4805,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/fonts/display-4b4576484f8e.ttf",
+      "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+      "size_bytes": 150624,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/fonts/display-84881a969454-LICENSE.txt",
+      "sha256": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca",
+      "size_bytes": 5614,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/fonts/numerals-4b4576484f8e.ttf",
+      "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+      "size_bytes": 150624,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/fonts/numerals-84881a969454-LICENSE.txt",
+      "sha256": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca",
+      "size_bytes": 5614,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/fonts/text-1e6ccc54aa0b-LICENSE.txt",
+      "sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+      "size_bytes": 5157,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+      "size_bytes": 657212,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/grade/brand_grade.cube",
+      "sha256": "acd85213be10d4a868ea8e4e52b07397caf8e675b934761e3cf2eb58cf326b38",
+      "size_bytes": 177017,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/grade/brand_grade.json",
+      "sha256": "6ff4a65af61205ea32cb0d5c5ab75e435d7b920209edb63e3cf3dfe473204d44",
+      "size_bytes": 14345,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/grade/brand_grade.png",
+      "sha256": "89d290308d84b52b44a080212ff66abab6ee5668fff982255b805ee4caa442de",
+      "size_bytes": 62464,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/logos/logo-63503dd39c73.svg",
+      "sha256": "63503dd39c732421404ae2c441905c0b3aad8ded113e8515ce10adbfc358f32e",
+      "size_bytes": 223,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/logos/logo-8bc215939e96-LICENSE.txt",
+      "sha256": "8bc215939e966abfca7d3369d3b310db4d3900e28f459cbe01970b054d3bd9de",
+      "size_bytes": 622,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/sources/brand-kit.json",
+      "sha256": "67dcda5c25e5c296b43c4db7c2bc31484176b41181b3b088a6c15a5b97889f98",
+      "size_bytes": 3139,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.assets/sources/font-catalog.json",
+      "sha256": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5",
+      "size_bytes": 3766,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/look_profile.json",
+      "sha256": "ea2ceab7d023454c49afba13f1e78808b56d31d71b6c9c5fef31c3d7461faafb",
+      "size_bytes": 160181,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/loudness.json",
+      "sha256": "59327359b4d961ec6ba9dba161a2c27c73229ef1d421db5ae50d76b4cd7a7b9f",
+      "size_bytes": 312,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/loudness.log",
+      "sha256": "b382777b221ec1c22663c4eb32bf6d042cd6478190e0f5204111465cff68cc4f",
+      "size_bytes": 1845,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/navigation-preview-manifest.json",
+      "sha256": "aa3e7793528c206ec5e5acb43a82b6a1b6b55e0655dc178dfba1cb8d2c3dd23f",
+      "size_bytes": 16630,
+      "origin": "exact_preview_manifest_bytes"
+    },
+    {
+      "path": "northvale/offline/01-northvale-offline-deliver-04.json",
+      "sha256": "92f07cc363cf9890a6044bde3c99a99ab621776119655150789273d6f96ced79",
+      "size_bytes": 2234,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/offline/02-northvale-offline-finish-01.json",
+      "sha256": "6da652f22de26720e303658414621e5272546c87a51d59c0ec3579655b8cda6e",
+      "size_bytes": 2002,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/offline/03-northvale-offline-finish-02.json",
+      "sha256": "6da652f22de26720e303658414621e5272546c87a51d59c0ec3579655b8cda6e",
+      "size_bytes": 2002,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/offline/04-northvale-offline-finish-03.json",
+      "sha256": "359ca2f7ab5415602392601289f721f356aee109341653c5eed16c6c52d76c9f",
+      "size_bytes": 2265,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/packaging-SOURCE_NOTES.md",
+      "sha256": "db0a450993f62c028869f260ab523e24d869730ffeaed2b6cc23c26e8a5e3039",
+      "size_bytes": 1613,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/packaging-report.json",
+      "sha256": "d536aab2f9fc654abafee1a89a248240b0b0cf1f226e6d38914f77393455044f",
+      "size_bytes": 16139,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/project-summary.json",
+      "sha256": "ef55d9cf3a1b3bb93b080a06b3d4c22fd99b10b619c887215a9840f83e9fdf7e",
+      "size_bytes": 10477,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/self-score.json",
+      "sha256": "3acb707572977ce99282221a00c9f2c46a95c83a06b27c628f9eca22bf8d6fea",
+      "size_bytes": 4273,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/thumbnail-168x94.png",
+      "sha256": "457356d73e365646a58e7b1249667825628ff13d2c8dfdef1505b2a060d9ae57",
+      "size_bytes": 20857,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "northvale/thumbnail-preview.jpg",
+      "sha256": "5d115f8a104867d329629025b841241539a1f19e17e8cb7e4d6cf217767ed694",
+      "size_bytes": 119878,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "northvale/thumbnail.png",
+      "conversion_manifest": "northvale/navigation-preview-manifest.json"
+    },
+    {
+      "path": "preview-provenance/build_compact_publication.py",
+      "sha256": "277d74c519bd05d6c0c73a482e19fdfd3a61d2d237fb6fc9534296eb11b4e495",
+      "size_bytes": 25133,
+      "origin": "exact_compact_assembly_source_bytes"
+    },
+    {
+      "path": "preview-provenance/build_navigation_previews.py",
+      "sha256": "19a7e1fdaad705395a6fd018c2c374a02764719fbe16ed6f0c2fb3bfbda8c2d4",
+      "size_bytes": 7678,
+      "origin": "exact_preview_provenance_bytes"
+    },
+    {
+      "path": "preview-provenance/comparison-spec.json",
+      "sha256": "07835f1842f3b2ebda631da3995b337a4f75375a58507fdbdc1cc0b9868c5033",
+      "size_bytes": 887,
+      "origin": "exact_preview_provenance_bytes"
+    },
+    {
+      "path": "preview-provenance/northvale-spec.json",
+      "sha256": "3ca28771fa8036cc0e08b17330d1d69d843c2534c727dcaa64ffc5be070fbbd0",
+      "size_bytes": 3244,
+      "origin": "exact_preview_provenance_bytes"
+    },
+    {
+      "path": "preview-provenance/voltcrate-spec.json",
+      "sha256": "08a8010bf11f2b652ab3a376aff51056269902d6fa250af4f4048742fa01c5de",
+      "size_bytes": 4181,
+      "origin": "exact_preview_provenance_bytes"
+    },
+    {
+      "path": "results.json",
+      "sha256": "251ac643d6751ce5d46c1a25ab0c22d192dc69a7aedb712e1b08ff027ea4eb3b",
+      "size_bytes": 37245,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "source-inventory.json",
+      "sha256": "ba901862994b6c7ea933ba8a2a22b4ec45e0564ed7e2c74a54f09999c6d99693",
+      "size_bytes": 27553,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "source-revision.json",
+      "sha256": "aecd5fae9f6bb44ae6bf895b5464da1895887509f4560172b3ee818cfd550869",
+      "size_bytes": 15842,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "test-summary.json",
+      "sha256": "448f34e2bca9ab0efe6425878856fcd481641a85769d714f5d7241efaa1e5e9d",
+      "size_bytes": 601,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "tests/01-summary.json",
+      "sha256": "d848d25eefcb4c940e44ac2ebe344a50a30f6f7dc619c95309f7f982231d8fdd",
+      "size_bytes": 4177,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/DOWNLOADS.md",
+      "sha256": "c25dff6903ffb98616c13d3a0c82b7ea85ddb1411c17abff25a60587fc4ac25b",
+      "size_bytes": 7155,
+      "origin": "exact_saved_download_catalogue_bytes"
+    },
+    {
+      "path": "voltcrate/brand_board.json",
+      "sha256": "1974a0583db0bc29e19d7f375d9b2370b87bbae6231f6cdd2be0eeebb1902372",
+      "size_bytes": 115935,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/brand_board.png",
+      "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+      "size_bytes": 4374088,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/encode.json",
+      "sha256": "60d6c04c8846b29a7b27a1d29271e772e733e683df378c33b858e4a813dcccec",
+      "size_bytes": 7913,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/flyer-preview.jpg",
+      "sha256": "6fc75d90a2bbb3fe0b08811b7c0c6d94aa2b6be3820495be0d5b041a7d4db5f7",
+      "size_bytes": 147082,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "voltcrate/flyer-4x5.png",
+      "conversion_manifest": "voltcrate/navigation-preview-manifest.json"
+    },
+    {
+      "path": "voltcrate/frames/frame-000020-preview.jpg",
+      "sha256": "1e62feee9b91333d6f9cad009e313851b1f64baaa72685b751d0dac2322624a3",
+      "size_bytes": 125791,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "voltcrate/frames/frame_000020.png",
+      "conversion_manifest": "voltcrate/navigation-preview-manifest.json"
+    },
+    {
+      "path": "voltcrate/frames/frame-000204-preview.jpg",
+      "sha256": "ceedb34ecd7a72ed0e3361d5fe59006c4dcb11882b8cf13891ed8740157ab129",
+      "size_bytes": 89971,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "voltcrate/frames/frame_000204.png",
+      "conversion_manifest": "voltcrate/navigation-preview-manifest.json"
+    },
+    {
+      "path": "voltcrate/frames/frame-000240-preview.jpg",
+      "sha256": "15b12970b51b07211ebb4c315fa6ccaaa7a5cda496de4cc5f247f29bbfe48237",
+      "size_bytes": 146625,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "voltcrate/frames/frame_000240.png",
+      "conversion_manifest": "voltcrate/navigation-preview-manifest.json"
+    },
+    {
+      "path": "voltcrate/frames/frame-000638-preview.jpg",
+      "sha256": "739e9b4ca8e43c38e57aa1340bbc839f189926758411d8724a900862d028fc0c",
+      "size_bytes": 144916,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "voltcrate/frames/frame_000638.png",
+      "conversion_manifest": "voltcrate/navigation-preview-manifest.json"
+    },
+    {
+      "path": "voltcrate/frames/frame-000810-preview.jpg",
+      "sha256": "17f2385ca4096da85c057f71943d6e5de6daf5417058561e5561abfc95e0baca",
+      "size_bytes": 148389,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "voltcrate/frames/frame_000810.png",
+      "conversion_manifest": "voltcrate/navigation-preview-manifest.json"
+    },
+    {
+      "path": "voltcrate/frames/frame-001000-preview.jpg",
+      "sha256": "05c1b075d9bdbd38f0d33b16cd56af17b66b5d1f6cdc3dc34fd8434902125bc1",
+      "size_bytes": 129293,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "voltcrate/frames/frame_001000.png",
+      "conversion_manifest": "voltcrate/navigation-preview-manifest.json"
+    },
+    {
+      "path": "voltcrate/frames/frame-001427-preview.jpg",
+      "sha256": "7af01bdf28976bd2f33838eb60988f47d0ad18f441da8d5b3a2da52c3ac72da4",
+      "size_bytes": 91925,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "voltcrate/frames/frame_001427.png",
+      "conversion_manifest": "voltcrate/navigation-preview-manifest.json"
+    },
+    {
+      "path": "voltcrate/frames/index.json",
+      "sha256": "7dfb4d3cfbcbb95fe6951f9d9036c1bf9f04e991cc1841f6677343716100240a",
+      "size_bytes": 4806,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/fonts/display-3ea7a58a137e-LICENSE.txt",
+      "sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+      "size_bytes": 12426,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/fonts/display-a859a4380187.ttf",
+      "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+      "size_bytes": 264372,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/fonts/numerals-3ea7a58a137e-LICENSE.txt",
+      "sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+      "size_bytes": 12426,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+      "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+      "size_bytes": 264372,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/fonts/text-1e6ccc54aa0b-LICENSE.txt",
+      "sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+      "size_bytes": 5157,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/fonts/text-6f6940be0835.ttf",
+      "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+      "size_bytes": 657212,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/grade/brand_grade.cube",
+      "sha256": "968eddf67c4080d09ce794490967e8cc9da83b6cdcc0aba6bbf816c66b4a0fd1",
+      "size_bytes": 177017,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/grade/brand_grade.json",
+      "sha256": "74443eed5f7ef38ba2e42aad1f470aad66e9a93f8a7d7066f4318e92fe3f971c",
+      "size_bytes": 14567,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/grade/brand_grade.png",
+      "sha256": "8a457cdc0c1c7f042aca796b1bdec4a045c00cf8065e8bc93c63d136d177f27b",
+      "size_bytes": 61791,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/logos/logo-05c1bdeb3725.svg",
+      "sha256": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+      "size_bytes": 237,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/logos/logo-32f9fae301cd-LICENSE.txt",
+      "sha256": "32f9fae301cd61cfb785f7456e669e85aa067682fb5868911e0ba101a5916390",
+      "size_bytes": 622,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/sources/brand-kit.json",
+      "sha256": "451f4895d3195a6326f9d035fa4fbf141ef9a09ff735e13aeec5eb8a71656589",
+      "size_bytes": 3256,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.assets/sources/font-catalog.json",
+      "sha256": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5",
+      "size_bytes": 3766,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/look_profile.json",
+      "sha256": "ff20e16319d002557c0c9ff18394ee978db460cf4ee4e67718a4932e0597b69b",
+      "size_bytes": 163867,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/loudness.json",
+      "sha256": "9e2cb019103a4906e01effc148d6fb860f0c47ec8e5399155111fb5b56b14da1",
+      "size_bytes": 298,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/loudness.log",
+      "sha256": "1eae640398daa879157a1c4aef0f78dc94cee2ece647dc14fdbc12c89b20635c",
+      "size_bytes": 1845,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/navigation-preview-manifest.json",
+      "sha256": "3ecf61fab618853585446575f8721d169accd22a6dadbda4781b54a4d04c9e71",
+      "size_bytes": 17477,
+      "origin": "exact_preview_manifest_bytes"
+    },
+    {
+      "path": "voltcrate/offline/01-voltcrate-offline-deliver-05.json",
+      "sha256": "aa0b36c775b7a588996fca8a719112127ad4d646f1c3ca578f047964f136cc44",
+      "size_bytes": 2234,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/02-voltcrate-offline-finish-02.json",
+      "sha256": "2d3ed1c8bf7c87017d4136eb54af219a84bad57d4521db3a44afea75202d74fd",
+      "size_bytes": 2002,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/03-voltcrate-offline-finish-03.json",
+      "sha256": "94acf37c985e2f17949db6956debe2251e5ea43f7bc211d8a39f09ca068ed362",
+      "size_bytes": 2002,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/04-voltcrate-offline-finish-04.json",
+      "sha256": "5bb34a829e91557f7823a48983f6bac0eae6b6d2150533cb2868e03705f9f27f",
+      "size_bytes": 2283,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/05-voltcrate-offline-pass-001.json",
+      "sha256": "522542bf4a230dc0be827c70b54ccb0b6fce2f9217a850ba5c825a249069f742",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/06-voltcrate-offline-pass-002.json",
+      "sha256": "179104d015c5fe4c1a742f23c93f14e7da7b381cf8695cacdadb2c973b2cec57",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/07-voltcrate-offline-pass-003.json",
+      "sha256": "b24b727ff263f74f2c66a02196bef8abc04b0e8eb1089ef0afda3ba802c7bc12",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/08-voltcrate-offline-pass-004.json",
+      "sha256": "a55177b2f20fbda66e836518d84e581e692bb4c5d529c95113c2f0ec15b9b0d7",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/09-voltcrate-offline-pass-005.json",
+      "sha256": "b128d012247be7e45af39888d29cb6ff9b6bd18ed65877fc7199d34e9282b9b5",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/10-voltcrate-offline-pass-006.json",
+      "sha256": "cade429ebc021effae0edf6e6d83f6efd71bb21a43058c77b62b28737a428ccb",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/11-voltcrate-offline-pass-007.json",
+      "sha256": "0bb468ebb4995321d3d16ac546b13ff5e4d0d127e353e27805eb12163adfca1d",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/12-voltcrate-offline-pass-008.json",
+      "sha256": "19d7df38658bb0a07cbb589c1222404750825b82d23ee5f0a87a72374e8745a0",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/13-voltcrate-offline-pass-009.json",
+      "sha256": "84c17ac6249674e062e09d131634002707edaf217aab348aa6abd3c6d92f1192",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/14-voltcrate-offline-pass-010.json",
+      "sha256": "63b3b7c9e725db821b8463871fbdbf4e10b1225a670bf4960909caf760de9a57",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/15-voltcrate-offline-pass-011.json",
+      "sha256": "06e07d464060a66eab7adb2c29e4c018f8d2c8a09ed25547e946426d28c8f910",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/16-voltcrate-offline-pass-012.json",
+      "sha256": "246a45525fbc776db8d75e43031e413d54ad36062b71e5bd319b1e26171b7e54",
+      "size_bytes": 2230,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/17-voltcrate-offline-pass-013.json",
+      "sha256": "fc99eef83fe8c8854d86eb421f82de8e13ef220b62fdfc2b9c0d1847a557c9f4",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/18-voltcrate-offline-pass-014.json",
+      "sha256": "5210bc4364b8e35c0cb32a3e8c4175c6b02a2ece27a69732bd84782619a04df6",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/19-voltcrate-offline-pass-015.json",
+      "sha256": "57ec6f0089450da3bc7bb77efa6d8bf4da274e23dac71041531374cfe4117d57",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/20-voltcrate-offline-pass-016.json",
+      "sha256": "4afefd4893989c20c16558ff6d5d5d23f237a56c098eb71c4ebb5ef77414f288",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/21-voltcrate-offline-pass-017.json",
+      "sha256": "b0637c09e534b593bc2c12929cc0997fa005c911c3c5775c2b0ddcb5ae69de97",
+      "size_bytes": 2231,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/22-voltcrate-offline-pass-018.json",
+      "sha256": "e146a2e7812ea54e08cf19eb69c36b881b118ccb6dc3eb9911a4259b69ca3233",
+      "size_bytes": 2233,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/23-voltcrate-offline-pass-019.json",
+      "sha256": "3d926273f1e51f3656d18aa87519b8abe47608ddcfb7dcdc0de5f4d74057afd9",
+      "size_bytes": 2231,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/24-voltcrate-offline-pass-020.json",
+      "sha256": "d723a4cf3f941fa3b0daf874690e2c2a52993e495cc1e502f60ed909226080cb",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/25-voltcrate-offline-pass-021.json",
+      "sha256": "dd082384be7bcda227ce6ccc7404cd327153bedb6bc3b7d91e6fc39b0cda87b0",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/26-voltcrate-offline-pass-022.json",
+      "sha256": "70e9cc890697851d520231e71f2167fe899dae84be354e8cda2c742ab64ba8b8",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/27-voltcrate-offline-pass-023.json",
+      "sha256": "009090579cd96828ff83803cb2ef935311a9acf3c23cb681b65a2475f6f5e669",
+      "size_bytes": 2232,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/28-voltcrate-offline-pass-024.json",
+      "sha256": "6d24fdc25a8c0fd1c7d455eef5d94f6f97a0181c96d3b498dab1f1e77099681a",
+      "size_bytes": 2223,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/offline/29-voltcrate-offline-styleframes-01.json",
+      "sha256": "3649e941fd56e6eace92d1f2f98e037beceded3c29f11bac91c5a4576c2d3067",
+      "size_bytes": 2268,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/packaging-SOURCE_NOTES.md",
+      "sha256": "78f1e0f2d7ef530ceba5a963645076e08ff48cab80546fb64c2de2507f51db7b",
+      "size_bytes": 1665,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/packaging-report.json",
+      "sha256": "723ee744ad24d6129b24ac9601b516898aa696af23fb245108ae7d874963d27c",
+      "size_bytes": 16497,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/project-summary.json",
+      "sha256": "447df080528ad0b770408c900f38aeb0c3719704011df84af3f3c31b2180c979",
+      "size_bytes": 10479,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/self-score.json",
+      "sha256": "922659971e601c3b0a478cebebdcbfd0bb8a4a6016aae5720753c8b81b6c91cf",
+      "size_bytes": 4273,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/thumbnail-168x94.png",
+      "sha256": "87c045834c1929d614682ac85bac5c125e27680f6a82e410695f1cd455f2a3f0",
+      "size_bytes": 25727,
+      "origin": "exact_full_publication_bytes"
+    },
+    {
+      "path": "voltcrate/thumbnail-preview.jpg",
+      "sha256": "b3c8ee6263568bab59cc3db38a5e5de9d12470a5c77cbe2e1dd6b9576a88b63f",
+      "size_bytes": 91471,
+      "origin": "lossy_JPEG_display_derivative",
+      "native_source": "voltcrate/thumbnail.png",
+      "conversion_manifest": "voltcrate/navigation-preview-manifest.json"
+    }
+  ],
+  "scope": "Every file in this compact edition except this inventory. Exact copies, lossy display derivatives and explicit summaries are distinguished.",
+  "notice": "JPEG previews are lossy display derivatives for navigation. Original native images and unchanged full evidence are in the linked proof ZIP. Technical verification and sampled still inspection do not establish continuous playback, listening, factual accuracy or full-film artistic acceptance."
+}

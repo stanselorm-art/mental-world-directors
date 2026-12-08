@@ -1,0 +1,76 @@
+{
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "brand": "voltcrate",
+  "images": [
+    {
+      "source": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/deliver/a2e44845b335ad063fef/attempt-v0960n72/packaging/thumbnail.png",
+      "source_sha256": "5a013ec92d840591a56761cd52c83bbebb09d97cdbcd3093e86c3aa361fb3a2a",
+      "kind": "thumbnail",
+      "filename": "thumbnail-preview.jpg",
+      "reuse_preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate-packaging/thumbnail-preview.jpg",
+        "sha256": "b3c8ee6263568bab59cc3db38a5e5de9d12470a5c77cbe2e1dd6b9576a88b63f",
+        "manifest": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate-packaging/thumbnail-reuse-manifest.json"
+      }
+    },
+    {
+      "source": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/pipeline-work/deliver/a2e44845b335ad063fef/attempt-v0960n72/packaging/flyer.png",
+      "source_sha256": "8e8def8d78d21c6d98283218c12f254a35fd554329d4340ef3e03ab2d2f2bbe1",
+      "kind": "flyer",
+      "filename": "flyer-preview.jpg",
+      "reuse_preview": {
+        "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate-packaging/flyer-preview.jpg",
+        "sha256": "6fc75d90a2bbb3fe0b08811b7c0c6d94aa2b6be3820495be0d5b041a7d4db5f7",
+        "manifest": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/github-previews/voltcrate-packaging/flyer-reuse-manifest.json"
+      }
+    },
+    {
+      "source": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000020.png",
+      "source_sha256": "232c985bb1bf966d489ea09fdb62a6be9d2f2efc4415a89175d8644af56ecad4",
+      "kind": "frame",
+      "filename": "frame-000020-preview.jpg"
+    },
+    {
+      "source": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000204.png",
+      "source_sha256": "60aba1de71e6ede616b4d34fb52dd290c6fa5855ae3ee2e0b38548b1660e1619",
+      "kind": "frame",
+      "filename": "frame-000204-preview.jpg"
+    },
+    {
+      "source": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000240.png",
+      "source_sha256": "421fa0712eb7a9d443bbd6430eaceb7e3c72c6445db852fe6b7ba9a50b18bff3",
+      "kind": "frame",
+      "filename": "frame-000240-preview.jpg"
+    },
+    {
+      "source": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000638.png",
+      "source_sha256": "a7cfe4453a489a31af2778d7b0113a884f609ec07e68136011a000fdcabe4edb",
+      "kind": "frame",
+      "filename": "frame-000638-preview.jpg"
+    },
+    {
+      "source": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_000810.png",
+      "source_sha256": "5939303ae79236ae781428277edab8530062c73d41fc311218f21ccf3bf61c6c",
+      "kind": "frame",
+      "filename": "frame-000810-preview.jpg"
+    },
+    {
+      "source": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_001000.png",
+      "source_sha256": "8576eebfeeb5637c1845a7e7deb7451bc2728a6db009d0f96b733e2e0bd25be9",
+      "kind": "frame",
+      "filename": "frame-001000-preview.jpg"
+    },
+    {
+      "source": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/frame_001427.png",
+      "source_sha256": "f49ffcbaf1f1989ee6b631e938e5a175617e8d7a50648772d836c6b0e38103a0",
+      "kind": "frame",
+      "filename": "frame-001427-preview.jpg"
+    }
+  ],
+  "showcase_index": {
+    "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/voltcrate-showcase/index.json",
+    "sha256": "10a7b0df9b2190da1a5fca991ad8282460c82fcf939f5177133b1780e16318b4",
+    "source_movie_sha256": "e92c1d4bec3eb654ede30108cb75f296b62ebdc67e0af89189e728d9d7acb084",
+    "scope": "Verified files and measurements do not establish visual, listening, factual or artistic acceptance."
+  }
+}

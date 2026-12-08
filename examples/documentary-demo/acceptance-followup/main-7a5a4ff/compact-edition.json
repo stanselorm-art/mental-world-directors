@@ -1,0 +1,50 @@
+{
+  "schema": "documentary-compact-navigation-edition/1",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "created_utc": "2026-12-08T22:05:12.428472+00:00",
+  "full_proof_bundle": {
+    "path": "/workspace/scratch/4442db1c0c13/deliverables/Documentary_Main_7a5a4ff_Proofs.zip",
+    "sha256": "7641ab985c7aadfce5535d86ce3589345e1fb25b4c1d42988c1b00cdadcf9e61",
+    "size_bytes": 49651607,
+    "library_url": "https://chatgpt.com/library?file_id=libfile_fde3_f-4cc7fd1bce508191877a129a4c222043_fab16917a1e881918218253bdf7fb8cf&account_id=personal",
+    "library_file_id": "libfile_fde3_f-4cc7fd1bce508191877a129a4c222043_fab16917a1e881918218253bdf7fb8cf",
+    "member_prefix": "",
+    "file_count": 122,
+    "verified": "Every original member reread against exact full-proof inventory"
+  },
+  "full_inventory": {
+    "path": "full-publication-files.json",
+    "sha256": "a9f59677ae21a570d160243cdc75e25d10d6aaf7745639a64889d5122cdf7d78",
+    "size_bytes": 27174
+  },
+  "preview_manifests": [
+    {
+      "path": "northvale/navigation-preview-manifest.json",
+      "sha256": "aa3e7793528c206ec5e5acb43a82b6a1b6b55e0655dc178dfba1cb8d2c3dd23f",
+      "size_bytes": 16630
+    },
+    {
+      "path": "voltcrate/navigation-preview-manifest.json",
+      "sha256": "3ecf61fab618853585446575f8721d169accd22a6dadbda4781b54a4d04c9e71",
+      "size_bytes": 17477
+    },
+    {
+      "path": "comparison-preview-manifest.json",
+      "sha256": "efbce123358a4eeaf913a78311c2f731802f6297e6439cda7a0bdad856e02250",
+      "size_bytes": 3032
+    }
+  ],
+  "helper": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/build_compact_publication.py",
+    "sha256": "277d74c519bd05d6c0c73a482e19fdfd3a61d2d237fb6fc9534296eb11b4e495",
+    "size_bytes": 25133
+  },
+  "exact_original_images_retained": [
+    "northvale/brand_board.png",
+    "voltcrate/brand_board.png",
+    "northvale/thumbnail-168x94.png",
+    "voltcrate/thumbnail-168x94.png"
+  ],
+  "substituted_native_images": 19,
+  "scope": "JPEG previews are lossy display derivatives for navigation. Original native images and unchanged full evidence are in the linked proof ZIP. Technical verification and sampled still inspection do not establish continuous playback, listening, factual accuracy or full-film artistic acceptance."
+}

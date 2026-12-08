@@ -1,0 +1,19 @@
+{
+  "schema": "documentary-execution-options/1",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "brand": "voltcrate",
+  "previous_workers": 2,
+  "workers": 4,
+  "reason": "Larger backing storage is verified, and observed available memory allows four local workers. The other project had no render-file updates for over36minutes at the last observation; this is not a claim that its process was stopped.",
+  "normal_configuration_change": true,
+  "sequence_and_render_restart_expected": true,
+  "prior_attempts_retained": true,
+  "prior_render_frames_reused": false,
+  "interrupted_sessions_exit_codes": [
+    130,
+    130
+  ],
+  "previous_receipt_status": "restrictions_verified",
+  "previous_receipt_has_final_audit": false,
+  "interruption_note": "The tool interrupted the worker and waiting follow-up sessions. Their original receipt/state files are preserved verbatim; the standard Pipeline will handle invalidation and history without editing state."
+}

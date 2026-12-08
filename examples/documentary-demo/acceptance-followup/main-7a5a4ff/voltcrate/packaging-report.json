@@ -1,0 +1,475 @@
+{
+  "schema": "documentary-packaging/1",
+  "status": "rendered_review_required",
+  "quality_pass": null,
+  "profile_sha256": "ff20e16319d002557c0c9ff18394ee978db460cf4ee4e67718a4932e0597b69b",
+  "thumbnail_sha256": "5a013ec92d840591a56761cd52c83bbebb09d97cdbcd3093e86c3aa361fb3a2a",
+  "flyer_sha256": "8e8def8d78d21c6d98283218c12f254a35fd554329d4340ef3e03ab2d2f2bbe1",
+  "brand": {
+    "name": "Voltcrate",
+    "fictional": true,
+    "archetypes": [
+      "Outlaw",
+      "Hero",
+      "Jester"
+    ],
+    "worlds": [
+      "X-Punk"
+    ],
+    "journey": null,
+    "logo": {
+      "path": "look_profile.assets/logos/logo-05c1bdeb3725.svg",
+      "sha256": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+      "license": "LicenseRef-Original-Project",
+      "license_path": "look_profile.assets/logos/logo-32f9fae301cd-LICENSE.txt",
+      "license_sha256": "32f9fae301cd61cfb785f7456e669e85aa067682fb5868911e0ba101a5916390",
+      "source": "Original procedural vector authored for this fictional repository demonstration; no external mark or artwork used"
+    },
+    "identity_source": "kit"
+  },
+  "concepts": [
+    {
+      "id": "hidden-cost",
+      "headline": "THE HIDDEN COST",
+      "proposition": "The hidden cost behind a simple delivery promise",
+      "composition": "hero_right",
+      "image": "thumbnail-hidden-cost.png",
+      "preview": "thumbnail-hidden-cost-168x94.png",
+      "source": "thumbnail-hidden-cost.svg",
+      "manifest": "thumbnail-hidden-cost.json",
+      "checks": "thumbnail-hidden-cost-check.json",
+      "check_status": "valid",
+      "mechanism": {
+        "kind": "concealed_receipt",
+        "directional_offset_px": 10.0,
+        "motion_source": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "data_claim": "Symbolic relationship only; no axes, measurements or quantitative claim"
+      },
+      "image_sha256": "5a013ec92d840591a56761cd52c83bbebb09d97cdbcd3093e86c3aa361fb3a2a",
+      "preview_sha256": "87c045834c1929d614682ac85bac5c125e27680f6a82e410695f1cd455f2a3f0",
+      "manual_review_required": true
+    },
+    {
+      "id": "broken-promise",
+      "headline": "ONE BROKEN PROMISE",
+      "proposition": "One missed promise can undermine the whole company",
+      "composition": "hero_left",
+      "image": "thumbnail-broken-promise.png",
+      "preview": "thumbnail-broken-promise-168x94.png",
+      "source": "thumbnail-broken-promise.svg",
+      "manifest": "thumbnail-broken-promise.json",
+      "checks": "thumbnail-broken-promise-check.json",
+      "check_status": "valid",
+      "mechanism": {
+        "kind": "broken_connection",
+        "directional_offset_px": 10.0,
+        "motion_source": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "data_claim": "Symbolic relationship only; no axes, measurements or quantitative claim"
+      },
+      "image_sha256": "598ca8ca461635af9e127bef75da6594177d99f70beb15d9b380eb3717187019",
+      "preview_sha256": "bcbf8a1d2e94d1d6368276419db45348b0447fdce730bbb877995b1684b019d4",
+      "manual_review_required": true
+    },
+    {
+      "id": "success-hides",
+      "headline": "WHAT SUCCESS HIDES",
+      "proposition": "A successful-looking metric conceals customer harm",
+      "composition": "hero_center",
+      "image": "thumbnail-success-hides.png",
+      "preview": "thumbnail-success-hides-168x94.png",
+      "source": "thumbnail-success-hides.svg",
+      "manifest": "thumbnail-success-hides.json",
+      "checks": "thumbnail-success-hides-check.json",
+      "check_status": "valid",
+      "mechanism": {
+        "kind": "obscured_growth",
+        "directional_offset_px": 10.0,
+        "motion_source": {
+          "easing": "ease_out_cubic",
+          "overshoot": 0.08,
+          "speed": 1.45,
+          "highlight_style": "box",
+          "transition_seconds": 0.3
+        },
+        "data_claim": "Symbolic relationship only; no axes, measurements or quantitative claim"
+      },
+      "image_sha256": "14010aa9e27423e7db26b23fbab8628a2149247153df5be819ac75bd7252e018",
+      "preview_sha256": "4d67278291f2f902dcff8597bbdbcdfda939c64998b2f9fdb361b3a4893b1b23",
+      "manual_review_required": true
+    }
+  ],
+  "recommended_concept": "hidden-cost",
+  "recommendation": "The authored brief selects this proposition: The hidden cost behind a simple delivery promise. A receipt emerges from beneath the hero, exposing a consequence hidden by the outward promise.",
+  "outputs": {
+    "thumbnail": "thumbnail.png",
+    "thumbnail_preview": "thumbnail-168x94.png",
+    "thumbnail_source": "thumbnail.svg",
+    "flyer": "flyer.png",
+    "flyer_source": "flyer.svg",
+    "flyer_manifest": "flyer-layout.json",
+    "flyer_checks": "flyer-check.json",
+    "concepts_contact_sheet": "concepts-contact-sheet.jpg",
+    "concepts_small": "concepts-168x94.png",
+    "profile": "direction/look_profile.json",
+    "brief": "brief.json",
+    "source_notes": "SOURCE_NOTES.md",
+    "packaging_report": "package-report.json"
+  },
+  "flyer_checks": {
+    "status": "passed",
+    "errors": [],
+    "warnings": []
+  },
+  "brand_settings": {
+    "palette": {
+      "base": "#0D0F0E",
+      "ink": "#F4F2DB",
+      "primary_accent": "#DBFF00",
+      "secondary_accent": "#FF2BA6",
+      "warning": "#FF5D45",
+      "paper": "#ECECD7",
+      "paper_ink": "#10140A",
+      "accent_ink": "#10140A"
+    },
+    "fonts": {
+      "display": {
+        "path": "look_profile.assets/fonts/display-a859a4380187.ttf",
+        "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+        "license": "Apache-2.0",
+        "license_path": "look_profile.assets/fonts/display-3ea7a58a137e-LICENSE.txt",
+        "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+        "source": "Unmodified preinstalled font OpenSans-CondBold.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+        "family": "Open Sans Condensed",
+        "style": "Bold",
+        "font_version": "Version 1.11",
+        "copyright": "Digitized data copyright © 2010-2011, Google Corporation."
+      },
+      "text": {
+        "path": "look_profile.assets/fonts/text-6f6940be0835.ttf",
+        "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+        "license": "OFL-1.1",
+        "license_path": "look_profile.assets/fonts/text-1e6ccc54aa0b-LICENSE.txt",
+        "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+        "source": "Unmodified preinstalled font Lato-Regular.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+        "family": "Lato",
+        "style": "Regular",
+        "font_version": "Version 2.015; 2015-08-06; http://www.latofonts.com/",
+        "copyright": "Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL). "
+      },
+      "numerals": {
+        "path": "look_profile.assets/fonts/numerals-a859a4380187.ttf",
+        "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+        "license": "Apache-2.0",
+        "license_path": "look_profile.assets/fonts/numerals-3ea7a58a137e-LICENSE.txt",
+        "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+        "source": "Unmodified preinstalled font OpenSans-CondBold.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+        "family": "Open Sans Condensed",
+        "style": "Bold",
+        "font_version": "Version 1.11",
+        "copyright": "Digitized data copyright © 2010-2011, Google Corporation."
+      }
+    },
+    "textures": {
+      "paper_kind": "newsprint",
+      "surface": "metal",
+      "edge": "torn",
+      "grain_character": "coarse",
+      "strength": 0.075
+    },
+    "motion": {
+      "easing": "ease_out_cubic",
+      "overshoot": 0.08,
+      "speed": 1.45,
+      "highlight_style": "box",
+      "transition_seconds": 0.3
+    },
+    "sound": {
+      "genre": "electronic documentary score",
+      "instruments": [
+        "pulse synthesizer",
+        "filtered bass",
+        "electronic percussion"
+      ],
+      "timbre": "digital",
+      "reverb_space": "tight room",
+      "bpm": 140,
+      "voice_gain_db": 0,
+      "music_gain_db": -18,
+      "sfx_gain_db": -7,
+      "ambience_gain_db": -25,
+      "sfx_brightness": 0.85,
+      "sfx_pitch": 1.2,
+      "reverb_delay_ms": 22,
+      "reverb_decay": 0.1,
+      "score_density": 0.65,
+      "sting_notes": [
+        0,
+        12,
+        7,
+        15
+      ],
+      "rhythm_division": 2,
+      "sfx_parameters": {
+        "paper_rustle": {
+          "brightness": 0.8
+        },
+        "mechanical_click": {
+          "frequency": 2400
+        }
+      }
+    },
+    "thumbnail": {
+      "background_role": "base",
+      "text_role": "ink",
+      "accent_role": "primary_accent",
+      "hero_treatment": "metal_object",
+      "max_words": 4,
+      "display_weight": "heavy"
+    },
+    "finishing": {
+      "grade": {
+        "lift": [
+          -0.003968253968253954,
+          -0.003968253968253954,
+          -0.003968253968253954
+        ],
+        "gamma": [
+          1.0,
+          1.0,
+          1.0
+        ],
+        "gain": [
+          1.008,
+          1.008,
+          1.008
+        ],
+        "saturation": 1.005,
+        "shadow_tint": [
+          -1.4142117647058817e-05,
+          4.68141176470589e-06,
+          -4.730352941176464e-06
+        ],
+        "highlight_tint": [
+          1.4270117647058725e-05,
+          1.4270117647058725e-05,
+          -0.0001833769411764708
+        ]
+      },
+      "bloom": {
+        "threshold": 0.88,
+        "radius": 4,
+        "strength": 0.065
+      },
+      "halation": {
+        "radius": 4,
+        "strength": 0.035,
+        "color": "#DBFF00"
+      },
+      "vignette": {
+        "strength": 0.21,
+        "roundness": 1.65
+      },
+      "grain": {
+        "strength": 0.018,
+        "size": 1.3,
+        "luminance_weight": 0.7
+      },
+      "aberration_px": 0.35,
+      "light_leak": null,
+      "dust": {
+        "color": "#F4F2DB",
+        "strength": 1,
+        "opacity": 0.07,
+        "count": 18,
+        "velocity": [
+          0.08,
+          -0.12
+        ],
+        "radius": 2,
+        "blur": 0.35
+      },
+      "scratches": {
+        "color": "#F4F2DB",
+        "strength": 1,
+        "opacity": 0.045,
+        "count": 2,
+        "velocity": [
+          0.13,
+          0
+        ],
+        "width": 1,
+        "blur": 0
+      },
+      "sharpen": {
+        "radius": 0.7,
+        "percent": 15,
+        "threshold": 2
+      },
+      "denoise": 0,
+      "delivery_scale": 1
+    }
+  },
+  "static_scope": "Motion personality informs frozen directional geometry. Sound settings are retained as matching-film identity metadata; this still-only package generates no audio, timing schedule or shot formula.",
+  "hero": {
+    "original": {
+      "path": "assets/hero.png",
+      "sha256": "ab9856845ea4b6595d2c68c2f29ce0111511ac6a63569b6d460b6c20cc7b765d",
+      "bytes": 144542
+    },
+    "rights": {
+      "statement": "Original project artwork",
+      "source": "original_procedural",
+      "record_scope": "Supplied declarations; actual permission and depicted identity require review"
+    },
+    "color_handling": "Assumed sRGB; no source ICC profile",
+    "embedded_text_inventory": [],
+    "inventory_basis": "explicit author declaration",
+    "person_evidence": null,
+    "rights_archive": "Object hero source and rights declaration are bundled"
+  },
+  "craft": {
+    "depth_layers_minimum": 3,
+    "atmosphere_layers_minimum": 1,
+    "parallax": {
+      "background": [
+        0.3,
+        0.6
+      ],
+      "midground": 1,
+      "foreground": [
+        1.6,
+        2.5
+      ]
+    },
+    "eased_camera": true,
+    "motion_blur": {
+      "subframes": [
+        3,
+        5
+      ],
+      "shutter_frames": 0.5
+    },
+    "visual_change_seconds": [
+      2,
+      4
+    ],
+    "cuts_on_stressed_words": true,
+    "word_cue_tolerance_frames": 2,
+    "reading_time": {
+      "base_seconds": 0.25,
+      "seconds_per_word": 0.3
+    },
+    "safe_areas": {
+      "landscape": [
+        0.05,
+        0.05,
+        0.05,
+        0.05
+      ],
+      "portrait": [
+        0.075,
+        0.12,
+        0.075,
+        0.18
+      ],
+      "flyer": [
+        0.06,
+        0.08,
+        0.06,
+        0.08
+      ]
+    },
+    "contrast_minimum": 4.5,
+    "grade_delta_e_maximum": 6,
+    "finishing_order": [
+      "motion_blur",
+      "grade",
+      "bloom_halation",
+      "vignette",
+      "animated_grain",
+      "optional_world_effects",
+      "delivery_sharpen_denoise"
+    ],
+    "sfx_per_graphic_move_minimum": 1,
+    "loudness_lufs": -14,
+    "loudness_tolerance_lu": 1,
+    "true_peak_dbtp_maximum": -1,
+    "review_gates": [
+      "brand_board",
+      "script",
+      "style_frames",
+      "representative_sequence",
+      "all_shots_and_boundaries",
+      "picture_sound_delivery"
+    ],
+    "rubric_minimum": 4,
+    "rubric_unverified_is_pass": false,
+    "preserve_shot_formula": true,
+    "preserve_six_transition_meanings": true
+  },
+  "companion": {
+    "path": "/workspace/scratch/4442db1c0c13/mental-world-directors/skills/direct-mental-world-motion",
+    "modules": {
+      "profile": {
+        "path": "/workspace/scratch/4442db1c0c13/mental-world-directors/skills/direct-mental-world-motion/scripts/look_profile.py",
+        "sha256": "9e68c3f1cf9ee267e45183439832ffd20ed6af23553654102656857f9d265f7b"
+      },
+      "skin": {
+        "path": "/workspace/scratch/4442db1c0c13/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/profile_skin.py",
+        "sha256": "8ef91687c4464056a9afa62d8fc68a83ed5381fe3bc59fe0f5a4bc03a8cf6039"
+      },
+      "type": {
+        "path": "/workspace/scratch/4442db1c0c13/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/typography.py",
+        "sha256": "442d3cdcebfb3abb16f02d8fe9772224efffb302d7e5471c38c5c172b3965e8e"
+      },
+      "finish": {
+        "path": "/workspace/scratch/4442db1c0c13/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/finishing.py",
+        "sha256": "f38b17820029397141ab97a76e5ead48ba6c8d23a20d59ee54e5051de3c3a6f3"
+      },
+      "renderer": {
+        "path": "/workspace/scratch/4442db1c0c13/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "sha256": "841144afcbc49ce4d501be799698cbe8f4545e9a03ffdcb5f9a755c624052033"
+      },
+      "style": {
+        "path": "/workspace/scratch/4442db1c0c13/mental-world-directors/skills/direct-mental-world-motion/scripts/validate_style_mode.py",
+        "sha256": "7d6a7bf389af08f733de16a632ee8f4925e9ce48a6383452d3963bcc48442c42"
+      },
+      "metrics": {
+        "path": "/workspace/scratch/4442db1c0c13/mental-world-directors/skills/direct-mental-world-motion/scripts/quality_metrics.py",
+        "sha256": "171e7f4c526de5bc220d20327cb81284fce5332464ef6f5c51888270e9ce3ade"
+      }
+    }
+  },
+  "generator": {
+    "path": "/workspace/scratch/4442db1c0c13/mental-world-directors/skills/design-mental-world-flyers/scripts/make_thumbnail.py",
+    "sha256": "35f849d9ba9e989b1a602aa398768dd485b88d8e2859e32ed62ff31180a8e145"
+  },
+  "seed": 76103,
+  "manual_review": {
+    "status": "not_performed",
+    "required": [
+      "Read every saved 168×94 concept without zooming",
+      "Compare all three propositions and one-hero hierarchy",
+      "Inspect the native flyer, exact logo and all visible copy",
+      "Verify actual source rights and any factual claims"
+    ]
+  },
+  "editable_source": "Live SVG text, vector relationship geometry, separate original hero, exact logo vector, original fonts/notices, material planes and complete JSON brief. Deterministic finish is regenerated after edits; a PNG is not an editable document.",
+  "limits": [
+    "Numerical passes do not certify beauty, visual readability, ownership or audience response",
+    "SVG is the editable pre-finish composition; raster finishing is reproduced by the recorded shared code",
+    "Digital sRGB delivery only; no print profile or bleed was requested"
+  ]
+}

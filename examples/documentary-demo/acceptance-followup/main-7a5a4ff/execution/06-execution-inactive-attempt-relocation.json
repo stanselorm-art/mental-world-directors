@@ -1,0 +1,67 @@
+{
+  "schema": "documentary-inactive-attempt-relocation/1",
+  "source_commit": "7a5a4ffb29e61f1f4b4cb60330bd17248b05f0ef",
+  "created_utc": "2026-12-08T21:11:31.957074+00:00",
+  "status": "relocated_verified",
+  "plan": {
+    "path": "/workspace/scratch/4442db1c0c13/render-work/inactive-attempt-relocation-plan.json",
+    "sha256": "4b9089ee72f2e294db91b6a8033f1c150e74733f8cf1b90acd29bb430867822e",
+    "size_bytes": 437746,
+    "identity": {
+      "st_dev": 65040,
+      "st_ino": 418237,
+      "st_mode": 33060,
+      "st_nlink": 1,
+      "st_size": 437746,
+      "st_mtime_ns": 1796764088687194751,
+      "st_ctime_ns": 1796764088691194432
+    }
+  },
+  "copy_receipt": {
+    "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/execution-inactive-attempt-copy.json",
+    "sha256": "845669044453a14506944b7b6acebfa61a1f80b4c5e4d457e313678a979bcd26",
+    "size_bytes": 2144,
+    "identity": {
+      "st_dev": 65056,
+      "st_ino": 526018,
+      "st_mode": 33060,
+      "st_nlink": 1,
+      "st_size": 2144,
+      "st_mtime_ns": 1796764220374897094,
+      "st_ctime_ns": 1796764220374897094
+    }
+  },
+  "journal": {
+    "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/execution-inactive-attempt-relocation.json.progress.jsonl",
+    "sha256": "26da09b81503a9c932dd23cbac5f8c89fb0b9275b1ae022e28a5ac2c15d57265",
+    "size_bytes": 687732,
+    "identity": {
+      "st_dev": 65056,
+      "st_ino": 526019,
+      "st_mode": 33188,
+      "st_nlink": 1,
+      "st_size": 687732,
+      "st_mtime_ns": 1796764291949324683,
+      "st_ctime_ns": 1796764291949324683
+    }
+  },
+  "archive_root": "/workspace/scratch/4442db1c0c13/archived-inactive-attempts",
+  "files_removed_from_original_location": 393,
+  "preserved_file_bytes": 1239697306,
+  "free_before": 5935824896,
+  "free_after": 7160209408,
+  "state_after": {
+    "path": "/workspace/library-files/documentary-render-4442db1c0c13-main-7a5a4ff/projects/voltcrate/project_state.json",
+    "sha256": "91ada96fa1e3a8ed8dfbd1d8fb96ebace4bd12018c025e3e923df0f294151032",
+    "size_bytes": 683684,
+    "revision": 165,
+    "status": "running",
+    "config_sha256": "5eddec2817d4a77c608fb691638b81259c68eee3db9b89cb027efe4704b89162",
+    "active_workdirs": {
+      "sequence": "pipeline-work/sequence/8b385d44e31bea11140d/attempt-ggbs9lkj",
+      "render": "pipeline-work/render/fe249151baa6818bc43f/attempt-2ywoltau"
+    },
+    "candidate_matches_in_nonhistorical_state": 0
+  },
+  "scope": "Only exact invalidated attempt files were relocated. Every archived byte was verified before original removal. Active artifacts, project state, history, configuration and source were not modified by this helper. Active renderer state may independently advance."
+}
