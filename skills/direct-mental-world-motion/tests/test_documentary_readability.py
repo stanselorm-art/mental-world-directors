@@ -342,16 +342,37 @@ class DocumentaryReadabilityTests(unittest.TestCase):
         for brand, case in self.cases.items():
             with self.subTest(brand=brand):
                 profile = case["profile"]
-                repaired = art.prop("bicycle", profile, variant=7, cutout=True)
                 dark_profile = deepcopy(profile)
                 dark_profile["palette"]["ink"] = profile["palette"]["paper_ink"]
-                previous = art.prop("bicycle", dark_profile, variant=7, cutout=True)
-                delta = np.any(np.asarray(repaired)[..., :3] != np.asarray(previous)[..., :3], axis=2)
-                # The right-hand bike is exposed against the actual scene base;
-                # its wheels are clear of the foreground rider-count card.
-                delta[:, :round(repaired.width * .62)] = False
+                # Identify the ink before the source's spatial antialiasing.
+                # Promoting every changed output RGB value to opaque coverage
+                # incorrectly includes barely covered rim/spoke fringes.
+                studio = sys.modules["documentary_procedural_objects"].Studio
+                finish = studio.finish
+                native = []
+                def capture_native(instance):
+                    native.append(np.asarray(instance.image).copy())
+                    return finish(instance)
+                with mock.patch.object(studio, "finish", capture_native):
+                    repaired = art.prop("bicycle", profile, variant=7, cutout=True)
+                    previous = art.prop("bicycle", dark_profile, variant=7, cutout=True)
+                delta = np.any(native[0][..., :3] != native[1][..., :3], axis=2)
+                # The regression concerns the exposed rightmost wheel against
+                # the scene base. Derive its ellipse from bicycle() geometry.
+                # The former x > .62 region also sampled overlapping larger
+                # wheels over the market; removing the whole hero is not their
+                # adjacent backing. Do not claim that broader region passes.
+                offset, scale = .47, .51
+                cx = offset + .66 * scale
+                cy = .40 + (1 - scale) * .07 + .39 * scale
+                rx, ry = .13 * scale, .19 * scale
+                yy, xx = np.indices(delta.shape, dtype=np.float32)
+                wheel = (((xx / delta.shape[1] - cx) / rx) ** 2
+                         + ((yy / delta.shape[0] - cy) / ry) ** 2) <= 1
+                coverage = Image.fromarray(np.uint8(delta & wheel) * 255, "L")
+                coverage = coverage.resize(repaired.size, Image.Resampling.LANCZOS)
                 source = Image.new("RGBA", repaired.size, (255, 255, 255, 0))
-                source.putalpha(Image.fromarray(np.uint8(delta) * 255, "L"))
+                source.putalpha(coverage)
                 renderer = Renderer(case["scene"], case["root"])
                 shot = renderer.scene["shots"][7]
                 layer = next(layer for layer in shot["layers"] if layer["id"] == "hero")
@@ -368,6 +389,17 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                 contrast = pixel_contrast(self.finished(brand, 260),
                                           self.finished(brand, 260, hero=False), mask)
                 self.assertGreaterEqual(float(np.quantile(contrast, .01)), 3)
+                # The actual old dark-ink choice must still fail the same
+                # geometric samples and 3:1 gate after all final finishing.
+                old_path = self.root / (brand + "-original-dark-bicycle.png")
+                previous.save(old_path)
+                old_scene = deepcopy(case["scene"])
+                old_hero = next(layer for layer in old_scene["shots"][7]["layers"]
+                                if layer["id"] == "hero")
+                old_hero["path"] = str(old_path)
+                old_frame = np.asarray(Renderer(old_scene, case["root"]).render(260))
+                old_contrast = pixel_contrast(old_frame, self.finished(brand, 260, hero=False), mask)
+                self.assertLess(float(np.quantile(old_contrast, .01)), 3)
 
     def test_cutout_strokes_change_without_recolouring_paper_face_details(self):
         for brand, case in self.cases.items():
