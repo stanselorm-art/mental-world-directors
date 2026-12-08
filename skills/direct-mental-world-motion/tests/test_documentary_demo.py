@@ -1,8 +1,9 @@
 """Exercise the two real documentary looks against the unchanged craft gates.
 
 The fixture decodes its committed synthetic voice and authors all fifty scenes.
-Only two full-size frames are rendered here: exhaustive final-film visual and
-listening review belong to delivery, not to an automatic test's pass label.
+Native regression samples include negative controls for missing route copy and
+overlapping dissolve words. Exhaustive final-film visual and listening review
+belong to delivery, not to an automatic test's pass label.
 """
 from __future__ import annotations
 
@@ -198,6 +199,80 @@ class DocumentaryDemoIntegrationTests(unittest.TestCase):
                     actual = " ".join(region["text"] for region in metadata["text_regions"])
                     self.assertEqual(actual, case["records"][index]["visible_copy"])
                     self.assertNotEqual(actual, case["records"][index]["headline"])
+
+    def test_all_route_propositions_are_printed_and_get_real_reading_holds(self):
+        for name, case in self.brands.items():
+            renderer = Renderer(case["scene"], case["root"])
+            for index in (8, 29, 37, 41):
+                with self.subTest(brand=name, shot=index + 1):
+                    shot = renderer.scene["shots"][index]
+                    content = next(layer for layer in shot["layers"] if layer["id"] == "information")
+                    renderer.source(content, case["records"][index]["copy_start_frame"])
+                    key = hashlib.sha256(json.dumps(content, sort_keys=True).encode()).hexdigest()
+                    printed = [row["text"] for row in renderer.source_metadata[key]["metadata"]["text_regions"]]
+                    self.assertEqual(printed, [case["records"][index]["headline"]])
+                    hold = next(row for row in case["ledger"]["read_holds"] if row["id"] == shot["id"] + ":information")
+                    self.assertEqual(hold["text"], " ".join(printed))
+                    self.assertGreaterEqual(hold["end_frame"] - hold["start_frame"], plan_module.reading_frames(hold["text"]))
+
+    def test_dissolve_copy_clears_between_complete_shutter_intervals(self):
+        case = self.brands["northvale"]
+        renderer = Renderer(case["scene"], case["root"])
+        self.assertTrue(all(row["type"] == "dissolve" for row in renderer.scene["transitions"]))
+        for index, boundary in enumerate(renderer.scene["transitions"]):
+            if index == 21:  # exactly identical chart in the shared reading group
+                continue
+            before = renderer.scene["shots"][index]
+            for layer in before["layers"]:
+                if layer["id"] not in {"information", "information-backing"}:
+                    continue
+                with self.subTest(boundary=index + 1, layer=layer["id"]):
+                    for sample in renderer.sample_times(boundary["start_frame"] - 1):
+                        self.assertEqual(project(layer, before["camera"], sample, 1920, 1080)["opacity"], 1)
+                    for frame in range(boundary["start_frame"], boundary["end_frame"]):
+                        for sample in renderer.sample_times(frame):
+                            self.assertEqual(project(layer, before["camera"], sample, 1920, 1080)["opacity"], 0)
+        # Carried chart and disclosure remain fully visible through their handoff.
+        for index, identifier in ((21, "information"), (11, "disclosure")):
+            boundary = renderer.scene["transitions"][index]
+            for shot in renderer.scene["shots"][index:index + 2]:
+                layer = next(row for row in shot["layers"] if row["id"] == identifier)
+                for frame in range(boundary["start_frame"], boundary["end_frame"]):
+                    for sample in renderer.sample_times(frame):
+                        self.assertEqual(project(layer, shot["camera"], sample, 1920, 1080)["opacity"], 1)
+
+    def test_native_dissolve_contains_no_outgoing_glyphs_with_negative_control(self):
+        case = self.brands["northvale"]
+        boundary = case["scene"]["transitions"][11]
+        frame = boundary["cut_frame"]
+        actual = np.asarray(Renderer(case["scene"], case["root"]).render(frame))
+        without = deepcopy(case["scene"])
+        without["shots"][11]["layers"] = [layer for layer in without["shots"][11]["layers"]
+                                            if layer["id"] not in {"information", "information-backing"}]
+        expected = np.asarray(Renderer(without, case["root"]).render(frame))
+        self.assertTrue(np.array_equal(actual, expected))
+        broken = deepcopy(case["scene"])
+        for layer in broken["shots"][11]["layers"]:
+            if layer["id"] in {"information", "information-backing"}:
+                layer.pop("keyframes")
+        overlapping = np.asarray(Renderer(broken, case["root"]).render(frame))
+        self.assertGreater(np.count_nonzero(np.any(actual != overlapping, axis=2)), 1000)
+
+    def test_native_map_label_changes_pixels_for_both_brands(self):
+        for name, case in self.brands.items():
+            with self.subTest(brand=name):
+                frame = case["records"][29]["copy_start_frame"]
+                actual = np.asarray(Renderer(case["scene"], case["root"]).render(frame))
+                broken = deepcopy(case["scene"])
+                content = next(layer for layer in broken["shots"][29]["layers"] if layer["id"] == "information")
+                content["title"] = ""
+                missing = np.asarray(Renderer(broken, case["root"]).render(frame))
+                self.assertGreater(np.count_nonzero(np.any(actual != missing, axis=2)), 1000)
+
+    def test_copy_handoff_does_not_silently_replace_an_authored_curve(self):
+        scene = deepcopy(self.brands["northvale"]["scene"])
+        with self.assertRaisesRegex(ValueError, "explicitly reconciled information motion curve"):
+            art.separate_dissolve_copy(scene)
 
     def test_native_finished_frames_resolve_distinct_real_brand_assets(self):
         pixels = []

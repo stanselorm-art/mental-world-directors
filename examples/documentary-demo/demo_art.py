@@ -138,13 +138,13 @@ def component_content(index, blueprint, start, end):
         value.update({"from":number if index==43 else 0,"to":number,"label":label,"font_size":158,"end_frame":min(end,start+3)})
     elif component == "map_route":
         paths={8:"M 0 80 L 25 55 L 50 75 L 100 10",29:"M 0 50 L 35 50 L 49 50",37:"M 0 10 L 50 50 L 100 50 M 0 90 L 50 50",41:"M 0 50 L 25 50 L 45 10 L 75 10 L 100 50"}
-        value.update(path=paths[index],title="",font_size=56)
+        value.update(path=paths[index],title=text,font_size=56)
     elif component == "timeline_bar":
         value.update(min=0,max=1,events=[{"value":0,"label":"2018" if index==18 else "SLOWER"},{"value":1,"label":"2021" if index==18 else "STEADIER"}])
     elif component == "comparison_split":
         value.update(left={"label":"DISTRICTS","value":12},right={"label":"CROSSINGS","value":1},font_size=104,label_size=28)
     elif component == "data_chart":
-        value.update(title="",data=[{"label":"2018","value":1},{"label":"2021","value":12}],max=12,font_size=70)
+        value.update(title="DISTRICTS",data=[{"label":"2018","value":1},{"label":"2021","value":12}],max=12,font_size=70)
     elif component == "newspaper_headline": value.update(masthead="",date="",font_size=76)
     elif component == "chapter_card": value.update(chapter_number={6:"01",28:"02",40:"03"}[index],chapter_label="",size=[1100,500],font_size=124)
     elif component == "title_sting": value.update(size=[1300,560],font_size=113,require_logo=True,end_frame=min(end,start+8))
@@ -185,6 +185,47 @@ def text_backing(layer, profile, asset_root):
                                         min(height - 1, math.ceil(bottom + padding))]}
                                for left, top, right, bottom in rows.values()])
     return backing
+
+
+def separate_dissolve_copy(scene):
+    """Keep different propositions from occupying the same dissolve pixels.
+
+    Reading holds end at the transition's first integer frame. Clear only the
+    outgoing information plane (and its reading surface) between that frame's
+    shutter interval and the preceding complete frame. The camera, physical
+    objects and atmosphere retain the profile's dissolve. Incoming copy then
+    enters with the new image field, without an outgoing word behind it.
+
+    Exact carried information, such as the S22/S23 chart, is one reading group.
+    Its identical plane stays present on both sides and clears only when the
+    whole group ends. The always-present fictional disclosure is never touched.
+    """
+    shots = scene["shots"]
+    group = []
+    for index, shot in enumerate(shots):
+        content = next(layer for layer in shot["layers"] if layer["id"] == "information")
+        group.append(shot)
+        if index == len(shots) - 1:
+            break
+        following = next(layer for layer in shots[index + 1]["layers"] if layer["id"] == "information")
+        if content == following:
+            continue
+        transition = scene["transitions"][index]
+        if transition["type"] == "dissolve":
+            # These two quarter-frame points lie between the actual samples of
+            # adjacent frames for the declared 0.5-frame shutter. Neither the
+            # last protected reading frame nor the first dissolve frame fades
+            # only part of a glyph through temporal supersampling.
+            first = transition["start_frame"]
+            for member in group:
+                for layer in member["layers"]:
+                    if layer["id"] in {"information", "information-backing"}:
+                        if layer.get("keyframes"):
+                            raise ValueError("Copy handoff needs an explicitly reconciled information motion curve")
+                        layer["keyframes"] = [{"frame": first - .75, "opacity": 1},
+                                              {"frame": first - .5, "opacity": 0}]
+            transition["copy_handoff"] = "outgoing_cleared_before_incoming; exact carried copy retained"
+        group = []
 
 
 def build_scene(plan, profile_path, directory):
@@ -291,6 +332,7 @@ def build_scene(plan, profile_path, directory):
         metadata=probe.source_metadata[key]["metadata"]
         copy=content["text"] if content["kind"]=="text" else " ".join(row["text"] for row in metadata.get("text_regions",[]))
         record["visible_copy"]=copy
+        record["layers"]["foreground"] = copy + " exposes the editorial proposition" if copy else "Route geometry exposes the editorial proposition"
         record["minimum_read_frames"]=ceil_frames((Fraction(1,4)+Fraction(3,10)*len(copy.split()))*24) if copy else 0
         record["copy_reveal_frame"]=(content["end_frame"]-1 if content.get("component")=="counter" and content.get("from")!=content.get("to") else shot["start_frame"])
         record["actual_content_geometry"]={key:content[key] for key in ("x","y","z","scale","size")}
@@ -318,6 +360,7 @@ def build_scene(plan, profile_path, directory):
         record["copy_end_frame"]=shot["end_frame"]-outgoing
     records[21]["copy_end_frame"]=scene["shots"][21]["end_frame"]
     records[22]["copy_start_frame"]=scene["shots"][22]["start_frame"]
+    separate_dissolve_copy(scene)
     path=root/"scene.json";path.write_text(json.dumps(scene,indent=2)+'\n')
     manifest={"schema":"documentary-demo-procedural-assets/1","profile_sha256":profile["_runtime"]["sha256"],
               "artwork":"Original fictional shaded material illustrations; simulated prints, never historical photographs",
