@@ -218,8 +218,9 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                 shot = renderer.scene["shots"][21]
                 layer = next(item for item in shot["layers"] if item["id"] == "information")
                 self.assertEqual(layer["component"], "data_chart")
-                self.assertEqual(case["records"][21]["copy_start_frame"], 630)
-                times = [sample for frame in (630, 631) for sample in renderer.sample_times(frame)]
+                first = case["records"][21]["copy_start_frame"]
+                self.assertEqual(first, shot["start_frame"])
+                times = [sample for frame in (first, first+1) for sample in renderer.sample_times(frame)]
                 self.assertEqual(len(set(times)), 6)
                 images = [render_component(layer, frame=time, fps=24,
                                            seed=case["scene"]["seed"], asset_root=case["root"])
@@ -238,12 +239,12 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                     self.assertEqual(len(set(patches)), 1,
                                      f"{value} changes pixels inside its fixed reading box")
 
-    def test_incoming_copy_and_surface_wait_for_a_complete_readable_exposure(self):
+    def test_incoming_copy_and_surface_have_one_complete_exposure_at_the_cut(self):
         """World dissolves/wipes cannot fade or splice a new proposition.
 
         Evaluate every actual shutter sample at every ordinary handoff, not
-        only the integer cut. The first post-transition frame retains its full
-        existing reading budget, and the continuously carried chart is exempt.
+        only the integer cut. The complete proposition switches above the
+        continuing world morph; the continuously carried chart is exempt.
         """
         for brand, case in self.cases.items():
             renderer = Renderer(case["scene"], case["root"])
@@ -255,17 +256,17 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                     if layer["id"] not in {"information", "information-backing"}:
                         continue
                     with self.subTest(brand=brand, boundary=index + 1, layer=layer["id"]):
-                        for frame in range(boundary["start_frame"], boundary["end_frame"]):
+                        for frame in range(boundary["start_frame"], boundary["cut_frame"]):
                             for sample in renderer.sample_times(frame):
                                 self.assertEqual(project(layer, shot["camera"], sample, 1920, 1080)["opacity"], 0)
-                        for sample in renderer.sample_times(boundary["end_frame"]):
+                        for sample in renderer.sample_times(boundary["cut_frame"]):
                             self.assertEqual(project(layer, shot["camera"], sample, 1920, 1080)["opacity"], 1)
                 record = case["records"][index + 1]
                 if record["timed_words"]:
                     first = record["timed_words"][0]
-                    self.assertLessEqual(boundary["end_frame"] - first["start_frame"],
+                    self.assertLessEqual(record["copy_start_frame"] - first["start_frame"],
                                          case["profile"]["craft"]["word_cue_tolerance_frames"])
-                    self.assertLess(boundary["end_frame"], first["end_frame"],
+                    self.assertLess(record["copy_start_frame"], first["end_frame"],
                                     "The first highlighted word must still be on screen during its cue")
 
     def test_physical_context_and_title_hero_keep_opaque_materials(self):
@@ -296,13 +297,15 @@ class DocumentaryReadabilityTests(unittest.TestCase):
         for brand, case in self.cases.items():
             for incoming in (11, 38, 44, 49):
                 boundary = case["scene"]["transitions"][incoming - 1]
-                frame = boundary["end_frame"] - 1
+                frame = boundary["cut_frame"] - 1
                 actual = Renderer(case["scene"], case["root"])
                 without = deepcopy(case["scene"])
                 without["shots"][incoming]["layers"] = [layer for layer in without["shots"][incoming]["layers"]
                     if layer["id"] not in {"information", "information-backing"}]
                 absent = Renderer(without, case["root"])
                 broken = deepcopy(case["scene"])
+                broken["transitions"][incoming-1]["protected_layers"] = [name for name in broken["transitions"][incoming-1]["protected_layers"]
+                    if name not in {"information", "information-backing"}]
                 for layer in broken["shots"][incoming]["layers"]:
                     if layer["id"] in {"information", "information-backing"}:
                         curve = layer["keyframes"][2:]
@@ -315,7 +318,7 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                     protected = np.asarray(actual.render(frame))
                     np.testing.assert_array_equal(protected, np.asarray(absent.render(frame)))
                     self.assertGreater(np.count_nonzero(np.any(protected != np.asarray(unprotected.render(frame)), axis=2)), 1000)
-                    settled = boundary["end_frame"]
+                    settled = boundary["cut_frame"]
                     self.assertGreater(np.count_nonzero(np.any(np.asarray(actual.render(settled)) != np.asarray(absent.render(settled)), axis=2)), 1000)
 
     def test_persistent_disclosure_is_identical_across_the_actual_transition(self):

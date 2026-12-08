@@ -116,7 +116,7 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
     directed = deepcopy(raw)
     disclosure = "ASTER RELAY  /  FICTIONAL STORY"
     group = {"id": "fiction-disclosure", "text": disclosure, "min_read_frames": reading_frames(disclosure),
-             "continuity_reason": "Identical plane, global camera curve and profile in every shot; both sides of every composited transition contain the same disclosure pixels.", "segments": []}
+             "continuity_reason": "Identical plane, global camera curve and profile in every shot; one protected full-opacity overlay remains above the registered world transfer.", "segments": []}
     chart_group = {"id": "coverage-chart", "text": records[21]["visible_copy"],
                    "min_read_frames": reading_frames(records[21]["visible_copy"]),
                    "continuity_reason": "The exact information plane and global camera curve carry from parcel growth into dashboard reporting; labels, values, reveal clock and position are unchanged.", "segments": []}
@@ -124,7 +124,8 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
     for index, (shot, record, rendered) in enumerate(zip(plan["shots"], records, renderer.scene["shots"])):
         sid, start, end = shot["id"], shot["start_frame"], shot["end_frame"]
         prior = records[:index]
-        action = f"The {record['hero']} enters above {record['context']}; {record['component']} exposes {record['headline']}."
+        incoming_motion = scene["transitions"][index-1] if index else None
+        action = ((" ".join(row["meaning"] for row in incoming_motion["anchor_transfers"]) + " ") if incoming_motion else "") + f"The {record['hero']} settles above {record['context']}; {record['component']} exposes {record['headline']}."
         design = {"tableau_key": f"{record['hero']}-with-{record['context']}-{record['component']}",
                   "motif_group": record["motif_group"], "subject_roles": record["subject_roles"],
                   "spatial_structure": record["composition"], "focal_hierarchy": "foreground information, physical hero, distant context, small atmospheric plane",
@@ -155,8 +156,18 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
             copies.append(copy)
         duration = end - start
         action_end = record["action_end_frame"] - start
-        events = [{"layer": "midground", "property": "hero translation and rotation", "start_frame": 0, "end_frame": action_end,
-                   "from": {"offset_x": -28, "offset_rotation": -2}, "to": {"offset_x": 0, "offset_rotation": 0}, "phase": "entrance", "purpose": action},
+        incoming_states = None
+        if incoming_motion:
+            bound_transition = renderer.scene["transitions"][index-1]
+            pair = renderer.scene["shots"][index-1:index+1]
+            incoming_states = [{"layers": [row["outgoing_layer"], row["incoming_layer"]],
+                                "at_cut": renderer.transfer(bound_transition, row, *pair, start, pixels=False)[0],
+                                "at_settlement": renderer.transfer(bound_transition, row, *pair, incoming_motion["end_frame"], pixels=False)[0]}
+                               for row in bound_transition["anchor_transfers"]]
+        events = [{"layer": "midground", "property": "registered object silhouette and pose" if incoming_motion else "hero translation and rotation", "start_frame": 0, "end_frame": action_end,
+                   "from": {"global_frame": start, "registered_objects": incoming_states} if incoming_motion else {"offset_x": -28, "offset_rotation": -2},
+                   "to": {"global_frame": start+action_end, "registered_objects": incoming_states} if incoming_motion else {"offset_x": 0, "offset_rotation": 0},
+                   "phase": "entrance", "purpose": action},
                   {"layer": "camera", "property": "global perspective curve", "start_frame": 0, "end_frame": duration,
                    "from": {"time": start}, "to": {"time": end}, "phase": "ambient", "purpose": "One continuous eased camera curve preserves carried copy and reveals three physical depth ratios."}]
         if record["component"] != "type" and index != 22:
@@ -176,7 +187,7 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
             item = scene["transitions"][index]
             transition = {"type": item["type"], "duration_frames": item["end_frame"] - item["start_frame"],
                           "reason": record["meaning"] + " The next proposition follows: " + records[index + 1]["meaning"],
-                          "anchor": "shared field" if item["type"] == "dissolve" else "rightward field edge",
+                          "anchor": item["anchor_transfers"][0]["outgoing_object"] + " → " + item["anchor_transfers"][0]["incoming_object"] + "; one registered source-plane centre",
                           "global_window": {"start_frame": item["start_frame"], "end_frame": item["end_frame"]}}
             directed["shots"][index]["transition_to_next"] = {"id": item["type"], "duration_frames": transition["duration_frames"], "reason": transition["reason"]}
         hold_end = scene["transitions"][index]["start_frame"] - start if index < 49 else duration
@@ -188,16 +199,29 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
     choreography["read_groups"] = [group, chart_group]
     for index, transition in enumerate(scene["transitions"]):
         cut, typ = transition["cut_frame"], transition["type"]
-        protected = [{"id": item["id"], "strategy": "matched_transfer",
-                      "implementation": "Exact duplicated information/disclosure plane and identical global camera evaluation in both adjacent shots; changing hero/context layers do not alter these pixels."}
+        protected = [{"id": item["id"], "strategy": "persistent_overlay",
+                      "implementation": "The complete reading plane and its opaque backing are excluded from world masks and composited once above moving objects. Editorial ownership is selected at the output-frame centre; geometry keeps fractional camera samples. Identical carried chart/disclosure planes retain their exact cue clock."}
                      for item in ledger["read_holds"] if item["start_frame"] < transition["end_frame"] and item["end_frame"] > transition["start_frame"]]
-        state = {"x": .5, "y": .5, "scale": 1, "vx": 0, "vy": 0, "scale_rate": 0, "rotation": 0, "omega": 0, "opacity": 1}
+        rendered_transition = renderer.scene["transitions"][index]
+        pair = renderer.scene["shots"][index:index+2]
+        anchor = rendered_transition["anchor_transfers"][0]
+        def pose(frame):
+            transform, size, depth = renderer.transfer(rendered_transition, anchor, *pair, frame, pixels=False)
+            return {"x": transform["x"]/scene["width"], "y": transform["y"]/scene["height"],
+                    "scale": transform["scale_x"]*size[0]/scene["width"],
+                    "rotation": transform["rotation"], "opacity": transform["opacity"]}
+        state, earlier, later = pose(cut), pose(cut-.01), pose(cut+.01)
+        state.update(vx=(later["x"]-earlier["x"])/.02, vy=(later["y"]-earlier["y"])/.02,
+                     scale_rate=(later["scale"]-earlier["scale"])/.02,
+                     omega=(later["rotation"]-earlier["rotation"])/.02)
         ledger["boundaries"].append({"id": f"B{index + 1:02d}", "from": transition["from"], "to": transition["to"],
               "start_frame": transition["start_frame"], "cut_frame": cut, "end_frame": transition["end_frame"], "operation": typ,
               "semantic_cause": records[index]["meaning"] + " Then: " + records[index + 1]["meaning"],
-              "motion_path": "A shared image field crossfades" if typ == "dissolve" else "A vertical edge travels right across the shared image field",
-              "handoff": {"frame": cut, "kind": "field" if typ == "dissolve" else "edge", "owner": "shared",
-                          "outgoing_anchor": "shared field centre", "incoming_anchor": "shared field centre", "out_state": state, "in_state": deepcopy(state)},
+              "motion_path": " ".join(row["meaning"] for row in transition["anchor_transfers"]) + " Each pair uses one continuously positioned, scaled, rotated and silhouette-registered plane; the camera follows the shared global clock.",
+              "handoff": {"frame": cut, "kind": "object", "owner": "shared",
+                          "outgoing_anchor": anchor["outgoing_object"] + " registered source-plane centre",
+                          "incoming_anchor": anchor["incoming_object"] + " registered source-plane centre",
+                          "out_state": state, "in_state": deepcopy(state)},
               "protected_copy": protected, "render_transition": deepcopy(transition)})
     reports = {"timing": validate_manifest(directed, require_directed=True),
                "shot_design": validate_design(ledger, stage="plan", expected_shots=50),

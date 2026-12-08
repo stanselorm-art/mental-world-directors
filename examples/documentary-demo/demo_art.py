@@ -208,21 +208,113 @@ def text_backing(layer, profile, asset_root):
     return backing
 
 
+# Shape relationships are authored against the actual neighboring propositions.
+# They are content geometry, independent of the creator brand. Shared objects
+# are preferred automatically; these entries cover every pair without one.
+MATCHED_FORMS = {
+    3: ("parcel", "ticket", "The parcel's front face stretches into its delivery ticket."),
+    4: ("ticket", "parcel_stack", "The ticket becomes the parcel stack behind the promise."),
+    5: ("parcel_stack", "ledger", "The stacked goods unfold into the record that accounts for them."),
+    6: ("ledger", "market", "The ledger's ruled structure opens into the originating market."),
+    9: ("market", "ticket", "The market transaction resolves into the customer's ticket."),
+    10: ("handshake", "bicycle", "The paired transfer shapes become the two wheels of delivery."),
+    11: ("clock", "ledger", "The time dial opens into the shared route record."),
+    12: ("ledger", "market", "The shared record resolves into the familiar market it serves."),
+    13: ("people", "handshake", "The customer group narrows into the hand-to-hand exchange."),
+    14: ("parcel", "warehouse", "The individual parcel expands into the warehouse holding it."),
+    15: ("clock", "checklist", "The day's time becomes its completed-check record."),
+    16: ("checklist", "ledger", "The checked sheet opens into the accounting book."),
+    18: ("shelf", "warehouse", "The inventory shelf expands into the growing warehouse."),
+    19: ("warehouse", "districts", "One warehouse multiplies into district building blocks."),
+    22: ("parcel_stack", "dashboard", "The physical stack becomes the reporting dashboard beneath the carried chart."),
+    24: ("dashboard", "stamp", "The circular reporting dial becomes the completion stamp."),
+    25: ("ticket", "envelope", "The delivery ticket folds into a refund envelope."),
+    27: ("envelope", "bridge", "The envelope's diagonal flap opens into the crossing's raised structure."),
+    31: ("dashboard", "ticket", "The reporting panel becomes the apparently completed ticket."),
+    33: ("clock", "stamp", "The clock's round face becomes the stamp that still counts the delay."),
+    34: ("stamp", "people", "The impersonal completion mark resolves into the dispatcher responsible for the records."),
+    38: ("districts", "parcel_stack", "District building blocks compress into the parcels exposed to the crossing."),
+    40: ("envelope", "barrier", "The cost-bearing envelope opens into the barrier that stops expansion."),
+    41: ("warehouse", "bridge", "The warehouse structure extends into the crossing that the new route bypasses."),
+    42: ("route", "notice", "The newly visible route becomes a public notice of its delays."),
+    43: ("notice", "envelope", "The public notice folds into the refund envelope."),
+    44: ("envelope", "warehouse", "The settled refund envelope expands into the repaired operation."),
+    45: ("warehouse", "clock", "The repaired operation narrows to its slower, deliberate clock."),
+    46: ("clock", "dashboard", "The physical clock becomes a reporting dial subordinate to the ledger."),
+    47: ("ledger", "notice", "The open ledger folds into a visible warning sheet."),
+    48: ("notice", "envelope", "The warning sheet folds into an early customer message."),
+    49: ("envelope", "parcel", "The message envelope gains depth and returns to the original parcel."),
+}
+
+
+def paired_objects(index):
+    """Two explicit one-to-one physical transfers; no unpaired ghost props."""
+    a, b = BLUEPRINTS[index:index+2]
+    left, right = dict(zip(("hero", "context"), a[1:3])), dict(zip(("hero", "context"), b[1:3]))
+    common = set(left.values()) & set(right.values())
+    if common:
+        incoming = next(role for role, kind in right.items() if kind in common)
+        outgoing = next(role for role, kind in left.items() if kind == right[incoming])
+        reason = f"The same {right[incoming]} carries from {a[0]} into {b[0]}, changing its spatial role without disappearing."
+    else:
+        old, new, reason = MATCHED_FORMS[index+1]
+        outgoing = next(role for role, kind in left.items() if kind == old)
+        incoming = next(role for role, kind in right.items() if kind == new)
+    pairs = [(outgoing, incoming, reason)]
+    old = next(role for role in left if role != outgoing)
+    new = next(role for role in right if role != incoming)
+    pairs.append((old, new, f"The surrounding {left[old]} transforms into {right[new]} while the principal {left[outgoing]} to {right[incoming]} relationship remains in view."))
+    return [{"outgoing_layer": old, "incoming_layer": new,
+             "outgoing_object": left[old], "incoming_object": right[new],
+             "mode": "same_object" if left[old] == right[new] else "silhouette_morph",
+             "meaning": meaning} for old, new, meaning in pairs]
+
+
+def continuous_variants():
+    """Retain actual geometry/markings along each uninterrupted object run."""
+    result = {(0, role): 0 for role in ("hero", "context")}
+    for index in range(1, len(BLUEPRINTS)):
+        for role in ("hero", "context"):
+            shared = next((row for row in paired_objects(index-1)
+                           if row["incoming_layer"] == role and row["mode"] == "same_object"), None)
+            result[index, role] = result[index-1, shared["outgoing_layer"]] if shared else index
+    return result
+
+
+def author_transitions(scene, profile):
+    """Use the profile's real motion interval, independent of copy reading time."""
+    result = []
+    requested = max(2, round(profile["motion"]["transition_seconds"]*24))
+    for index, (before, after) in enumerate(zip(scene["shots"], scene["shots"][1:])):
+        pairs = paired_objects(index)
+        allowed = {"dissolve", "wipe"}
+        if pairs[0]["mode"] == "same_object": allowed.add("foreground_match_cut")
+        operation = next((value for value in profile["transition_preferences"] if value in allowed), "dissolve")
+        duration = min(requested, min(before["end_frame"]-before["start_frame"],
+                                     after["end_frame"]-after["start_frame"])-1)
+        outgoing, incoming = duration//2, duration-duration//2
+        if outgoing < 1: raise ValueError("An object transfer needs handles inside both adjacent shots")
+        cut = after["start_frame"]
+        result.append({"from": before["id"], "to": after["id"], "type": operation,
+                       "start_frame": cut-outgoing, "cut_frame": cut, "end_frame": cut+incoming,
+                       "direction": "right", "anchor_transfers": pairs,
+                       "protected_layers": ["information-backing", "information", "disclosure-backing", "disclosure"],
+                       "requested_duration_frames": requested,
+                       "copy_handoff": "Complete protected reading planes switch at the authored cut; the identical chart and disclosure carry continuously."})
+        # A component card has no separate backing layer, so omit IDs that do
+        # not occur on either side; never fabricate a protection declaration.
+        names = {layer["id"] for shot in (before, after) for layer in shot["layers"]}
+        result[-1]["protected_layers"] = [name for name in result[-1]["protected_layers"] if name in names]
+    return result
+
+
 def separate_transition_copy(scene):
-    """Keep complete propositions on opaque surfaces outside world handoffs.
+    """Switch complete propositions at the cut, above the moving object world.
 
-    Clear the outgoing information before a dissolve/wipe starts, then admit
-    the entire incoming phrase and its backing at the first protected reading
-    frame. Otherwise a whole-shot dissolve makes even an opaque reading matte
-    translucent, and a wipe slices otherwise correct words. World, hero and
-    atmosphere still perform the original profile-driven transition unchanged.
-
-    The quarter-frame opacity ramps fall between the shutter samples of two
-    adjacent integer frames. They use the profile's easing without exposing a
-    partially faded or masked glyph during any of those samples. Incoming
-    holds have already been budgeted from transition end, including short
-    counters and aligned first-word cues. Exact carried information, such as
-    the S22/S23 chart, is a single uninterrupted group. Disclosure stays visible.
+    The renderer isolates these planes from dissolve/wipe/morph masks. The
+    quarter-frame profile-eased opacity edges lie between delivered shutter
+    intervals. A world transfer therefore cannot shorten a reading hold or
+    splice glyph fragments. Exact carried information has one unchanged clock.
     """
     shots = scene["shots"]
     contents = [next(layer for layer in shot["layers"] if layer["id"] == "information")
@@ -238,15 +330,14 @@ def separate_transition_copy(scene):
         incoming = scene["transitions"][group_start - 1] if group_start else None
         outgoing = scene["transitions"][index] if index + 1 < len(shots) else None
         curve = []
-        if incoming and incoming["type"] in {"dissolve", "wipe"}:
-            first = incoming["end_frame"]
+        if incoming:
+            first = incoming["cut_frame"]
             curve.extend([{"frame": first - .75, "opacity": 0},
                           {"frame": first - .5, "opacity": 1}])
-        if outgoing and outgoing["type"] in {"dissolve", "wipe"}:
-            first = outgoing["start_frame"]
+        if outgoing:
+            first = outgoing["cut_frame"]
             curve.extend([{"frame": first - .75, "opacity": 1},
                           {"frame": first - .5, "opacity": 0}])
-            outgoing["copy_handoff"] = "complete_copy_outside_world_transition; exact carried copy retained"
         if curve:
             for member in shots[group_start:index + 1]:
                 for layer in member["layers"]:
@@ -261,7 +352,7 @@ def build_scene(plan, profile_path, directory):
     scene={"schema":"mental-world-compositor/1","width":1920,"height":1080,"fps":"24",
            "total_frames":plan["total_frames"],"seed":61027,"look_profile":str(Path(profile_path).resolve()),
            "style_mode":"documentary","motion_blur":{"subframes":3,"shutter":.5},"shots":[],"transitions":[]}
-    records=[]; generated=[]
+    records=[]; generated=[]; variants=continuous_variants()
     camera_points=[]
     for step,frame in enumerate(range(0,plan["total_frames"],96)):
         camera_points.append({"frame":frame,"x":(-18 if step%2 else 18),"y":(-8 if step%2 else 8),"zoom":(1.018 if step%2 else 1)})
@@ -272,13 +363,15 @@ def build_scene(plan, profile_path, directory):
         return {"id":identifier,"role":role,"kind":kind,"size":list(size),"z":z,
                 "x":960+(x-960)/factor,"y":540+(y-540)/factor,"scale":1/factor,**options}
     def save_prop(kind,index,which,cutout=False,depth=0):
-        image=prop(kind,profile,variant=index,size=(900,620),cutout=cutout)
+        variant=variants[index,which]
+        image=prop(kind,profile,variant=variant,size=(900,620),cutout=cutout)
         if depth:
             image=recede_material(image,profile,depth)
         path=assets/f"{index+1:02d}-{which}-{kind}.png";image.save(path,compress_level=3)
         generated.append({"path":str(path.relative_to(root)),"sha256":hashlib.sha256(path.read_bytes()).hexdigest(),
                           "source":"original_procedural","kind":kind,"profile_sha256":profile["_runtime"]["sha256"],
-                          "material_recession_depth":depth,"alpha_preserved":True})
+                          "material_recession_depth":depth,"alpha_preserved":True,
+                          "continuous_object_variant":variant})
         return str(path.relative_to(root))
     # One material field belongs to the whole film. It is deeper than the
     # contextual props and uses the same camera, seed, raster and placement in
@@ -354,13 +447,7 @@ def build_scene(plan, profile_path, directory):
                         "meaning":meaning,"tableau":layout,"motif_group":hero,"subject_roles":[hero+" foreground proposition",context+" contextual evidence",component+" information mechanism"],
                         "read_copy":text,"action_end_frame":start+entry,"timed_words":timed,
                         "layers":{"background":context+" locates the causal setting","midground":hero+" carries the physical story action","foreground":text+" exposes the editorial proposition"}})
-    # Profile preferences choose only among operations with a valid causal handoff.
-    preferred=next((value for value in profile["transition_preferences"] if value in {"dissolve","wipe"}),"dissolve")
-    for index,(before,after) in enumerate(zip(scene["shots"],scene["shots"][1:])):
-        cut=after["start_frame"]
-        half=min(3,max(1,round(profile["motion"]["transition_seconds"]*24/2)))
-        scene["transitions"].append({"from":before["id"],"to":after["id"],"type":preferred,
-                                     "start_frame":cut-half,"cut_frame":cut,"end_frame":cut+half,"direction":"right"})
+    scene["transitions"] = author_transitions(scene,profile)
     # Read the actual rendered component copy, including numeric labels. Use
     # those words to budget visibility; a friendly headline is not a substitute
     # for what the information plane really prints.
@@ -378,46 +465,15 @@ def build_scene(plan, profile_path, directory):
         record["minimum_read_frames"]=ceil_frames((Fraction(1,4)+Fraction(3,10)*len(copy.split()))*24) if copy else 0
         record["copy_reveal_frame"]=(content["end_frame"]-1 if content.get("component")=="counter" and content.get("from")!=content.get("to") else shot["start_frame"])
         record["actual_content_geometry"]={key:content[key] for key in ("x","y","z","scale","size")}
-    # Short editorial windows keep the required reading interval by narrowing
-    # their transitions, never by shortening copy or changing the timing formula.
-    halves=[row["cut_frame"]-row["start_frame"] for row in scene["transitions"]]
+    # Protected copy occupies its original editorial shot interval. World
+    # transfers use the brand duration; they no longer steal reading frames.
     for index,(shot,record) in enumerate(zip(scene["shots"],records)):
-        if not index:
-            continue
-        content=next(layer for layer in shot["layers"] if layer["id"]=="information")
-        if content.get("component")=="counter" and content.get("from")!=content.get("to"):
-            # Retain a visible intermediate count before its exact final-value
-            # cue. A transition must not hide the complete numeric animation.
-            halves[index-1]=min(halves[index-1],1)
-        if record["timed_words"]:
-            first=record["timed_words"][0]
-            latest=min(first["start_frame"]+profile["craft"]["word_cue_tolerance_frames"],
-                       first["end_frame"]-1)
-            available=latest-shot["start_frame"]
-            if available<1:
-                raise ValueError(f"{shot['id']}: first emphasized word has no complete post-transition exposure")
-            halves[index-1]=min(halves[index-1],available)
-    for index,(shot,record) in enumerate(zip(scene["shots"],records)):
-        if index in (21,22):
-            continue  # exact labels carry continuously across both tableaux
-        while True:
-            incoming=halves[index-1] if index else 0
-            outgoing=halves[index] if index<49 else 0
-            start=max(shot["start_frame"]+incoming,record["copy_reveal_frame"])
-            if shot["end_frame"]-outgoing-start>=record["minimum_read_frames"]:
-                break
-            candidates=[value for value in (index-1 if index else None,index if index<49 else None) if value is not None and halves[value]>1]
-            if not candidates:
-                raise ValueError(f"{shot['id']}: actual copy needs more time; re-author the shot: {record['visible_copy']}")
-            halves[max(candidates,key=lambda value:halves[value])]-=1
-    for index,row in enumerate(scene["transitions"]):
-        row["start_frame"],row["end_frame"]=row["cut_frame"]-halves[index],row["cut_frame"]+halves[index]
-    for index,(shot,record) in enumerate(zip(scene["shots"],records)):
-        incoming=halves[index-1] if index else 0;outgoing=halves[index] if index<49 else 0
-        record["copy_start_frame"]=max(shot["start_frame"]+incoming,record["copy_reveal_frame"])
-        record["copy_end_frame"]=shot["end_frame"]-outgoing
-    records[21]["copy_end_frame"]=scene["shots"][21]["end_frame"]
-    records[22]["copy_start_frame"]=scene["shots"][22]["start_frame"]
+        record["copy_start_frame"]=max(shot["start_frame"],record["copy_reveal_frame"])
+        record["copy_end_frame"]=shot["end_frame"]
+        if index:
+            record["action_end_frame"]=max(record["action_end_frame"],scene["transitions"][index-1]["end_frame"])
+        if index not in (21,22) and record["copy_end_frame"]-record["copy_start_frame"] < record["minimum_read_frames"]:
+            raise ValueError(f"{shot['id']}: actual copy needs a longer authored reading window")
     separate_transition_copy(scene)
     path=root/"scene.json";path.write_text(json.dumps(scene,indent=2)+'\n')
     manifest={"schema":"documentary-demo-procedural-assets/1","profile_sha256":profile["_runtime"]["sha256"],

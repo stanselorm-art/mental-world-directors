@@ -215,7 +215,7 @@ class DocumentaryDemoIntegrationTests(unittest.TestCase):
                     self.assertEqual(hold["text"], " ".join(printed))
                     self.assertGreaterEqual(hold["end_frame"] - hold["start_frame"], plan_module.reading_frames(hold["text"]))
 
-    def test_dissolve_copy_clears_between_complete_shutter_intervals(self):
+    def test_dissolve_copy_switches_whole_at_the_authored_cut(self):
         case = self.brands["northvale"]
         renderer = Renderer(case["scene"], case["root"])
         self.assertTrue(all(row["type"] == "dissolve" for row in renderer.scene["transitions"]))
@@ -227,9 +227,9 @@ class DocumentaryDemoIntegrationTests(unittest.TestCase):
                 if layer["id"] not in {"information", "information-backing"}:
                     continue
                 with self.subTest(boundary=index + 1, layer=layer["id"]):
-                    for sample in renderer.sample_times(boundary["start_frame"] - 1):
+                    for sample in renderer.sample_times(boundary["cut_frame"] - 1):
                         self.assertEqual(project(layer, before["camera"], sample, 1920, 1080)["opacity"], 1)
-                    for frame in range(boundary["start_frame"], boundary["end_frame"]):
+                    for frame in range(boundary["cut_frame"], boundary["end_frame"]):
                         for sample in renderer.sample_times(frame):
                             self.assertEqual(project(layer, before["camera"], sample, 1920, 1080)["opacity"], 0)
         # Carried chart and disclosure remain fully visible through their handoff.
@@ -252,6 +252,8 @@ class DocumentaryDemoIntegrationTests(unittest.TestCase):
         expected = np.asarray(Renderer(without, case["root"]).render(frame))
         self.assertTrue(np.array_equal(actual, expected))
         broken = deepcopy(case["scene"])
+        broken["transitions"][11]["protected_layers"] = [name for name in broken["transitions"][11]["protected_layers"]
+                                                          if name not in {"information", "information-backing"}]
         for layer in broken["shots"][11]["layers"]:
             if layer["id"] in {"information", "information-backing"}:
                 layer.pop("keyframes")
@@ -278,7 +280,7 @@ class DocumentaryDemoIntegrationTests(unittest.TestCase):
         case = self.brands["voltcrate"]
         boundary = case["scene"]["transitions"][11]
         self.assertEqual(boundary["type"], "wipe")
-        frame = boundary["start_frame"] + 1
+        frame = boundary["cut_frame"]
         actual = np.asarray(Renderer(case["scene"], case["root"]).render(frame))
         without = deepcopy(case["scene"])
         without["shots"][11]["layers"] = [layer for layer in without["shots"][11]["layers"]
@@ -286,6 +288,8 @@ class DocumentaryDemoIntegrationTests(unittest.TestCase):
         expected = np.asarray(Renderer(without, case["root"]).render(frame))
         self.assertTrue(np.array_equal(actual, expected))
         broken = deepcopy(case["scene"])
+        broken["transitions"][11]["protected_layers"] = [name for name in broken["transitions"][11]["protected_layers"]
+                                                          if name not in {"information", "information-backing"}]
         for layer in broken["shots"][11]["layers"]:
             if layer["id"] in {"information", "information-backing"}:
                 layer.pop("keyframes")

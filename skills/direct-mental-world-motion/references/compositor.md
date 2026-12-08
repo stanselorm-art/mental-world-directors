@@ -224,7 +224,7 @@ Every adjacent pair has `from`, `to`, `type`, `start_frame`, `cut_frame`, `end_f
 |---|---|
 | `fade` | Whole animated outgoing shot fades to `field`, then the incoming shot emerges. |
 | `dissolve` | Both moving shots exchange visibility across the window. |
-| `foreground_match_cut` | Instantaneous scene cut preserves the authored foreground relationship. Set `start_frame = cut_frame = end_frame` for a zero-duration cut, or retain a review window around it. Matching geometry is the director's responsibility. |
+| `foreground_match_cut` | An instantaneous cut preserves the authored foreground relationship, or an explicit `anchor_transfers` record carries the same object continuously through a nonempty window. With no transfer, set `start_frame = cut_frame = end_frame` for a zero-duration cut or retain a review window. Matching identity and geometry remain authored. |
 | `wipe` | A boundary reveals the next animated scene; `direction` is right/left/down/up. |
 | `iris` | Aperture closes and opens around normalized `anchor:[x,y]`, passing through `field`. |
 | `passing` | The named **incoming-owned** `passing_layer` travels horizontally and reveals the incoming scene with its actual alpha edge. `direction` is right or left. |
@@ -239,11 +239,43 @@ Every adjacent pair has `from`, `to`, `type`, `start_frame`, `cut_frame`, `end_f
 
 The passing layer must exist in S04, have visible travel through this window, and belong to the next composition. It is composited once, above the revealed image. Do not finish its motion inside hidden handles or use an unrelated generic wipe plate while calling it passing. Inspect the actual outgoing, handoff and incoming settlement frames. A valid ID proves ownership in the data, not useful visible movement.
 
-Match cuts do not morph shapes or automatically align heroes. Author matching screen anchors/scale/rotation and the meaningful transfer, preserving the existing precise continuity contract. Temporal samples do not blend across an intentional match-cut identity change. Protect native labels and global type from transition splices; inspect every complete boundary window rather than a center-frame contact sheet alone.
+An ordinary match cut does not automatically align heroes. Its temporal samples do not blend across the intentional identity change. The optional registered transfer below is explicit authored geometry, with its own nonempty motion window; its continuously moving object retains all physical shutter samples. Protect native labels and global type from transition splices; inspect every complete boundary window rather than a center-frame contact sheet alone.
+
+### Registered object transfers and protected copy
+
+`dissolve`, `wipe` and a nonempty `foreground_match_cut` may name actual outgoing/incoming image layers in `anchor_transfers`. This adds no seventh transition meaning: the chosen operation still acts on the remaining world, while the director's physical anchors transfer as single geometries inside the authored depth compositions. A shared foreground can persist while its causal setting changes. A registered dissolve can instead reshape an actual envelope into a parcel, with an authored reason for the transformation.
+
+```json
+{
+  "from": "S26", "to": "S27", "type": "dissolve",
+  "start_frame": 756, "cut_frame": 762, "end_frame": 768,
+  "anchor_transfers": [{
+    "outgoing_layer": "context", "incoming_layer": "hero",
+    "outgoing_object": "ledger", "incoming_object": "ledger",
+    "mode": "same_object",
+    "meaning": "The overlooked record moves into the foreground as its separate page is revealed."
+  }],
+  "protected_layers": ["information", "information-backing", "disclosure"]
+}
+```
+
+Each pair must name one unique noncopy image from each adjacent shot, with explicit image `size` and a nonblank semantic relationship. A layer cannot participate in two pairs. Registered anchors currently require normal alpha compositing; unsupported multiply/screen/add anchor blends fail explicitly. `same_object` requires matching declared object identities; reuse its actual geometry/markings across the run. `silhouette_morph` declares a transformation between different authored forms. Identity labels and passing validation do not prove visual equivalence or artistic quality.
+
+The renderer evaluates each paired object once at its current position. Pillow/NumPy derive a conservative outer envelope from all nonzero source alpha, register both sources into one continuously changing envelope, and blend their registered material detail. The envelope's convex hull is a coordinate guide and is never painted or used to fill holes. Inside it, the image deforms; outside it, horizontal/vertical distance is transported at 1:1 so faint shadows and translucent materials cannot expand into ribbons. A compiled native-size mesh samples associated alpha. Exact handle endpoints use their original raster and transform.
+
+Position, apparent size and angle interpolate between the actual projected endpoint poses. Profile easing, speed and spatial overshoot control velocity within the authored window, with one uninterrupted curve across the cut. Scale, alpha and image progress remain bounded. The same current geometries are composed in both authored depth orders, preserving untransferred foreground/atmosphere occlusion. If a wipe or foreground transfer exchanges two anchors' depth roles, their common nonzero projected support changes ownership continuously; outside that overlap, the original operation remains intact. The composed orders already contain each source's real alpha, so that handoff does not apply their coverage product a second time. This avoids an instantaneous painter-order flip for opaque and translucent bodies and does not introduce spatially displaced duplicate objects.
+
+The implementation is a **2.5D scanline image morph**: it does not recover unseen volume, infer semantic landmarks or use optical flow. Disconnected parts and holes can change coverage while registered surface detail blends. Native frames and actual playback must establish whether an authored pair, its motion speed and its overlap communicate the intended transformation.
+
+`protected_layers` is valid with registered transfers and identifies the complete reading surfaces, glyph planes and persistent disclosures. They are excluded from the world masks and composited once at full authored opacity above the transferred objects. Editorial ownership is selected at the output-frame centre, while their physical camera/plane geometry remains fractionally sampled. Author opacity boundaries between whole shutter intervals and preserve the measured reading budget. A carried chart must retain the exact same raster definition, cue clock and geometry. This separation permits a profile-length world motion without fading or slicing the proposition.
+
+For profile-bound counters, the displayed number likewise uses the output-frame centre throughout its exposure. Its profile count curve, exact endpoints and original reading/cue frame remain intact; the card and camera still receive motion blur. Numeric glyph state is information, so averaging two different digit strings is not an acceptable substitute for physical blur.
 
 ## 7. Motion blur, finishing and brand measurement
 
 Set `motion_blur:{"subframes":3,"shutter":0.5}` for the usual final starting point. Use **3–5 samples** for final work; the engine accepts 1–16 for diagnostics or deliberate projects. Shutter is a fraction of one output frame in `[0,1]`. Samples address the same continuous scene clock and are averaged before the finishing pass. A one-sample preview is explicitly a blur diagnostic and cannot approve final fast-motion edges.
+
+Registered object transfers also integrate local translation within each sample's finite exposure bin. Associated-alpha directional filtering connects fast thin edges instead of displaying three separated sharp copies. The actual scene still uses its declared 3–5 temporal states; changing shape/rotation remains sampled, and the within-bin translation approximation is recorded in frame evidence only when used. Type ownership and counter digits remain discrete information states, while their plane/camera geometry retains ordinary temporal blur. Inspect the moving and settled pictures: a soft traveling object is not evidence of a sharp settled asset or perceptually smooth playback.
 
 `finishing.json` records the resolved defaults plus scene overrides, actual preview scale, motion-blur settings, fingerprint and grade chart report. Every listed key below is present after resolution. Do not claim a JSON record proves application; inspect the full-resolution output and actual encode.
 
