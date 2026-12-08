@@ -1,0 +1,1980 @@
+{
+  "schema": "documentary-native-review/1",
+  "reviewer": "ChatGPT native-frame review team; each shot and boundary is attributed to its actual reviewer",
+  "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+  "index_sha256": "fdcd9ba5bcf6c1da440cf7f46b7e655094e99c224c44f809641b01a999bd858f",
+  "scope": "All 382 selected native PNGs for 50 shots and all 49 complete boundary windows were actually opened across three attributed reviewers. Pass decisions concern the stated sampled copy/held-layout scope; entry masking, translucent world overlaps, stepped edges, flat procedural material and motif reuse remain documented. No continuous playback, listening or overall Documentary Grade acceptance is claimed.",
+  "shot_reviews": [
+    {
+      "id": "S01",
+      "decision": "pass",
+      "observation": "Frames 0, 2, 4 and 31 show crisp ASTER RELAY on rough cream paper with a neon-yellow marker, a taped parcel right and subdued depot behind. The held title and fictional-story disclosure are singular and unobstructed. Grain and mild pixel steps on angular objects are visible; this is an illustrated procedural world.",
+      "comparison_observation": "The introductory paper name card and parcel establish a broad identity view. S02 shifts to a left parcel and large EVERY PARCEL typography with yellow word emphasis, changing both reading balance and text treatment.",
+      "inspected_frame_ids": [
+        0,
+        2,
+        4,
+        31
+      ],
+      "key_frame": 4,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S02",
+      "decision": "pass",
+      "observation": "At 35 partial EVERY has reduced clarity against a departing pale parcel during the wipe. By 37 and 39 EVERY PARCEL is sharp, with yellow word emphasis and clear separation from the left parcel. At 64 emphasis has released but letters remain readable. No ASTER RELAY card residue survives the hold.",
+      "comparison_observation": "The word emphasis and left parcel replace S01 paper-card/right-parcel arrangement. S03 instead makes a large clock the primary object under TOMORROW, changing the focal object and text organization.",
+      "inspected_frame_ids": [
+        35,
+        37,
+        39,
+        64
+      ],
+      "key_frame": 39,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S03",
+      "decision": "pass",
+      "observation": "At 68 TOMORROW is complete with its right segment still dim under the wipe. Frames 70 and 72 show opaque sharp type and a settled cream clock with magenta rim; 98 holds that clear word. No EVERY PARCEL residue or duplicate letters are visible. Fine clock ticks and hands remain visibly geometric.",
+      "comparison_observation": "The large clock makes time the main object after the parcel-led shot. S04 moves its phrase left above the depot and replaces the clock with a checklist, changing the object and reading balance.",
+      "inspected_frame_ids": [
+        68,
+        70,
+        72,
+        98
+      ],
+      "key_frame": 72,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S04",
+      "decision": "pass",
+      "observation": "THE PROMISE remains clear at 101 while clock/checklist overlap stays in the right-side object area. At 103 and 105 checklist and type are settled; the yellow emphasis changes within the phrase without duplicate glyphs. At 123 it releases while the wording remains sharp. No TOMORROW ghost appears beneath it.",
+      "comparison_observation": "The phrase and depot/checklist pairing follow the prior clock-led shot. S05 then resolves a numerical 1 PROMISE card beside stacked parcels, changing information form and object grouping.",
+      "inspected_frame_ids": [
+        101,
+        103,
+        105,
+        123
+      ],
+      "key_frame": 105,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S05",
+      "decision": "pass",
+      "observation": "At 127 the rough-paper card is entering with no old headline overlap. At 129, 131 and 173 a single 1 above PROMISE is clear beside four stacked parcels and a smaller depot. Number and label stay separate and unobstructed in all inspected held states.",
+      "comparison_observation": "The number-and-label card replaces S04 word emphasis. S06 expands to the full two-line title on a broad cream surface with black inset and neon bolt, changing the foreground scale and composition.",
+      "inspected_frame_ids": [
+        127,
+        129,
+        131,
+        173
+      ],
+      "key_frame": 131,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S06",
+      "decision": "pass",
+      "observation": "At 177 the title sting is cropped by the entry wipe. At 179, 181 and 223 the complete two-line THE PROMISE OF TOMORROW is readable on cream paper, with a neon bolt inside a black inset and a thin underline. Dim book and cropped clock stay behind; no former 1 PROMISE counter persists.",
+      "comparison_observation": "The wide title card, bolt and underline form a distinct title sting after the compact numerical card. S07 becomes the smaller ORIGIN 01 chapter marker with map and depot, changing scale and editorial role.",
+      "inspected_frame_ids": [
+        177,
+        179,
+        181,
+        223
+      ],
+      "key_frame": 181,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S07",
+      "decision": "pass",
+      "observation": "At 227 ORIGIN is crisp and its underline begins while the clock remains outgoing right. At 229 the clock is almost gone; 231 and 252 show settled ORIGIN 01 on one cream card, completed underline, map left and depot low right. The text does not double or intersect the underline.",
+      "comparison_observation": "The small chapter title plus 01 and underline replace the preceding broad title-and-bolt layout. S08 changes to a counting numeral and a group of bicycles, with a different foreground action on the familiar paper treatment.",
+      "inspected_frame_ids": [
+        227,
+        229,
+        231,
+        252
+      ],
+      "key_frame": 231,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S08",
+      "decision": "pass",
+      "observation": "At 256 a light residual numeral is visible during the 0-to-1 change; RIDERS stays fixed. At 258, 260 and 284 one clear 3 RIDERS is held. Three overlapping neon bicycles remain recognizable against the depot; fine spokes and frame diagonals are stepped. Paper texture does not obstruct the text.",
+      "comparison_observation": "The actually inspected preceding boundary and shot states show the count resolving to 3 as bicycles enter. S07 is a chapter marker; S09 progresses a route tracer. These are distinct information actions despite recurring cream paper.",
+      "inspected_frame_ids": [
+        256,
+        258,
+        260,
+        284
+      ],
+      "key_frame": 260,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S09",
+      "decision": "pass",
+      "observation": "At 288 the neon route tracer begins, at 290 it has advanced with a short endpoint trail, and at 292 it is complete with one endpoint. Frame 315 holds the completed route. ONE MARKET stays sharp on paper above the large depot and dim bicycle row. Fine roof and bicycle edges remain stepped.",
+      "comparison_observation": "The visible route-fill progression follows the numeral change. S10 replaces the route card with a hand-to-hand parcel transfer and a separate TRUST card, changing the main subject and action.",
+      "inspected_frame_ids": [
+        288,
+        290,
+        292,
+        315
+      ],
+      "key_frame": 292,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S10",
+      "decision": "pass",
+      "observation": "At 319 TRUST is partial and translucent over the departing roof. At 321, 323 and 341 it is fully opaque and crisp on cream paper, with a parcel between illustrated hands and bright magenta/yellow sleeves. A dark checklist remains below right. Held title and disclosure are clear; faceted hands and parcel limit realism.",
+      "comparison_observation": "The parcel exchange supplies an action metaphor after the map trace. S11 changes to a clock, bicycles and SPEED emphasis. S14 later repeats this hand-transfer motif with a different text layout and background; that reuse is visible.",
+      "inspected_frame_ids": [
+        319,
+        321,
+        323,
+        341
+      ],
+      "key_frame": 323,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S11",
+      "decision": "pass",
+      "observation": "At 345 SPEED is black on yellow while the clock enters over outgoing sleeve/checklist shapes. At 346 the last checklist strip clears; at 347 clock, bicycles and SPEED remain. At 362 emphasis releases to cream type in the same clear position. The title stays outside the busy object overlap.",
+      "comparison_observation": "The clock-and-bicycle layout with SPEED emphasis replaces hands and TRUST. S12 changes to SHARED ROUTE on paper with book and map, replacing the timing object with a route-record motif.",
+      "inspected_frame_ids": [
+        345,
+        346,
+        347,
+        362
+      ],
+      "key_frame": 347,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S12",
+      "decision": "pass",
+      "observation": "At 365 SHARED receives yellow emphasis while a book overlaps the departing clock. At 367 and 369 SHARED ROUTE is settled on cream paper with book right and map/ribbon low left. At 387 emphasis releases and the phrase remains sharp. Book rules are visibly stepped; no SPEED wording remains.",
+      "comparison_observation": "The book/map evidence grouping follows the clock/bike shot. S13 changes to a three-person courier silhouette and KNOWN CUSTOMERS on black, giving the next shot a different subject and reading field.",
+      "inspected_frame_ids": [
+        365,
+        367,
+        369,
+        387
+      ],
+      "key_frame": 369,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S13",
+      "decision": "pass",
+      "observation": "At 391 KNOWN CUSTOMERS is crisp while an incoming courier is translucent over the book. At 393, 395 and 414 the book is gone and three faceless polygonal couriers occupy the right over a dark depot. A central yellow figure carries paper with two magenta figures behind. Held title and disclosure are single and clear.",
+      "comparison_observation": "The courier group replaces the preceding shared book/map. S14 returns to the hand-to-hand parcel motif and a large dark parcel backdrop. The group creates a distinct silhouette but does not supply photographic character detail.",
+      "inspected_frame_ids": [
+        391,
+        393,
+        395,
+        414
+      ],
+      "key_frame": 395,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S14",
+      "decision": "pass",
+      "observation": "At 418 cropped translucent HAN enters over an outgoing courier. At 420 and 422 HAND TO HAND is fully opaque on its black strip, with exchange parcel left and large dark parcel behind. At 450 the phrase remains clean. Old KNOWN CUSTOMERS wording and courier remnants have cleared in held states.",
+      "comparison_observation": "This shot reuses S10 hands but changes the title to HAND TO HAND and background to a large parcel. S15 then changes to a depot and clock beneath EVENING; the hand motif repeats with different supporting layout, not a new realistic human action.",
+      "inspected_frame_ids": [
+        418,
+        420,
+        422,
+        450
+      ],
+      "key_frame": 422,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S15",
+      "decision": "pass",
+      "observation": "At 454 the magenta clock enters over fading sleeve/parcel while EVENING remains crisp upper-left. At 456 and 458 clock, depot and lower-left parcels are fully resolved. At 475 heading and disclosure remain readable despite small framing drift. Hand-exchange objects and copy are gone; fine clock diagonals remain stepped.",
+      "comparison_observation": "The depot and clock replace hands and parcel. This reuses the earlier clock motif with a new background and heading. S16 brings in a bright checklist left and bicycles right below CHECK, changing the main evidence object.",
+      "inspected_frame_ids": [
+        454,
+        456,
+        458,
+        475
+      ],
+      "key_frame": 458,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S16",
+      "decision": "pass",
+      "observation": "At 478 CHECK enters dim and partially clipped at the wipe over the old clock, with transient checklist softness. At 479 and 480 CHECK is opaque and crisp above subdued bicycles; cream checklist and neon checks fill the left. Frame 494 retains this hierarchy with slight framing movement. EVENING and the clock are gone in held states.",
+      "comparison_observation": "The checked sheet replaces the prior clock/depot. S17 converts the single checklist to an open two-page book and swaps bicycles for parcel shelves, with yellow emphasis added to BOOK.",
+      "inspected_frame_ids": [
+        478,
+        479,
+        480,
+        494
+      ],
+      "key_frame": 480,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S17",
+      "decision": "pass",
+      "observation": "At 497 BOOK is black on neon yellow while the opening book crosses fading bicycles. At 498 and 499 the two-page book is resolved with yellow checks and dark rules; parcel shelves stay subdued left. At 512 emphasis releases to cream BOOK on black. Disclosure is clear. Fine page edges and rules are stepped; no CHECK or bicycle residue remains.",
+      "comparison_observation": "The two-page ledger and parcel shelves visibly replace S16 single checklist and bicycle row. Yellow word emphasis supports BOOK while the page-opening geometry is the central object change. The sampled states establish that change without claiming continuous motion quality.",
+      "inspected_frame_ids": [
+        497,
+        498,
+        499,
+        512
+      ],
+      "key_frame": 499,
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "S18",
+      "decision": "pass",
+      "observation": "DAILY CHECK is readable on a torn-paper card at 515 and 517 beneath a dark checklist. An old ledger overlaps the right shelves at 515, clears at 516, and the shelf/parcel details are sharp by 517. At 519 and 551 the card, lime rule and nine shaded parcels on three shelves hold cleanly; the disclosure is intact. Faces remain flat illustrative shading.",
+      "comparison_observation": "The dark single checklist and bright parcel shelves replace the previous open ledger and BOOK panel. The card is lower left and the parcel grouping is distinct.",
+      "inspected_frame_ids": [
+        515,
+        517,
+        519,
+        551
+      ],
+      "key_frame": 519,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S19",
+      "decision": "pass",
+      "observation": "The 2018/2021 timeline is readable at 555 while a short lime fill begins and the old shelves still recede. By 557 the shelves have cleared and the lime fill is nearly complete. At 559 and 584 the complete timeline sits above a depot and three-node lime route with a magenta path. Disclosure is clean; route diagonals are stepped.",
+      "comparison_observation": "The timeline/depot/route replaces DAILY CHECK and parcel shelves. Both year labels are separate and the new full-width line differs from the prior checklist card.",
+      "inspected_frame_ids": [
+        555,
+        557,
+        559,
+        584
+      ],
+      "key_frame": 559,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S20",
+      "decision": "pass",
+      "observation": "REACH is fully readable at 587 over an incoming twelve-building cluster. The outgoing depot persists right at 587 and as a thin slice at 588, then clears. At 589 and 603 the black lower-left REACH panel is clean beneath white buildings with magenta sides/roofs and a depot. Disclosure remains complete; building faces and window grids are repetitive and flat.",
+      "comparison_observation": "The clustered buildings replace the timeline and larger depot/route composition; neither 2018 nor 2021 remains as title copy.",
+      "inspected_frame_ids": [
+        587,
+        588,
+        589,
+        603
+      ],
+      "key_frame": 589,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S21",
+      "decision": "pass",
+      "observation": "At 605 DISTRICTS is legible on the entering translucent counter while its changing numeral is partly obscured by the old large building group. By 607 the counter is crisp 12 DISTRICTS; 609 and 627 retain clear copy on bright torn paper at right beside twelve smaller buildings at left. The disclosure is complete.",
+      "comparison_observation": "The numeric counter and smaller left-hand group differ from the previous large group with REACH below. Entry briefly duplicates building groups, but the old headline clears.",
+      "inspected_frame_ids": [
+        605,
+        607,
+        609,
+        627
+      ],
+      "key_frame": 609,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S22",
+      "decision": "pass",
+      "observation": "At 629 the DISTRICTS chart labels 1, 12, 2018 and 2021 are readable while the tall bar is still growing and old route geometry overlaps entering parcels. At 631 the lime bars and parcel edges are crisp; 633 and 656 show a complete short 1/2018 bar and tall 12/2021 bar, four bright parcels right and subdued buildings. Disclosure is complete.",
+      "comparison_observation": "The bar chart replaces the plain 12 DISTRICTS counter and the bright parcel group replaces the previously bright buildings. The title word repeats, but the displayed chart and composition change.",
+      "inspected_frame_ids": [
+        629,
+        631,
+        633,
+        656
+      ],
+      "key_frame": 633,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S23",
+      "decision": "pass",
+      "observation": "The same DISTRICTS bar chart with 1/2018 and 12/2021 is retained and readable at 660, 662, 664 and 686. The world beneath changes from parcels/buildings to an open dark ledger and a bright magenta-rimmed clock; the last parcel fragment has cleared by 662. Clock hands/marks are clean at 664 and 686, with stepped ledger diagonals. Disclosure is complete.",
+      "comparison_observation": "This shot retains the actual chart copy instead of introducing another headline. Its large clock and ledger replace the prior bright parcel group and dark buildings, so the illustrated world is distinct despite the reused card.",
+      "inspected_frame_ids": [
+        660,
+        662,
+        664,
+        686
+      ],
+      "key_frame": 664,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S24",
+      "decision": "pass",
+      "observation": "At 690 a narrow blank counter card and parcels enter right while a second clock settles left; the old right clock/ledger remain during the wipe. At 692 the card reads crisp 100 COMPLETED, and 694 and 721 hold clean numeral/label above four dark parcels, with one bright clock left. The disclosure is complete; counter entry before 692 has numeral trails.",
+      "comparison_observation": "The numeric delivery counter replaces DISTRICTS and its bars. The bright clock moves left, and parcels replace the open ledger beneath the right-hand card.",
+      "inspected_frame_ids": [
+        690,
+        692,
+        694,
+        721
+      ],
+      "key_frame": 694,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S25",
+      "decision": "pass",
+      "observation": "COMPLETED is readable as black type on lime at 723, though the right side is dimmer during entry. At 724 and 725 the full headline is bright and crisp above a dark checked form and a black oval-topped stamp-like object with a magenta/lime base. Frame 737 retains the clean headline. Disclosure is complete; the black object body merges strongly with the background.",
+      "comparison_observation": "The large highlighted word replaces the 100 COMPLETED counter. The form and stamp-like object replace the previous bright clock and dark parcels, with reduced object/background separation.",
+      "inspected_frame_ids": [
+        723,
+        724,
+        725,
+        737
+      ],
+      "key_frame": 725,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S26",
+      "decision": "pass",
+      "observation": "REFUNDS stays fully readable at 740, 741 and 742 on lime. At 740 the old stamp base ghosts across the entering pale envelope; by 741 it is gone, leaving a dark open ledger and a pale envelope with a red-orange circular check seal. Frame 760 retains clear REFUNDS in white after the highlight clears. Disclosure is intact; diagonal paper/envelope edges are stepped.",
+      "comparison_observation": "The ledger and sealed envelope replace the form and stamp object. The title moves left, and the envelope becomes the bright subject at right.",
+      "inspected_frame_ids": [
+        740,
+        741,
+        742,
+        760
+      ],
+      "key_frame": 742,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S27",
+      "decision": "pass",
+      "observation": "OTHER PAGE is fully readable at 762 while the old bright envelope and new bright ledger overlap at right. By 764 and 766 the outgoing envelope has gone; the bright open ledger sits right and a dark sealed envelope left below the torn title card. Frame 784 holds this clean composition and a complete disclosure. Thin ledger rules and page edges remain stepped.",
+      "comparison_observation": "The bright emphasis shifts from the envelope to the ledger, with a large torn title card upper left instead of the REFUNDS word. The envelope moves left and darkens.",
+      "inspected_frame_ids": [
+        762,
+        764,
+        766,
+        784
+      ],
+      "key_frame": 766,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S28",
+      "decision": "pass",
+      "observation": "NIGHT is fully readable at 786 on a lower black panel under a magenta cloud while a departing ledger slice remains right under rain streaks. By 787 the ledger has cleared. At 788 and 801 the cloud, rain, gray blocked bridge and magenta river strip form a distinct clean held scene, with full disclosure. The bridge/cloud/river remain flat and the dark bridge has limited separation.",
+      "comparison_observation": "The bridge in rain replaces the envelope/ledger world and OTHER PAGE card. The title becomes a compact lower panel, leaving the cloud and rain as the main context.",
+      "inspected_frame_ids": [
+        786,
+        787,
+        788,
+        801
+      ],
+      "key_frame": 788,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S29",
+      "decision": "pass",
+      "observation": "At 803 CRISIS is readable on the entering chapter card while its 02 number is still clipped by the incoming right edge and old cloud/rain overlaps. At 805 the whole 02 CRISIS card is readable with the lime divider almost extended; 807 and 824 hold the complete divider and clean chapter copy over the bridge/rain backdrop. Disclosure is intact on dark backing.",
+      "comparison_observation": "A large central chapter card replaces the small NIGHT label and exposed cloud/bridge composition. The actual entry is partial, while the held chapter number and word are uncropped.",
+      "inspected_frame_ids": [
+        803,
+        805,
+        807,
+        824
+      ],
+      "key_frame": 807,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S30",
+      "decision": "pass",
+      "observation": "BRIDGE CLOSED is readable at 827 with the route dot beginning, while old and new bridge positions overlap into doubled towers and roads. At 829 only the new bridge remains, though the route dot still trails near its end. At 831 and 866 the route ends in one clean lime circle and the blocked bright bridge sits beside a dark parcel pile. Disclosure is intact; thin diagonal edges are stepped.",
+      "comparison_observation": "The large CRISIS chapter card is replaced by a smaller route card and a brighter bridge with parcels. The visible bridge-position overlap is confined to entry samples.",
+      "inspected_frame_ids": [
+        827,
+        829,
+        831,
+        866
+      ],
+      "key_frame": 831,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S31",
+      "decision": "pass",
+      "observation": "GREEN is fully readable at 868 while a new large clock overlaps the departing bright bridge. By 869 the old bright bridge is gone, leaving a subdued blocked bridge left and a bright magenta-rimmed clock right. At 870 and 882 the clock marks/hands and lower-left GREEN are clean, with full disclosure. Materials remain shallow and graphic.",
+      "comparison_observation": "The clock becomes the dominant bright subject, replacing the route card and parcel pile; the bridge moves left and darkens. BRIDGE CLOSED copy is absent.",
+      "inspected_frame_ids": [
+        868,
+        869,
+        870,
+        882
+      ],
+      "key_frame": 870,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S32",
+      "decision": "pass",
+      "observation": "At 884 a new GREEN black panel sits over overlapping old and larger incoming clocks, with a bright checked form left. By 885 the old bridge and clock clear. At 886 and 900 GREEN is crisp above the dark oversized clock, and the perforated form, lime header/check and barcode are distinct. Disclosure is complete; paper/clock edges are stepped.",
+      "comparison_observation": "GREEN is reused at a new position, but the old lower-left word clears before the new panel appears. The checked form and larger dark clock replace the exposed bridge and bright right-hand clock.",
+      "inspected_frame_ids": [
+        884,
+        885,
+        886,
+        900
+      ],
+      "key_frame": 886,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S33",
+      "decision": "pass",
+      "observation": "LATE is fully readable on lime at 904 while old large dark and new smaller bright clocks still overlap. By 906 the outgoing clock is gone and the new markings are crisp. At 908 the highlighted title and at 925 its white-on-black state are clean above dark parcels and a bright magenta-rimmed clock. Disclosure is intact; faces and outlines remain flat and stepped.",
+      "comparison_observation": "The LATE label and parcel stack replace GREEN and the checked form. The clock is smaller and brighter, moving toward the center with open black space at right.",
+      "inspected_frame_ids": [
+        904,
+        906,
+        908,
+        925
+      ],
+      "key_frame": 908,
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "S34",
+      "decision": "pass",
+      "observation": "929 is a partial world/card wipe with no readable counter. At 931 and 933 the ragged white counter card is fully exposed, showing black 100 and a separate COMPLETED label beneath a lime rule; 959 holds this clear value. No LATE letters persist. Thin clock and paper edges are visibly stepped.",
+      "comparison_observation": "The numerical completion claim is visually distinct from the next dispatcher portrait. Pink/lime paper forms and a black grainy field supply the Voltcrate treatment; the value/label hierarchy remains clear.",
+      "key_frame": 933,
+      "inspected_frame_ids": [
+        929,
+        931,
+        933,
+        959,
+        960,
+        961,
+        962
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S35",
+      "decision": "pass",
+      "observation": "DISPATCHER is fully readable on the left torn-paper card at 963 and 964 while the world wipe reveals a lime central figure and two pink figures. A thin old clock edge remains at far right at 964, then is gone at 965. 965, 966 and 981 hold clean title and separate figures, with a grey ledger below left.",
+      "comparison_observation": "The left title/right people arrangement identifies the dispatcher after the counter. Faceted heads and hands and stepped ledger rules limit realism, but the held title has no competing copy.",
+      "key_frame": 965,
+      "inspected_frame_ids": [
+        963,
+        964,
+        965,
+        966,
+        981,
+        982,
+        983,
+        984
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S36",
+      "decision": "pass",
+      "observation": "At 985 and 986 DISTRICTS / 12 and CROSSINGS / 1 are already fully readable on the opaque white comparison card with lime divider while the rightmost old figure clears. At 987 the figures are gone. 988, 989 and 1023 hold both values and headings clearly above the checked ledger and dim bridge.",
+      "comparison_observation": "Two explicit columns change the dispatcher beat into a twelve-to-one capacity comparison. The following building array spatializes the twelve districts; thin ledger/bridge diagonals remain stepped.",
+      "key_frame": 989,
+      "inspected_frame_ids": [
+        985,
+        986,
+        987,
+        988,
+        989,
+        1023,
+        1024,
+        1025,
+        1026
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S37",
+      "decision": "pass",
+      "observation": "1027 shows full black TWELVE on lime as the right ledger wipe continues; all twelve pink-sided buildings are visible by 1028, with a trailing ledger strip. 1029 clears that strip. At 1030 and 1031 the emphasized word is clean, and at 1047 the emphasis has withdrawn to off-white TWELVE on black, still legible.",
+      "comparison_observation": "The array gives the prior comparison a spatial district count. The dim left ledger is incoming context, not an uncleared old right ledger; shallow extrusion and stepped roofs remain visible.",
+      "key_frame": 1031,
+      "inspected_frame_ids": [
+        1027,
+        1028,
+        1029,
+        1030,
+        1031,
+        1047,
+        1048,
+        1049,
+        1050
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S38",
+      "decision": "pass",
+      "observation": "At 1051 ONE CROSSING is clear on opaque torn paper while lime draws along the upper branch. At 1052 the bridge and orange X are revealed; the lower route starts and reaches the junction at 1053. The junction dot settles at 1054; 1055 and 1079 hold the Y route and title cleanly beside the separate bridge.",
+      "comparison_observation": "This route mechanism explains the single vulnerable connection after the building count. Orange marks the blockage, pink supplies cables/river, and lime marks the path; visible stepped diagonals and flat depth remain.",
+      "key_frame": 1055,
+      "inspected_frame_ids": [
+        1051,
+        1052,
+        1053,
+        1054,
+        1055,
+        1079,
+        1080,
+        1081
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S39",
+      "decision": "pass",
+      "observation": "At 1082 HIDDEN is only partly exposed within the wipe band, with outgoing bridge pylon/cable crossing the entry. At 1083 the full off-white word is clear on black and only a tiny old river sliver remains far right. At 1084 the old world is gone; at 1097 HIDDEN is black on lime, clear beside four taped parcels and a dim envelope.",
+      "comparison_observation": "The parcel stack and subdued envelope change the crossing diagram into hidden obligations. Entry overlap is expressly retained; the sampled hold has clear copy, while the object treatment is flat and grainy.",
+      "key_frame": 1084,
+      "inspected_frame_ids": [
+        1082,
+        1083,
+        1084,
+        1097,
+        1098,
+        1099,
+        1100
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S40",
+      "decision": "pass",
+      "observation": "1101 exposes only part of COST on a translucent strip. At 1102 full COST OF PROMISE is readable on opaque paper with a lime left rule; an old envelope strip remains at far right. 1103 clears it. 1104, 1105 and 1135 hold clean title above a dim pink clock with a bright sealed envelope at left.",
+      "comparison_observation": "Envelope, clock and cost title create a promise/time beat after HIDDEN. The bottom clock rim is cropped and the forms have schematic depth, but the held title is separated from both objects.",
+      "key_frame": 1105,
+      "inspected_frame_ids": [
+        1101,
+        1102,
+        1103,
+        1104,
+        1105,
+        1135,
+        1136,
+        1137,
+        1138
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S41",
+      "decision": "pass",
+      "observation": "At 1139 REPAIR is fully readable and the lime divider begins; the translucent right edge is over the old clock beyond the word. 1140 reveals chapter 03 and most of the divider. 1141 has no old clock. 1142, 1143 and 1189 hold the complete REPAIR / 03 card clearly over the warehouse and lime barricade.",
+      "comparison_observation": "The centered numbered chapter supplies a distinct repair-section hierarchy after the narrow title card. The upper-left disclosure stays readable on black; grain and stepped architecture/barricade edges remain polish limitations.",
+      "key_frame": 1143,
+      "inspected_frame_ids": [
+        1139,
+        1140,
+        1141,
+        1142,
+        1143,
+        1189,
+        1190,
+        1191,
+        1192
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S42",
+      "decision": "pass",
+      "observation": "1193 has clear SECOND ROUTE on opaque paper as the lime trace starts along its baseline; old world imagery remains only beyond the paper. 1194 shows the descending trace with translucent drawing heads; 1195 nearly completes it. At 1196 the endpoint dot settles, and 1197 and 1218 hold a clean detour diagram and title.",
+      "comparison_observation": "The route drawing makes the repair concrete after the chapter. A separate pale connector crosses the larger lime world route and pink river below the inset, without obscuring the title; sloping route edges visibly step.",
+      "key_frame": 1197,
+      "inspected_frame_ids": [
+        1193,
+        1194,
+        1195,
+        1196,
+        1197,
+        1218,
+        1219,
+        1220,
+        1221
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S43",
+      "decision": "pass",
+      "observation": "At 1222 the DELAYS PUBLISHED card remains fully readable while the warning sheet and old route overlap only in the advancing world band. 1223 leaves a small old bridge/river remnant at right and 1224 only a pink tip. 1225 clears it; 1226 and 1247 hold clean copy above the dim pink clock beside the orange warning notice.",
+      "comparison_observation": "The publication statement and warning sheet distinguish this beat from the route repair. The clock is cropped at the lower edge and the objects remain flat; no SECOND ROUTE title competes with the held copy.",
+      "key_frame": 1226,
+      "inspected_frame_ids": [
+        1222,
+        1223,
+        1224,
+        1225,
+        1226,
+        1247,
+        1248
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S44",
+      "decision": "pass",
+      "observation": "1249 already shows black 0 above separate OWED on the full white card; the old warning sheet overlaps incoming coins outside the counter. At 1250 the old warning/clock have gone. 1251, 1253 and 1270 hold the zero balance clearly, with a dim sealed envelope behind and three lime coin stacks at right.",
+      "comparison_observation": "The numerical balance makes the refund result concrete after publication. The coin and envelope context remains outside the held value/label, though ellipse and sloping envelope edges show stepping.",
+      "key_frame": 1253,
+      "inspected_frame_ids": [
+        1249,
+        1250,
+        1251,
+        1253,
+        1270,
+        1271,
+        1272
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S45",
+      "decision": "pass",
+      "observation": "1273 exposes RECOVERY in black on lime, but the outgoing left coin stack overlaps its final Y at the wipe edge; this entry is not clean held type. At 1274 and 1275 the old envelope and coins are gone and the full word is clear below warehouses and two parcels. At 1288 the emphasis withdraws to off-white on black, still clear.",
+      "comparison_observation": "The depot-centered scene makes recovery distinct from the preceding zero balance. The explicit entry Y overlap is retained as a polish limitation; the inspected hold is clean, with simplified architecture and stepped outlines.",
+      "key_frame": 1275,
+      "inspected_frame_ids": [
+        1273,
+        1274,
+        1275,
+        1288,
+        1289,
+        1290
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S46",
+      "decision": "pass",
+      "observation": "At 1291 SLOWER and STEADIER are clear below the bicycles as the lime timeline starts, with old warehouse/new clock mixture only right of the card. 1292 clears the warehouse. 1293 nearly completes the bar; 1295 and 1323 hold the full endpoint-to-endpoint timeline with both labels legible.",
+      "comparison_observation": "The two-endpoint timeline shows a change in pace after the depot recovery. Some bicycle wheels are cropped at the left edge, and tubes, rims and clock ticks show stepping; the held text is uncrowded.",
+      "key_frame": 1295,
+      "inspected_frame_ids": [
+        1291,
+        1292,
+        1293,
+        1295,
+        1323,
+        1324,
+        1325,
+        1326
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S47",
+      "decision": "pass",
+      "observation": "1327 has fully readable USEFUL NUMBERS while the outgoing bright clock overlaps the incoming ledger to the right, outside the title. 1328 clears that clock, revealing the checked ledger. At 1329, 1330, 1331 and 1355 the ragged white card and lime left rule hold cleanly above the dim clock and two-page ledger.",
+      "comparison_observation": "The clock/ledger arrangement links the lesson to measurement after the pace timeline. Fine ledger diagonals and clock ticks are visibly stepped, with flat lighting and prominent grain; there is no held copy collision.",
+      "key_frame": 1331,
+      "inspected_frame_ids": [
+        1327,
+        1328,
+        1329,
+        1330,
+        1331,
+        1355,
+        1356,
+        1357,
+        1358
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S48",
+      "decision": "pass",
+      "observation": "1359 exposes only REV of REVEAL PROBLEMS in the wipe band above the outgoing ledger; it is a partial entry. At 1360 the full title is readable, though final S sits in the trailing darker band. 1361 and 1362 clear the old ledger; 1363 and 1383 hold clean black title on paper above dim pink-roofed city blocks, warning sheet at left.",
+      "comparison_observation": "The warning notice and districts make useful measurement a problem-revelation beat. The card changes side from S47 and its held words are separated from both objects; flat city lighting and stepped diagonal edges remain.",
+      "key_frame": 1363,
+      "inspected_frame_ids": [
+        1359,
+        1360,
+        1361,
+        1362,
+        1363,
+        1383,
+        1384,
+        1385,
+        1386
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S49",
+      "decision": "pass",
+      "observation": "At 1387 EARLY is already clear off-white on black above the envelope/city wipe. At 1388 the sealed envelope is nearly exposed and only a thin old building strip remains far right. 1389, 1390 and 1403 hold EARLY clearly above the pale envelope and three dim figures, with old city gone.",
+      "comparison_observation": "The word and envelope/customer group turn problem revelation into early intervention. The left figure is cropped by the frame and the right figure is mostly covered by the envelope; this does not cross the held title, but limits the naturalistic composition.",
+      "key_frame": 1389,
+      "inspected_frame_ids": [
+        1387,
+        1388,
+        1389,
+        1390,
+        1403,
+        1404,
+        1405,
+        1406
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "S50",
+      "decision": "pass",
+      "observation": "At 1407 only MAKE PRO plus VISIBLE is exposed, partly darkened by the outgoing envelope wipe; the lightning mark is faint. 1408 exposes full MAKE PROBLEMS / VISIBLE and bright lime logo on the pale card, with an extending underline. 1409 is clear with the parcel behind right; 1410 and 1411 hold the sharp logo, complete underline and full closing copy.",
+      "comparison_observation": "The logo/message card gives the close a distinct hierarchy after EARLY. Dim route, pink river and parcel remain outside its copy. This verifies the inspected closing stills only; no end fade, continuous playback or sound assessment is inferred.",
+      "key_frame": 1411,
+      "inspected_frame_ids": [
+        1407,
+        1408,
+        1409,
+        1410,
+        1411
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    }
+  ],
+  "boundary_reviews": [
+    {
+      "id": "B01",
+      "decision": "pass",
+      "observation": "Window 31–38 shows the paper title at 31, its complete removal at 32, overlapping parcel worlds at 33–34 and the new layout resolved by 36–38.",
+      "copy_observation": "ASTER RELAY clears before EVERY PARCEL. At 35 partial EVERY briefly has reduced clarity over a pale outgoing parcel; it resolves at 36. No held-word collision occurs. The entry clarity limitation is retained.",
+      "inspected_frame_ids": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B02",
+      "decision": "pass",
+      "observation": "Window 64–71 removes EVERY PARCEL at 65, then introduces clock and cropped TOMORROW through the wipe. The right segment is dim at 68 and opaque by 69–71.",
+      "copy_observation": "The outgoing phrase and surface are gone before TOMORROW. Short partial/dim incoming states remain, while held letters are sharp and single with no prior wording beneath.",
+      "inspected_frame_ids": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B03",
+      "decision": "pass",
+      "observation": "Window 98–103 holds TOMORROW at 98, removes it at 99 and introduces THE PROMISE left while clock/checklist transition on the right. By 103 the new objects are crisp.",
+      "copy_observation": "No TOMORROW ghost appears beneath THE PROMISE in any inspected frame. The new phrase begins as TH at 99 and is complete at 100. Object overlap stays outside the copy, verifying this exact movie handoff.",
+      "inspected_frame_ids": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B04",
+      "decision": "pass",
+      "observation": "Window 123–130 holds THE PROMISE then clears it at 124. Parcels replace the depot; a new paper card starts at 127 and resolves to 1 PROMISE at 128–130.",
+      "copy_observation": "Old headline and field clear together. The new numeral and label are single-position on their paper. Brief parcel/barcode softness during entry does not obscure settled copy.",
+      "inspected_frame_ids": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B05",
+      "decision": "pass",
+      "observation": "Window 173–180 holds 1 PROMISE and clears it at 174. Broad title paper enters over the parcel/depot world, with full title, bolt and underline visible by 178–180.",
+      "copy_observation": "No counter residue shares the incoming title. THE PROMISE OF TOMORROW is cropped during 175–177 reveal, then complete and clear by 178. The partial reveal is retained as an entry limitation.",
+      "inspected_frame_ids": [
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B06",
+      "decision": "pass",
+      "observation": "Window 223–230 removes the title card, bolt and underline together at 224. ORIGIN enters fresh paper at 225–227 and ORIGIN 01 settles as depot replaces clock.",
+      "copy_observation": "The film title leaves no residue in the chapter card. ORIGIN is crisp by 226 and 01 clear by 228. A short underline endpoint trail does not cross lettering; clock/depot overlap is far right outside copy.",
+      "inspected_frame_ids": [
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B07",
+      "decision": "pass",
+      "observation": "Window 252–259 removes ORIGIN 01 at 253. A 0 RIDERS card enters, the count changes at 256, and 3 RIDERS settles at 257–259 as bicycles appear.",
+      "copy_observation": "No ORIGIN, 01 or underline residue survives. A transient residual numeral is visible at 256 while RIDERS remains sharp. The settled 3 is singular and the outgoing small depot remains outside its card.",
+      "inspected_frame_ids": [
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B08",
+      "decision": "pass",
+      "observation": "Window 284–291 removes 3 RIDERS at 285, introduces ONE MARKET with route outline, and advances a neon trace while a brighter depot replaces the old world.",
+      "copy_observation": "Old count and label clear before the new route card. ONE MARKET stays readable while the endpoint trails briefly. Departing bicycles stay outside the reading field.",
+      "inspected_frame_ids": [
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B09",
+      "decision": "pass",
+      "observation": "Window 315–322 removes the completed route card at 316. Hands/parcel enter left; TRUST is partial and translucent at 319, opaque by 320–322 as checklist replaces depot.",
+      "copy_observation": "No ONE MARKET or map-card residue overlaps TRUST. Frame 319 briefly has reduced clarity over the outgoing roof; by 320 the new word is clearly separated. The entry limitation is explicitly retained.",
+      "inspected_frame_ids": [
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B10",
+      "decision": "pass",
+      "observation": "Window 341–348 removes TRUST and paper at 342. SPEED begins cropped, is complete at 343–344 and receives yellow emphasis at 345 as clock replaces sleeve/checklist.",
+      "copy_observation": "No TRUST residue remains. SPEED stays outside the center-right object overlap; emphasis creates no duplicate glyphs. By 347–348 only the new clock, bikes and copy remain.",
+      "inspected_frame_ids": [
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B11",
+      "decision": "pass",
+      "observation": "Window 362–367 clears SPEED at 363. SHARED ROUTE starts as SH, is complete at 364, then emphasized as book/map replace clock/bikes and settle by 367.",
+      "copy_observation": "No SPEED remains beneath the incoming card. New wording is readable through object handoff; brief book-line softness stays outside copy. Disclosure is readable throughout.",
+      "inspected_frame_ids": [
+        362,
+        363,
+        364,
+        365,
+        366,
+        367
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B12",
+      "decision": "pass",
+      "observation": "Window 387–394 removes SHARED ROUTE and its card at 388. KNOWN CUSTOMERS enters left and is complete by 390 while couriers replace the book at right, with last page clearing by 393.",
+      "copy_observation": "The fictional-story disclosure is fully readable and singular in every inspected frame, including 389. Frame 389 has partial KNOWN CUSTOME and a dim right wipe edge; 390 resolves the whole phrase. No old title persists. This is a Voltcrate-specific finding, independent of another brand review.",
+      "inspected_frame_ids": [
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B13",
+      "decision": "pass",
+      "observation": "Window 414–421 removes KNOWN CUSTOMERS with its strip at 415. Hands/parcel enter as couriers leave. HAND TO HAND is partial at 418, complete at 419, opaque by 420–421.",
+      "copy_observation": "Old wording leaves no residue. The incoming final D is dim at 419 then resolved at 420. Disclosure remains readable; no retained courier geometry intersects the held title.",
+      "inspected_frame_ids": [
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B14",
+      "decision": "pass",
+      "observation": "Window 450–457 removes HAND TO HAND and strip at 451. EVENING is complete by 452; depot enters left and clock replaces parcel/sleeve right, settling by 456–457.",
+      "copy_observation": "The old phrase leaves no residue. Initial E at 451 is an entry reveal; full EVENING remains sharp through object overlap. Its reading area is separate from clock and depot.",
+      "inspected_frame_ids": [
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B15",
+      "decision": "pass",
+      "observation": "Window 475–480 clears EVENING at 476 as a checklist enters. CHECK is dim and partial at 478 over outgoing clock, then fully opaque by 479–480 as bicycles replace the right side.",
+      "copy_observation": "No EVENING residue lies under CHECK. Frame 478 retains a short partial/dim word at the wipe; held 479–480 letters are crisp and singular. Disclosure remains readable throughout.",
+      "inspected_frame_ids": [
+        475,
+        476,
+        477,
+        478,
+        479,
+        480
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B16",
+      "decision": "pass",
+      "observation": "Window 494–499 clears CHECK at 495 as partial BO and parcel shelves enter. BOOK is complete at 496, emphasized at 497, while book opens over departing bikes and settles at 498–499.",
+      "copy_observation": "Old CHECK is completely removed. BOOK is partial/dim only at 495, sharp from 496 and black on yellow without duplicate letters. Bikes are gone in held book states; disclosure remains clear.",
+      "inspected_frame_ids": [
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "reviewer": "ChatGPT voltcrate_completion"
+    },
+    {
+      "id": "B17",
+      "decision": "pass",
+      "observation": "BOOK is clear at 512 and the entire black panel clears at 513. DAILY CHECK is readable on entering torn paper by 514 as a checklist and shelves replace the ledger. At 515 the old ledger overlaps right shelves; it clears at 516 and shelf details sharpen by 517.",
+      "copy_observation": "BOOK does not coexist with DAILY CHECK. The new single title and carried fiction disclosure remain readable; temporary object overlap is present during the wipe.",
+      "inspected_frame_ids": [
+        512,
+        513,
+        514,
+        515,
+        516,
+        517
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B18",
+      "decision": "pass",
+      "observation": "DAILY CHECK holds at 551 and its whole card disappears at 552. A timeline card enters at 553 with both 2018 and 2021 readable. The lime fill starts at 555 and advances through 558 as a depot/route replaces shelves; the last shelf upright clears by 557.",
+      "copy_observation": "The old DAILY CHECK copy clears before both timeline year labels. Years and carried disclosure remain complete; route-fill motion and world overlap are visible in the sequential stills.",
+      "inspected_frame_ids": [
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B19",
+      "decision": "pass",
+      "observation": "The timeline holds at 584 and the whole card/year labels clear at 585. REACH is fully readable by 586 while twelve white/magenta buildings enter. The old depot/route persists through 587, reduces to a thin right slice at 588 and is gone by 589.",
+      "copy_observation": "No timeline year copy remains with REACH. The new lower-left word and fiction disclosure are complete; there is temporary building/depot overlap.",
+      "inspected_frame_ids": [
+        584,
+        585,
+        586,
+        587,
+        588,
+        589
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B20",
+      "decision": "pass",
+      "observation": "REACH holds at 603 and its entire panel clears at 604 while smaller buildings enter over the old large group. At 605 the right counter is translucent with readable DISTRICTS and a partly obscured changing numeral. At 606 the old building group has cleared and 12 has numeral trails.",
+      "copy_observation": "REACH clears before the new counter label. The transition temporarily duplicates building groups and the changing numeral is unsettled; the full disclosure remains intact. Adjacent selected shot frames 607 and 609 show clean 12 DISTRICTS.",
+      "inspected_frame_ids": [
+        603,
+        604,
+        605,
+        606
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B21",
+      "decision": "pass",
+      "observation": "12 DISTRICTS holds at 627 and its counter card clears at 628. A new DISTRICTS chart reveals at upper left, showing years 2018/2021 and values 1/12 by 629 while bars grow. Old route geometry clears at 630 as four parcels enter with barcode blur.",
+      "copy_observation": "The old counter numeral does not persist alongside the chart. The repeated DISTRICTS word belongs to the new chart; its labels and fiction disclosure are readable while the bars and world settle.",
+      "inspected_frame_ids": [
+        627,
+        628,
+        629,
+        630
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B22",
+      "decision": "pass",
+      "observation": "The full DISTRICTS chart holds at 656 and is retained throughout 657–663 while the background changes. A ledger enters at 658, instrument panel edge at 659 and clock at 660. A last parcel fragment remains at 661 then clears by 662; clock trails settle at 662–663.",
+      "copy_observation": "The same chart copy remains clear throughout this boundary; no new competing headline appears. All values/year labels and the carried disclosure stay readable above the world overlap.",
+      "inspected_frame_ids": [
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B23",
+      "decision": "pass",
+      "observation": "The chart holds at 686 and disappears completely at 687. A new left clock enters at 688–689 while the old right clock/ledger remain. A blank counter-card strip appears at 690; COMPLETED is readable at 691 while its two-digit numeral trails. By 692–693 the old world is gone and 100 COMPLETED is crisp.",
+      "copy_observation": "DISTRICTS and its chart labels clear before COMPLETED. The entry numeral is visibly unsettled at 691, then reaches a clean 100; disclosure is intact and the final counter has no old chart copy.",
+      "inspected_frame_ids": [
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B24",
+      "decision": "pass",
+      "observation": "100 COMPLETED holds at 721 and the whole counter card clears at 722 as a dark checked form wipes in. At 723 a large highlighted COMPLETED is readable with a dimmer right end while the stamp-like object replaces the old clock/parcels. At 724 the full new headline and new world are clear.",
+      "copy_observation": "The old numeral and counter label disappear before the new large word. The repeated COMPLETED is singly present, and the fiction disclosure stays complete. Dark stamp/background separation is weak.",
+      "inspected_frame_ids": [
+        721,
+        722,
+        723,
+        724
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B25",
+      "decision": "pass",
+      "observation": "COMPLETED holds at 737 and disappears fully at 738, when the incoming REFUNDS is partially revealed as REFU. At 739 REFUNDS is complete while the stamp remains right; at 740 its base ghosts over the envelope. By 741–742 the old stamp is gone, leaving ledger and sealed envelope.",
+      "copy_observation": "No old COMPLETED glyphs remain with REFUNDS. The incoming word is intentionally partial at its first reveal but complete by 739 and in the held states; carried disclosure is intact.",
+      "inspected_frame_ids": [
+        737,
+        738,
+        739,
+        740,
+        741,
+        742
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B26",
+      "decision": "pass",
+      "observation": "REFUNDS holds in white at 760. At 761 it has gone and an incoming torn card shows OTHER PA with the end hidden. At 762 OTHER PAGE is complete while the old envelope and new ledger overlap; at 763 the old envelope has cleared and the ledger rules still have short entry trails.",
+      "copy_observation": "REFUNDS clears before OTHER PAGE. The new title starts partial during reveal, becomes complete at 762 and stays readable; the full disclosure persists through all four frames.",
+      "inspected_frame_ids": [
+        760,
+        761,
+        762,
+        763
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B27",
+      "decision": "pass",
+      "observation": "OTHER PAGE holds at 784 and its entire card clears at 785 as a dark bridge/rain enter. At 786 NIGHT is complete over a magenta cloud/bridge while a large departing ledger slice remains right. At 787 the ledger has cleared and the bridge/rain scene is distinct.",
+      "copy_observation": "OTHER PAGE is absent before NIGHT appears. NIGHT and the full carried disclosure remain readable; outgoing ledger and new rain overlap briefly without a retained old headline.",
+      "inspected_frame_ids": [
+        784,
+        785,
+        786,
+        787
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B28",
+      "decision": "pass",
+      "observation": "NIGHT holds at 801 and disappears at 802, when only the leading C of the new chapter card is revealed. At 803 CRISIS is complete but 02 remains partially cut by the incoming edge, with old cloud/rain overlap. At 804 the whole 02 CRISIS card is visible while its divider extends.",
+      "copy_observation": "No NIGHT copy remains beside CRISIS. Chapter entry is visibly partial, including 02 at 803, then complete by 804; carried disclosure remains intact on dark backing. Held 805/807/824 chapter copy is clean.",
+      "inspected_frame_ids": [
+        801,
+        802,
+        803,
+        804
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B29",
+      "decision": "pass",
+      "observation": "02 CRISIS holds at 824 and the whole card disappears at 825, when only BR of the new label is revealed. BRIDGE CLOSED is complete at 826 over an unfilled line. At 827 old/new bridge positions overlap; 828 has route-dot trails and a thin old bridge slice, clearing by 829 while the dot nears the line end.",
+      "copy_observation": "CRISIS and 02 clear before BRIDGE CLOSED. The new label is initially partial then complete by 826; carried disclosure remains intact. Route-dot trails and doubled bridge geometry are visible entry polish limitations; held frame 831 has one clean dot.",
+      "inspected_frame_ids": [
+        824,
+        825,
+        826,
+        827,
+        828,
+        829
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B30",
+      "decision": "pass",
+      "observation": "BRIDGE CLOSED holds at 866 and the whole card clears at 867. GREEN enters dimly lower left as a new dark bridge replaces parcels; at 868 it is bright while the new large clock overlaps the departing bright bridge. By 869 the old bridge has cleared, leaving dark bridge left and bright clock right.",
+      "copy_observation": "The old route-card copy clears before GREEN. The single new word is readable once bright and the disclosure is complete; the clock/bridge overlap makes the entry busy but does not retain competing title copy.",
+      "inspected_frame_ids": [
+        866,
+        867,
+        868,
+        869
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B31",
+      "decision": "pass",
+      "observation": "Lower-left GREEN holds at 882 and disappears at 883 as a checked form enters over the bridge. At 884 a new GREEN panel appears over old/new clock overlap. By 885 the outgoing bridge/clock are gone, with bright form left and larger dark clock right.",
+      "copy_observation": "The outgoing GREEN clears before the new GREEN at its upper position. No two GREEN words are simultaneously present in the complete window; the carried disclosure stays intact.",
+      "inspected_frame_ids": [
+        882,
+        883,
+        884,
+        885
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B32",
+      "decision": "pass",
+      "observation": "GREEN holds at 900 and clears fully at 901 while parcels begin entering left. LATE is complete in white at 902–903 and black on lime at 904. The form slice clears by 903 while two clock positions overlap through 904; only a faint old rim remains at 905 and all old clock geometry is gone by 906–907.",
+      "copy_observation": "GREEN is absent when LATE enters. LATE remains readable as its highlight changes, and fiction disclosure is intact. The entry has obvious clock/world overlap and tick trails, settling to clean held copy and one clock.",
+      "inspected_frame_ids": [
+        900,
+        901,
+        902,
+        903,
+        904,
+        905,
+        906,
+        907
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B33",
+      "decision": "pass",
+      "observation": "LATE holds in white at 925 and disappears at 926. The dark stamp-like object replaces parcels at 927 while an old bright clock fragment persists through 929 under an entering counter card. At 930 COMPLETED is complete but its changing two-digit numeral has trails; by 931–932 it is crisp 100 COMPLETED above a smaller dark clock.",
+      "copy_observation": "The old LATE panel clears before COMPLETED. The entry numeral is unsettled at 930, then clean at 931–932; the carried disclosure is intact. The stamp body merges into the dark background, which limits material clarity.",
+      "inspected_frame_ids": [
+        925,
+        926,
+        927,
+        928,
+        929,
+        930,
+        931,
+        932
+      ],
+      "reviewer": "ChatGPT northvale_review_completion"
+    },
+    {
+      "id": "B34",
+      "decision": "pass",
+      "observation": "959 holds 100 / COMPLETED; 960 removes the full counter/card. 961 already exposes readable DISPATCHER at left while the world wipe continues. The three figures are revealed across 962–964, with only a thin old clock edge at 964; 965–966 are clear.",
+      "copy_observation": "No old counter letters remain under the new title. The incoming card is readable before the right-side world finishes wiping.",
+      "inspected_frame_ids": [
+        959,
+        960,
+        961,
+        962,
+        963,
+        964,
+        965,
+        966
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B35",
+      "decision": "pass",
+      "observation": "981 holds DISPATCHER; 982 removes title/card. 983 exposes readable DISTRICTS 12 / CROSSINGS 1, with a trailing paper wipe strip; 984 has the full opaque card. The old figures clear across 985–987 and 988 is a clean comparison hold.",
+      "copy_observation": "No dispatcher letters persist. The two headings and values remain separate during the right-side world wipe.",
+      "inspected_frame_ids": [
+        981,
+        982,
+        983,
+        984,
+        985,
+        986,
+        987,
+        988
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B36",
+      "decision": "pass",
+      "observation": "1023 holds the comparison and 1024 removes its full card and copy. 1025 exposes TWEL only, and 1026 nearly completes TWELVE. 1027 has black TWELVE on lime, 1028 reveals all twelve buildings with a trailing old ledger strip, and 1029–1030 clear that strip.",
+      "copy_observation": "Partial word exposure belongs to the entry wipe; no DISTRICTS/CROSSINGS letters linger. The sampled full word and number of buildings are legible once exposed.",
+      "inspected_frame_ids": [
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B37",
+      "decision": "pass",
+      "observation": "1047 holds TWELVE; 1048 removes word/backing. 1049 exposes readable ONE CROSSING and branching diagram; 1050 has the full opaque panel. Lime traces the upper/lower routes through 1051–1053 while the new bridge replaces old buildings, and 1054 settles the junction dot.",
+      "copy_observation": "The outgoing word is absent. The route drawing is the incoming action, not old-copy residue, and remains separate from the title.",
+      "inspected_frame_ids": [
+        1047,
+        1048,
+        1049,
+        1050,
+        1051,
+        1052,
+        1053,
+        1054
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B38",
+      "decision": "pass",
+      "observation": "1079 holds ONE CROSSING; 1080 removes its whole panel. 1081 reveals parcels as old bridge stays right. 1082 has partial HIDDEN with bridge pylon/cable crossing the entry wipe band. 1083 shows the complete clear word with a tiny river remnant far right; 1084 clears the remnant.",
+      "copy_observation": "The old map title does not persist. The entry word is partly clipped and crossed by world geometry, explicitly a polish limitation; the full held word is clear by 1083–1084.",
+      "inspected_frame_ids": [
+        1079,
+        1080,
+        1081,
+        1082,
+        1083,
+        1084
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B39",
+      "decision": "pass",
+      "observation": "1097 holds emphasized HIDDEN; 1098 removes it. The bright envelope wipes in across 1099–1100, with no new title yet. 1101 exposes partial COST; 1102 has full COST OF PROMISE with a last old envelope strip at right; 1103–1104 clear that strip.",
+      "copy_observation": "No HIDDEN residue enters the new card. Partial title exposure at 1101 is not described as readable full copy; the later opaque card is legible.",
+      "inspected_frame_ids": [
+        1097,
+        1098,
+        1099,
+        1100,
+        1101,
+        1102,
+        1103,
+        1104
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B40",
+      "decision": "pass",
+      "observation": "1135 holds COST OF PROMISE and 1136 removes its card. 1137 exposes readable REPAIR while old envelope geometry remains beyond the word in the wipe band. 1138 grows the paper; 1139 starts the divider; 1140 exposes 03. 1141 clears the clock and 1142 finishes the divider.",
+      "copy_observation": "The outgoing title clears before the chapter. REPAIR and 03 are distinct once exposed; transient world mixture stays beyond the already readable word.",
+      "inspected_frame_ids": [
+        1135,
+        1136,
+        1137,
+        1138,
+        1139,
+        1140,
+        1141,
+        1142
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B41",
+      "decision": "pass",
+      "observation": "1189 holds REPAIR / 03; 1190 removes the card and copy. 1191 exposes readable SECOND ROUTE and route outline, 1192 almost completes the outline, and 1193–1195 draw the lime trace while the old barricade wipes away right. 1196 settles the endpoint dot.",
+      "copy_observation": "No chapter text remains. New route drawing and its ghosted drawing heads are incoming action; the card title stays readable as the world changes outside it.",
+      "inspected_frame_ids": [
+        1189,
+        1190,
+        1191,
+        1192,
+        1193,
+        1194,
+        1195,
+        1196
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B42",
+      "decision": "pass",
+      "observation": "1218 holds SECOND ROUTE; 1219 removes the panel. 1220 exposes partial DELAYS PUBLISHE at the wipe edge, and 1221 gives the full readable title. 1222–1224 replace the world route with warning notice, leaving a small pink tip; 1225 clears it.",
+      "copy_observation": "No old route-card title remains. The partial title at 1220 is entry masking; the complete title thereafter stays clear on opaque paper while the world wipe finishes to the right.",
+      "inspected_frame_ids": [
+        1218,
+        1219,
+        1220,
+        1221,
+        1222,
+        1223,
+        1224,
+        1225
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B43",
+      "decision": "pass",
+      "observation": "1247 holds DELAYS PUBLISHED; 1248 removes its title/card as a narrow incoming counter strip starts. 1249 exposes full 0 / OWED while outgoing warning sheet and incoming coins mix outside the counter. 1250 clears old warning/clock.",
+      "copy_observation": "The old title never overlaps the counter. Zero and OWED remain separate, and the world mixture is outside their opaque card.",
+      "inspected_frame_ids": [
+        1247,
+        1248,
+        1249,
+        1250
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B44",
+      "decision": "pass",
+      "observation": "1270 holds 0 / OWED; 1271 removes it. 1272 exposes RECOVER partly at the wipe edge. 1273 reveals RECOVERY on lime but the outgoing coin stack crosses the final Y. 1274 and 1275 have no old coins/envelope and hold the full word cleanly.",
+      "copy_observation": "No zero-balance copy survives. The brief Y/world overlap is explicitly retained as an entry polish issue; the inspected held word has no overlap.",
+      "inspected_frame_ids": [
+        1270,
+        1271,
+        1272,
+        1273,
+        1274,
+        1275
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B45",
+      "decision": "pass",
+      "observation": "1288 holds RECOVERY; 1289 removes it as bicycles/timeline paper start left. 1290 exposes both SLOWER/STEADIER labels; 1291 starts the lime bar while new clock and old depot mix at right. 1292 clears the depot and 1293 nearly completes the trace.",
+      "copy_observation": "RECOVERY does not compete with the labels. The partial lime bar is the incoming timeline action, and its readable labels stay outside the right-side world mixture.",
+      "inspected_frame_ids": [
+        1288,
+        1289,
+        1290,
+        1291,
+        1292,
+        1293
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B46",
+      "decision": "pass",
+      "observation": "1323 holds the pace timeline; 1324 removes the whole card/text. 1325 exposes USEFUL NUMBERS, with ERS in the darker wipe band. 1326 has clear full title; 1327 blends old bright clock over new ledger outside the title. 1328 clears the clock; 1329–1330 hold clean card, ledger and dim clock.",
+      "copy_observation": "Neither SLOWER nor STEADIER persists. The entry trailing letters cross a darker strip, then become fully clear; world overlap to the right does not cross the held title.",
+      "inspected_frame_ids": [
+        1323,
+        1324,
+        1325,
+        1326,
+        1327,
+        1328,
+        1329,
+        1330
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B47",
+      "decision": "pass",
+      "observation": "1355 holds USEFUL NUMBERS; 1356 removes the card. 1357–1358 reveal the warning sheet. 1359 exposes only REV over the ledger edge, and 1360 completes REVEAL PROBLEMS with its last S in the trailing dark band. 1361–1362 clear the old ledger and hold the new card.",
+      "copy_observation": "No useful-numbers letters persist. The partial REV entry is not treated as a readable full title; the final title is clean once the wipe has exposed it.",
+      "inspected_frame_ids": [
+        1355,
+        1356,
+        1357,
+        1358,
+        1359,
+        1360,
+        1361,
+        1362
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B48",
+      "decision": "pass",
+      "observation": "1383 holds REVEAL PROBLEMS; 1384 removes its card. 1385 exposes EARL and part of Y at the wipe edge. 1386–1387 show full clear EARLY over the envelope/city mixture. 1388 leaves a thin old building strip at far right; 1389–1390 have only new envelope/people.",
+      "copy_observation": "The old title is absent. EARLY becomes clean before the world wipe completes below it, and the complex envelope/city mixture does not cross the held word.",
+      "inspected_frame_ids": [
+        1383,
+        1384,
+        1385,
+        1386,
+        1387,
+        1388,
+        1389,
+        1390
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    },
+    {
+      "id": "B49",
+      "decision": "pass",
+      "observation": "1403 holds EARLY; 1404 removes it. 1405–1406 expose partial two-line closing words beside a dark square; 1407 shows MAKE PRO and partly darkened VISIBLE with faint logo. 1408 exposes full MAKE PROBLEMS / VISIBLE, bright logo and growing underline. 1409 is clear and 1410 completes the underline.",
+      "copy_observation": "No EARLY residue persists. The closing phrase is not fully readable through 1407 because of entry masking and outgoing-envelope mixture; 1408 onward has clean full headline and logo on opaque pale paper.",
+      "inspected_frame_ids": [
+        1403,
+        1404,
+        1405,
+        1406,
+        1407,
+        1408,
+        1409,
+        1410
+      ],
+      "reviewer": "ChatGPT /root/tier_a_completion"
+    }
+  ],
+  "review_sources": [
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/early-native-notes.json",
+      "sha256": "3e3b2fd32a77330193c99bfc27d25af9b7d94f3fea62b8da93eb2fc3b2d47d69",
+      "reviewer": "ChatGPT voltcrate_completion",
+      "scope": "S01–S17 and B01–B16 only; all 137 assigned native PNGs actually opened. Sampled-frame readability and boundary observations, not continuous playback or overall craft approval.",
+      "limitations": [
+        "Continuous movie playback and listening were not performed.",
+        "Short partial or translucent headings during entry wipes remain documented; held text was clear in this scope.",
+        "Procedural geometric objects, faceless figures and stepped fine diagonals limit realism and finish.",
+        "Repeated hand-transfer, clock and paper motifs are explicitly identified in shot comparisons."
+      ]
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/middle-native-notes.json",
+      "sha256": "5d85b363c10aa4bef7ee84ae1aa85230dae1316128192ffd3cbb56ffdb74a12b",
+      "reviewer": "ChatGPT northvale_review_completion",
+      "scope": "Partial middle review: S18–S33 and B17–B33. Literal observations from all 114 assigned native 1920×1080 PNGs in 38 genuine opening journals. Frame 588 was reopened after the tool initially omitted it; batch 20 was reopened after a truncated output. Sampled-frame evidence only: continuous playback, rhythm, sound design and voice listening remain unverified. Pass decisions concern readable held copy, absence of competing old/new headline copy and distinct sampled compositions; they do not certify Documentary Grade material or motion quality.",
+      "limitations": [
+        "Graphic object faces have limited dimensional material detail; thin diagonal outlines and some paper edges are visibly stepped.",
+        "Several entry wipes show temporary doubled worlds, overlapping clock positions and numeral/marking trails. Incoming title reveals are sometimes partial before their selected held state.",
+        "Dark stamp-like object bodies merge strongly into the black background, especially around S25 and B33.",
+        "No continuous playback or listening occurred; static native frames do not establish camera-motion smoothness, editing rhythm, sound quality or voice performance."
+      ]
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/late-native-notes.json",
+      "sha256": "3ec7e222dbcffa333c6f6e4fe77d6bf7b14a8424ec90b62a8875d9a7a5e5ca31",
+      "reviewer": "ChatGPT /root/tier_a_completion",
+      "scope": "Assignment S34–S50 and B34–B49: all 134 assigned unique native PNGs actually opened. Pass decisions are limited to the described sampled copy handoffs and legible held layouts, not pristine entry frames or overall craft acceptance. Partial wipe masking, transient world/glyph overlap, aliasing, flat procedural depth and grain are retained explicitly. Continuous playback, listening and overall Documentary Grade acceptance remain unverified.",
+      "limitations": []
+    }
+  ],
+  "continuous_playback": "unverified",
+  "listening": "unverified",
+  "overall_documentary_grade_acceptance": "unverified",
+  "inspection_coverage": {
+    "selected_frames": 382,
+    "explicitly_inspected_frames": 382,
+    "inspected_frame_ids": [
+      0,
+      2,
+      4,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      98,
+      99,
+      100,
+      101,
+      102,
+      103,
+      105,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      223,
+      224,
+      225,
+      226,
+      227,
+      228,
+      229,
+      230,
+      231,
+      252,
+      253,
+      254,
+      255,
+      256,
+      257,
+      258,
+      259,
+      260,
+      284,
+      285,
+      286,
+      287,
+      288,
+      289,
+      290,
+      291,
+      292,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      341,
+      342,
+      343,
+      344,
+      345,
+      346,
+      347,
+      348,
+      362,
+      363,
+      364,
+      365,
+      366,
+      367,
+      369,
+      387,
+      388,
+      389,
+      390,
+      391,
+      392,
+      393,
+      394,
+      395,
+      414,
+      415,
+      416,
+      417,
+      418,
+      419,
+      420,
+      421,
+      422,
+      450,
+      451,
+      452,
+      453,
+      454,
+      455,
+      456,
+      457,
+      458,
+      475,
+      476,
+      477,
+      478,
+      479,
+      480,
+      494,
+      495,
+      496,
+      497,
+      498,
+      499,
+      512,
+      513,
+      514,
+      515,
+      516,
+      517,
+      519,
+      551,
+      552,
+      553,
+      554,
+      555,
+      556,
+      557,
+      558,
+      559,
+      584,
+      585,
+      586,
+      587,
+      588,
+      589,
+      603,
+      604,
+      605,
+      606,
+      607,
+      609,
+      627,
+      628,
+      629,
+      630,
+      631,
+      633,
+      656,
+      657,
+      658,
+      659,
+      660,
+      661,
+      662,
+      663,
+      664,
+      686,
+      687,
+      688,
+      689,
+      690,
+      691,
+      692,
+      693,
+      694,
+      721,
+      722,
+      723,
+      724,
+      725,
+      737,
+      738,
+      739,
+      740,
+      741,
+      742,
+      760,
+      761,
+      762,
+      763,
+      764,
+      766,
+      784,
+      785,
+      786,
+      787,
+      788,
+      801,
+      802,
+      803,
+      804,
+      805,
+      807,
+      824,
+      825,
+      826,
+      827,
+      828,
+      829,
+      831,
+      866,
+      867,
+      868,
+      869,
+      870,
+      882,
+      883,
+      884,
+      885,
+      886,
+      900,
+      901,
+      902,
+      903,
+      904,
+      905,
+      906,
+      907,
+      908,
+      925,
+      926,
+      927,
+      928,
+      929,
+      930,
+      931,
+      932,
+      933,
+      959,
+      960,
+      961,
+      962,
+      963,
+      964,
+      965,
+      966,
+      981,
+      982,
+      983,
+      984,
+      985,
+      986,
+      987,
+      988,
+      989,
+      1023,
+      1024,
+      1025,
+      1026,
+      1027,
+      1028,
+      1029,
+      1030,
+      1031,
+      1047,
+      1048,
+      1049,
+      1050,
+      1051,
+      1052,
+      1053,
+      1054,
+      1055,
+      1079,
+      1080,
+      1081,
+      1082,
+      1083,
+      1084,
+      1097,
+      1098,
+      1099,
+      1100,
+      1101,
+      1102,
+      1103,
+      1104,
+      1105,
+      1135,
+      1136,
+      1137,
+      1138,
+      1139,
+      1140,
+      1141,
+      1142,
+      1143,
+      1189,
+      1190,
+      1191,
+      1192,
+      1193,
+      1194,
+      1195,
+      1196,
+      1197,
+      1218,
+      1219,
+      1220,
+      1221,
+      1222,
+      1223,
+      1224,
+      1225,
+      1226,
+      1247,
+      1248,
+      1249,
+      1250,
+      1251,
+      1253,
+      1270,
+      1271,
+      1272,
+      1273,
+      1274,
+      1275,
+      1288,
+      1289,
+      1290,
+      1291,
+      1292,
+      1293,
+      1295,
+      1323,
+      1324,
+      1325,
+      1326,
+      1327,
+      1328,
+      1329,
+      1330,
+      1331,
+      1355,
+      1356,
+      1357,
+      1358,
+      1359,
+      1360,
+      1361,
+      1362,
+      1363,
+      1383,
+      1384,
+      1385,
+      1386,
+      1387,
+      1388,
+      1389,
+      1390,
+      1403,
+      1404,
+      1405,
+      1406,
+      1407,
+      1408,
+      1409,
+      1410,
+      1411
+    ],
+    "shots": 50,
+    "complete_boundary_windows": 49,
+    "continuous_playback": "unverified",
+    "listening": "unverified"
+  }
+}

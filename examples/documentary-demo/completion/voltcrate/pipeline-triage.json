@@ -1,0 +1,2143 @@
+{
+  "schema": "mental-world-quality-triage/1",
+  "status": "triage_only",
+  "quality_pass": null,
+  "scope": "Warnings and measured/declared evidence only; no aesthetic, uniqueness, continuity, listening or delivery acceptance",
+  "source": {
+    "video": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/finish/dd721e16bec76a37dc1b/attempt-rnbjklbr/film.mp4",
+    "video_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+    "manifest": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/ledger/5c08d71bef6c774e1874/attempt-il9f3j7h/shot-ledger.json",
+    "manifest_sha256": "2c4ad1f115182480adda7fe6fc3146a725a8acdf5640ee0a917d49dbd73c80c3",
+    "plan_sha256": "f36410732a514f814f06418302e8250a1a1d6a92f70715863fd263e1edbc514c",
+    "fps": "24",
+    "total_frames": 1444,
+    "width": 1920,
+    "height": 1080,
+    "native_resolution": true,
+    "source_files_unchanged": true,
+    "metadata_measurement": {
+      "tool": "ffprobe",
+      "tool_path": "/usr/bin/ffprobe",
+      "command": [
+        "/usr/bin/ffprobe",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_streams",
+        "-show_format",
+        "-of",
+        "json",
+        "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/finish/dd721e16bec76a37dc1b/attempt-rnbjklbr/film.mp4"
+      ]
+    }
+  },
+  "annotations": {
+    "path": null,
+    "sha256": null,
+    "artifacts": []
+  },
+  "thresholds": {
+    "near_black_mean_luma": 0.02,
+    "cut_luma_jump": 0.25,
+    "near_flat_fraction": 0.2,
+    "structural_motion_difference": 0.003,
+    "frozen_run_seconds": 0.5,
+    "visual_gap_seconds": 4,
+    "long_information_gap_seconds": 8,
+    "match_cut_position_jump_width": 0.1
+  },
+  "resource_bounds": {
+    "timeout_seconds": 600,
+    "max_pixels": 16777216,
+    "max_frames": 2000000,
+    "memory_strategy": "At most current/previous/anchor native RGB frames plus bounded per-frame metric/mask work; no all-frame image array. Numeric audits stream to JSONL."
+  },
+  "decode": {
+    "decoded_frames": 1444,
+    "pts_records": 1444,
+    "time_base": "1/12288",
+    "frame_rate": "24",
+    "first_pts": 0,
+    "last_pts": 738816,
+    "every_pts_checked": true,
+    "square_pixel_geometry_checked": true,
+    "observed_color_transfers": [
+      "bt709"
+    ],
+    "pts_tolerance_seconds": "15817/192000000",
+    "transition_frame_images_verified": 0
+  },
+  "color_assumption": {
+    "status": "sdr_srgb_assumption",
+    "observed_transfers": [
+      "bt709"
+    ],
+    "unsupported_transfers": [],
+    "text_contrast_usable": true,
+    "assumption": "Native FFmpeg RGB24 samples are interpreted as SDR sRGB for local contrast. No tone mapping or transfer conversion is silently applied.",
+    "limit": "This is not a calibrated display/HDR contrast measurement. Untagged or supported SDR video still relies on the stated sRGB interpretation."
+  },
+  "pixel_method": {
+    "method": "native-resolution luma; separable 5-tap binomial blur; area-weighted edge-padded tiles",
+    "luminance_domain": "gamma-encoded normalized RGB; Rec. 709 coefficients; unit 0..1",
+    "thresholds": {
+      "smoothed_std": 0.01,
+      "smoothed_mean_gradient": 0.02
+    },
+    "limitations": [
+      "Luma statistics do not identify a material, meaningful visual detail or intentional negative space.",
+      "Fine grain or fine patterned texture may occupy the same high-frequency-only category.",
+      "Color-only structure and gradients can cause false positives or false negatives; inspect the actual frame."
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start_frame": 0,
+      "end_frame_exclusive": 35,
+      "frame_count": 35,
+      "nonfade_frames": 35,
+      "identical_pairs": 0,
+      "stationary_pairs": 17,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.16666666666666666,
+      "mean_luminance": 0.22433933282585566,
+      "mean_near_flat_fraction": 0.6720282186948854,
+      "mean_luminance_outside_documented_fades": 0.22433933282585566
+    },
+    {
+      "id": "S02",
+      "start_frame": 35,
+      "end_frame_exclusive": 68,
+      "frame_count": 33,
+      "nonfade_frames": 33,
+      "identical_pairs": 0,
+      "stationary_pairs": 25,
+      "frozen_runs": [
+        {
+          "start_frame": 44,
+          "end_frame_exclusive": 56,
+          "duration_seconds": 0.5
+        }
+      ],
+      "longest_frozen_seconds": 0.5,
+      "mean_luminance": 0.15508900425286143,
+      "mean_near_flat_fraction": 0.7841077441077445,
+      "mean_luminance_outside_documented_fades": 0.15508900425286143
+    },
+    {
+      "id": "S03",
+      "start_frame": 68,
+      "end_frame_exclusive": 101,
+      "frame_count": 33,
+      "nonfade_frames": 33,
+      "identical_pairs": 0,
+      "stationary_pairs": 25,
+      "frozen_runs": [
+        {
+          "start_frame": 70,
+          "end_frame_exclusive": 83,
+          "duration_seconds": 0.5416666666666666
+        },
+        {
+          "start_frame": 83,
+          "end_frame_exclusive": 96,
+          "duration_seconds": 0.5416666666666666
+        }
+      ],
+      "longest_frozen_seconds": 0.5416666666666666,
+      "mean_luminance": 0.20825766768336926,
+      "mean_near_flat_fraction": 0.7394500561167229,
+      "mean_luminance_outside_documented_fades": 0.20825766768336926
+    },
+    {
+      "id": "S04",
+      "start_frame": 101,
+      "end_frame_exclusive": 127,
+      "frame_count": 26,
+      "nonfade_frames": 26,
+      "identical_pairs": 0,
+      "stationary_pairs": 12,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.16666666666666666,
+      "mean_luminance": 0.230345412950489,
+      "mean_near_flat_fraction": 0.6294112060778727,
+      "mean_luminance_outside_documented_fades": 0.230345412950489
+    },
+    {
+      "id": "S05",
+      "start_frame": 127,
+      "end_frame_exclusive": 177,
+      "frame_count": 50,
+      "nonfade_frames": 50,
+      "identical_pairs": 0,
+      "stationary_pairs": 41,
+      "frozen_runs": [
+        {
+          "start_frame": 146,
+          "end_frame_exclusive": 174,
+          "duration_seconds": 1.1666666666666667
+        }
+      ],
+      "longest_frozen_seconds": 1.1666666666666667,
+      "mean_luminance": 0.2462948997670553,
+      "mean_near_flat_fraction": 0.608646913580247,
+      "mean_luminance_outside_documented_fades": 0.2462948997670553
+    },
+    {
+      "id": "S06",
+      "start_frame": 177,
+      "end_frame_exclusive": 227,
+      "frame_count": 50,
+      "nonfade_frames": 50,
+      "identical_pairs": 0,
+      "stationary_pairs": 20,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.4583333333333333,
+      "mean_luminance": 0.3149275923386687,
+      "mean_near_flat_fraction": 0.43523209876543206,
+      "mean_luminance_outside_documented_fades": 0.3149275923386687
+    },
+    {
+      "id": "S07",
+      "start_frame": 227,
+      "end_frame_exclusive": 256,
+      "frame_count": 29,
+      "nonfade_frames": 29,
+      "identical_pairs": 0,
+      "stationary_pairs": 20,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.4166666666666667,
+      "mean_luminance": 0.2813666301753606,
+      "mean_near_flat_fraction": 0.5630651340996168,
+      "mean_luminance_outside_documented_fades": 0.2813666301753606
+    },
+    {
+      "id": "S08",
+      "start_frame": 256,
+      "end_frame_exclusive": 288,
+      "frame_count": 32,
+      "nonfade_frames": 32,
+      "identical_pairs": 0,
+      "stationary_pairs": 25,
+      "frozen_runs": [
+        {
+          "start_frame": 258,
+          "end_frame_exclusive": 284,
+          "duration_seconds": 1.0833333333333333
+        }
+      ],
+      "longest_frozen_seconds": 1.0833333333333333,
+      "mean_luminance": 0.22066563984765186,
+      "mean_near_flat_fraction": 0.5632523148148146,
+      "mean_luminance_outside_documented_fades": 0.22066563984765186
+    },
+    {
+      "id": "S09",
+      "start_frame": 288,
+      "end_frame_exclusive": 319,
+      "frame_count": 31,
+      "nonfade_frames": 31,
+      "identical_pairs": 0,
+      "stationary_pairs": 8,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.08333333333333333,
+      "mean_luminance": 0.32493387196117346,
+      "mean_near_flat_fraction": 0.5311429709279172,
+      "mean_luminance_outside_documented_fades": 0.32493387196117346
+    },
+    {
+      "id": "S10",
+      "start_frame": 319,
+      "end_frame_exclusive": 345,
+      "frame_count": 26,
+      "nonfade_frames": 26,
+      "identical_pairs": 0,
+      "stationary_pairs": 17,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.4166666666666667,
+      "mean_luminance": 0.23201707911918754,
+      "mean_near_flat_fraction": 0.648034188034188,
+      "mean_luminance_outside_documented_fades": 0.23201707911918754
+    },
+    {
+      "id": "S11",
+      "start_frame": 345,
+      "end_frame_exclusive": 365,
+      "frame_count": 20,
+      "nonfade_frames": 20,
+      "identical_pairs": 0,
+      "stationary_pairs": 15,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.4166666666666667,
+      "mean_luminance": 0.1594509729274705,
+      "mean_near_flat_fraction": 0.7078271604938273,
+      "mean_luminance_outside_documented_fades": 0.1594509729274705
+    },
+    {
+      "id": "S12",
+      "start_frame": 365,
+      "end_frame_exclusive": 391,
+      "frame_count": 26,
+      "nonfade_frames": 26,
+      "identical_pairs": 0,
+      "stationary_pairs": 15,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.2916666666666667,
+      "mean_luminance": 0.3072807676650164,
+      "mean_near_flat_fraction": 0.6231481481481482,
+      "mean_luminance_outside_documented_fades": 0.3072807676650164
+    },
+    {
+      "id": "S13",
+      "start_frame": 391,
+      "end_frame_exclusive": 418,
+      "frame_count": 27,
+      "nonfade_frames": 27,
+      "identical_pairs": 0,
+      "stationary_pairs": 15,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.16666666666666666,
+      "mean_luminance": 0.14127169363623115,
+      "mean_near_flat_fraction": 0.6579240969364427,
+      "mean_luminance_outside_documented_fades": 0.14127169363623115
+    },
+    {
+      "id": "S14",
+      "start_frame": 418,
+      "end_frame_exclusive": 454,
+      "frame_count": 36,
+      "nonfade_frames": 36,
+      "identical_pairs": 0,
+      "stationary_pairs": 29,
+      "frozen_runs": [
+        {
+          "start_frame": 430,
+          "end_frame_exclusive": 451,
+          "duration_seconds": 0.875
+        }
+      ],
+      "longest_frozen_seconds": 0.875,
+      "mean_luminance": 0.15097298502230708,
+      "mean_near_flat_fraction": 0.748875171467764,
+      "mean_luminance_outside_documented_fades": 0.15097298502230708
+    },
+    {
+      "id": "S15",
+      "start_frame": 454,
+      "end_frame_exclusive": 478,
+      "frame_count": 24,
+      "nonfade_frames": 24,
+      "identical_pairs": 0,
+      "stationary_pairs": 17,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.4166666666666667,
+      "mean_luminance": 0.18361525625467223,
+      "mean_near_flat_fraction": 0.6758281893004116,
+      "mean_luminance_outside_documented_fades": 0.18361525625467223
+    },
+    {
+      "id": "S16",
+      "start_frame": 478,
+      "end_frame_exclusive": 497,
+      "frame_count": 19,
+      "nonfade_frames": 19,
+      "identical_pairs": 0,
+      "stationary_pairs": 10,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.125,
+      "mean_luminance": 0.19971553859969113,
+      "mean_near_flat_fraction": 0.6972774528914881,
+      "mean_luminance_outside_documented_fades": 0.19971553859969113
+    },
+    {
+      "id": "S17",
+      "start_frame": 497,
+      "end_frame_exclusive": 515,
+      "frame_count": 18,
+      "nonfade_frames": 18,
+      "identical_pairs": 0,
+      "stationary_pairs": 10,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.20833333333333334,
+      "mean_luminance": 0.2440575178529475,
+      "mean_near_flat_fraction": 0.6220233196159123,
+      "mean_luminance_outside_documented_fades": 0.2440575178529475
+    },
+    {
+      "id": "S18",
+      "start_frame": 515,
+      "end_frame_exclusive": 555,
+      "frame_count": 40,
+      "nonfade_frames": 40,
+      "identical_pairs": 0,
+      "stationary_pairs": 31,
+      "frozen_runs": [
+        {
+          "start_frame": 538,
+          "end_frame_exclusive": 552,
+          "duration_seconds": 0.5833333333333334
+        }
+      ],
+      "longest_frozen_seconds": 0.5833333333333334,
+      "mean_luminance": 0.2683895968780371,
+      "mean_near_flat_fraction": 0.5372901234567902,
+      "mean_luminance_outside_documented_fades": 0.2683895968780371
+    },
+    {
+      "id": "S19",
+      "start_frame": 555,
+      "end_frame_exclusive": 587,
+      "frame_count": 32,
+      "nonfade_frames": 32,
+      "identical_pairs": 0,
+      "stationary_pairs": 22,
+      "frozen_runs": [
+        {
+          "start_frame": 557,
+          "end_frame_exclusive": 576,
+          "duration_seconds": 0.7916666666666666
+        }
+      ],
+      "longest_frozen_seconds": 0.7916666666666666,
+      "mean_luminance": 0.19418252464282326,
+      "mean_near_flat_fraction": 0.6162808641975309,
+      "mean_luminance_outside_documented_fades": 0.19418252464282326
+    },
+    {
+      "id": "S20",
+      "start_frame": 587,
+      "end_frame_exclusive": 605,
+      "frame_count": 18,
+      "nonfade_frames": 18,
+      "identical_pairs": 0,
+      "stationary_pairs": 10,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.16666666666666666,
+      "mean_luminance": 0.16922283954298079,
+      "mean_near_flat_fraction": 0.6158847736625513,
+      "mean_luminance_outside_documented_fades": 0.16922283954298079
+    },
+    {
+      "id": "S21",
+      "start_frame": 605,
+      "end_frame_exclusive": 629,
+      "frame_count": 24,
+      "nonfade_frames": 24,
+      "identical_pairs": 0,
+      "stationary_pairs": 17,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.25,
+      "mean_luminance": 0.22257980306914815,
+      "mean_near_flat_fraction": 0.6121039094650206,
+      "mean_luminance_outside_documented_fades": 0.22257980306914815
+    },
+    {
+      "id": "S22",
+      "start_frame": 629,
+      "end_frame_exclusive": 660,
+      "frame_count": 31,
+      "nonfade_frames": 31,
+      "identical_pairs": 0,
+      "stationary_pairs": 26,
+      "frozen_runs": [
+        {
+          "start_frame": 631,
+          "end_frame_exclusive": 658,
+          "duration_seconds": 1.125
+        }
+      ],
+      "longest_frozen_seconds": 1.125,
+      "mean_luminance": 0.25488983729482845,
+      "mean_near_flat_fraction": 0.5301035444046198,
+      "mean_luminance_outside_documented_fades": 0.25488983729482845
+    },
+    {
+      "id": "S23",
+      "start_frame": 660,
+      "end_frame_exclusive": 690,
+      "frame_count": 30,
+      "nonfade_frames": 30,
+      "identical_pairs": 0,
+      "stationary_pairs": 15,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.4583333333333333,
+      "mean_luminance": 0.27183286763301323,
+      "mean_near_flat_fraction": 0.6149917695473252,
+      "mean_luminance_outside_documented_fades": 0.27183286763301323
+    },
+    {
+      "id": "S24",
+      "start_frame": 690,
+      "end_frame_exclusive": 723,
+      "frame_count": 33,
+      "nonfade_frames": 33,
+      "identical_pairs": 0,
+      "stationary_pairs": 23,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.3333333333333333,
+      "mean_luminance": 0.25125952166598137,
+      "mean_near_flat_fraction": 0.6388065843621401,
+      "mean_luminance_outside_documented_fades": 0.25125952166598137
+    },
+    {
+      "id": "S25",
+      "start_frame": 723,
+      "end_frame_exclusive": 740,
+      "frame_count": 17,
+      "nonfade_frames": 17,
+      "identical_pairs": 0,
+      "stationary_pairs": 13,
+      "frozen_runs": [
+        {
+          "start_frame": 724,
+          "end_frame_exclusive": 738,
+          "duration_seconds": 0.5833333333333334
+        }
+      ],
+      "longest_frozen_seconds": 0.5833333333333334,
+      "mean_luminance": 0.1503120289662965,
+      "mean_near_flat_fraction": 0.7094916485112561,
+      "mean_luminance_outside_documented_fades": 0.1503120289662965
+    },
+    {
+      "id": "S26",
+      "start_frame": 740,
+      "end_frame_exclusive": 762,
+      "frame_count": 22,
+      "nonfade_frames": 22,
+      "identical_pairs": 0,
+      "stationary_pairs": 18,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.4166666666666667,
+      "mean_luminance": 0.2352607312661367,
+      "mean_near_flat_fraction": 0.7095959595959597,
+      "mean_luminance_outside_documented_fades": 0.2352607312661367
+    },
+    {
+      "id": "S27",
+      "start_frame": 762,
+      "end_frame_exclusive": 786,
+      "frame_count": 24,
+      "nonfade_frames": 24,
+      "identical_pairs": 0,
+      "stationary_pairs": 11,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.20833333333333334,
+      "mean_luminance": 0.3447571240281586,
+      "mean_near_flat_fraction": 0.6194701646090535,
+      "mean_luminance_outside_documented_fades": 0.3447571240281586
+    },
+    {
+      "id": "S28",
+      "start_frame": 786,
+      "end_frame_exclusive": 803,
+      "frame_count": 17,
+      "nonfade_frames": 17,
+      "identical_pairs": 0,
+      "stationary_pairs": 12,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.3333333333333333,
+      "mean_luminance": 0.08410863336792355,
+      "mean_near_flat_fraction": 0.7291793754538853,
+      "mean_luminance_outside_documented_fades": 0.08410863336792355
+    },
+    {
+      "id": "S29",
+      "start_frame": 803,
+      "end_frame_exclusive": 827,
+      "frame_count": 24,
+      "nonfade_frames": 24,
+      "identical_pairs": 0,
+      "stationary_pairs": 17,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.4166666666666667,
+      "mean_luminance": 0.26075502600241035,
+      "mean_near_flat_fraction": 0.6205658436213992,
+      "mean_luminance_outside_documented_fades": 0.26075502600241035
+    },
+    {
+      "id": "S30",
+      "start_frame": 827,
+      "end_frame_exclusive": 868,
+      "frame_count": 41,
+      "nonfade_frames": 41,
+      "identical_pairs": 0,
+      "stationary_pairs": 34,
+      "frozen_runs": [
+        {
+          "start_frame": 829,
+          "end_frame_exclusive": 859,
+          "duration_seconds": 1.25
+        }
+      ],
+      "longest_frozen_seconds": 1.25,
+      "mean_luminance": 0.21703062243834784,
+      "mean_near_flat_fraction": 0.5912466124661249,
+      "mean_luminance_outside_documented_fades": 0.21703062243834784
+    },
+    {
+      "id": "S31",
+      "start_frame": 868,
+      "end_frame_exclusive": 884,
+      "frame_count": 16,
+      "nonfade_frames": 16,
+      "identical_pairs": 0,
+      "stationary_pairs": 9,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.125,
+      "mean_luminance": 0.15623358786717131,
+      "mean_near_flat_fraction": 0.747145061728395,
+      "mean_luminance_outside_documented_fades": 0.15623358786717131
+    },
+    {
+      "id": "S32",
+      "start_frame": 884,
+      "end_frame_exclusive": 904,
+      "frame_count": 20,
+      "nonfade_frames": 20,
+      "identical_pairs": 0,
+      "stationary_pairs": 11,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.25,
+      "mean_luminance": 0.23189523920148214,
+      "mean_near_flat_fraction": 0.6397901234567903,
+      "mean_luminance_outside_documented_fades": 0.23189523920148214
+    },
+    {
+      "id": "S33",
+      "start_frame": 904,
+      "end_frame_exclusive": 929,
+      "frame_count": 25,
+      "nonfade_frames": 25,
+      "identical_pairs": 0,
+      "stationary_pairs": 18,
+      "frozen_runs": [
+        {
+          "start_frame": 910,
+          "end_frame_exclusive": 926,
+          "duration_seconds": 0.6666666666666666
+        }
+      ],
+      "longest_frozen_seconds": 0.6666666666666666,
+      "mean_luminance": 0.18639938639788733,
+      "mean_near_flat_fraction": 0.740883950617284,
+      "mean_luminance_outside_documented_fades": 0.18639938639788733
+    },
+    {
+      "id": "S34",
+      "start_frame": 929,
+      "end_frame_exclusive": 963,
+      "frame_count": 34,
+      "nonfade_frames": 34,
+      "identical_pairs": 0,
+      "stationary_pairs": 28,
+      "frozen_runs": [
+        {
+          "start_frame": 931,
+          "end_frame_exclusive": 960,
+          "duration_seconds": 1.2083333333333333
+        }
+      ],
+      "longest_frozen_seconds": 1.2083333333333333,
+      "mean_luminance": 0.1872924520797525,
+      "mean_near_flat_fraction": 0.7115141612200437,
+      "mean_luminance_outside_documented_fades": 0.1872924520797525
+    },
+    {
+      "id": "S35",
+      "start_frame": 963,
+      "end_frame_exclusive": 985,
+      "frame_count": 22,
+      "nonfade_frames": 22,
+      "identical_pairs": 0,
+      "stationary_pairs": 10,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.125,
+      "mean_luminance": 0.20455069404007833,
+      "mean_near_flat_fraction": 0.5980078563411897,
+      "mean_luminance_outside_documented_fades": 0.20455069404007833
+    },
+    {
+      "id": "S36",
+      "start_frame": 985,
+      "end_frame_exclusive": 1027,
+      "frame_count": 42,
+      "nonfade_frames": 42,
+      "identical_pairs": 0,
+      "stationary_pairs": 31,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.4583333333333333,
+      "mean_luminance": 0.30824571025838937,
+      "mean_near_flat_fraction": 0.5897736625514403,
+      "mean_luminance_outside_documented_fades": 0.30824571025838937
+    },
+    {
+      "id": "S37",
+      "start_frame": 1027,
+      "end_frame_exclusive": 1051,
+      "frame_count": 24,
+      "nonfade_frames": 24,
+      "identical_pairs": 0,
+      "stationary_pairs": 17,
+      "frozen_runs": [
+        {
+          "start_frame": 1033,
+          "end_frame_exclusive": 1048,
+          "duration_seconds": 0.625
+        }
+      ],
+      "longest_frozen_seconds": 0.625,
+      "mean_luminance": 0.19176849808943644,
+      "mean_near_flat_fraction": 0.5866563786008231,
+      "mean_luminance_outside_documented_fades": 0.19176849808943644
+    },
+    {
+      "id": "S38",
+      "start_frame": 1051,
+      "end_frame_exclusive": 1082,
+      "frame_count": 31,
+      "nonfade_frames": 31,
+      "identical_pairs": 0,
+      "stationary_pairs": 12,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.16666666666666666,
+      "mean_luminance": 0.21243469137626797,
+      "mean_near_flat_fraction": 0.5265870171246515,
+      "mean_luminance_outside_documented_fades": 0.21243469137626797
+    },
+    {
+      "id": "S39",
+      "start_frame": 1082,
+      "end_frame_exclusive": 1101,
+      "frame_count": 19,
+      "nonfade_frames": 19,
+      "identical_pairs": 0,
+      "stationary_pairs": 12,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.25,
+      "mean_luminance": 0.1925281747805736,
+      "mean_near_flat_fraction": 0.7380961663417804,
+      "mean_luminance_outside_documented_fades": 0.1925281747805736
+    },
+    {
+      "id": "S40",
+      "start_frame": 1101,
+      "end_frame_exclusive": 1139,
+      "frame_count": 38,
+      "nonfade_frames": 38,
+      "identical_pairs": 0,
+      "stationary_pairs": 32,
+      "frozen_runs": [
+        {
+          "start_frame": 1103,
+          "end_frame_exclusive": 1136,
+          "duration_seconds": 1.375
+        }
+      ],
+      "longest_frozen_seconds": 1.375,
+      "mean_luminance": 0.2925808711147903,
+      "mean_near_flat_fraction": 0.694671864847303,
+      "mean_luminance_outside_documented_fades": 0.2925808711147903
+    },
+    {
+      "id": "S41",
+      "start_frame": 1139,
+      "end_frame_exclusive": 1193,
+      "frame_count": 54,
+      "nonfade_frames": 54,
+      "identical_pairs": 0,
+      "stationary_pairs": 29,
+      "frozen_runs": [
+        {
+          "start_frame": 1141,
+          "end_frame_exclusive": 1153,
+          "duration_seconds": 0.5
+        }
+      ],
+      "longest_frozen_seconds": 0.5,
+      "mean_luminance": 0.28836535683364956,
+      "mean_near_flat_fraction": 0.5653886602652035,
+      "mean_luminance_outside_documented_fades": 0.28836535683364956
+    },
+    {
+      "id": "S42",
+      "start_frame": 1193,
+      "end_frame_exclusive": 1222,
+      "frame_count": 29,
+      "nonfade_frames": 29,
+      "identical_pairs": 0,
+      "stationary_pairs": 22,
+      "frozen_runs": [
+        {
+          "start_frame": 1201,
+          "end_frame_exclusive": 1219,
+          "duration_seconds": 0.75
+        }
+      ],
+      "longest_frozen_seconds": 0.75,
+      "mean_luminance": 0.1839298993948356,
+      "mean_near_flat_fraction": 0.6415368241805024,
+      "mean_luminance_outside_documented_fades": 0.1839298993948356
+    },
+    {
+      "id": "S43",
+      "start_frame": 1222,
+      "end_frame_exclusive": 1249,
+      "frame_count": 27,
+      "nonfade_frames": 27,
+      "identical_pairs": 0,
+      "stationary_pairs": 22,
+      "frozen_runs": [
+        {
+          "start_frame": 1224,
+          "end_frame_exclusive": 1246,
+          "duration_seconds": 0.9166666666666666
+        }
+      ],
+      "longest_frozen_seconds": 0.9166666666666666,
+      "mean_luminance": 0.3029533617407513,
+      "mean_near_flat_fraction": 0.6062780064014632,
+      "mean_luminance_outside_documented_fades": 0.3029533617407513
+    },
+    {
+      "id": "S44",
+      "start_frame": 1249,
+      "end_frame_exclusive": 1273,
+      "frame_count": 24,
+      "nonfade_frames": 24,
+      "identical_pairs": 0,
+      "stationary_pairs": 11,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.125,
+      "mean_luminance": 0.23752682932788075,
+      "mean_near_flat_fraction": 0.6950720164609053,
+      "mean_luminance_outside_documented_fades": 0.23752682932788075
+    },
+    {
+      "id": "S45",
+      "start_frame": 1273,
+      "end_frame_exclusive": 1291,
+      "frame_count": 18,
+      "nonfade_frames": 18,
+      "identical_pairs": 0,
+      "stationary_pairs": 11,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.20833333333333334,
+      "mean_luminance": 0.18679008152945625,
+      "mean_near_flat_fraction": 0.695857338820302,
+      "mean_luminance_outside_documented_fades": 0.18679008152945625
+    },
+    {
+      "id": "S46",
+      "start_frame": 1291,
+      "end_frame_exclusive": 1327,
+      "frame_count": 36,
+      "nonfade_frames": 36,
+      "identical_pairs": 0,
+      "stationary_pairs": 29,
+      "frozen_runs": [
+        {
+          "start_frame": 1302,
+          "end_frame_exclusive": 1324,
+          "duration_seconds": 0.9166666666666666
+        }
+      ],
+      "longest_frozen_seconds": 0.9166666666666666,
+      "mean_luminance": 0.24591941416533608,
+      "mean_near_flat_fraction": 0.6500205761316875,
+      "mean_luminance_outside_documented_fades": 0.24591941416533608
+    },
+    {
+      "id": "S47",
+      "start_frame": 1327,
+      "end_frame_exclusive": 1359,
+      "frame_count": 32,
+      "nonfade_frames": 32,
+      "identical_pairs": 0,
+      "stationary_pairs": 19,
+      "frozen_runs": [
+        {
+          "start_frame": 1329,
+          "end_frame_exclusive": 1345,
+          "duration_seconds": 0.6666666666666666
+        }
+      ],
+      "longest_frozen_seconds": 0.6666666666666666,
+      "mean_luminance": 0.3331654635090574,
+      "mean_near_flat_fraction": 0.5950655864197532,
+      "mean_luminance_outside_documented_fades": 0.3331654635090574
+    },
+    {
+      "id": "S48",
+      "start_frame": 1359,
+      "end_frame_exclusive": 1387,
+      "frame_count": 28,
+      "nonfade_frames": 28,
+      "identical_pairs": 0,
+      "stationary_pairs": 15,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.16666666666666666,
+      "mean_luminance": 0.28492329778867403,
+      "mean_near_flat_fraction": 0.5720987654320987,
+      "mean_luminance_outside_documented_fades": 0.28492329778867403
+    },
+    {
+      "id": "S49",
+      "start_frame": 1387,
+      "end_frame_exclusive": 1407,
+      "frame_count": 20,
+      "nonfade_frames": 20,
+      "identical_pairs": 0,
+      "stationary_pairs": 15,
+      "frozen_runs": [
+        {
+          "start_frame": 1388,
+          "end_frame_exclusive": 1404,
+          "duration_seconds": 0.6666666666666666
+        }
+      ],
+      "longest_frozen_seconds": 0.6666666666666666,
+      "mean_luminance": 0.23181453645892533,
+      "mean_near_flat_fraction": 0.7610679012345678,
+      "mean_luminance_outside_documented_fades": 0.23181453645892533
+    },
+    {
+      "id": "S50",
+      "start_frame": 1407,
+      "end_frame_exclusive": 1444,
+      "frame_count": 37,
+      "nonfade_frames": 37,
+      "identical_pairs": 0,
+      "stationary_pairs": 30,
+      "frozen_runs": [
+        {
+          "start_frame": 1409,
+          "end_frame_exclusive": 1430,
+          "duration_seconds": 0.875
+        }
+      ],
+      "longest_frozen_seconds": 0.875,
+      "mean_luminance": 0.2625949559941919,
+      "mean_near_flat_fraction": 0.5916583249916584,
+      "mean_luminance_outside_documented_fades": 0.2625949559941919
+    }
+  ],
+  "cuts": [
+    {
+      "boundary_id": "B01",
+      "cut_frame": 35,
+      "before_frame": 34,
+      "before_mean_luma": 0.22658734996379293,
+      "after_mean_luma": 0.21922583394070458,
+      "absolute_luma_jump": 0.007361516023088349,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B02",
+      "cut_frame": 68,
+      "before_frame": 67,
+      "before_mean_luma": 0.14432725690146814,
+      "after_mean_luma": 0.16292163093371678,
+      "absolute_luma_jump": 0.018594374032248645,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B03",
+      "cut_frame": 101,
+      "before_frame": 100,
+      "before_mean_luma": 0.16762050727050604,
+      "after_mean_luma": 0.16858472435834582,
+      "absolute_luma_jump": 0.0009642170878397804,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B04",
+      "cut_frame": 127,
+      "before_frame": 126,
+      "before_mean_luma": 0.2541409150343311,
+      "after_mean_luma": 0.24629784245435687,
+      "absolute_luma_jump": 0.007843072579974242,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B05",
+      "cut_frame": 177,
+      "before_frame": 176,
+      "before_mean_luma": 0.18124577545481046,
+      "after_mean_luma": 0.19580177040460067,
+      "absolute_luma_jump": 0.014555994949790207,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B06",
+      "cut_frame": 227,
+      "before_frame": 226,
+      "before_mean_luma": 0.20071127401514283,
+      "after_mean_luma": 0.21792367701866372,
+      "absolute_luma_jump": 0.017212403003520893,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B07",
+      "cut_frame": 256,
+      "before_frame": 255,
+      "before_mean_luma": 0.22516261793975265,
+      "after_mean_luma": 0.22952373087845693,
+      "absolute_luma_jump": 0.004361112938704281,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B08",
+      "cut_frame": 288,
+      "before_frame": 287,
+      "before_mean_luma": 0.2630239634119569,
+      "after_mean_luma": 0.27173026388524757,
+      "absolute_luma_jump": 0.008706300473290685,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B09",
+      "cut_frame": 319,
+      "before_frame": 318,
+      "before_mean_luma": 0.2258797913782311,
+      "after_mean_luma": 0.22641985217159752,
+      "absolute_luma_jump": 0.0005400607933664092,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B10",
+      "cut_frame": 345,
+      "before_frame": 344,
+      "before_mean_luma": 0.1036207791751451,
+      "after_mean_luma": 0.11547662524791674,
+      "absolute_luma_jump": 0.01185584607277164,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B11",
+      "cut_frame": 365,
+      "before_frame": 364,
+      "before_mean_luma": 0.2620197873929002,
+      "after_mean_luma": 0.28168899318239654,
+      "absolute_luma_jump": 0.019669205789496325,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B12",
+      "cut_frame": 391,
+      "before_frame": 390,
+      "before_mean_luma": 0.23255453200555953,
+      "after_mean_luma": 0.21957557301901182,
+      "absolute_luma_jump": 0.012978958986547717,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B13",
+      "cut_frame": 418,
+      "before_frame": 417,
+      "before_mean_luma": 0.16127222217253848,
+      "after_mean_luma": 0.16295887499880798,
+      "absolute_luma_jump": 0.001686652826269508,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B14",
+      "cut_frame": 454,
+      "before_frame": 453,
+      "before_mean_luma": 0.13160621483912874,
+      "after_mean_luma": 0.13105380224482271,
+      "absolute_luma_jump": 0.0005524125943060232,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B15",
+      "cut_frame": 478,
+      "before_frame": 477,
+      "before_mean_luma": 0.2821310919301424,
+      "after_mean_luma": 0.27216824969413533,
+      "absolute_luma_jump": 0.009962842236007075,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B16",
+      "cut_frame": 497,
+      "before_frame": 496,
+      "before_mean_luma": 0.09853970944710266,
+      "after_mean_luma": 0.13709582028222475,
+      "absolute_luma_jump": 0.03855611083512209,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B17",
+      "cut_frame": 515,
+      "before_frame": 514,
+      "before_mean_luma": 0.34681645136154454,
+      "after_mean_luma": 0.33329984614114316,
+      "absolute_luma_jump": 0.013516605220401379,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B18",
+      "cut_frame": 555,
+      "before_frame": 554,
+      "before_mean_luma": 0.23215956936401397,
+      "after_mean_luma": 0.22630877761540844,
+      "absolute_luma_jump": 0.005850791748605533,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B19",
+      "cut_frame": 587,
+      "before_frame": 586,
+      "before_mean_luma": 0.1582562433804915,
+      "after_mean_luma": 0.17061516093423165,
+      "absolute_luma_jump": 0.012358917553740162,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B20",
+      "cut_frame": 605,
+      "before_frame": 604,
+      "before_mean_luma": 0.17269827246130584,
+      "after_mean_luma": 0.17107617608667727,
+      "absolute_luma_jump": 0.0016220963746285677,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B21",
+      "cut_frame": 629,
+      "before_frame": 628,
+      "before_mean_luma": 0.12919504625343192,
+      "after_mean_luma": 0.1992580139559866,
+      "absolute_luma_jump": 0.07006296770255468,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B22",
+      "cut_frame": 660,
+      "before_frame": 659,
+      "before_mean_luma": 0.26721473007954905,
+      "after_mean_luma": 0.2659024957511949,
+      "absolute_luma_jump": 0.0013122343283541449,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B23",
+      "cut_frame": 690,
+      "before_frame": 689,
+      "before_mean_luma": 0.23358621659572815,
+      "after_mean_luma": 0.23592043848468472,
+      "absolute_luma_jump": 0.0023342218889565725,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B24",
+      "cut_frame": 723,
+      "before_frame": 722,
+      "before_mean_luma": 0.15599663789086204,
+      "after_mean_luma": 0.1541518556105198,
+      "absolute_luma_jump": 0.0018447822803422387,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B25",
+      "cut_frame": 740,
+      "before_frame": 739,
+      "before_mean_luma": 0.12594756687541941,
+      "after_mean_luma": 0.16154949788025105,
+      "absolute_luma_jump": 0.03560193100483164,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B26",
+      "cut_frame": 762,
+      "before_frame": 761,
+      "before_mean_luma": 0.23809568773606155,
+      "after_mean_luma": 0.3308401370889903,
+      "absolute_luma_jump": 0.09274444935292875,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B27",
+      "cut_frame": 786,
+      "before_frame": 785,
+      "before_mean_luma": 0.2478694177752364,
+      "after_mean_luma": 0.18088040773055844,
+      "absolute_luma_jump": 0.06698901004467797,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B28",
+      "cut_frame": 803,
+      "before_frame": 802,
+      "before_mean_luma": 0.07233692001412383,
+      "after_mean_luma": 0.19013691982179481,
+      "absolute_luma_jump": 0.11779999980767099,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B29",
+      "cut_frame": 827,
+      "before_frame": 826,
+      "before_mean_luma": 0.18946819839261503,
+      "after_mean_luma": 0.20482403513416741,
+      "absolute_luma_jump": 0.015355836741552387,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B30",
+      "cut_frame": 868,
+      "before_frame": 867,
+      "before_mean_luma": 0.1187577370636991,
+      "after_mean_luma": 0.12450153102190749,
+      "absolute_luma_jump": 0.005743793958208385,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B31",
+      "cut_frame": 884,
+      "before_frame": 883,
+      "before_mean_luma": 0.1703510654319466,
+      "after_mean_luma": 0.26746505840633317,
+      "absolute_luma_jump": 0.09711399297438655,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B32",
+      "cut_frame": 904,
+      "before_frame": 903,
+      "before_mean_luma": 0.17995499056552894,
+      "after_mean_luma": 0.19872900863252851,
+      "absolute_luma_jump": 0.018774018066999576,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B33",
+      "cut_frame": 929,
+      "before_frame": 928,
+      "before_mean_luma": 0.12882983026450268,
+      "after_mean_luma": 0.12108879107856742,
+      "absolute_luma_jump": 0.007741039185935258,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B34",
+      "cut_frame": 963,
+      "before_frame": 962,
+      "before_mean_luma": 0.17603802381554096,
+      "after_mean_luma": 0.18188635968232375,
+      "absolute_luma_jump": 0.0058483358667827945,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B35",
+      "cut_frame": 985,
+      "before_frame": 984,
+      "before_mean_luma": 0.23812872845890962,
+      "after_mean_luma": 0.24799636043863682,
+      "absolute_luma_jump": 0.009867631979727204,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B36",
+      "cut_frame": 1027,
+      "before_frame": 1026,
+      "before_mean_luma": 0.2697713289793312,
+      "after_mean_luma": 0.2738439795189255,
+      "absolute_luma_jump": 0.004072650539594269,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B37",
+      "cut_frame": 1051,
+      "before_frame": 1050,
+      "before_mean_luma": 0.22852996596605862,
+      "after_mean_luma": 0.22469100943265238,
+      "absolute_luma_jump": 0.0038389565334062403,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B38",
+      "cut_frame": 1082,
+      "before_frame": 1081,
+      "before_mean_luma": 0.17280480041028595,
+      "after_mean_luma": 0.17563343260990305,
+      "absolute_luma_jump": 0.0028286321996170982,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B39",
+      "cut_frame": 1101,
+      "before_frame": 1100,
+      "before_mean_luma": 0.2317187615080097,
+      "after_mean_luma": 0.23598642705037584,
+      "absolute_luma_jump": 0.004267665542366128,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B40",
+      "cut_frame": 1139,
+      "before_frame": 1138,
+      "before_mean_luma": 0.19369760538674263,
+      "after_mean_luma": 0.2096550957060148,
+      "absolute_luma_jump": 0.015957490319272155,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B41",
+      "cut_frame": 1193,
+      "before_frame": 1192,
+      "before_mean_luma": 0.20276452140422782,
+      "after_mean_luma": 0.2036729089748697,
+      "absolute_luma_jump": 0.0009083875706418776,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B42",
+      "cut_frame": 1222,
+      "before_frame": 1221,
+      "before_mean_luma": 0.21321109356101636,
+      "after_mean_luma": 0.22865543256952764,
+      "absolute_luma_jump": 0.015444339008511276,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B43",
+      "cut_frame": 1249,
+      "before_frame": 1248,
+      "before_mean_luma": 0.2217569037292501,
+      "after_mean_luma": 0.28920659682941113,
+      "absolute_luma_jump": 0.06744969310016102,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B44",
+      "cut_frame": 1273,
+      "before_frame": 1272,
+      "before_mean_luma": 0.16879611475434078,
+      "after_mean_luma": 0.18433259703497454,
+      "absolute_luma_jump": 0.015536482280633757,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B45",
+      "cut_frame": 1291,
+      "before_frame": 1290,
+      "before_mean_luma": 0.2258374977980605,
+      "after_mean_luma": 0.22481245852244736,
+      "absolute_luma_jump": 0.0010250392756131488,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B46",
+      "cut_frame": 1327,
+      "before_frame": 1326,
+      "before_mean_luma": 0.29306401979803154,
+      "after_mean_luma": 0.3016124135508432,
+      "absolute_luma_jump": 0.008548393752811634,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B47",
+      "cut_frame": 1359,
+      "before_frame": 1358,
+      "before_mean_luma": 0.32324116686293836,
+      "after_mean_luma": 0.3153320084707287,
+      "absolute_luma_jump": 0.00790915839220968,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B48",
+      "cut_frame": 1387,
+      "before_frame": 1386,
+      "before_mean_luma": 0.1695762344298366,
+      "after_mean_luma": 0.18465679121879008,
+      "absolute_luma_jump": 0.01508055678895348,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B49",
+      "cut_frame": 1407,
+      "before_frame": 1406,
+      "before_mean_luma": 0.2032554760495395,
+      "after_mean_luma": 0.20100330300615568,
+      "absolute_luma_jump": 0.0022521730433838205,
+      "declared_motivation": null,
+      "motivation_status": "unverified",
+      "jump_above_threshold": false
+    }
+  ],
+  "annotated_checks": {
+    "text_regions": {
+      "status": "unverified",
+      "measurements": [],
+      "scope": "Only supplied records are assessed; unannotated content is not searched or certified"
+    },
+    "logo_regions": {
+      "status": "unverified",
+      "measurements": [],
+      "scope": "Only supplied records are assessed; unannotated content is not searched or certified"
+    },
+    "intentional_fades": {
+      "status": "unverified",
+      "records": null,
+      "scope": "Only explicit half-open fade intervals suppress near-black warnings"
+    },
+    "match_cut_anchors": {
+      "status": "not_applicable",
+      "expected_boundary_ids": [],
+      "missing_boundary_ids": [],
+      "measurements": [],
+      "scope": "Only annotated final-frame positions/visibility are assessed. Missing observations are unverified; thresholds never waive the existing exact handoff or visual-review gates."
+    },
+    "passing_motion": {
+      "status": "not_applicable",
+      "expected_boundary_ids": [],
+      "missing_boundary_ids": [],
+      "measurements": [],
+      "scope": "Only annotated final-frame positions/visibility are assessed. Missing observations are unverified; thresholds never waive the existing exact handoff or visual-review gates."
+    }
+  },
+  "meaningful_visual_changes": {
+    "status": "unverified",
+    "reason": "No meaningful visual-event inventory supplied; motion/grain cannot substitute for new information"
+  },
+  "longest_measured_motion_gap": {
+    "start_frame": 1103,
+    "end_frame_exclusive": 1136,
+    "duration_seconds": 1.375
+  },
+  "sfx_density": {
+    "status": "unverified",
+    "reason": "No sound-event inventory supplied; the movie soundtrack was not searched for effects"
+  },
+  "existing_shot_design_plan_gate": {
+    "status": "valid",
+    "stage": "plan",
+    "scope": "declared_design_and_timeline",
+    "shot_count": 50,
+    "declared_all_prior_pairs": 1225,
+    "boundary_count": 49,
+    "recorded_review_scopes": [],
+    "errors": [],
+    "visual_quality": "not_certified",
+    "limit": "No rendered-image similarity detector or aesthetic judge is implemented. Declarations and file/hash links cannot prove that the render implements them. Inspect actual images and motion; sampled frames do not establish continuous playback quality."
+  },
+  "existing_final_gates": "not_run_or_overridden_by_triage",
+  "warnings": [
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S01",
+      "fraction": 0.6720282186948854
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S02",
+      "fraction": 0.7841077441077445
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S02",
+      "runs": [
+        {
+          "start_frame": 44,
+          "end_frame_exclusive": 56,
+          "duration_seconds": 0.5
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S03",
+      "fraction": 0.7394500561167229
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S03",
+      "runs": [
+        {
+          "start_frame": 70,
+          "end_frame_exclusive": 83,
+          "duration_seconds": 0.5416666666666666
+        },
+        {
+          "start_frame": 83,
+          "end_frame_exclusive": 96,
+          "duration_seconds": 0.5416666666666666
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S04",
+      "fraction": 0.6294112060778727
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S05",
+      "fraction": 0.608646913580247
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S05",
+      "runs": [
+        {
+          "start_frame": 146,
+          "end_frame_exclusive": 174,
+          "duration_seconds": 1.1666666666666667
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S06",
+      "fraction": 0.43523209876543206
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S07",
+      "fraction": 0.5630651340996168
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S08",
+      "fraction": 0.5632523148148146
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S08",
+      "runs": [
+        {
+          "start_frame": 258,
+          "end_frame_exclusive": 284,
+          "duration_seconds": 1.0833333333333333
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S09",
+      "fraction": 0.5311429709279172
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S10",
+      "fraction": 0.648034188034188
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S11",
+      "fraction": 0.7078271604938273
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S12",
+      "fraction": 0.6231481481481482
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S13",
+      "fraction": 0.6579240969364427
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S14",
+      "fraction": 0.748875171467764
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S14",
+      "runs": [
+        {
+          "start_frame": 430,
+          "end_frame_exclusive": 451,
+          "duration_seconds": 0.875
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S15",
+      "fraction": 0.6758281893004116
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S16",
+      "fraction": 0.6972774528914881
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S17",
+      "fraction": 0.6220233196159123
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S18",
+      "fraction": 0.5372901234567902
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S18",
+      "runs": [
+        {
+          "start_frame": 538,
+          "end_frame_exclusive": 552,
+          "duration_seconds": 0.5833333333333334
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S19",
+      "fraction": 0.6162808641975309
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S19",
+      "runs": [
+        {
+          "start_frame": 557,
+          "end_frame_exclusive": 576,
+          "duration_seconds": 0.7916666666666666
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S20",
+      "fraction": 0.6158847736625513
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S21",
+      "fraction": 0.6121039094650206
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S22",
+      "fraction": 0.5301035444046198
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S22",
+      "runs": [
+        {
+          "start_frame": 631,
+          "end_frame_exclusive": 658,
+          "duration_seconds": 1.125
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S23",
+      "fraction": 0.6149917695473252
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S24",
+      "fraction": 0.6388065843621401
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S25",
+      "fraction": 0.7094916485112561
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S25",
+      "runs": [
+        {
+          "start_frame": 724,
+          "end_frame_exclusive": 738,
+          "duration_seconds": 0.5833333333333334
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S26",
+      "fraction": 0.7095959595959597
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S27",
+      "fraction": 0.6194701646090535
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S28",
+      "fraction": 0.7291793754538853
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S29",
+      "fraction": 0.6205658436213992
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S30",
+      "fraction": 0.5912466124661249
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S30",
+      "runs": [
+        {
+          "start_frame": 829,
+          "end_frame_exclusive": 859,
+          "duration_seconds": 1.25
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S31",
+      "fraction": 0.747145061728395
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S32",
+      "fraction": 0.6397901234567903
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S33",
+      "fraction": 0.740883950617284
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S33",
+      "runs": [
+        {
+          "start_frame": 910,
+          "end_frame_exclusive": 926,
+          "duration_seconds": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S34",
+      "fraction": 0.7115141612200437
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S34",
+      "runs": [
+        {
+          "start_frame": 931,
+          "end_frame_exclusive": 960,
+          "duration_seconds": 1.2083333333333333
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S35",
+      "fraction": 0.5980078563411897
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S36",
+      "fraction": 0.5897736625514403
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S37",
+      "fraction": 0.5866563786008231
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S37",
+      "runs": [
+        {
+          "start_frame": 1033,
+          "end_frame_exclusive": 1048,
+          "duration_seconds": 0.625
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S38",
+      "fraction": 0.5265870171246515
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S39",
+      "fraction": 0.7380961663417804
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S40",
+      "fraction": 0.694671864847303
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S40",
+      "runs": [
+        {
+          "start_frame": 1103,
+          "end_frame_exclusive": 1136,
+          "duration_seconds": 1.375
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S41",
+      "fraction": 0.5653886602652035
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S41",
+      "runs": [
+        {
+          "start_frame": 1141,
+          "end_frame_exclusive": 1153,
+          "duration_seconds": 0.5
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S42",
+      "fraction": 0.6415368241805024
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S42",
+      "runs": [
+        {
+          "start_frame": 1201,
+          "end_frame_exclusive": 1219,
+          "duration_seconds": 0.75
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S43",
+      "fraction": 0.6062780064014632
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S43",
+      "runs": [
+        {
+          "start_frame": 1224,
+          "end_frame_exclusive": 1246,
+          "duration_seconds": 0.9166666666666666
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S44",
+      "fraction": 0.6950720164609053
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S45",
+      "fraction": 0.695857338820302
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S46",
+      "fraction": 0.6500205761316875
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S46",
+      "runs": [
+        {
+          "start_frame": 1302,
+          "end_frame_exclusive": 1324,
+          "duration_seconds": 0.9166666666666666
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S47",
+      "fraction": 0.5950655864197532
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S47",
+      "runs": [
+        {
+          "start_frame": 1329,
+          "end_frame_exclusive": 1345,
+          "duration_seconds": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S48",
+      "fraction": 0.5720987654320987
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S49",
+      "fraction": 0.7610679012345678
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S49",
+      "runs": [
+        {
+          "start_frame": 1388,
+          "end_frame_exclusive": 1404,
+          "duration_seconds": 0.6666666666666666
+        }
+      ]
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S50",
+      "fraction": 0.5916583249916584
+    },
+    {
+      "code": "structurally_frozen_run",
+      "message": "Coarse structural content remains still despite possible grain; inspect whether a held frame is purposeful",
+      "shot_id": "S50",
+      "runs": [
+        {
+          "start_frame": 1409,
+          "end_frame_exclusive": 1430,
+          "duration_seconds": 0.875
+        }
+      ]
+    }
+  ],
+  "warning_count": 71,
+  "self_score_rubric": "not_assigned_by_automated_triage",
+  "visual_review": "not_performed",
+  "listening_review": "not_performed",
+  "limitations": [
+    "Gamma-domain picture luma is separate from linearized text-contrast luminance.",
+    "Structural motion uses coarse noise-resistant signatures; subtle/local motion can be missed and motion does not prove new information.",
+    "Text checks cover only declared frame regions/masks; logo checks use declared geometry, not automatic content detection.",
+    "Transition positions and visibility are annotations on verified final frames, not tracked hero recognition. Sparse samples cannot establish smoothness or complete motion coverage.",
+    "SFX density is authored event evidence, not an acoustic detector or sound-quality score.",
+    "No warnings is not a quality pass; full-resolution visual/boundary review and existing gates remain required."
+  ],
+  "sidecar": "review.triage",
+  "files": [
+    {
+      "path": "commands.json",
+      "sha256": "aff2b60b1669d2da949b3a02089b9a9393fdf4651597a804a39a8faf2dba84e6"
+    },
+    {
+      "path": "decode_pts.jsonl",
+      "sha256": "0f47e1ce33ddb73f8f7a51491f000afe8b0bb173664c4622d1816c8bc1cef39e"
+    },
+    {
+      "path": "ffmpeg.log",
+      "sha256": "12b1223e23f15b575a607e73f34eb01242aa1b94e2cb211df72c2d5354eadd58"
+    },
+    {
+      "path": "ffmpeg_version.txt",
+      "sha256": "b241942a091ee91966e5b04017a34f1f2a3bcfb1cf80a195e274db03874459d9"
+    },
+    {
+      "path": "frame_metrics.jsonl",
+      "sha256": "a9079ac8095a58b4f3913b9c7d0ed63a5afe0b87c59a2f7b00571892007dd8ab"
+    },
+    {
+      "path": "manifest_snapshot.json",
+      "sha256": "2c4ad1f115182480adda7fe6fc3146a725a8acdf5640ee0a917d49dbd73c80c3"
+    },
+    {
+      "path": "probe.json",
+      "sha256": "751999dddcd4839f58e422aa05348e1137bb036602e02667560bff1bf1bab9c1"
+    }
+  ],
+  "review_evidence": {
+    "status": "extracted_only",
+    "index": "review.review/index.json",
+    "index_sha256": "fdcd9ba5bcf6c1da440cf7f46b7e655094e99c224c44f809641b01a999bd858f",
+    "video_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+    "manifest_sha256": "2c4ad1f115182480adda7fe6fc3146a725a8acdf5640ee0a917d49dbd73c80c3",
+    "plan_sha256": "f36410732a514f814f06418302e8250a1a1d6a92f70715863fd263e1edbc514c",
+    "native_resolution": true,
+    "frame_format": "lossless RGB PNG",
+    "extracted_frames": 382,
+    "shots": 50,
+    "complete_boundary_windows": 49,
+    "contact_sheets": 32,
+    "scope": "Index and artifact integrity only; native frames require visual review, and sound requires listening. No artistic pass.",
+    "timeout_scope": "The triage timeout covers its RGB analysis; the optional existing extractor has no wall-clock timeout."
+  }
+}

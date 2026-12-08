@@ -1,0 +1,1876 @@
+{
+  "schema": "documentary-full-resolution-publication/1",
+  "scope": "Exact-byte preparation for repository publication only. This record documents local integrity; it is not a remote publication receipt, a new render, a test-suite rerun or an artistic review.",
+  "baseline_repository_commit": "6a6f359cb219cb28806d42c20da22cf58bfb7da4",
+  "producing_runtime_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+  "counts": {
+    "historical_external_records": 57,
+    "recovered_historical_external_records": 54,
+    "additional_full_comparison_images": 1,
+    "target_full_records": 58,
+    "recovered_full_records": 55,
+    "unavailable_full_records": 3,
+    "recovered_size_bytes": 67464100,
+    "unique_recovered_git_objects": 54,
+    "recovered_png_images": 34,
+    "recovered_jpeg_images": 1,
+    "recovered_json_records": 20,
+    "unchanged_exact_copy_records": 62,
+    "preserved_preview_records": 35,
+    "unchanged_frozen_sources": 167,
+    "additional_audit_only_python_files": 1
+  },
+  "recovered_records": [
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000004.png",
+      "sha256": "91880fc4690ac776e80238d78466ebd53bd52399da2ebd517787ee623c9385f6",
+      "size_bytes": 1364046,
+      "git_blob_sha1": "cca4e2b10e1180ecfa3d876a56b316e451f6c5a6",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_000004.png",
+        "member_size_bytes": 1364046,
+        "member_crc32": "541b3afd",
+        "member_sha256": "91880fc4690ac776e80238d78466ebd53bd52399da2ebd517787ee623c9385f6"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000369.png",
+      "sha256": "6ec4d9f189afa6a78f808adb67bc5ad0b3c2855b189698a6d3b4d06107473e68",
+      "size_bytes": 1475425,
+      "git_blob_sha1": "dc847136d399ee019a96ebec5bed9f97ce1b55b0",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_000369.png",
+        "member_size_bytes": 1475425,
+        "member_crc32": "c9f5f4ea",
+        "member_sha256": "6ec4d9f189afa6a78f808adb67bc5ad0b3c2855b189698a6d3b4d06107473e68"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000387.png",
+      "sha256": "d64388914b507abb0dd3a718ab4cb2dd2d6fac37ab68d3ad8b2265447c9f84e9",
+      "size_bytes": 1486442,
+      "git_blob_sha1": "29b0cb45872c57136521bb770cec050fb438b918",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_000387.png",
+        "member_size_bytes": 1486442,
+        "member_crc32": "e304f631",
+        "member_sha256": "d64388914b507abb0dd3a718ab4cb2dd2d6fac37ab68d3ad8b2265447c9f84e9"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000388.png",
+      "sha256": "56bd18f05d8eb71d0fe11787bd04c0675b88772e6bbcdb7bb6c3c15379c414d6",
+      "size_bytes": 1288637,
+      "git_blob_sha1": "edfa7d2d1b20be7c0787dbb984a347760150abd2",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_000388.png",
+        "member_size_bytes": 1288637,
+        "member_crc32": "d367cf55",
+        "member_sha256": "56bd18f05d8eb71d0fe11787bd04c0675b88772e6bbcdb7bb6c3c15379c414d6"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000389.png",
+      "sha256": "d967bcff9d940498443e72d2c8a740d7c054eb35e392b92f1baee9bb616db8f9",
+      "size_bytes": 1313745,
+      "git_blob_sha1": "438d811d4a72f4453cfc77a5db7472477c8c29c1",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_000389.png",
+        "member_size_bytes": 1313745,
+        "member_crc32": "6315cfae",
+        "member_sha256": "d967bcff9d940498443e72d2c8a740d7c054eb35e392b92f1baee9bb616db8f9"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000390.png",
+      "sha256": "ac9ecd7215e03138e826e4ab1d28ec3abf5218d0441c929f5df6d90f66ce8dbd",
+      "size_bytes": 1294386,
+      "git_blob_sha1": "edfdcc288d9b9d209daecc6af55cc19cc0024e2b",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_000390.png",
+        "member_size_bytes": 1294386,
+        "member_crc32": "4d7316b7",
+        "member_sha256": "ac9ecd7215e03138e826e4ab1d28ec3abf5218d0441c929f5df6d90f66ce8dbd"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000391.png",
+      "sha256": "6df327ac6c5285f613b7b123da4944c10f85d6d0068accb36efb61d8019ed8f5",
+      "size_bytes": 1348571,
+      "git_blob_sha1": "136469dbc96dd82cb7821a40709771c184831558",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_000391.png",
+        "member_size_bytes": 1348571,
+        "member_crc32": "e41369e0",
+        "member_sha256": "6df327ac6c5285f613b7b123da4944c10f85d6d0068accb36efb61d8019ed8f5"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000395.png",
+      "sha256": "c30d10dbe58ec0e8fa2cd6553515a66f0680fdd659c39e271014ae4930efb309",
+      "size_bytes": 1281615,
+      "git_blob_sha1": "032f8adade05bdaa75b98edb26cf4afd5bb48408",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_000395.png",
+        "member_size_bytes": 1281615,
+        "member_crc32": "da537e9e",
+        "member_sha256": "c30d10dbe58ec0e8fa2cd6553515a66f0680fdd659c39e271014ae4930efb309"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000831.png",
+      "sha256": "2ee8c627e939f3a870a830e929c161beceb54822bb0a2b7ba0c10537641341e9",
+      "size_bytes": 1507566,
+      "git_blob_sha1": "0d6e46183319234d4a38341a6a7b3e72afba736a",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_000831.png",
+        "member_size_bytes": 1507566,
+        "member_crc32": "f5962f83",
+        "member_sha256": "2ee8c627e939f3a870a830e929c161beceb54822bb0a2b7ba0c10537641341e9"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000989.png",
+      "sha256": "ae81f6c536325359add18c9ced829ff9f826451975a91cbc05a1300bf5ba11c5",
+      "size_bytes": 1469178,
+      "git_blob_sha1": "0e4a36d1cd27994f2b4537d78e9a94e2f4939fb0",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_000989.png",
+        "member_size_bytes": 1469178,
+        "member_crc32": "12d5b850",
+        "member_sha256": "ae81f6c536325359add18c9ced829ff9f826451975a91cbc05a1300bf5ba11c5"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_001055.png",
+      "sha256": "3191888724d9747bbbc807398d3872eb81ae6583854517e2a1191c87a7ba323a",
+      "size_bytes": 1572772,
+      "git_blob_sha1": "d641111b74caa9597b58c61c912a9bd4fac46389",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_001055.png",
+        "member_size_bytes": 1572772,
+        "member_crc32": "6769e773",
+        "member_sha256": "3191888724d9747bbbc807398d3872eb81ae6583854517e2a1191c87a7ba323a"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_001411.png",
+      "sha256": "c758b84948e61da54e28aaf7cf0488db2b97b72422398389f8109ff43b7a0eb4",
+      "size_bytes": 1411825,
+      "git_blob_sha1": "27fab109a9cd42fe62a0019e169a6e02ba9ff5eb",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "inspection/native-spot-frames/frame_001411.png",
+        "member_size_bytes": 1411825,
+        "member_crc32": "5223e012",
+        "member_sha256": "c758b84948e61da54e28aaf7cf0488db2b97b72422398389f8109ff43b7a0eb4"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/look_profile.json",
+      "sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474",
+      "size_bytes": 161611,
+      "git_blob_sha1": "8a5297d40ab2d5e294670d934d40900aa17c5e78",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/editable-project.zip",
+        "archive_sha256": "d7195600b74fc3009823fe249ade2b021c634784a81d876312f95a8541fc37f3",
+        "archive_size_bytes": 98055450,
+        "member": "project/original/pipeline-work/brand_look/854a63789fdca024c834/attempt-sjtnppvp/direction/look_profile.json",
+        "member_size_bytes": 161611,
+        "member_crc32": "051898a3",
+        "member_sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/native-index.json",
+      "sha256": "cd1955b58a66317cd4a959985a55b8f263657a988f339248b835fa4cbec410c3",
+      "size_bytes": 570832,
+      "git_blob_sha1": "725966a12e084479431d1201300f7d11d6ef4c9f",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+        "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+        "archive_size_bytes": 22864685,
+        "member": "binding/native-review-index.json",
+        "member_size_bytes": 570832,
+        "member_crc32": "6883ec5d",
+        "member_sha256": "cd1955b58a66317cd4a959985a55b8f263657a988f339248b835fa4cbec410c3"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/pipeline-triage.json",
+      "sha256": "b37dd01927128fb3e3a61272bcff37c1d0890e73700c20bea502e5459f4390b3",
+      "size_bytes": 74695,
+      "git_blob_sha1": "41be86152ccfa8aa4fed202e873f09b071ab4ea0",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/editable-project.zip",
+        "archive_sha256": "a6cc89bb0b756585c735a5d6c8ab6f64f69572d0134a0a9e51a85809c835f280",
+        "archive_size_bytes": 102574002,
+        "member": "project/original/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.json",
+        "member_size_bytes": 74695,
+        "member_crc32": "827c3caf",
+        "member_sha256": "b37dd01927128fb3e3a61272bcff37c1d0890e73700c20bea502e5459f4390b3"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/project-state.json",
+      "sha256": "a987b34093ea5cebca441fe19dc6e3043c2edb9e34abead5ed957051129b8e9b",
+      "size_bytes": 1279781,
+      "git_blob_sha1": "9a53abb5a2daa1aea716d59f016b9bcd509f32ba",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale-tier-a/editable-project.zip",
+        "archive_sha256": "a6cc89bb0b756585c735a5d6c8ab6f64f69572d0134a0a9e51a85809c835f280",
+        "archive_size_bytes": 102574002,
+        "member": "project/original/project_state.json",
+        "member_size_bytes": 1279781,
+        "member_crc32": "e062e1af",
+        "member_sha256": "a987b34093ea5cebca441fe19dc6e3043c2edb9e34abead5ed957051129b8e9b"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000388.png",
+      "sha256": "0737647d1ce7c8ba32bd9db211e278c3fc0d8f019a6d9649fd28d5dfa05484f9",
+      "size_bytes": 1216368,
+      "git_blob_sha1": "6497843777e42b532d552284bd076bdaf4a403c5",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/northvale-final-review-evidence-corrected.zip",
+        "archive_sha256": "c030cbdf70bc5ed669cb552863a838a11eb52916fd48c3a2f9540daad39fc320",
+        "archive_size_bytes": 32231325,
+        "member": "disclosure-recheck/frame_000388.png",
+        "member_size_bytes": 1216368,
+        "member_crc32": "27bd008d",
+        "member_sha256": "0737647d1ce7c8ba32bd9db211e278c3fc0d8f019a6d9649fd28d5dfa05484f9"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000389.png",
+      "sha256": "fd8ef2d7ba0bd279c9f667ab5b44c2f658e931d0484b1078f83758ac3000071a",
+      "size_bytes": 1225360,
+      "git_blob_sha1": "11e9a895b3464bf1c6621c592c4c866c4b41c3b3",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/northvale-final-review-evidence-corrected.zip",
+        "archive_sha256": "c030cbdf70bc5ed669cb552863a838a11eb52916fd48c3a2f9540daad39fc320",
+        "archive_size_bytes": 32231325,
+        "member": "disclosure-recheck/frame_000389.png",
+        "member_size_bytes": 1225360,
+        "member_crc32": "5f34d5eb",
+        "member_sha256": "fd8ef2d7ba0bd279c9f667ab5b44c2f658e931d0484b1078f83758ac3000071a"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000390.png",
+      "sha256": "c4af25c76c42fb6b451b01e0a28b6c8967feb189e7cf27400da9029f9169674d",
+      "size_bytes": 1257863,
+      "git_blob_sha1": "1b7be8d724055f7dbe4f2dc5a9c901753308fde3",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/northvale-final-review-evidence-corrected.zip",
+        "archive_sha256": "c030cbdf70bc5ed669cb552863a838a11eb52916fd48c3a2f9540daad39fc320",
+        "archive_size_bytes": 32231325,
+        "member": "disclosure-recheck/frame_000390.png",
+        "member_size_bytes": 1257863,
+        "member_crc32": "53ab3276",
+        "member_sha256": "c4af25c76c42fb6b451b01e0a28b6c8967feb189e7cf27400da9029f9169674d"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000395.png",
+      "sha256": "d026a32432cbaf8b48c24dbcad7c2e923e96798347bc379652a1f2694993558e",
+      "size_bytes": 1286248,
+      "git_blob_sha1": "991087a96f612ef7404878cf791c6050518082f3",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/native-review-01-of-03.zip",
+        "archive_sha256": "b42c8bc72f0d3ec7162569177bfef223b7d092d32102dba9b6ab2d0df6b39b2c",
+        "archive_size_bytes": 204963747,
+        "member": "project/original/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.review/frames/frame_000395.png",
+        "member_size_bytes": 1286248,
+        "member_crc32": "4423fb92",
+        "member_sha256": "d026a32432cbaf8b48c24dbcad7c2e923e96798347bc379652a1f2694993558e"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/flyer.png",
+      "sha256": "885eed12e75955d38849de2722a4f410f85b442402a5be37c6fb96489ebf6051",
+      "size_bytes": 2201059,
+      "git_blob_sha1": "d78179e858ccb10358a1c0432b28d1f7aec82bdf",
+      "image": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "northvale/flyer.png",
+        "sha256": "885eed12e75955d38849de2722a4f410f85b442402a5be37c6fb96489ebf6051",
+        "size_bytes": 2201059
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/frames/frame_000020.png",
+      "sha256": "c4c55b6850e219c643d75df95e1b52b2c58708162c443c6434a978ffa83a58e3",
+      "size_bytes": 1287801,
+      "git_blob_sha1": "0bc64906289b3218dcd545eaaed9cc159cabbe70",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "northvale/frame_000020.png",
+        "sha256": "c4c55b6850e219c643d75df95e1b52b2c58708162c443c6434a978ffa83a58e3",
+        "size_bytes": 1287801
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/frames/frame_000204.png",
+      "sha256": "868eea20312d2f98a13723c85ff71bcf580393a4ffd41b55da71888a1a973a39",
+      "size_bytes": 1612571,
+      "git_blob_sha1": "e1caf43348cade132c27ab55cf12101c5d6420f9",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "northvale/frame_000204.png",
+        "sha256": "868eea20312d2f98a13723c85ff71bcf580393a4ffd41b55da71888a1a973a39",
+        "size_bytes": 1612571
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/frames/frame_000240.png",
+      "sha256": "99a5e6a5ef8b8be30b1261e0e8e7ef99de70104c63bc4cccf4af46550859e14f",
+      "size_bytes": 1462839,
+      "git_blob_sha1": "b6f4aeeeafa6385423ab92288122878f44bb1b70",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "northvale/frame_000240.png",
+        "sha256": "99a5e6a5ef8b8be30b1261e0e8e7ef99de70104c63bc4cccf4af46550859e14f",
+        "size_bytes": 1462839
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/frames/frame_000638.png",
+      "sha256": "f5e3cca8e24b56d191de84754dc59d18d878c96a5de1194ca98bf42956405d0f",
+      "size_bytes": 1547371,
+      "git_blob_sha1": "08c7f96464e25e1fde813ccf616047fdcfae2ce1",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "northvale/frame_000638.png",
+        "sha256": "f5e3cca8e24b56d191de84754dc59d18d878c96a5de1194ca98bf42956405d0f",
+        "size_bytes": 1547371
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/frames/frame_000810.png",
+      "sha256": "0c611ac4f960516c273459aa056bd88e8c2e93e1bbd6558846d15d2017526b4a",
+      "size_bytes": 1334376,
+      "git_blob_sha1": "846318f00fd7ce78c6a634a62984cc514f9fc78e",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "northvale/frame_000810.png",
+        "sha256": "0c611ac4f960516c273459aa056bd88e8c2e93e1bbd6558846d15d2017526b4a",
+        "size_bytes": 1334376
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/frames/frame_001000.png",
+      "sha256": "124799ea905bb5afb33552c86a08b9583e1395c6f2e72ab19cf200a3ec18410a",
+      "size_bytes": 1426366,
+      "git_blob_sha1": "0e8290b8b190391becc573de87aa062a2fd6d681",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "northvale/frame_001000.png",
+        "sha256": "124799ea905bb5afb33552c86a08b9583e1395c6f2e72ab19cf200a3ec18410a",
+        "size_bytes": 1426366
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/frames/frame_001427.png",
+      "sha256": "634257133ba05946fabb226f7ff0ad35731ab774248a0bffb55145efdf810136",
+      "size_bytes": 1436589,
+      "git_blob_sha1": "39eda3955eb0cd7032aa560f88a99273542c6a21",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "northvale/frame_001427.png",
+        "sha256": "634257133ba05946fabb226f7ff0ad35731ab774248a0bffb55145efdf810136",
+        "size_bytes": 1436589
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/look_profile.json",
+      "sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474",
+      "size_bytes": 161611,
+      "git_blob_sha1": "8a5297d40ab2d5e294670d934d40900aa17c5e78",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/editable-project.zip",
+        "archive_sha256": "d7195600b74fc3009823fe249ade2b021c634784a81d876312f95a8541fc37f3",
+        "archive_size_bytes": 98055450,
+        "member": "project/original/pipeline-work/brand_look/854a63789fdca024c834/attempt-sjtnppvp/direction/look_profile.json",
+        "member_size_bytes": 161611,
+        "member_crc32": "051898a3",
+        "member_sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/native-index.json",
+      "sha256": "1ac285b9fc3972cc028ce5dbd7670891b5a65a95f91fe09613d65dfd465bb50b",
+      "size_bytes": 570803,
+      "git_blob_sha1": "308af65b990b615ad3644a369bfe9ab6fa2359ec",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/northvale-final-review-evidence-corrected.zip",
+        "archive_sha256": "c030cbdf70bc5ed669cb552863a838a11eb52916fd48c3a2f9540daad39fc320",
+        "archive_size_bytes": 32231325,
+        "member": "native-index.json",
+        "member_size_bytes": 570803,
+        "member_crc32": "ceb381fd",
+        "member_sha256": "1ac285b9fc3972cc028ce5dbd7670891b5a65a95f91fe09613d65dfd465bb50b"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/native-review.json",
+      "sha256": "92e7dd767aa12a185784003366015b9700f3da7700e38fc82b697c42aeff845b",
+      "size_bytes": 72772,
+      "git_blob_sha1": "20190238d04a65511226c3e80bcb5a8fee940af3",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/northvale-final-review-evidence-corrected.zip",
+        "archive_sha256": "c030cbdf70bc5ed669cb552863a838a11eb52916fd48c3a2f9540daad39fc320",
+        "archive_size_bytes": 32231325,
+        "member": "authoritative/native-review-notes.json",
+        "member_size_bytes": 72772,
+        "member_crc32": "c653d075",
+        "member_sha256": "92e7dd767aa12a185784003366015b9700f3da7700e38fc82b697c42aeff845b"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/pipeline-triage.json",
+      "sha256": "274b40eb7c3ca0b867dd182bc06931ddbf55853a3b4bbfd0a8a9bdba3b0b604f",
+      "size_bytes": 74335,
+      "git_blob_sha1": "4c7d9e7dd3effa4e04ef73080fb9dde44315320d",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/editable-project.zip",
+        "archive_sha256": "d7195600b74fc3009823fe249ade2b021c634784a81d876312f95a8541fc37f3",
+        "archive_size_bytes": 98055450,
+        "member": "project/original/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.json",
+        "member_size_bytes": 74335,
+        "member_crc32": "7df6c908",
+        "member_sha256": "274b40eb7c3ca0b867dd182bc06931ddbf55853a3b4bbfd0a8a9bdba3b0b604f"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/project-state.json",
+      "sha256": "f52ece50ce2961edc4a38ab71c080c0dc7f56fbdc2b466fced3c08e4ce4c2ded",
+      "size_bytes": 1259980,
+      "git_blob_sha1": "c393aee322f5849d1430ad1aea4037d01a596452",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/editable-project.zip",
+        "archive_sha256": "d7195600b74fc3009823fe249ade2b021c634784a81d876312f95a8541fc37f3",
+        "archive_size_bytes": 98055450,
+        "member": "project/original/project_state.json",
+        "member_size_bytes": 1259980,
+        "member_crc32": "760fcedc",
+        "member_sha256": "f52ece50ce2961edc4a38ab71c080c0dc7f56fbdc2b466fced3c08e4ce4c2ded"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/review-history/amendment-v1/native-review.json",
+      "sha256": "3b684abeaa9684d464da38ca14cb0c3cae851204b419e851cf76f37d54373ed1",
+      "size_bytes": 72449,
+      "git_blob_sha1": "688b09f428d0cc6fb34481289282f2c4e8bcc108",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/northvale-final-review-evidence-corrected.zip",
+        "archive_sha256": "c030cbdf70bc5ed669cb552863a838a11eb52916fd48c3a2f9540daad39fc320",
+        "archive_size_bytes": 32231325,
+        "member": "history/amendment-v1/authoritative/native-review-notes.json",
+        "member_size_bytes": 72449,
+        "member_crc32": "f99d3f25",
+        "member_sha256": "3b684abeaa9684d464da38ca14cb0c3cae851204b419e851cf76f37d54373ed1"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/review-history/amendment-v1/reviewed-shot-ledger.json",
+      "sha256": "60d738fffc5f2629ec3ffc97469af77fba3e3bc12dba5567b80a7878b937e54c",
+      "size_bytes": 1349649,
+      "git_blob_sha1": "284a121d640c85242abc276b89a31e0cfc8ce52a",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/northvale-final-review-evidence-corrected.zip",
+        "archive_sha256": "c030cbdf70bc5ed669cb552863a838a11eb52916fd48c3a2f9540daad39fc320",
+        "archive_size_bytes": 32231325,
+        "member": "history/amendment-v1/authoritative/reviewed-shot-ledger.json",
+        "member_size_bytes": 1349649,
+        "member_crc32": "45c89ebd",
+        "member_sha256": "60d738fffc5f2629ec3ffc97469af77fba3e3bc12dba5567b80a7878b937e54c"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/review-history/native-review.json",
+      "sha256": "27a90118531f263ff95f537227c7f494af9293ffbd47278472fe8a49d93e50a3",
+      "size_bytes": 71704,
+      "git_blob_sha1": "4b142ec15f7f605dce84751a7129f631faa9562e",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/editable-project.zip",
+        "archive_sha256": "d7195600b74fc3009823fe249ade2b021c634784a81d876312f95a8541fc37f3",
+        "archive_size_bytes": 98055450,
+        "member": "project/extra-evidence/001-native-review-notes.json",
+        "member_size_bytes": 71704,
+        "member_crc32": "462287ec",
+        "member_sha256": "27a90118531f263ff95f537227c7f494af9293ffbd47278472fe8a49d93e50a3"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/review-history/reviewed-shot-ledger.json",
+      "sha256": "7fa33256270346618b3c769a9283840db1b2b5a44d7a540fa8fec2cbdf650fe6",
+      "size_bytes": 1349068,
+      "git_blob_sha1": "d43f3db303b6339ef8f7152deca72691d53e8ade",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/editable-project.zip",
+        "archive_sha256": "d7195600b74fc3009823fe249ade2b021c634784a81d876312f95a8541fc37f3",
+        "archive_size_bytes": 98055450,
+        "member": "project/extra-evidence/003-reviewed-shot-ledger.json",
+        "member_size_bytes": 1349068,
+        "member_crc32": "00de2905",
+        "member_sha256": "7fa33256270346618b3c769a9283840db1b2b5a44d7a540fa8fec2cbdf650fe6"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/reviewed-shot-ledger.json",
+      "sha256": "8735621432d6342db4f6016d5be49cfe1841b7e95ff9a81608142cd425140d03",
+      "size_bytes": 1349909,
+      "git_blob_sha1": "fc24360e0974755de7ab685d10f5c5054d279e85",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "northvale/northvale-final-review-evidence-corrected.zip",
+        "archive_sha256": "c030cbdf70bc5ed669cb552863a838a11eb52916fd48c3a2f9540daad39fc320",
+        "archive_size_bytes": 32231325,
+        "member": "authoritative/reviewed-shot-ledger.json",
+        "member_size_bytes": 1349909,
+        "member_crc32": "6b2aa2c3",
+        "member_sha256": "8735621432d6342db4f6016d5be49cfe1841b7e95ff9a81608142cd425140d03"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/thumbnail.png",
+      "sha256": "c1a71f60416bf5f4b389098709a39b8e868fe05902537cd10444d40fdfa70281",
+      "size_bytes": 1376458,
+      "git_blob_sha1": "ac73667bfd4399ba679bf83aecc5bfc04d930020",
+      "image": {
+        "format": "PNG",
+        "width": 1280,
+        "height": 720
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "northvale/thumbnail.png",
+        "sha256": "c1a71f60416bf5f4b389098709a39b8e868fe05902537cd10444d40fdfa70281",
+        "size_bytes": 1376458
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/flyer.png",
+      "sha256": "a88cc97f5ba0f8764eb093047c0a34e5ba416e9e29558d4bfa3008df5e43ab0b",
+      "size_bytes": 2806686,
+      "git_blob_sha1": "f2ad5e171b56a73e4c5c11a518b9edecda95072f",
+      "image": {
+        "format": "PNG",
+        "width": 1080,
+        "height": 1350
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "voltcrate/flyer.png",
+        "sha256": "a88cc97f5ba0f8764eb093047c0a34e5ba416e9e29558d4bfa3008df5e43ab0b",
+        "size_bytes": 2806686
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/frames/frame_000020.png",
+      "sha256": "3d87d886f50caa6a40632203b3238eed59592fd18d3241758ab844698f6b12c3",
+      "size_bytes": 1824558,
+      "git_blob_sha1": "c6db850efa04fcbf3fcd388b5ea90967cdf82acd",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "voltcrate/frame_000020.png",
+        "sha256": "3d87d886f50caa6a40632203b3238eed59592fd18d3241758ab844698f6b12c3",
+        "size_bytes": 1824558
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/frames/frame_000204.png",
+      "sha256": "2ca5bc32fb4176711690d63b6ce685cf1c0bd39cb8bdc26ddf4a263319000920",
+      "size_bytes": 2167354,
+      "git_blob_sha1": "dc3f868f097d66450a959a3611b430399d0a3b87",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "voltcrate/frame_000204.png",
+        "sha256": "2ca5bc32fb4176711690d63b6ce685cf1c0bd39cb8bdc26ddf4a263319000920",
+        "size_bytes": 2167354
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/frames/frame_000240.png",
+      "sha256": "653bb047a40ec70e32c02f148a72553268fc453c00fedc1a7900cb14996c9fe5",
+      "size_bytes": 1965089,
+      "git_blob_sha1": "756a383824fb9bd345b6b2d3dd01c7394ef54537",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "voltcrate/frame_000240.png",
+        "sha256": "653bb047a40ec70e32c02f148a72553268fc453c00fedc1a7900cb14996c9fe5",
+        "size_bytes": 1965089
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/frames/frame_000638.png",
+      "sha256": "5abaea8e40b82fbde7fc07540b52b32031f912b7c82bd2f85d94d43e408dd5f5",
+      "size_bytes": 2022736,
+      "git_blob_sha1": "ecde63248e1c0151982574cf564dc52e1304cf9f",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "voltcrate/frame_000638.png",
+        "sha256": "5abaea8e40b82fbde7fc07540b52b32031f912b7c82bd2f85d94d43e408dd5f5",
+        "size_bytes": 2022736
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/frames/frame_000810.png",
+      "sha256": "381a85a1004e3e969a36abbb8b84097977ae82a988fa0b81ca9a36f921375812",
+      "size_bytes": 1864191,
+      "git_blob_sha1": "f99714e606449a44d9b7aeaecf6fe005e798e348",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "voltcrate/frame_000810.png",
+        "sha256": "381a85a1004e3e969a36abbb8b84097977ae82a988fa0b81ca9a36f921375812",
+        "size_bytes": 1864191
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/frames/frame_001000.png",
+      "sha256": "8041a38276dda239c72717607e6227929a61bb37f15ec428a0be0580721501fa",
+      "size_bytes": 1888608,
+      "git_blob_sha1": "b4fcdb08373f1ec3f7a96a494bf618944b2f0ab8",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "voltcrate/frame_001000.png",
+        "sha256": "8041a38276dda239c72717607e6227929a61bb37f15ec428a0be0580721501fa",
+        "size_bytes": 1888608
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/frames/frame_001427.png",
+      "sha256": "2db42778b4c3b77f4bffa720e8d769828d71473883fc0ed94ddba6f5b193fe09",
+      "size_bytes": 1938847,
+      "git_blob_sha1": "7f13127f32bdac707f606b1686107005053b5918",
+      "image": {
+        "format": "PNG",
+        "width": 1920,
+        "height": 1080
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "voltcrate/frame_001427.png",
+        "sha256": "2db42778b4c3b77f4bffa720e8d769828d71473883fc0ed94ddba6f5b193fe09",
+        "size_bytes": 1938847
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/look_profile.json",
+      "sha256": "a8315367daa7c0216b70338c26f1e66f55c97acb8650f32288b330a7f61e7031",
+      "size_bytes": 165319,
+      "git_blob_sha1": "533e8823e0f2849c50d93cd53717fb15d6619eea",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "voltcrate/editable-project.zip",
+        "archive_sha256": "66ff58831f4067ca208b61c2c433808ebd9122347fbb6b504849c3691fad3756",
+        "archive_size_bytes": 134577453,
+        "member": "project/original/pipeline-work/brand_look/74f63a81e20f7b419c7c/attempt-fa2wex13/direction/look_profile.json",
+        "member_size_bytes": 165319,
+        "member_crc32": "b3ec0305",
+        "member_sha256": "a8315367daa7c0216b70338c26f1e66f55c97acb8650f32288b330a7f61e7031"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/native-index.json",
+      "sha256": "fdcd9ba5bcf6c1da440cf7f46b7e655094e99c224c44f809641b01a999bd858f",
+      "size_bytes": 570608,
+      "git_blob_sha1": "25832f99b4952f78ee005c3c14ceaa0f45871044",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "voltcrate/native-review-04-of-04.zip",
+        "archive_sha256": "3e87489c0a667d71c624bca3a4c069dc4fb6b96f234dbc1f2042d7e05fd32fca",
+        "archive_size_bytes": 83414239,
+        "member": "project/original/pipeline-work/review/9579776edf52b9b75e83/attempt-io6gc07o/review.review/index.json",
+        "member_size_bytes": 570608,
+        "member_crc32": "08bdb293",
+        "member_sha256": "fdcd9ba5bcf6c1da440cf7f46b7e655094e99c224c44f809641b01a999bd858f"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/native-review.json",
+      "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f",
+      "size_bytes": 84633,
+      "git_blob_sha1": "73a1a182fe2856a56ac4b0b40ef3c73337a7611e",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "voltcrate/editable-project.zip",
+        "archive_sha256": "66ff58831f4067ca208b61c2c433808ebd9122347fbb6b504849c3691fad3756",
+        "archive_size_bytes": 134577453,
+        "member": "project/extra-evidence/001-native-review-notes.json",
+        "member_size_bytes": 84633,
+        "member_crc32": "2bb44388",
+        "member_sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/pipeline-triage.json",
+      "sha256": "77d9730e4f76efd24f76815be8eb1ea2eb12908b5280cd309dcfb8b747dddc3f",
+      "size_bytes": 69748,
+      "git_blob_sha1": "536e27c04e8636481cd36152a2bdfa0adee85081",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "voltcrate/editable-project.zip",
+        "archive_sha256": "66ff58831f4067ca208b61c2c433808ebd9122347fbb6b504849c3691fad3756",
+        "archive_size_bytes": 134577453,
+        "member": "project/original/pipeline-work/review/9579776edf52b9b75e83/attempt-io6gc07o/review.json",
+        "member_size_bytes": 69748,
+        "member_crc32": "a82f2cb5",
+        "member_sha256": "77d9730e4f76efd24f76815be8eb1ea2eb12908b5280cd309dcfb8b747dddc3f"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/project-state.json",
+      "sha256": "d4fdaeccb0736cba9bcacde6822c448b44960f18f314bf8451d825cac7421af5",
+      "size_bytes": 1260000,
+      "git_blob_sha1": "4c05a51a0ef0507b0b698b874f52f527db9cbeec",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "voltcrate/editable-project.zip",
+        "archive_sha256": "66ff58831f4067ca208b61c2c433808ebd9122347fbb6b504849c3691fad3756",
+        "archive_size_bytes": 134577453,
+        "member": "project/original/project_state.json",
+        "member_size_bytes": 1260000,
+        "member_crc32": "797646dc",
+        "member_sha256": "d4fdaeccb0736cba9bcacde6822c448b44960f18f314bf8451d825cac7421af5"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/reviewed-shot-ledger.json",
+      "sha256": "d93410c491f7fed8455bd6004cb1b7cfd644bf667eab9d9fed84fa01c708c56a",
+      "size_bytes": 1354821,
+      "git_blob_sha1": "008a30be01338ed0b795f8e35ff23a5e4bade104",
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_archive_member",
+        "delivered_archive": "voltcrate/editable-project.zip",
+        "archive_sha256": "66ff58831f4067ca208b61c2c433808ebd9122347fbb6b504849c3691fad3756",
+        "archive_size_bytes": 134577453,
+        "member": "project/extra-evidence/003-reviewed-shot-ledger.json",
+        "member_size_bytes": 1354821,
+        "member_crc32": "8ba9e1c8",
+        "member_sha256": "d93410c491f7fed8455bd6004cb1b7cfd644bf667eab9d9fed84fa01c708c56a"
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/thumbnail.png",
+      "sha256": "942bca8f140975fecbbee1d2ba89c9af5833654f60af429b16686c576db59394",
+      "size_bytes": 1735160,
+      "git_blob_sha1": "2f819380e296e4258b3905e9f8f5416aeb46c37b",
+      "image": {
+        "format": "PNG",
+        "width": 1280,
+        "height": 720
+      },
+      "historical_external_record": true,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "voltcrate/thumbnail.png",
+        "sha256": "942bca8f140975fecbbee1d2ba89c9af5833654f60af429b16686c576db59394",
+        "size_bytes": 1735160
+      }
+    },
+    {
+      "path": "examples/documentary-demo/brand_comparison.jpg",
+      "sha256": "f180c310699e384b949a717b7d53a9eb420ae4f2000c04e11deb92e237d45299",
+      "size_bytes": 1841066,
+      "git_blob_sha1": "c853b9e3a3d9b4309ca30781d1a1e2beda4b4c05",
+      "image": {
+        "format": "JPEG",
+        "width": 1920,
+        "height": 4256
+      },
+      "historical_external_record": false,
+      "source": {
+        "kind": "delivered_standalone_file",
+        "delivered_source": "comparison/brand_comparison.jpg",
+        "sha256": "f180c310699e384b949a717b7d53a9eb420ae4f2000c04e11deb92e237d45299",
+        "size_bytes": 1841066
+      }
+    }
+  ],
+  "additional_exact_canonical_sidecar": {
+    "path": "examples/documentary-demo/brand_comparison.json",
+    "sha256": "21c67e94a2544276eddc3f15c7085678e06482ee83c90257da21411c5634afd6",
+    "size_bytes": 5278,
+    "git_blob_sha1": "c2aacb9fa418ce7eecfb5b346acd287115f75925",
+    "byte_identical_source": "examples/documentary-demo/completion/comparison-extraction-full.json"
+  },
+  "unavailable_records": [
+    {
+      "path": "examples/documentary-demo/completion/northvale-tier-a/offline-execution.json",
+      "sha256": "60e0122a331b7e43957081eade7ea6ae65ad1c3918637e3424fa5a57b199e92a",
+      "size_bytes": 95168,
+      "status": "unavailable_in_recovered_sources",
+      "reason": "No exact bytes in the restored saved-file sources or tracked baseline; no aggregate was reconstructed or substituted."
+    },
+    {
+      "path": "examples/documentary-demo/completion/northvale/offline-execution.json",
+      "sha256": "2991cc63de3b40d4d438e6862c00f426d7a1342d315d41febeed53468b655742",
+      "size_bytes": 77553,
+      "status": "unavailable_in_recovered_sources",
+      "reason": "No exact bytes in the restored saved-file sources or tracked baseline; no aggregate was reconstructed or substituted."
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/offline-execution.json",
+      "sha256": "5ed54134cb0ce5fde0d95efc93ac3b798f90028a85343ffc8a152bd444b3997e",
+      "size_bytes": 93106,
+      "status": "unavailable_in_recovered_sources",
+      "reason": "No exact bytes in the restored saved-file sources or tracked baseline; no aggregate was reconstructed or substituted."
+    }
+  ],
+  "preserved_compact_publication": [
+    {
+      "historical_path": "examples/documentary-demo/brand_comparison.jpg",
+      "preserved_path": "examples/documentary-demo/completion/compact-publication/brand_comparison.jpg",
+      "sha256": "41de45b784c340dcf268b1f263bc8d671def0a48fb3e1bba212d9d065ae96ed8",
+      "size_bytes": 23631,
+      "git_blob_sha1": "c98c24abaaac65792dd24e1b584e1b0aa204a48b",
+      "image": {
+        "format": "JPEG",
+        "width": 512,
+        "height": 1135
+      },
+      "reason": "The exact compact-publication bytes are preserved here before restoring the original full-resolution canonical file."
+    },
+    {
+      "historical_path": "examples/documentary-demo/brand_comparison.json",
+      "preserved_path": "examples/documentary-demo/completion/compact-publication/brand_comparison.json",
+      "sha256": "2248ba2be807777d35cdc36f422ddaf22034967ac9544132641ae0b9993ed824",
+      "size_bytes": 993,
+      "git_blob_sha1": "eb2bf1c48e7eb4c75ae0c08ac84ce28c78867a41",
+      "reason": "The exact compact-publication bytes are preserved here before restoring the original full-resolution canonical file.",
+      "historical_relative_path_base": "examples/documentary-demo/"
+    }
+  ],
+  "comparison_extraction_mapping": [
+    {
+      "side": "left",
+      "frame": 20,
+      "original_extraction_path": "left/frame_000020.png",
+      "published_path": "examples/documentary-demo/completion/northvale/frames/frame_000020.png",
+      "sha256": "c4c55b6850e219c643d75df95e1b52b2c58708162c443c6434a978ffa83a58e3",
+      "size_bytes": 1287801,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "right",
+      "frame": 20,
+      "original_extraction_path": "right/frame_000020.png",
+      "published_path": "examples/documentary-demo/completion/voltcrate/frames/frame_000020.png",
+      "sha256": "3d87d886f50caa6a40632203b3238eed59592fd18d3241758ab844698f6b12c3",
+      "size_bytes": 1824558,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "left",
+      "frame": 204,
+      "original_extraction_path": "left/frame_000204.png",
+      "published_path": "examples/documentary-demo/completion/northvale/frames/frame_000204.png",
+      "sha256": "868eea20312d2f98a13723c85ff71bcf580393a4ffd41b55da71888a1a973a39",
+      "size_bytes": 1612571,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "right",
+      "frame": 204,
+      "original_extraction_path": "right/frame_000204.png",
+      "published_path": "examples/documentary-demo/completion/voltcrate/frames/frame_000204.png",
+      "sha256": "2ca5bc32fb4176711690d63b6ce685cf1c0bd39cb8bdc26ddf4a263319000920",
+      "size_bytes": 2167354,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "left",
+      "frame": 240,
+      "original_extraction_path": "left/frame_000240.png",
+      "published_path": "examples/documentary-demo/completion/northvale/frames/frame_000240.png",
+      "sha256": "99a5e6a5ef8b8be30b1261e0e8e7ef99de70104c63bc4cccf4af46550859e14f",
+      "size_bytes": 1462839,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "right",
+      "frame": 240,
+      "original_extraction_path": "right/frame_000240.png",
+      "published_path": "examples/documentary-demo/completion/voltcrate/frames/frame_000240.png",
+      "sha256": "653bb047a40ec70e32c02f148a72553268fc453c00fedc1a7900cb14996c9fe5",
+      "size_bytes": 1965089,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "left",
+      "frame": 638,
+      "original_extraction_path": "left/frame_000638.png",
+      "published_path": "examples/documentary-demo/completion/northvale/frames/frame_000638.png",
+      "sha256": "f5e3cca8e24b56d191de84754dc59d18d878c96a5de1194ca98bf42956405d0f",
+      "size_bytes": 1547371,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "right",
+      "frame": 638,
+      "original_extraction_path": "right/frame_000638.png",
+      "published_path": "examples/documentary-demo/completion/voltcrate/frames/frame_000638.png",
+      "sha256": "5abaea8e40b82fbde7fc07540b52b32031f912b7c82bd2f85d94d43e408dd5f5",
+      "size_bytes": 2022736,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "left",
+      "frame": 810,
+      "original_extraction_path": "left/frame_000810.png",
+      "published_path": "examples/documentary-demo/completion/northvale/frames/frame_000810.png",
+      "sha256": "0c611ac4f960516c273459aa056bd88e8c2e93e1bbd6558846d15d2017526b4a",
+      "size_bytes": 1334376,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "right",
+      "frame": 810,
+      "original_extraction_path": "right/frame_000810.png",
+      "published_path": "examples/documentary-demo/completion/voltcrate/frames/frame_000810.png",
+      "sha256": "381a85a1004e3e969a36abbb8b84097977ae82a988fa0b81ca9a36f921375812",
+      "size_bytes": 1864191,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "left",
+      "frame": 1000,
+      "original_extraction_path": "left/frame_001000.png",
+      "published_path": "examples/documentary-demo/completion/northvale/frames/frame_001000.png",
+      "sha256": "124799ea905bb5afb33552c86a08b9583e1395c6f2e72ab19cf200a3ec18410a",
+      "size_bytes": 1426366,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "right",
+      "frame": 1000,
+      "original_extraction_path": "right/frame_001000.png",
+      "published_path": "examples/documentary-demo/completion/voltcrate/frames/frame_001000.png",
+      "sha256": "8041a38276dda239c72717607e6227929a61bb37f15ec428a0be0580721501fa",
+      "size_bytes": 1888608,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "left",
+      "frame": 1427,
+      "original_extraction_path": "left/frame_001427.png",
+      "published_path": "examples/documentary-demo/completion/northvale/frames/frame_001427.png",
+      "sha256": "634257133ba05946fabb226f7ff0ad35731ab774248a0bffb55145efdf810136",
+      "size_bytes": 1436589,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "side": "right",
+      "frame": 1427,
+      "original_extraction_path": "right/frame_001427.png",
+      "published_path": "examples/documentary-demo/completion/voltcrate/frames/frame_001427.png",
+      "sha256": "2db42778b4c3b77f4bffa720e8d769828d71473883fc0ed94ddba6f5b193fe09",
+      "size_bytes": 1938847,
+      "width": 1920,
+      "height": 1080
+    }
+  ],
+  "existing_brand_boards_unchanged": [
+    {
+      "path": "examples/documentary-demo/completion/northvale/brand_board.png",
+      "sha256": "e57d9c1dd5d07816d54a65060aeb501cec36390eb86d810558746522c481ea18",
+      "size_bytes": 3287973,
+      "git_blob_sha1": "c0444e5e985123ef21ed8d640d6c698c7e7dc6fb",
+      "image": {
+        "format": "PNG",
+        "width": 1800,
+        "height": 3043
+      }
+    },
+    {
+      "path": "examples/documentary-demo/completion/voltcrate/brand_board.png",
+      "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+      "size_bytes": 4374088,
+      "git_blob_sha1": "22319be33ebaaf54a6f27c7ac0aaac6c2e00b0ad",
+      "image": {
+        "format": "PNG",
+        "width": 1800,
+        "height": 3043
+      }
+    }
+  ],
+  "historical_inputs_unchanged": [
+    {
+      "path": "examples/documentary-demo/completion/external-evidence.json",
+      "sha256": "852104bc47791cad2767c994bc9f3f7611758079adfdaea619980ea5e78ff5ce",
+      "size_bytes": 26029,
+      "git_blob_sha1": "8e22295285fa348621ca548457f110576ffed589"
+    },
+    {
+      "path": "examples/documentary-demo/completion/publication-exact-copies.json",
+      "sha256": "54c23c93f12404b12f88cab860f8474a411f27b68866fd2101204df1694ca1db",
+      "size_bytes": 18263,
+      "git_blob_sha1": "662c4539f301867a68fb7e7cf12883cc824a9457"
+    },
+    {
+      "path": "examples/documentary-demo/completion/preview-manifest.json",
+      "sha256": "ab3c31c303a0f76a6c331d90c58c4ea4b63fa2d4c306a1070793b5ad67bad55b",
+      "size_bytes": 17904,
+      "git_blob_sha1": "94a5a9efccb2ff61de1d9322be362a7b0bb9f552"
+    },
+    {
+      "path": "examples/documentary-demo/completion/compact-evidence-audit.json",
+      "sha256": "f6277a87e96f71249012ed7a1765262e505c5a3d0679a48e7dd75df4d3af7dd8",
+      "size_bytes": 3586,
+      "git_blob_sha1": "6f0aac22b6feb3f940ec4ea73c814f48889b414d"
+    },
+    {
+      "path": "examples/documentary-demo/completion/comparison-history.json",
+      "sha256": "8d1c9ab36435942be9857e1ef6516bcb5e44f47910148affeb578f49f2a77966",
+      "size_bytes": 1275,
+      "git_blob_sha1": "a59adb4421dcb6c0f937c6ddac27005eea7461f6"
+    },
+    {
+      "path": "examples/documentary-demo/completion/comparison-extraction-full.json",
+      "sha256": "21c67e94a2544276eddc3f15c7085678e06482ee83c90257da21411c5634afd6",
+      "size_bytes": 5278,
+      "git_blob_sha1": "c2aacb9fa418ce7eecfb5b346acd287115f75925"
+    },
+    {
+      "path": "validation/documentary-integration/completion-copy-tests/sources-before.json",
+      "sha256": "a76aa562b9a3d4cb874c6c1b2be5225ef6f5a600554338bbe7ec4b4a821ce4f0",
+      "size_bytes": 34709,
+      "git_blob_sha1": "0469633e9a682ebf41751ebda39fc2291e6aa2ea"
+    },
+    {
+      "path": "validation/documentary-integration/completion-copy-tests/sources-after.json",
+      "sha256": "a76aa562b9a3d4cb874c6c1b2be5225ef6f5a600554338bbe7ec4b4a821ce4f0",
+      "size_bytes": 34709,
+      "git_blob_sha1": "0469633e9a682ebf41751ebda39fc2291e6aa2ea"
+    },
+    {
+      "path": "validation/documentary-integration/completion-copy-tests/summary.json",
+      "sha256": "33dc7e81aafe69d7d4a48838bdd9e7491daf52c1659aaae41c8a9bd316ef3b69",
+      "size_bytes": 12236,
+      "git_blob_sha1": "03d2d5deb6aa905d9ca5daba187aff8d525ff5df"
+    },
+    {
+      "path": "examples/documentary-demo/completion/preview-checks.json",
+      "sha256": "b67396dabd9095e913dc5cab37d296b82ed40fd20f56ec51232d11e0c8ee4acf",
+      "size_bytes": 1205,
+      "git_blob_sha1": "4cca5f1055ab0a6410c70c86281ae3c961e1235d"
+    },
+    {
+      "path": "validation/documentary-integration/completion-copy-tests/root-verification.json",
+      "sha256": "ac7320128955a76e83d70fba70488a210a428b61c62bcfcb9ea3ba3c2465f2b2",
+      "size_bytes": 589,
+      "git_blob_sha1": "c2cf7c4148c3b5f2dce44c4af2a6729b3e5cf1cb"
+    }
+  ],
+  "frozen_source_inventory": "validation/documentary-integration/completion-copy-tests/sources-before.json",
+  "original_execution_receipt_coverage": [
+    {
+      "production": "northvale",
+      "delivered_archive": "northvale/northvale-final-review-evidence-corrected.zip",
+      "archive_sha256": "c030cbdf70bc5ed669cb552863a838a11eb52916fd48c3a2f9540daad39fc320",
+      "receipt_count": 28,
+      "receipts": [
+        {
+          "member": "receipts/northvale-final-pass-01.json",
+          "sha256": "4d496fb63cad9dda066f2abd38dce42f8bef66b5d11c82bc004d4f1bccdd4824",
+          "size_bytes": 2283,
+          "status": "scope_completed",
+          "exit_code": 0
+        },
+        {
+          "member": "receipts/northvale-final-pass-02.json",
+          "sha256": "11d7948cfa89d833fb1ba3bef2ac91062c431a3bbc3a3dd8d2938b393383626a",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-03.json",
+          "sha256": "bbd12df8f7d0ed8283937aa92ed5fd4610c580ee82c5189fe7061f10485c5dc0",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-04.json",
+          "sha256": "fca3b442ef9a5cce47137e5fc5d08ea27ce64bd644407342ff8496d3447094ed",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-05.json",
+          "sha256": "35901a89d916796404d80528cb81464903149486a282355791c6923e8842be5d",
+          "size_bytes": 2260,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-06.json",
+          "sha256": "a184be991e542f7ffc8f799adf9e75a3cf1107a9041c358812a26bb75f352fc1",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-07.json",
+          "sha256": "2d6e03edda66efcb24f9259628bf07a4dd83c5fb57ac80d819a802dda89b6ca5",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-08.json",
+          "sha256": "7a63a1b2a610e247f7557a7a31a8c5f4d21962427b983d6ffe6ac7f9553fe439",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-09.json",
+          "sha256": "e89c991b837a610e195e8b718c39be28d39e8c9d866ce956f11e2d350b064106",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-10.json",
+          "sha256": "6b53adb05fad2bfe81839f6ee58d46d4bd89f8e055e9d015697351daada5f51d",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-11.json",
+          "sha256": "9822ec5973142eafb07f4372c85a14ce037fbb4c51a00038ce13ae6639e422da",
+          "size_bytes": 2230,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-12.json",
+          "sha256": "ce4eaeb5ff4226441ec5a1d04dbef9c7b15f60832029ec9f8ee39f7ab7368d87",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-13.json",
+          "sha256": "22891afe1f9b1c1d32f91f14d937bf1789042fc3f6f59d11ea8a02d433de7523",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-14.json",
+          "sha256": "04dc95957705ef7e3d9fa34ce2834e90a0e677ce1921b0b5dec63b2cec272159",
+          "size_bytes": 2230,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-15.json",
+          "sha256": "5f4789c0d022922fa1eb024ff666cedbcceb09be15ec9a5cf7339184e4f2b747",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-16.json",
+          "sha256": "ed5d491d73731bc4be5ac721abf79453601d6c69e9036ea3eb8ba7f608a393de",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-17.json",
+          "sha256": "e54804c0f3747a636cf1b3025b77f5f9d39fc3ee88441f42ebc2ed99a9afbe73",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-18.json",
+          "sha256": "b0bac7c775838c0c9ca4fc381ba5015ac6fa21f934531e7844d23bde97946255",
+          "size_bytes": 2230,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-19.json",
+          "sha256": "161e703be771905abd18132341eb7acda8978e029f4b19bc423904a2735eb72f",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-20.json",
+          "sha256": "54b2c9c0a0b02f76f2eebda7559d0a8c208975ffa2c02a0555355a01d90e3d9c",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-21.json",
+          "sha256": "196e43f803f1159d8839745152cdbf4ad33b248ec2b5a45b7c1f3ade2b3fcc58",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-22.json",
+          "sha256": "5c4a469ae9eeba2efb108e0b6dedf9a08940726a7383f8bda0dc9cef814cf079",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-23.json",
+          "sha256": "e79008e4f3fc9c28a286de6f23f5a5c0ff11a17266ddcd74dd9e188653cd944f",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-24.json",
+          "sha256": "064f23b83c67de12b0ffe80001fd36dc30063ba0c2894e80a4264ee7c83c65d6",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-25.json",
+          "sha256": "c8780bdbddbc3e915a7fcb6b948d3e8d46aa61c9b83d86b3fb5f8a3df29407fe",
+          "size_bytes": 2231,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "receipts/northvale-final-pass-26.json",
+          "sha256": "940335d377a7166ed4cd72c7d9dae8ad3f066819cfced64a2e063a76e66750d0",
+          "size_bytes": 2281,
+          "status": "scope_completed",
+          "exit_code": 0
+        },
+        {
+          "member": "receipts/northvale-final-review-deliver.json",
+          "sha256": "828c9a01e66f1f2b730863d33b55280e6e9fcf82e27301e92ee1a5e37a35d637",
+          "size_bytes": 2251,
+          "status": "scope_completed",
+          "exit_code": 0
+        },
+        {
+          "member": "receipts/northvale-final-review-export.json",
+          "sha256": "24c1a382ede27f727253509cb29b5c272b4882a596af388a7f401db08177a250",
+          "size_bytes": 326,
+          "status": null,
+          "exit_code": null
+        }
+      ],
+      "scope": "Authentic individual receipts with the stated coverage; not a reconstruction or replacement of the missing combined offline-execution.json."
+    },
+    {
+      "production": "voltcrate",
+      "delivered_archive": "voltcrate/voltcrate-final-review-evidence.zip",
+      "archive_sha256": "f708cea7f2ba0122f834da2ad512735ba12ff365034b03ebca179c732249e460",
+      "receipt_count": 1,
+      "receipts": [
+        {
+          "member": "voltcrate-final-pass-32.json",
+          "sha256": "67a437f65dea88ecd6f44cf2d93f65fbe037f09a0f3aeccbcb137a93d45454aa",
+          "size_bytes": 2251,
+          "status": "scope_completed",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Authentic individual receipts with the stated coverage; not a reconstruction or replacement of the missing combined offline-execution.json."
+    },
+    {
+      "production": "northvale-tier-a",
+      "delivered_archive": "northvale-tier-a/northvale-tier-a-final-review-evidence.zip",
+      "archive_sha256": "5487a52a34cc1ffafa28f06d701f6f333f137b098af8617a41a99b93c01f4a11",
+      "receipt_count": 30,
+      "receipts": [
+        {
+          "member": "execution/northvale-tier-a-final-pass-01.json",
+          "sha256": "e9424736fa2e8208633b76c7484ef15b404783026d9230cf4a0af88771787db1",
+          "size_bytes": 2523,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-02.json",
+          "sha256": "aa2d9e87688612130bce5b03c5a90cc4677bd2ad7ab45139d2c50b7da4ad16dd",
+          "size_bytes": 2466,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-03.json",
+          "sha256": "19e3d72bea596f483ed1455c4619cf4205921cfa026e98c0ca55e4af45bbce3d",
+          "size_bytes": 2485,
+          "status": "scope_completed",
+          "exit_code": 0
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-04.json",
+          "sha256": "0008994872d537778770c2221c73a50d328c8e5b809b5aef82f6c85979bbada7",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-05.json",
+          "sha256": "6b37011373144e03c0fe291da114daff2b798a582e527afdfa88455c6dc18526",
+          "size_bytes": 2431,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-06.json",
+          "sha256": "ba2d87aae314002840f75ad10b7c9d3e35d6bfce7847a769aab34c3a012e79af",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-07.json",
+          "sha256": "bc108a343204e228f53557cf1e7ca9b50cb13a6006daf9c0e06ac721e561238e",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-08.json",
+          "sha256": "984cf830a26de0245c23322e47a2843ca889a6dc16a02d94e954934cf82297a0",
+          "size_bytes": 2461,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-09.json",
+          "sha256": "ebc2df5d5fdf02d28d9f6f87c7bea652692face175d4dc811dee7c2f73598777",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-10.json",
+          "sha256": "ebb6585574e93695b13f3dec3e7e442eb6cfccf28a24d4bec83c0fe87c390ab3",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-11.json",
+          "sha256": "e84d53735c8593d97c39c667fea7322bc4301c4d786278c3bc7140a99d23df91",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-12.json",
+          "sha256": "97d9c421e9f00514014f26df1f85e4e5a06a4e5cfe5d2a413179b72ae1149193",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-13.json",
+          "sha256": "dd2051fd41f972fdf770b48b961c3d9ab92e17cdc0648f6a1455078dfbb796b8",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-14.json",
+          "sha256": "948ab0ee53c42e30a84cffa432a585f256d8a9154e33a1757c5fdca0ed705ef4",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-15.json",
+          "sha256": "32ad61b63a6383a2a20780411a4dbf89540efb477a9bef8ad7d2ba7c533053be",
+          "size_bytes": 2431,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-16.json",
+          "sha256": "5d4a3596d00cd33bc0c6c7a63a097066b17b3d66e1b18d14a1ed88977da73cb3",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-17.json",
+          "sha256": "9bdaef16b68a11fea38e05aa6c4bed34a1a2630f64304c9e8a2b793bc0997e6d",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-18.json",
+          "sha256": "3e6641712fe9e4254b8dff22ee63fedadeb9acab510feadf1a2237d2b3fa6162",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-19.json",
+          "sha256": "193192e68a5bba4e76cddc578c2f4c4800ddf7ce198fd1d58c9efebdce107779",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-20.json",
+          "sha256": "89bf022bcc4b8381140c16a693edaeaa640357575df926d8ccc712a54300e5b7",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-21.json",
+          "sha256": "78b029f9e2f605be21579173056c3590b816a70ae05efa5b4d5f5e41a3e3c8c7",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-22.json",
+          "sha256": "bbdbffab97bf56b3e431fbd20e1cb7da2938dbe254248f9a817044b06a9f2d4f",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-23.json",
+          "sha256": "430e86b1317da90c809d798d03e68c011f4c6e375bfdbf7c5d824e260e2e7683",
+          "size_bytes": 2431,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-24.json",
+          "sha256": "2d3ef679754f4e459c72b34d14f8d7c8a44b4f14957cb40fd5391f3f3224fb9c",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-25.json",
+          "sha256": "da0187f64b0971d7b546c9e02d149e39285dee5a7fddc741706db67ae58443b9",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-26.json",
+          "sha256": "bc387bf37e5651e441e30799bb04267d09772a241eec46d556ce114a3a396f4e",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-27.json",
+          "sha256": "46f3132464fd16e5efc1e5af57892cf38e66edf082d5b4572e76958aa35ec864",
+          "size_bytes": 2432,
+          "status": "checkpointed_incomplete",
+          "exit_code": 75
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-28.json",
+          "sha256": "8fb1c717f7b0540914947b0d8fc45abf1530627ad66d710ac1a77359daeff7e6",
+          "size_bytes": 2220,
+          "status": "restrictions_verified",
+          "exit_code": null
+        },
+        {
+          "member": "execution/northvale-tier-a-final-pass-29.json",
+          "sha256": "04ba667410a8831c33b228badd6c3822e225b9970dc9c66c0b31eb1ce8f9b012",
+          "size_bytes": 2482,
+          "status": "scope_completed",
+          "exit_code": 0
+        },
+        {
+          "member": "execution/northvale-tier-a-final-review-deliver.json",
+          "sha256": "75ebc0d6da4fbfec0cc7ae9d4dcc0f0c5ff5e73959112da15e65e58e2d540146",
+          "size_bytes": 2452,
+          "status": "scope_completed",
+          "exit_code": 0
+        }
+      ],
+      "scope": "Authentic individual receipts with the stated coverage; not a reconstruction or replacement of the missing combined offline-execution.json."
+    }
+  ],
+  "recovery_limits": [
+    "The three original combined execution reports are unavailable from the recovered sources; their exact hashes and byte counts remain explicit.",
+    "Original receipts retain different coverage: Northvale 28, Voltcrate 1, Northvale Tier A 30. They do not stand in for the missing aggregate files.",
+    "Original absolute paths inside recovered evidence identify the production environment; the current publication mapping does not rewrite them.",
+    "The existing full brand boards, review observations, score nulls, source notices, historical test results and all 167 frozen source files remain unchanged.",
+    "These 55 recovered files and the additional exact sidecar do not imply that all approximately 3 GB of delivered movies/audio/project/native-review archives are committed to Git."
+  ],
+  "verification": {
+    "local_bytes": "All recovered files were copied only after exact size and SHA256 matching and were reread after copying.",
+    "reproduce_command": "python examples/documentary-demo/completion/verify_full_resolution_publication.py --output examples/documentary-demo/completion/full-resolution-publication-checks.json",
+    "runtime_regression_suite_rerun": false,
+    "continuous_playback_performed": false,
+    "listening_performed": false,
+    "remote_verification_performed": false,
+    "remote_scope": "Remote GitHub tree availability is not attested by this local manifest."
+  },
+  "permitted_changed_paths": [
+    "README.md",
+    "examples/documentary-demo/README.md",
+    "examples/documentary-demo/brand_comparison.jpg",
+    "examples/documentary-demo/brand_comparison.json",
+    "examples/documentary-demo/completion/COMPLETION.md",
+    "examples/documentary-demo/completion/FULL_RESOLUTION_UPLOAD.md",
+    "examples/documentary-demo/completion/compact-publication/brand_comparison.jpg",
+    "examples/documentary-demo/completion/compact-publication/brand_comparison.json",
+    "examples/documentary-demo/completion/full-resolution-changed-files.txt",
+    "examples/documentary-demo/completion/full-resolution-publication-checks.json",
+    "examples/documentary-demo/completion/full-resolution-publication-checks.stdout.log",
+    "examples/documentary-demo/completion/full-resolution-publication.json",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000004.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000369.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000387.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000388.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000389.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000390.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000391.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000395.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000831.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000989.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_001055.png",
+    "examples/documentary-demo/completion/northvale-tier-a/frames/frame_001411.png",
+    "examples/documentary-demo/completion/northvale-tier-a/look_profile.json",
+    "examples/documentary-demo/completion/northvale-tier-a/native-index.json",
+    "examples/documentary-demo/completion/northvale-tier-a/pipeline-triage.json",
+    "examples/documentary-demo/completion/northvale-tier-a/project-state.json",
+    "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000388.png",
+    "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000389.png",
+    "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000390.png",
+    "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000395.png",
+    "examples/documentary-demo/completion/northvale/flyer.png",
+    "examples/documentary-demo/completion/northvale/frames/frame_000020.png",
+    "examples/documentary-demo/completion/northvale/frames/frame_000204.png",
+    "examples/documentary-demo/completion/northvale/frames/frame_000240.png",
+    "examples/documentary-demo/completion/northvale/frames/frame_000638.png",
+    "examples/documentary-demo/completion/northvale/frames/frame_000810.png",
+    "examples/documentary-demo/completion/northvale/frames/frame_001000.png",
+    "examples/documentary-demo/completion/northvale/frames/frame_001427.png",
+    "examples/documentary-demo/completion/northvale/look_profile.json",
+    "examples/documentary-demo/completion/northvale/native-index.json",
+    "examples/documentary-demo/completion/northvale/native-review.json",
+    "examples/documentary-demo/completion/northvale/pipeline-triage.json",
+    "examples/documentary-demo/completion/northvale/project-state.json",
+    "examples/documentary-demo/completion/northvale/review-history/amendment-v1/native-review.json",
+    "examples/documentary-demo/completion/northvale/review-history/amendment-v1/reviewed-shot-ledger.json",
+    "examples/documentary-demo/completion/northvale/review-history/native-review.json",
+    "examples/documentary-demo/completion/northvale/review-history/reviewed-shot-ledger.json",
+    "examples/documentary-demo/completion/northvale/reviewed-shot-ledger.json",
+    "examples/documentary-demo/completion/northvale/thumbnail.png",
+    "examples/documentary-demo/completion/verify_full_resolution_publication.py",
+    "examples/documentary-demo/completion/voltcrate/flyer.png",
+    "examples/documentary-demo/completion/voltcrate/frames/frame_000020.png",
+    "examples/documentary-demo/completion/voltcrate/frames/frame_000204.png",
+    "examples/documentary-demo/completion/voltcrate/frames/frame_000240.png",
+    "examples/documentary-demo/completion/voltcrate/frames/frame_000638.png",
+    "examples/documentary-demo/completion/voltcrate/frames/frame_000810.png",
+    "examples/documentary-demo/completion/voltcrate/frames/frame_001000.png",
+    "examples/documentary-demo/completion/voltcrate/frames/frame_001427.png",
+    "examples/documentary-demo/completion/voltcrate/look_profile.json",
+    "examples/documentary-demo/completion/voltcrate/native-index.json",
+    "examples/documentary-demo/completion/voltcrate/native-review.json",
+    "examples/documentary-demo/completion/voltcrate/pipeline-triage.json",
+    "examples/documentary-demo/completion/voltcrate/project-state.json",
+    "examples/documentary-demo/completion/voltcrate/reviewed-shot-ledger.json",
+    "examples/documentary-demo/completion/voltcrate/thumbnail.png"
+  ],
+  "recorded_archive_provenance_scope": "Source archives were verified during exact-byte recovery. They are external delivery files; the portable repository verifier does not claim to reread those archives."
+}

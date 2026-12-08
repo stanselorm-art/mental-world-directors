@@ -1,21 +1,177 @@
 {
-  "schema": "documentary-comparison-repository-preview/1",
-  "scope": "This committed JPEG is a small navigation preview of the full delivered 1920x4256 comparison. Full native PNGs and the full-quality comparison remain separately delivered.",
-  "preview": {
-    "path": "examples/documentary-demo/brand_comparison.jpg",
-    "sha256": "41de45b784c340dcf268b1f263bc8d671def0a48fb3e1bba212d9d065ae96ed8",
-    "size_bytes": 23631,
-    "width": 512,
-    "height": 1135,
-    "source_sha256": "f180c310699e384b949a717b7d53a9eb420ae4f2000c04e11deb92e237d45299",
-    "source_width": 1920,
-    "source_height": 4256,
-    "jpeg_quality": 15,
-    "scope": "Reduced lossy navigation preview; not native review evidence."
+  "schema": "documentary-demo-brand-comparison/1",
+  "status": "comparison_rendered_review_required",
+  "image": {
+    "path": "brand_comparison.jpg",
+    "sha256": "f180c310699e384b949a717b7d53a9eb420ae4f2000c04e11deb92e237d45299",
+    "size_bytes": 1841066,
+    "size": [
+      1920,
+      4256
+    ]
   },
-  "original_extraction_sidecar": {
-    "path": "completion/comparison-extraction-full.json",
-    "sha256": "21c67e94a2544276eddc3f15c7085678e06482ee83c90257da21411c5634afd6"
-  },
-  "full_comparison_sha256": "f180c310699e384b949a717b7d53a9eb420ae4f2000c04e11deb92e237d45299"
+  "projects": [
+    {
+      "brand": "Northvale",
+      "state_sha256": "f52ece50ce2961edc4a38ab71c080c0dc7f56fbdc2b466fced3c08e4ce4c2ded",
+      "movie_sha256": "7be7d5fa2d81cab3bc78cde90a152177aa0eceac4aeebd0b46c8d7cbd7afb337",
+      "profile_sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474"
+    },
+    {
+      "brand": "Voltcrate",
+      "state_sha256": "d4fdaeccb0736cba9bcacde6822c448b44960f18f314bf8451d825cac7421af5",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "profile_sha256": "a8315367daa7c0216b70338c26f1e66f55c97acb8650f32288b330a7f61e7031"
+    }
+  ],
+  "pairs": [
+    {
+      "frame": 20,
+      "left": {
+        "frame": 20,
+        "path": "left/frame_000020.png",
+        "sha256": "c4c55b6850e219c643d75df95e1b52b2c58708162c443c6434a978ffa83a58e3",
+        "size_bytes": 1287801,
+        "width": 1920,
+        "height": 1080,
+        "pts": 10240
+      },
+      "right": {
+        "frame": 20,
+        "path": "right/frame_000020.png",
+        "sha256": "3d87d886f50caa6a40632203b3238eed59592fd18d3241758ab844698f6b12c3",
+        "size_bytes": 1824558,
+        "width": 1920,
+        "height": 1080,
+        "pts": 10240
+      }
+    },
+    {
+      "frame": 204,
+      "left": {
+        "frame": 204,
+        "path": "left/frame_000204.png",
+        "sha256": "868eea20312d2f98a13723c85ff71bcf580393a4ffd41b55da71888a1a973a39",
+        "size_bytes": 1612571,
+        "width": 1920,
+        "height": 1080,
+        "pts": 104448
+      },
+      "right": {
+        "frame": 204,
+        "path": "right/frame_000204.png",
+        "sha256": "2ca5bc32fb4176711690d63b6ce685cf1c0bd39cb8bdc26ddf4a263319000920",
+        "size_bytes": 2167354,
+        "width": 1920,
+        "height": 1080,
+        "pts": 104448
+      }
+    },
+    {
+      "frame": 240,
+      "left": {
+        "frame": 240,
+        "path": "left/frame_000240.png",
+        "sha256": "99a5e6a5ef8b8be30b1261e0e8e7ef99de70104c63bc4cccf4af46550859e14f",
+        "size_bytes": 1462839,
+        "width": 1920,
+        "height": 1080,
+        "pts": 122880
+      },
+      "right": {
+        "frame": 240,
+        "path": "right/frame_000240.png",
+        "sha256": "653bb047a40ec70e32c02f148a72553268fc453c00fedc1a7900cb14996c9fe5",
+        "size_bytes": 1965089,
+        "width": 1920,
+        "height": 1080,
+        "pts": 122880
+      }
+    },
+    {
+      "frame": 638,
+      "left": {
+        "frame": 638,
+        "path": "left/frame_000638.png",
+        "sha256": "f5e3cca8e24b56d191de84754dc59d18d878c96a5de1194ca98bf42956405d0f",
+        "size_bytes": 1547371,
+        "width": 1920,
+        "height": 1080,
+        "pts": 326656
+      },
+      "right": {
+        "frame": 638,
+        "path": "right/frame_000638.png",
+        "sha256": "5abaea8e40b82fbde7fc07540b52b32031f912b7c82bd2f85d94d43e408dd5f5",
+        "size_bytes": 2022736,
+        "width": 1920,
+        "height": 1080,
+        "pts": 326656
+      }
+    },
+    {
+      "frame": 810,
+      "left": {
+        "frame": 810,
+        "path": "left/frame_000810.png",
+        "sha256": "0c611ac4f960516c273459aa056bd88e8c2e93e1bbd6558846d15d2017526b4a",
+        "size_bytes": 1334376,
+        "width": 1920,
+        "height": 1080,
+        "pts": 414720
+      },
+      "right": {
+        "frame": 810,
+        "path": "right/frame_000810.png",
+        "sha256": "381a85a1004e3e969a36abbb8b84097977ae82a988fa0b81ca9a36f921375812",
+        "size_bytes": 1864191,
+        "width": 1920,
+        "height": 1080,
+        "pts": 414720
+      }
+    },
+    {
+      "frame": 1000,
+      "left": {
+        "frame": 1000,
+        "path": "left/frame_001000.png",
+        "sha256": "124799ea905bb5afb33552c86a08b9583e1395c6f2e72ab19cf200a3ec18410a",
+        "size_bytes": 1426366,
+        "width": 1920,
+        "height": 1080,
+        "pts": 512000
+      },
+      "right": {
+        "frame": 1000,
+        "path": "right/frame_001000.png",
+        "sha256": "8041a38276dda239c72717607e6227929a61bb37f15ec428a0be0580721501fa",
+        "size_bytes": 1888608,
+        "width": 1920,
+        "height": 1080,
+        "pts": 512000
+      }
+    },
+    {
+      "frame": 1427,
+      "left": {
+        "frame": 1427,
+        "path": "left/frame_001427.png",
+        "sha256": "634257133ba05946fabb226f7ff0ad35731ab774248a0bffb55145efdf810136",
+        "size_bytes": 1436589,
+        "width": 1920,
+        "height": 1080,
+        "pts": 730624
+      },
+      "right": {
+        "frame": 1427,
+        "path": "right/frame_001427.png",
+        "sha256": "2db42778b4c3b77f4bffa720e8d769828d71473883fc0ed94ddba6f5b193fe09",
+        "size_bytes": 1938847,
+        "width": 1920,
+        "height": 1080,
+        "pts": 730624
+      }
+    }
+  ],
+  "scope": "Matching global frames from two actual encoded films. Native PNGs are retained; reduced cells are navigation images. Verified files and measurements do not establish visual, listening, factual or artistic acceptance."
 }
