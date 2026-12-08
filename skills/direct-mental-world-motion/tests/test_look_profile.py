@@ -9,6 +9,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[3]
 SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
@@ -104,6 +105,93 @@ class LookProfileTests(unittest.TestCase):
         self.assertTrue(profile["source_resolution"]["font_substitutions"])
         for font in profile["fonts"].values():
             self.assertEqual(font["license"], "OFL-1.1")
+
+    def font_matching_kit(self):
+        return {"name": "Complete Palette", "fictional": True,
+                "archetypes": ["Everyman", "Sage", "Lover"], "worlds": ["Neutral"],
+                "journey": "Rites of Passage", "palette": deepcopy(self.base["palette"])}
+
+    def custom_font_catalog(self):
+        directory = Path(self.tmp.name) / "font-catalog"
+        shutil.copytree(DEFAULT_CATALOG.parent, directory)
+        catalog = json.loads(DEFAULT_CATALOG.read_text())
+        catalog["defaults"].update(display="yrsa-bold", numerals="yrsa-bold")
+        path = directory / "catalog.json"
+        path.write_text(json.dumps(catalog) + "\n")
+        return path
+
+    def test_complete_palette_matches_missing_fonts_without_changing_palette_or_grade(self):
+        kit = self.font_matching_kit()
+        catalog = self.custom_font_catalog()
+        profile = build_profile(kit, output=self.output, font_catalog=catalog)
+        selected = {row["role"]: row["selected_id"] for row in profile["source_resolution"]["font_substitutions"]}
+        self.assertEqual(selected, {"display": "lato-bold", "text": "lato-regular", "numerals": "lato-bold"})
+        for row in profile["source_resolution"]["font_substitutions"]:
+            self.assertEqual(row["engine_evidence"]["match"]["tier"], "exact")
+            self.assertEqual(row["engine_evidence"]["match"]["assignedOrderedArchetypes"], kit["archetypes"])
+            self.assertEqual(profile["fonts"][row["role"]]["license"], "OFL-1.1")
+        self.assertEqual(profile["palette"], kit["palette"])
+        self.assertEqual(profile["brand_colors"], list(dict.fromkeys(kit["palette"].values())))
+        self.assertEqual(profile["source_resolution"]["original_palette"], kit["palette"])
+        self.assertTrue(all(profile["provenance"]["/palette/" + role]["kind"] == "kit" for role in kit["palette"]))
+        self.assertTrue(load_profile(self.output))
+
+        control_path = Path(self.tmp.name) / "explicit" / "look_profile.json"
+        control = build_profile({**kit, "fonts": selected}, output=control_path, font_catalog=catalog)
+        self.assertEqual(profile["grade"]["parameters"], control["grade"]["parameters"])
+        self.assertEqual((self.output.parent / profile["grade"]["lut_path"]).read_bytes(),
+                         (control_path.parent / control["grade"]["lut_path"]).read_bytes())
+        snapshots = {row["kind"]: row for row in profile["source_resolution"]["snapshots"]}
+        self.assertNotIn("brand-engine-result", snapshots)
+        evidence = snapshots["brand-engine-font-result"]
+        evidence_path = self.output.parent / evidence["path"]
+        self.assertEqual(hashlib.sha256(evidence_path.read_bytes()).hexdigest(), evidence["sha256"])
+        for key, name in (("engine_sha256", "brand_engine_cli.cjs"), ("engine_core_sha256", "brand_engine.cjs")):
+            self.assertEqual(profile["source_resolution"][key], hashlib.sha256((SCRIPTS / name).read_bytes()).hexdigest())
+        evidence_path.write_text("{}\n")
+        self.assertFalse(validate_profile(profile, self.output.parent)["passed"])
+
+    def test_complete_palette_preserves_supplied_font_and_matches_only_missing_roles(self):
+        kit = {**self.font_matching_kit(), "fonts": {"display": "open-sans-condensed-bold", "numerals": None}}
+        profile = build_profile(kit, output=self.output, font_catalog=self.custom_font_catalog())
+        supplied = json.loads(DEFAULT_CATALOG.read_text())["fonts"][kit["fonts"]["display"]]
+        self.assertEqual(profile["fonts"]["display"]["sha256"], supplied["sha256"])
+        self.assertEqual(profile["fonts"]["display"]["license_sha256"], supplied["license_sha256"])
+        self.assertEqual(profile["fonts"]["display"]["license"], "Apache-2.0")
+        self.assertEqual(profile["provenance"]["/fonts/display/path"]["kind"], "kit")
+        selected = {row["role"]: row["selected_id"] for row in profile["source_resolution"]["font_substitutions"]}
+        self.assertEqual(selected, {"text": "lato-regular", "numerals": "lato-bold"})
+        self.assertTrue(all(profile["provenance"]["/fonts/" + role + "/path"]["kind"] == "substitution" for role in selected))
+        self.assertTrue(load_profile(self.output))
+
+    def test_complete_palette_with_all_fonts_does_not_require_engine(self):
+        kit = {**self.font_matching_kit(), "fonts": {"display": "yrsa-bold", "text": "lato-regular", "numerals": "yrsa-bold"}}
+        with patch("build_look_profile._run_engine", side_effect=AssertionError("Supplied palette and fonts need no engine")):
+            profile = build_profile(kit, output=self.output)
+        self.assertEqual(profile["source_resolution"]["font_substitutions"], [])
+        self.assertNotIn("engine_input", profile["source_resolution"])
+        self.assertEqual(profile["fonts"]["display"]["family"], "Yrsa")
+        self.assertEqual(profile["palette"], kit["palette"])
+
+    def test_complete_palette_without_descriptor_keeps_disclosed_neutral_fonts(self):
+        complete = self.font_matching_kit()
+        for omitted in ("archetypes", "worlds", "journey"):
+            with self.subTest(omitted=omitted):
+                kit = {key: value for key, value in complete.items() if key != omitted}
+                with patch("build_look_profile._run_engine", side_effect=AssertionError("Do not invent a missing kit descriptor")):
+                    profile = build_profile(kit, {**complete, "confirmed": True},
+                                            output=Path(self.tmp.name) / omitted / "look_profile.json")
+                self.assertTrue(profile["source_resolution"]["descriptor_ignored"])
+                self.assertTrue(all(row["method"] == "explicit neutral OFL catalog default"
+                                    for row in profile["source_resolution"]["font_substitutions"]))
+                self.assertNotIn("engine_input", profile["source_resolution"])
+
+    def test_complete_palette_font_matching_error_does_not_publish_neutral_substitute(self):
+        with patch("build_look_profile._run_engine", side_effect=ProfileError("Engine unavailable")):
+            with self.assertRaisesRegex(ProfileError, "Engine unavailable"):
+                build_profile(self.font_matching_kit(), output=self.output)
+        self.assertFalse(self.output.exists())
+        self.assertFalse((self.output.parent / "look_profile.assets").exists())
 
     def test_contrast_repair_preserves_float_hue_and_records_quantization(self):
         before, background = "#698980", "#718A86"

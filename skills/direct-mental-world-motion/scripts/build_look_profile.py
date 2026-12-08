@@ -484,10 +484,18 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
         font_requests = source.get("fonts", {}) if source else {}
         if not isinstance(font_requests, dict) or set(font_requests) - set(FONT_ROLES):
             raise ProfileError("Fonts require display, text and/or numerals roles")
+        font_engine, font_engine_input = engine, engine_input
+        if (font_engine is None and source is not None
+                and any(font_requests.get(role) is None for role in FONT_ROLES)
+                and len(profile["brand"]["archetypes"]) == 3
+                and profile["brand"]["worlds"] and profile["brand"]["journey"]):
+            # A complete supplied palette still needs brand-matched missing
+            # fonts. Keep this result out of palette and grade protection.
+            font_engine, font_engine_input = _run_engine(source)
         for role in FONT_ROLES:
             request = font_requests.get(role)
             if request is None:
-                identifier, selection = _font_choice(role, catalog, engine, engine_input, selection_cache)
+                identifier, selection = _font_choice(role, catalog, font_engine, font_engine_input, selection_cache)
                 record, font_root = catalog["fonts"][identifier], catalog_root
                 profile["source_resolution"]["font_substitutions"].append(selection)
                 kind, reference, reason = "substitution", catalog_reference, selection["reason"]
@@ -509,9 +517,10 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
         elif desc is not None:
             _snapshot(profile, stage, asset_dir, "confirmed-descriptor", desc)
         _snapshot(profile, stage, asset_dir, "font-catalog", catalog)
-        if engine is not None:
-            _snapshot(profile, stage, asset_dir, "brand-engine-result", engine)
-            profile["source_resolution"]["engine_input"] = engine_input
+        if font_engine is not None:
+            engine_kind = "brand-engine-result" if engine is not None else "brand-engine-font-result"
+            _snapshot(profile, stage, asset_dir, engine_kind, font_engine)
+            profile["source_resolution"]["engine_input"] = font_engine_input
             profile["source_resolution"]["engine_sha256"] = file_sha256(ENGINE)
             profile["source_resolution"]["engine_core_sha256"] = file_sha256(ENGINE.with_name("brand_engine.cjs"))
         _generate_profile_grade(profile, stage, asset_dir, grade_options)

@@ -41,7 +41,7 @@ The two included fictional demonstration kits identify Northvale and Voltcrate a
 
 ## 3. Inputs and commands
 
-Run from the repository root. Python needs the existing Pillow and NumPy environment. Node is needed only when a confirmed descriptor requires the existing brand engine. No step installs software or fetches fonts or assets.
+Run from the repository root. Python needs the existing Pillow and NumPy environment. Node is needed when a confirmed descriptor or a supplied kit's missing palette/font roles require the existing brand engine. No step installs software or fetches fonts or assets.
 
 ```bash
 python skills/direct-mental-world-motion/scripts/build_look_profile.py \
@@ -102,7 +102,7 @@ A descriptor input is distinct from a kit:
 }
 ```
 
-Use `--descriptor local-description.json`. The confirmation flag records an actual decision; do not set it merely to make a command pass. A kit with a partial palette may use its supplied canonical ordered descriptor to fill missing roles. Complete kit palettes do not require a new engine calculation.
+Use `--descriptor local-description.json`. The confirmation flag records an actual decision; do not set it merely to make a command pass. A kit with a partial palette may use its supplied canonical ordered descriptor to fill missing roles. A complete palette stays supplied kit data. If any font role is omitted or null and the kit supplies three ordered archetypes, a world and a journey, the builder uses that descriptor for font matching independently of palette generation. A complete palette with all font roles supplied needs no engine call. Without enough descriptor information, missing fonts retain the disclosed neutral OFL defaults; a separate descriptor never fills gaps in a winning kit.
 
 Without either source, the builder emits the explicit default:
 
@@ -148,7 +148,9 @@ The builder aims at 4.7:1 before grading, then verifies 4.5:1 after the numeric 
 
 Catalog IDs resolve through `assets/fonts/catalog.json`, or a caller can pass a local `--font-catalog`. Its font records contain exact original bytes, SHA-256, licence, unchanged local notice and source. A kit may instead provide a role object with `path`, `family`, `license`, `license_path` and `source`; optional hashes are checked when supplied. Relative kit resources resolve against that kit's directory. In-memory Python kits resolve against the current working directory.
 
-Explicit licensed brand fonts win, including a supplied Apache-2.0 font. **Automatic substitutions use OFL-1.1 only.** For confirmed descriptors, the builder queries the unchanged engine's catalogue evidence for available families, respects its shortlist, coverage tiers and ordered-archetype priorities, and uses local role/default preferences only as tie-breaks. The record names the selection method and the engine evidence. It never pretends that restricting a catalogue to locally available fonts reproduces a global font search. If no local family covers any selected archetype, the fallback is explicitly labelled unclassified and needs brand-board review.
+Explicit licensed brand fonts win, including a supplied Apache-2.0 font. **Automatic substitutions use OFL-1.1 only.** For confirmed descriptors and sufficiently described supplied kits, the builder queries the unchanged engine's catalogue evidence for available families, respects its shortlist, coverage tiers and ordered-archetype priorities, and uses local role/default preferences only as tie-breaks. Only missing font roles are substituted. The record names the selection method and the engine evidence. It never pretends that restricting a catalogue to locally available fonts reproduces a global font search. If no local family covers any selected archetype, the fallback is explicitly labelled unclassified and needs brand-board review.
+
+A font-only engine query is retained as a hashed `brand-engine-font-result` snapshot with its input and engine source hashes. Its calculated colours are unused: they never enter the supplied palette or the grade's protected `brand_colors`. Palette-derived queries retain the existing `brand-engine-result` snapshot and colour-protection checks. A required engine query that fails stops the build; it does not silently publish neutral fonts instead.
 
 Fonts, notices and logo bytes are copied unchanged into the profile's owned asset directory and hashed again. No system-font substitution or remote font lookup occurs at render time. Licence records do not replace checking the actual grant and the user's right to use the supplied asset. Preserve any reserved names and original copyright notices. Font support for the final script and languages still needs specimen inspection.
 
