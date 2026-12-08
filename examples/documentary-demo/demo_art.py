@@ -20,6 +20,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SCRIPTS = ROOT / "skills/direct-mental-world-motion/scripts"
 sys.path.insert(0, str(SCRIPTS))
 from look_profile import load_profile
+from compositor.backgrounds import background_plane
 from compositor.typography import render_type
 from compositor.renderer import Renderer
 
@@ -279,6 +280,18 @@ def build_scene(plan, profile_path, directory):
                           "source":"original_procedural","kind":kind,"profile_sha256":profile["_runtime"]["sha256"],
                           "material_recession_depth":depth,"alpha_preserved":True})
         return str(path.relative_to(root))
+    # One material field belongs to the whole film. It is deeper than the
+    # contextual props and uses the same camera, seed, raster and placement in
+    # every shot, so a dissolve or shared-object handoff cannot reseed it.
+    backdrop_size=(2048,1152)
+    backdrop_path=assets/"shared-background-material.png"
+    backdrop_image=background_plane(backdrop_size,profile,scene["seed"])
+    backdrop_image.save(backdrop_path,compress_level=3)
+    backdrop=placed("material-background","background","image",backdrop_size,960,540,3600,
+                    path=str(backdrop_path.relative_to(root)))
+    backdrop_record={"path":str(backdrop_path.relative_to(root)),
+                     "sha256":hashlib.sha256(backdrop_path.read_bytes()).hexdigest(),
+                     **backdrop_image.info["background_material"]}
     for index,(shot,blueprint) in enumerate(zip(plan["shots"],BLUEPRINTS)):
         start,end=shot["start_frame"],shot["end_frame"]
         text,hero,context,component,meaning=blueprint
@@ -330,7 +343,7 @@ def build_scene(plan, profile_path, directory):
             previous=scene["shots"][-1]
             carried=deepcopy(next(l for l in previous["layers"] if l["id"]=="information"))
             content=carried
-        layers = [background, primary]
+        layers = [deepcopy(backdrop), background, primary]
         if content["kind"] == "text":
             layers.append(text_backing(content, profile, root))
         layers.extend([content, atmosphere, text_backing(disclosure, profile, root), disclosure])
@@ -409,9 +422,12 @@ def build_scene(plan, profile_path, directory):
     path=root/"scene.json";path.write_text(json.dumps(scene,indent=2)+'\n')
     manifest={"schema":"documentary-demo-procedural-assets/1","profile_sha256":profile["_runtime"]["sha256"],
               "artwork":"Original fictional shaded material illustrations; simulated prints, never historical photographs",
-              "assets":generated,"generator_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
+              "assets":generated,"backgrounds":[backdrop_record],
+              "generator_sha256":hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
               "generator_sources":{name:hashlib.sha256(Path(__file__).with_name(name).read_bytes()).hexdigest()
                                    for name in ("demo_art.py","procedural_objects.py")}}
+    manifest["generator_sources"]["compositor/backgrounds.py"]=hashlib.sha256(
+        (SCRIPTS/"compositor/backgrounds.py").read_bytes()).hexdigest()
     (root/"procedural-assets.json").write_text(json.dumps(manifest,indent=2)+'\n')
     (root/"art-direction.json").write_text(json.dumps(records,indent=2)+'\n')
     Renderer(scene,root)  # Validate profile, exact dimensions, roles and assets now.
