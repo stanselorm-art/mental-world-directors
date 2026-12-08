@@ -1,0 +1,36 @@
+{
+  "test": "test_native_cutout_bicycle_wheels_have_visible_contrast",
+  "status": "passed",
+  "brands": [
+    "northvale",
+    "voltcrate"
+  ],
+  "fixtures": "prepared frozen-source ledger assets, byte-equal regenerated bicycle; current native frame260/background cached from exact diagnostic renders",
+  "statistics_in_brand_positive_negative_order": [
+    {
+      "count": 2190,
+      "minimum": 8.40494285977296,
+      "p01": 9.097047150895342,
+      "below3": 0
+    },
+    {
+      "count": 2190,
+      "minimum": 1.0045108501158568,
+      "p01": 1.0874989358447058,
+      "below3": 2190
+    },
+    {
+      "count": 2229,
+      "minimum": 10.45123554473845,
+      "p01": 11.056712266364482,
+      "below3": 0
+    },
+    {
+      "count": 2229,
+      "minimum": 1.0000578106522835,
+      "p01": 1.0005361771350587,
+      "below3": 2229
+    }
+  ],
+  "elapsed_seconds": 12.999592582000332
+}

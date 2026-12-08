@@ -1,0 +1,1066 @@
+{
+  "schema": "documentary-evidence-publication/1",
+  "created_at_utc": "2026-12-08T12:21:03.713204+00:00",
+  "source_root": "/workspace/scratch/7e550f1ee039/documentary-acceptance",
+  "destination": "validation/documentary-integration/acceptance-followup",
+  "production_commit": "ef835317a3e65ee88c55944c544ddb236df2d65c",
+  "final_test_commit": "4cc25f7403ac6aecc3c409d32125167e3f87f1e7",
+  "copied_files": [
+    {
+      "path": "tests/README.md",
+      "source_path": "tests/README.md",
+      "size_bytes": 1439,
+      "sha256": "f267c69e4f2f17ab1b94aaf08c6350dddbd76f9ced078b6cd37b003575179a34",
+      "source_sha256": "f267c69e4f2f17ab1b94aaf08c6350dddbd76f9ced078b6cd37b003575179a34",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/flyer-brand-engine.result.json",
+      "source_path": "tests/flyer-brand-engine.result.json",
+      "size_bytes": 801,
+      "sha256": "cfa578796ff194aebaad1059e8c82411f238a4a75446604b6e2eb52ffc0a3f55",
+      "source_sha256": "cfa578796ff194aebaad1059e8c82411f238a4a75446604b6e2eb52ffc0a3f55",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/flyer-brand-engine.stderr.log",
+      "source_path": "tests/flyer-brand-engine.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/flyer-brand-engine.stdout.log",
+      "source_path": "tests/flyer-brand-engine.stdout.log",
+      "size_bytes": 641,
+      "sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "source_sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/flyer-metadata.result.json",
+      "source_path": "tests/flyer-metadata.result.json",
+      "size_bytes": 954,
+      "sha256": "dfa549b24ecd3efe626ebed3e319b53b192e7c0d648caef8118a0c4774e831d0",
+      "source_sha256": "dfa549b24ecd3efe626ebed3e319b53b192e7c0d648caef8118a0c4774e831d0",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/flyer-metadata.stderr.log",
+      "source_path": "tests/flyer-metadata.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/flyer-metadata.stdout.log",
+      "source_path": "tests/flyer-metadata.stdout.log",
+      "size_bytes": 16,
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "source_sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/flyer-unittest.result.json",
+      "source_path": "tests/flyer-unittest.result.json",
+      "size_bytes": 972,
+      "sha256": "7a61e702965e08f290b321a6dd02343c849ec52af89bdc2e9eb32619f2fa7abf",
+      "source_sha256": "7a61e702965e08f290b321a6dd02343c849ec52af89bdc2e9eb32619f2fa7abf",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/flyer-unittest.stderr.log",
+      "source_path": "tests/flyer-unittest.stderr.log",
+      "size_bytes": 5876,
+      "sha256": "0eefda822d947d291451a34b6cf544587a197b7df844373177e62d2764f14d5b",
+      "source_sha256": "0eefda822d947d291451a34b6cf544587a197b7df844373177e62d2764f14d5b",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/flyer-unittest.stdout.log",
+      "source_path": "tests/flyer-unittest.stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/matrix-runner.py.txt",
+      "source_path": "tests/matrix-runner.py.txt",
+      "size_bytes": 16181,
+      "sha256": "260f6d52a25d30190d4db9cfbb4fcbd7b52f5ea7e75cad9ec76e052d83efee30",
+      "source_sha256": "260f6d52a25d30190d4db9cfbb4fcbd7b52f5ea7e75cad9ec76e052d83efee30",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-brand-engine.result.json",
+      "source_path": "tests/motion-brand-engine.result.json",
+      "size_bytes": 804,
+      "sha256": "f7946d9c0190352d9cfac49463ee1dd326eab611fa79ed34ceae4ea5fa7a6c40",
+      "source_sha256": "f7946d9c0190352d9cfac49463ee1dd326eab611fa79ed34ceae4ea5fa7a6c40",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-brand-engine.stderr.log",
+      "source_path": "tests/motion-brand-engine.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-brand-engine.stdout.log",
+      "source_path": "tests/motion-brand-engine.stdout.log",
+      "size_bytes": 641,
+      "sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "source_sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-choreography.result.json",
+      "source_path": "tests/motion-choreography.result.json",
+      "size_bytes": 881,
+      "sha256": "dfe08cc286d6f149b8ab7710251aadfb497cae024bedff66df877bc72fa09ec6",
+      "source_sha256": "dfe08cc286d6f149b8ab7710251aadfb497cae024bedff66df877bc72fa09ec6",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-choreography.stderr.log",
+      "source_path": "tests/motion-choreography.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-choreography.stdout.log",
+      "source_path": "tests/motion-choreography.stdout.log",
+      "size_bytes": 5796,
+      "sha256": "c0f9c76dcc945edaf6349ae2b11873437a70383c97ebed89d73a7ddeb8090066",
+      "source_sha256": "c0f9c76dcc945edaf6349ae2b11873437a70383c97ebed89d73a7ddeb8090066",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-metadata.result.json",
+      "source_path": "tests/motion-metadata.result.json",
+      "size_bytes": 957,
+      "sha256": "fbb97aa0778cce82ceda05d544a4088c726f8ff42cf00a31503fc58886e45f35",
+      "source_sha256": "fbb97aa0778cce82ceda05d544a4088c726f8ff42cf00a31503fc58886e45f35",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-metadata.stderr.log",
+      "source_path": "tests/motion-metadata.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-metadata.stdout.log",
+      "source_path": "tests/motion-metadata.stdout.log",
+      "size_bytes": 16,
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "source_sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-timing.result.json",
+      "source_path": "tests/motion-timing.result.json",
+      "size_bytes": 857,
+      "sha256": "2fbeb52628091d5926399c3cc964f6494416471093238771cd36d6304bc1e583",
+      "source_sha256": "2fbeb52628091d5926399c3cc964f6494416471093238771cd36d6304bc1e583",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-timing.stderr.log",
+      "source_path": "tests/motion-timing.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-timing.stdout.log",
+      "source_path": "tests/motion-timing.stdout.log",
+      "size_bytes": 6591,
+      "sha256": "e5646c348ed4e9550e5d8a8055aba2aeb986e39327bbb1071f7bc27f2a4a6131",
+      "source_sha256": "e5646c348ed4e9550e5d8a8055aba2aeb986e39327bbb1071f7bc27f2a4a6131",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-unittest.result.json",
+      "source_path": "tests/motion-unittest.result.json",
+      "size_bytes": 983,
+      "sha256": "ed29dc52372cbd171d9cde59079c59cf13e6f084b20f4eca4af8144a9d59d578",
+      "source_sha256": "ed29dc52372cbd171d9cde59079c59cf13e6f084b20f4eca4af8144a9d59d578",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-unittest.stderr.log",
+      "source_path": "tests/motion-unittest.stderr.log",
+      "size_bytes": 100554,
+      "sha256": "f7dd418e764af6b86fbe3e2bc146c750a6cb340fac7da8195ee3062194386731",
+      "source_sha256": "f7dd418e764af6b86fbe3e2bc146c750a6cb340fac7da8195ee3062194386731",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/motion-unittest.stdout.log",
+      "source_path": "tests/motion-unittest.stdout.log",
+      "size_bytes": 3946,
+      "sha256": "40c9f45d9d7e695ec6b4d4fcdb79e2bb89866cc95ae38b9e4b2e20cd0237a5b8",
+      "source_sha256": "40c9f45d9d7e695ec6b4d4fcdb79e2bb89866cc95ae38b9e4b2e20cd0237a5b8",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/offline-harness.result.json",
+      "source_path": "tests/offline-harness.result.json",
+      "size_bytes": 954,
+      "sha256": "c5f78ed738772b80ce7e4dd872eb8750a90bdd5883cf89b65f3acbf47619f7a9",
+      "source_sha256": "c5f78ed738772b80ce7e4dd872eb8750a90bdd5883cf89b65f3acbf47619f7a9",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/offline-harness.stderr.log",
+      "source_path": "tests/offline-harness.stderr.log",
+      "size_bytes": 814,
+      "sha256": "4ddaffdd33bdb9351640503c2cb325aabaf1fa8e5fc9fc55a82e9f1e9365b9dc",
+      "source_sha256": "4ddaffdd33bdb9351640503c2cb325aabaf1fa8e5fc9fc55a82e9f1e9365b9dc",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/offline-harness.stdout.log",
+      "source_path": "tests/offline-harness.stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/repository-unittest.result.json",
+      "source_path": "tests/repository-unittest.result.json",
+      "size_bytes": 954,
+      "sha256": "edeb3b70e8bc500db3434f06153d30669d65dce4f28fe6f91e14e827f4fce811",
+      "source_sha256": "edeb3b70e8bc500db3434f06153d30669d65dce4f28fe6f91e14e827f4fce811",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/repository-unittest.stderr.log",
+      "source_path": "tests/repository-unittest.stderr.log",
+      "size_bytes": 8344,
+      "sha256": "ecdc285d1002fdc8da0278efb2b5d5f5c4eb0b5b88c37960fa7cda5fe1ec9342",
+      "source_sha256": "ecdc285d1002fdc8da0278efb2b5d5f5c4eb0b5b88c37960fa7cda5fe1ec9342",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/repository-unittest.stdout.log",
+      "source_path": "tests/repository-unittest.stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/sources-after.json",
+      "source_path": "tests/sources-after.json",
+      "size_bytes": 35518,
+      "sha256": "dc2564bdb7eeecf18468b7c6d9a0ff88cab411466d6c3f21f07f65ec6b5a466d",
+      "source_sha256": "dc2564bdb7eeecf18468b7c6d9a0ff88cab411466d6c3f21f07f65ec6b5a466d",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/sources-before.json",
+      "source_path": "tests/sources-before.json",
+      "size_bytes": 35518,
+      "sha256": "dc2564bdb7eeecf18468b7c6d9a0ff88cab411466d6c3f21f07f65ec6b5a466d",
+      "source_sha256": "dc2564bdb7eeecf18468b7c6d9a0ff88cab411466d6c3f21f07f65ec6b5a466d",
+      "byte_identical": true
+    },
+    {
+      "path": "tests/summary.json",
+      "source_path": "tests/summary.json",
+      "size_bytes": 11962,
+      "sha256": "8083e637860f0dc85ae39b4bce26255231673e6f92f0042df36124b55b78917b",
+      "source_sha256": "8083e637860f0dc85ae39b4bce26255231673e6f92f0042df36124b55b78917b",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/README.md",
+      "source_path": "tests-final/README.md",
+      "size_bytes": 1439,
+      "sha256": "e2ab7e0f5286e3720ad2076fb3cdb67c34ccf2c69a0fe2840d3b70b66b703b66",
+      "source_sha256": "e2ab7e0f5286e3720ad2076fb3cdb67c34ccf2c69a0fe2840d3b70b66b703b66",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/flyer-brand-engine.result.json",
+      "source_path": "tests-final/flyer-brand-engine.result.json",
+      "size_bytes": 801,
+      "sha256": "e298ce76f53edfc89a6370b0dc155a8e2a3bc889fd7ae09f4450ee78ed710206",
+      "source_sha256": "e298ce76f53edfc89a6370b0dc155a8e2a3bc889fd7ae09f4450ee78ed710206",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/flyer-brand-engine.stderr.log",
+      "source_path": "tests-final/flyer-brand-engine.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/flyer-brand-engine.stdout.log",
+      "source_path": "tests-final/flyer-brand-engine.stdout.log",
+      "size_bytes": 641,
+      "sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "source_sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/flyer-metadata.result.json",
+      "source_path": "tests-final/flyer-metadata.result.json",
+      "size_bytes": 954,
+      "sha256": "1ee5e65a9be61be968f135315868aa5fc3b1fa389ecef366efb9ddbd46485cb8",
+      "source_sha256": "1ee5e65a9be61be968f135315868aa5fc3b1fa389ecef366efb9ddbd46485cb8",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/flyer-metadata.stderr.log",
+      "source_path": "tests-final/flyer-metadata.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/flyer-metadata.stdout.log",
+      "source_path": "tests-final/flyer-metadata.stdout.log",
+      "size_bytes": 16,
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "source_sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/flyer-unittest.result.json",
+      "source_path": "tests-final/flyer-unittest.result.json",
+      "size_bytes": 973,
+      "sha256": "ad25d2c1a3768005402ec3ccc6d00f7395b12b3735855fe76c35572507d3d2aa",
+      "source_sha256": "ad25d2c1a3768005402ec3ccc6d00f7395b12b3735855fe76c35572507d3d2aa",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/flyer-unittest.stderr.log",
+      "source_path": "tests-final/flyer-unittest.stderr.log",
+      "size_bytes": 5876,
+      "sha256": "a1c6f27445391565afb09e673bdf90e4fad964f7d613d8360faa28774664ab72",
+      "source_sha256": "a1c6f27445391565afb09e673bdf90e4fad964f7d613d8360faa28774664ab72",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/flyer-unittest.stdout.log",
+      "source_path": "tests-final/flyer-unittest.stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/matrix-runner.py.txt",
+      "source_path": "tests-final/matrix-runner.py.txt",
+      "size_bytes": 16181,
+      "sha256": "260f6d52a25d30190d4db9cfbb4fcbd7b52f5ea7e75cad9ec76e052d83efee30",
+      "source_sha256": "260f6d52a25d30190d4db9cfbb4fcbd7b52f5ea7e75cad9ec76e052d83efee30",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-brand-engine.result.json",
+      "source_path": "tests-final/motion-brand-engine.result.json",
+      "size_bytes": 804,
+      "sha256": "f66b8b1e658d36d949d837bc0906f73e695ea5c69c54b32c37f5e9cc61a68f44",
+      "source_sha256": "f66b8b1e658d36d949d837bc0906f73e695ea5c69c54b32c37f5e9cc61a68f44",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-brand-engine.stderr.log",
+      "source_path": "tests-final/motion-brand-engine.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-brand-engine.stdout.log",
+      "source_path": "tests-final/motion-brand-engine.stdout.log",
+      "size_bytes": 641,
+      "sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "source_sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-choreography.result.json",
+      "source_path": "tests-final/motion-choreography.result.json",
+      "size_bytes": 881,
+      "sha256": "b135083e2fb12811872a6ffc29c92a0e89071188768643e9febea256ae2f1cf0",
+      "source_sha256": "b135083e2fb12811872a6ffc29c92a0e89071188768643e9febea256ae2f1cf0",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-choreography.stderr.log",
+      "source_path": "tests-final/motion-choreography.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-choreography.stdout.log",
+      "source_path": "tests-final/motion-choreography.stdout.log",
+      "size_bytes": 5796,
+      "sha256": "c0f9c76dcc945edaf6349ae2b11873437a70383c97ebed89d73a7ddeb8090066",
+      "source_sha256": "c0f9c76dcc945edaf6349ae2b11873437a70383c97ebed89d73a7ddeb8090066",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-metadata.result.json",
+      "source_path": "tests-final/motion-metadata.result.json",
+      "size_bytes": 957,
+      "sha256": "60e08419e30d519b632b3ca96b7c6061bb684f0ec570a9c11c5d408ec71a050d",
+      "source_sha256": "60e08419e30d519b632b3ca96b7c6061bb684f0ec570a9c11c5d408ec71a050d",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-metadata.stderr.log",
+      "source_path": "tests-final/motion-metadata.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-metadata.stdout.log",
+      "source_path": "tests-final/motion-metadata.stdout.log",
+      "size_bytes": 16,
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "source_sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-timing.result.json",
+      "source_path": "tests-final/motion-timing.result.json",
+      "size_bytes": 857,
+      "sha256": "815fe854df309a4192208f13c84a1407d4688264026f2201b35925f229792159",
+      "source_sha256": "815fe854df309a4192208f13c84a1407d4688264026f2201b35925f229792159",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-timing.stderr.log",
+      "source_path": "tests-final/motion-timing.stderr.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-timing.stdout.log",
+      "source_path": "tests-final/motion-timing.stdout.log",
+      "size_bytes": 6591,
+      "sha256": "e5646c348ed4e9550e5d8a8055aba2aeb986e39327bbb1071f7bc27f2a4a6131",
+      "source_sha256": "e5646c348ed4e9550e5d8a8055aba2aeb986e39327bbb1071f7bc27f2a4a6131",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-unittest.result.json",
+      "source_path": "tests-final/motion-unittest.result.json",
+      "size_bytes": 978,
+      "sha256": "0085560aaa9be381785be698f64dcbc850b9c96cf9bd2045f4e0abae45cce86e",
+      "source_sha256": "0085560aaa9be381785be698f64dcbc850b9c96cf9bd2045f4e0abae45cce86e",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-unittest.stderr.log",
+      "source_path": "tests-final/motion-unittest.stderr.log",
+      "size_bytes": 98710,
+      "sha256": "f91356b32cec5b7f319d5fd449d0a525b0154d36768df5901d0b6e366a8c000a",
+      "source_sha256": "f91356b32cec5b7f319d5fd449d0a525b0154d36768df5901d0b6e366a8c000a",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/motion-unittest.stdout.log",
+      "source_path": "tests-final/motion-unittest.stdout.log",
+      "size_bytes": 3946,
+      "sha256": "213d73ff1a0d9548f8faf652ccfe6a7da033a2020bbc2b9bf40a97321bac0843",
+      "source_sha256": "213d73ff1a0d9548f8faf652ccfe6a7da033a2020bbc2b9bf40a97321bac0843",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/offline-harness.result.json",
+      "source_path": "tests-final/offline-harness.result.json",
+      "size_bytes": 954,
+      "sha256": "e601e286fc0801145d33be57620903d59f427f45dbb84d33971628f87fdf15c0",
+      "source_sha256": "e601e286fc0801145d33be57620903d59f427f45dbb84d33971628f87fdf15c0",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/offline-harness.stderr.log",
+      "source_path": "tests-final/offline-harness.stderr.log",
+      "size_bytes": 814,
+      "sha256": "b26a3aa8510deeb02650ceb317128c7faf51a9d20d872d80e4c1626c59726697",
+      "source_sha256": "b26a3aa8510deeb02650ceb317128c7faf51a9d20d872d80e4c1626c59726697",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/offline-harness.stdout.log",
+      "source_path": "tests-final/offline-harness.stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/repository-unittest.result.json",
+      "source_path": "tests-final/repository-unittest.result.json",
+      "size_bytes": 954,
+      "sha256": "60bc1b02c6c5d91c42fbf11d3b17ba6b96ed279897d62fa25f868df8374a0c11",
+      "source_sha256": "60bc1b02c6c5d91c42fbf11d3b17ba6b96ed279897d62fa25f868df8374a0c11",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/repository-unittest.stderr.log",
+      "source_path": "tests-final/repository-unittest.stderr.log",
+      "size_bytes": 8344,
+      "sha256": "e66acc1e766663478eb7011c756ef6741f50fa6131ea401d303eb1b046417d00",
+      "source_sha256": "e66acc1e766663478eb7011c756ef6741f50fa6131ea401d303eb1b046417d00",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/repository-unittest.stdout.log",
+      "source_path": "tests-final/repository-unittest.stdout.log",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "source_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/sources-after.json",
+      "source_path": "tests-final/sources-after.json",
+      "size_bytes": 35518,
+      "sha256": "a788d4df7d458c174ccb0ebd88f623b18c3b84f42235737c97d8089daf10f3a9",
+      "source_sha256": "a788d4df7d458c174ccb0ebd88f623b18c3b84f42235737c97d8089daf10f3a9",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/sources-before.json",
+      "source_path": "tests-final/sources-before.json",
+      "size_bytes": 35518,
+      "sha256": "a788d4df7d458c174ccb0ebd88f623b18c3b84f42235737c97d8089daf10f3a9",
+      "source_sha256": "a788d4df7d458c174ccb0ebd88f623b18c3b84f42235737c97d8089daf10f3a9",
+      "byte_identical": true
+    },
+    {
+      "path": "tests-final/summary.json",
+      "source_path": "tests-final/summary.json",
+      "size_bytes": 11957,
+      "sha256": "b9b34b456986fbfb3cd34e221cffb51d66f73a699ed6a473b47079a106ad9f3b",
+      "source_sha256": "b9b34b456986fbfb3cd34e221cffb51d66f73a699ed6a473b47079a106ad9f3b",
+      "byte_identical": true
+    },
+    {
+      "path": "wheel-diagnostic/DIAGNOSIS.md",
+      "source_path": "wheel-diagnostic/DIAGNOSIS.md",
+      "size_bytes": 3284,
+      "sha256": "00c0a59e71e739095e7466bdaa6e9d616b515921c17859f66f40e816287dac23",
+      "source_sha256": "00c0a59e71e739095e7466bdaa6e9d616b515921c17859f66f40e816287dac23",
+      "byte_identical": true
+    },
+    {
+      "path": "wheel-diagnostic/corrected-test.json",
+      "source_path": "wheel-diagnostic/corrected-test.json",
+      "size_bytes": 891,
+      "sha256": "4f3798d01f198fe6f9d94a4db627a282b040d24b7e7d2faa5b885bda9b64e9fc",
+      "source_sha256": "4f3798d01f198fe6f9d94a4db627a282b040d24b7e7d2faa5b885bda9b64e9fc",
+      "byte_identical": true
+    },
+    {
+      "path": "wheel-diagnostic/measurements.json",
+      "source_path": "wheel-diagnostic/measurements.json",
+      "size_bytes": 3353,
+      "sha256": "f86f7879e14011cb95c8e6dc824afe1871011763c775ad0fc6b8bd6f16531b66",
+      "source_sha256": "f86f7879e14011cb95c8e6dc824afe1871011763c775ad0fc6b8bd6f16531b66",
+      "byte_identical": true
+    },
+    {
+      "path": "wheel-diagnostic/northvale-below3.png",
+      "source_path": "wheel-diagnostic/northvale-below3.png",
+      "size_bytes": 2505885,
+      "sha256": "22930daa9f3fee543bb8cd3b3f5695c316e0b4dd5e15c428a4b8c91223b887d4",
+      "source_sha256": "22930daa9f3fee543bb8cd3b3f5695c316e0b4dd5e15c428a4b8c91223b887d4",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 1920,
+        "height": 1080,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/northvale-fractional_and_opaque.png",
+      "source_path": "wheel-diagnostic/northvale-fractional_and_opaque.png",
+      "size_bytes": 213144,
+      "sha256": "ac086e24f68f2f91a591284d53d1dc441e52402c22402e6edcba0b628fe30a7a",
+      "source_sha256": "ac086e24f68f2f91a591284d53d1dc441e52402c22402e6edcba0b628fe30a7a",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 410,
+        "height": 330,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/northvale-fractional_highres_coverage.png",
+      "source_path": "wheel-diagnostic/northvale-fractional_highres_coverage.png",
+      "size_bytes": 213144,
+      "sha256": "13486dfae66b74810446e79d1d3f06e5fb3c8545dfb477aa262a38093dc51336",
+      "source_sha256": "13486dfae66b74810446e79d1d3f06e5fb3c8545dfb477aa262a38093dc51336",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 410,
+        "height": 330,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/northvale-frame260-dark.png",
+      "source_path": "wheel-diagnostic/northvale-frame260-dark.png",
+      "size_bytes": 2414324,
+      "sha256": "efab98d612c74227451cd615bdb05b094dd788bcdb13114ec108da6320e44ce9",
+      "source_sha256": "efab98d612c74227451cd615bdb05b094dd788bcdb13114ec108da6320e44ce9",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 1920,
+        "height": 1080,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/northvale-frame260-without-hero.png",
+      "source_path": "wheel-diagnostic/northvale-frame260-without-hero.png",
+      "size_bytes": 2318394,
+      "sha256": "e6b57599aa7f49e4794d467941614bad7501d679ae1c0e34603e07faf92b79b5",
+      "source_sha256": "e6b57599aa7f49e4794d467941614bad7501d679ae1c0e34603e07faf92b79b5",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 1920,
+        "height": 1080,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/northvale-frame260.png",
+      "source_path": "wheel-diagnostic/northvale-frame260.png",
+      "size_bytes": 2505441,
+      "sha256": "624ab2945c6f7d47af3a57e4beb09b70bd98a598b314a45a31e9993f86ab7376",
+      "source_sha256": "624ab2945c6f7d47af3a57e4beb09b70bd98a598b314a45a31e9993f86ab7376",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 1920,
+        "height": 1080,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/northvale-geometric_right_wheel.png",
+      "source_path": "wheel-diagnostic/northvale-geometric_right_wheel.png",
+      "size_bytes": 215064,
+      "sha256": "f382c4d7185263572bfef150727ac981bde0a373e0f49511d68e392fc843409b",
+      "source_sha256": "f382c4d7185263572bfef150727ac981bde0a373e0f49511d68e392fc843409b",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 410,
+        "height": 330,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/northvale-original-dark-bicycle.png",
+      "source_path": "wheel-diagnostic/northvale-original-dark-bicycle.png",
+      "size_bytes": 147076,
+      "sha256": "9d07029fdcd714360c820f2c6bd2402a707fe5fb9b2302a18f7a1a03cf287c48",
+      "source_sha256": "9d07029fdcd714360c820f2c6bd2402a707fe5fb9b2302a18f7a1a03cf287c48",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "width": 900,
+        "height": 620,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/northvale-original_binary.png",
+      "source_path": "wheel-diagnostic/northvale-original_binary.png",
+      "size_bytes": 192437,
+      "sha256": "aa2050019e850d5bfdad8c30583401c0820a34dcbb81d4850022949ac2644f66",
+      "source_sha256": "aa2050019e850d5bfdad8c30583401c0820a34dcbb81d4850022949ac2644f66",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 410,
+        "height": 330,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/northvale-right-wheel.png",
+      "source_path": "wheel-diagnostic/northvale-right-wheel.png",
+      "size_bytes": 215686,
+      "sha256": "6376167a3fe13d3f31b1b0cccadb3a6c8bf05003961a1284f05d1ffe80131c74",
+      "source_sha256": "6376167a3fe13d3f31b1b0cccadb3a6c8bf05003961a1284f05d1ffe80131c74",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 410,
+        "height": 330,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/voltcrate-below3.png",
+      "source_path": "wheel-diagnostic/voltcrate-below3.png",
+      "size_bytes": 2898864,
+      "sha256": "59212d0f704a803f7d8a2d485ca0e003ca660dc77405135ea29db94da219e4ce",
+      "source_sha256": "59212d0f704a803f7d8a2d485ca0e003ca660dc77405135ea29db94da219e4ce",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 1920,
+        "height": 1080,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/voltcrate-fractional_and_opaque.png",
+      "source_path": "wheel-diagnostic/voltcrate-fractional_and_opaque.png",
+      "size_bytes": 219645,
+      "sha256": "4b6c6b1df7af59ae03c2a3d4457783277652ce6407ba784d01b0280d7a63af67",
+      "source_sha256": "4b6c6b1df7af59ae03c2a3d4457783277652ce6407ba784d01b0280d7a63af67",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 410,
+        "height": 330,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/voltcrate-fractional_highres_coverage.png",
+      "source_path": "wheel-diagnostic/voltcrate-fractional_highres_coverage.png",
+      "size_bytes": 219651,
+      "sha256": "aff27d750b340c7e59df717d5973ec08977ff54f75cf659d7309726f5a2127be",
+      "source_sha256": "aff27d750b340c7e59df717d5973ec08977ff54f75cf659d7309726f5a2127be",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 410,
+        "height": 330,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/voltcrate-frame260-dark.png",
+      "source_path": "wheel-diagnostic/voltcrate-frame260-dark.png",
+      "size_bytes": 2811294,
+      "sha256": "e55fee7c591ae9db61bfc18f59232fa3cd724e26b581bb011646e8ae1daa40a3",
+      "source_sha256": "e55fee7c591ae9db61bfc18f59232fa3cd724e26b581bb011646e8ae1daa40a3",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 1920,
+        "height": 1080,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/voltcrate-frame260-without-hero.png",
+      "source_path": "wheel-diagnostic/voltcrate-frame260-without-hero.png",
+      "size_bytes": 2749695,
+      "sha256": "e078cec64aa03214adc2c4b9f8a710bda69d1a28b818d6e65847eb61556f5a46",
+      "source_sha256": "e078cec64aa03214adc2c4b9f8a710bda69d1a28b818d6e65847eb61556f5a46",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 1920,
+        "height": 1080,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/voltcrate-frame260.png",
+      "source_path": "wheel-diagnostic/voltcrate-frame260.png",
+      "size_bytes": 2899640,
+      "sha256": "bbaaa61897ce0c8e649db296b00f9e983e7102e66a41a7c800b59ced16a06067",
+      "source_sha256": "bbaaa61897ce0c8e649db296b00f9e983e7102e66a41a7c800b59ced16a06067",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 1920,
+        "height": 1080,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/voltcrate-geometric_right_wheel.png",
+      "source_path": "wheel-diagnostic/voltcrate-geometric_right_wheel.png",
+      "size_bytes": 221604,
+      "sha256": "795fdd6d13c92cb2c4494ba5a06ab4d3baf574a98532c7936fa809a9d8fa18e1",
+      "source_sha256": "795fdd6d13c92cb2c4494ba5a06ab4d3baf574a98532c7936fa809a9d8fa18e1",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 410,
+        "height": 330,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/voltcrate-original-dark-bicycle.png",
+      "source_path": "wheel-diagnostic/voltcrate-original-dark-bicycle.png",
+      "size_bytes": 134904,
+      "sha256": "af27562ac8b8add3917cf33e217a006b8c8145caad30050a83522b410b280661",
+      "source_sha256": "af27562ac8b8add3917cf33e217a006b8c8145caad30050a83522b410b280661",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGBA",
+        "width": 900,
+        "height": 620,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/voltcrate-original_binary.png",
+      "source_path": "wheel-diagnostic/voltcrate-original_binary.png",
+      "size_bytes": 198730,
+      "sha256": "edf5b00c44a0557dd74efe129720663444d64d1e8f71929fd0bb659d72f488ac",
+      "source_sha256": "edf5b00c44a0557dd74efe129720663444d64d1e8f71929fd0bb659d72f488ac",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 410,
+        "height": 330,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "wheel-diagnostic/voltcrate-right-wheel.png",
+      "source_path": "wheel-diagnostic/voltcrate-right-wheel.png",
+      "size_bytes": 222196,
+      "sha256": "48ef9be9035bb7ef1fe0b539907efa4d9f2d3a554cc64feb9f5bcaacdd4c330a",
+      "source_sha256": "48ef9be9035bb7ef1fe0b539907efa4d9f2d3a554cc64feb9f5bcaacdd4c330a",
+      "byte_identical": true,
+      "image": {
+        "format": "PNG",
+        "mode": "RGB",
+        "width": 410,
+        "height": 330,
+        "decode": "passed"
+      }
+    },
+    {
+      "path": "source-audit.md",
+      "source_path": "source-audit.md",
+      "size_bytes": 5135,
+      "sha256": "f761c3ab825c6f2706f6659c3aa3b5ac736b5cdd92bb46dd4ab7721e687dbb50",
+      "source_sha256": "f761c3ab825c6f2706f6659c3aa3b5ac736b5cdd92bb46dd4ab7721e687dbb50",
+      "byte_identical": true
+    },
+    {
+      "path": "source-audit.json",
+      "source_path": "source-audit.json",
+      "size_bytes": 112660,
+      "sha256": "0ea26b9bf485dac93301ca0681f848cde9b1e5c01db483a9d2336f7ee116eda7",
+      "source_sha256": "0ea26b9bf485dac93301ca0681f848cde9b1e5c01db483a9d2336f7ee116eda7",
+      "byte_identical": true
+    },
+    {
+      "path": "matrix_runner.py.txt",
+      "source_path": "matrix_runner.py",
+      "size_bytes": 16181,
+      "sha256": "260f6d52a25d30190d4db9cfbb4fcbd7b52f5ea7e75cad9ec76e052d83efee30",
+      "source_sha256": "260f6d52a25d30190d4db9cfbb4fcbd7b52f5ea7e75cad9ec76e052d83efee30",
+      "byte_identical": true
+    }
+  ],
+  "copied_file_count": 96,
+  "copied_size_bytes": 24142409,
+  "omitted_caches": [
+    {
+      "source_path": "wheel-diagnostic/northvale-fractional_and_opaque.npy",
+      "size_bytes": 2073728,
+      "sha256": "d84df5bd8f8fdbcc2fdf8d1e51a6c896a45bcba7e5a0ba74c6c4a716a9ab7967",
+      "reason": "Recomputable full-frame Boolean mask cache; matching diagnostic PNGs and measurement results retained."
+    },
+    {
+      "source_path": "wheel-diagnostic/northvale-fractional_highres_coverage.npy",
+      "size_bytes": 2073728,
+      "sha256": "4939715d4f66f985681e3244d5a16340396662bebc32db441b9af0c0c8e0d543",
+      "reason": "Recomputable full-frame Boolean mask cache; matching diagnostic PNGs and measurement results retained."
+    },
+    {
+      "source_path": "wheel-diagnostic/northvale-geometric_right_wheel.npy",
+      "size_bytes": 2073728,
+      "sha256": "e8c0512e1ee32449ead0dbe9719d9b4b9e972c114e0133bce998c6087c6eb220",
+      "reason": "Recomputable full-frame Boolean mask cache; matching diagnostic PNGs and measurement results retained."
+    },
+    {
+      "source_path": "wheel-diagnostic/northvale-original_binary.npy",
+      "size_bytes": 2073728,
+      "sha256": "df520e9271a6d045a9a79fa2d039929136bf86146e539fbb0a56602aca0de128",
+      "reason": "Recomputable full-frame Boolean mask cache; matching diagnostic PNGs and measurement results retained."
+    },
+    {
+      "source_path": "wheel-diagnostic/voltcrate-fractional_and_opaque.npy",
+      "size_bytes": 2073728,
+      "sha256": "0973941f709bc3e92d148f5f202a8606958edde1ce5018935d16c726a25ee945",
+      "reason": "Recomputable full-frame Boolean mask cache; matching diagnostic PNGs and measurement results retained."
+    },
+    {
+      "source_path": "wheel-diagnostic/voltcrate-fractional_highres_coverage.npy",
+      "size_bytes": 2073728,
+      "sha256": "2f98411b94e77c92ebf94e5c353b2fccc995b690d06d078dff8ee8c69e3cc18d",
+      "reason": "Recomputable full-frame Boolean mask cache; matching diagnostic PNGs and measurement results retained."
+    },
+    {
+      "source_path": "wheel-diagnostic/voltcrate-geometric_right_wheel.npy",
+      "size_bytes": 2073728,
+      "sha256": "03515f5cf401aaaf7c5be09d8acd2d07c9170afd41b99a2d25f3eeb44e38623b",
+      "reason": "Recomputable full-frame Boolean mask cache; matching diagnostic PNGs and measurement results retained."
+    },
+    {
+      "source_path": "wheel-diagnostic/voltcrate-original_binary.npy",
+      "size_bytes": 2073728,
+      "sha256": "f022482e74d4407b4d6ec8a7e1bc8bf657b93875bfc5765b402ac4d27c897cf7",
+      "reason": "Recomputable full-frame Boolean mask cache; matching diagnostic PNGs and measurement results retained."
+    }
+  ],
+  "omitted_size_bytes": 16589824,
+  "generated_files": [
+    {
+      "path": "README.md",
+      "size_bytes": 7045,
+      "sha256": "c1fe17b23f0f70e5dc24ec5889372af70525fa0325afeb43df47747ed90839ae"
+    }
+  ],
+  "checks": {
+    "all_copies_byte_identical": true,
+    "all_text_files_utf8_decoded": 76,
+    "all_json_files_parsed": 29,
+    "all_pngs_fully_decoded": 20,
+    "original_full_test_directories_preserved": true,
+    "production_to_final_test_only_changes": [
+      "skills/direct-mental-world-motion/tests/test_documentary_readability.py"
+    ],
+    "working_sources_match_final_171_file_inventory": true,
+    "historical_final_audit_modified": false,
+    "runner_sha256": "260f6d52a25d30190d4db9cfbb4fcbd7b52f5ea7e75cad9ec76e052d83efee30",
+    "runner_extension_preserves_source_inventory": true,
+    "git_staged_diff_check": {
+      "exit_code": 2,
+      "stdout": "validation/documentary-integration/acceptance-followup/source-audit.md:51: new blank line at EOF.\nvalidation/documentary-integration/acceptance-followup/tests-final/motion-timing.stdout.log:280: new blank line at EOF.\nvalidation/documentary-integration/acceptance-followup/tests/motion-timing.stdout.log:280: new blank line at EOF.\nvalidation/documentary-integration/acceptance-followup/tests/motion-unittest.stderr.log:285: trailing whitespace.\n+test_native_cutout_bicycle_wheels_have_visible_contrast (test_documentary_readability.DocumentaryReadabilityTests.test_native_cutout_bicycle_wheels_have_visible_contrast) ... \n",
+      "stderr": "",
+      "disposition": "Preserve original audited capture bytes; four whitespace advisories retained, not repaired or presented as passing."
+    }
+  },
+  "matrices": [
+    {
+      "directory": "tests",
+      "tested_commit": "ef835317a3e65ee88c55944c544ddb236df2d65c",
+      "started_at_utc": "2026-12-08T11:10:56+00:00",
+      "finished_at_utc": "2026-12-08T11:34:39+00:00",
+      "passed": false,
+      "totals": {
+        "unittest_count": 684,
+        "custom_check_count": 143,
+        "skipped": 0,
+        "metadata_checks": 2,
+        "failures": 2,
+        "errors": 0,
+        "expected_failures": 0,
+        "unexpected_successes": 0,
+        "reported_test_and_check_count": 827,
+        "non_skipped_test_and_check_count": 827
+      },
+      "unchanged_sources_during_run": 171,
+      "summary_sha256": "8083e637860f0dc85ae39b4bce26255231673e6f92f0042df36124b55b78917b",
+      "raw_log_hashes_and_reparsed_counts": "passed",
+      "per_group_json_consistency": "passed"
+    },
+    {
+      "directory": "tests-final",
+      "tested_commit": "4cc25f7403ac6aecc3c409d32125167e3f87f1e7",
+      "started_at_utc": "2026-12-08T11:41:10+00:00",
+      "finished_at_utc": "2026-12-08T12:06:12+00:00",
+      "passed": true,
+      "totals": {
+        "unittest_count": 684,
+        "custom_check_count": 143,
+        "skipped": 0,
+        "metadata_checks": 2,
+        "failures": 0,
+        "errors": 0,
+        "expected_failures": 0,
+        "unexpected_successes": 0,
+        "reported_test_and_check_count": 827,
+        "non_skipped_test_and_check_count": 827
+      },
+      "unchanged_sources_during_run": 171,
+      "summary_sha256": "b9b34b456986fbfb3cd34e221cffb51d66f73a699ed6a473b47079a106ad9f3b",
+      "raw_log_hashes_and_reparsed_counts": "passed",
+      "per_group_json_consistency": "passed"
+    }
+  ],
+  "source_audit": {
+    "completed_utc": "2026-12-08 11:10:48 UTC",
+    "status": "passed",
+    "counts": {
+      "current_root_licenses": 10,
+      "pinned_source_files": 31,
+      "verified_cc0_payloads": 109,
+      "catalog_fonts": 4,
+      "tests": 10
+    },
+    "json_sha256": "0ea26b9bf485dac93301ca0681f848cde9b1e5c01db483a9d2336f7ee116eda7",
+    "markdown_sha256": "f761c3ab825c6f2706f6659c3aa3b5ac736b5cdd92bb46dd4ab7721e687dbb50"
+  },
+  "limits": [
+    "This package preserves test and source evidence; it does not establish continuous film playback, listening or artistic acceptance.",
+    "Eight recomputable NumPy masks are omitted with hashes; every diagnostic PNG and report is preserved unchanged.",
+    "The focused corrected-test.json uses the final authored ellipse; measurements.json preserves earlier diagnostic masks with different pixel counts.",
+    "Original absolute sandbox paths in logs and runner metadata are historical provenance and are not guaranteed to exist elsewhere.",
+    "The manifest does not hash itself. SHA256SUMS authenticates this manifest and every other packaged file except SHA256SUMS itself."
+  ]
+}

@@ -1,0 +1,2515 @@
+{
+  "schema": "documentary-source-audit/1",
+  "started_utc": "2026-12-08 11:06:20 UTC",
+  "completed_utc": "2026-12-08 11:10:48 UTC",
+  "repository": "stanselorm-art/mental-world-directors",
+  "local_commit": "ef835317a3e65ee88c55944c544ddb236df2d65c",
+  "branch": "documentary-integration",
+  "scope": "Fresh GitHub root-license reads on current default branches, fresh pinned Git-tree availability checks of recorded adopted sources, local sound/font/notice integrity checks. No new source material or asset adopted.",
+  "source_notes": {
+    "path": "SOURCE_NOTES.md",
+    "size_bytes": 42796,
+    "sha256": "ebda55db0643c5d6a480d10fef066a09fec1e801e485722124ce47b7bdabcd8c",
+    "git_blob_sha1": "f8b95eeedb6318e549e99a89d6685e1c1732a33b"
+  },
+  "repositories": [
+    {
+      "repo": "kajisho5/ffmpeg-skill",
+      "pinned_revision": "7d7c17b031631308c8a0aaefbd5b3e3211b62930",
+      "license": {
+        "repo": "kajisho5/ffmpeg-skill",
+        "local": "third_party/licenses/kajisho5-ffmpeg-skill-LICENSE.txt",
+        "declared_license": "MIT",
+        "url": "https://api.github.com/repos/kajisho5/ffmpeg-skill/contents/LICENSE",
+        "size_bytes": 1065,
+        "sha256": "7522b29e4d6e90f2a8fab15f07d224b1064c70692a872be9996ac1a88cf474e9",
+        "git_blob_sha1": "6d76d5f6cce41e74b6cebdbf013faddf3abb1afe",
+        "retained_sha256": "7522b29e4d6e90f2a8fab15f07d224b1064c70692a872be9996ac1a88cf474e9",
+        "matches_retained": true
+      },
+      "tree_api_url": "https://api.github.com/repos/kajisho5/ffmpeg-skill/git/trees/7d7c17b031631308c8a0aaefbd5b3e3211b62930?recursive=1",
+      "tree_sha": "7d7c17b031631308c8a0aaefbd5b3e3211b62930",
+      "tree_truncated": false,
+      "tree_entry_count": 710,
+      "pinned_license_matches_current": true,
+      "source_files": [
+        {
+          "path": "references/workflow.md",
+          "git_blob_sha1": "3fae071af45cee95d6997683090115c58ca559f3",
+          "size_bytes": 11565,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/kajisho5/ffmpeg-skill/blob/7d7c17b031631308c8a0aaefbd5b3e3211b62930/references/workflow.md"
+        },
+        {
+          "path": "docs/contract.md",
+          "git_blob_sha1": "ad90d236cf53dc0598d90dec8f3f8e0bc2e0185b",
+          "size_bytes": 184351,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/kajisho5/ffmpeg-skill/blob/7d7c17b031631308c8a0aaefbd5b3e3211b62930/docs/contract.md"
+        }
+      ]
+    },
+    {
+      "repo": "Barty-Bart/motion-graphics",
+      "pinned_revision": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "license": {
+        "repo": "Barty-Bart/motion-graphics",
+        "local": "third_party/licenses/Barty-Bart-motion-graphics-LICENSE.txt",
+        "declared_license": "MIT plus OFL/ISC component declarations",
+        "url": "https://api.github.com/repos/Barty-Bart/motion-graphics/contents/LICENSE",
+        "size_bytes": 1260,
+        "sha256": "40a5f89f85b8345b3af943b0e2d28dc7199ff83ddf9d905cded0abcc38431672",
+        "git_blob_sha1": "5088d7b73eda8bdf7acdefe02a5d31e82bbfe495",
+        "retained_sha256": "40a5f89f85b8345b3af943b0e2d28dc7199ff83ddf9d905cded0abcc38431672",
+        "matches_retained": true
+      },
+      "tree_api_url": "https://api.github.com/repos/Barty-Bart/motion-graphics/git/trees/3d83d987d658601d8a1269eb691622bdcd427335?recursive=1",
+      "tree_sha": "3d83d987d658601d8a1269eb691622bdcd427335",
+      "tree_truncated": false,
+      "tree_entry_count": 190,
+      "pinned_license_matches_current": true,
+      "source_files": [
+        {
+          "path": "skills/motion-broll/SKILL.md",
+          "git_blob_sha1": "f3b78dda340ba4753e7714517920ab1e83aab7f5",
+          "size_bytes": 8941,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/Barty-Bart/motion-graphics/blob/3d83d987d658601d8a1269eb691622bdcd427335/skills/motion-broll/SKILL.md"
+        },
+        {
+          "path": "skills/motion-broll/reference/engine-api.md",
+          "git_blob_sha1": "c67dec128e631f810debeecf9ffd9b16410d90a1",
+          "size_bytes": 5994,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/Barty-Bart/motion-graphics/blob/3d83d987d658601d8a1269eb691622bdcd427335/skills/motion-broll/reference/engine-api.md"
+        }
+      ]
+    },
+    {
+      "repo": "CloudAI-X/threejs-skills",
+      "pinned_revision": "0e181866f095b5f06d005133876e926515390d95",
+      "license": {
+        "repo": "CloudAI-X/threejs-skills",
+        "local": "third_party/licenses/CloudAI-X-threejs-skills-LICENSE.txt",
+        "declared_license": "MIT",
+        "url": "https://api.github.com/repos/CloudAI-X/threejs-skills/contents/LICENSE",
+        "size_bytes": 1066,
+        "sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+        "git_blob_sha1": "a8252c8e6798c6867144edbfb5bbd8df80743d00",
+        "retained_sha256": "d26f12fa1a0e03fd5aa4d3cbf05262a9f1c684672d0864abac78b3bbb12b268c",
+        "matches_retained": true
+      },
+      "tree_api_url": "https://api.github.com/repos/CloudAI-X/threejs-skills/git/trees/0e181866f095b5f06d005133876e926515390d95?recursive=1",
+      "tree_sha": "0e181866f095b5f06d005133876e926515390d95",
+      "tree_truncated": false,
+      "tree_entry_count": 29,
+      "pinned_license_matches_current": true,
+      "source_files": [
+        {
+          "path": "skills/threejs-fundamentals/SKILL.md",
+          "git_blob_sha1": "85c223750c222dc91edd2c08383a6b3f7e7b85fe",
+          "size_bytes": 23598,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/CloudAI-X/threejs-skills/blob/0e181866f095b5f06d005133876e926515390d95/skills/threejs-fundamentals/SKILL.md"
+        },
+        {
+          "path": "skills/threejs-textures/SKILL.md",
+          "git_blob_sha1": "dd12ee9f94300c6674bae586288e5d7c030b8ef0",
+          "size_bytes": 22589,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/CloudAI-X/threejs-skills/blob/0e181866f095b5f06d005133876e926515390d95/skills/threejs-textures/SKILL.md"
+        },
+        {
+          "path": "skills/threejs-postprocessing/SKILL.md",
+          "git_blob_sha1": "9e45adb56a967090d3a83a13e1e6b8b2a824cd28",
+          "size_bytes": 27097,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/CloudAI-X/threejs-skills/blob/0e181866f095b5f06d005133876e926515390d95/skills/threejs-postprocessing/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repo": "heygen-com/hyperframes",
+      "pinned_revision": "c328763ae0f2a1eac694273d1e92cd7d3062bbe6",
+      "license": {
+        "repo": "heygen-com/hyperframes",
+        "local": "third_party/licenses/HeyGen-hyperframes-LICENSE.txt",
+        "declared_license": "Apache-2.0",
+        "url": "https://api.github.com/repos/heygen-com/hyperframes/contents/LICENSE",
+        "size_bytes": 10763,
+        "sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+        "git_blob_sha1": "ae06b37e1c5116ccfaa615ac25ec1aabf5658d8c",
+        "retained_sha256": "4259155fb06f127687ee7b0a8a3682d45132db0f2da26cbc0b7a2d1e796436b8",
+        "matches_retained": true
+      },
+      "tree_api_url": "https://api.github.com/repos/heygen-com/hyperframes/git/trees/c328763ae0f2a1eac694273d1e92cd7d3062bbe6?recursive=1",
+      "tree_sha": "c328763ae0f2a1eac694273d1e92cd7d3062bbe6",
+      "tree_truncated": false,
+      "tree_entry_count": 13019,
+      "pinned_license_matches_current": true,
+      "source_files": [
+        {
+          "path": "packages/cli/package.json",
+          "git_blob_sha1": "2be0b9dd53746a619e51a807262710348545df89",
+          "size_bytes": 3073,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/packages/cli/package.json"
+        },
+        {
+          "path": "docs/guides/rendering.mdx",
+          "git_blob_sha1": "ba1d2394b2d8a8247a98ce68ed6b3cc79ee9a7f1",
+          "size_bytes": 24861,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/docs/guides/rendering.mdx"
+        },
+        {
+          "path": "skills/hyperframes/references/runtimes.md",
+          "git_blob_sha1": "03a46a199f1872c7fb84a89dab9902a4428105f6",
+          "size_bytes": 4415,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/skills/hyperframes/references/runtimes.md"
+        },
+        {
+          "path": "packages/core/src/runtime/adapters/seek-dispatch.ts",
+          "git_blob_sha1": "c9604a558de09a61624b9f4b06229e80ac122428",
+          "size_bytes": 7349,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/packages/core/src/runtime/adapters/seek-dispatch.ts"
+        },
+        {
+          "path": "registry/blocks/data-chart/data-chart.html",
+          "git_blob_sha1": "328576615db0588f77202adf791595a59acdee3c",
+          "size_bytes": 13870,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/registry/blocks/data-chart/data-chart.html"
+        },
+        {
+          "path": "skills/hyperframes/references/captions.md",
+          "git_blob_sha1": "a26bf33693276d5044c09fc33e72b462638ced74",
+          "size_bytes": 5075,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/skills/hyperframes/references/captions.md"
+        }
+      ]
+    },
+    {
+      "repo": "iart-ai/motion-skills",
+      "pinned_revision": "e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f",
+      "license": {
+        "repo": "iart-ai/motion-skills",
+        "local": "third_party/licenses/iart-motion-skills-LICENSE.txt",
+        "declared_license": "MIT",
+        "url": "https://api.github.com/repos/iart-ai/motion-skills/contents/LICENSE",
+        "size_bytes": 1064,
+        "sha256": "33d6cd35a20903b5e968a76a1e584a7aeae2c83e3e58ea58ecc50b889b83e668",
+        "git_blob_sha1": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+        "retained_sha256": "33d6cd35a20903b5e968a76a1e584a7aeae2c83e3e58ea58ecc50b889b83e668",
+        "matches_retained": true
+      },
+      "tree_api_url": "https://api.github.com/repos/iart-ai/motion-skills/git/trees/e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f?recursive=1",
+      "tree_sha": "e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f",
+      "tree_truncated": false,
+      "tree_entry_count": 12,
+      "pinned_license_matches_current": true,
+      "source_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "eb4179796a45778e4d21369bd75718b05ced47e2",
+          "size_bytes": 8306,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/motion-skills/blob/e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f/README.md"
+        },
+        {
+          "path": "tools/verify/README.md",
+          "git_blob_sha1": "3b0a78352725fab6bba6f4969abe4f29ef6f5487",
+          "size_bytes": 2028,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/motion-skills/blob/e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f/tools/verify/README.md"
+        },
+        {
+          "path": "tools/verify/seek-shot.sh",
+          "git_blob_sha1": "2020ad13d269aa5b41708ee02d7eabc40b9c3a2d",
+          "size_bytes": 1095,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/motion-skills/blob/e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f/tools/verify/seek-shot.sh"
+        },
+        {
+          "path": "tools/verify/contact-sheet.sh",
+          "git_blob_sha1": "d0032c4d920b8e3369898bb754f96c8ed8afe0d9",
+          "size_bytes": 851,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/motion-skills/blob/e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f/tools/verify/contact-sheet.sh"
+        },
+        {
+          "path": "tools/verify/probe-mp4.sh",
+          "git_blob_sha1": "5e9d0b3ea4ed5cf8d3471ea2f9c6159276a09273",
+          "size_bytes": 1514,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/motion-skills/blob/e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f/tools/verify/probe-mp4.sh"
+        }
+      ]
+    },
+    {
+      "repo": "iart-ai/kinetic-typography-skills",
+      "pinned_revision": "2b79c81230c6647a344844f9ed53b6fa07f3f1f9",
+      "license": {
+        "repo": "iart-ai/kinetic-typography-skills",
+        "local": "third_party/licenses/iart-kinetic-typography-skills-LICENSE.txt",
+        "declared_license": "MIT",
+        "url": "https://api.github.com/repos/iart-ai/kinetic-typography-skills/contents/LICENSE",
+        "size_bytes": 1064,
+        "sha256": "33d6cd35a20903b5e968a76a1e584a7aeae2c83e3e58ea58ecc50b889b83e668",
+        "git_blob_sha1": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+        "retained_sha256": "33d6cd35a20903b5e968a76a1e584a7aeae2c83e3e58ea58ecc50b889b83e668",
+        "matches_retained": true
+      },
+      "tree_api_url": "https://api.github.com/repos/iart-ai/kinetic-typography-skills/git/trees/2b79c81230c6647a344844f9ed53b6fa07f3f1f9?recursive=1",
+      "tree_sha": "2b79c81230c6647a344844f9ed53b6fa07f3f1f9",
+      "tree_truncated": false,
+      "tree_entry_count": 18,
+      "pinned_license_matches_current": true,
+      "source_files": [
+        {
+          "path": "skills/kinetic-typography/SKILL.md",
+          "git_blob_sha1": "b9608fee2fcfe6c2eae9c9c7517c01923123af61",
+          "size_bytes": 7793,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/kinetic-typography-skills/blob/2b79c81230c6647a344844f9ed53b6fa07f3f1f9/skills/kinetic-typography/SKILL.md"
+        },
+        {
+          "path": "skills/kinetic-typography/references/reveal-recipes.md",
+          "git_blob_sha1": "b7368c831358bda6cfbe0a7a843b51318a09232b",
+          "size_bytes": 7224,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/kinetic-typography-skills/blob/2b79c81230c6647a344844f9ed53b6fa07f3f1f9/skills/kinetic-typography/references/reveal-recipes.md"
+        }
+      ]
+    },
+    {
+      "repo": "iart-ai/data-animation-skills",
+      "pinned_revision": "6570c0c4fbc9daa8d7ac1f1163a890352344206b",
+      "license": {
+        "repo": "iart-ai/data-animation-skills",
+        "local": "third_party/licenses/iart-data-animation-skills-LICENSE.txt",
+        "declared_license": "MIT",
+        "url": "https://api.github.com/repos/iart-ai/data-animation-skills/contents/LICENSE",
+        "size_bytes": 1064,
+        "sha256": "33d6cd35a20903b5e968a76a1e584a7aeae2c83e3e58ea58ecc50b889b83e668",
+        "git_blob_sha1": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+        "retained_sha256": "33d6cd35a20903b5e968a76a1e584a7aeae2c83e3e58ea58ecc50b889b83e668",
+        "matches_retained": true
+      },
+      "tree_api_url": "https://api.github.com/repos/iart-ai/data-animation-skills/git/trees/6570c0c4fbc9daa8d7ac1f1163a890352344206b?recursive=1",
+      "tree_sha": "6570c0c4fbc9daa8d7ac1f1163a890352344206b",
+      "tree_truncated": false,
+      "tree_entry_count": 30,
+      "pinned_license_matches_current": true,
+      "source_files": [
+        {
+          "path": "skills/chart-animation/references/data-pipeline.md",
+          "git_blob_sha1": "d499e50d313215292239bd5c87ffe9a23a19e6e0",
+          "size_bytes": 7528,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/data-animation-skills/blob/6570c0c4fbc9daa8d7ac1f1163a890352344206b/skills/chart-animation/references/data-pipeline.md"
+        },
+        {
+          "path": "skills/animated-infographic/SKILL.md",
+          "git_blob_sha1": "2668695d48331ddba3bc98e18bae6fcff27fa1ea",
+          "size_bytes": 10710,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/data-animation-skills/blob/6570c0c4fbc9daa8d7ac1f1163a890352344206b/skills/animated-infographic/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repo": "iart-ai/motion-design-skills",
+      "pinned_revision": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+      "license": {
+        "repo": "iart-ai/motion-design-skills",
+        "local": "third_party/licenses/iart-motion-design-skills-LICENSE.txt",
+        "declared_license": "MIT",
+        "url": "https://api.github.com/repos/iart-ai/motion-design-skills/contents/LICENSE",
+        "size_bytes": 1064,
+        "sha256": "33d6cd35a20903b5e968a76a1e584a7aeae2c83e3e58ea58ecc50b889b83e668",
+        "git_blob_sha1": "a61b911146037f2ef312f67e9b45de6c99b7f870",
+        "retained_sha256": "33d6cd35a20903b5e968a76a1e584a7aeae2c83e3e58ea58ecc50b889b83e668",
+        "matches_retained": true
+      },
+      "tree_api_url": "https://api.github.com/repos/iart-ai/motion-design-skills/git/trees/b85e50c4cef5ff17aa2187a10d49d2dae9226c74?recursive=1",
+      "tree_sha": "b85e50c4cef5ff17aa2187a10d49d2dae9226c74",
+      "tree_truncated": false,
+      "tree_entry_count": 69,
+      "pinned_license_matches_current": true,
+      "source_files": [
+        {
+          "path": "skills/animation-principles/references/easing-curves.md",
+          "git_blob_sha1": "84834be6ab67d861d48d4ed9a52b9e58c34ac59e",
+          "size_bytes": 5317,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/motion-design-skills/blob/b85e50c4cef5ff17aa2187a10d49d2dae9226c74/skills/animation-principles/references/easing-curves.md"
+        },
+        {
+          "path": "skills/shot-composition/references/camera-and-grids.md",
+          "git_blob_sha1": "c2a386520beead0cc933ea98392887aab5318355",
+          "size_bytes": 6264,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/motion-design-skills/blob/b85e50c4cef5ff17aa2187a10d49d2dae9226c74/skills/shot-composition/references/camera-and-grids.md"
+        },
+        {
+          "path": "skills/motion-background/SKILL.md",
+          "git_blob_sha1": "b7877556134136ca2e06d5261c058f5a6d592231",
+          "size_bytes": 11954,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/iart-ai/motion-design-skills/blob/b85e50c4cef5ff17aa2187a10d49d2dae9226c74/skills/motion-background/SKILL.md"
+        }
+      ]
+    },
+    {
+      "repo": "openai/whisper",
+      "pinned_revision": "86098128c0b4f24f0e2aa2994de830614b474227",
+      "license": {
+        "repo": "openai/whisper",
+        "local": "third_party/licenses/openai-whisper-LICENSE.txt",
+        "declared_license": "MIT",
+        "url": "https://api.github.com/repos/openai/whisper/contents/LICENSE",
+        "size_bytes": 1063,
+        "sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+        "git_blob_sha1": "d25552598bb9c5400612159ed4bab92ce12a5ce5",
+        "retained_sha256": "b5d65a59060e68c4ff940e1eddfa6f94b2d68fdf58ed7f4dd57721c997e35e9d",
+        "matches_retained": true
+      },
+      "tree_api_url": "https://api.github.com/repos/openai/whisper/git/trees/86098128c0b4f24f0e2aa2994de830614b474227?recursive=1",
+      "tree_sha": "86098128c0b4f24f0e2aa2994de830614b474227",
+      "tree_truncated": false,
+      "tree_entry_count": 53,
+      "pinned_license_matches_current": true,
+      "source_files": [
+        {
+          "path": "README.md",
+          "git_blob_sha1": "196b48f62d3b6f0b77bac2b7dbc2df5e4cfb070b",
+          "size_bytes": 8246,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/README.md"
+        },
+        {
+          "path": "whisper/transcribe.py",
+          "git_blob_sha1": "56b29fbc888dd607c464ca90c427cf633b24f147",
+          "size_bytes": 30375,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/whisper/transcribe.py"
+        },
+        {
+          "path": "whisper/__init__.py",
+          "git_blob_sha1": "f284ec0453b2c5efb025963f6a56a5dc404f78a7",
+          "size_bytes": 7432,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/openai/whisper/blob/86098128c0b4f24f0e2aa2994de830614b474227/whisper/__init__.py"
+        }
+      ]
+    },
+    {
+      "repo": "vyralcontent/content-skills",
+      "pinned_revision": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+      "license": {
+        "repo": "vyralcontent/content-skills",
+        "local": "third_party/licenses/vyralcontent-content-skills-LICENSE.txt",
+        "declared_license": "MIT",
+        "url": "https://api.github.com/repos/vyralcontent/content-skills/contents/LICENSE",
+        "size_bytes": 1062,
+        "sha256": "be8811056fcb4e42ffc633e7d6a81d24891b08df063e58178128c5061257265d",
+        "git_blob_sha1": "b65efd44b80ba60a24f78cfdec0bf90b827bdc53",
+        "retained_sha256": "be8811056fcb4e42ffc633e7d6a81d24891b08df063e58178128c5061257265d",
+        "matches_retained": true
+      },
+      "tree_api_url": "https://api.github.com/repos/vyralcontent/content-skills/git/trees/349e495d97029a3e6303a7510e3f39c73f36d8fe?recursive=1",
+      "tree_sha": "349e495d97029a3e6303a7510e3f39c73f36d8fe",
+      "tree_truncated": false,
+      "tree_entry_count": 107,
+      "pinned_license_matches_current": true,
+      "source_files": [
+        {
+          "path": "skills/viral-short-form/references/hooks.md",
+          "git_blob_sha1": "26c5bff2163d964249033eede0450f3ef731a03c",
+          "size_bytes": 4413,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-short-form/references/hooks.md"
+        },
+        {
+          "path": "skills/viral-short-form/references/retention.md",
+          "git_blob_sha1": "4a58f3f0749859a306badbe55b601db0fd3d5356",
+          "size_bytes": 4079,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-short-form/references/retention.md"
+        },
+        {
+          "path": "skills/viral-youtube-shorts/references/shorts-to-longform-funnel.md",
+          "git_blob_sha1": "430d05b6f9bcea60ffb60fcda5d4543616ec9772",
+          "size_bytes": 5429,
+          "exists": true,
+          "type": "blob",
+          "url": "https://github.com/vyralcontent/content-skills/blob/349e495d97029a3e6303a7510e3f39c73f36d8fe/skills/viral-youtube-shorts/references/shorts-to-longform-funnel.md"
+        }
+      ]
+    }
+  ],
+  "approved_relocations": {
+    "recorded_approval_path": "SOURCE_NOTES.md",
+    "recorded_approval_text_present": true,
+    "fresh_readme": {
+      "url": "https://api.github.com/repos/iart-ai/motion-skills/contents/README.md?ref=e8ba1f4eb2bcca3d1639d7545b9cd2bcfe4a3c6f",
+      "size_bytes": 8306,
+      "sha256": "f81311fa9d529664b3f8caae9ca5d2b5b290dc6b100b03245d33826f303b05c9",
+      "git_blob_sha1": "eb4179796a45778e4d21369bd75718b05ced47e2",
+      "official_links_present": {
+        "iart-ai/kinetic-typography-skills": true,
+        "iart-ai/data-animation-skills": true,
+        "iart-ai/motion-design-skills": true
+      }
+    },
+    "approval_scope": "Existing authorization is recorded in SOURCE_NOTES.md. This audit confirms official links and each separately retained licence; it does not invent or renew an approval."
+  },
+  "sounds": {
+    "inventory": {
+      "path": "assets/sfx/cc0/inventory.json",
+      "size_bytes": 206667,
+      "sha256": "d3b7c056c4d274a1d2c1cb76075c153e603b1322fa2e066f0f0e563696c21f15",
+      "git_blob_sha1": "f08ff71a1f3a8e621b3eb9d5da29d41ee1ec20fb"
+    },
+    "count": 109,
+    "total_bytes": 2381752,
+    "upstream_directory": "skills/sound-effects/sfx/",
+    "upstream_revision": "3d83d987d658601d8a1269eb691622bdcd427335",
+    "notice": {
+      "url": "https://api.github.com/repos/Barty-Bart/motion-graphics/contents/skills/sound-effects/LICENSES.md?ref=3d83d987d658601d8a1269eb691622bdcd427335",
+      "size_bytes": 19850,
+      "sha256": "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7",
+      "git_blob_sha1": "a0088cdeddcb1b90bb65fb199cd308e752fdefd3",
+      "matches_retained": true,
+      "local_path": "assets/sfx/cc0/LICENSES.md",
+      "matches_pinned_tree": true
+    },
+    "manifest": {
+      "url": "https://api.github.com/repos/Barty-Bart/motion-graphics/contents/skills/sound-effects/sfx/manifest.json?ref=3d83d987d658601d8a1269eb691622bdcd427335",
+      "size_bytes": 68552,
+      "sha256": "9b6620e6f3dceed41699669ee55f0353ffae0b65dadea51d545f72d44d71bc47",
+      "git_blob_sha1": "05fbbbd98601d6fe1fd78d5be0e2b3f80ab3f32a",
+      "matches_recorded_blob": true,
+      "matches_fresh_tree": true,
+      "selected_local_cc0_count": 109,
+      "local_path_set_matches": true
+    },
+    "assets": [
+      {
+        "path": "assets/sfx/cc0/ambience/fs-329533-room-tone-in-an-apartment-livi.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ambience/fs-329533-room-tone-in-an-apartment-livi.ogg",
+        "git_blob_sha1": "aa2f3a906e2f9de543ef72bfe7430b6573a2d126",
+        "sha256": "f43ca0744dfe39a0697a0c891cccbcb38504a07ffe225ea4301f3586b9eef786",
+        "size_bytes": 144788,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ambience/fs-329569-roomtone-bedroom-yew.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ambience/fs-329569-roomtone-bedroom-yew.ogg",
+        "git_blob_sha1": "8a95cf27cac491025acc804eca7ec9b97866c10c",
+        "sha256": "7fd91a16809038f6d6ec4d4812376b771296717b5beab94108b72ad35c4d928c",
+        "size_bytes": 170176,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ambience/fs-426767-apartment-room-tone-wav.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ambience/fs-426767-apartment-room-tone-wav.ogg",
+        "git_blob_sha1": "c10315fe079aa437954b02ecb9b8db85dfa80eff",
+        "sha256": "ef77f82b969af2ce90cfdda45536a50e228fc2699e2894e97a59939a325c14e4",
+        "size_bytes": 171086,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/click/fs788933.ogg",
+        "upstream_path": "skills/sound-effects/sfx/click/fs788933.ogg",
+        "git_blob_sha1": "38797c03a6f5195cd7a7a8df66dc35ddc92f48fb",
+        "sha256": "158ca75cea50d9e6f56372cb6eeb5e3e490f9ea8e4bbc672210b7608d6c6ce2d",
+        "size_bytes": 5247,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/click/kenney-interface-click-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/click/kenney-interface-click-001.ogg",
+        "git_blob_sha1": "5047018dd1be84a6d1eece8cee2aa6eba38b3f9e",
+        "sha256": "2dada4dfa34e6c47a37599f1f94c8f77b6223d34e803ced0ac84e6f25cbf0431",
+        "size_bytes": 4581,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/click/kenney-interface-select-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/click/kenney-interface-select-001.ogg",
+        "git_blob_sha1": "fadc849a28e2e2b6258365776af8ac8b2701086f",
+        "sha256": "5bd946a0d6c9dc4ce634e01cee62fa16efa14e395330490cc3e9ed3f40fc389f",
+        "size_bytes": 4229,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/click/kenney-interface-select-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/click/kenney-interface-select-002.ogg",
+        "git_blob_sha1": "8874d1228ee1718b8e35d8f0691c90d15bcda9bb",
+        "sha256": "86ad11d2e773b4af0facbca7497159c6686d25aed630e2f0341ee245c7020d1e",
+        "size_bytes": 4250,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/click/kenney-interface-select-003.ogg",
+        "upstream_path": "skills/sound-effects/sfx/click/kenney-interface-select-003.ogg",
+        "git_blob_sha1": "e745cbc71448bb16fe44f99a7bb74957bc44980d",
+        "sha256": "e90be30e8c6ad62c2f4be2abbb8a79fa71c7802da9468825054f913c6b43a271",
+        "size_bytes": 5997,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/click/kenney-interface-tick-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/click/kenney-interface-tick-001.ogg",
+        "git_blob_sha1": "5d20f77bbc436f96d361417d0852ba8287269059",
+        "sha256": "9db66ab935963d8a28923ee9fbc144180f90d2a74abed077e310b4b39074dd75",
+        "size_bytes": 3877,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/click/kenney-interface-toggle-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/click/kenney-interface-toggle-001.ogg",
+        "git_blob_sha1": "cdfaa6a98897c5ea3d97a768106a86e64a0fe182",
+        "sha256": "356c0fee41e0709e5224d1594cd2ef01acc75a2d2dff600132927ec1c905342c",
+        "size_bytes": 4832,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/click/kenney-interface-toggle-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/click/kenney-interface-toggle-002.ogg",
+        "git_blob_sha1": "6d9ebb60a55465e58115642144da084396d4202d",
+        "sha256": "a55d9466441ce140dc80d56fe7292b804fd127e91bddea9b04d85ebf9b4e42a0",
+        "size_bytes": 4727,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ding/fs-349504-triangle-open-04.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ding/fs-349504-triangle-open-04.ogg",
+        "git_blob_sha1": "4fd791a6c791a88d1dc39e9ed2727b3452317b1f",
+        "sha256": "0845b985edbfd8f4a294da75228135bef9193a2f168bbed6b85d2a9cf054f9e7",
+        "size_bytes": 30968,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ding/fs-571513-soft-notifications-bell-ding-d.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ding/fs-571513-soft-notifications-bell-ding-d.ogg",
+        "git_blob_sha1": "8145c742bda84eb3ad7bfb2f4e4733bee182d243",
+        "sha256": "2743f4d7e09aa57f5933fe5edcef07fd2cd8754dc56595a0275d230ffab3946f",
+        "size_bytes": 14581,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ding/fs-634690-lil-pip.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ding/fs-634690-lil-pip.ogg",
+        "git_blob_sha1": "dc1a9c5ed14348ad47b7116043ad00d0884d8c33",
+        "sha256": "1135bcdf76ef278938943ea2496336e6be586c2b19a9c652076d75fe21196362",
+        "size_bytes": 5168,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ding/kenney-interface-bong-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ding/kenney-interface-bong-001.ogg",
+        "git_blob_sha1": "6339ed594eb555011a0676071dc58f8a40b29e5f",
+        "sha256": "d4a54f3741e1ee1d3639350cf6cc7f1692f7222fdc01d0e70aacf3854d4e7e76",
+        "size_bytes": 4450,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ding/kenney-interface-confirmation-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ding/kenney-interface-confirmation-001.ogg",
+        "git_blob_sha1": "7ffa450b4cc9942f6f2bffb503fffc429c7176d0",
+        "sha256": "111b82177bc58f2dd7d60625d2686f4d057c18b0dcc09c94514939c46234071e",
+        "size_bytes": 4797,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ding/kenney-interface-confirmation-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ding/kenney-interface-confirmation-002.ogg",
+        "git_blob_sha1": "71a2b6b8c9f1d7dd20aa7f44c435f38ba8131b46",
+        "sha256": "713179bb07c6706cbe2808f70a785dfc31f4d0e721dcfb9b25df82c970fdb5cf",
+        "size_bytes": 7494,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ding/kenney-interface-confirmation-003.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ding/kenney-interface-confirmation-003.ogg",
+        "git_blob_sha1": "aa43349395dfcf86d84090a5e6fd551313b30a26",
+        "sha256": "4859ebeeb85c6c387833d70c0b350058b337dcfc32019d8ddb7e08a86d513558",
+        "size_bytes": 5863,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ding/kenney-interface-glass-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ding/kenney-interface-glass-001.ogg",
+        "git_blob_sha1": "221f1643d900f60920c47199a5e87ce89f03ad4b",
+        "sha256": "7bf0c217bea6a8481409620a0961b2009433f6b91f8570a00989b10996d2ded4",
+        "size_bytes": 5425,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ding/kenney-interface-glass-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ding/kenney-interface-glass-002.ogg",
+        "git_blob_sha1": "db261745481042e88883f5ce9333af6d2935118c",
+        "sha256": "f9faacfc0a2cd5d96e01c7a0e8f8de4cad35a2cd402f2c96dbd769a88fada560",
+        "size_bytes": 4554,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/glitch/fs-144546-touchs-wav.ogg",
+        "upstream_path": "skills/sound-effects/sfx/glitch/fs-144546-touchs-wav.ogg",
+        "git_blob_sha1": "3110696ab899b877f0b74819459a42423341bc5a",
+        "sha256": "a3fef6b45c51ffbfb2c48fb5402342330b773af43eb9feba369bc5afc2b16d55",
+        "size_bytes": 85886,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/glitch/fs-339521-vhs-rewind-forward-and-eject.ogg",
+        "upstream_path": "skills/sound-effects/sfx/glitch/fs-339521-vhs-rewind-forward-and-eject.ogg",
+        "git_blob_sha1": "0db8f8b9031a4c9b32e481b9cde9c9b37a4d0b02",
+        "sha256": "ce3a427db68b8f009c1891b59f7d140be6723dcf24cf508d4e01ac45ea900304",
+        "size_bytes": 35806,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/glitch/fs-402451-fast-forward.ogg",
+        "upstream_path": "skills/sound-effects/sfx/glitch/fs-402451-fast-forward.ogg",
+        "git_blob_sha1": "88eead4cdd1b46d033706f4b586bf2961fdfe91f",
+        "sha256": "f65d78be4b4a3626d0f9e3ece277d858417698df5758c3c56af4abbf04cbfb04",
+        "size_bytes": 50205,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/glitch/kenney-interface-glitch-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/glitch/kenney-interface-glitch-002.ogg",
+        "git_blob_sha1": "0f73eeb8c9b5813db03ba4240bad9a0fdb2939c5",
+        "sha256": "5b68a27d455b98aab0367514269b4da572827902759b73854a379fbc795757f8",
+        "size_bytes": 4140,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/glitch/kenney-sci-computernoise-000.ogg",
+        "upstream_path": "skills/sound-effects/sfx/glitch/kenney-sci-computernoise-000.ogg",
+        "git_blob_sha1": "024ffd8694777726b302730b92023a4194e7cd7c",
+        "sha256": "c460d6b8594b43b5d3771ad48c2967ccf7e6d2307ed59d56639be0bbb4fbc7c2",
+        "size_bytes": 41609,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/glitch/kenney-sci-computernoise-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/glitch/kenney-sci-computernoise-001.ogg",
+        "git_blob_sha1": "5c83f63ab5e6a02b6833b72f56d94ae96e425df3",
+        "sha256": "22fbbb3545e72b30fd9cae8080e851f930b6a54120b84e5dad657d3b9967d777",
+        "size_bytes": 43275,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/glitch/kenney-sci-computernoise-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/glitch/kenney-sci-computernoise-002.ogg",
+        "git_blob_sha1": "996f5d4c9ae592564a49bc5adcfce10a4a1ff0bb",
+        "sha256": "a5bfc923a5f405b064c9bd8a306ddd6ee7128ba543a362b5978ad464e0148198",
+        "size_bytes": 46090,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/fs-177242-cinematic-impact.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/fs-177242-cinematic-impact.ogg",
+        "git_blob_sha1": "dbca66d32828aefaedab07b102d59bf995c31313",
+        "sha256": "374f5c6c54992e29340eae57b40a40d665d33fa8da622321d7a0b73c76ec3515",
+        "size_bytes": 55152,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/fs-222517-dramatic-hit.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/fs-222517-dramatic-hit.ogg",
+        "git_blob_sha1": "0a3a98d9bb6ba5a635dc2d844c19e7b891c7086e",
+        "sha256": "83e7e5223d345e247f19338b9344f43b5dfe5cfcc0bf8dcf512dd71445e4dd9c",
+        "size_bytes": 32394,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/fs-347561-micheal-bay-hit.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/fs-347561-micheal-bay-hit.ogg",
+        "git_blob_sha1": "43a2f6b088a6fe64158cede34f10efcebaa3f303",
+        "sha256": "be7e7f75970a463cefbddb76ad5bb5bf6291ed912d886f072c9b3d6388f597d5",
+        "size_bytes": 53096,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/fs524817.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/fs524817.ogg",
+        "git_blob_sha1": "90b421ca878afa2d561ff75dec187cfd69b76e3a",
+        "sha256": "b9fae6c4e21f6a7cb51063fea25c15e4cc9991952145142358da667afc912ac0",
+        "size_bytes": 12178,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/fs745291.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/fs745291.ogg",
+        "git_blob_sha1": "687e164f7c424a63f2e54cd20e43146f5a5d269d",
+        "sha256": "b324b06b97be640331606d335b8cdfbded9741baa138e4dfadf9b093bab3a528",
+        "size_bytes": 8255,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/kenney-impact-impactpunch-heavy-000.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/kenney-impact-impactpunch-heavy-000.ogg",
+        "git_blob_sha1": "c3b91bfea178d75f781065625cd1c0d81107f06c",
+        "sha256": "0e29a484700c0eab6223cf7ff3e22fbd430f9efc521516bf7a9be0b592df0379",
+        "size_bytes": 8062,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/kenney-impact-impactpunch-heavy-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/kenney-impact-impactpunch-heavy-001.ogg",
+        "git_blob_sha1": "3b476067c0b42374ef141d1ce31e055afd2132ae",
+        "sha256": "5f21d3ec0524339430ef5950a96dd4eef7befd39d61bf0fc7147b5b301f0a339",
+        "size_bytes": 7377,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/kenney-impact-impactsoft-heavy-000.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/kenney-impact-impactsoft-heavy-000.ogg",
+        "git_blob_sha1": "352730fbfb688da86a5b68c5bf2e2384271207bc",
+        "sha256": "15c8af2d9c64a2b57e3294f12bcee685f65e5f27dcaf7d1411b81d7b4fccd021",
+        "size_bytes": 6506,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/kenney-impact-impactsoft-heavy-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/kenney-impact-impactsoft-heavy-001.ogg",
+        "git_blob_sha1": "ef3cf6e9c71491f80d8cf4b2c32366bcf59f463c",
+        "sha256": "9b00f2dde516a7dd93906bfb8e2baffa9a507ec74a3279ab7601be3b4e6d4b6e",
+        "size_bytes": 6770,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/kenney-sci-lowfrequency-explosion-000.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/kenney-sci-lowfrequency-explosion-000.ogg",
+        "git_blob_sha1": "87a9cc2c00cef0df9285671a51e97ba24bcde470",
+        "sha256": "3aac38610c1b53e9e35d0a346b959759c7203de8cc450b8a0b8332a70fc1d5c2",
+        "size_bytes": 14011,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/impact/kenney-sci-lowfrequency-explosion-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/impact/kenney-sci-lowfrequency-explosion-001.ogg",
+        "git_blob_sha1": "d1e93d4455138e05994d5332371b0312826d02bb",
+        "sha256": "430496e3ad263b0b1479ef271235c577ea6685a07eaa47fc67641acc0eec995b",
+        "size_bytes": 9178,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/kit/click.ogg",
+        "upstream_path": "skills/sound-effects/sfx/kit/click.ogg",
+        "git_blob_sha1": "41f64d23132b899c665315c01a173e634027d59e",
+        "sha256": "092c399d65c104856b60b489f400939828112f60e08df2a0af92d2aa22eb940a",
+        "size_bytes": 6288,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/kit/impact.ogg",
+        "upstream_path": "skills/sound-effects/sfx/kit/impact.ogg",
+        "git_blob_sha1": "1a70e0a635f2fcb53a75098d1f462144e1881b9b",
+        "sha256": "122c88861ce3ee60f701a4cf8d526d86f7bb55010e618089d0d7ebbc7c3abdfd",
+        "size_bytes": 5606,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/kit/pop.ogg",
+        "upstream_path": "skills/sound-effects/sfx/kit/pop.ogg",
+        "git_blob_sha1": "0dc11f2743afc636e5bfc115f7ec797e532395bd",
+        "sha256": "aaccb740ee19515ec7f11e6002da20d4089ff3d31cfe2ccf26ad12daaf377068",
+        "size_bytes": 4812,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/kit/riser.ogg",
+        "upstream_path": "skills/sound-effects/sfx/kit/riser.ogg",
+        "git_blob_sha1": "2c89646dbe82bd2b8c4e1e5d4fa1c85544c65a05",
+        "sha256": "22fb67a53f8335427e523531ad80720c9fbb963b70d1fff5112e095c0dd91e01",
+        "size_bytes": 17180,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/kit/tick.ogg",
+        "upstream_path": "skills/sound-effects/sfx/kit/tick.ogg",
+        "git_blob_sha1": "ed9d2a5f962b609e40cd199ea82e1aef8f2db924",
+        "sha256": "7f832454b8a49e95237bfe40a81da20d82b00a2074e8789393fa6a0b75678cff",
+        "size_bytes": 4016,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/kit/whoosh.ogg",
+        "upstream_path": "skills/sound-effects/sfx/kit/whoosh.ogg",
+        "git_blob_sha1": "bb987f3e626b13600cb5c2395c52f135b5b7b249",
+        "sha256": "1a9e7021641074ddd157af0a81a727a0f5260c7fcf26b97b7a88da36c96fdc8c",
+        "size_bytes": 10571,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/fs-258269-mouth-pop.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/fs-258269-mouth-pop.ogg",
+        "git_blob_sha1": "269f5784c0187e5221a8752cc2040fbb02e7a2cf",
+        "sha256": "1833370e9af7c5ea1072d4addcf89d8a610b13ed814bc23d1429c9f64d22afdf",
+        "size_bytes": 7982,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/fs-447910-plop.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/fs-447910-plop.ogg",
+        "git_blob_sha1": "fda1ba261e7303e150915bd7ebb008448351e7ca",
+        "sha256": "9da33408ec0919ed09bf000d5cd44f8b2881e6a52480ff256827ee3c0fd9cbbd",
+        "size_bytes": 6039,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/fs-467951-ui-button-click.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/fs-467951-ui-button-click.ogg",
+        "git_blob_sha1": "4b11803b762c629cc1021bd98a0eb24bd546bf57",
+        "sha256": "1a64ab1985f5a067b98f55b242be43fb3bf062ea345e5107335eb51520a5beb2",
+        "size_bytes": 4776,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/fs-514833-user-interface-menu-sounds-wav.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/fs-514833-user-interface-menu-sounds-wav.ogg",
+        "git_blob_sha1": "4022b94c4388653f5528674019ee2f824302b410",
+        "sha256": "a742d02acf4f25566bcce2c88a3512ab38323b9720a0722eff35e7c728c6c329",
+        "size_bytes": 18109,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/fs-824189-pop-in-sfx.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/fs-824189-pop-in-sfx.ogg",
+        "git_blob_sha1": "9388203281aeafd2b747e36a9fbaba315efcb3b6",
+        "sha256": "5807f8fc52bd799bec333697bb3a09d770c7ba8d56556d0723d3410d5fb56d3e",
+        "size_bytes": 7620,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/fs202230.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/fs202230.ogg",
+        "git_blob_sha1": "98132d218e38ecc2b51cc862426af3a7d5ea67c6",
+        "sha256": "0151c6d3810009ccb83300833956c2e8d17c9a36909c845c6065e40b215d97f2",
+        "size_bytes": 5494,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/fs323738.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/fs323738.ogg",
+        "git_blob_sha1": "b865b65bbb9e989eedcf9efbf47503621232214a",
+        "sha256": "adcd15c148f4ffffa94649d15bff5f184263680ad4dc94b53e174912a18e1431",
+        "size_bytes": 4821,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/fs527522.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/fs527522.ogg",
+        "git_blob_sha1": "c47cb438dceddfaebe764d42ee197e2354d15ac1",
+        "sha256": "62df63b3a841686b4282f40070b6f79aefdb36459c5e16ac3254e688424e4512",
+        "size_bytes": 4787,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/kenney-interface-drop-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/kenney-interface-drop-001.ogg",
+        "git_blob_sha1": "dba78bd63aa489f575f0d07921baff7e31ee9de7",
+        "sha256": "08140a7af9d9cc779f1c452e59d01b41762c66baeeba5229632dee61b5a10035",
+        "size_bytes": 4797,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/kenney-interface-drop-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/kenney-interface-drop-002.ogg",
+        "git_blob_sha1": "648a16ed90dffe9bdf0becd52c29e34c0fc866b1",
+        "sha256": "75a63540731b13d17a79b653b184200beaf8dbef8e5495889cfecd1abe2d705b",
+        "size_bytes": 5067,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/kenney-interface-drop-003.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/kenney-interface-drop-003.ogg",
+        "git_blob_sha1": "31f7148166e660c7caf8e52d296be026cfbb80dc",
+        "sha256": "382a7ea19405f410c8c7273731ea96599371ef93b2050484b4771c7fdc111040",
+        "size_bytes": 4986,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/kenney-interface-maximize-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/kenney-interface-maximize-001.ogg",
+        "git_blob_sha1": "06c03867a3ee8ee2a8d4330abb3f388f4037cb62",
+        "sha256": "9ba1b09d09405e07aa7a1a5cecca8ceec936e8e6399f53d31691f67534551bab",
+        "size_bytes": 6400,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/kenney-interface-maximize-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/kenney-interface-maximize-002.ogg",
+        "git_blob_sha1": "4ff80dbb8d19853b8580152105e6e84a62e0a035",
+        "sha256": "7474e58c8105caccaf1fbe20907c9d1b0f684cc04749dd174a3b9d8ac5ba95cc",
+        "size_bytes": 5148,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/kenney-interface-pluck-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/kenney-interface-pluck-001.ogg",
+        "git_blob_sha1": "1eef69ae7e38001373c4859952db0d03da8bebae",
+        "sha256": "b33fe09929922956aae31ec6e191303e09437636e90cb10237090972bafb595f",
+        "size_bytes": 4806,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/pop/kenney-interface-pluck-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/pop/kenney-interface-pluck-002.ogg",
+        "git_blob_sha1": "12bb6998898f5900bfe6fb20bc1953fd60635894",
+        "sha256": "f4b79f58a2dbd6bbbb1e790c8bc2e93ee64eaa7a8dfbe794c364c1c5ecf0c7b6",
+        "size_bytes": 5004,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/fs-174363-rewind.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/fs-174363-rewind.ogg",
+        "git_blob_sha1": "ef9129634941055eb37dd4bb587ac0a7fe810bff",
+        "sha256": "d70d273421dbf6fcb329bb7860b25e6bd7bcdcbd10776181db3e59da1afcb8b5",
+        "size_bytes": 90604,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/fs-396160-scary-hits-risers-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/fs-396160-scary-hits-risers-002.ogg",
+        "git_blob_sha1": "01b8c3bc52df940301921aa2162f0ed11ec723c5",
+        "sha256": "7104221aec4d6e92a561c8bb01c2eff3acbd1d69320b6380e3ca9baaeac97964",
+        "size_bytes": 90973,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/fs-396161-scary-hits-risers-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/fs-396161-scary-hits-risers-001.ogg",
+        "git_blob_sha1": "97cef0adf776fcbcb027314a5555f61d1f514dac",
+        "sha256": "b771fed01012714ef72da44721abf9a94a9699af32e5bc93db65333052d078c4",
+        "size_bytes": 90382,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/fs-464250-echo-chromatic-riser-wav.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/fs-464250-echo-chromatic-riser-wav.ogg",
+        "git_blob_sha1": "fcfe063c44eff4f159c7d9b7189b4370226338b7",
+        "sha256": "58212f609ad7b3dccd8a88262146d2a9e72cbe0ad3d9e2660590365292fe0f9f",
+        "size_bytes": 91713,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/fs-685256-riser-sound-effect-short-wav.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/fs-685256-riser-sound-effect-short-wav.ogg",
+        "git_blob_sha1": "53d4d4a3fe25798b0e8d38013a94c57533c139aa",
+        "sha256": "405d8d18c8f74e4eba0647a9c68f3c38969a17e79be53d742af37c62c50f3e89",
+        "size_bytes": 32712,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/fs867126.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/fs867126.ogg",
+        "git_blob_sha1": "14abddd070637ff2997c678b065b29190651bb65",
+        "sha256": "2add2dc3a7b832a3aa134d41dbff71ee45e56f335dc8ae9e6bf49e809f049c44",
+        "size_bytes": 39935,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/kenney-digital-phaserup1.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/kenney-digital-phaserup1.ogg",
+        "git_blob_sha1": "64fda873236f93daaa947f68892729f75f4da185",
+        "sha256": "46f483f17c747cef10692b666cac2207bcf33e22d5499d6c449960d2f5ea7170",
+        "size_bytes": 9670,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/kenney-digital-phaserup2.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/kenney-digital-phaserup2.ogg",
+        "git_blob_sha1": "f605e2788a1fae2ae3ed68982d81cbfeed966500",
+        "sha256": "5857b0086333fab9b8ed2b683cfa2f2dafe8e177177a5841f94314ebac454d4b",
+        "size_bytes": 8647,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/kenney-digital-phaserup3.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/kenney-digital-phaserup3.ogg",
+        "git_blob_sha1": "d6a08c335a048a2ca4abc8938dafcff12c729565",
+        "sha256": "7726e373cf1bb4a1016d5e6f81aa67fc5047f3887fe9ff72350d84087285b9f8",
+        "size_bytes": 9551,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/kenney-digital-powerup1.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/kenney-digital-powerup1.ogg",
+        "git_blob_sha1": "d2c40feab5058ac6492339c32fed7909cf2aa0d3",
+        "sha256": "d8b5ee27a8d81af6b45fff4cfcfc9834923bbda925dee00490d9fa519590269d",
+        "size_bytes": 10712,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/kenney-digital-powerup2.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/kenney-digital-powerup2.ogg",
+        "git_blob_sha1": "5e0f344300166c5595e848f8961c793800f5704a",
+        "sha256": "1f09faaa9206479b427176e5c054345f6fa88a2a9fdf8be91538e80d2c714e7b",
+        "size_bytes": 4937,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/riser/kenney-digital-powerup3.ogg",
+        "upstream_path": "skills/sound-effects/sfx/riser/kenney-digital-powerup3.ogg",
+        "git_blob_sha1": "cc8cab626013dec6feffdfd1941a488e31e2d610",
+        "sha256": "8f1ec3fcafd67d2e6f7e4a47ab6aaffb3b01f4e65942803fff977836272d504a",
+        "size_bytes": 9803,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/tick/fs384187.ogg",
+        "upstream_path": "skills/sound-effects/sfx/tick/fs384187.ogg",
+        "git_blob_sha1": "25be9305cccf51bdca5983083baf50e052ce4a08",
+        "sha256": "6deb301035f7a8cc055d892219a506dbb423ed6cf216598cae49546ed420d7d1",
+        "size_bytes": 5867,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/tick/fs528561.ogg",
+        "upstream_path": "skills/sound-effects/sfx/tick/fs528561.ogg",
+        "git_blob_sha1": "8fa1715c2100e87ebec95ac017badf18f0e198a1",
+        "sha256": "38526c0acaf627d311ab5c043ebb8cfef4b0919d9ea3418b5796108cfc605230",
+        "size_bytes": 4451,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/tick/fs721514.ogg",
+        "upstream_path": "skills/sound-effects/sfx/tick/fs721514.ogg",
+        "git_blob_sha1": "5ebc046f8a7b6a917ecee6edb78d7553ed210ef1",
+        "sha256": "44b595a9ab477e969dd6399b0de0ae0ef3baa9c01a049fcb26beb762d1ba4a93",
+        "size_bytes": 4072,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/fs-683096-woosh.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/fs-683096-woosh.ogg",
+        "git_blob_sha1": "92d972fbd019793e8f34d708c899e3178478256d",
+        "sha256": "4c421d54f8211a8094e2bcfd332c84c6860e094e4235cffd239cd0c351208e16",
+        "size_bytes": 21666,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/fs-702773-swipe-wav.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/fs-702773-swipe-wav.ogg",
+        "git_blob_sha1": "a0630a23c3d7c92634296ce7db1c7425d44ef994",
+        "sha256": "630af78bda741cd12745fe0c055074b347d00a561e6200656f9f2e5b8e246698",
+        "size_bytes": 18250,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/fs-786514-swoosh-v2.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/fs-786514-swoosh-v2.ogg",
+        "git_blob_sha1": "9f2968328b60cd437a17dd5f36ff3959024fbb68",
+        "sha256": "7652326c21bc767dae3491474e8548f9a989c9eba7b42dd4ddc8f3f1d749b91c",
+        "size_bytes": 4518,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/fs-816262-broomstick-whoosh-3-quiet-okm1.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/fs-816262-broomstick-whoosh-3-quiet-okm1.ogg",
+        "git_blob_sha1": "92c70996f99f1203cd06196f9d4c81cddaf93ae9",
+        "sha256": "a3eb75614b94d8c07685ce05867724af5a0e7ccb9c58517c6791007ec12ad0f5",
+        "size_bytes": 6884,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/fs-850347-swipe-various.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/fs-850347-swipe-various.ogg",
+        "git_blob_sha1": "1027f103fc9cee834420449a971ebe272230b1bb",
+        "sha256": "c6537c3390cf2e2259318341d0e74e79c9c595c6a67a6524c613923d0d173992",
+        "size_bytes": 44108,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/fs-856168-cyberpunk-glitch-hologram-tran.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/fs-856168-cyberpunk-glitch-hologram-tran.ogg",
+        "git_blob_sha1": "81601d130b75b8b2767e80f3727f411cd46a60cc",
+        "sha256": "7d1259974df6b16a37ad8717b38267e0fbf4c73e20ae0eb2f239b9e9903248c0",
+        "size_bytes": 37924,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/kenney-interface-maximize-005.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/kenney-interface-maximize-005.ogg",
+        "git_blob_sha1": "18e6b25859cc91792fa01a9b0de215d1978ad26a",
+        "sha256": "7bb0ccc4d3da18df270c40bd7b659a0501397a126eb531f4700af6b0d84a2835",
+        "size_bytes": 9334,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/kenney-interface-maximize-006.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/kenney-interface-maximize-006.ogg",
+        "git_blob_sha1": "4ef9cd85d5480aaef228f1e606ca18bd6d0f8b34",
+        "sha256": "e71cb7bea4f83a2b674215e7b79663dff23e5967c996e8ba4b3a32d41e02235d",
+        "size_bytes": 5465,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/kenney-interface-minimize-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/kenney-interface-minimize-001.ogg",
+        "git_blob_sha1": "bdfd89973d19a1bbe2e362f6c27c66bce2c7209f",
+        "sha256": "95580ad817d8bc232b0ece21c29e11496c54d7f47c6665cc496d99c1e27908bd",
+        "size_bytes": 6425,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/kenney-interface-minimize-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/kenney-interface-minimize-002.ogg",
+        "git_blob_sha1": "5afb575248934f0ae88b481e4213126b5bf881cb",
+        "sha256": "c27b8fcde987b91fee3202298acef91815bf61db5ce64767821b54f2bb4883c5",
+        "size_bytes": 5411,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/kenney-interface-scroll-001.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/kenney-interface-scroll-001.ogg",
+        "git_blob_sha1": "893d49dfb219908dd44df6457ed889c79f3282b3",
+        "sha256": "bdbcc2ea8a6ad7a1b60ebadf6c5cc857304a4fc9f03a98f8c096a199738a933f",
+        "size_bytes": 14046,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/transition/kenney-interface-scroll-002.ogg",
+        "upstream_path": "skills/sound-effects/sfx/transition/kenney-interface-scroll-002.ogg",
+        "git_blob_sha1": "a1e18b5405f544ec89402fe24e95b79c59605ca5",
+        "sha256": "eccf0bfae9c6ff7c2ab5ba67d4e6fb63ee2b270614cdb9566fa3e29877af486e",
+        "size_bytes": 11642,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/typing/fs-323432-typing.ogg",
+        "upstream_path": "skills/sound-effects/sfx/typing/fs-323432-typing.ogg",
+        "git_blob_sha1": "3a13e8855621d168b3f25f73fbce0a1af17f986e",
+        "sha256": "fca8597cbe2b45ef969ee1ed72be89e0324406c2a3d5b2386a8960edb8ffc650",
+        "size_bytes": 61078,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/typing/fs-416777-digital-typing-wav.ogg",
+        "upstream_path": "skills/sound-effects/sfx/typing/fs-416777-digital-typing-wav.ogg",
+        "git_blob_sha1": "ab86f2e73fe922a3b211c81429ecae20135f3649",
+        "sha256": "b816df0aa9883726d3afb0b0b29430446a982180e10f6ed75e5d4932cdba0136",
+        "size_bytes": 18236,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/typing/fs-447909-keyboard-typing.ogg",
+        "upstream_path": "skills/sound-effects/sfx/typing/fs-447909-keyboard-typing.ogg",
+        "git_blob_sha1": "9c3e272b4a5fbde47c8510b33975c4e2b36d6adc",
+        "sha256": "cedc80acbe29b897956cab7e7c98fb237753480acee3933346ed6f997b7627ea",
+        "size_bytes": 49484,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/typing/fs-511418-data-reveal-sound.ogg",
+        "upstream_path": "skills/sound-effects/sfx/typing/fs-511418-data-reveal-sound.ogg",
+        "git_blob_sha1": "219233020674701bccae6b562510a3f8356d2c89",
+        "sha256": "9bc1338b079901ea1f7b3a9b593fbcc8e7371d97e8b6bbfa7cb792c1cd0dfb91",
+        "size_bytes": 44671,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/typing/fs-79388-keyboard-typing-wav.ogg",
+        "upstream_path": "skills/sound-effects/sfx/typing/fs-79388-keyboard-typing-wav.ogg",
+        "git_blob_sha1": "5f52d61a5ec017b59b053320e0abce196a9b3c16",
+        "sha256": "9e1195d8108b4fa9c85fddcb91cda642744dfe1e11ce4f2f7c0b52d57b4aecf0",
+        "size_bytes": 68989,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-digital-pepsound1.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-digital-pepsound1.ogg",
+        "git_blob_sha1": "2a38dc86e165a7bcfb07229eefaa4b2b4b8d3503",
+        "sha256": "c0d1db97e02c29a90e1d24427354bce94ec65b226a3ee63bdee0edc16a7709da",
+        "size_bytes": 6187,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-digital-pepsound2.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-digital-pepsound2.ogg",
+        "git_blob_sha1": "2bd85ceb2edc354552bf68ff7a9bb9b4861f3210",
+        "sha256": "7f99fa082c010a0799f54cee45a21c8927ff6d0d95c33fe8ca82ab26ecc8cf94",
+        "size_bytes": 6238,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-digital-pepsound3.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-digital-pepsound3.ogg",
+        "git_blob_sha1": "89823dd23db31dcc20ff3ce88acba4bc418c482d",
+        "sha256": "f03e6dada943a8b2dc3d11654c794abb6cb78eb832ed4ea952c9647cf9074940",
+        "size_bytes": 6083,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-digital-threetone1.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-digital-threetone1.ogg",
+        "git_blob_sha1": "15c8a33bedd0d4566856eff72aa42510e28b9a89",
+        "sha256": "a9daeb03bd1875a626837d334081800d57be92315bb721610d721daddcd5ae64",
+        "size_bytes": 8310,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-digital-threetone2.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-digital-threetone2.ogg",
+        "git_blob_sha1": "096ca6d0d10e1ce2d60f1bb755e24adab8ee3fe3",
+        "sha256": "410dce92c8e8e60deef634203f930bbaf3f4a8bd825dc14335f5d1599d9d5dd0",
+        "size_bytes": 9425,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-digital-twotone1.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-digital-twotone1.ogg",
+        "git_blob_sha1": "7f6e2e48114ed5e534b860df657ba68e5fb72d88",
+        "sha256": "378835887205690c7733e0737e8508035197b2afbaedd07ea91ecd6f3b30f76c",
+        "size_bytes": 7003,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-digital-twotone2.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-digital-twotone2.ogg",
+        "git_blob_sha1": "f06c1d9a31f7f276cd7a679f211f688d8749c72e",
+        "sha256": "231f248bd3d5f30e46e60207809e6cc9afda434178e1651ce1d221a0c3249391",
+        "size_bytes": 7187,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-ui-rollover1.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-ui-rollover1.ogg",
+        "git_blob_sha1": "c870307f1338e8df329e084c0977aad77edd9b1f",
+        "sha256": "9e92414cf63a9de1f18130a7a60fe972988a5f678458a3360abcf17acf31eb3f",
+        "size_bytes": 7351,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-ui-rollover2.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-ui-rollover2.ogg",
+        "git_blob_sha1": "6b78aab980ec3a8e1a232b11db3c7281025b6a89",
+        "sha256": "540d914dc4bca596df50668c8603db97ebc3d9e3c1a4d1a60aa56d6ae7bc6d5f",
+        "size_bytes": 5374,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-ui-rollover3.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-ui-rollover3.ogg",
+        "git_blob_sha1": "e1113a6addc4c61886e5b53f8d1f22894054ed66",
+        "sha256": "56e51a76081240c57974472c972e4ff5816f083df1dbfeafdc7e7a644cc16052",
+        "size_bytes": 5745,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/ui-blip/kenney-ui-rollover4.ogg",
+        "upstream_path": "skills/sound-effects/sfx/ui-blip/kenney-ui-rollover4.ogg",
+        "git_blob_sha1": "61fcb427f9802fcaaa116c109c467a4008d18e48",
+        "sha256": "b301589f5d5521963e078d1f38b5dd1d02c32708301fee33c78851a99dede43b",
+        "size_bytes": 5882,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/whoosh/fs-127197-fast-simple-chop-5-aif.ogg",
+        "upstream_path": "skills/sound-effects/sfx/whoosh/fs-127197-fast-simple-chop-5-aif.ogg",
+        "git_blob_sha1": "ca0049917ea3cae75aa5f1c66e4cc4d82925543f",
+        "sha256": "ef3e2fd463fdcfda8ed0a7c2b0bb45e5a24a4bbc1c1fe9d06250654615d6ffac",
+        "size_bytes": 10562,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/whoosh/fs-169867-swoosh.ogg",
+        "upstream_path": "skills/sound-effects/sfx/whoosh/fs-169867-swoosh.ogg",
+        "git_blob_sha1": "523a8670a0d49fb69fa73d91117faa36c9766eed",
+        "sha256": "07ccb23fb559531c429aacf113b2e81000c6585a7daf0d61aea596c16cbd59e9",
+        "size_bytes": 18716,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/whoosh/fs-264777-swoosh.ogg",
+        "upstream_path": "skills/sound-effects/sfx/whoosh/fs-264777-swoosh.ogg",
+        "git_blob_sha1": "32c25026511c9cb704ed32ba0d3fe7739c4a37f2",
+        "sha256": "66a856a61cf6feba4746b9dcb121933c3944789e3566128bbd007053b8a4f402",
+        "size_bytes": 35151,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/whoosh/fs-683101-quick-woosh.ogg",
+        "upstream_path": "skills/sound-effects/sfx/whoosh/fs-683101-quick-woosh.ogg",
+        "git_blob_sha1": "35a4d91574deaeaf7b67a24517f0e492c7b25e6b",
+        "sha256": "070f08d451b5d60886505b871cda40cd718561d422e8cad560429f135e60248c",
+        "size_bytes": 8744,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/whoosh/fs393811.ogg",
+        "upstream_path": "skills/sound-effects/sfx/whoosh/fs393811.ogg",
+        "git_blob_sha1": "63b018a900de47668221c53d6efcb40958bb8aed",
+        "sha256": "c11a75cb96a451390240cdcc8c9eb28e32795f7d89c8393aad0a2fb89d5dce11",
+        "size_bytes": 5347,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/whoosh/fs810485.ogg",
+        "upstream_path": "skills/sound-effects/sfx/whoosh/fs810485.ogg",
+        "git_blob_sha1": "7b2f01cc90200511ac3b345715adaf87edf29ee9",
+        "sha256": "9dbdf9357223ab15b16cd3d6d532f2d7dc0dbc5e1c07780730feeec653798b1c",
+        "size_bytes": 15014,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      },
+      {
+        "path": "assets/sfx/cc0/whoosh/fs830856.ogg",
+        "upstream_path": "skills/sound-effects/sfx/whoosh/fs830856.ogg",
+        "git_blob_sha1": "1fc764b7d3dfe0cb28894bbac8c908f2e85db6e5",
+        "sha256": "ed77c27c3cb12b5e2a7628f72c663127283651adb06b04bd0bdb78c0563a7b33",
+        "size_bytes": 9884,
+        "checks": {
+          "sha256_matches_inventory": true,
+          "blob_matches_inventory": true,
+          "blob_matches_fresh_github_tree": true,
+          "bytes_match": true,
+          "declared_cc0_in_fresh_manifest": true,
+          "source_url_matches": true,
+          "retained_notice_has_file": true,
+          "cc0_local_permission_record": true
+        }
+      }
+    ],
+    "excluded_remote_material": "Nonbundled upstream runtime entries and restricted redistribution material remain excluded. No original provider page or remote audio was fetched.",
+    "all_passed": true
+  },
+  "fonts": {
+    "catalog": {
+      "path": "assets/fonts/catalog.json",
+      "size_bytes": 3766,
+      "sha256": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5",
+      "git_blob_sha1": "0310bffbcd08908cd29899e49974882507de2ac0"
+    },
+    "current_catalog_font_count": 4,
+    "current_catalog_fonts": [
+      {
+        "id": "yrsa-bold",
+        "license": "OFL-1.1",
+        "font": {
+          "path": "assets/fonts/Yrsa-Bold.ttf",
+          "size_bytes": 150624,
+          "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+          "git_blob_sha1": "df78accbb325c4b4090a3871d3dd248d12566b4a"
+        },
+        "notice": {
+          "path": "assets/fonts/notices/Yrsa-copyright.txt",
+          "size_bytes": 5614,
+          "sha256": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca",
+          "git_blob_sha1": "12d788a77da3a1c743c2d2ea3b2788484ff5ec0d"
+        },
+        "font_matches_catalog": true,
+        "notice_matches_catalog": true
+      },
+      {
+        "id": "lato-regular",
+        "license": "OFL-1.1",
+        "font": {
+          "path": "assets/fonts/Lato-Regular.ttf",
+          "size_bytes": 657212,
+          "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+          "git_blob_sha1": "adbfc467d2d0dd5cdf2b942e5d0cf3aab2b73c3a"
+        },
+        "notice": {
+          "path": "assets/fonts/notices/Lato-copyright.txt",
+          "size_bytes": 5157,
+          "sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+          "git_blob_sha1": "85847f22b4dcc6874ff172e02cdfc79e2773b061"
+        },
+        "font_matches_catalog": true,
+        "notice_matches_catalog": true
+      },
+      {
+        "id": "lato-bold",
+        "license": "OFL-1.1",
+        "font": {
+          "path": "assets/fonts/Lato-Bold.ttf",
+          "size_bytes": 657188,
+          "sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+          "git_blob_sha1": "ef5ae3b43e99637fe8c09fe8eafd2302df88759e"
+        },
+        "notice": {
+          "path": "assets/fonts/notices/Lato-copyright.txt",
+          "size_bytes": 5157,
+          "sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+          "git_blob_sha1": "85847f22b4dcc6874ff172e02cdfc79e2773b061"
+        },
+        "font_matches_catalog": true,
+        "notice_matches_catalog": true
+      },
+      {
+        "id": "open-sans-condensed-bold",
+        "license": "Apache-2.0",
+        "font": {
+          "path": "assets/fonts/OpenSans-CondBold.ttf",
+          "size_bytes": 264372,
+          "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+          "git_blob_sha1": "83966f21381f35a1ee69f30bd8d7a0ef954fe17b"
+        },
+        "notice": {
+          "path": "assets/fonts/notices/OpenSans-LICENSE.txt",
+          "size_bytes": 12426,
+          "sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+          "git_blob_sha1": "c631cc6fea0d54008bc1fc3d7ecd9479ec00ce86"
+        },
+        "font_matches_catalog": true,
+        "notice_matches_catalog": true
+      }
+    ],
+    "legacy_coverage": "Existing tests also verify both earlier renamed demonstration subsets and their frozen copies, giving eight inventoried font payload associations."
+  },
+  "tests": [
+    {
+      "command": "python -B -m unittest discover -s tests -p 'test_cc0_inventory.py' -v",
+      "tests_run": 3,
+      "exit_code": 0,
+      "output": "test_all_vendored_audio_has_pinned_bytes_and_license_evidence (test_cc0_inventory.CC0InventoryTests.test_all_vendored_audio_has_pinned_bytes_and_license_evidence) ... ok\ntest_core_categories_are_present_and_paper_fallback_is_explicit (test_cc0_inventory.CC0InventoryTests.test_core_categories_are_present_and_paper_fallback_is_explicit) ... ok\ntest_operational_inventory_contains_local_audio_and_no_excluded_sources (test_cc0_inventory.CC0InventoryTests.test_operational_inventory_contains_local_audio_and_no_excluded_sources) ... ok\n\n----------------------------------------------------------------------\nRan 3 tests in 0.039s\n\nOK\n",
+      "status": "fulfilled"
+    },
+    {
+      "command": "python -B -m unittest discover -s tests -p 'test_vendored_notices.py' -v",
+      "tests_run": 7,
+      "exit_code": 0,
+      "output": "test_all_109_sound_payloads_keep_their_per_file_licence_entries (test_vendored_notices.VendoredNoticeTests.test_all_109_sound_payloads_keep_their_per_file_licence_entries) ... ok\ntest_all_audited_fonts_and_notices_match_the_recorded_bytes (test_vendored_notices.VendoredNoticeTests.test_all_audited_fonts_and_notices_match_the_recorded_bytes) ... ok\ntest_all_baked_voice_sources_keep_synthesis_and_full_component_notices (test_vendored_notices.VendoredNoticeTests.test_all_baked_voice_sources_keep_synthesis_and_full_component_notices) ... ok\ntest_an_identical_font_copy_still_needs_an_explicit_notice_association (test_vendored_notices.VendoredNoticeTests.test_an_identical_font_copy_still_needs_an_explicit_notice_association) ... ok\ntest_every_retained_adoption_notice_is_complete_pinned_and_recorded (test_vendored_notices.VendoredNoticeTests.test_every_retained_adoption_notice_is_complete_pinned_and_recorded) ... ok\ntest_no_font_or_sound_copy_escapes_the_complete_notice_inventory (test_vendored_notices.VendoredNoticeTests.test_no_font_or_sound_copy_escapes_the_complete_notice_inventory) ... ok\ntest_unlisted_or_edited_font_payloads_and_notices_are_rejected (test_vendored_notices.VendoredNoticeTests.test_unlisted_or_edited_font_payloads_and_notices_are_rejected) ... ok\n\n----------------------------------------------------------------------\nRan 7 tests in 0.619s\n\nOK\n",
+      "status": "fulfilled"
+    }
+  ],
+  "prior_upgrade": {
+    "audit": {
+      "path": "validation/documentary-integration/final-audit/prior-upgrade-and-sources-audit.md",
+      "size_bytes": 19346,
+      "sha256": "8e2caae0405b3945aabb2ff312d76280af291b502829d20d7f878285db450457",
+      "git_blob_sha1": "c88e611a5c39de225a95cd91634e9cf327ea9d07"
+    },
+    "recorded_finding": "No missing section-level implementation was found in the preserved earlier Sections 1\u201315 audit.",
+    "original_brief_recorded_sha256": "a001015c2d245fe901030ede6b5857213d5edd4bde1845e821359a52fcf7f2b7",
+    "scope": "This pass read the preserved audit. It did not newly obtain or reread the original upgrade brief and does not assert that the original brief is tracked in the repository."
+  },
+  "limits": [
+    "Root licences were freshly read without a ref and compared byte for byte with retained notices; source-path availability and blob identities were checked at the exact recorded revisions, not asserted for arbitrary future branches.",
+    "The audit verifies upstream declarations and retained provenance. It does not independently establish ownership of each originating sound or revisit every external sound-provider page.",
+    "No optional framework, model or workstation execution is certified by these licensing checks.",
+    "Existing artistic review limitations and unverified listening are unaffected; a licence or test pass is not film acceptance."
+  ],
+  "status": "passed",
+  "errors": [],
+  "counts": {
+    "current_root_licenses": 10,
+    "pinned_source_files": 31,
+    "verified_cc0_payloads": 109,
+    "catalog_fonts": 4,
+    "tests": 10
+  }
+}
