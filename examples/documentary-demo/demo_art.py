@@ -187,13 +187,13 @@ def text_backing(layer, profile, asset_root):
     return backing
 
 
-def separate_dissolve_copy(scene):
-    """Keep different propositions from occupying the same dissolve pixels.
+def separate_transition_copy(scene):
+    """Keep different propositions from colliding across dissolves and wipes.
 
     Reading holds end at the transition's first integer frame. Clear only the
     outgoing information plane (and its reading surface) between that frame's
     shutter interval and the preceding complete frame. The camera, physical
-    objects and atmosphere retain the profile's dissolve. Incoming copy then
+    objects and atmosphere retain the profile's transition. Incoming copy then
     enters with the new image field, without an outgoing word behind it.
 
     Exact carried information, such as the S22/S23 chart, is one reading group.
@@ -211,10 +211,10 @@ def separate_dissolve_copy(scene):
         if content == following:
             continue
         transition = scene["transitions"][index]
-        if transition["type"] == "dissolve":
+        if transition["type"] in {"dissolve", "wipe"}:
             # These two quarter-frame points lie between the actual samples of
             # adjacent frames for the declared 0.5-frame shutter. Neither the
-            # last protected reading frame nor the first dissolve frame fades
+            # last protected reading frame nor the first transition frame fades
             # only part of a glyph through temporal supersampling.
             first = transition["start_frame"]
             for member in group:
@@ -360,7 +360,7 @@ def build_scene(plan, profile_path, directory):
         record["copy_end_frame"]=shot["end_frame"]-outgoing
     records[21]["copy_end_frame"]=scene["shots"][21]["end_frame"]
     records[22]["copy_start_frame"]=scene["shots"][22]["start_frame"]
-    separate_dissolve_copy(scene)
+    separate_transition_copy(scene)
     path=root/"scene.json";path.write_text(json.dumps(scene,indent=2)+'\n')
     manifest={"schema":"documentary-demo-procedural-assets/1","profile_sha256":profile["_runtime"]["sha256"],
               "artwork":"Original fictional shaded material illustrations; simulated prints, never historical photographs",

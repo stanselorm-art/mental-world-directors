@@ -272,7 +272,25 @@ class DocumentaryDemoIntegrationTests(unittest.TestCase):
     def test_copy_handoff_does_not_silently_replace_an_authored_curve(self):
         scene = deepcopy(self.brands["northvale"]["scene"])
         with self.assertRaisesRegex(ValueError, "explicitly reconciled information motion curve"):
-            art.separate_dissolve_copy(scene)
+            art.separate_transition_copy(scene)
+
+    def test_native_wipe_seam_has_no_outgoing_card_or_glyphs(self):
+        case = self.brands["voltcrate"]
+        boundary = case["scene"]["transitions"][11]
+        self.assertEqual(boundary["type"], "wipe")
+        frame = boundary["start_frame"] + 1
+        actual = np.asarray(Renderer(case["scene"], case["root"]).render(frame))
+        without = deepcopy(case["scene"])
+        without["shots"][11]["layers"] = [layer for layer in without["shots"][11]["layers"]
+                                            if layer["id"] not in {"information", "information-backing"}]
+        expected = np.asarray(Renderer(without, case["root"]).render(frame))
+        self.assertTrue(np.array_equal(actual, expected))
+        broken = deepcopy(case["scene"])
+        for layer in broken["shots"][11]["layers"]:
+            if layer["id"] in {"information", "information-backing"}:
+                layer.pop("keyframes")
+        overlapping = np.asarray(Renderer(broken, case["root"]).render(frame))
+        self.assertGreater(np.count_nonzero(np.any(actual != overlapping, axis=2)), 1000)
 
     def test_native_finished_frames_resolve_distinct_real_brand_assets(self):
         pixels = []
