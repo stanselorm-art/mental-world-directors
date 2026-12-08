@@ -14,19 +14,49 @@ from PIL import Image, ImageColor, ImageDraw, ImageFilter
 
 
 class Studio:
-    """A deterministic softly lit drawing surface with profile-derived materials."""
+    """A deterministic miniature studio with subpixel geometry and soft light.
+
+    Artwork is drawn at three source samples per delivered pixel. Small rules,
+    wheel spokes and page edges therefore keep their fractional coverage when
+    the result is reduced, rather than becoming a series of opaque pixel steps.
+    This is spatial antialiasing of original art, separate from the compositor's
+    required temporal motion blur and animated finishing grain.
+    """
 
     def __init__(self, size, profile, seed, *, cutout):
-        self.size = tuple(size)
+        self.output_size = tuple(size)
+        self.samples = 3
+        self.size = tuple(int(value) * self.samples for value in size)
         self.w, self.h = self.size
+        self.unit = self.w / 900
         self.profile = profile
         self.cutout = cutout
         self.rng = np.random.default_rng(seed)
         self.palette = {k: np.asarray(ImageColor.getrgb(v), dtype=np.float32)
                         for k, v in profile["palette"].items()}
         self.image = Image.new("RGBA", self.size)
-        self.stroke = max(1.2, float(profile["component_skin"]["line_width"]) * .48)
+        self.stroke = max(.55, float(profile["component_skin"]["line_width"]) * .35) * self.unit
         self.exposed = "ink" if cutout else "paper_ink"
+        self.shadow_strength = float(profile["component_skin"]["shadow_opacity"]) / .25
+
+    @staticmethod
+    def linear(rgb):
+        value = np.asarray(rgb, dtype=np.float32) / 255
+        return np.where(value <= .04045, value / 12.92, ((value + .055) / 1.055) ** 2.4)
+
+    @staticmethod
+    def encoded(rgb):
+        value = np.clip(rgb, 0, 1)
+        return 255 * np.where(value <= .0031308, value * 12.92,
+                              1.055 * np.power(value, 1 / 2.4) - .055)
+
+    def finish(self):
+        """Filter associated colour and alpha together, keeping cutouts clean."""
+        # Pillow's RGBa mode stores associated (premultiplied) colour. Filtering
+        # RGBA directly would let invisible RGB contaminate thin object edges.
+        result = self.image.convert("RGBa").resize(self.output_size, Image.Resampling.LANCZOS).convert("RGBA")
+        result.info.update(source_samples=self.samples, alpha_filter="premultiplied_lanczos")
+        return result
 
     def rgb(self, role, *, light=0, dark=0):
         rgb = self.palette[role].copy()
@@ -40,83 +70,190 @@ class Studio:
     def bounds(self, b):
         return tuple(round(v * (self.w if i % 2 == 0 else self.h)) for i, v in enumerate(b))
 
-    def surface(self, mask, role="paper", *, light=0, dark=0, material="paper", opacity=1):
+    def local_mask(self, points, border=0):
+        """Allocate only a primitive's clipped work area, in source pixels."""
+        pad = max(0, math.ceil(border))
+        x0=max(0,min(p[0] for p in points)-pad)
+        y0=max(0,min(p[1] for p in points)-pad)
+        x1=min(self.w,max(p[0] for p in points)+pad+1)
+        y1=min(self.h,max(p[1] for p in points)+pad+1)
+        if x1<=x0 or y1<=y0:
+            return None
+        return Image.new("L",(x1-x0,y1-y0)),[(x-x0,y-y0) for x,y in points],(x0,y0)
+
+    def paint_mask(self, mask, rgb, opacity=1, *, origin=(0,0)):
+        """Source-over paint; a translucent detail must not punch an alpha hole."""
         box = mask.getbbox()
         if box is None:
             return
+        alpha = np.asarray(mask.crop(box), np.float32) * opacity
+        layer = Image.new("RGBA", (box[2] - box[0], box[3] - box[1]), tuple(rgb) + (255,))
+        layer.putalpha(Image.fromarray(np.uint8(np.clip(alpha, 0, 255)), "L"))
+        self.image.alpha_composite(layer, (box[0]+origin[0],box[1]+origin[1]))
+
+    def surface(self, mask, role="paper", *, light=0, dark=0, material="paper", opacity=1,
+                normal=(0, 0, 1), curvature=0, origin=(0,0)):
+        box = mask.getbbox()
+        if box is None:
+            return
+        # A padded local mask supplies a shallow bevel normal at the actual
+        # material edge; the outer transparent area is never painted as a rim.
+        pad = max(2, round(3 * self.unit))
+        box = (max(0, box[0] - pad), max(0, box[1] - pad),
+               min(mask.width, box[2] + pad), min(mask.height, box[3] + pad))
         x0, y0, x1, y1 = box
         w, h = x1 - x0, y1 - y0
         yy, xx = np.mgrid[0:h, 0:w].astype(np.float32)
-        xx = (xx + x0) / self.w; yy = (yy + y0) / self.h
-        rgb = np.asarray(self.rgb(role, light=light, dark=dark), np.float32)
-        # The light model gives every face a common upper-left key and lower
-        # right falloff. Surface variation is subordinate to that broad shape.
-        key = .98 + .14 * (1 - xx) - .14 * yy
+        u = xx / max(1, w - 1)
+        v = yy / max(1, h - 1)
+        xx = (xx + x0 + origin[0]) / self.w
+        yy = (yy + y0 + origin[1]) / self.h
+        rgb = self.linear(self.rgb(role, light=light, dark=dark))
+        paper = self.linear(self.palette["paper"])
+        materials = self.profile["textures"]
+        strength = float(materials["strength"])
+        coarse = materials["grain_character"] == "coarse"
+        stock = materials["paper_kind"]
+        roughness = .84 if material == "paper" else .95 if material == "cloth" else .28
+        if material == "paper" and stock == "glossy":
+            roughness = .28
+        roughness = min(.98, roughness + strength * 1.5 + (.06 if coarse else 0))
+
+        # Face normals, rolled page curvature and a single upper-left softbox
+        # describe volume before any fibres are added. Linear-light shading
+        # preserves the palette's material hue through the light falloff.
+        nx, ny, nz = normal
+        sx = nx + curvature * (u - .5)
+        magnitude = np.sqrt(sx * sx + ny * ny + nz * nz)
+        diffuse = np.maximum(0, (-.46 * sx - .64 * ny + .615 * nz) / magnitude)
+        key = .55 + .58 * diffuse + .08 * (1 - xx) - .07 * yy
+        broad = np.exp(-(((xx - .24) / .64) ** 2 + ((yy - .18) / .85) ** 2))
+        reflection = np.exp(-((xx + yy * .38 - .43) / (.07 + roughness * .23)) ** 2)
+
+        crop = mask.crop(box)
+        relief = np.asarray(crop.filter(ImageFilter.GaussianBlur(max(.65, .8 * self.unit))), np.float32) / 255
+        gy, gx = np.gradient(relief)
+        key += np.clip((gx + gy * .75) * self.unit * 1.7, -.10, .14)
+
+        # Fibres and broad stock density are distinct from film grain. Their
+        # design scale follows output geometry rather than the sample count.
+        mesh_size = (max(2, round(w / (13 * self.unit))), max(2, round(h / (13 * self.unit))))
+        mesh = self.rng.uniform(0, 255, (mesh_size[1], mesh_size[0])).astype(np.uint8)
+        density = np.asarray(Image.fromarray(mesh, "L").resize((w, h), Image.Resampling.BICUBIC), np.float32) / 255 - .5
+        fine = self.rng.normal(0, .45, (h, w)).astype(np.float32)
         if material == "metal":
-            key += .12 * np.sin(xx * 18 + yy * 7) + .13 * np.exp(-((xx - .36) / .045) ** 2)
-            noise = self.rng.normal(0, .55, (h, w)) + .7 * np.sin(yy * self.h * 1.9)
+            # Broad reflection plus directional brush marks, not periodic
+            # high-contrast bands that read as painted stripes.
+            key += .05 * np.sin((xx + yy * .24) * math.pi * 2)
+            fibres = .35 * np.sin((yy * self.h / self.unit) * 2.3) + fine * .2
+            specular = (.055 + (1 - roughness) * .13) * reflection * broad
         elif material == "cloth":
-            noise = self.rng.normal(0, .7, (h, w)) + 1.0 * np.sin(xx * self.w * 2.5) * np.sin(yy * self.h * 2.4)
+            px, py = xx * self.w / self.unit, yy * self.h / self.unit
+            fibres = .35 * np.sin(px * 2.4) * np.sin(py * 2.1) + fine * .2
+            specular = .008 * broad
         else:
-            noise = self.rng.normal(0, .8, (h, w)) + .6 * np.sin(yy * self.h * 2.7)
-        strength = self.profile["textures"]["strength"]
-        pixels = rgb[None, None, :] * key[..., None] + noise[..., None] * (1 + strength * 10)
-        alpha = np.asarray(mask.crop(box), dtype=np.float32) * opacity
+            fibres = fine + .22 * np.sin((yy * self.h / self.unit) * 2.6)
+            if stock == "newsprint":
+                fibres += .15 * np.cos(xx * self.w / self.unit * math.pi) * np.cos(yy * self.h / self.unit * math.pi)
+            elif stock == "kraft":
+                fibres += .25 * np.sin(yy * self.h / self.unit * 1.1)
+            specular = (.007 + (1 - roughness) * .025) * reflection
+        key += density * (strength * .9) + fibres * strength * .085
+        pixels = self.encoded(rgb[None, None, :] * key[..., None] + paper * specular[..., None])
+        alpha = np.asarray(crop, dtype=np.float32) * opacity
         patch = Image.fromarray(np.dstack((np.uint8(np.clip(pixels, 0, 255)), np.uint8(alpha))), "RGBA")
-        self.image.alpha_composite(patch, (x0, y0))
+        self.image.alpha_composite(patch, (x0+origin[0], y0+origin[1]))
 
-    def polygon(self, points, role="paper", *, light=0, dark=0, material="paper", edge=True, opacity=1):
-        mask = Image.new("L", self.size)
+    def polygon(self, points, role="paper", *, light=0, dark=0, material="paper", edge=True,
+                opacity=1, normal=(0, 0, 1), curvature=0):
         pts = [self.xy(p) for p in points]
-        ImageDraw.Draw(mask).polygon(pts, fill=255)
-        self.surface(mask, role, light=light, dark=dark, material=material, opacity=opacity)
+        work=self.local_mask(pts,max(3*self.unit,self.stroke))
+        if work is None:
+            return
+        mask,local,origin=work
+        ImageDraw.Draw(mask).polygon(local, fill=255)
+        self.surface(mask, role, light=light, dark=dark, material=material, opacity=opacity,
+                     normal=normal, curvature=curvature,origin=origin)
         if edge:
-            ImageDraw.Draw(self.image).line(pts + pts[:1], fill=self.rgb(role, dark=min(.76, dark + .22)) + (round(220*opacity),), width=max(1, round(self.stroke)), joint="curve")
+            edge_mask = Image.new("L", mask.size)
+            ImageDraw.Draw(edge_mask).line(local + local[:1], fill=255, width=max(1, round(self.stroke)), joint="curve")
+            self.paint_mask(edge_mask, self.rgb(role, dark=min(.76, dark + .22)), opacity * .58,origin=origin)
 
-    def ellipse(self, bounds, role="paper", *, light=0, dark=0, material="metal", edge=True, opacity=1):
-        mask = Image.new("L", self.size)
+    def ellipse(self, bounds, role="paper", *, light=0, dark=0, material="metal", edge=True,
+                opacity=1, normal=(0, 0, 1), curvature=0):
         box = self.bounds(bounds)
-        ImageDraw.Draw(mask).ellipse(box, fill=255)
-        self.surface(mask, role, light=light, dark=dark, material=material, opacity=opacity)
+        work=self.local_mask([(box[0],box[1]),(box[2],box[3])],max(3*self.unit,self.stroke))
+        if work is None:
+            return
+        mask,local,origin=work
+        local_box=(*local[0],*local[1])
+        ImageDraw.Draw(mask).ellipse(local_box, fill=255)
+        self.surface(mask, role, light=light, dark=dark, material=material, opacity=opacity,
+                     normal=normal, curvature=curvature,origin=origin)
         if edge:
-            ImageDraw.Draw(self.image).ellipse(box, outline=self.rgb(role, dark=min(.8,dark+.25)) + (round(220*opacity),), width=max(1,round(self.stroke)))
+            edge_mask = Image.new("L", mask.size)
+            ImageDraw.Draw(edge_mask).ellipse(local_box, outline=255, width=max(1, round(self.stroke)))
+            self.paint_mask(edge_mask, self.rgb(role, dark=min(.8, dark + .25)), opacity * .58,origin=origin)
 
     def line(self, points, role="paper_ink", *, width=2, light=0, dark=0, opacity=1):
-        ImageDraw.Draw(self.image).line([self.xy(p) for p in points], fill=self.rgb(role, light=light, dark=dark) + (round(255*opacity),), width=max(1,round(width*self.w/900)), joint="curve")
+        stroke=max(1, round(width * self.unit))
+        work=self.local_mask([self.xy(p) for p in points],stroke)
+        if work is None:
+            return
+        mask,local,origin=work
+        ImageDraw.Draw(mask).line(local, fill=255,width=stroke,joint="curve")
+        self.paint_mask(mask,self.rgb(role,light=light,dark=dark),opacity,origin=origin)
 
     def shadow(self, points, *, blur=.018, offset=(.008,.018), opacity=.30):
-        mask = Image.new("L", self.size)
-        ImageDraw.Draw(mask).polygon([self.xy((x+offset[0],y+offset[1])) for x,y in points],fill=round(opacity*255))
-        mask = mask.filter(ImageFilter.GaussianBlur(blur*self.w))
-        layer=Image.new("RGBA",self.size,self.rgb("base"));layer.putalpha(mask)
-        self.image.alpha_composite(layer)
+        for spread,shift,density,tint in ((blur,1,1,.4),(max(.5/self.w,blur*.16),.22,.5,.35)):
+            radius=spread*self.w
+            work=self.local_mask([self.xy((x+offset[0]*shift,y+offset[1]*shift)) for x,y in points],radius*3+1)
+            if work is None:
+                continue
+            mask,local,origin=work
+            ImageDraw.Draw(mask).polygon(local,fill=255)
+            mask=mask.filter(ImageFilter.GaussianBlur(radius))
+            self.paint_mask(mask,tuple(np.uint8(self.palette["base"]*tint)),
+                            min(.72,opacity*self.shadow_strength*density),origin=origin)
 
     def disc_shadow(self, bounds, opacity=.3):
-        mask=Image.new("L",self.size)
-        ImageDraw.Draw(mask).ellipse(self.bounds(bounds),fill=round(255*opacity))
+        box=self.bounds(bounds)
+        work=self.local_mask([(box[0],box[1]),(box[2],box[3])],self.w*.045+1)
+        if work is None:
+            return
+        mask,local,origin=work
+        ImageDraw.Draw(mask).ellipse((*local[0],*local[1]),fill=255)
         mask=mask.filter(ImageFilter.GaussianBlur(self.w*.015))
-        layer=Image.new("RGBA",self.size,self.rgb("base"));layer.putalpha(mask)
-        self.image.alpha_composite(layer)
+        self.paint_mask(mask,tuple(np.uint8(self.palette["base"]*.35)),
+                        min(.7,opacity*self.shadow_strength),origin=origin)
 
     def parcel(self, x, y, s, *, ribbon=True):
         a=(x,y);b=(x+s*.66,y-s*.24);c=(x+s,y-s*.06);d=(x+s*.34,y+s*.20)
         e=(x+s*.34,y+s*.70);f=(x+s,y+s*.44);g=(x,y+s*.50)
         self.shadow([a,b,c,f,e,g],opacity=.42)
-        self.polygon([a,d,e,g],"paper",dark=.14)
-        self.polygon([d,c,f,e],"paper",dark=.36)
-        self.polygon([a,b,c,d],"paper",light=.12)
+        self.polygon([a,d,e,g],"paper",dark=.08,normal=(-.26,.10,.96))
+        self.polygon([d,c,f,e],"paper",dark=.12,normal=(.82,.08,.56))
+        self.polygon([a,b,c,d],"paper",light=.08,normal=(0,-.88,.48))
         self.line([a,b,c],"paper",width=1.3,light=.5)
         self.line([a,d,e],"paper",width=1.2,dark=.06)
+        # Compressed seams and scored folds give the board thickness. All
+        # lengths belong to this object, so they survive a smaller parcel.
+        self.line([(x+.009*s,y+.014*s),(x+.34*s,y+.213*s),(x+.34*s,y+.687*s)],
+                  "paper_ink",width=1.25,opacity=.16)
+        self.line([(x+.351*s,y+.217*s),(x+.981*s,y-.026*s)],
+                  "paper",width=1.8,light=.16,opacity=.55)
         # Narrow wrinkles and pressed board edges give the three faces scale.
         for k in range(5):
             t=.012+k*.006
             self.line([(x+t,y+.06),(x+t,y+s*.45)],"paper_ink",width=.55,opacity=.14)
         if ribbon:
-            self.polygon([(x+s*.30,y-s*.109),(x+s*.39,y-s*.142),(x+s*.72,y+s*.071),(x+s*.63,y+s*.105)],"primary_accent",material="cloth",edge=False)
-            self.polygon([(x+s*.63,y+s*.105),(x+s*.72,y+s*.071),(x+s*.72,y+s*.55),(x+s*.63,y+s*.585)],"primary_accent",dark=.20,material="cloth",edge=False)
+            self.polygon([(x+s*.30,y-s*.109),(x+s*.39,y-s*.142),(x+s*.72,y+s*.071),(x+s*.63,y+s*.105)],"primary_accent",material="cloth",edge=False,normal=(0,-.88,.48))
+            self.polygon([(x+s*.63,y+s*.105),(x+s*.72,y+s*.071),(x+s*.72,y+s*.55),(x+s*.63,y+s*.585)],"primary_accent",dark=.08,material="cloth",edge=False,normal=(.82,.08,.56))
             self.line([(x+s*.64,y+s*.13),(x+s*.64,y+s*.56)],"paper",width=.8,opacity=.38)
         # A pasted shipping label, barcode and micro-rules are original marks.
-        self.polygon([(x+s*.45,y+s*.31),(x+s*.86,y+s*.15),(x+s*.86,y+s*.33),(x+s*.45,y+s*.49)],"paper",light=.13,edge=False)
+        label=[(x+s*.45,y+s*.31),(x+s*.86,y+s*.15),(x+s*.86,y+s*.33),(x+s*.45,y+s*.49)]
+        self.shadow(label,blur=.0025,offset=(.001,.003),opacity=.20)
+        self.polygon(label,"paper",light=.06,edge=False,normal=(.82,.08,.56))
         for k in range(16):
             left=x+s*(.51+k*.017)
             top=y+s*(.325-k*.0065)
@@ -135,9 +272,9 @@ class Studio:
         # A miniature rebuilt depot with recessed bays and a side wall.
         a=(.08,.36);b=(.64,.18);c=(.93,.34);d=(.38,.55)
         self.shadow([a,b,c,(.93,.82),(.38,.95),(.08,.75)],opacity=.42)
-        self.polygon([a,d,(.38,.93),(.08,.75)],"paper",dark=.40)
-        self.polygon([d,c,(.93,.81),(.38,.93)],"paper",dark=.17)
-        self.polygon([a,b,c,d],"primary_accent",dark=.36,material="metal")
+        self.polygon([a,d,(.38,.93),(.08,.75)],"paper",dark=.16,normal=(.82,.06,.57))
+        self.polygon([d,c,(.93,.81),(.38,.93)],"paper",dark=.10,normal=(-.24,.05,.97))
+        self.polygon([a,b,c,d],"primary_accent",dark=.18,material="metal",normal=(0,-.88,.48))
         for k in range(11):
             q=k/11
             self.line([(.08+.56*q,.36-.18*q),(.38+.55*q,.55-.21*q)],"paper",width=.9,opacity=.22)
@@ -157,14 +294,50 @@ class Studio:
 
     def document(self, kind, variant):
         if kind == "ledger":
-            self.shadow([(.07,.22),(.48,.12),(.92,.22),(.92,.82),(.49,.92),(.07,.82)],opacity=.45)
-            self.polygon([(.06,.22),(.48,.11),(.50,.21),(.53,.11),(.94,.22),(.94,.88),(.53,.79),(.50,.94),(.47,.79),(.06,.88)],"base",material="cloth")
-            for offset in (.021,.014,.007,0):
-                self.polygon([(.10,.22+offset),(.47,.16+offset),(.5,.24+offset),(.5,.86+offset),(.46,.79+offset),(.10,.84+offset)],"paper",dark=offset*3)
-                self.polygon([(.5,.24+offset),(.54,.16+offset),(.90,.22+offset),(.90,.84+offset),(.54,.79+offset),(.5,.86+offset)],"paper",dark=.045+offset*3)
-            self.line([(.5,.24),(.5,.86)],"paper_ink",width=5,opacity=.35)
-            self.line([(.508,.24),(.508,.85)],"paper",width=2,opacity=.75)
-            ranges=[(.15,.44,.02),(.56,.85,-.02)]
+            # A curved open folio: separate cover, six page edges and two
+            # softly rolled sheets. The rules follow the same surface rather
+            # than crossing a flat polygon with a decorative outline.
+            cover=[(.07,.235),(.30,.155),(.49,.214),(.51,.214),(.70,.155),
+                   (.93,.235),(.93,.883),(.70,.837),(.51,.895),(.49,.895),
+                   (.30,.837),(.07,.883)]
+            self.shadow(cover,opacity=.48)
+            self.polygon(cover,"base",light=.055,material="cloth",curvature=.2)
+            for side in (-1,1):
+                def page_point(u,v,drop=0):
+                    # u runs from the outer edge toward the binding on either
+                    # page. The moderate bow is real surface geometry.
+                    x=.50 + side*(.40*(1-u))
+                    top=.225-.052*math.sin(math.pi*u)+.012*u
+                    bottom=.842-.035*math.sin(math.pi*u)+.027*u
+                    return x,top*(1-v)+bottom*v+drop
+                steps=np.linspace(0,1,25)
+                for index in range(5,-1,-1):
+                    offset=index*.0038
+                    outline=[page_point(u,0,offset) for u in steps]
+                    outline += [page_point(u,1,offset) for u in reversed(steps)]
+                    self.polygon(outline,"paper",dark=.018+index*.021,
+                                 normal=(-.12*side,-.13,.98),curvature=.75*side,
+                                 edge=index>0)
+                # A local shallow crease at the binding and an embossed edge
+                # retain readable paper while making its thickness visible.
+                self.line([page_point(.985,v) for v in np.linspace(.02,.98,28)],
+                          "paper_ink",width=2.8,opacity=.18)
+                self.line([page_point(.965,v) for v in np.linspace(.025,.98,28)],
+                          "paper",width=1.2,light=.10,opacity=.6)
+                for row in range(9):
+                    v=.15+row*.082
+                    self.line([page_point(u,v) for u in np.linspace(.10,.87,25)],
+                              "paper_ink",width=.65,opacity=.24)
+                    if row in (1,4,7):
+                        self.line([page_point(u,v-.025) for u in np.linspace(.15,.48+(row%2)*.12,16)],
+                                  "paper_ink",width=.95,opacity=.35)
+                    if row==variant%8:
+                        self.line([page_point(.14,v-.027),page_point(.18,v-.003),page_point(.28,v-.065)],
+                                  "primary_accent",width=3.0)
+                self.line([page_point(u,.065) for u in np.linspace(.10,.87,24)],
+                          "primary_accent",width=2.1,opacity=.72)
+            self.line([(.5,.239),(.5,.868)],"paper_ink",width=3.2,opacity=.42)
+            return
         else:
             pts=[(.19,.10),(.80,.16),(.76,.92),(.15,.85)]
             self.shadow(pts,opacity=.38)
@@ -205,8 +378,8 @@ class Studio:
             self.polygon([(.44,.045),(.56,.045),(.56,.17),(.44,.17)],"secondary_accent",material="metal")
             self.ellipse((.45,.02,.55,.11),"secondary_accent",dark=.2)
         self.disc_shadow((.22,.73,.82,.97),opacity=.35)
-        self.ellipse((.22,.12,.80,.91),"secondary_accent",dark=.3)
-        self.ellipse((.23,.12,.79,.88),"secondary_accent",light=.35)
+        self.ellipse((.22,.12,.80,.91),"secondary_accent",dark=.24,curvature=.9)
+        self.ellipse((.23,.12,.79,.88),"secondary_accent",light=.30,curvature=1.3)
         self.ellipse((.25,.145,.77,.85),"base",dark=.1)
         self.ellipse((.263,.16,.757,.834),"paper",light=.1,material="paper")
         cx,cy=.51,.497
@@ -274,12 +447,12 @@ class Studio:
                               (x+width+depth+.025,floor+.028),(x+.024,floor+.056)],
                              "secondary_accent",dark=.30,material="metal")
                 self.polygon([(x,roof),(x+width,roof-.024),(x+width,floor),
-                              (x,floor+.024)],"paper",dark=.27)
+                              (x,floor+.024)],"paper",dark=.12,normal=(-.26,.06,.96))
                 self.polygon([(x+width,roof-.024),(x+width+depth,roof+.009),
                               (x+width+depth,floor+.033),(x+width,floor)],
-                             "secondary_accent",dark=.37)
+                             "secondary_accent",dark=.21,normal=(.82,.04,.57))
                 self.polygon([(x,roof),(x+width,roof-.024),(x+width+depth,roof+.009),
-                              (x+depth,roof+.033)],"paper",light=.10)
+                              (x+depth,roof+.033)],"paper",light=.08,normal=(0,-.88,.48))
                 # Raised inset roof and a narrow accent parapet add physical
                 # scale without importing architectural imagery or signage.
                 self.polygon([(x+.018,roof+.002),(x+width-.009,roof-.016),
@@ -303,17 +476,30 @@ class Studio:
     def route(self, variant, *, bridge=False):
         # Three separate spatial strata: river, road/deck and structural towers.
         river=[(.05,.74),(.22,.58),(.42,.63),(.58,.49),(.93,.61),(.96,.80),(.58,.68),(.40,.80),(.22,.73),(.06,.89)]
-        self.polygon(river,"secondary_accent",dark=.22,edge=False,opacity=.55)
+        self.polygon(river,"secondary_accent",dark=.22,material="metal",edge=False,opacity=.55,
+                     normal=(0,-.78,.63),curvature=.25)
         for shift in (0,.022,.046):
             self.line([(.08,.78+shift),(.24,.64+shift),(.42,.71+shift),(.59,.57+shift),(.92,.69+shift)],"paper",width=1,opacity=.20)
         if bridge:
             self.shadow([(.12,.52),(.81,.31),(.88,.39),(.20,.63)],opacity=.45)
-            self.polygon([(.12,.52),(.81,.31),(.88,.39),(.20,.63)],self.exposed,dark=.32,material="metal")
+            # Distinct structural web and deck planes put real thickness under
+            # the road, while the cable shadows stay attached to its surface.
+            self.polygon([(.20,.63),(.88,.39),(.88,.425),(.20,.665)],self.exposed,
+                         dark=.24,material="metal",normal=(.82,.08,.56))
+            self.polygon([(.12,.52),(.81,.31),(.88,.39),(.20,.63)],self.exposed,
+                         dark=.18,material="metal",normal=(0,-.88,.48))
+            self.line([(.20,.635),(.88,.395)],"paper",width=.8,opacity=.48)
             self.line([(.16,.55),(.84,.36)],"primary_accent",width=3)
             for x,y in ((.29,.49),(.70,.37)):
-                self.polygon([(x-.018,y-.33),(x+.015,y-.34),(x+.015,y+.22),(x-.018,y+.23)],self.exposed,dark=.20,material="metal")
+                self.polygon([(x+.015,y-.34),(x+.030,y-.324),(x+.030,y+.235),(x+.015,y+.22)],
+                             self.exposed,dark=.25,material="metal",normal=(.82,.08,.56))
+                self.polygon([(x-.018,y-.33),(x+.015,y-.34),(x+.015,y+.22),(x-.018,y+.23)],
+                             self.exposed,dark=.12,material="metal",normal=(-.25,.04,.97))
+                self.polygon([(x-.018,y-.33),(x-.003,y-.346),(x+.015,y-.34),(x+.030,y-.324)],
+                             self.exposed,light=.08,material="metal",normal=(0,-.88,.48))
                 self.line([(x,y-.30),(x-.15,y+.025)],"secondary_accent",width=1.8)
                 self.line([(x,y-.30),(x+.16,y-.07)],"secondary_accent",width=1.8)
+                self.line([(x-.018,y-.327),(x-.018,y+.223)],"paper",width=.65,opacity=.46)
             if variant in (27,28,29,30,37):
                 self.line([(.48,.40),(.54,.51)],"warning",width=8)
                 self.line([(.54,.38),(.48,.53)],"warning",width=8)
@@ -428,7 +614,9 @@ def render_object(kind, profile, *, variant=0, size=(900,620), cutout=False):
         # Real photographic provenance is never implied by this material name.
         from compositor.profile_skin import skin_component,material_plane,apply_card_edge
         spec=skin_component({"component":"document_callout","size":list(size)},profile)
-        studio.image=material_plane(size,spec,variant+91)
+        # Generate the stock at its design resolution, then enlarge it for the
+        # geometry pass. Otherwise supersampling would shrink the brand grain.
+        studio.image=material_plane(size,spec,variant+91).resize(studio.size,Image.Resampling.BICUBIC)
     if kind=="parcel": studio.parcel(.16,.28,.66)
     elif kind=="parcel_stack":
         for x,y,s in ((.10,.51,.31),(.44,.47,.35),(.31,.20,.42),(.65,.70,.22)):
@@ -446,13 +634,14 @@ def render_object(kind, profile, *, variant=0, size=(900,620), cutout=False):
     elif kind=="barrier": studio.barrier()
     elif kind=="rain": studio.rain(variant)
     else: raise ValueError(f"Unimplemented authored prop: {kind}")
+    output = studio.finish()
     if not cutout:
         # Uneven exposure and fine mounting margin tie the miniature to a
         # tactile print rather than a flat vector rectangle.
-        draw=ImageDraw.Draw(studio.image)
+        draw=ImageDraw.Draw(output)
         inset=max(11,round(size[0]*.018))
         draw.rectangle((inset,inset,size[0]-inset-1,size[1]-inset-1),outline=studio.rgb("paper_ink",light=.65)+(120,),width=1)
-        apply_card_edge(studio.image,spec,variant+91)
-    studio.image.info.update(provenance="Original procedural fictional material illustration",
-                             kind=kind,profile_sha256=profile["_runtime"]["sha256"])
-    return studio.image
+        apply_card_edge(output,spec,variant+91)
+    output.info.update(provenance="Original procedural fictional material illustration",
+                       kind=kind,profile_sha256=profile["_runtime"]["sha256"])
+    return output
