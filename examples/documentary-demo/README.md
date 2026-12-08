@@ -159,6 +159,36 @@ The supplementary annotations retain byte-identical copies of the three rendered
 
 Keep `audio-review.json` together with every file in its `artifacts` list. The report cannot include its own hash, so export it as an additional `--evidence` file as well as its supporting files. Measurements and exact reconstruction establish technical integrity; listening is still required to judge narration, music and effect suitability.
 
+## Complete actual playback and acceptance review
+
+`review_acceptance.py` prepares a portable local playback packet from a project whose `review` stage is complete. It first uses the existing export verifier to check source/state/artifact identity, the encoded frame clock and final loudness. It then copies the exact MP4, script, research record, profile snapshot, brand board, native-frame inventory, encode record and loudness record into a new directory. The source project and all earlier reviews remain unchanged.
+
+```bash
+python examples/documentary-demo/review_acceptance.py prepare \
+  --project outputs/northvale --out outputs/northvale-playback
+python examples/documentary-demo/review_acceptance.py prepare \
+  --project outputs/voltcrate --out outputs/voltcrate-playback
+```
+
+Open each packet's `review.html` directly in a local browser and select that packet's `film.mp4`. No server, installation or network connection is required. The page uses local SHA-256 to verify the selected file before playback; a browser without local Web Crypto support must report that limitation. The player records normal-speed visible playback and unmuted/nonzero-volume intervals. Pausing and replaying are permitted; seeking, hidden-page intervals and accelerated playback do not create qualifying coverage. The selected native-frame PNGs remain in the separate full native-review packet; the copied inventory preserves their exact identities and original paths.
+
+Watch and listen to the complete movie, inspect relevant native-frame findings, and read the exact script/source record. Enter an identified reviewer's literal observations and honest scores. **Every category initially remains unverified.** Playing a movie does not populate a score, approve an image or establish that the soundtrack was actually heard. A real reviewer must explicitly confirm each relevant review scope. Save the downloaded `review-decisions.json` beside `packet.json`, retaining every below-target or unreviewed finding.
+
+Validate those decisions against the exact final native-design and independent audio reports:
+
+```bash
+python examples/documentary-demo/review_acceptance.py validate \
+  --packet outputs/northvale-playback \
+  --decisions outputs/northvale-playback/review-decisions.json \
+  --design-gate outputs/northvale-bound-review/final-design-validation.json \
+  --audio-review outputs/northvale-audio-review/audio-review.json \
+  --out outputs/northvale-acceptance.json
+```
+
+Repeat for Voltcrate. The validator uses the pipeline's existing `documentary-self-score/1` schema and nine category names. It rejects changed movie/evidence bytes, incomplete or unconfirmed playback/listening, still-only camera or rhythm ratings, missing source review, absent final gates and scores below 4. Its process returns `0` for complete recorded acceptance, `1` for a valid but unfinished/below-target review, and `2` for malformed or stale evidence. Existing output reports are never overwritten.
+
+The resulting decision validates **the supplied reviewer declarations and their evidence bindings**. It cannot authenticate a person, prove attention, determine that speakers were connected, or independently judge the film. Keep those limits explicit; a filled form or telemetry record is not a substitute for actual perception. Do not raise artistic scores merely to make the validator pass. If the host cannot present continuous picture and sound for real inspection, deliver the packet and keep the affected categories unverified until that review occurs.
+
 ## Current completed productions and review
 
 Northvale and Voltcrate both completed the offline 60.1666667-second, 1,444-frame 1920×1080 production. A separate Northvale Tier A film completed with actual local Blender plates. The frozen regression matrix records **803 passing tests/checks plus two metadata validations**.
