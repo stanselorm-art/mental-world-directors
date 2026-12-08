@@ -92,7 +92,7 @@ class Studio:
         self.image.alpha_composite(layer, (box[0]+origin[0],box[1]+origin[1]))
 
     def surface(self, mask, role="paper", *, light=0, dark=0, material="paper", opacity=1,
-                normal=(0, 0, 1), curvature=0, origin=(0,0)):
+                normal=(0, 0, 1), curvature=0, folds=(), origin=(0,0)):
         box = mask.getbbox()
         if box is None:
             return
@@ -123,10 +123,36 @@ class Studio:
         # describe volume before any fibres are added. Linear-light shading
         # preserves the palette's material hue through the light falloff.
         nx, ny, nz = normal
-        sx = nx + curvature * (u - .5)
-        magnitude = np.sqrt(sx * sx + ny * ny + nz * nz)
-        diffuse = np.maximum(0, (-.46 * sx - .64 * ny + .615 * nz) / magnitude)
+        if isinstance(curvature, (tuple, list)):
+            # A rim or folded coat rolls in two directions. This changes its
+            # local normals, not its silhouette, alpha or palette pigment.
+            # Scalar curvature keeps the original rolled-page behaviour.
+            roll_x, roll_y = curvature
+            sx = nx + roll_x * (u - .5)
+            sy = ny + roll_y * (v - .5)
+        else:
+            sx = nx + curvature * (u - .5)
+            sy = ny
+        # These are authored folds in the material, not noise painted over it.
+        # Their height derivatives perturb the same local light normals as the
+        # broad bend. A smooth longitudinal envelope tapers each crease before
+        # the cut edge; pigment, stock density and fibres remain profile-bound.
+        for centre, width, height, slant in folds:
+            distance=u-centre-slant*(v-.5)
+            ridge=np.exp(-.5*(distance/width)**2)
+            envelope=np.sin(math.pi*v)**2
+            derivative=math.pi*np.sin(2*math.pi*v)
+            sx=sx+height*distance/(width*width)*ridge*envelope
+            sy=sy-height*ridge*(derivative+slant*distance/(width*width)*envelope)
+        magnitude = np.sqrt(sx * sx + sy * sy + nz * nz)
+        diffuse = np.maximum(0, (-.46 * sx - .64 * sy + .615 * nz) / magnitude)
         key = .55 + .58 * diffuse + .08 * (1 - xx) - .07 * yy
+        if folds:
+            # Raised cloth needs a visible difference between the lit ridge
+            # and the occluded trough. Use the profile's existing light/shadow
+            # strength, while the authored fold height determines its shape.
+            relief_light=min(1.5,self.shadow_strength)
+            key+=relief_light*(.28*diffuse-.12)
         broad = np.exp(-(((xx - .24) / .64) ** 2 + ((yy - .18) / .85) ** 2))
         reflection = np.exp(-((xx + yy * .38 - .43) / (.07 + roughness * .23)) ** 2)
 
@@ -165,7 +191,7 @@ class Studio:
         self.image.alpha_composite(patch, (x0+origin[0], y0+origin[1]))
 
     def polygon(self, points, role="paper", *, light=0, dark=0, material="paper", edge=True,
-                opacity=1, normal=(0, 0, 1), curvature=0):
+                opacity=1, normal=(0, 0, 1), curvature=0, folds=()):
         pts = [self.xy(p) for p in points]
         work=self.local_mask(pts,max(3*self.unit,self.stroke))
         if work is None:
@@ -173,7 +199,7 @@ class Studio:
         mask,local,origin=work
         ImageDraw.Draw(mask).polygon(local, fill=255)
         self.surface(mask, role, light=light, dark=dark, material=material, opacity=opacity,
-                     normal=normal, curvature=curvature,origin=origin)
+                     normal=normal, curvature=curvature,folds=folds,origin=origin)
         if edge:
             edge_mask = Image.new("L", mask.size)
             ImageDraw.Draw(edge_mask).line(local + local[:1], fill=255, width=max(1, round(self.stroke)), joint="curve")
@@ -378,8 +404,8 @@ class Studio:
             self.polygon([(.44,.045),(.56,.045),(.56,.17),(.44,.17)],"secondary_accent",material="metal")
             self.ellipse((.45,.02,.55,.11),"secondary_accent",dark=.2)
         self.disc_shadow((.22,.73,.82,.97),opacity=.35)
-        self.ellipse((.22,.12,.80,.91),"secondary_accent",dark=.24,curvature=.9)
-        self.ellipse((.23,.12,.79,.88),"secondary_accent",light=.30,curvature=1.3)
+        self.ellipse((.22,.12,.80,.91),"secondary_accent",dark=.24,curvature=(1.4,1.1))
+        self.ellipse((.23,.12,.79,.88),"secondary_accent",light=.30,curvature=(1.3,1.3))
         self.ellipse((.25,.145,.77,.85),"base",dark=.1)
         self.ellipse((.263,.16,.757,.834),"paper",light=.1,material="paper")
         cx,cy=.51,.497
@@ -409,6 +435,12 @@ class Studio:
                     a=2*math.pi*spoke/16
                     self.line([(cx,cy),(cx+rx*.86*math.cos(a),cy+ry*.86*math.sin(a))],self.exposed,width=1.25,opacity=1)
                 self.ellipse((cx-.012*scale,cy-.017*scale,cx+.012*scale,cy+.017*scale),self.exposed,edge=False)
+            # The saddle and carrier are physical strips, not floating marks.
+            # Their stays meet the authored frame/axle landmarks; all six
+            # wheel centres, radii and exposed rim pigments remain unchanged.
+            self.line([p(.32,.09),p(.32,.06)],self.exposed,width=3*scale)
+            self.line([p(.11,.17),p(.15,.39),p(.28,.17),p(.32,.09)],
+                      self.exposed,width=2*scale)
             self.line([p(.15,.39),p(.32,.09),p(.48,.39),p(.15,.39),p(.58,.12),p(.66,.39)],"primary_accent",width=7*scale)
             self.line([p(.32,.09),p(.58,.12),p(.48,.39)],"primary_accent",width=7*scale)
             self.line([p(.58,.12),p(.61,-.02),p(.70,-.04)],self.exposed,width=4*scale)
@@ -481,12 +513,25 @@ class Studio:
         for shift in (0,.022,.046):
             self.line([(.08,.78+shift),(.24,.64+shift),(.42,.71+shift),(.59,.57+shift),(.92,.69+shift)],"paper",width=1,opacity=.20)
         if bridge:
-            self.shadow([(.12,.52),(.81,.31),(.88,.39),(.20,.63)],opacity=.45)
+            rear_edge=((.12,.52),(.81,.31))
+            front_edge=((.20,.63),(.88,.39))
+            deck=[rear_edge[0],rear_edge[1],front_edge[1],front_edge[0]]
+            def deck_anchor(horizontal):
+                # Clamp to the real deck span. The former right-hand anchor
+                # extended beyond its far corner and left a cable in mid-air.
+                left,right=rear_edge
+                along=max(.02,min(.98,(horizontal-left[0])/(right[0]-left[0])))
+                rear=tuple(a+along*(b-a) for a,b in zip(left,right))
+                front=tuple(a+along*(b-a) for a,b in zip(*front_edge))
+                # Seat the cable just inside the plate instead of relying on
+                # a rounded raster sample exactly on its mathematical edge.
+                return tuple(a*.94+b*.06 for a,b in zip(rear,front))
+            self.shadow(deck,opacity=.45)
             # Distinct structural web and deck planes put real thickness under
             # the road, while the cable shadows stay attached to its surface.
             self.polygon([(.20,.63),(.88,.39),(.88,.425),(.20,.665)],self.exposed,
                          dark=.24,material="metal",normal=(.82,.08,.56))
-            self.polygon([(.12,.52),(.81,.31),(.88,.39),(.20,.63)],self.exposed,
+            self.polygon(deck,self.exposed,
                          dark=.18,material="metal",normal=(0,-.88,.48))
             self.line([(.20,.635),(.88,.395)],"paper",width=.8,opacity=.48)
             self.line([(.16,.55),(.84,.36)],"primary_accent",width=3)
@@ -497,8 +542,8 @@ class Studio:
                              self.exposed,dark=.12,material="metal",normal=(-.25,.04,.97))
                 self.polygon([(x-.018,y-.33),(x-.003,y-.346),(x+.015,y-.34),(x+.030,y-.324)],
                              self.exposed,light=.08,material="metal",normal=(0,-.88,.48))
-                self.line([(x,y-.30),(x-.15,y+.025)],"secondary_accent",width=1.8)
-                self.line([(x,y-.30),(x+.16,y-.07)],"secondary_accent",width=1.8)
+                self.line([(x,y-.30),deck_anchor(x-.15)],"secondary_accent",width=1.8)
+                self.line([(x,y-.30),deck_anchor(x+.16)],"secondary_accent",width=1.8)
                 self.line([(x-.018,y-.327),(x-.018,y+.223)],"paper",width=.65,opacity=.46)
             if variant in (27,28,29,30,37):
                 self.line([(.48,.40),(.54,.51)],"warning",width=8)
@@ -530,27 +575,48 @@ class Studio:
             coat="primary_accent" if scale==1 else "secondary_accent"
             self.disc_shadow((x-.14*scale,y+.77*scale,x+.16*scale,y+.86*scale),opacity=.42)
             # Separate trouser legs, cuffs and solid shoes sit on the same floor.
-            shape([(-.083,.49),(-.003,.49),(-.012,.78),(-.072,.78)],coat,dark=.57,material="cloth")
-            shape([(.006,.49),(.081,.49),(.085,.78),(.026,.78)],coat,dark=.67,material="cloth")
+            shape([(-.083,.49),(-.003,.49),(-.012,.78),(-.072,.78)],coat,dark=.57,
+                  material="cloth",normal=(-.20,.05,.98),curvature=(1.4,.1),
+                  folds=((.52,.10,.065,.04),))
+            shape([(.006,.49),(.081,.49),(.085,.78),(.026,.78)],coat,dark=.67,
+                  material="cloth",normal=(.30,.05,.95),curvature=(1.4,.1),
+                  folds=((.48,.10,.065,-.04),))
             shape([(-.075,.76),(-.015,.76),(-.009,.815),(-.112,.815),(-.110,.79)],self.exposed,dark=.72,material="metal")
             shape([(.026,.76),(.084,.76),(.113,.801),(.109,.817),(.025,.815)],self.exposed,dark=.72,material="metal")
             # Coat torso and softly separated arm planes. Facets describe the
             # light rather than using the circle-and-trapezoid icon convention.
             shape([(-.048,.165),(.046,.165),(.096,.206),(.081,.365),(.104,.541),
                    (.023,.568),(-.024,.562),(-.107,.538),(-.080,.353),(-.096,.207)],
-                  coat,dark=.20,material="cloth")
-            shape([(-.096,.207),(-.141,.237),(-.164,.397),(-.102,.47),(-.071,.425),
-                   (-.110,.365),(-.071,.265)],coat,dark=.34,material="cloth")
-            shape([(.095,.207),(.142,.245),(.142,.419),(.071,.474),(.045,.427),
-                   (.099,.379),(.067,.270)],coat,dark=.08,material="cloth")
+                  coat,dark=.20,material="cloth",normal=(-.05,-.03,1),curvature=(2.1,.50),
+                  folds=((.22,.075,.075,.09),(.80,.065,-.055,-.12),(.56,.11,.030,.02)))
+            left_arm=[(-.096,.207),(-.141,.237),(-.164,.397),(-.102,.47),(-.071,.425),
+                      (-.110,.365),(-.071,.265)]
+            right_arm=[(.095,.207),(.142,.245),(.142,.419),(.071,.474),(.045,.427),
+                       (.099,.379),(.067,.270)]
+            for arm in (left_arm,right_arm):
+                self.shadow([pt(a,b) for a,b in arm],blur=.0025,offset=(.002,.004),opacity=.20)
+            shape(left_arm,coat,dark=.20,material="cloth",
+                  normal=(-.40,.08,.91),curvature=(2.1,.65),folds=((.53,.095,.075,.18),))
+            shape(right_arm,coat,dark=.20,material="cloth",
+                  normal=(.38,.10,.92),curvature=(2.1,.65),folds=((.47,.095,.075,-.18),))
+            # Shallow folded seams and contact shade use the same profile
+            # light strength as the other miniature shadows.
+            fold_opacity=min(.45,.18*self.shadow_strength)
+            self.line([pt(-.079,.274),pt(-.068,.352),pt(-.086,.425)],
+                      coat,dark=.70,width=1.4,opacity=fold_opacity)
+            self.line([pt(.078,.276),pt(.093,.377),pt(.056,.429)],
+                      coat,dark=.70,width=1.4,opacity=fold_opacity)
             # Neck, jaw and a three-quarter head: one common material is lit
             # across distinct planes, maintaining exposed-silhouette contrast.
-            shape([(-.025,.126),(.032,.126),(.030,.188),(-.029,.184)],self.exposed,dark=.31)
+            shape([(-.025,.126),(.032,.126),(.030,.188),(-.029,.184)],self.exposed,dark=.31,
+                  normal=(.10,.08,.99),curvature=(1,.5))
             head=[(-.052,.022),(-.034,-.008),(.024,-.012),(.054,.024),(.056,.065),
                   (.071,.082),(.055,.097),(.046,.136),(.006,.158),(-.036,.131),(-.053,.079)]
-            shape(head,self.exposed,dark=.20)
+            self.shadow([pt(a,b) for a,b in head],blur=.0025,offset=(.003,.006),opacity=.22)
+            shape(head,self.exposed,dark=.20,normal=(-.08,-.06,.995),curvature=(2.4,1.3))
             shape([(.024,-.012),(.054,.024),(.056,.065),(.071,.082),(.055,.097),
-                   (.046,.136),(.006,.158),(.014,.065)],self.exposed,dark=.38)
+                   (.046,.136),(.006,.158),(.014,.065)],self.exposed,dark=.20,
+                  normal=(.64,.08,.77),curvature=(1.3,.7))
             shape([(-.052,.026),(-.034,-.008),(.024,-.012),(.054,.024),(.041,.046),
                    (-.010,.025),(-.051,.061)],coat,dark=.68,material="cloth")
             shape([(-.048,.165),(-.010,.211),(-.036,.262),(-.067,.198)],"paper",dark=.13)
@@ -560,12 +626,16 @@ class Studio:
             # An original blank dispatch clipboard gives the central silhouette
             # a task and produces an occlusion edge against the coat.
             if scale==1:
-                shape([(-.068,.362),(.073,.337),(.096,.523),(-.047,.551)],"paper",dark=.07)
+                clipboard=[(-.068,.362),(.073,.337),(.096,.523),(-.047,.551)]
+                self.shadow([pt(a,b) for a,b in clipboard],blur=.0025,offset=(.003,.004),opacity=.14)
+                shape(clipboard,"paper",dark=.07)
                 for dy in (.39,.42,.45,.48):
                     self.line([pt(-.043,dy),pt(.060,dy-.017)],"paper_ink",width=.8,opacity=.36)
                 shape([(-.009,.346),(.030,.339),(.035,.372),(-.004,.378)],"secondary_accent",dark=.1,material="metal")
-            shape([(-.102,.438),(-.083,.424),(-.051,.448),(-.058,.474),(-.087,.478)],self.exposed,dark=.27)
-            shape([(.082,.440),(.066,.425),(.032,.448),(.040,.474),(.070,.478)],self.exposed,dark=.18)
+            shape([(-.102,.438),(-.083,.424),(-.051,.448),(-.058,.474),(-.087,.478)],
+                  self.exposed,dark=.27,curvature=(.9,.4))
+            shape([(.082,.440),(.066,.425),(.032,.448),(.040,.474),(.070,.478)],
+                  self.exposed,dark=.18,curvature=(.9,.4))
 
     def coins(self):
         for x,n in ((.25,4),(.49,7),(.72,3)):
