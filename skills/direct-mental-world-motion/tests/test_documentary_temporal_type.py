@@ -119,6 +119,51 @@ class DocumentaryTemporalTypeTests(unittest.TestCase):
             rows = image.info["text_regions"][0]["words"]
             self.assertEqual([row["highlighted"] for row in rows], [False, True])
 
+    def test_counter_intermediate_value_has_one_sharp_numeral_per_exposure(self):
+        """Reproduce the B20/B23 intermediate-count shutter windows directly."""
+        for start, end_value, label in ((605, 12, "DISTRICTS"), (690, 100, "COMPLETED")):
+            spec = {"component": "counter", "size": [700, 390], "font_size": 158,
+                    "label_size": 32, "from": 0, "to": end_value, "label": label,
+                    "start_frame": start, "end_frame": start+3}
+            frames = [start+1-1/6, start+1, start+1+1/6]
+            images = [render_component(spec, frame=frame, fps=24, seed=17,
+                                       asset_root=self.root, look_profile=self.profile)
+                      for frame in frames]
+            with self.subTest(final_value=end_value):
+                self.assertEqual(len({image.tobytes() for image in images}), 1)
+                self.assertEqual(len({image.info["display_text"] for image in images}), 1)
+                self.assertTrue(all(image.info["numeral_frame"] == start+1 for image in images))
+                self.assertGreater(len({image.info["progress"] for image in images}), 1,
+                                   "Continuous animation diagnostics must retain the physical clock")
+                self.assertNotEqual(images[0].info["display_text"], str(end_value))
+
+    def test_counter_card_still_has_physical_camera_blur(self):
+        scene = self.scene()
+        layer = next(row for row in scene["shots"][0]["layers"] if row["id"] == "headline")
+        layer.clear()
+        layer.update(id="counter", kind="component", role="foreground", component="counter",
+                     size=[560, 150], x=320, y=180, font_size=70,
+                     start_frame=10, end_frame=13, **{"from": 0, "to": 100})
+        renderer = Renderer(scene, self.root)
+        arrays = [renderer.instantaneous(time) for time in renderer.sample_times(11)]
+        self.assertGreater(len({array.tobytes() for array in arrays}), 1)
+        expected = np.uint8(np.rint(np.clip(sum(arrays)[..., :3]/3, 0, 1)*255))
+        np.testing.assert_array_equal(np.asarray(renderer.render(11, finishing=False)), expected)
+
+    def test_one_frame_counter_cache_uses_the_same_centre_clock_as_its_digits(self):
+        scene = self.scene()
+        layer = next(row for row in scene["shots"][0]["layers"] if row["id"] == "headline")
+        layer.clear()
+        layer.update(id="counter", kind="component", role="foreground", component="counter",
+                     size=[560, 150], x=320, y=180, font_size=70,
+                     start_frame=10, end_frame=11, **{"from": 0, "to": 100})
+        renderer = Renderer(scene, self.root)
+        bound = next(row for row in renderer.scene["shots"][0]["layers"] if row["id"] == "counter")
+        self.assertEqual(source_clock(bound, 10-1/6, 24), (False, "data_after"))
+        for frame in (9, 10, 8, 11, 10):
+            self.assertEqual(renderer.render(frame, finishing=False).tobytes(),
+                             Renderer(scene, self.root).render(frame, finishing=False).tobytes())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,0 +1,26 @@
+{
+  "name": "flyer-brand-engine",
+  "command": [
+    "node",
+    "skills/design-mental-world-flyers/scripts/brand_engine_test.cjs"
+  ],
+  "started_at_utc": "2026-12-08T11:43:03+00:00",
+  "finished_at_utc": "2026-12-08T11:43:03+00:00",
+  "returncode": 0,
+  "seconds": 0.369,
+  "stdout": "flyer-brand-engine.stdout.log",
+  "stderr": "flyer-brand-engine.stderr.log",
+  "stdout_sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "kind": "node-checks",
+  "unittest_count": null,
+  "custom_check_count": 10,
+  "skipped": 0,
+  "failures": 0,
+  "errors": 0,
+  "expected_failures": 0,
+  "unexpected_successes": 0,
+  "count_evidence_valid": true,
+  "custom_checks_passed": 10,
+  "passed": true
+}

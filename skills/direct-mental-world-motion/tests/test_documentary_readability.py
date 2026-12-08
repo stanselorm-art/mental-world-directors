@@ -7,6 +7,7 @@ They are narrow readability checks, not an artistic or listening approval.
 """
 from copy import deepcopy
 import importlib.util
+import json
 from pathlib import Path
 import shutil
 import sys
@@ -53,6 +54,56 @@ def pixel_contrast(image, background, mask):
     return (np.maximum(foreground, ground) + .05) / (np.minimum(foreground, ground) + .05)
 
 
+class DocumentaryMaterialRecessionTests(unittest.TestCase):
+    def test_native_material_recession_preserves_alpha_and_solid_occlusion(self):
+        # Native prop dimensions; use edge/shadow/interior samples deliberately,
+        # so a replacement global opacity would fail this regression.
+        source = Image.new("RGBA", (900, 620), (220, 185, 110, 255))
+        alpha = np.full((620, 900), 255, dtype=np.uint8)
+        alpha[:, :80] = 0
+        alpha[:, 80:120] = 128
+        source.putalpha(Image.fromarray(alpha))
+        for brand in ("northvale", "voltcrate"):
+            profile = json.loads((DEMO / "brands" / brand / "brand_kit.json").read_text())
+            with self.subTest(brand=brand):
+                context = art.recede_material(source, profile, .65)
+                hero = art.recede_material(source, profile, .23)
+                np.testing.assert_array_equal(np.asarray(context)[..., 3], alpha)
+                np.testing.assert_array_equal(np.asarray(hero)[..., 3], alpha)
+                self.assertEqual(context.size, (900, 620))
+                backdrops = [Image.new("RGBA", source.size, profile["palette"][role])
+                             for role in ("primary_accent", "secondary_accent")]
+                over = [np.asarray(Image.alpha_composite(backdrop, context)) for backdrop in backdrops]
+                np.testing.assert_array_equal(over[0][alpha == 255], over[1][alpha == 255])
+                self.assertTrue(np.any(over[0][alpha == 0] != over[1][alpha == 0]))
+                base = np.array(ImageColor.getrgb(profile["palette"]["base"]), dtype=float)
+                original_distance = np.linalg.norm(np.array(source.getpixel((400, 300))[:3]) - base)
+                hero_distance = np.linalg.norm(np.array(hero.getpixel((400, 300))[:3]) - base)
+                context_distance = np.linalg.norm(np.array(context.getpixel((400, 300))[:3]) - base)
+                self.assertLess(context_distance, hero_distance)
+                self.assertLess(hero_distance, original_distance)
+                self.assertGreater(context_distance, original_distance * .4)
+
+    def test_material_recession_obeys_profile_light_strength_and_base(self):
+        source = Image.new("RGBA", (900, 620), (240, 240, 240, 255))
+        profile = json.loads((DEMO / "brands/northvale/brand_kit.json").read_text())
+        low = deepcopy(profile)
+        low["component_skin"]["shadow_opacity"] = .1
+        high = deepcopy(profile)
+        high["component_skin"]["shadow_opacity"] = .8
+        low_pixel = np.array(art.recede_material(source, low, .65).getpixel((400, 300))[:3])
+        high_pixel = np.array(art.recede_material(source, high, .65).getpixel((400, 300))[:3])
+        base = np.array(ImageColor.getrgb(profile["palette"]["base"]))
+        self.assertGreater(np.linalg.norm(high_pixel - base), np.linalg.norm(low_pixel - base))
+        changed = deepcopy(low)
+        changed["palette"]["base"] = profile["palette"]["secondary_accent"]
+        self.assertNotEqual(art.recede_material(source, changed, .65).tobytes(),
+                            art.recede_material(source, low, .65).tobytes())
+        self.assertEqual(art.recede_material(source, profile, 0).tobytes(), source.tobytes())
+        with self.assertRaises(ValueError):
+            art.recede_material(source, profile, 1.1)
+
+
 @unittest.skipUnless(shutil.which("ffmpeg"), "The committed voice fixture needs local FFmpeg")
 class DocumentaryReadabilityTests(unittest.TestCase):
     @classmethod
@@ -69,10 +120,10 @@ class DocumentaryReadabilityTests(unittest.TestCase):
             profile = load_profile(profile_path)
             plan, raw = planning.build_demo_plan(voice, bpm=bpm)
             root = cls.root / brand / "scene"
-            scene, records, _ = art.build_scene(plan, profile_path, root)
+            scene, records, assets = art.build_scene(plan, profile_path, root)
             _, _, _, reports = planning.build_manifests(plan, raw, scene, records, asset_root=root)
             cls.cases[brand] = dict(profile=profile, scene=scene, root=root,
-                                    records=records, reports=reports)
+                                    records=records, reports=reports, assets=assets)
 
     def finished(self, brand, frame, *, backing=True, glyphs=True, hero=True,
                  bright_context=None):
@@ -167,8 +218,9 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                 shot = renderer.scene["shots"][21]
                 layer = next(item for item in shot["layers"] if item["id"] == "information")
                 self.assertEqual(layer["component"], "data_chart")
-                self.assertEqual(case["records"][21]["copy_start_frame"], 630)
-                times = [sample for frame in (630, 631) for sample in renderer.sample_times(frame)]
+                first = case["records"][21]["copy_start_frame"]
+                self.assertEqual(first, shot["start_frame"])
+                times = [sample for frame in (first, first+1) for sample in renderer.sample_times(frame)]
                 self.assertEqual(len(set(times)), 6)
                 images = [render_component(layer, frame=time, fps=24,
                                            seed=case["scene"]["seed"], asset_root=case["root"])
@@ -186,6 +238,96 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                                for image in images]
                     self.assertEqual(len(set(patches)), 1,
                                      f"{value} changes pixels inside its fixed reading box")
+
+    def test_incoming_copy_and_surface_have_one_complete_exposure_at_the_cut(self):
+        """World dissolves/wipes cannot fade or splice a new proposition.
+
+        Evaluate every actual shutter sample at every ordinary handoff, not
+        only the integer cut. The complete proposition switches above the
+        continuing world morph; the continuously carried chart is exempt.
+        """
+        for brand, case in self.cases.items():
+            renderer = Renderer(case["scene"], case["root"])
+            for index, boundary in enumerate(renderer.scene["transitions"]):
+                if index == 21:
+                    continue
+                shot = renderer.scene["shots"][index + 1]
+                for layer in shot["layers"]:
+                    if layer["id"] not in {"information", "information-backing"}:
+                        continue
+                    with self.subTest(brand=brand, boundary=index + 1, layer=layer["id"]):
+                        for frame in range(boundary["start_frame"], boundary["cut_frame"]):
+                            for sample in renderer.sample_times(frame):
+                                self.assertEqual(project(layer, shot["camera"], sample, 1920, 1080)["opacity"], 0)
+                        for sample in renderer.sample_times(boundary["cut_frame"]):
+                            self.assertEqual(project(layer, shot["camera"], sample, 1920, 1080)["opacity"], 1)
+                record = case["records"][index + 1]
+                if record["timed_words"]:
+                    first = record["timed_words"][0]
+                    self.assertLessEqual(record["copy_start_frame"] - first["start_frame"],
+                                         case["profile"]["craft"]["word_cue_tolerance_frames"])
+                    self.assertLess(record["copy_start_frame"], first["end_frame"],
+                                    "The first highlighted word must still be on screen during its cue")
+
+    def test_physical_context_and_title_hero_keep_opaque_materials(self):
+        for brand, case in self.cases.items():
+            for shot in case["scene"]["shots"]:
+                with self.subTest(brand=brand, shot=shot["id"]):
+                    for layer in shot["layers"]:
+                        if layer["id"] not in {"hero", "context"}:
+                            continue
+                        self.assertEqual(layer.get("opacity", 1), 1)
+                        image = Image.open(case["root"] / layer["path"]).convert("RGBA")
+                        self.assertEqual(image.size, (900, 620))
+                        # Rain/cloud miniatures are intentionally translucent
+                        # media; solid object faces must still be opaque.
+                        if not Path(layer["path"]).stem.endswith("-rain"):
+                            self.assertGreater(np.count_nonzero(np.asarray(image)[..., 3] == 255), 100)
+                        if layer["id"] == "context":
+                            self.assertGreater(layer["focus_blur"], 1)
+
+    def test_documented_transition_defects_have_no_partial_incoming_pixels(self):
+        """Reproduce the actual shared-route/hidden/recovery/end-card cases.
+
+        Removing the incoming reading group must leave transition pixels
+        unchanged. Removing only its entry protection must bring back visible
+        blended or sliced content, proving the control would catch a regression.
+        The fully settled frame must contain that same incoming group.
+        """
+        for brand, case in self.cases.items():
+            for incoming in (11, 38, 44, 49):
+                boundary = case["scene"]["transitions"][incoming - 1]
+                frame = boundary["cut_frame"] - 1
+                actual = Renderer(case["scene"], case["root"])
+                without = deepcopy(case["scene"])
+                without["shots"][incoming]["layers"] = [layer for layer in without["shots"][incoming]["layers"]
+                    if layer["id"] not in {"information", "information-backing"}]
+                # A missing reading plane can orphan a protection ID in either
+                # adjacent boundary. Keep every still-owned protection entry;
+                # remove only names whose layer was actually deleted here.
+                for index, affected in enumerate(without["transitions"]):
+                    adjacent = {layer["id"] for shot in without["shots"][index:index + 2]
+                                for layer in shot["layers"]}
+                    affected["protected_layers"] = [name for name in affected["protected_layers"]
+                                                      if name in adjacent]
+                absent = Renderer(without, case["root"])
+                broken = deepcopy(case["scene"])
+                broken["transitions"][incoming-1]["protected_layers"] = [name for name in broken["transitions"][incoming-1]["protected_layers"]
+                    if name not in {"information", "information-backing"}]
+                for layer in broken["shots"][incoming]["layers"]:
+                    if layer["id"] in {"information", "information-backing"}:
+                        curve = layer["keyframes"][2:]
+                        if curve:
+                            layer["keyframes"] = curve
+                        else:
+                            layer.pop("keyframes")
+                unprotected = Renderer(broken, case["root"])
+                with self.subTest(brand=brand, incoming=case["scene"]["shots"][incoming]["id"]):
+                    protected = np.asarray(actual.render(frame))
+                    np.testing.assert_array_equal(protected, np.asarray(absent.render(frame)))
+                    self.assertGreater(np.count_nonzero(np.any(protected != np.asarray(unprotected.render(frame)), axis=2)), 1000)
+                    settled = boundary["cut_frame"]
+                    self.assertGreater(np.count_nonzero(np.any(np.asarray(actual.render(settled)) != np.asarray(absent.render(settled)), axis=2)), 1000)
 
     def test_persistent_disclosure_is_identical_across_the_actual_transition(self):
         for brand, case in self.cases.items():
@@ -211,22 +353,56 @@ class DocumentaryReadabilityTests(unittest.TestCase):
         for brand, case in self.cases.items():
             with self.subTest(brand=brand):
                 profile = case["profile"]
-                repaired = art.prop("bicycle", profile, variant=7, cutout=True)
-                dark_profile = deepcopy(profile)
-                dark_profile["palette"]["ink"] = profile["palette"]["paper_ink"]
-                previous = art.prop("bicycle", dark_profile, variant=7, cutout=True)
-                delta = np.any(np.asarray(repaired)[..., :3] != np.asarray(previous)[..., :3], axis=2)
-                # The right-hand bike is exposed against the actual scene base;
-                # its wheels are clear of the foreground rider-count card.
-                delta[:, :round(repaired.width * .62)] = False
-                source = Image.new("RGBA", repaired.size, (255, 255, 255, 0))
-                source.putalpha(Image.fromarray(np.uint8(delta) * 255, "L"))
                 renderer = Renderer(case["scene"], case["root"])
                 shot = renderer.scene["shots"][7]
                 layer = next(layer for layer in shot["layers"] if layer["id"] == "hero")
+                # Contrast against the adjacent backing is a settled-object
+                # measurement. A fractional sample may still be in a transfer
+                # even when the integer frame equals that transfer's end.
+                frame = next(frame for frame in range(case["records"][7]["action_end_frame"],
+                                                       shot["end_frame"])
+                             if all(not boundary["start_frame"] <= sample < boundary["end_frame"]
+                                    for sample in renderer.sample_times(frame)
+                                    for boundary in renderer.scene["transitions"]))
+                asset = next(item for item in case["assets"]["assets"]
+                             if item["path"] == layer["path"])
+                variant = asset["continuous_object_variant"]
+                dark_profile = deepcopy(profile)
+                dark_profile["palette"]["ink"] = profile["palette"]["paper_ink"]
+                # Identify the ink before the source's spatial antialiasing.
+                # Promoting every changed output RGB value to opaque coverage
+                # incorrectly includes barely covered rim/spoke fringes.
+                studio = sys.modules["documentary_procedural_objects"].Studio
+                finish = studio.finish
+                native = []
+                def capture_native(instance):
+                    native.append(np.asarray(instance.image).copy())
+                    return finish(instance)
+                with mock.patch.object(studio, "finish", capture_native):
+                    repaired = art.prop("bicycle", profile, variant=variant, cutout=True)
+                    previous = art.prop("bicycle", dark_profile, variant=variant, cutout=True)
+                with Image.open(case["root"] / layer["path"]) as actual_source:
+                    np.testing.assert_array_equal(np.asarray(repaired), np.asarray(actual_source.convert("RGBA")))
+                delta = np.any(native[0][..., :3] != native[1][..., :3], axis=2)
+                # The regression concerns the exposed rightmost wheel against
+                # the scene base. Derive its ellipse from bicycle() geometry.
+                # The former x > .62 region also sampled overlapping larger
+                # wheels over the market; removing the whole hero is not their
+                # adjacent backing. Do not claim that broader region passes.
+                offset, scale = .47, .51
+                cx = offset + .66 * scale
+                cy = .40 + (1 - scale) * .07 + .39 * scale
+                rx, ry = .13 * scale, .19 * scale
+                yy, xx = np.indices(delta.shape, dtype=np.float32)
+                wheel = (((xx / delta.shape[1] - cx) / rx) ** 2
+                         + ((yy / delta.shape[0] - cy) / ry) ** 2) <= 1
+                coverage = Image.fromarray(np.uint8(delta & wheel) * 255, "L")
+                coverage = coverage.resize(repaired.size, Image.Resampling.LANCZOS)
+                source = Image.new("RGBA", repaired.size, (255, 255, 255, 0))
+                source.putalpha(coverage)
                 source = source.resize(tuple(layer["size"]), Image.Resampling.LANCZOS)
                 samples = []
-                for time in renderer.sample_times(260):
+                for time in renderer.sample_times(frame):
                     transform = project(layer, shot["camera"], time, 1920, 1080)
                     plane, x, y = warp_plane(associated_image(premultiply(source)), transform, (1920, 1080))
                     alpha = np.zeros((1080, 1920), np.float32)
@@ -234,9 +410,20 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                     samples.append(alpha)
                 mask = np.mean(samples, axis=0) >= .99
                 self.assertGreater(np.count_nonzero(mask), 300)
-                contrast = pixel_contrast(self.finished(brand, 260),
-                                          self.finished(brand, 260, hero=False), mask)
+                contrast = pixel_contrast(self.finished(brand, frame),
+                                          self.finished(brand, frame, hero=False), mask)
                 self.assertGreaterEqual(float(np.quantile(contrast, .01)), 3)
+                # The actual old dark-ink choice must still fail the same
+                # geometric samples and 3:1 gate after all final finishing.
+                old_path = self.root / (brand + "-original-dark-bicycle.png")
+                previous.save(old_path)
+                old_scene = deepcopy(case["scene"])
+                old_hero = next(layer for layer in old_scene["shots"][7]["layers"]
+                                if layer["id"] == "hero")
+                old_hero["path"] = str(old_path)
+                old_frame = np.asarray(Renderer(old_scene, case["root"]).render(frame))
+                old_contrast = pixel_contrast(old_frame, self.finished(brand, frame, hero=False), mask)
+                self.assertLess(float(np.quantile(old_contrast, .01)), 3)
 
     def test_cutout_strokes_change_without_recolouring_paper_face_details(self):
         for brand, case in self.cases.items():

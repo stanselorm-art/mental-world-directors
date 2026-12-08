@@ -83,7 +83,7 @@ The kernel network restriction is inherited by Blender as well as the other chil
 The source modules are concrete and editable:
 
 - `demo_plan.py` validates the committed utterance and applies the unchanged timing helper to fifty exact editorial windows. It derives the ledger and reading-time contract from actual component copy, not headline labels.
-- `demo_art.py` and `procedural_objects.py` build one hundred original material illustrations and fifty depth tableaux from the active profile. Foreground camera translation is 1.667 times midground, native background is 0.5 times; atmosphere is separate. A continuous global camera curve preserves the fiction disclosure and the carried two-shot chart. Route cards print their exact proposition, the chart names its district unit, and the foreground ledger describes the actual component text. During dissolves and wipes, different outgoing copy and its reading surface clear between complete shutter intervals after the reading hold; the incoming proposition enters with the new picture field. The physical scene retains the profile's transition, while the identical two-shot chart and disclosure remain continuous.
+- `demo_art.py` and `procedural_objects.py` build one hundred original material illustrations and fifty depth tableaux from the active profile, over a globally continuous material background. Foreground camera translation is 1.667 times midground, contextual props use 0.5 times and the deeper background uses 0.25 times; atmosphere is separate. Every adjacent pair has two authored physical object transfers: shared objects retain their original geometry/markings, and different objects use an explicitly described registered silhouette morph. The renderer uses the profile's transition duration/easing and bounded alpha-support geometry, preserving foreground occlusion and a continuous depth handoff. A complete protected reading surface switches at the original stressed-word cut above that motion; the identical two-shot chart and fiction disclosure retain their exact clocks. Counter digits stay sharp within each exposure while physical motion retains blur. These are original 2.5D image transformations, not reconstructed 3D or evidence that a final movie has passed visual review.
 - `tier_a.py` verifies the explicit local Blender, checkpoints the three optional environment plates and attaches them behind the existing native art. `blender_scene.py` is the original Blender-only mesh/material/light worker. Its distant plates use a 0.4 camera-translation ratio relative to midground; no native layer is replaced.
 - `demo_audio.py` verifies lossless source PCM, builds the chapter-aware score and mapped CC0/procedural effects, processes the profile room and renders the four-stem mix. The score uses the same BPM as the formula.
 - `run_demo.py` registers authored demo handlers with the real checkpointed pipeline. It renders seven native style frames, a twelve-second representative picture sequence, full finished frames, sound, a measured H.264/AAC master and native review evidence.
@@ -158,6 +158,36 @@ The helper decodes the final movie for fresh integrated loudness and true-peak m
 The supplementary annotations retain byte-identical copies of the three rendered cue buses and the original cue report. A separate relocation record changes their paths for review. Meaningful visual events and motivated cuts are explicitly authored declarations derived from the real scene, ledger and art records; they are not observations of acoustic or visual content. Supplementary triage uses the existing native extraction rather than extracting it again. Missing text/logo observations remain unverified, and voice and sound scores stay null until someone actually listens.
 
 Keep `audio-review.json` together with every file in its `artifacts` list. The report cannot include its own hash, so export it as an additional `--evidence` file as well as its supporting files. Measurements and exact reconstruction establish technical integrity; listening is still required to judge narration, music and effect suitability.
+
+## Complete actual playback and acceptance review
+
+`review_acceptance.py` prepares a portable local playback packet from a project whose `review` stage is complete. It first uses the existing export verifier to check source/state/artifact identity, the encoded frame clock and final loudness. It then copies the exact MP4, script, research record, profile snapshot, brand board, native-frame inventory, encode record and loudness record into a new directory. The source project and all earlier reviews remain unchanged.
+
+```bash
+python examples/documentary-demo/review_acceptance.py prepare \
+  --project outputs/northvale --out outputs/northvale-playback
+python examples/documentary-demo/review_acceptance.py prepare \
+  --project outputs/voltcrate --out outputs/voltcrate-playback
+```
+
+Open each packet's `review.html` directly in a local browser and select that packet's `film.mp4`. No server, installation or network connection is required. The page uses local SHA-256 to verify the selected file before playback; a browser without local Web Crypto support must report that limitation. The player records normal-speed visible playback and unmuted/nonzero-volume intervals. Pausing and replaying are permitted; seeking, hidden-page intervals and accelerated playback do not create qualifying coverage. The selected native-frame PNGs remain in the separate full native-review packet; the copied inventory preserves their exact identities and original paths.
+
+Watch and listen to the complete movie, inspect relevant native-frame findings, and read the exact script/source record. Enter an identified reviewer's literal observations and honest scores. **Every category initially remains unverified.** Playing a movie does not populate a score, approve an image or establish that the soundtrack was actually heard. A real reviewer must explicitly confirm each relevant review scope. Save the downloaded `review-decisions.json` beside `packet.json`, retaining every below-target or unreviewed finding.
+
+Validate those decisions against the exact final native-design and independent audio reports:
+
+```bash
+python examples/documentary-demo/review_acceptance.py validate \
+  --packet outputs/northvale-playback \
+  --decisions outputs/northvale-playback/review-decisions.json \
+  --design-gate outputs/northvale-bound-review/final-design-validation.json \
+  --audio-review outputs/northvale-audio-review/audio-review.json \
+  --out outputs/northvale-acceptance.json
+```
+
+Repeat for Voltcrate. The validator uses the pipeline's existing `documentary-self-score/1` schema and nine category names. It rejects changed movie/evidence bytes, incomplete or unconfirmed playback/listening, still-only camera or rhythm ratings, missing source review, absent final gates and scores below 4. Its process returns `0` for complete recorded acceptance, `1` for a valid but unfinished/below-target review, and `2` for malformed or stale evidence. Existing output reports are never overwritten.
+
+The resulting decision validates **the supplied reviewer declarations and their evidence bindings**. It cannot authenticate a person, prove attention, determine that speakers were connected, or independently judge the film. Keep those limits explicit; a filled form or telemetry record is not a substitute for actual perception. Do not raise artistic scores merely to make the validator pass. If the host cannot present continuous picture and sound for real inspection, deliver the packet and keep the affected categories unverified until that review occurs.
 
 ## Current completed productions and review
 

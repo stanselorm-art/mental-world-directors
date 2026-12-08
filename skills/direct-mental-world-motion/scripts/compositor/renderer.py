@@ -24,6 +24,7 @@ from .easing import ease, keyframes
 from .textures import texture, torn_paper_mask, apply_layer_effects
 from .typography import render_type, word_cue_clock
 from .components import render_component
+from .transfers import RegisteredMorph, transfer_geometry, sweep_plane
 from .finishing import finish_frame, brand_drift
 from .profile_skin import (bind_scene, legacy_color, profile_assets,
                            profile_keyframes, material_plane, motion_progress, apply_card_edge)
@@ -266,6 +267,36 @@ def validate_scene(scene):
         if item["type"] == "iris":
             anchor = item.get("anchor", [.5, .5])
             if not isinstance(anchor, (list, tuple)) or len(anchor) != 2 or any(not 0 <= finite(v, "Iris anchor") <= 1 for v in anchor): raise ValueError("Iris anchor must be normalized x/y")
+        protected = item.get("protected_layers", [])
+        if not isinstance(protected, list) or any(not isinstance(value, str) or not value for value in protected) or len(set(protected)) != len(protected):
+            raise ValueError("protected_layers must contain unique layer IDs")
+        if any(value not in {layer["id"] for shot in (before, after) for layer in shot["layers"]} for value in protected):
+            raise ValueError("A protected layer must belong to an adjacent shot")
+        transfers = item.get("anchor_transfers", [])
+        if not isinstance(transfers, list): raise ValueError("anchor_transfers must be an array")
+        if protected and not transfers:
+            raise ValueError("Protected transition overlays require registered anchor transfers")
+        if transfers and (instantaneous or item["type"] not in {"dissolve", "foreground_match_cut", "wipe"}):
+            raise ValueError("Registered transfers need a nonempty dissolve, foreground transfer or wipe window")
+        used = [set(), set()]
+        for transfer in transfers:
+            if not isinstance(transfer, dict) or transfer.get("mode") not in {"same_object", "silhouette_morph"}:
+                raise ValueError("A transferred anchor needs same_object or silhouette_morph mode")
+            if not isinstance(transfer.get("meaning"), str) or not transfer["meaning"].strip():
+                raise ValueError("A transferred anchor needs its authored semantic relationship")
+            if transfer["mode"] == "same_object" and (not isinstance(transfer.get("outgoing_object"), str)
+                    or not transfer["outgoing_object"].strip() or transfer.get("incoming_object") != transfer["outgoing_object"]):
+                raise ValueError("same_object transfers must declare one unchanged object identity")
+            for side, key, shot in ((0, "outgoing_layer", before), (1, "incoming_layer", after)):
+                name = transfer.get(key)
+                layer = next((layer for layer in shot["layers"] if layer["id"] == name), None)
+                if layer is None or layer.get("kind") != "image" or name in protected or name in used[side]:
+                    raise ValueError("Transfer anchors must be unique noncopy image layers owned by the adjacent shots")
+                if "size" not in layer:
+                    raise ValueError("A transferred image needs its explicit source-plane size")
+                if layer.get("blend_mode", "normal") != "normal":
+                    raise ValueError("Registered object transfers currently require normal alpha compositing")
+                used[side].add(name)
     return fps
 
 
@@ -289,10 +320,11 @@ def source_clock(layer, frame, fps):
             else: dynamic = True
         else: dynamic = True
     if kind == "component" and layer.get("component", layer.get("type")) in ANIMATED_COMPONENTS:
+        data_frame = word_cue_clock(layer, frame) if layer.get("component", layer.get("type")) == "counter" else frame
         start = layer.get("start_frame", 0); end = layer.get("end_frame", start + max(1, round(float(fps)*2))) if type(start) is int else None
         if type(start) is not int or type(end) is not int or end <= start: dynamic = True
-        elif frame < start: phases.append("data_before")
-        elif frame >= end-1: phases.append("data_after")
+        elif data_frame < start: phases.append("data_before")
+        elif data_frame >= end-1: phases.append("data_after")
         else: dynamic = True
     return dynamic, "/".join(phases) or "static"
 
@@ -319,7 +351,10 @@ class Renderer:
             self.brand_grade_report = brand_drift(colors, scene.get("finishing", {}).get("grade", {}))
             if not self.brand_grade_report["passed"]: raise ValueError("Numeric grade shifts brand colors beyond DeltaE76 6")
         self.cache, self.source_metadata = OrderedDict(), {}
+        self.transfer_cache = OrderedDict()
         self._frame_source_keys, self.frame_evidence = None, None
+        self._exposure_bin = 0.
+        self._registered_exposure_used = False
         self.xx = np.arange(self.size[0], dtype=np.float32)[None, :]
         self.yy = np.arange(self.size[1], dtype=np.float32)[:, None]
 
@@ -392,13 +427,16 @@ class Renderer:
             while len(self.cache) > 24: self.cache.popitem(last=False)
         return result
 
-    def shot(self, shot, frame, *, only_layer=None, exclude_layer=None):
+    def shot(self, shot, frame, *, only_layer=None, exclude_layer=None,
+             only_layers=None, exclude_layers=(), transparent=False):
         canvas = np.zeros((self.size[1], self.size[0], 4), dtype=np.float32)
-        if only_layer is None:
+        if only_layer is None and only_layers is None and not transparent:
             color = np.array(rgba(self.scene.get("background", legacy_color("background"))), np.float32)/255
             color[:3] *= color[3]; canvas[:] = color
         for layer in sorted(shot["layers"], key=lambda item: -float(item.get("z", 0))):
-            if only_layer is not None and layer["id"] != only_layer or layer["id"] == exclude_layer: continue
+            if ((only_layer is not None and layer["id"] != only_layer)
+                    or (only_layers is not None and layer["id"] not in only_layers)
+                    or layer["id"] == exclude_layer or layer["id"] in exclude_layers): continue
             transform = project(layer, shot.get("camera", {}), frame, self.width, self.height)
             if transform["opacity"] <= 0: continue
             source = self.source(layer, frame)
@@ -412,17 +450,148 @@ class Renderer:
                 canvas[y:y+h, x:x+w] = composite(canvas[y:y+h, x:x+w], plane, layer.get("blend_mode", "normal"))
         return canvas
 
+    def transfer(self, item, transfer, before, after, frame, *, pixels=True):
+        """Evaluate one continuously registered object, never two placed ghosts."""
+        left = next(layer for layer in before["layers"] if layer["id"] == transfer["outgoing_layer"])
+        right = next(layer for layer in after["layers"] if layer["id"] == transfer["incoming_layer"])
+        t = (frame-item["start_frame"])/(item["end_frame"]-item["start_frame"])
+        motion = item.get("_profile_motion")
+        u = motion_progress(t, motion) if motion else ease(item.get("easing", "ease_in_out_cubic"), t)
+        spatial = motion_progress(t, motion, spatial=True) if motion else u
+        a, b = project(left, before.get("camera", {}), frame, self.width, self.height), project(right, after.get("camera", {}), frame, self.width, self.height)
+        # Image dimensions are authored for a transfer; source() preserves that
+        # extent while applying exact fit/material/shadow processing.
+        sizes = [tuple(layer["size"]) for layer in (left, right)]
+        common = max(size[0] for size in sizes), max(size[1] for size in sizes)
+        transform = transfer_geometry(a, b, *sizes, common, u, spatial)
+        depth = (1-u)*float(left.get("z", 0)) + u*float(right.get("z", 0))
+        if not pixels: return transform, common, depth
+        sources = [self.source(layer, frame) for layer in (left, right)]
+        if t == 0 or t == 1:
+            # The exact handle uses its original raster/transform. Avoid an
+            # unnecessary enlarge-and-reduce round trip at ownership changes.
+            source, transform = (sources[0], a) if t == 0 else (sources[1], b)
+        else:
+            key = json.dumps([left, right], sort_keys=True)
+            if key not in self.transfer_cache:
+                self.transfer_cache[key] = RegisteredMorph(*sources)
+                while len(self.transfer_cache) > 4: self.transfer_cache.popitem(last=False)
+            self.transfer_cache.move_to_end(key)
+            source = self.transfer_cache[key].render(u)
+        if transform["focus_blur"] > 0:
+            packed = Image.frombytes("RGBA", source.size, source.tobytes()).filter(ImageFilter.GaussianBlur(transform["focus_blur"]))
+            source = Image.frombytes("RGBa", source.size, packed.tobytes())
+        return source, transform, depth
+
+    def protected_transition(self, item, before, after, frame, world):
+        """Complete reading planes use one editorial state for every exposure."""
+        protected = item.get("protected_layers", [])
+        if not protected: return world
+        # Only editorial ownership is sampled at the output-frame centre.
+        # Physical camera/plane geometry still uses the fractional exposure.
+        shot = before if math.floor(frame+.5) < item["cut_frame"] else after
+        copy = self.shot(shot, frame, only_layers=protected, transparent=True)
+        return composite(world, copy)
+
+    def registered_transition(self, item, before, after, frame, u):
+        protected = item.get("protected_layers", [])
+        transfers = item["anchor_transfers"]
+        # Calculate each current geometry/raster once. Reuse that exact plane
+        # in both authored depth orders. Sorting interpolated z values would
+        # instantly flip opaque overlapping bodies when their depths cross.
+        planes = [self.transfer(item, transfer, before, after, frame) for transfer in transfers]
+        warps = [warp_plane(source, transform, self.size, self.scale)
+                 for source, transform, depth in planes]
+        if self._exposure_bin:
+            self._registered_exposure_used = True
+            for index, transfer in enumerate(transfers):
+                early = self.transfer(item, transfer, before, after, frame-.001, pixels=False)[0]
+                late = self.transfer(item, transfer, before, after, frame+.001, pixels=False)[0]
+                dx = (late["x"]-early["x"])/.002*self._exposure_bin*self.scale
+                dy = (late["y"]-early["y"])/.002*self._exposure_bin*self.scale
+                warps[index] = sweep_plane(warps[index], dx, dy, self.size)
+        shared = {}
+        def ordered(shot, key):
+            canvas = np.zeros((self.size[1], self.size[0], 4), dtype=np.float32)
+            color = np.array(rgba(self.scene.get("background", legacy_color("background"))), np.float32)/255
+            color[:3] *= color[3]; canvas[:] = color
+            overrides = {row[key]: warp for row, warp in zip(transfers, warps)}
+            for layer in sorted(shot["layers"], key=lambda row: -float(row.get("z", 0))):
+                if layer["id"] in protected: continue
+                if layer["id"] in overrides:
+                    warped = overrides[layer["id"]]
+                else:
+                    cache_key = json.dumps([layer, shot.get("camera", {})], sort_keys=True)
+                    if cache_key not in shared:
+                        transform = project(layer, shot.get("camera", {}), frame, self.width, self.height)
+                        if transform["opacity"] <= 0:
+                            shared[cache_key] = None
+                        else:
+                            source = self.source(layer, frame)
+                            if transform["focus_blur"] > 0:
+                                packed = Image.frombytes("RGBA", source.size, source.tobytes()).filter(ImageFilter.GaussianBlur(transform["focus_blur"]))
+                                source = Image.frombytes("RGBa", source.size, packed.tobytes())
+                            shared[cache_key] = warp_plane(source, transform, self.size, self.scale)
+                    warped = shared[cache_key]
+                if warped:
+                    plane, x, y = warped; h, w = plane.shape[:2]
+                    canvas[y:y+h, x:x+w] = composite(canvas[y:y+h, x:x+w], plane, layer.get("blend_mode", "normal"))
+            return canvas
+        outgoing, incoming = ordered(before, "outgoing_layer"), ordered(after, "incoming_layer")
+        if item["type"] == "foreground_match_cut":
+            world = outgoing if frame < item["cut_frame"] else incoming
+        elif item["type"] == "wipe":
+            direction = item.get("direction", "right")
+            coordinate, dimension = (self.yy, self.size[1]) if direction in {"up", "down"} else (self.xx, self.size[0])
+            if direction in {"left", "up"}: coordinate = dimension-1-coordinate
+            mask = np.clip(u*(dimension+1)-coordinate, 0, 1)[..., None]
+            world = incoming*mask + outgoing*(1-mask)
+        else:
+            world = outgoing*(1-u) + incoming*u
+        if item["type"] != "dissolve" and len(transfers) > 1:
+            overlap = np.zeros((self.size[1], self.size[0], 1), dtype=np.float32)
+            for i, first in enumerate(transfers):
+                for j, second in enumerate(transfers[i+1:], i+1):
+                    differences = []
+                    for shot, key in ((before, "outgoing_layer"), (after, "incoming_layer")):
+                        depths = [float(next(layer for layer in shot["layers"] if layer["id"] == row[key]).get("z", 0)) for row in (first, second)]
+                        differences.append(depths[0]-depths[1])
+                    if differences[0]*differences[1] >= 0 or warps[i] is None or warps[j] is None: continue
+                    a, ax, ay = warps[i]; b, bx, by = warps[j]
+                    x0, y0 = max(ax, bx), max(ay, by)
+                    x1, y1 = min(ax+a.shape[1], bx+b.shape[1]), min(ay+a.shape[0], by+b.shape[0])
+                    if x1 <= x0 or y1 <= y0: continue
+                    # The difference between alpha-composited depth orders
+                    # already contains both coverages. Multiplying by their
+                    # product again leaves a hard residual on translucent
+                    # materials and antialiased edges. Select their common
+                    # support; the two complete orders retain the real alpha.
+                    coverage = ((a[y0-ay:y1-ay, x0-ax:x1-ax, 3:4] > 0)
+                                & (b[y0-by:y1-by, x0-bx:x1-bx, 3:4] > 0))
+                    overlap[y0:y1, x0:x1] = np.maximum(overlap[y0:y1, x0:x1], coverage)
+            # Only the common coverage changes foreground ownership; outside
+            # it, the authored wipe/cut remains untouched. Both orders use the
+            # same positions and silhouettes, so this creates no second body.
+            world = world*(1-overlap) + (outgoing*(1-u)+incoming*u)*overlap
+        return self.protected_transition(item, before, after, frame, world)
+
     def instantaneous(self, frame):
         shots = self.scene["shots"]; frame = max(0, min(float(frame), self.scene["total_frames"]-1e-6))
         for index, item in enumerate(self.scene.get("transitions", [])):
             start, cut, end = (item[k] for k in ("start_frame", "cut_frame", "end_frame"))
             if not start <= frame < end: continue
             before, after = shots[index:index+2]; kind = item["type"]
-            if kind == "foreground_match_cut": return self.shot(before if frame < cut else after, frame)
+            if kind == "foreground_match_cut" and not item.get("anchor_transfers"): return self.shot(before if frame < cut else after, frame)
             u = .5*(frame-start)/(cut-start) if frame < cut else .5+.5*(frame-cut)/(end-cut)
             if "_profile_motion" in item:
                 # Retain the exact field/iris midpoint at the authored cut.
                 u = .5*motion_progress(2*u,item["_profile_motion"]) if u < .5 else .5+.5*motion_progress(2*u-1,item["_profile_motion"])
+            if item.get("anchor_transfers"):
+                # Registered geometry uses one uninterrupted profile curve.
+                # Do not restart the velocity easing at the editorial cut.
+                t = (frame-start)/(end-start)
+                u = motion_progress(t, item["_profile_motion"]) if "_profile_motion" in item else ease(item.get("easing", "ease_in_out_cubic"), t)
+                return self.registered_transition(item, before, after, frame, u)
             outgoing = self.shot(before, frame)
             incoming = self.shot(after, frame, exclude_layer=item.get("passing_layer") if kind == "passing" else None)
             if kind == "dissolve": return outgoing*(1-u)+incoming*u
@@ -453,7 +622,7 @@ class Renderer:
     def sample_times(self, frame):
         times = [float(frame)] if self.subframes == 1 or self.shutter == 0 else [frame+((i+.5)/self.subframes-.5)*self.shutter for i in range(self.subframes)]
         for item in self.scene.get("transitions", []):
-            if item["type"] == "foreground_match_cut":
+            if item["type"] == "foreground_match_cut" and not item.get("anchor_transfers"):
                 cut = item["cut_frame"]
                 times = [max(cut, t) if frame >= cut else min(cut-1e-6, t) for t in times]
         return times
@@ -462,15 +631,24 @@ class Renderer:
         if type(frame) is not int or not 0 <= frame < self.scene["total_frames"]: raise ValueError("Frame must be a global integer inside the film")
         self._frame_source_keys = set()
         times, accumulator = self.sample_times(frame), None
-        for time in times:
-            array = self.instantaneous(time)
-            if accumulator is None: accumulator = array
-            else: accumulator += array
+        self._exposure_bin = self.shutter/len(times) if len(times) > 1 else 0.
+        self._registered_exposure_used = False
+        try:
+            for time in times:
+                array = self.instantaneous(time)
+                if accumulator is None: accumulator = array
+                else: accumulator += array
+        finally:
+            self._exposure_bin = 0.
         # RGB of premultiplied result equals composition over black, even when
         # the scene itself is translucent. Dropping straight alpha is incorrect.
         image = Image.fromarray(np.uint8(np.rint(np.clip(accumulator[..., :3]/len(times), 0, 1)*255)), "RGB")
         result = finish_frame(image, {**self.scene.get("finishing", {}), "delivery_scale": self.scale}, frame=frame, seed=self.scene.get("seed", 0)) if finishing else image
-        self.frame_evidence = {"frame": frame, "sample_times": times, "source_metadata": {key:self.source_metadata[key] for key in sorted(self._frame_source_keys)}, "scope": "Last source-plane sample per used layer; source diagnostics are not a screen-space readability or artistic review."}
+        self.frame_evidence = {"frame": frame, "sample_times": times, "source_metadata": {key:self.source_metadata[key] for key in sorted(self._frame_source_keys)},
+                               "registered_object_exposure": {"applied": self._registered_exposure_used,
+                                   "bin_width_frames": self.shutter/len(times) if self._registered_exposure_used else 0,
+                                   "method": "Actual scene samples plus associated-alpha local translation integration within each exposure bin"},
+                               "scope": "Last source-plane sample per used layer; source diagnostics are not a screen-space readability or artistic review."}
         self._frame_source_keys = None
         return result
 

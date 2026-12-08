@@ -1,0 +1,117 @@
+{
+  "schema": "documentary-portable-northvale-revision2-results/1",
+  "recorded_at_utc": "2026-12-08T17:43:51.384711+00:00",
+  "brand": "Northvale",
+  "demonstration_story": "Aster Relay; authored fiction",
+  "acceptance_status": "not_accepted",
+  "summary": "The completed offline render passes technical and sampled-native-frame validation. Full-film perceptual acceptance is still incomplete.",
+  "implementation_revisions": {
+    "runtime": "dc702fb9080c4e28ff9661ca362593e67e2f28bc",
+    "tested": "da9fa1dd56b7a5d8d7aad8a70f9c0b176b6eac22",
+    "test_report_publication": "fa44e70076e26a6d71cf8c529811e703d66a17af",
+    "boundary": "The tested commit changes two test fixtures after the runtime commit; the report commit records results without changing runtime."
+  },
+  "pipeline": {
+    "status": "complete",
+    "completed_stage_count": 15,
+    "total_stage_count": 15,
+    "stages": [
+      "brief",
+      "brand_look",
+      "research",
+      "script",
+      "voice",
+      "timing",
+      "assets",
+      "ledger",
+      "styleframes",
+      "sequence",
+      "render",
+      "sound",
+      "finish",
+      "review",
+      "deliver"
+    ]
+  },
+  "film": {
+    "duration_seconds": 60.1667,
+    "width": 1920,
+    "height": 1080,
+    "frames_per_second": 24,
+    "decoded_picture_frames": 1444,
+    "shot_count": 50,
+    "full_video_decode": "passed",
+    "full_audio_decode": "passed",
+    "duration_rounding": "Four decimal places; exact picture duration is 1444/24 seconds."
+  },
+  "final_encoded_audio_measurement": {
+    "integrated_lufs": -14.0,
+    "loudness_range_lu": 1.4,
+    "true_peak_dbtp": -2.7,
+    "meter": "FFmpeg ebur128 peak=true",
+    "report_resolution_db": 0.1,
+    "passed": true,
+    "scope": "Measurement of final encoded AAC audio; no listening or voice-performance acceptance is implied."
+  },
+  "native_still_review": {
+    "status": "valid",
+    "shot_records": 50,
+    "complete_boundary_windows": 49,
+    "unique_selected_native_pngs": 689,
+    "unique_explicitly_inspected_native_pngs": 689,
+    "native_geometry": [
+      1920,
+      1080
+    ],
+    "explicit_partial_review_files": 4,
+    "offline_binder_exit_code": 0,
+    "visual_quality": "not_certified",
+    "scope": "Every extraction-selected PNG and each complete selected boundary window was actually inspected. This is 689 selected stills from a 1444-frame film, not continuous playback."
+  },
+  "regressions": {
+    "status": "passed",
+    "unit_tests": 706,
+    "custom_checks": 143,
+    "tests_and_checks": 849,
+    "metadata_validations": 2,
+    "skipped": 0,
+    "failures": 0,
+    "errors": 0,
+    "tracked_source_files_unchanged_during_run": 175,
+    "details": "validation/documentary-integration/acceptance-followup/revision2/results.json"
+  },
+  "rubric_scores": {
+    "Layering/depth": null,
+    "Camera": null,
+    "Finishing": null,
+    "Typography": null,
+    "Editing rhythm": null,
+    "Sound design": null,
+    "Voice": null,
+    "Writing": 4,
+    "Brand fit": null
+  },
+  "rubric_scope": {
+    "Writing": "4/5 from reading the complete fictional script and its provenance; this does not score spoken delivery.",
+    "unscored_categories": 8,
+    "null_meaning": "Unverified; no numeric score has been assigned.",
+    "all_categories_at_least_four_verified": false
+  },
+  "recorded_whole_film_review": {
+    "normal_speed_visual_coverage_complete": false,
+    "audible_coverage_complete": false,
+    "scope": "No qualifying complete playback/listening coverage has been recorded for this revised film."
+  },
+  "native_review_limits": [
+    "Several transition middles have broad blur and translucent overlap; actual perceived morph smoothness and editing rhythm still need normal-speed playback review.",
+    "Whole copy/backing planes hand off abruptly while remaining complete in the inspected frames.",
+    "Large faceted or planar prop surfaces and repeated sparse arrangements remain visible; the still gate does not establish Documentary Grade material or composition quality.",
+    "Exact enlarged source crops disproved apparent missing-letter impressions in the full-frame display; the initial observations and corrections remain preserved in the detailed evidence."
+  ],
+  "remaining_acceptance_work": [
+    "Record qualifying whole-film visual playback and audible review.",
+    "Evaluate the eight unscored craft categories from actual appropriate evidence, and fix any confirmed deficiency.",
+    "Complete the final Voltcrate revision-2 render and its independent review, then refresh the dual-brand comparison and final delivery."
+  ],
+  "evidence_scope": "Portable aggregate only. Detailed source-bound review and execution evidence is retained separately. This file contains no private workspace paths, private file IDs or movie/source hash inventory."
+}

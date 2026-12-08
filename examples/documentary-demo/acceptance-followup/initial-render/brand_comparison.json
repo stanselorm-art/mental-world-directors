@@ -1,0 +1,54 @@
+{
+  "schema": "documentary-portable-brand-comparison/1",
+  "iteration": "V1 initial renders",
+  "file": "brand_comparison.jpg",
+  "dimensions": {
+    "width": 1920,
+    "height": 4256
+  },
+  "columns": [
+    "Northvale",
+    "Voltcrate"
+  ],
+  "source_picture_clock": {
+    "width": 1920,
+    "height": 1080,
+    "frames_per_second": 24,
+    "frame_count": 1444
+  },
+  "display_cell": {
+    "width": 960,
+    "height": 540
+  },
+  "rows": [
+    {
+      "encoded_frame": 20,
+      "seconds": 0.8333333333333334
+    },
+    {
+      "encoded_frame": 204,
+      "seconds": 8.5
+    },
+    {
+      "encoded_frame": 240,
+      "seconds": 10.0
+    },
+    {
+      "encoded_frame": 638,
+      "seconds": 26.583333333333332
+    },
+    {
+      "encoded_frame": 810,
+      "seconds": 33.75
+    },
+    {
+      "encoded_frame": 1000,
+      "seconds": 41.666666666666664
+    },
+    {
+      "encoded_frame": 1427,
+      "seconds": 59.458333333333336
+    }
+  ],
+  "scope": "Reduced still comparisons from the original finished films; no continuous playback, listening, revision 2 result or artistic acceptance is established."
+}

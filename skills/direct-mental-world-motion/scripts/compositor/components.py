@@ -14,7 +14,7 @@ import re
 from PIL import Image, ImageDraw, ImageOps
 
 from .textures import texture
-from .typography import finite, plane_size, render_type, rgba, load_font
+from .typography import finite, plane_size, render_type, rgba, load_font, word_cue_clock
 from .profile_skin import (legacy_color, profile_from, skin_component,
                            material_plane, apply_card_edge, motion_progress)
 
@@ -240,12 +240,20 @@ def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None):
     elif kind=="counter":
         start=finite(spec.get("from",spec.get("start_value",spec.get("start",0))),"counter from")
         end=finite(spec.get("to",spec.get("end_value",spec.get("end",100))),"counter to")
-        value=start+(end-start)*u
+        # A numeral is a discrete information state. Blending different
+        # numbers across the shutter creates superimposed, unreadable digits.
+        # Retain the profile's count curve, but evaluate its displayed value
+        # at this output frame's centre. The card/camera still move at every
+        # fractional geometry sample; legacy nonprofile scenes stay unchanged.
+        numeral_frame=word_cue_clock(spec,frame)
+        numeral_progress=progress(spec,numeral_frame,fps)
+        value=start+(end-start)*numeral_progress
         visible=str(spec.get("prefix",""))+number_text(value,spec)+str(spec.get("suffix",""))
         text(visible,(p,p,inner_w,inner_h-(label_h+12 if spec.get("label") else 0)),align="center")
         if spec.get("label"): text(spec["label"],(p,h-p-label_h,inner_w,label_h),size=label,align="center")
         if spec.get("_profile_bound"): draw.line((p,p,w-p,p),fill=accent,width=line_width)
-        canvas.info.update(value=value,display_text=visible)
+        canvas.info.update(value=value,display_text=visible,numeral_frame=numeral_frame,
+                           numeral_progress=numeral_progress)
     elif kind=="map_route":
         title_h=label_h+8 if spec.get("title") else 0
         if title_h: text(spec["title"],(p,p,inner_w,label_h),size=label)

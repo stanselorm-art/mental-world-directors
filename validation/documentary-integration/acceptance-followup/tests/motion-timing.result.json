@@ -1,0 +1,27 @@
+{
+  "name": "motion-timing",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "skills/direct-mental-world-motion/scripts/timing_test.py"
+  ],
+  "started_at_utc": "2026-12-08T11:12:42+00:00",
+  "finished_at_utc": "2026-12-08T11:12:42+00:00",
+  "returncode": 0,
+  "seconds": 0.267,
+  "stdout": "motion-timing.stdout.log",
+  "stderr": "motion-timing.stderr.log",
+  "stdout_sha256": "e5646c348ed4e9550e5d8a8055aba2aeb986e39327bbb1071f7bc27f2a4a6131",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "kind": "json-checks",
+  "unittest_count": null,
+  "custom_check_count": 68,
+  "skipped": 0,
+  "failures": 0,
+  "errors": 0,
+  "expected_failures": 0,
+  "unexpected_successes": 0,
+  "count_evidence_valid": true,
+  "custom_checks_passed": 68,
+  "passed": true
+}

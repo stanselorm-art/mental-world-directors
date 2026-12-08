@@ -298,6 +298,8 @@ A separately authored local HTML/CSS or three.js graphic must accept the same co
 
 **Timing/easing.** Use a 0.8–2 s count window suited to the spoken figure; here the exact `$120,000` appears at frame 143 and remains. Ease from the profile, clamp progress and hold the final number through its spoken emphasis and reading budget. Reverse counts are valid when their meaning is explicit; an overshoot beyond the supported figure is not.
 
+In profile mode, the displayed numeral is selected at the output-frame centre for every shutter sample of that exposure. The card and camera retain fractional motion samples; two different digit strings are never averaged into one blurred numeral. Raster-cache phases use the same centre clock, including a one-frame count. The original global interval and exact `end_frame - 1` endpoint remain unchanged. Diagnostics record both the physical progress clock and `numeral_frame`/`numeral_progress`.
+
 **Sound.** `graphic.counter` uses a quiet `typewriter` family. A selected endpoint tick/impact may replace continuous chatter when the number is consequential. Record the endpoint cue rather than assuming the synthesis duration establishes synchronization.
 
 **Do / don't.** State currency, scale, period and whether a figure is an estimate. Keep those facts in the ledger. Do not imply intermediate displayed values are observed data, crop a digit, confuse thousands with millions or change precision between narration and the final state.

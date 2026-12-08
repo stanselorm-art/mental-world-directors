@@ -1,0 +1,156 @@
+{
+  "schema": "documentary-portable-revision2-test-results/1",
+  "status": "passed",
+  "tested_commit": "da9fa1dd56b7a5d8d7aad8a70f9c0b176b6eac22",
+  "tested_git_tree": "aec6ffce44c115235dd5a5d98fc0d9d68d04b76b",
+  "runtime_implementation_commit": "dc702fb9080c4e28ff9661ca362593e67e2f28bc",
+  "started_at_utc": "2026-12-08T15:59:17+00:00",
+  "finished_at_utc": "2026-12-08T16:30:14+00:00",
+  "elapsed_seconds": 1856.871,
+  "environment": {
+    "python": "Python 3.12.16",
+    "node": "v24.22.3"
+  },
+  "totals": {
+    "unittest_count": 706,
+    "custom_check_count": 143,
+    "skipped": 0,
+    "metadata_checks": 2,
+    "failures": 0,
+    "errors": 0,
+    "expected_failures": 0,
+    "unexpected_successes": 0,
+    "reported_test_and_check_count": 849,
+    "non_skipped_test_and_check_count": 849
+  },
+  "source_continuity": {
+    "tracked_source_files": 175,
+    "changed_during_run": 0,
+    "tracked_worktree_changed": false
+  },
+  "groups": [
+    {
+      "name": "motion-unittest",
+      "passed": true,
+      "unit_tests": 626,
+      "custom_checks": 0,
+      "metadata_checks": 0,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 1856.735
+    },
+    {
+      "name": "flyer-unittest",
+      "passed": true,
+      "unit_tests": 32,
+      "custom_checks": 0,
+      "metadata_checks": 0,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 140.674
+    },
+    {
+      "name": "motion-brand-engine",
+      "passed": true,
+      "unit_tests": 0,
+      "custom_checks": 10,
+      "metadata_checks": 0,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 0.823
+    },
+    {
+      "name": "flyer-brand-engine",
+      "passed": true,
+      "unit_tests": 0,
+      "custom_checks": 10,
+      "metadata_checks": 0,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 0.92
+    },
+    {
+      "name": "motion-timing",
+      "passed": true,
+      "unit_tests": 0,
+      "custom_checks": 68,
+      "metadata_checks": 0,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 0.266
+    },
+    {
+      "name": "motion-choreography",
+      "passed": true,
+      "unit_tests": 0,
+      "custom_checks": 55,
+      "metadata_checks": 0,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 0.166
+    },
+    {
+      "name": "repository-unittest",
+      "passed": true,
+      "unit_tests": 44,
+      "custom_checks": 0,
+      "metadata_checks": 0,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 189.565
+    },
+    {
+      "name": "offline-harness",
+      "passed": true,
+      "unit_tests": 4,
+      "custom_checks": 0,
+      "metadata_checks": 0,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 1.074
+    },
+    {
+      "name": "motion-metadata",
+      "passed": true,
+      "unit_tests": 0,
+      "custom_checks": 0,
+      "metadata_checks": 1,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 0.065
+    },
+    {
+      "name": "flyer-metadata",
+      "passed": true,
+      "unit_tests": 0,
+      "custom_checks": 0,
+      "metadata_checks": 1,
+      "skipped": 0,
+      "failures": 0,
+      "errors": 0,
+      "elapsed_seconds": 0.065
+    }
+  ],
+  "prior_revision2_run": {
+    "tested_commit": "dc702fb9080c4e28ff9661ca362593e67e2f28bc",
+    "status": "failed",
+    "tests_and_checks": 849,
+    "metadata_checks": 2,
+    "failures": 1,
+    "errors": 3,
+    "source_files_changed": 0,
+    "preserved": true,
+    "repair_commit": "da9fa1dd56b7a5d8d7aad8a70f9c0b176b6eac22",
+    "repair_scope": "Two test fixtures only. All numeric thresholds and production runtime bytes were retained."
+  },
+  "scope": "Completed repository regressions on the exact tested source. Full logs and source-continuity records are retained in the delivered evidence. These test results do not establish normal-speed playback, listening, artistic scores, or an independent workstation run."
+}
