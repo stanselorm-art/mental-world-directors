@@ -1,0 +1,6376 @@
+{
+  "schema": "mental-world-review-extraction/1",
+  "status": "extracted_only",
+  "created_utc": "2026-12-06T21:24:25.033929+00:00",
+  "scope": "Frame extraction and mapping integrity only; no visual review, playback, listening, uniqueness or aesthetic acceptance decision.",
+  "path_basis": "file paths are relative to this index directory; manifest_artifact.path is relative to the original manifest directory",
+  "source": {
+    "video": "../../film.mp4",
+    "video_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+    "manifest": "../../shot-ledger.json",
+    "manifest_sha256": "aae17e878d82dec633911f3c4b64728f9b24689497c6ba12cf42bdffc690956a",
+    "plan_sha256": "92beac75febd5bb2c5ab2b6a9dd8291247b8744693cb2506abe8c0bf84b3ced5",
+    "source_files_unchanged": true,
+    "width": 1920,
+    "height": 1080,
+    "fps": "24",
+    "total_frames": 349,
+    "measurement": {
+      "tool": "ffprobe",
+      "tool_path": "/usr/bin/ffprobe",
+      "command": [
+        "/usr/bin/ffprobe",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_streams",
+        "-show_format",
+        "-of",
+        "json",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/film.mp4"
+      ]
+    }
+  },
+  "extraction": {
+    "frame_basis": "zero_based_decoded_master_frame",
+    "method": "Full sequential decode with showinfo before/after select(n), exact PTS correspondence, no input seeking or fps resampling",
+    "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+    "ffmpeg_argv": [
+      "/usr/bin/ffmpeg",
+      "-hide_banner",
+      "-nostats",
+      "-loglevel",
+      "info",
+      "-xerror",
+      "-err_detect",
+      "explode",
+      "-threads",
+      "1",
+      "-filter_threads",
+      "1",
+      "-copyts",
+      "-noautorotate",
+      "-i",
+      "/workspace/scratch/96206dc4d584/acceptance/tier-a/film.mp4",
+      "-map",
+      "0:v:0",
+      "-an",
+      "-sn",
+      "-dn",
+      "-filter_script:v",
+      "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/selection_filter.ffscript",
+      "-fps_mode",
+      "passthrough",
+      "-c:v",
+      "png",
+      "-pix_fmt",
+      "rgb24",
+      "-threads",
+      "1",
+      "-start_number",
+      "0",
+      "-f",
+      "image2",
+      "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/_sequential_export/selected_%08d.png"
+    ],
+    "time_base": "1/12288",
+    "decoded_frames": 349,
+    "selected_frames": 140,
+    "max_edge": 1920,
+    "width": 1920,
+    "height": 1080,
+    "full_resolution": true,
+    "frame_format": "lossless RGB PNG",
+    "geometry": "Native decoded dimensions; no resize or crop",
+    "full_shots": [
+      "S07",
+      "S11"
+    ],
+    "extra_frames": []
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "title": "Every delay",
+      "start_frame": 0,
+      "end_frame_exclusive": 27,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 3,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000003.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 7,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000007.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 12,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000012.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 23,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000023.png"
+        }
+      ],
+      "key_frame": 12,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": false,
+      "contact_sheet": "sheets/shots/shot_samples_00001.jpg"
+    },
+    {
+      "id": "S02",
+      "title": "hides a system.",
+      "start_frame": 27,
+      "end_frame_exclusive": 49,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 30,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000030.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 34,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000034.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 39,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000039.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 45,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000045.png"
+        }
+      ],
+      "key_frame": 39,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": false,
+      "contact_sheet": "sheets/shots/shot_samples_00001.jpg"
+    },
+    {
+      "id": "S03",
+      "title": "At Northline, orders crossed",
+      "start_frame": 49,
+      "end_frame_exclusive": 87,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 52,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000052.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 56,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000056.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 61,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000061.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 83,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000083.png"
+        }
+      ],
+      "key_frame": 61,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": false,
+      "contact_sheet": "sheets/shots/shot_samples_00001.jpg"
+    },
+    {
+      "id": "S04",
+      "title": "seven desks",
+      "start_frame": 87,
+      "end_frame_exclusive": 115,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 90,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000090.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 94,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000094.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 99,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000099.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 111,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000111.png"
+        }
+      ],
+      "key_frame": 99,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": false,
+      "contact_sheet": "sheets/shots/shot_samples_00001.jpg"
+    },
+    {
+      "id": "S05",
+      "title": "before they reached the workshop.",
+      "start_frame": 115,
+      "end_frame_exclusive": 149,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 118,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000118.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 122,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000122.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 127,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000127.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 145,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000145.png"
+        }
+      ],
+      "key_frame": 127,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": false,
+      "contact_sheet": "sheets/shots/shot_samples_00005.jpg"
+    },
+    {
+      "id": "S06",
+      "title": "One missing note",
+      "start_frame": 149,
+      "end_frame_exclusive": 171,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 152,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000152.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 156,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000156.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 161,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000161.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 167,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000167.png"
+        }
+      ],
+      "key_frame": 161,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": false,
+      "contact_sheet": "sheets/shots/shot_samples_00005.jpg"
+    },
+    {
+      "id": "S07",
+      "title": "stopped the line.",
+      "start_frame": 171,
+      "end_frame_exclusive": 197,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 174,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000174.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 176,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000176.png"
+        },
+        {
+          "state": "declared_action_contact",
+          "frame": 178,
+          "rule": "Manifest action.contact_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_contact",
+              "rule": "Manifest action.contact_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000178.png"
+        },
+        {
+          "state": "declared_action_first_consequence",
+          "frame": 179,
+          "rule": "Manifest action.first_consequence_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_first_consequence",
+              "rule": "Manifest action.first_consequence_frame; declared, not visually verified"
+            },
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000179.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 193,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000193.png"
+        }
+      ],
+      "key_frame": 179,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": true,
+      "full_shot_frames": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196
+      ],
+      "contact_sheet": "sheets/shots/shot_samples_00005.jpg",
+      "full_shot_sheets": [
+        "sheets/full_shots/shot_00007_page_00001.jpg",
+        "sheets/full_shots/shot_00007_page_00002.jpg",
+        "sheets/full_shots/shot_00007_page_00003.jpg"
+      ]
+    },
+    {
+      "id": "S08",
+      "title": "So the team replaced the handoffs",
+      "start_frame": 197,
+      "end_frame_exclusive": 234,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 200,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000200.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 212,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000212.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 225,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000225.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 232,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000232.png"
+        }
+      ],
+      "key_frame": 225,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": false,
+      "contact_sheet": "sheets/shots/shot_samples_00005.jpg"
+    },
+    {
+      "id": "S09",
+      "title": "with a single shared record.",
+      "start_frame": 234,
+      "end_frame_exclusive": 275,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 237,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000237.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 243,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000243.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 249,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000249.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 271,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000271.png"
+        }
+      ],
+      "key_frame": 249,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": false,
+      "contact_sheet": "sheets/shots/shot_samples_00009.jpg"
+    },
+    {
+      "id": "S10",
+      "title": "Fewer steps.",
+      "start_frame": 275,
+      "end_frame_exclusive": 298,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 278,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000278.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 282,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000282.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 287,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000287.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 294,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000294.png"
+        }
+      ],
+      "key_frame": 287,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": false,
+      "contact_sheet": "sheets/shots/shot_samples_00009.jpg"
+    },
+    {
+      "id": "S11",
+      "title": "Clear ownership.",
+      "start_frame": 298,
+      "end_frame_exclusive": 322,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 301,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000301.png"
+        },
+        {
+          "state": "declared_action_contact",
+          "frame": 305,
+          "rule": "Manifest action.contact_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_contact",
+              "rule": "Manifest action.contact_frame; declared, not visually verified"
+            },
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000305.png"
+        },
+        {
+          "state": "declared_action_first_consequence",
+          "frame": 306,
+          "rule": "Manifest action.first_consequence_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_first_consequence",
+              "rule": "Manifest action.first_consequence_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000306.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 309,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000309.png"
+        },
+        {
+          "state": "before_outgoing_transition",
+          "frame": 318,
+          "rule": "Last nominal shot frame before the outgoing transition begins",
+          "roles": [
+            {
+              "state": "before_outgoing_transition",
+              "rule": "Last nominal shot frame before the outgoing transition begins"
+            }
+          ],
+          "file": "frames/frame_000318.png"
+        }
+      ],
+      "key_frame": 309,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": true,
+      "full_shot_frames": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321
+      ],
+      "contact_sheet": "sheets/shots/shot_samples_00009.jpg",
+      "full_shot_sheets": [
+        "sheets/full_shots/shot_00011_page_00001.jpg",
+        "sheets/full_shots/shot_00011_page_00002.jpg"
+      ]
+    },
+    {
+      "id": "S12",
+      "title": "Work moving again.",
+      "start_frame": 322,
+      "end_frame_exclusive": 349,
+      "states": [
+        {
+          "state": "declared_action_start",
+          "frame": 325,
+          "rule": "Manifest action.start_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_start",
+              "rule": "Manifest action.start_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000325.png"
+        },
+        {
+          "state": "declared_action_midpoint",
+          "frame": 330,
+          "rule": "Integer midpoint between declared action start and settled landmark",
+          "roles": [
+            {
+              "state": "declared_action_midpoint",
+              "rule": "Integer midpoint between declared action start and settled landmark"
+            }
+          ],
+          "file": "frames/frame_000330.png"
+        },
+        {
+          "state": "declared_action_settled_from",
+          "frame": 336,
+          "rule": "Manifest action.settled_from_frame; declared, not visually verified",
+          "roles": [
+            {
+              "state": "declared_action_settled_from",
+              "rule": "Manifest action.settled_from_frame; declared, not visually verified"
+            }
+          ],
+          "file": "frames/frame_000336.png"
+        }
+      ],
+      "key_frame": 336,
+      "sampling_basis": "declared_landmarks_with_generic_supplements",
+      "full_shot_requested": false,
+      "contact_sheet": "sheets/shots/shot_samples_00009.jpg"
+    }
+  ],
+  "boundaries": [
+    {
+      "id": "B01",
+      "from": "S01",
+      "to": "S02",
+      "operation": "iris",
+      "cut_frame": 27,
+      "handoff_frame": 27,
+      "extracted_inclusive_range": [
+        23,
+        30
+      ],
+      "sheet_sample_frames": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00001.jpg"
+    },
+    {
+      "id": "B02",
+      "from": "S02",
+      "to": "S03",
+      "operation": "dissolve",
+      "cut_frame": 49,
+      "handoff_frame": 49,
+      "extracted_inclusive_range": [
+        45,
+        52
+      ],
+      "sheet_sample_frames": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        52
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00001.jpg"
+    },
+    {
+      "id": "B03",
+      "from": "S03",
+      "to": "S04",
+      "operation": "wipe",
+      "cut_frame": 87,
+      "handoff_frame": 87,
+      "extracted_inclusive_range": [
+        83,
+        90
+      ],
+      "sheet_sample_frames": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        90
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00001.jpg"
+    },
+    {
+      "id": "B04",
+      "from": "S04",
+      "to": "S05",
+      "operation": "passing",
+      "cut_frame": 115,
+      "handoff_frame": 115,
+      "extracted_inclusive_range": [
+        111,
+        118
+      ],
+      "sheet_sample_frames": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        118
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00004.jpg"
+    },
+    {
+      "id": "B05",
+      "from": "S05",
+      "to": "S06",
+      "operation": "fade",
+      "cut_frame": 149,
+      "handoff_frame": 149,
+      "extracted_inclusive_range": [
+        145,
+        152
+      ],
+      "sheet_sample_frames": [
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        152
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00004.jpg"
+    },
+    {
+      "id": "B06",
+      "from": "S06",
+      "to": "S07",
+      "operation": "wipe",
+      "cut_frame": 171,
+      "handoff_frame": 171,
+      "extracted_inclusive_range": [
+        167,
+        174
+      ],
+      "sheet_sample_frames": [
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        174
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00004.jpg"
+    },
+    {
+      "id": "B07",
+      "from": "S07",
+      "to": "S08",
+      "operation": "dissolve",
+      "cut_frame": 197,
+      "handoff_frame": 197,
+      "extracted_inclusive_range": [
+        193,
+        200
+      ],
+      "sheet_sample_frames": [
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        200
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00007.jpg"
+    },
+    {
+      "id": "B08",
+      "from": "S08",
+      "to": "S09",
+      "operation": "foreground_match_cut",
+      "cut_frame": 234,
+      "handoff_frame": 234,
+      "extracted_inclusive_range": [
+        232,
+        235
+      ],
+      "sheet_sample_frames": [
+        232,
+        233,
+        234,
+        235
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00007.jpg"
+    },
+    {
+      "id": "B09",
+      "from": "S09",
+      "to": "S10",
+      "operation": "wipe",
+      "cut_frame": 275,
+      "handoff_frame": 275,
+      "extracted_inclusive_range": [
+        271,
+        278
+      ],
+      "sheet_sample_frames": [
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        278
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00007.jpg"
+    },
+    {
+      "id": "B10",
+      "from": "S10",
+      "to": "S11",
+      "operation": "dissolve",
+      "cut_frame": 298,
+      "handoff_frame": 298,
+      "extracted_inclusive_range": [
+        294,
+        301
+      ],
+      "sheet_sample_frames": [
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        301
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00010.jpg"
+    },
+    {
+      "id": "B11",
+      "from": "S11",
+      "to": "S12",
+      "operation": "wipe",
+      "cut_frame": 322,
+      "handoff_frame": 322,
+      "extracted_inclusive_range": [
+        318,
+        325
+      ],
+      "sheet_sample_frames": [
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        325
+      ],
+      "contact_sheet": "sheets/boundaries/boundary_samples_00010.jpg"
+    }
+  ],
+  "frames": [
+    {
+      "frame": 3,
+      "file": "frames/frame_000003.png",
+      "sha256": "87d8181001525ec89432c2bb391b06465b0ae38532286924eee8015351d3a184",
+      "bytes": 1945954,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 0,
+      "pts": 1536,
+      "seconds_from_first_decoded_frame": "1/8",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S01",
+          "roles": [
+            "declared_action_start"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000003.png",
+        "sha256": "87d8181001525ec89432c2bb391b06465b0ae38532286924eee8015351d3a184",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 3
+      }
+    },
+    {
+      "frame": 7,
+      "file": "frames/frame_000007.png",
+      "sha256": "648fade34ad1261199d3650c151780284c8dfa1882b708e8571d835eb0b0ec0b",
+      "bytes": 1880700,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 1,
+      "pts": 3584,
+      "seconds_from_first_decoded_frame": "7/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S01",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000007.png",
+        "sha256": "648fade34ad1261199d3650c151780284c8dfa1882b708e8571d835eb0b0ec0b",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 7
+      }
+    },
+    {
+      "frame": 12,
+      "file": "frames/frame_000012.png",
+      "sha256": "4745ad2f2705f1d43deba4063ac0b6b07cee8d725ca90f23d9156c2937b1ab16",
+      "bytes": 1964721,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 2,
+      "pts": 6144,
+      "seconds_from_first_decoded_frame": "1/2",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S01",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000012.png",
+        "sha256": "4745ad2f2705f1d43deba4063ac0b6b07cee8d725ca90f23d9156c2937b1ab16",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 12
+      }
+    },
+    {
+      "frame": 23,
+      "file": "frames/frame_000023.png",
+      "sha256": "ca05f302d1b07d10fd86b83332ba1c96391b435793c60a1ee11bd7618572fb2a",
+      "bytes": 1940807,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 3,
+      "pts": 11776,
+      "seconds_from_first_decoded_frame": "23/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S01",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B01"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000023.png",
+        "sha256": "ca05f302d1b07d10fd86b83332ba1c96391b435793c60a1ee11bd7618572fb2a",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 23
+      }
+    },
+    {
+      "frame": 24,
+      "file": "frames/frame_000024.png",
+      "sha256": "362e32b1f58fa0161c57570e182da9c44306638f1f8438bd700120539438c285",
+      "bytes": 1930303,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 4,
+      "pts": 12288,
+      "seconds_from_first_decoded_frame": "1",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B01"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000024.png",
+        "sha256": "362e32b1f58fa0161c57570e182da9c44306638f1f8438bd700120539438c285",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 24
+      }
+    },
+    {
+      "frame": 25,
+      "file": "frames/frame_000025.png",
+      "sha256": "714c5c017d782178f60cf5fd30e73b8f202943d54e92b71f5da97af793487fe2",
+      "bytes": 1867682,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 5,
+      "pts": 12800,
+      "seconds_from_first_decoded_frame": "25/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B01"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000025.png",
+        "sha256": "714c5c017d782178f60cf5fd30e73b8f202943d54e92b71f5da97af793487fe2",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 25
+      }
+    },
+    {
+      "frame": 26,
+      "file": "frames/frame_000026.png",
+      "sha256": "09e3c58bdca9b2fa6afe2b88df394064fe3b4f8efdde7372d645e9277b105764",
+      "bytes": 1741245,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 6,
+      "pts": 13312,
+      "seconds_from_first_decoded_frame": "13/12",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B01"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000026.png",
+        "sha256": "09e3c58bdca9b2fa6afe2b88df394064fe3b4f8efdde7372d645e9277b105764",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 26
+      }
+    },
+    {
+      "frame": 27,
+      "file": "frames/frame_000027.png",
+      "sha256": "dd10377e720c39ced984cb024877212dbb4d2cf6ede04e9d691927bd4dbe9e46",
+      "bytes": 1068961,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 7,
+      "pts": 13824,
+      "seconds_from_first_decoded_frame": "9/8",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B01"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000027.png",
+        "sha256": "dd10377e720c39ced984cb024877212dbb4d2cf6ede04e9d691927bd4dbe9e46",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 27
+      }
+    },
+    {
+      "frame": 28,
+      "file": "frames/frame_000028.png",
+      "sha256": "3ee88ddc078bf803f6ddc2ac837d473c4f5ea4da62aa01060a0d8e22084f64fc",
+      "bytes": 1544826,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 8,
+      "pts": 14336,
+      "seconds_from_first_decoded_frame": "7/6",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B01"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000028.png",
+        "sha256": "3ee88ddc078bf803f6ddc2ac837d473c4f5ea4da62aa01060a0d8e22084f64fc",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 28
+      }
+    },
+    {
+      "frame": 29,
+      "file": "frames/frame_000029.png",
+      "sha256": "ffcd6d0360e1ee4b069b244a28ad11b01a05a1ee6718162093bfe21a79f9569d",
+      "bytes": 1909250,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 9,
+      "pts": 14848,
+      "seconds_from_first_decoded_frame": "29/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B01"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000029.png",
+        "sha256": "ffcd6d0360e1ee4b069b244a28ad11b01a05a1ee6718162093bfe21a79f9569d",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 29
+      }
+    },
+    {
+      "frame": 30,
+      "file": "frames/frame_000030.png",
+      "sha256": "30eb7c6ff274d712996bcc3cb5b931125cf704d6e375a410dc37094da9413a8b",
+      "bytes": 1988151,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 10,
+      "pts": 15360,
+      "seconds_from_first_decoded_frame": "5/4",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S02",
+          "roles": [
+            "declared_action_start"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B01"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000030.png",
+        "sha256": "30eb7c6ff274d712996bcc3cb5b931125cf704d6e375a410dc37094da9413a8b",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 30
+      }
+    },
+    {
+      "frame": 34,
+      "file": "frames/frame_000034.png",
+      "sha256": "5f65899e1aacdaf879d8264fdfcf5bb4cb1692a2e57a703337cb2d402f1ed347",
+      "bytes": 2037829,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 11,
+      "pts": 17408,
+      "seconds_from_first_decoded_frame": "17/12",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S02",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000034.png",
+        "sha256": "5f65899e1aacdaf879d8264fdfcf5bb4cb1692a2e57a703337cb2d402f1ed347",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 34
+      }
+    },
+    {
+      "frame": 39,
+      "file": "frames/frame_000039.png",
+      "sha256": "07320f4178f0ab7232f601ce439453cbb782da816489192d5142b2abae3e589b",
+      "bytes": 1988121,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 12,
+      "pts": 19968,
+      "seconds_from_first_decoded_frame": "13/8",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S02",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000039.png",
+        "sha256": "07320f4178f0ab7232f601ce439453cbb782da816489192d5142b2abae3e589b",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 39
+      }
+    },
+    {
+      "frame": 45,
+      "file": "frames/frame_000045.png",
+      "sha256": "856508ddb117d16dd9eb76261c466126a64eb3b5a9f46498bb03b26b15d287da",
+      "bytes": 2017359,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 13,
+      "pts": 23040,
+      "seconds_from_first_decoded_frame": "15/8",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S02",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B02"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000045.png",
+        "sha256": "856508ddb117d16dd9eb76261c466126a64eb3b5a9f46498bb03b26b15d287da",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 45
+      }
+    },
+    {
+      "frame": 46,
+      "file": "frames/frame_000046.png",
+      "sha256": "ca4940a7cdc7167aa6639fa477d7c28bd68fd0cb1f4b82290e1696b6f4181834",
+      "bytes": 2037045,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 14,
+      "pts": 23552,
+      "seconds_from_first_decoded_frame": "23/12",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B02"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000046.png",
+        "sha256": "ca4940a7cdc7167aa6639fa477d7c28bd68fd0cb1f4b82290e1696b6f4181834",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 46
+      }
+    },
+    {
+      "frame": 47,
+      "file": "frames/frame_000047.png",
+      "sha256": "03d7c1314ee2c082999955e079dd191d8ac91d5c19f53101896e1bbf45f42646",
+      "bytes": 1962019,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 15,
+      "pts": 24064,
+      "seconds_from_first_decoded_frame": "47/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B02"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000047.png",
+        "sha256": "03d7c1314ee2c082999955e079dd191d8ac91d5c19f53101896e1bbf45f42646",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 47
+      }
+    },
+    {
+      "frame": 48,
+      "file": "frames/frame_000048.png",
+      "sha256": "3415398ec5117c9f4c2f7c78f53cd78158cd7a1722173325723c5a5f835e23ad",
+      "bytes": 1956526,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 16,
+      "pts": 24576,
+      "seconds_from_first_decoded_frame": "2",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B02"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000048.png",
+        "sha256": "3415398ec5117c9f4c2f7c78f53cd78158cd7a1722173325723c5a5f835e23ad",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 48
+      }
+    },
+    {
+      "frame": 49,
+      "file": "frames/frame_000049.png",
+      "sha256": "1822de22aadaefbb5cb6bdded982fe68187f0c17d8e4ea2679d4fd040a73db62",
+      "bytes": 1922493,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 17,
+      "pts": 25088,
+      "seconds_from_first_decoded_frame": "49/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B02"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000049.png",
+        "sha256": "1822de22aadaefbb5cb6bdded982fe68187f0c17d8e4ea2679d4fd040a73db62",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 49
+      }
+    },
+    {
+      "frame": 50,
+      "file": "frames/frame_000050.png",
+      "sha256": "b3986c4d9cd09b7e02855bc9694c9f1fe61868064c788ce920aff41820ada80e",
+      "bytes": 1938510,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 18,
+      "pts": 25600,
+      "seconds_from_first_decoded_frame": "25/12",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B02"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000050.png",
+        "sha256": "b3986c4d9cd09b7e02855bc9694c9f1fe61868064c788ce920aff41820ada80e",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 50
+      }
+    },
+    {
+      "frame": 51,
+      "file": "frames/frame_000051.png",
+      "sha256": "ee0fc052926544cf9b4cd2f48a113792c9bc77d1558ba934fa26e429137ce753",
+      "bytes": 1836522,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 19,
+      "pts": 26112,
+      "seconds_from_first_decoded_frame": "17/8",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B02"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000051.png",
+        "sha256": "ee0fc052926544cf9b4cd2f48a113792c9bc77d1558ba934fa26e429137ce753",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 51
+      }
+    },
+    {
+      "frame": 52,
+      "file": "frames/frame_000052.png",
+      "sha256": "bb690fbdedfdb3bb4ef98e1979540a9d7c4f5fe7787ee7657093f629f1887ea5",
+      "bytes": 1770477,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 20,
+      "pts": 26624,
+      "seconds_from_first_decoded_frame": "13/6",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S03",
+          "roles": [
+            "declared_action_start"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B02"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000052.png",
+        "sha256": "bb690fbdedfdb3bb4ef98e1979540a9d7c4f5fe7787ee7657093f629f1887ea5",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 52
+      }
+    },
+    {
+      "frame": 56,
+      "file": "frames/frame_000056.png",
+      "sha256": "ea0df1b9ec9678b861a5bee13b0e074534bf5c30978b6ca15730c22834484cbf",
+      "bytes": 1746325,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 21,
+      "pts": 28672,
+      "seconds_from_first_decoded_frame": "7/3",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S03",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000056.png",
+        "sha256": "ea0df1b9ec9678b861a5bee13b0e074534bf5c30978b6ca15730c22834484cbf",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 56
+      }
+    },
+    {
+      "frame": 61,
+      "file": "frames/frame_000061.png",
+      "sha256": "153484fdf0dc785e320cffa5ed73e99b0e984157e22a9f6bde00a46b5ddcf431",
+      "bytes": 1739904,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 22,
+      "pts": 31232,
+      "seconds_from_first_decoded_frame": "61/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S03",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000061.png",
+        "sha256": "153484fdf0dc785e320cffa5ed73e99b0e984157e22a9f6bde00a46b5ddcf431",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 61
+      }
+    },
+    {
+      "frame": 83,
+      "file": "frames/frame_000083.png",
+      "sha256": "5dff6dd15f61060f74ae9e9dcddf664be17d0a60f9e3096211e939237e683ce1",
+      "bytes": 1760608,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 23,
+      "pts": 42496,
+      "seconds_from_first_decoded_frame": "83/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S03",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B03"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000083.png",
+        "sha256": "5dff6dd15f61060f74ae9e9dcddf664be17d0a60f9e3096211e939237e683ce1",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 83
+      }
+    },
+    {
+      "frame": 84,
+      "file": "frames/frame_000084.png",
+      "sha256": "7c54a8264d08656df0207899da1c450029d608429e3c14b46f99af2736f83b31",
+      "bytes": 1750377,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 24,
+      "pts": 43008,
+      "seconds_from_first_decoded_frame": "7/2",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B03"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000084.png",
+        "sha256": "7c54a8264d08656df0207899da1c450029d608429e3c14b46f99af2736f83b31",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 84
+      }
+    },
+    {
+      "frame": 85,
+      "file": "frames/frame_000085.png",
+      "sha256": "b67700453c894297207fb5d13d4aa31f4ee13153c877ba570a680b448e5a863f",
+      "bytes": 1732711,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 25,
+      "pts": 43520,
+      "seconds_from_first_decoded_frame": "85/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B03"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000085.png",
+        "sha256": "b67700453c894297207fb5d13d4aa31f4ee13153c877ba570a680b448e5a863f",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 85
+      }
+    },
+    {
+      "frame": 86,
+      "file": "frames/frame_000086.png",
+      "sha256": "2144bc9fcd5eb64c767cef8534e75e7c55e80fe908a1444f6f0e3293da05366b",
+      "bytes": 1649665,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 26,
+      "pts": 44032,
+      "seconds_from_first_decoded_frame": "43/12",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B03"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000086.png",
+        "sha256": "2144bc9fcd5eb64c767cef8534e75e7c55e80fe908a1444f6f0e3293da05366b",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 86
+      }
+    },
+    {
+      "frame": 87,
+      "file": "frames/frame_000087.png",
+      "sha256": "34cbf2cda61f7f413dc603e7517bc510253d12729aa66d5a2b65276a07e2e2d6",
+      "bytes": 1584695,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 27,
+      "pts": 44544,
+      "seconds_from_first_decoded_frame": "29/8",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B03"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000087.png",
+        "sha256": "34cbf2cda61f7f413dc603e7517bc510253d12729aa66d5a2b65276a07e2e2d6",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 87
+      }
+    },
+    {
+      "frame": 88,
+      "file": "frames/frame_000088.png",
+      "sha256": "ce03916a3e097d0fa8e5a880a37608062660933ec4ca6219f05b62f08bd86738",
+      "bytes": 1620855,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 28,
+      "pts": 45056,
+      "seconds_from_first_decoded_frame": "11/3",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B03"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000088.png",
+        "sha256": "ce03916a3e097d0fa8e5a880a37608062660933ec4ca6219f05b62f08bd86738",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 88
+      }
+    },
+    {
+      "frame": 89,
+      "file": "frames/frame_000089.png",
+      "sha256": "eceb7d5331520c9ea36b66016da262d407594ffa9ce3c380d3a72c28934cd578",
+      "bytes": 1642958,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 29,
+      "pts": 45568,
+      "seconds_from_first_decoded_frame": "89/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B03"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000089.png",
+        "sha256": "eceb7d5331520c9ea36b66016da262d407594ffa9ce3c380d3a72c28934cd578",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 89
+      }
+    },
+    {
+      "frame": 90,
+      "file": "frames/frame_000090.png",
+      "sha256": "4cc4196d4e230af4aac8a6e497c2ad0b96a93579a328f994b9c29421f72c162a",
+      "bytes": 1633043,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 30,
+      "pts": 46080,
+      "seconds_from_first_decoded_frame": "15/4",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S04",
+          "roles": [
+            "declared_action_start"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B03"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000090.png",
+        "sha256": "4cc4196d4e230af4aac8a6e497c2ad0b96a93579a328f994b9c29421f72c162a",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 90
+      }
+    },
+    {
+      "frame": 94,
+      "file": "frames/frame_000094.png",
+      "sha256": "014ec045d6204f71baf764e0feb37d1e7dd70bbb10427b60db140243b08fb8ee",
+      "bytes": 1623293,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 31,
+      "pts": 48128,
+      "seconds_from_first_decoded_frame": "47/12",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S04",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000094.png",
+        "sha256": "014ec045d6204f71baf764e0feb37d1e7dd70bbb10427b60db140243b08fb8ee",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 94
+      }
+    },
+    {
+      "frame": 99,
+      "file": "frames/frame_000099.png",
+      "sha256": "77f86017f5fb40a080207c83f58f8c6706e52d15e5341e1ae2a2ce7744655b60",
+      "bytes": 1630897,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 32,
+      "pts": 50688,
+      "seconds_from_first_decoded_frame": "33/8",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S04",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000099.png",
+        "sha256": "77f86017f5fb40a080207c83f58f8c6706e52d15e5341e1ae2a2ce7744655b60",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 99
+      }
+    },
+    {
+      "frame": 111,
+      "file": "frames/frame_000111.png",
+      "sha256": "04274a78c844b50387dc04d1723184e05f34146f9c7fe5ba641442944985c408",
+      "bytes": 1652075,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 33,
+      "pts": 56832,
+      "seconds_from_first_decoded_frame": "37/8",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S04",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B04"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000111.png",
+        "sha256": "04274a78c844b50387dc04d1723184e05f34146f9c7fe5ba641442944985c408",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 111
+      }
+    },
+    {
+      "frame": 112,
+      "file": "frames/frame_000112.png",
+      "sha256": "c334e43a5a63367d66aeb87ac55f172be072bb01804821a90b783ac58204fd93",
+      "bytes": 1625006,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 34,
+      "pts": 57344,
+      "seconds_from_first_decoded_frame": "14/3",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B04"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000112.png",
+        "sha256": "c334e43a5a63367d66aeb87ac55f172be072bb01804821a90b783ac58204fd93",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 112
+      }
+    },
+    {
+      "frame": 113,
+      "file": "frames/frame_000113.png",
+      "sha256": "466bdbb701bf814861a5103a18fc53fafa73da3597056ae7652112f48043c183",
+      "bytes": 1746938,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 35,
+      "pts": 57856,
+      "seconds_from_first_decoded_frame": "113/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B04"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000113.png",
+        "sha256": "466bdbb701bf814861a5103a18fc53fafa73da3597056ae7652112f48043c183",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 113
+      }
+    },
+    {
+      "frame": 114,
+      "file": "frames/frame_000114.png",
+      "sha256": "7324d33495bbe7910b2c1bb408638ff0368120955dad398a848aa8e849ac91d7",
+      "bytes": 1789643,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 36,
+      "pts": 58368,
+      "seconds_from_first_decoded_frame": "19/4",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B04"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000114.png",
+        "sha256": "7324d33495bbe7910b2c1bb408638ff0368120955dad398a848aa8e849ac91d7",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 114
+      }
+    },
+    {
+      "frame": 115,
+      "file": "frames/frame_000115.png",
+      "sha256": "6ff987c0e05959cf9b1b740f4c06b090e40defb5a677721e60279194b928c75b",
+      "bytes": 1790267,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 37,
+      "pts": 58880,
+      "seconds_from_first_decoded_frame": "115/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B04"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000115.png",
+        "sha256": "6ff987c0e05959cf9b1b740f4c06b090e40defb5a677721e60279194b928c75b",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 115
+      }
+    },
+    {
+      "frame": 116,
+      "file": "frames/frame_000116.png",
+      "sha256": "abd46e3dd352e0fc09ae0cb5132d9613dce2131ac34f8ab09e9c87c0a9bc9ff0",
+      "bytes": 1792131,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 38,
+      "pts": 59392,
+      "seconds_from_first_decoded_frame": "29/6",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B04"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000116.png",
+        "sha256": "abd46e3dd352e0fc09ae0cb5132d9613dce2131ac34f8ab09e9c87c0a9bc9ff0",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 116
+      }
+    },
+    {
+      "frame": 117,
+      "file": "frames/frame_000117.png",
+      "sha256": "cfcc7f452f4a074fc2d868f55892b2ac7d80a9675b196c784222fa1a7b7210cc",
+      "bytes": 1975876,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 39,
+      "pts": 59904,
+      "seconds_from_first_decoded_frame": "39/8",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B04"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000117.png",
+        "sha256": "cfcc7f452f4a074fc2d868f55892b2ac7d80a9675b196c784222fa1a7b7210cc",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 117
+      }
+    },
+    {
+      "frame": 118,
+      "file": "frames/frame_000118.png",
+      "sha256": "fdde90a125d39db63aba8eaafbdcd8e5adbabd2f0d5e1264da9db2e1433e4580",
+      "bytes": 2167231,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 40,
+      "pts": 60416,
+      "seconds_from_first_decoded_frame": "59/12",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S05",
+          "roles": [
+            "declared_action_start"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B04"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000118.png",
+        "sha256": "fdde90a125d39db63aba8eaafbdcd8e5adbabd2f0d5e1264da9db2e1433e4580",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 118
+      }
+    },
+    {
+      "frame": 122,
+      "file": "frames/frame_000122.png",
+      "sha256": "32f1b5a20f36ab9550db93b22798cbf46017d49281c39baf8fe906ee9ffdbef9",
+      "bytes": 2078158,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 41,
+      "pts": 62464,
+      "seconds_from_first_decoded_frame": "61/12",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S05",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000122.png",
+        "sha256": "32f1b5a20f36ab9550db93b22798cbf46017d49281c39baf8fe906ee9ffdbef9",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 122
+      }
+    },
+    {
+      "frame": 127,
+      "file": "frames/frame_000127.png",
+      "sha256": "0629419808b0b9b46e776329968cc2dc688f20d7670f3eb16c5fc97342ef03e7",
+      "bytes": 2106301,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 42,
+      "pts": 65024,
+      "seconds_from_first_decoded_frame": "127/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S05",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000127.png",
+        "sha256": "0629419808b0b9b46e776329968cc2dc688f20d7670f3eb16c5fc97342ef03e7",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 127
+      }
+    },
+    {
+      "frame": 145,
+      "file": "frames/frame_000145.png",
+      "sha256": "1ac84ff8b82f7f7758bc1d57497966b68d404e6766675298acd0e959d5e0d84d",
+      "bytes": 2158770,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 43,
+      "pts": 74240,
+      "seconds_from_first_decoded_frame": "145/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S05",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B05"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000145.png",
+        "sha256": "1ac84ff8b82f7f7758bc1d57497966b68d404e6766675298acd0e959d5e0d84d",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 145
+      }
+    },
+    {
+      "frame": 146,
+      "file": "frames/frame_000146.png",
+      "sha256": "3eb3afd5675dd7af5cc1aeab680caa2bdc343458b208ea0cb54a14b5377920b0",
+      "bytes": 2175715,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 44,
+      "pts": 74752,
+      "seconds_from_first_decoded_frame": "73/12",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B05"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000146.png",
+        "sha256": "3eb3afd5675dd7af5cc1aeab680caa2bdc343458b208ea0cb54a14b5377920b0",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 146
+      }
+    },
+    {
+      "frame": 147,
+      "file": "frames/frame_000147.png",
+      "sha256": "76184c86eb075cd4d2f7c6426d2f967290eac3597eb7198ae400b4171585e78e",
+      "bytes": 1792521,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 45,
+      "pts": 75264,
+      "seconds_from_first_decoded_frame": "49/8",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B05"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000147.png",
+        "sha256": "76184c86eb075cd4d2f7c6426d2f967290eac3597eb7198ae400b4171585e78e",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 147
+      }
+    },
+    {
+      "frame": 148,
+      "file": "frames/frame_000148.png",
+      "sha256": "95c970e8548197dec0e0203aba58df3338fac2d7a90cca5a3ad0f343d971cc21",
+      "bytes": 1399111,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 46,
+      "pts": 75776,
+      "seconds_from_first_decoded_frame": "37/6",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B05"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000148.png",
+        "sha256": "95c970e8548197dec0e0203aba58df3338fac2d7a90cca5a3ad0f343d971cc21",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 148
+      }
+    },
+    {
+      "frame": 149,
+      "file": "frames/frame_000149.png",
+      "sha256": "32b16d59ca92d0b01cbdd2378fb751a54fbced662057a47d5555608f78cca083",
+      "bytes": 1062021,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 47,
+      "pts": 76288,
+      "seconds_from_first_decoded_frame": "149/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B05"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000149.png",
+        "sha256": "32b16d59ca92d0b01cbdd2378fb751a54fbced662057a47d5555608f78cca083",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 149
+      }
+    },
+    {
+      "frame": 150,
+      "file": "frames/frame_000150.png",
+      "sha256": "26c8ac05f64d77578048062401f06df58e6bee396a3338f63a60d563397e42ac",
+      "bytes": 1286617,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 48,
+      "pts": 76800,
+      "seconds_from_first_decoded_frame": "25/4",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B05"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000150.png",
+        "sha256": "26c8ac05f64d77578048062401f06df58e6bee396a3338f63a60d563397e42ac",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 150
+      }
+    },
+    {
+      "frame": 151,
+      "file": "frames/frame_000151.png",
+      "sha256": "8446a9dac2efaacd12cf4d49c50c911c06d70bdff89cacb58fea13bd25c0b074",
+      "bytes": 1426270,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 49,
+      "pts": 77312,
+      "seconds_from_first_decoded_frame": "151/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B05"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000151.png",
+        "sha256": "8446a9dac2efaacd12cf4d49c50c911c06d70bdff89cacb58fea13bd25c0b074",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 151
+      }
+    },
+    {
+      "frame": 152,
+      "file": "frames/frame_000152.png",
+      "sha256": "11ef5f3129b43eaf27a89fcfdfbfd99f591e068ad480bb9abc8ec2a0095d31c9",
+      "bytes": 1604815,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 50,
+      "pts": 77824,
+      "seconds_from_first_decoded_frame": "19/3",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S06",
+          "roles": [
+            "declared_action_start"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B05"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000152.png",
+        "sha256": "11ef5f3129b43eaf27a89fcfdfbfd99f591e068ad480bb9abc8ec2a0095d31c9",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 152
+      }
+    },
+    {
+      "frame": 156,
+      "file": "frames/frame_000156.png",
+      "sha256": "9d4ff6fc0640d22ba5ed80cd244fbb7a141fbb4efa663bd52b030a4b64efe3a7",
+      "bytes": 1534863,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 51,
+      "pts": 79872,
+      "seconds_from_first_decoded_frame": "13/2",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S06",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000156.png",
+        "sha256": "9d4ff6fc0640d22ba5ed80cd244fbb7a141fbb4efa663bd52b030a4b64efe3a7",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 156
+      }
+    },
+    {
+      "frame": 161,
+      "file": "frames/frame_000161.png",
+      "sha256": "cecc6d5fd24cc0f67355abf7c90c2291945af54111c4a471c5a415e7e3f6faa7",
+      "bytes": 1603778,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 52,
+      "pts": 82432,
+      "seconds_from_first_decoded_frame": "161/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S06",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000161.png",
+        "sha256": "cecc6d5fd24cc0f67355abf7c90c2291945af54111c4a471c5a415e7e3f6faa7",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 161
+      }
+    },
+    {
+      "frame": 167,
+      "file": "frames/frame_000167.png",
+      "sha256": "c2452c5b27810ac5b4d61d4909cab0e95ffbbaffd0cfccfeed4f979040c35d86",
+      "bytes": 1625688,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 53,
+      "pts": 85504,
+      "seconds_from_first_decoded_frame": "167/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S06",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B06"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000167.png",
+        "sha256": "c2452c5b27810ac5b4d61d4909cab0e95ffbbaffd0cfccfeed4f979040c35d86",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 167
+      }
+    },
+    {
+      "frame": 168,
+      "file": "frames/frame_000168.png",
+      "sha256": "15370d6e173c875cb86997448e8f2c6d2e5c21ea06b3cdf7aa8f1e2dd156987b",
+      "bytes": 1618965,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 54,
+      "pts": 86016,
+      "seconds_from_first_decoded_frame": "7",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B06"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000168.png",
+        "sha256": "15370d6e173c875cb86997448e8f2c6d2e5c21ea06b3cdf7aa8f1e2dd156987b",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 168
+      }
+    },
+    {
+      "frame": 169,
+      "file": "frames/frame_000169.png",
+      "sha256": "f1687d81e471980bbf343338d7b3e565a6f409053bfec1ffb10a463136f53a42",
+      "bytes": 1598297,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 55,
+      "pts": 86528,
+      "seconds_from_first_decoded_frame": "169/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B06"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000169.png",
+        "sha256": "f1687d81e471980bbf343338d7b3e565a6f409053bfec1ffb10a463136f53a42",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 169
+      }
+    },
+    {
+      "frame": 170,
+      "file": "frames/frame_000170.png",
+      "sha256": "2b42e94553f51dae3825432f6186f798de94ca3eb96fad58fdbbdffa07aaa388",
+      "bytes": 1573188,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 56,
+      "pts": 87040,
+      "seconds_from_first_decoded_frame": "85/12",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B06"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000170.png",
+        "sha256": "2b42e94553f51dae3825432f6186f798de94ca3eb96fad58fdbbdffa07aaa388",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 170
+      }
+    },
+    {
+      "frame": 171,
+      "file": "frames/frame_000171.png",
+      "sha256": "d9ed57007df1d860931f5a79412d3dafd6ff9476dfc306295693d469ed684964",
+      "bytes": 1588337,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 57,
+      "pts": 87552,
+      "seconds_from_first_decoded_frame": "57/8",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B06"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000171.png",
+        "sha256": "d9ed57007df1d860931f5a79412d3dafd6ff9476dfc306295693d469ed684964",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 171
+      }
+    },
+    {
+      "frame": 172,
+      "file": "frames/frame_000172.png",
+      "sha256": "a0620d79df9389b29ff3d56cc2580e3cc8af8629b1199e9a597ec45e505bed45",
+      "bytes": 1533238,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 58,
+      "pts": 88064,
+      "seconds_from_first_decoded_frame": "43/6",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B06"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000172.png",
+        "sha256": "a0620d79df9389b29ff3d56cc2580e3cc8af8629b1199e9a597ec45e505bed45",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 172
+      }
+    },
+    {
+      "frame": 173,
+      "file": "frames/frame_000173.png",
+      "sha256": "e416c9a81732204ba3c3322398a5cd952b8d2b47f170ca3452ec51ad3d1c3836",
+      "bytes": 1583472,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 59,
+      "pts": 88576,
+      "seconds_from_first_decoded_frame": "173/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B06"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000173.png",
+        "sha256": "e416c9a81732204ba3c3322398a5cd952b8d2b47f170ca3452ec51ad3d1c3836",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 173
+      }
+    },
+    {
+      "frame": 174,
+      "file": "frames/frame_000174.png",
+      "sha256": "eebc907cf0721d16cede447e5e6b72e2057eb3099fb32283a0106711d2776884",
+      "bytes": 1573018,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 60,
+      "pts": 89088,
+      "seconds_from_first_decoded_frame": "29/4",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S07",
+          "roles": [
+            "declared_action_start"
+          ]
+        },
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B06"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000174.png",
+        "sha256": "eebc907cf0721d16cede447e5e6b72e2057eb3099fb32283a0106711d2776884",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 174
+      }
+    },
+    {
+      "frame": 175,
+      "file": "frames/frame_000175.png",
+      "sha256": "4657cce5fcf5f046467d40c161d6607c36a59a6fc59ba6c4543f06f2f271ff4a",
+      "bytes": 1571559,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 61,
+      "pts": 89600,
+      "seconds_from_first_decoded_frame": "175/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000175.png",
+        "sha256": "4657cce5fcf5f046467d40c161d6607c36a59a6fc59ba6c4543f06f2f271ff4a",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 175
+      }
+    },
+    {
+      "frame": 176,
+      "file": "frames/frame_000176.png",
+      "sha256": "cee2d3d804b6d050d85be2d2cb4b3fb3124a40a42b47204ff19c50784acb05a1",
+      "bytes": 1588935,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 62,
+      "pts": 90112,
+      "seconds_from_first_decoded_frame": "22/3",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S07",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        },
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000176.png",
+        "sha256": "cee2d3d804b6d050d85be2d2cb4b3fb3124a40a42b47204ff19c50784acb05a1",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 176
+      }
+    },
+    {
+      "frame": 177,
+      "file": "frames/frame_000177.png",
+      "sha256": "bb26227413275126321edbae12db4b2f6b0d3833caccc5ae80a5b7b4a32b0e12",
+      "bytes": 1586565,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 63,
+      "pts": 90624,
+      "seconds_from_first_decoded_frame": "59/8",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000177.png",
+        "sha256": "bb26227413275126321edbae12db4b2f6b0d3833caccc5ae80a5b7b4a32b0e12",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 177
+      }
+    },
+    {
+      "frame": 178,
+      "file": "frames/frame_000178.png",
+      "sha256": "84a3c457d94f07905d3e6911c00e829e948aa4ae99a458d36941342324604d1e",
+      "bytes": 1563305,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 64,
+      "pts": 91136,
+      "seconds_from_first_decoded_frame": "89/12",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S07",
+          "roles": [
+            "declared_action_contact"
+          ]
+        },
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000178.png",
+        "sha256": "84a3c457d94f07905d3e6911c00e829e948aa4ae99a458d36941342324604d1e",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 178
+      }
+    },
+    {
+      "frame": 179,
+      "file": "frames/frame_000179.png",
+      "sha256": "a64eb5b36160948d73dd3eead04fc2b450bf620a81c5800bea60aa6c71de22a1",
+      "bytes": 1578504,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 65,
+      "pts": 91648,
+      "seconds_from_first_decoded_frame": "179/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S07",
+          "roles": [
+            "declared_action_first_consequence",
+            "declared_action_settled_from"
+          ]
+        },
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000179.png",
+        "sha256": "a64eb5b36160948d73dd3eead04fc2b450bf620a81c5800bea60aa6c71de22a1",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 179
+      }
+    },
+    {
+      "frame": 180,
+      "file": "frames/frame_000180.png",
+      "sha256": "8da51da0e5b3c2aeecf664481a599b6fc39e61d151040b75e2cc61bd64e095df",
+      "bytes": 1564781,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 66,
+      "pts": 92160,
+      "seconds_from_first_decoded_frame": "15/2",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000180.png",
+        "sha256": "8da51da0e5b3c2aeecf664481a599b6fc39e61d151040b75e2cc61bd64e095df",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 180
+      }
+    },
+    {
+      "frame": 181,
+      "file": "frames/frame_000181.png",
+      "sha256": "5c923c417b6f830e02a5a31ef29da02001f9751f03596dcbbfe311a40b56e818",
+      "bytes": 1590111,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 67,
+      "pts": 92672,
+      "seconds_from_first_decoded_frame": "181/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000181.png",
+        "sha256": "5c923c417b6f830e02a5a31ef29da02001f9751f03596dcbbfe311a40b56e818",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 181
+      }
+    },
+    {
+      "frame": 182,
+      "file": "frames/frame_000182.png",
+      "sha256": "e2872252d0c6eb4a508c1359c82be881d29cb6325d263e14a191bc34b9792760",
+      "bytes": 1573625,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 68,
+      "pts": 93184,
+      "seconds_from_first_decoded_frame": "91/12",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000182.png",
+        "sha256": "e2872252d0c6eb4a508c1359c82be881d29cb6325d263e14a191bc34b9792760",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 182
+      }
+    },
+    {
+      "frame": 183,
+      "file": "frames/frame_000183.png",
+      "sha256": "f09448bb3e878d127952cf228df3993301ff184bb9d3c7a2eea1c78168153fa9",
+      "bytes": 1577896,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 69,
+      "pts": 93696,
+      "seconds_from_first_decoded_frame": "61/8",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000183.png",
+        "sha256": "f09448bb3e878d127952cf228df3993301ff184bb9d3c7a2eea1c78168153fa9",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 183
+      }
+    },
+    {
+      "frame": 184,
+      "file": "frames/frame_000184.png",
+      "sha256": "e8c1ee8c160073f302032c3a31190536a32808753dbd0bda99c470ac0aa147e9",
+      "bytes": 1552264,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 70,
+      "pts": 94208,
+      "seconds_from_first_decoded_frame": "23/3",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000184.png",
+        "sha256": "e8c1ee8c160073f302032c3a31190536a32808753dbd0bda99c470ac0aa147e9",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 184
+      }
+    },
+    {
+      "frame": 185,
+      "file": "frames/frame_000185.png",
+      "sha256": "3ae202b3e5da745ad5498dbb5a6404d8f7c82d25eb12e5a403b72a372f8e4c93",
+      "bytes": 1592672,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 71,
+      "pts": 94720,
+      "seconds_from_first_decoded_frame": "185/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000185.png",
+        "sha256": "3ae202b3e5da745ad5498dbb5a6404d8f7c82d25eb12e5a403b72a372f8e4c93",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 185
+      }
+    },
+    {
+      "frame": 186,
+      "file": "frames/frame_000186.png",
+      "sha256": "a0862fdf2539b7f8e606f3b95af6c68f5e8db824a25704d75957b1c17ff37eab",
+      "bytes": 1563733,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 72,
+      "pts": 95232,
+      "seconds_from_first_decoded_frame": "31/4",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000186.png",
+        "sha256": "a0862fdf2539b7f8e606f3b95af6c68f5e8db824a25704d75957b1c17ff37eab",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 186
+      }
+    },
+    {
+      "frame": 187,
+      "file": "frames/frame_000187.png",
+      "sha256": "5f8f7cbe857aa9f415c33e8f1bf51cff536e2ed96a39dfd4f01661dedad644c8",
+      "bytes": 1577499,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 73,
+      "pts": 95744,
+      "seconds_from_first_decoded_frame": "187/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000187.png",
+        "sha256": "5f8f7cbe857aa9f415c33e8f1bf51cff536e2ed96a39dfd4f01661dedad644c8",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 187
+      }
+    },
+    {
+      "frame": 188,
+      "file": "frames/frame_000188.png",
+      "sha256": "38d49b9a3d6f8d6b4a70deadaca25a7a802a3dd4e181781794c0bf248c188dea",
+      "bytes": 1566916,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 74,
+      "pts": 96256,
+      "seconds_from_first_decoded_frame": "47/6",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000188.png",
+        "sha256": "38d49b9a3d6f8d6b4a70deadaca25a7a802a3dd4e181781794c0bf248c188dea",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 188
+      }
+    },
+    {
+      "frame": 189,
+      "file": "frames/frame_000189.png",
+      "sha256": "2d63c5d07015218940bbe7857e6bc90acab05baa926ea8937ca357cc835386f3",
+      "bytes": 1587041,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 75,
+      "pts": 96768,
+      "seconds_from_first_decoded_frame": "63/8",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000189.png",
+        "sha256": "2d63c5d07015218940bbe7857e6bc90acab05baa926ea8937ca357cc835386f3",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 189
+      }
+    },
+    {
+      "frame": 190,
+      "file": "frames/frame_000190.png",
+      "sha256": "73f2848f67cbf7d02d5b9e671ad49a0a04132f8f950151d28b889b769c1c1048",
+      "bytes": 1573267,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 76,
+      "pts": 97280,
+      "seconds_from_first_decoded_frame": "95/12",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000190.png",
+        "sha256": "73f2848f67cbf7d02d5b9e671ad49a0a04132f8f950151d28b889b769c1c1048",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 190
+      }
+    },
+    {
+      "frame": 191,
+      "file": "frames/frame_000191.png",
+      "sha256": "2e5ffece360c1ca0fd5a91ba6ce7d1b4092c69d51a90b593a1f9963b36b4c2a0",
+      "bytes": 1588267,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 77,
+      "pts": 97792,
+      "seconds_from_first_decoded_frame": "191/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000191.png",
+        "sha256": "2e5ffece360c1ca0fd5a91ba6ce7d1b4092c69d51a90b593a1f9963b36b4c2a0",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 191
+      }
+    },
+    {
+      "frame": 192,
+      "file": "frames/frame_000192.png",
+      "sha256": "c6f6003bdc02a1d2125b5fe787d54cb32c0799533c50665167013c428b74ccf6",
+      "bytes": 1564392,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 78,
+      "pts": 98304,
+      "seconds_from_first_decoded_frame": "8",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000192.png",
+        "sha256": "c6f6003bdc02a1d2125b5fe787d54cb32c0799533c50665167013c428b74ccf6",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 192
+      }
+    },
+    {
+      "frame": 193,
+      "file": "frames/frame_000193.png",
+      "sha256": "ec21c554494a4ce250c9b814a5fe92404a3760b874895dcf49344a6e6d22bba6",
+      "bytes": 1575860,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 79,
+      "pts": 98816,
+      "seconds_from_first_decoded_frame": "193/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S07",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000193.png",
+        "sha256": "ec21c554494a4ce250c9b814a5fe92404a3760b874895dcf49344a6e6d22bba6",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 193
+      }
+    },
+    {
+      "frame": 194,
+      "file": "frames/frame_000194.png",
+      "sha256": "22631bd9c6d4243e78e2f09a7a7d02c838fccba3eee8c98fdda4155442adbbaf",
+      "bytes": 1569039,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 80,
+      "pts": 99328,
+      "seconds_from_first_decoded_frame": "97/12",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000194.png",
+        "sha256": "22631bd9c6d4243e78e2f09a7a7d02c838fccba3eee8c98fdda4155442adbbaf",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 194
+      }
+    },
+    {
+      "frame": 195,
+      "file": "frames/frame_000195.png",
+      "sha256": "595b9deca0ff4bece4eabda834839cb765d352c6581315509737b64d253d211d",
+      "bytes": 1645144,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 81,
+      "pts": 99840,
+      "seconds_from_first_decoded_frame": "65/8",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000195.png",
+        "sha256": "595b9deca0ff4bece4eabda834839cb765d352c6581315509737b64d253d211d",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 195
+      }
+    },
+    {
+      "frame": 196,
+      "file": "frames/frame_000196.png",
+      "sha256": "a6a9490c301016233496607fb7e4ef52419d99378831e5d6139e0896df22669d",
+      "bytes": 1621389,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 82,
+      "pts": 100352,
+      "seconds_from_first_decoded_frame": "49/6",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S07"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000196.png",
+        "sha256": "a6a9490c301016233496607fb7e4ef52419d99378831e5d6139e0896df22669d",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 196
+      }
+    },
+    {
+      "frame": 197,
+      "file": "frames/frame_000197.png",
+      "sha256": "e0765a4a986c8996a477102b41f2a79319d945327c1601c20538244712cab5dd",
+      "bytes": 1738270,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 83,
+      "pts": 100864,
+      "seconds_from_first_decoded_frame": "197/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000197.png",
+        "sha256": "e0765a4a986c8996a477102b41f2a79319d945327c1601c20538244712cab5dd",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 197
+      }
+    },
+    {
+      "frame": 198,
+      "file": "frames/frame_000198.png",
+      "sha256": "b867459dbad826c95de8e1d473ddf7bcbee3ce7893c65f49f473b2f38972a5ea",
+      "bytes": 1695115,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 84,
+      "pts": 101376,
+      "seconds_from_first_decoded_frame": "33/4",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000198.png",
+        "sha256": "b867459dbad826c95de8e1d473ddf7bcbee3ce7893c65f49f473b2f38972a5ea",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 198
+      }
+    },
+    {
+      "frame": 199,
+      "file": "frames/frame_000199.png",
+      "sha256": "06679d6df565e74984e5e3b32d170b994307f966946f990e0b233a25c7ed4662",
+      "bytes": 1688812,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 85,
+      "pts": 101888,
+      "seconds_from_first_decoded_frame": "199/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000199.png",
+        "sha256": "06679d6df565e74984e5e3b32d170b994307f966946f990e0b233a25c7ed4662",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 199
+      }
+    },
+    {
+      "frame": 200,
+      "file": "frames/frame_000200.png",
+      "sha256": "488058ae3cc9c54e595d4f163cdd5d4746066e7bd3c2ce156e8de35dc825e118",
+      "bytes": 1715828,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 86,
+      "pts": 102400,
+      "seconds_from_first_decoded_frame": "25/3",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S08",
+          "roles": [
+            "declared_action_start"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B07"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000200.png",
+        "sha256": "488058ae3cc9c54e595d4f163cdd5d4746066e7bd3c2ce156e8de35dc825e118",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 200
+      }
+    },
+    {
+      "frame": 212,
+      "file": "frames/frame_000212.png",
+      "sha256": "671812ce285ac7f49778ab80568518f057ff21ffb4cccb525c643b44eb85429b",
+      "bytes": 1727216,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 87,
+      "pts": 108544,
+      "seconds_from_first_decoded_frame": "53/6",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S08",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000212.png",
+        "sha256": "671812ce285ac7f49778ab80568518f057ff21ffb4cccb525c643b44eb85429b",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 212
+      }
+    },
+    {
+      "frame": 225,
+      "file": "frames/frame_000225.png",
+      "sha256": "57dddca0bf5a433fd3e0df181ac9d399dc4e05bf63cbfa6931c4a4b30f808112",
+      "bytes": 1743479,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 88,
+      "pts": 115200,
+      "seconds_from_first_decoded_frame": "75/8",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S08",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000225.png",
+        "sha256": "57dddca0bf5a433fd3e0df181ac9d399dc4e05bf63cbfa6931c4a4b30f808112",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 225
+      }
+    },
+    {
+      "frame": 232,
+      "file": "frames/frame_000232.png",
+      "sha256": "76eec54e305d79d6be2df1cc4c55fa86683820b867227266f3a311a44dcf5d1d",
+      "bytes": 1732524,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 89,
+      "pts": 118784,
+      "seconds_from_first_decoded_frame": "29/3",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S08",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B08"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000232.png",
+        "sha256": "76eec54e305d79d6be2df1cc4c55fa86683820b867227266f3a311a44dcf5d1d",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 232
+      }
+    },
+    {
+      "frame": 233,
+      "file": "frames/frame_000233.png",
+      "sha256": "b981d701fe3546107ffa922c58663d856dba2f13128609f12a1847fa6a46a8cc",
+      "bytes": 1745874,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 90,
+      "pts": 119296,
+      "seconds_from_first_decoded_frame": "233/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B08"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000233.png",
+        "sha256": "b981d701fe3546107ffa922c58663d856dba2f13128609f12a1847fa6a46a8cc",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 233
+      }
+    },
+    {
+      "frame": 234,
+      "file": "frames/frame_000234.png",
+      "sha256": "0fc5aa6e5b42b45cd5db8962cfb8d8698884506fdfd6816865cb77a86567ca93",
+      "bytes": 1715181,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 91,
+      "pts": 119808,
+      "seconds_from_first_decoded_frame": "39/4",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B08"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000234.png",
+        "sha256": "0fc5aa6e5b42b45cd5db8962cfb8d8698884506fdfd6816865cb77a86567ca93",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 234
+      }
+    },
+    {
+      "frame": 235,
+      "file": "frames/frame_000235.png",
+      "sha256": "05dac0ec57b5417fd687e4f1fede3a0ae8969591b4caafb3dd6117118431bc23",
+      "bytes": 1696252,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 92,
+      "pts": 120320,
+      "seconds_from_first_decoded_frame": "235/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B08"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000235.png",
+        "sha256": "05dac0ec57b5417fd687e4f1fede3a0ae8969591b4caafb3dd6117118431bc23",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 235
+      }
+    },
+    {
+      "frame": 237,
+      "file": "frames/frame_000237.png",
+      "sha256": "6ae1883e060bb8298a2df56dc2fc9f6df2ec6073711247b6df89ff3458285a72",
+      "bytes": 1699729,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 93,
+      "pts": 121344,
+      "seconds_from_first_decoded_frame": "79/8",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S09",
+          "roles": [
+            "declared_action_start"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000237.png",
+        "sha256": "6ae1883e060bb8298a2df56dc2fc9f6df2ec6073711247b6df89ff3458285a72",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 237
+      }
+    },
+    {
+      "frame": 243,
+      "file": "frames/frame_000243.png",
+      "sha256": "659af87b056c638daabfdb9181606621dc9a3aa1b6d9d98b8a6193e36bff0254",
+      "bytes": 1742109,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 94,
+      "pts": 124416,
+      "seconds_from_first_decoded_frame": "81/8",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S09",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000243.png",
+        "sha256": "659af87b056c638daabfdb9181606621dc9a3aa1b6d9d98b8a6193e36bff0254",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 243
+      }
+    },
+    {
+      "frame": 249,
+      "file": "frames/frame_000249.png",
+      "sha256": "d482f700b2fbf9766fa5328231935fd23ec32746a7f13baf57014395e1b149a1",
+      "bytes": 1772428,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 95,
+      "pts": 127488,
+      "seconds_from_first_decoded_frame": "83/8",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S09",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000249.png",
+        "sha256": "d482f700b2fbf9766fa5328231935fd23ec32746a7f13baf57014395e1b149a1",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 249
+      }
+    },
+    {
+      "frame": 271,
+      "file": "frames/frame_000271.png",
+      "sha256": "158f77f5cbcd4cfbc5ffa12d0e5dcf74e46092a37dc91069587a216b558fcd9e",
+      "bytes": 1785459,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 96,
+      "pts": 138752,
+      "seconds_from_first_decoded_frame": "271/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S09",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B09"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000271.png",
+        "sha256": "158f77f5cbcd4cfbc5ffa12d0e5dcf74e46092a37dc91069587a216b558fcd9e",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 271
+      }
+    },
+    {
+      "frame": 272,
+      "file": "frames/frame_000272.png",
+      "sha256": "1b47df970628da6e6aa0020f627394dc9e7995acebe55192dfbbee59b608ead5",
+      "bytes": 1756832,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 97,
+      "pts": 139264,
+      "seconds_from_first_decoded_frame": "34/3",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B09"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000272.png",
+        "sha256": "1b47df970628da6e6aa0020f627394dc9e7995acebe55192dfbbee59b608ead5",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 272
+      }
+    },
+    {
+      "frame": 273,
+      "file": "frames/frame_000273.png",
+      "sha256": "bcb17430fdb8b8d4dc4b7ef28ac534d89775ad18d79df1f41a05dc299b1c307b",
+      "bytes": 1728162,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 98,
+      "pts": 139776,
+      "seconds_from_first_decoded_frame": "91/8",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B09"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000273.png",
+        "sha256": "bcb17430fdb8b8d4dc4b7ef28ac534d89775ad18d79df1f41a05dc299b1c307b",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 273
+      }
+    },
+    {
+      "frame": 274,
+      "file": "frames/frame_000274.png",
+      "sha256": "3d327211453dc5f99da790ad6448c34f7be3ec2c27d99db0c1537d5e50ed24f3",
+      "bytes": 1682818,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 99,
+      "pts": 140288,
+      "seconds_from_first_decoded_frame": "137/12",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B09"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000274.png",
+        "sha256": "3d327211453dc5f99da790ad6448c34f7be3ec2c27d99db0c1537d5e50ed24f3",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 274
+      }
+    },
+    {
+      "frame": 275,
+      "file": "frames/frame_000275.png",
+      "sha256": "f6c12a6ced49258e7fb2d372d6c425215f17bd7bb70478c790c38249526cde56",
+      "bytes": 1590755,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 100,
+      "pts": 140800,
+      "seconds_from_first_decoded_frame": "275/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B09"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000275.png",
+        "sha256": "f6c12a6ced49258e7fb2d372d6c425215f17bd7bb70478c790c38249526cde56",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 275
+      }
+    },
+    {
+      "frame": 276,
+      "file": "frames/frame_000276.png",
+      "sha256": "ca634067a244a4e99ffb54c43a4c9837de7605ebb336d14af3256a2a409c8e93",
+      "bytes": 1577545,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 101,
+      "pts": 141312,
+      "seconds_from_first_decoded_frame": "23/2",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B09"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000276.png",
+        "sha256": "ca634067a244a4e99ffb54c43a4c9837de7605ebb336d14af3256a2a409c8e93",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 276
+      }
+    },
+    {
+      "frame": 277,
+      "file": "frames/frame_000277.png",
+      "sha256": "16c18c977af7a373e84278e8539038df11749b37eb2efa9e324b6e28ae42aea7",
+      "bytes": 1567330,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 102,
+      "pts": 141824,
+      "seconds_from_first_decoded_frame": "277/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B09"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000277.png",
+        "sha256": "16c18c977af7a373e84278e8539038df11749b37eb2efa9e324b6e28ae42aea7",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 277
+      }
+    },
+    {
+      "frame": 278,
+      "file": "frames/frame_000278.png",
+      "sha256": "f8d4166bd3a929c4af596e37ed2edf36ea29e32dedb187a4075014222e4c6f4f",
+      "bytes": 1572578,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 103,
+      "pts": 142336,
+      "seconds_from_first_decoded_frame": "139/12",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S10",
+          "roles": [
+            "declared_action_start"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B09"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000278.png",
+        "sha256": "f8d4166bd3a929c4af596e37ed2edf36ea29e32dedb187a4075014222e4c6f4f",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 278
+      }
+    },
+    {
+      "frame": 282,
+      "file": "frames/frame_000282.png",
+      "sha256": "2ff830a2098da0d40230f21540c6a6bbafd1e2f29f17e75e4d592c6aab32ab69",
+      "bytes": 1562231,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 104,
+      "pts": 144384,
+      "seconds_from_first_decoded_frame": "47/4",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S10",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000282.png",
+        "sha256": "2ff830a2098da0d40230f21540c6a6bbafd1e2f29f17e75e4d592c6aab32ab69",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 282
+      }
+    },
+    {
+      "frame": 287,
+      "file": "frames/frame_000287.png",
+      "sha256": "e2b57e7451cd64a9bb27109faed048adc595864898868afd4beaa136604dc8fc",
+      "bytes": 1569373,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 105,
+      "pts": 146944,
+      "seconds_from_first_decoded_frame": "287/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S10",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000287.png",
+        "sha256": "e2b57e7451cd64a9bb27109faed048adc595864898868afd4beaa136604dc8fc",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 287
+      }
+    },
+    {
+      "frame": 294,
+      "file": "frames/frame_000294.png",
+      "sha256": "ed335651c91285a53602cb66145a90ea7e0eb29a234e59e43134a9416992d690",
+      "bytes": 1581188,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 106,
+      "pts": 150528,
+      "seconds_from_first_decoded_frame": "49/4",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S10",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B10"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000294.png",
+        "sha256": "ed335651c91285a53602cb66145a90ea7e0eb29a234e59e43134a9416992d690",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 294
+      }
+    },
+    {
+      "frame": 295,
+      "file": "frames/frame_000295.png",
+      "sha256": "b105b8bc1bdb49983a5105e9b4883d98fd05542088aab493dc2c141d80815a52",
+      "bytes": 1572216,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 107,
+      "pts": 151040,
+      "seconds_from_first_decoded_frame": "295/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B10"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000295.png",
+        "sha256": "b105b8bc1bdb49983a5105e9b4883d98fd05542088aab493dc2c141d80815a52",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 295
+      }
+    },
+    {
+      "frame": 296,
+      "file": "frames/frame_000296.png",
+      "sha256": "5ea5cef1bbb472f722c0afd0f3786f3ca3ea047076e5b27590c500737f22d9c6",
+      "bytes": 1565190,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 108,
+      "pts": 151552,
+      "seconds_from_first_decoded_frame": "37/3",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B10"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000296.png",
+        "sha256": "5ea5cef1bbb472f722c0afd0f3786f3ca3ea047076e5b27590c500737f22d9c6",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 296
+      }
+    },
+    {
+      "frame": 297,
+      "file": "frames/frame_000297.png",
+      "sha256": "0b0fb65d53db90af241e75cd10dd2cc33b3c27d89e49dd1b5f124feb186dcff4",
+      "bytes": 1543861,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 109,
+      "pts": 152064,
+      "seconds_from_first_decoded_frame": "99/8",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B10"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000297.png",
+        "sha256": "0b0fb65d53db90af241e75cd10dd2cc33b3c27d89e49dd1b5f124feb186dcff4",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 297
+      }
+    },
+    {
+      "frame": 298,
+      "file": "frames/frame_000298.png",
+      "sha256": "a5b90d97252059be51dfe180fda0e06bdc57f51f5e956fa90c7abf48f1f2a861",
+      "bytes": 1523853,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 110,
+      "pts": 152576,
+      "seconds_from_first_decoded_frame": "149/12",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B10"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000298.png",
+        "sha256": "a5b90d97252059be51dfe180fda0e06bdc57f51f5e956fa90c7abf48f1f2a861",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 298
+      }
+    },
+    {
+      "frame": 299,
+      "file": "frames/frame_000299.png",
+      "sha256": "119477410e01309854bbed394efc4ab239dac2411ad178fdade6bdd299b7e782",
+      "bytes": 1528042,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 111,
+      "pts": 153088,
+      "seconds_from_first_decoded_frame": "299/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B10"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000299.png",
+        "sha256": "119477410e01309854bbed394efc4ab239dac2411ad178fdade6bdd299b7e782",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 299
+      }
+    },
+    {
+      "frame": 300,
+      "file": "frames/frame_000300.png",
+      "sha256": "559f7a24f8aad2934ebb7207740ec281b24bbefd315adb0a19771db140325d01",
+      "bytes": 1529476,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 112,
+      "pts": 153600,
+      "seconds_from_first_decoded_frame": "25/2",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B10"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000300.png",
+        "sha256": "559f7a24f8aad2934ebb7207740ec281b24bbefd315adb0a19771db140325d01",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 300
+      }
+    },
+    {
+      "frame": 301,
+      "file": "frames/frame_000301.png",
+      "sha256": "9dd02391709f0301370866c71831ed259e33fb4030af1c28f1a813211514b07f",
+      "bytes": 1591434,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 113,
+      "pts": 154112,
+      "seconds_from_first_decoded_frame": "301/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S11",
+          "roles": [
+            "declared_action_start"
+          ]
+        },
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B10"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000301.png",
+        "sha256": "9dd02391709f0301370866c71831ed259e33fb4030af1c28f1a813211514b07f",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 301
+      }
+    },
+    {
+      "frame": 302,
+      "file": "frames/frame_000302.png",
+      "sha256": "4e72bb124aeb08b86443feca0e3d1f6473abf38ec91401477f954721b9f6f573",
+      "bytes": 1528401,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 114,
+      "pts": 154624,
+      "seconds_from_first_decoded_frame": "151/12",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000302.png",
+        "sha256": "4e72bb124aeb08b86443feca0e3d1f6473abf38ec91401477f954721b9f6f573",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 302
+      }
+    },
+    {
+      "frame": 303,
+      "file": "frames/frame_000303.png",
+      "sha256": "395d77ce1143449b30c923efd23b799f51abd684344cd9b2fd937ec21e50fbdb",
+      "bytes": 1546935,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 115,
+      "pts": 155136,
+      "seconds_from_first_decoded_frame": "101/8",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000303.png",
+        "sha256": "395d77ce1143449b30c923efd23b799f51abd684344cd9b2fd937ec21e50fbdb",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 303
+      }
+    },
+    {
+      "frame": 304,
+      "file": "frames/frame_000304.png",
+      "sha256": "3a794bf591aef7090f7d5ad8b22c99e8746e0a29a94d9a1ef4d30c9462c5a965",
+      "bytes": 1511297,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 116,
+      "pts": 155648,
+      "seconds_from_first_decoded_frame": "38/3",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000304.png",
+        "sha256": "3a794bf591aef7090f7d5ad8b22c99e8746e0a29a94d9a1ef4d30c9462c5a965",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 304
+      }
+    },
+    {
+      "frame": 305,
+      "file": "frames/frame_000305.png",
+      "sha256": "16055967715aa855b4bb82f2ee6a86edcd8b45dcd7d8ad16d83521ee21c6ebcc",
+      "bytes": 1542325,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 117,
+      "pts": 156160,
+      "seconds_from_first_decoded_frame": "305/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S11",
+          "roles": [
+            "declared_action_contact",
+            "declared_action_midpoint"
+          ]
+        },
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000305.png",
+        "sha256": "16055967715aa855b4bb82f2ee6a86edcd8b45dcd7d8ad16d83521ee21c6ebcc",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 305
+      }
+    },
+    {
+      "frame": 306,
+      "file": "frames/frame_000306.png",
+      "sha256": "6ea78d23e414290acaa6bd8b89fb852d452069b2616e260997a50530f119f016",
+      "bytes": 1535395,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 118,
+      "pts": 156672,
+      "seconds_from_first_decoded_frame": "51/4",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S11",
+          "roles": [
+            "declared_action_first_consequence"
+          ]
+        },
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000306.png",
+        "sha256": "6ea78d23e414290acaa6bd8b89fb852d452069b2616e260997a50530f119f016",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 306
+      }
+    },
+    {
+      "frame": 307,
+      "file": "frames/frame_000307.png",
+      "sha256": "475d8eaa25877e4e7b62832116cbdb7023370b553dfe41acdbeca7de7dc1762e",
+      "bytes": 1565460,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 119,
+      "pts": 157184,
+      "seconds_from_first_decoded_frame": "307/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000307.png",
+        "sha256": "475d8eaa25877e4e7b62832116cbdb7023370b553dfe41acdbeca7de7dc1762e",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 307
+      }
+    },
+    {
+      "frame": 308,
+      "file": "frames/frame_000308.png",
+      "sha256": "eb147c452dd72406cb625644c4aecc64ee8e726d345feca2d171c0566c62ae58",
+      "bytes": 1564828,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 120,
+      "pts": 157696,
+      "seconds_from_first_decoded_frame": "77/6",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000308.png",
+        "sha256": "eb147c452dd72406cb625644c4aecc64ee8e726d345feca2d171c0566c62ae58",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 308
+      }
+    },
+    {
+      "frame": 309,
+      "file": "frames/frame_000309.png",
+      "sha256": "09ef6fa904e901b883d54003877d0079c4c60624d70601063ac1170dfa96da45",
+      "bytes": 1596728,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 121,
+      "pts": 158208,
+      "seconds_from_first_decoded_frame": "103/8",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S11",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        },
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000309.png",
+        "sha256": "09ef6fa904e901b883d54003877d0079c4c60624d70601063ac1170dfa96da45",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 309
+      }
+    },
+    {
+      "frame": 310,
+      "file": "frames/frame_000310.png",
+      "sha256": "7bcebce5a0be841b3573b1e2907301917d280af635759a54e878bc62ed184300",
+      "bytes": 1566043,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 122,
+      "pts": 158720,
+      "seconds_from_first_decoded_frame": "155/12",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000310.png",
+        "sha256": "7bcebce5a0be841b3573b1e2907301917d280af635759a54e878bc62ed184300",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 310
+      }
+    },
+    {
+      "frame": 311,
+      "file": "frames/frame_000311.png",
+      "sha256": "3597332339de6619b1e8d6f49f1385651792eb146bf771ede2007a09048ea4ef",
+      "bytes": 1590765,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 123,
+      "pts": 159232,
+      "seconds_from_first_decoded_frame": "311/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000311.png",
+        "sha256": "3597332339de6619b1e8d6f49f1385651792eb146bf771ede2007a09048ea4ef",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 311
+      }
+    },
+    {
+      "frame": 312,
+      "file": "frames/frame_000312.png",
+      "sha256": "25290f1bfe23f045ad98944cc78ac73f2ff641d263453ed3a7051a6539363caa",
+      "bytes": 1580002,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 124,
+      "pts": 159744,
+      "seconds_from_first_decoded_frame": "13",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000312.png",
+        "sha256": "25290f1bfe23f045ad98944cc78ac73f2ff641d263453ed3a7051a6539363caa",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 312
+      }
+    },
+    {
+      "frame": 313,
+      "file": "frames/frame_000313.png",
+      "sha256": "fc2060e7a74178da5ff1ab1cf606a1c2d51f9a1be7bf35d52c9fce76e50d661e",
+      "bytes": 1603474,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 125,
+      "pts": 160256,
+      "seconds_from_first_decoded_frame": "313/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000313.png",
+        "sha256": "fc2060e7a74178da5ff1ab1cf606a1c2d51f9a1be7bf35d52c9fce76e50d661e",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 313
+      }
+    },
+    {
+      "frame": 314,
+      "file": "frames/frame_000314.png",
+      "sha256": "1e660591685b185b8b6cf59ad14df5fe4df8d69ae58fa838bd4a83a1dd465743",
+      "bytes": 1590745,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 126,
+      "pts": 160768,
+      "seconds_from_first_decoded_frame": "157/12",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000314.png",
+        "sha256": "1e660591685b185b8b6cf59ad14df5fe4df8d69ae58fa838bd4a83a1dd465743",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 314
+      }
+    },
+    {
+      "frame": 315,
+      "file": "frames/frame_000315.png",
+      "sha256": "a6768fa0d7d4a1605208f7f38b2ec561ed1e95a616502203727c069cc129e82a",
+      "bytes": 1601733,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 127,
+      "pts": 161280,
+      "seconds_from_first_decoded_frame": "105/8",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000315.png",
+        "sha256": "a6768fa0d7d4a1605208f7f38b2ec561ed1e95a616502203727c069cc129e82a",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 315
+      }
+    },
+    {
+      "frame": 316,
+      "file": "frames/frame_000316.png",
+      "sha256": "7dfd90a6fbf4d3b27ea92e2efe95d285d986a70bbc6aa10172a8b0f061cb5e13",
+      "bytes": 1580739,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 128,
+      "pts": 161792,
+      "seconds_from_first_decoded_frame": "79/6",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000316.png",
+        "sha256": "7dfd90a6fbf4d3b27ea92e2efe95d285d986a70bbc6aa10172a8b0f061cb5e13",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 316
+      }
+    },
+    {
+      "frame": 317,
+      "file": "frames/frame_000317.png",
+      "sha256": "350877c16f73dc5ec78632de13169cc83badd232de2882262b2e21e3cbe0b365",
+      "bytes": 1607226,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 129,
+      "pts": 162304,
+      "seconds_from_first_decoded_frame": "317/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000317.png",
+        "sha256": "350877c16f73dc5ec78632de13169cc83badd232de2882262b2e21e3cbe0b365",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 317
+      }
+    },
+    {
+      "frame": 318,
+      "file": "frames/frame_000318.png",
+      "sha256": "9ad8ec8aa6aff72574439332b786f539bfc180945d4f4c74f00395c8c1e0aece",
+      "bytes": 1597422,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 130,
+      "pts": 162816,
+      "seconds_from_first_decoded_frame": "53/4",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S11",
+          "roles": [
+            "before_outgoing_transition"
+          ]
+        },
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000318.png",
+        "sha256": "9ad8ec8aa6aff72574439332b786f539bfc180945d4f4c74f00395c8c1e0aece",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 318
+      }
+    },
+    {
+      "frame": 319,
+      "file": "frames/frame_000319.png",
+      "sha256": "e8d7f250a9dd15c47da01a356f4e93835987191f9229a7bc3b4156f255be1d7b",
+      "bytes": 1600105,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 131,
+      "pts": 163328,
+      "seconds_from_first_decoded_frame": "319/24",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000319.png",
+        "sha256": "e8d7f250a9dd15c47da01a356f4e93835987191f9229a7bc3b4156f255be1d7b",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 319
+      }
+    },
+    {
+      "frame": 320,
+      "file": "frames/frame_000320.png",
+      "sha256": "2bc49d38aa6048471b361d58e7aa571619b6cb51ce689b7ccb9d274874e56215",
+      "bytes": 1585764,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 132,
+      "pts": 163840,
+      "seconds_from_first_decoded_frame": "40/3",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000320.png",
+        "sha256": "2bc49d38aa6048471b361d58e7aa571619b6cb51ce689b7ccb9d274874e56215",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 320
+      }
+    },
+    {
+      "frame": 321,
+      "file": "frames/frame_000321.png",
+      "sha256": "c883366f7d10ada28b5c5b3eebcdcb2ff9c18776e289f3e9585316bb2db6f7d4",
+      "bytes": 1589302,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 133,
+      "pts": 164352,
+      "seconds_from_first_decoded_frame": "107/8",
+      "uses": [
+        {
+          "kind": "full_shot",
+          "id": "S11"
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000321.png",
+        "sha256": "c883366f7d10ada28b5c5b3eebcdcb2ff9c18776e289f3e9585316bb2db6f7d4",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 321
+      }
+    },
+    {
+      "frame": 322,
+      "file": "frames/frame_000322.png",
+      "sha256": "eadc9eca3c5c86c6ab626a5b8b8c56682491733b029e12d3fb7439fa09fe9c94",
+      "bytes": 1656529,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 134,
+      "pts": 164864,
+      "seconds_from_first_decoded_frame": "161/12",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000322.png",
+        "sha256": "eadc9eca3c5c86c6ab626a5b8b8c56682491733b029e12d3fb7439fa09fe9c94",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 322
+      }
+    },
+    {
+      "frame": 323,
+      "file": "frames/frame_000323.png",
+      "sha256": "96cd594ad7bcc29c67baa318928e85eaa6f9f64466eb4019043a4c8e48ee4ef2",
+      "bytes": 1654688,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 135,
+      "pts": 165376,
+      "seconds_from_first_decoded_frame": "323/24",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000323.png",
+        "sha256": "96cd594ad7bcc29c67baa318928e85eaa6f9f64466eb4019043a4c8e48ee4ef2",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 323
+      }
+    },
+    {
+      "frame": 324,
+      "file": "frames/frame_000324.png",
+      "sha256": "85a2495501845da2303665b894fb972e120ddc8954bae5ffda24f53e0cd51854",
+      "bytes": 1637165,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 136,
+      "pts": 165888,
+      "seconds_from_first_decoded_frame": "27/2",
+      "uses": [
+        {
+          "kind": "boundary_window",
+          "id": "B11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000324.png",
+        "sha256": "85a2495501845da2303665b894fb972e120ddc8954bae5ffda24f53e0cd51854",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 324
+      }
+    },
+    {
+      "frame": 325,
+      "file": "frames/frame_000325.png",
+      "sha256": "e558aee77d3b7d1eaaa4ca3e363332fd78a9ca1dc2f508673c192ca0ca15036b",
+      "bytes": 1671801,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 137,
+      "pts": 166400,
+      "seconds_from_first_decoded_frame": "325/24",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S12",
+          "roles": [
+            "declared_action_start"
+          ]
+        },
+        {
+          "kind": "boundary_window",
+          "id": "B11"
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000325.png",
+        "sha256": "e558aee77d3b7d1eaaa4ca3e363332fd78a9ca1dc2f508673c192ca0ca15036b",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 325
+      }
+    },
+    {
+      "frame": 330,
+      "file": "frames/frame_000330.png",
+      "sha256": "b4c5bcbf11db397893650828093a7f5607de081372948ac1a39adc0136279bee",
+      "bytes": 1668634,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 138,
+      "pts": 168960,
+      "seconds_from_first_decoded_frame": "55/4",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S12",
+          "roles": [
+            "declared_action_midpoint"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000330.png",
+        "sha256": "b4c5bcbf11db397893650828093a7f5607de081372948ac1a39adc0136279bee",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 330
+      }
+    },
+    {
+      "frame": 336,
+      "file": "frames/frame_000336.png",
+      "sha256": "4e292aef3e1cf3322252cca5ee0f2f593c21a324065131d6c0e12398e8378626",
+      "bytes": 1688189,
+      "width": 1920,
+      "height": 1080,
+      "selected_output_index": 139,
+      "pts": 172032,
+      "seconds_from_first_decoded_frame": "14",
+      "uses": [
+        {
+          "kind": "shot_sample",
+          "id": "S12",
+          "roles": [
+            "declared_action_settled_from"
+          ]
+        }
+      ],
+      "manifest_artifact": {
+        "path": "review/evidence/frames/frame_000336.png",
+        "sha256": "4e292aef3e1cf3322252cca5ee0f2f593c21a324065131d6c0e12398e8378626",
+        "render_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+        "frame": 336
+      }
+    }
+  ],
+  "sheets": [
+    {
+      "kind": "shot_samples",
+      "ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04"
+      ],
+      "file": "sheets/shots/shot_samples_00001.jpg",
+      "sha256": "74d5e830f80a0bc3357934f6050699da458ac503b494d3187d8cbda549ead3e1",
+      "width": 864,
+      "height": 756,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "S01",
+          "frame": 3,
+          "label": "declared_action_start",
+          "file": "frames/frame_000003.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "S01",
+          "frame": 7,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000007.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "S01",
+          "frame": 12,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000012.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "S01",
+          "frame": 23,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000023.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "S02",
+          "frame": 30,
+          "label": "declared_action_start",
+          "file": "frames/frame_000030.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "S02",
+          "frame": 34,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000034.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "S02",
+          "frame": 39,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000039.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "S02",
+          "frame": 45,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000045.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "S03",
+          "frame": 52,
+          "label": "declared_action_start",
+          "file": "frames/frame_000052.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "S03",
+          "frame": 56,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000056.png"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "id": "S03",
+          "frame": 61,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000061.png"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "id": "S03",
+          "frame": 83,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000083.png"
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "id": "S04",
+          "frame": 90,
+          "label": "declared_action_start",
+          "file": "frames/frame_000090.png"
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "id": "S04",
+          "frame": 94,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000094.png"
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "id": "S04",
+          "frame": 99,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000099.png"
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "id": "S04",
+          "frame": 111,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000111.png"
+        }
+      ]
+    },
+    {
+      "kind": "shot_samples",
+      "ids": [
+        "S05",
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "file": "sheets/shots/shot_samples_00005.jpg",
+      "sha256": "74706d959182974bf722f7c42e1f9e885ea16aeeda4729b0f65773308d32b481",
+      "width": 1080,
+      "height": 756,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "S05",
+          "frame": 118,
+          "label": "declared_action_start",
+          "file": "frames/frame_000118.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "S05",
+          "frame": 122,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000122.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "S05",
+          "frame": 127,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000127.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "S05",
+          "frame": 145,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000145.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "S06",
+          "frame": 152,
+          "label": "declared_action_start",
+          "file": "frames/frame_000152.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "S06",
+          "frame": 156,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000156.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "S06",
+          "frame": 161,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000161.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "S06",
+          "frame": 167,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000167.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "S07",
+          "frame": 174,
+          "label": "declared_action_start",
+          "file": "frames/frame_000174.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "S07",
+          "frame": 176,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000176.png"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "id": "S07",
+          "frame": 178,
+          "label": "declared_action_contact",
+          "file": "frames/frame_000178.png"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "id": "S07",
+          "frame": 179,
+          "label": "declared_action_first_consequence",
+          "file": "frames/frame_000179.png"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "id": "S07",
+          "frame": 193,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000193.png"
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "id": "S08",
+          "frame": 200,
+          "label": "declared_action_start",
+          "file": "frames/frame_000200.png"
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "id": "S08",
+          "frame": 212,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000212.png"
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "id": "S08",
+          "frame": 225,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000225.png"
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "id": "S08",
+          "frame": 232,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000232.png"
+        }
+      ]
+    },
+    {
+      "kind": "shot_samples",
+      "ids": [
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "file": "sheets/shots/shot_samples_00009.jpg",
+      "sha256": "c92e10595b6f4019f8146763e377e79310bd5efce8a2ed34490e1cf13d94b399",
+      "width": 1080,
+      "height": 756,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "S09",
+          "frame": 237,
+          "label": "declared_action_start",
+          "file": "frames/frame_000237.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "S09",
+          "frame": 243,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000243.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "S09",
+          "frame": 249,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000249.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "S09",
+          "frame": 271,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000271.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "S10",
+          "frame": 278,
+          "label": "declared_action_start",
+          "file": "frames/frame_000278.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "S10",
+          "frame": 282,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000282.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "S10",
+          "frame": 287,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000287.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "S10",
+          "frame": 294,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000294.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "S11",
+          "frame": 301,
+          "label": "declared_action_start",
+          "file": "frames/frame_000301.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "S11",
+          "frame": 305,
+          "label": "declared_action_contact",
+          "file": "frames/frame_000305.png"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "id": "S11",
+          "frame": 306,
+          "label": "declared_action_first_consequence",
+          "file": "frames/frame_000306.png"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "id": "S11",
+          "frame": 309,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000309.png"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "id": "S11",
+          "frame": 318,
+          "label": "before_outgoing_transition",
+          "file": "frames/frame_000318.png"
+        },
+        {
+          "row": 3,
+          "column": 0,
+          "id": "S12",
+          "frame": 325,
+          "label": "declared_action_start",
+          "file": "frames/frame_000325.png"
+        },
+        {
+          "row": 3,
+          "column": 1,
+          "id": "S12",
+          "frame": 330,
+          "label": "declared_action_midpoint",
+          "file": "frames/frame_000330.png"
+        },
+        {
+          "row": 3,
+          "column": 2,
+          "id": "S12",
+          "frame": 336,
+          "label": "declared_action_settled_from",
+          "file": "frames/frame_000336.png"
+        }
+      ]
+    },
+    {
+      "kind": "boundary_samples",
+      "ids": [
+        "B01",
+        "B02",
+        "B03"
+      ],
+      "file": "sheets/boundaries/boundary_samples_00001.jpg",
+      "sha256": "fd2cfe9ddcca1f269da03d5868172a55f8c830f62d807d8c7a3638802c399899",
+      "width": 1512,
+      "height": 579,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "B01",
+          "frame": 23,
+          "label": "cut -4",
+          "file": "frames/frame_000023.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "B01",
+          "frame": 24,
+          "label": "cut -3",
+          "file": "frames/frame_000024.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "B01",
+          "frame": 25,
+          "label": "cut -2",
+          "file": "frames/frame_000025.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "B01",
+          "frame": 26,
+          "label": "cut -1",
+          "file": "frames/frame_000026.png"
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "id": "B01",
+          "frame": 27,
+          "label": "cut +0",
+          "file": "frames/frame_000027.png"
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "id": "B01",
+          "frame": 28,
+          "label": "cut +1",
+          "file": "frames/frame_000028.png"
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "id": "B01",
+          "frame": 30,
+          "label": "cut +3",
+          "file": "frames/frame_000030.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "B02",
+          "frame": 45,
+          "label": "cut -4",
+          "file": "frames/frame_000045.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "B02",
+          "frame": 46,
+          "label": "cut -3",
+          "file": "frames/frame_000046.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "B02",
+          "frame": 47,
+          "label": "cut -2",
+          "file": "frames/frame_000047.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "B02",
+          "frame": 48,
+          "label": "cut -1",
+          "file": "frames/frame_000048.png"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "id": "B02",
+          "frame": 49,
+          "label": "cut +0",
+          "file": "frames/frame_000049.png"
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "id": "B02",
+          "frame": 50,
+          "label": "cut +1",
+          "file": "frames/frame_000050.png"
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "id": "B02",
+          "frame": 52,
+          "label": "cut +3",
+          "file": "frames/frame_000052.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "B03",
+          "frame": 83,
+          "label": "cut -4",
+          "file": "frames/frame_000083.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "B03",
+          "frame": 84,
+          "label": "cut -3",
+          "file": "frames/frame_000084.png"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "id": "B03",
+          "frame": 85,
+          "label": "cut -2",
+          "file": "frames/frame_000085.png"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "id": "B03",
+          "frame": 86,
+          "label": "cut -1",
+          "file": "frames/frame_000086.png"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "id": "B03",
+          "frame": 87,
+          "label": "cut +0",
+          "file": "frames/frame_000087.png"
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "id": "B03",
+          "frame": 88,
+          "label": "cut +1",
+          "file": "frames/frame_000088.png"
+        },
+        {
+          "row": 2,
+          "column": 6,
+          "id": "B03",
+          "frame": 90,
+          "label": "cut +3",
+          "file": "frames/frame_000090.png"
+        }
+      ]
+    },
+    {
+      "kind": "boundary_samples",
+      "ids": [
+        "B04",
+        "B05",
+        "B06"
+      ],
+      "file": "sheets/boundaries/boundary_samples_00004.jpg",
+      "sha256": "9330986a1989cfbb9b47a063034e5a9f80178c2c0a8c8f7e218f8254624d9db2",
+      "width": 1512,
+      "height": 579,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "B04",
+          "frame": 111,
+          "label": "cut -4",
+          "file": "frames/frame_000111.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "B04",
+          "frame": 112,
+          "label": "cut -3",
+          "file": "frames/frame_000112.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "B04",
+          "frame": 113,
+          "label": "cut -2",
+          "file": "frames/frame_000113.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "B04",
+          "frame": 114,
+          "label": "cut -1",
+          "file": "frames/frame_000114.png"
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "id": "B04",
+          "frame": 115,
+          "label": "cut +0",
+          "file": "frames/frame_000115.png"
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "id": "B04",
+          "frame": 116,
+          "label": "cut +1",
+          "file": "frames/frame_000116.png"
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "id": "B04",
+          "frame": 118,
+          "label": "cut +3",
+          "file": "frames/frame_000118.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "B05",
+          "frame": 145,
+          "label": "cut -4",
+          "file": "frames/frame_000145.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "B05",
+          "frame": 146,
+          "label": "cut -3",
+          "file": "frames/frame_000146.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "B05",
+          "frame": 147,
+          "label": "cut -2",
+          "file": "frames/frame_000147.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "B05",
+          "frame": 148,
+          "label": "cut -1",
+          "file": "frames/frame_000148.png"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "id": "B05",
+          "frame": 149,
+          "label": "cut +0",
+          "file": "frames/frame_000149.png"
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "id": "B05",
+          "frame": 150,
+          "label": "cut +1",
+          "file": "frames/frame_000150.png"
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "id": "B05",
+          "frame": 152,
+          "label": "cut +3",
+          "file": "frames/frame_000152.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "B06",
+          "frame": 167,
+          "label": "cut -4",
+          "file": "frames/frame_000167.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "B06",
+          "frame": 168,
+          "label": "cut -3",
+          "file": "frames/frame_000168.png"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "id": "B06",
+          "frame": 169,
+          "label": "cut -2",
+          "file": "frames/frame_000169.png"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "id": "B06",
+          "frame": 170,
+          "label": "cut -1",
+          "file": "frames/frame_000170.png"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "id": "B06",
+          "frame": 171,
+          "label": "cut +0",
+          "file": "frames/frame_000171.png"
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "id": "B06",
+          "frame": 172,
+          "label": "cut +1",
+          "file": "frames/frame_000172.png"
+        },
+        {
+          "row": 2,
+          "column": 6,
+          "id": "B06",
+          "frame": 174,
+          "label": "cut +3",
+          "file": "frames/frame_000174.png"
+        }
+      ]
+    },
+    {
+      "kind": "boundary_samples",
+      "ids": [
+        "B07",
+        "B08",
+        "B09"
+      ],
+      "file": "sheets/boundaries/boundary_samples_00007.jpg",
+      "sha256": "005ace0517403a7e32d282b1277aa761c6f1b2a4d75688c05aa68a4f61b69e39",
+      "width": 1512,
+      "height": 579,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "B07",
+          "frame": 193,
+          "label": "cut -4",
+          "file": "frames/frame_000193.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "B07",
+          "frame": 194,
+          "label": "cut -3",
+          "file": "frames/frame_000194.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "B07",
+          "frame": 195,
+          "label": "cut -2",
+          "file": "frames/frame_000195.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "B07",
+          "frame": 196,
+          "label": "cut -1",
+          "file": "frames/frame_000196.png"
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "id": "B07",
+          "frame": 197,
+          "label": "cut +0",
+          "file": "frames/frame_000197.png"
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "id": "B07",
+          "frame": 198,
+          "label": "cut +1",
+          "file": "frames/frame_000198.png"
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "id": "B07",
+          "frame": 200,
+          "label": "cut +3",
+          "file": "frames/frame_000200.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "B08",
+          "frame": 232,
+          "label": "cut -2",
+          "file": "frames/frame_000232.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "B08",
+          "frame": 233,
+          "label": "cut -1",
+          "file": "frames/frame_000233.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "B08",
+          "frame": 234,
+          "label": "cut +0",
+          "file": "frames/frame_000234.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "B08",
+          "frame": 235,
+          "label": "cut +1",
+          "file": "frames/frame_000235.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "B09",
+          "frame": 271,
+          "label": "cut -4",
+          "file": "frames/frame_000271.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "B09",
+          "frame": 272,
+          "label": "cut -3",
+          "file": "frames/frame_000272.png"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "id": "B09",
+          "frame": 273,
+          "label": "cut -2",
+          "file": "frames/frame_000273.png"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "id": "B09",
+          "frame": 274,
+          "label": "cut -1",
+          "file": "frames/frame_000274.png"
+        },
+        {
+          "row": 2,
+          "column": 4,
+          "id": "B09",
+          "frame": 275,
+          "label": "cut +0",
+          "file": "frames/frame_000275.png"
+        },
+        {
+          "row": 2,
+          "column": 5,
+          "id": "B09",
+          "frame": 276,
+          "label": "cut +1",
+          "file": "frames/frame_000276.png"
+        },
+        {
+          "row": 2,
+          "column": 6,
+          "id": "B09",
+          "frame": 278,
+          "label": "cut +3",
+          "file": "frames/frame_000278.png"
+        }
+      ]
+    },
+    {
+      "kind": "boundary_samples",
+      "ids": [
+        "B10",
+        "B11"
+      ],
+      "file": "sheets/boundaries/boundary_samples_00010.jpg",
+      "sha256": "b55fe5db68c27df91c6b1618cf01b090e0fd37c6c3fbd3c149b4cfd32c9883ef",
+      "width": 1512,
+      "height": 402,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "B10",
+          "frame": 294,
+          "label": "cut -4",
+          "file": "frames/frame_000294.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "B10",
+          "frame": 295,
+          "label": "cut -3",
+          "file": "frames/frame_000295.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "B10",
+          "frame": 296,
+          "label": "cut -2",
+          "file": "frames/frame_000296.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "B10",
+          "frame": 297,
+          "label": "cut -1",
+          "file": "frames/frame_000297.png"
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "id": "B10",
+          "frame": 298,
+          "label": "cut +0",
+          "file": "frames/frame_000298.png"
+        },
+        {
+          "row": 0,
+          "column": 5,
+          "id": "B10",
+          "frame": 299,
+          "label": "cut +1",
+          "file": "frames/frame_000299.png"
+        },
+        {
+          "row": 0,
+          "column": 6,
+          "id": "B10",
+          "frame": 301,
+          "label": "cut +3",
+          "file": "frames/frame_000301.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "B11",
+          "frame": 318,
+          "label": "cut -4",
+          "file": "frames/frame_000318.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "B11",
+          "frame": 319,
+          "label": "cut -3",
+          "file": "frames/frame_000319.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "B11",
+          "frame": 320,
+          "label": "cut -2",
+          "file": "frames/frame_000320.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "B11",
+          "frame": 321,
+          "label": "cut -1",
+          "file": "frames/frame_000321.png"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "id": "B11",
+          "frame": 322,
+          "label": "cut +0",
+          "file": "frames/frame_000322.png"
+        },
+        {
+          "row": 1,
+          "column": 5,
+          "id": "B11",
+          "frame": 323,
+          "label": "cut +1",
+          "file": "frames/frame_000323.png"
+        },
+        {
+          "row": 1,
+          "column": 6,
+          "id": "B11",
+          "frame": 325,
+          "label": "cut +3",
+          "file": "frames/frame_000325.png"
+        }
+      ]
+    },
+    {
+      "kind": "global_overview",
+      "ids": [
+        "S01",
+        "S02",
+        "S03",
+        "S04",
+        "S05",
+        "S06",
+        "S07",
+        "S08",
+        "S09",
+        "S10",
+        "S11",
+        "S12"
+      ],
+      "file": "sheets/overview/overview_00001.jpg",
+      "sha256": "6b9a91eb6e45d3fa4e58b585deb813f24dcf6dc0d2cb95e4a7e30645c89381ac",
+      "width": 1080,
+      "height": 579,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "S01",
+          "frame": 12,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000012.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "S02",
+          "frame": 39,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000039.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "S03",
+          "frame": 61,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000061.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "S04",
+          "frame": 99,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000099.png"
+        },
+        {
+          "row": 0,
+          "column": 4,
+          "id": "S05",
+          "frame": 127,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000127.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "S06",
+          "frame": 161,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000161.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "S07",
+          "frame": 179,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000179.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "S08",
+          "frame": 225,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000225.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "S09",
+          "frame": 249,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000249.png"
+        },
+        {
+          "row": 1,
+          "column": 4,
+          "id": "S10",
+          "frame": 287,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000287.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "S11",
+          "frame": 309,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000309.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "S12",
+          "frame": 336,
+          "label": "Declared or generic key sample",
+          "file": "frames/frame_000336.png"
+        }
+      ]
+    },
+    {
+      "kind": "full_shot",
+      "ids": [
+        "S07"
+      ],
+      "file": "sheets/full_shots/shot_00007_page_00001.jpg",
+      "sha256": "d5cb383ad04d4ffc605c22fcf499d36ef1f6e942b6e8cea1ccf818139b12e707",
+      "width": 864,
+      "height": 579,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "S07",
+          "frame": 171,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000171.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "S07",
+          "frame": 172,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000172.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "S07",
+          "frame": 173,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000173.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "S07",
+          "frame": 174,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000174.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "S07",
+          "frame": 175,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000175.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "S07",
+          "frame": 176,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000176.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "S07",
+          "frame": 177,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000177.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "S07",
+          "frame": 178,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000178.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "S07",
+          "frame": 179,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000179.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "S07",
+          "frame": 180,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000180.png"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "id": "S07",
+          "frame": 181,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000181.png"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "id": "S07",
+          "frame": 182,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000182.png"
+        }
+      ]
+    },
+    {
+      "kind": "full_shot",
+      "ids": [
+        "S07"
+      ],
+      "file": "sheets/full_shots/shot_00007_page_00002.jpg",
+      "sha256": "7e005a6fe90a1e45515937f78f6d926520e9e27d7f08f2efd8997b2812973448",
+      "width": 864,
+      "height": 579,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "S07",
+          "frame": 183,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000183.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "S07",
+          "frame": 184,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000184.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "S07",
+          "frame": 185,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000185.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "S07",
+          "frame": 186,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000186.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "S07",
+          "frame": 187,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000187.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "S07",
+          "frame": 188,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000188.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "S07",
+          "frame": 189,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000189.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "S07",
+          "frame": 190,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000190.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "S07",
+          "frame": 191,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000191.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "S07",
+          "frame": 192,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000192.png"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "id": "S07",
+          "frame": 193,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000193.png"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "id": "S07",
+          "frame": 194,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000194.png"
+        }
+      ]
+    },
+    {
+      "kind": "full_shot",
+      "ids": [
+        "S07"
+      ],
+      "file": "sheets/full_shots/shot_00007_page_00003.jpg",
+      "sha256": "6bd626bcbe385da647bf125c1468710a84d05973adcc073111147b7c2b1c3bc0",
+      "width": 432,
+      "height": 225,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "S07",
+          "frame": 195,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000195.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "S07",
+          "frame": 196,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000196.png"
+        }
+      ]
+    },
+    {
+      "kind": "full_shot",
+      "ids": [
+        "S11"
+      ],
+      "file": "sheets/full_shots/shot_00011_page_00001.jpg",
+      "sha256": "3ca56c5e9e4e56aa29ca971770b4cfb53d328dc11867e7ca3f125268c250bfd4",
+      "width": 864,
+      "height": 579,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "S11",
+          "frame": 298,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000298.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "S11",
+          "frame": 299,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000299.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "S11",
+          "frame": 300,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000300.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "S11",
+          "frame": 301,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000301.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "S11",
+          "frame": 302,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000302.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "S11",
+          "frame": 303,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000303.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "S11",
+          "frame": 304,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000304.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "S11",
+          "frame": 305,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000305.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "S11",
+          "frame": 306,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000306.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "S11",
+          "frame": 307,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000307.png"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "id": "S11",
+          "frame": 308,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000308.png"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "id": "S11",
+          "frame": 309,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000309.png"
+        }
+      ]
+    },
+    {
+      "kind": "full_shot",
+      "ids": [
+        "S11"
+      ],
+      "file": "sheets/full_shots/shot_00011_page_00002.jpg",
+      "sha256": "cb07389611410323e3e7da8243c11a6cdd069e2642cabd6defc4d1e415e03de0",
+      "width": 864,
+      "height": 579,
+      "cells": [
+        {
+          "row": 0,
+          "column": 0,
+          "id": "S11",
+          "frame": 310,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000310.png"
+        },
+        {
+          "row": 0,
+          "column": 1,
+          "id": "S11",
+          "frame": 311,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000311.png"
+        },
+        {
+          "row": 0,
+          "column": 2,
+          "id": "S11",
+          "frame": 312,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000312.png"
+        },
+        {
+          "row": 0,
+          "column": 3,
+          "id": "S11",
+          "frame": 313,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000313.png"
+        },
+        {
+          "row": 1,
+          "column": 0,
+          "id": "S11",
+          "frame": 314,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000314.png"
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "id": "S11",
+          "frame": 315,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000315.png"
+        },
+        {
+          "row": 1,
+          "column": 2,
+          "id": "S11",
+          "frame": 316,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000316.png"
+        },
+        {
+          "row": 1,
+          "column": 3,
+          "id": "S11",
+          "frame": 317,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000317.png"
+        },
+        {
+          "row": 2,
+          "column": 0,
+          "id": "S11",
+          "frame": 318,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000318.png"
+        },
+        {
+          "row": 2,
+          "column": 1,
+          "id": "S11",
+          "frame": 319,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000319.png"
+        },
+        {
+          "row": 2,
+          "column": 2,
+          "id": "S11",
+          "frame": 320,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000320.png"
+        },
+        {
+          "row": 2,
+          "column": 3,
+          "id": "S11",
+          "frame": 321,
+          "label": "Every nominal shot frame",
+          "file": "frames/frame_000321.png"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "file": "manifest_snapshot.json",
+      "sha256": "aae17e878d82dec633911f3c4b64728f9b24689497c6ba12cf42bdffc690956a"
+    },
+    {
+      "file": "ffprobe.json",
+      "sha256": "26a8f3c5e085fbd6542288bd6a02f52f70db9d0317948b66a7e7d4c11fa39afa"
+    },
+    {
+      "file": "selection_filter.ffscript",
+      "sha256": "26b64ccba75f37933fc907eb5ceacf6e0f7d7d9968287152f5b14caefde4d7d0"
+    },
+    {
+      "file": "commands.json",
+      "sha256": "b698bebd128c27f057a9dc80a582354bbaef0ca28ffc36b71b79de1006129f27"
+    },
+    {
+      "file": "ffmpeg_version.txt",
+      "sha256": "b241942a091ee91966e5b04017a34f1f2a3bcfb1cf80a195e274db03874459d9"
+    },
+    {
+      "file": "ffmpeg.log",
+      "sha256": "ce28b3dce6b599d67513858e7b53ee404c46a02e8ca7b76ea79e396519134b51"
+    },
+    {
+      "file": "decode_audit.json",
+      "sha256": "b4e2c9e279b8b31dcbb2280144f0f1d3db77d94d5e8565f4cee2ef38e61d3a8e"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "documentation-local-links-final",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-c",
+    "from pathlib import Path\nfrom urllib.parse import urlsplit,unquote\nimport re,json,hashlib\nroot=Path('/workspace/scratch/8348ad39a651/mental-world-directors')\nfiles=sorted((root/'examples/documentary-demo/acceptance').rglob('*.md'))+[root/'examples/documentary-demo/README.md',root/'CHANGELOG.md']\nlinks=[];errors=[];documents=[];external=[];references=[]\ndef sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()\ndef slugs(p):\n used={};out=set()\n for line in p.read_text().splitlines():\n  m=re.match(r'^#{1,6}\\s+(.+?)\\s*#*$',line)\n  if not m:continue\n  s=re.sub(r'[^\\w\\- ]','',m[1].lower()).replace(' ','-')\n  n=used.get(s,0);used[s]=n+1;out.add(s+('-'+str(n) if n else ''))\n return out\nfor p in files:\n body=p.read_text();documents.append({'path':p.relative_to(root).as_posix(),'sha256':sha(p)})\n fence=None\n for lineno,line in enumerate(body.splitlines(),1):\n  f=re.match(r'^\\s*(`{3,}|~{3,})',line)\n  if f:\n   marker=f[1]\n   if fence is None:fence=marker\n   elif marker[0]==fence[0] and len(marker)>=len(fence):fence=None\n   continue\n  if fence:continue\n  if re.match(r'^\\s*\\[[^\\]]+\\]:',line):references.append({'path':str(p),'line':lineno,'text':line})\n  for m in re.finditer(r'!?\\[[^\\]\\n]*\\]\\(([^)\\n]+)\\)',line):\n   target=m[1].strip().strip('<>');u=urlsplit(target)\n   record={'document':p.relative_to(root).as_posix(),'line':lineno,'target':target}\n   if u.scheme or u.netloc:external.append(record);continue\n   dest=(p.parent/unquote(u.path)).resolve() if u.path else p\n   record['resolved']=str(dest);record['exists']=dest.exists()\n   if not dest.exists():errors.append({**record,'problem':'missing local target'})\n   elif u.fragment and dest.suffix.lower()=='.md' and unquote(u.fragment) not in slugs(dest):errors.append({**record,'problem':'missing heading fragment'})\n   if dest.is_file():record['target_sha256']=sha(dest)\n   links.append(record)\nif references:errors.append({'problem':'reference-style definitions require separate manual inspection','definitions':references})\nprint(json.dumps({'scope':'Existing inline Markdown file/image links in final acceptance Markdown plus demo README and CHANGELOG; fenced examples excluded. No reference-style definitions found. External URLs are inventoried but not fetched.','documents':documents,'local_links':links,'external_links':external,'errors':errors,'counts':{'documents':len(documents),'local_links':len(links),'external_links':len(external)}},indent=2))\nraise SystemExit(bool(errors))\n"
+  ],
+  "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+  "started_utc": "2026-12-07T13:07:45.068852+00:00",
+  "seconds": 0.18,
+  "returncode": 0,
+  "stdout": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-local-links-final.stdout.log",
+    "sha256": "ab158b589c1ddf2e9efa4a1ef0001010ec2bd851ec401705b2cc987ed0bf4565",
+    "size_bytes": 37590
+  },
+  "stderr": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-local-links-final.stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0
+  },
+  "reason": "Final check after the audit-requested one-label documentation correction. Earlier exact logs remain preserved."
+}

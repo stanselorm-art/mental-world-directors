@@ -1,0 +1,246 @@
+{
+  "schema": "mental-world-section2-evidence-archive/1",
+  "archived_utc": "2026-12-07T00:01:15.239587+00:00",
+  "scope": "Section 2 regression evidence only; not artistic or final integration acceptance",
+  "tested_commit": "6c63386ebab52532308ca5a166ef994396e65754",
+  "tested_tree": "4d4cdb4f0c4cf8f5af7aee235a183796d415870b",
+  "source_directory": "/workspace/scratch/8348ad39a651/section2-validation",
+  "copied_original_files": 31,
+  "results": {
+    "motion_checks": 404,
+    "remaining_checks": 171,
+    "regression_checks": 575,
+    "metadata_validations": 2,
+    "failures": 0,
+    "errors": 0,
+    "skips": 0,
+    "nonfatal_resource_warnings": 1
+  },
+  "verification": {
+    "current_tested_file_count": 103,
+    "current_tested_files_match_manifest": true,
+    "manifest_sha256": "33e590312af0bcbaded68df8483a85839debe96a351a7ef3c73e2cb28be5cd96",
+    "verified_log_hashes": 19,
+    "motion_code_unchanged_between_test_heads": true,
+    "original_evidence_bytes_preserved": true,
+    "source_code_diff_since_tested_commit": [],
+    "source_code_diff_scope": "Tracked .py/.js/.cjs/.mjs/.ts/.tsx/.sh files; all 103 manifest files also matched by bytes and SHA-256.",
+    "excluded_changes": "The original suite covers the tested tree. Later policy-only Markdown corrections were checked separately in section0-policy-checks.json; tested Python code remains unchanged.",
+    "archival_whitespace_exception": {
+      "filename": "motion-timing.stdout.log",
+      "line": 280,
+      "finding": "new blank line at EOF",
+      "reason": "Preserve exact original captured evidence bytes and SHA-256; no whitespace settings changed."
+    },
+    "post_run_policy_check_receipt": "section0-policy-checks.json",
+    "publication_mapping": "publication.json"
+  },
+  "self_hash_policy": "This manifest excludes its own hash; its bytes are bound by the containing Git tree.",
+  "files": {
+    "README.md": {
+      "sha256": "2bd8964518b8acb9ab120a69d184852448148e0fbe925525299e713d3d404f75",
+      "bytes": 10589,
+      "original_location": null,
+      "origin": "authored_archive_readme"
+    },
+    "cc0-inventory.json": {
+      "sha256": "bc62f2b13d14fb0d2112608353d6a09e31ef0bf07e61c514ee8ecb00ae9b4535",
+      "bytes": 1663,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/cc0-inventory.json",
+      "origin": "copied_evidence"
+    },
+    "cc0-inventory.stderr.log": {
+      "sha256": "b304e40554788d27216bf29598c54028b76c3f89ebb820b1acd63b40ebf233bb",
+      "bytes": 632,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/cc0-inventory.stderr.log",
+      "origin": "copied_evidence"
+    },
+    "cc0-inventory.stdout.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/cc0-inventory.stdout.log",
+      "origin": "copied_evidence"
+    },
+    "flyer-brand-engine.json": {
+      "sha256": "42d83efd5d80ecb6748b9e18e065443b524498816bee5241695ddba3efd4b555",
+      "bytes": 1614,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/flyer-brand-engine.json",
+      "origin": "copied_evidence"
+    },
+    "flyer-brand-engine.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/flyer-brand-engine.stderr.log",
+      "origin": "copied_evidence"
+    },
+    "flyer-brand-engine.stdout.log": {
+      "sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "bytes": 641,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/flyer-brand-engine.stdout.log",
+      "origin": "copied_evidence"
+    },
+    "flyer-metadata.json": {
+      "sha256": "ff365b6bdc4c5049172d3d2f656a76920a91fc1721d49ec1328c6ec7838dcdf0",
+      "bytes": 1744,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/flyer-metadata.json",
+      "origin": "copied_evidence"
+    },
+    "flyer-metadata.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/flyer-metadata.stderr.log",
+      "origin": "copied_evidence"
+    },
+    "flyer-metadata.stdout.log": {
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "bytes": 16,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/flyer-metadata.stdout.log",
+      "origin": "copied_evidence"
+    },
+    "flyer-unittest.json": {
+      "sha256": "0e41191340b4a7685781ae6c5f0abdce32032c23fcdaee06f3ca858b0dc906a5",
+      "bytes": 1713,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/flyer-unittest.json",
+      "origin": "copied_evidence"
+    },
+    "flyer-unittest.stderr.log": {
+      "sha256": "358dea2898586c5d8587568fd235b24f4abde42332dbbca4e9409b6a120bf335",
+      "bytes": 3724,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/flyer-unittest.stderr.log",
+      "origin": "copied_evidence"
+    },
+    "flyer-unittest.stdout.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/flyer-unittest.stdout.log",
+      "origin": "copied_evidence"
+    },
+    "motion-brand-engine.json": {
+      "sha256": "6f35ff0024b43d38c71b55f0aa0bced0062ff00c78b2975550e1966fc65e1425",
+      "bytes": 1617,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-brand-engine.json",
+      "origin": "copied_evidence"
+    },
+    "motion-brand-engine.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-brand-engine.stderr.log",
+      "origin": "copied_evidence"
+    },
+    "motion-brand-engine.stdout.log": {
+      "sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "bytes": 641,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-brand-engine.stdout.log",
+      "origin": "copied_evidence"
+    },
+    "motion-choreography.json": {
+      "sha256": "a2c8630ed8fa043f940a6fa2af2fa21d8a232228fc60f7442286745e166a650b",
+      "bytes": 1638,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-choreography.json",
+      "origin": "copied_evidence"
+    },
+    "motion-choreography.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-choreography.stderr.log",
+      "origin": "copied_evidence"
+    },
+    "motion-choreography.stdout.log": {
+      "sha256": "c0f9c76dcc945edaf6349ae2b11873437a70383c97ebed89d73a7ddeb8090066",
+      "bytes": 5796,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-choreography.stdout.log",
+      "origin": "copied_evidence"
+    },
+    "motion-metadata.json": {
+      "sha256": "420ba486d9ff8fd28239350c5431aa4dead37d1513f55447744cc07c5ddd9898",
+      "bytes": 1747,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-metadata.json",
+      "origin": "copied_evidence"
+    },
+    "motion-metadata.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-metadata.stderr.log",
+      "origin": "copied_evidence"
+    },
+    "motion-metadata.stdout.log": {
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "bytes": 16,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-metadata.stdout.log",
+      "origin": "copied_evidence"
+    },
+    "motion-tested-files.json": {
+      "sha256": "33e590312af0bcbaded68df8483a85839debe96a351a7ef3c73e2cb28be5cd96",
+      "bytes": 22508,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-tested-files.json",
+      "origin": "copied_evidence"
+    },
+    "motion-timing.json": {
+      "sha256": "c4b46d800ac31dc627b723a9976f33083f767dd6c46dc6d8349fbd5d29f67128",
+      "bytes": 1608,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-timing.json",
+      "origin": "copied_evidence"
+    },
+    "motion-timing.stderr.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-timing.stderr.log",
+      "origin": "copied_evidence"
+    },
+    "motion-timing.stdout.log": {
+      "sha256": "e5646c348ed4e9550e5d8a8055aba2aeb986e39327bbb1071f7bc27f2a4a6131",
+      "bytes": 6591,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-timing.stdout.log",
+      "origin": "copied_evidence"
+    },
+    "motion-unittest-receipt.json": {
+      "sha256": "7825b5d33c5cd5321618be85a1e3c3241bc4ff3ed49a732eb849d1ffc5c0ab06",
+      "bytes": 2457,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-unittest-receipt.json",
+      "origin": "copied_evidence"
+    },
+    "motion-unittest.log": {
+      "sha256": "fba047e22058b4e333b3eb6cbf8f111fe3fe78b921a50a9bb25bed44606be1cb",
+      "bytes": 63807,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/motion-unittest.log",
+      "origin": "copied_evidence"
+    },
+    "offline-harness.json": {
+      "sha256": "40d473f543087245f39010d0bd71ffe94a239615d7625219ebf4bfd9acc674f0",
+      "bytes": 1671,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/offline-harness.json",
+      "origin": "copied_evidence"
+    },
+    "offline-harness.stderr.log": {
+      "sha256": "78770e4c2b9f4bf13f8de1dca90af2a936da2b058f0acb3258c681ed15b25f8b",
+      "bytes": 814,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/offline-harness.stderr.log",
+      "origin": "copied_evidence"
+    },
+    "offline-harness.stdout.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/offline-harness.stdout.log",
+      "origin": "copied_evidence"
+    },
+    "remainder-summary.json": {
+      "sha256": "8e149de4231514225250c7e507215ac429be9bd30193249f17e56450a25b0165",
+      "bytes": 17055,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/remainder-summary.json",
+      "origin": "copied_evidence"
+    },
+    "publication.json": {
+      "sha256": "f2d046636981c3fdf2af5313e47a657265a292c6089796583e4cea3ceb1d9726",
+      "bytes": 4301,
+      "original_location": null,
+      "origin": "authored_git_publication_mapping"
+    },
+    "section0-policy-checks.json": {
+      "sha256": "1b57ea1b455e50e9e438d1ecc16c862be953b2534dcafdef1be0a2cc08bd69e5",
+      "bytes": 1949,
+      "original_location": "/workspace/scratch/8348ad39a651/section2-validation/section0-policy-checks.json",
+      "origin": "preserved_post_run_policy_checks"
+    }
+  },
+  "additional_policy_check_files": 1
+}

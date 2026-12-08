@@ -1,0 +1,7 @@
+{
+  "schema": "identical-source-publication/1",
+  "tested_local_commit": "e67eee1e32ec42387b10826d3e0b36a0baaef909",
+  "published_commit": "297fd588e540cff5333917ef2834c9b4646bdf2b",
+  "identical_tree": "49aaf9b7ee10cbb336028612bf2d316dba0beefc",
+  "scope": "Commit metadata differs because publication uses the connected GitHub account. Exact Git tree identity and file hashes were verified; original test receipts remain unchanged."
+}

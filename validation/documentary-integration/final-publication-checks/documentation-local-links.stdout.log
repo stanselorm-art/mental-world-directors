@@ -1,0 +1,746 @@
+{
+  "scope": "Existing inline Markdown file/image links in final acceptance Markdown plus demo README and CHANGELOG; fenced examples excluded. No reference-style definitions found. External URLs are inventoried but not fetched.",
+  "documents": [
+    {
+      "path": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "sha256": "2f7c271d4b7b548328a26f46b4f6f9b42900da64d319fdd74b5f181149380fd0"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/independent-audio-audit.md",
+      "sha256": "14df4b96c69e7f14a4f44e8ffe8ac238afe83bd9be5636aff7f8cf16fb4ec190"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/independent-final-export-audit.md",
+      "sha256": "6be7b2aac38cef551d392ee734c2fde6e99c78f8d489d8e9924c8e7cbfaf6cab"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale/SELF_SCORE.md",
+      "sha256": "2f9ac1a58ce8607f3932cf7ab5578bcba2438dea1bb406168da65f7ea7da2939"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.md",
+      "sha256": "ff8cf94afb8fc3dfaa394994345535695aad69ca8297f5c935b4108cd8f16d52"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/SELF_SCORE.md",
+      "sha256": "4cb80997a62c1ca15d0b40f9165376ff5ec5f9b305258ee84f41230791bc6f88"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "sha256": "5535979e3b904d60bb0c8392d8bde8b44ef24fa67ddff18cffd83a2dcc2f295a"
+    },
+    {
+      "path": "examples/documentary-demo/README.md",
+      "sha256": "16cb8ff76864ade959b5f679211ed1d08e6c0185071ab46236d3e659ff8eb144"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "5c8fa31118a1f631fb108f2c80b4aa8f32842f67866597da2be560f828661747"
+    }
+  ],
+  "local_links": [
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 11,
+      "target": "northvale/offline-execution.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/offline-execution.json",
+      "exists": true,
+      "target_sha256": "79a31b69216856a12362977809d4b6104d2b23dcbd4c526c009be1a8c9b7f35a"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 11,
+      "target": "voltcrate/offline-execution.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/offline-execution.json",
+      "exists": true,
+      "target_sha256": "b5448a285646b20cdecf8e32df31caefed6e49c672b7ea3b2aeda504268f1a6e"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 11,
+      "target": "../../../SOURCE_NOTES.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/SOURCE_NOTES.md",
+      "exists": true,
+      "target_sha256": "a587b38d0c086c9bebc8b1a773d5f50b2544c70952730cee62ec000aa3b8a62e"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 25,
+      "target": "independent-audio-audit.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/independent-audio-audit.md",
+      "exists": true,
+      "target_sha256": "14df4b96c69e7f14a4f44e8ffe8ac238afe83bd9be5636aff7f8cf16fb4ec190"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 25,
+      "target": "independent-audio-audit.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/independent-audio-audit.json",
+      "exists": true,
+      "target_sha256": "2c8bb888fcb46a7feb258045efa8134825677dbd3a6bcb8eb7b5614b207bfa5a"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 25,
+      "target": "northvale/loudness.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/loudness.json",
+      "exists": true,
+      "target_sha256": "9666a8dfec0238fa9acf0de80ce56ff28a4edf9352abef6be775c06dc3795d0f"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 25,
+      "target": "voltcrate/loudness.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/loudness.json",
+      "exists": true,
+      "target_sha256": "c134a2a42c787387cee5bf16cebcae1146294fbae301c6e96d0a40d5e3fffcf2"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 25,
+      "target": "northvale/encode.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/encode.json",
+      "exists": true,
+      "target_sha256": "37531a3f90d426d32eba69bc55d549388bcd277ecd328ab91707b38878ffc17b"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 25,
+      "target": "voltcrate/encode.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/encode.json",
+      "exists": true,
+      "target_sha256": "2ef01110ab551875198801b883133b917012ac3715d3983aefda156ef2d7b762"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 29,
+      "target": "../brand_comparison.jpg",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/brand_comparison.jpg",
+      "exists": true,
+      "target_sha256": "9b06595496e10a442e42346e3d56b83a842038024691252c4eaa2d222b43d427"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 29,
+      "target": "../brand_comparison.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/brand_comparison.json",
+      "exists": true,
+      "target_sha256": "7b192ffe6ae627107e635f4188121fca914af58e0a0b0c79f148dd06baa3c3a4"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 33,
+      "target": "northvale/brand_board.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/brand_board.png",
+      "exists": true,
+      "target_sha256": "e57d9c1dd5d07816d54a65060aeb501cec36390eb86d810558746522c481ea18"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 33,
+      "target": "voltcrate/brand_board.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/brand_board.png",
+      "exists": true,
+      "target_sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 34,
+      "target": "northvale/look_profile.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/look_profile.json",
+      "exists": true,
+      "target_sha256": "675d451637b9a4d05d25130ffa147bd07a6fdcf5a9be961100c3d1ba1799f042"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 34,
+      "target": "voltcrate/look_profile.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/look_profile.json",
+      "exists": true,
+      "target_sha256": "a7945a0517ad1580d60f01bbc27601334f275eca842267bdef0c1716507b064b"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "northvale/frames/frame_000020.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/frames/frame_000020.png",
+      "exists": true,
+      "target_sha256": "35f99b8cecbacd959cf42aa00c8100416d70f2da2caaf3ed8a8698975213c7cf"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "northvale/frames/frame_000204.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/frames/frame_000204.png",
+      "exists": true,
+      "target_sha256": "4ca4aa97ff38bdc9180b963a6ad30aea1365e2a08d2c1f4d73bd00853decbb0e"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "northvale/frames/frame_000240.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/frames/frame_000240.png",
+      "exists": true,
+      "target_sha256": "edf3064e3063a52fbce077419094a7079b867a9d2dc7c3a3bc61a68bdce24096"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "northvale/frames/frame_000638.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/frames/frame_000638.png",
+      "exists": true,
+      "target_sha256": "7c54af061452462e3c2173ed43fa980a201b3fd48cb22ccc04afcb8756a48100"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "northvale/frames/frame_000810.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/frames/frame_000810.png",
+      "exists": true,
+      "target_sha256": "af608c4a260173cdd3712b2e32213003be85443b77c9f5e0c86f5788ab76bbeb"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "northvale/frames/frame_001000.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/frames/frame_001000.png",
+      "exists": true,
+      "target_sha256": "e8722f6216222a63c2d178f2ec945ec406a797dee236eac7fda4f68ce369cfd0"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "northvale/frames/frame_001427.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/frames/frame_001427.png",
+      "exists": true,
+      "target_sha256": "99c1c6e4219d2f66e1b7972a0d4a7019c3f1619016730e24c999200d002fedba"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "voltcrate/frames/frame_000020.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/frames/frame_000020.png",
+      "exists": true,
+      "target_sha256": "4e472ea318442ea29c9753dc2a04591627ea50f5fc0d6cc16dcd1a4884c144ab"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "voltcrate/frames/frame_000204.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/frames/frame_000204.png",
+      "exists": true,
+      "target_sha256": "c64cd6443ecb20f761c92fc509c3ced3f8702c1c89a431811098693207919f59"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "voltcrate/frames/frame_000240.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/frames/frame_000240.png",
+      "exists": true,
+      "target_sha256": "677b4f4f5a5f0e8906a22d77288e0e8f1afa628346fd32dc87e159d1ecdb811c"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "voltcrate/frames/frame_000638.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/frames/frame_000638.png",
+      "exists": true,
+      "target_sha256": "b6b56fd477996ba9ad4e38afa3d3b01e74996e768d88be7f344e4fe4bad63166"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "voltcrate/frames/frame_000810.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/frames/frame_000810.png",
+      "exists": true,
+      "target_sha256": "3288b6a318cbbcf299a269aa270119f575fbf5a4b6a7272858df5f624a9d23a3"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "voltcrate/frames/frame_001000.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/frames/frame_001000.png",
+      "exists": true,
+      "target_sha256": "618ab72b5813330bd57db7cf7819e86b3bf2e4d4e0e7bd9f953c29828f8d0457"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 35,
+      "target": "voltcrate/frames/frame_001427.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/frames/frame_001427.png",
+      "exists": true,
+      "target_sha256": "600b13b28d1bd4525f5b554252e29fe4c49eac2458e5b7bf1ed172a88a27db2d"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 36,
+      "target": "northvale/thumbnail.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/thumbnail.png",
+      "exists": true,
+      "target_sha256": "42dcc0fb3054fd895aaa05becdd7494f7639ef969043fdb5a3e00f301d6db9a5"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 36,
+      "target": "northvale/thumbnail-168x94.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/thumbnail-168x94.png",
+      "exists": true,
+      "target_sha256": "ba2bbb69341cd0bd5343206acad41328017e18f88ecfaadd83034518bc986f16"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 36,
+      "target": "voltcrate/thumbnail.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/thumbnail.png",
+      "exists": true,
+      "target_sha256": "1a3ad634e93ef07ba86baced6f49da4cfc2680f60bbb2568d2226ce36f9e2d46"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 36,
+      "target": "voltcrate/thumbnail-168x94.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/thumbnail-168x94.png",
+      "exists": true,
+      "target_sha256": "dcd31c80c15ea827ebc1008ca37ca8acbaa83cc8ea78020e502c43f3f8838cfe"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 37,
+      "target": "northvale/thumbnail-concepts.jpg",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/thumbnail-concepts.jpg",
+      "exists": true,
+      "target_sha256": "264126a437199bb6cfe7fd25f00ac86d2f67d68066e5fc97a61f5d103b8161c8"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 37,
+      "target": "northvale/thumbnail-concepts-168x94.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/thumbnail-concepts-168x94.png",
+      "exists": true,
+      "target_sha256": "38755491dc7e8baa080c83603311e51b19edd23fc8ed8eb312dd0a72965a7594"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 37,
+      "target": "voltcrate/thumbnail-concepts.jpg",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/thumbnail-concepts.jpg",
+      "exists": true,
+      "target_sha256": "d147cc2406c9331e7d009d2e4fa25e278fa73275e1d3da2328c4666ef651dca6"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 37,
+      "target": "voltcrate/thumbnail-concepts-168x94.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/thumbnail-concepts-168x94.png",
+      "exists": true,
+      "target_sha256": "ad8ba4c26aa0b83d32a881096dcc6750b23aaafdccbaf41f3b130d5001dbc6f7"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 38,
+      "target": "northvale/flyer.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/flyer.png",
+      "exists": true,
+      "target_sha256": "bfbfc3340862bb75bcb520020e322dcb20c8a2170762b64b198ecf5fee1f19e9"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 38,
+      "target": "voltcrate/flyer.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/flyer.png",
+      "exists": true,
+      "target_sha256": "aef369509bcf4c3470276d39fac25bee52684536f096345681b8afceb50b8dde"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 39,
+      "target": "northvale/packaging-report.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/packaging-report.json",
+      "exists": true,
+      "target_sha256": "29d5c7ed0cbd63a6021599eb94c48c48af4b0357548e01b9581c08412778e4ed"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 39,
+      "target": "voltcrate/packaging-report.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/packaging-report.json",
+      "exists": true,
+      "target_sha256": "9954cdfc08dd38fe6377418a8cad346ef75f841be3be434cb5ca6bf346ce5aad"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 40,
+      "target": "northvale/composition-overview.jpg",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/composition-overview.jpg",
+      "exists": true,
+      "target_sha256": "189f64aad5e080cc47744d269181ee319fbc49157ef869e36894d03b00167dd6"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 40,
+      "target": "voltcrate/composition-overview.jpg",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/composition-overview.jpg",
+      "exists": true,
+      "target_sha256": "14c58940b5c51992af8809caca4b65b5c127aea580a834846c9673fb92973620"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 46,
+      "target": "northvale/defects/native-frame-000631.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/defects/native-frame-000631.png",
+      "exists": true,
+      "target_sha256": "644c41309fb381593b7416a64e72cdc9a5f09814396988beba16774cdbc41fd5"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 46,
+      "target": "northvale/defects/manifest.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/defects/manifest.json",
+      "exists": true,
+      "target_sha256": "b6fc42f1f4b26b55909f137866b6c16615c7929d1a7c300e4add6abbf8ca80ba"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 46,
+      "target": "northvale/defects/chart-read-hold-recheck.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/defects/chart-read-hold-recheck.json",
+      "exists": true,
+      "target_sha256": "dfa4e6d1720e3325bb8a43bb45065cada848eeddc7ea8a785bdb10064a9865b7"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 48,
+      "target": "voltcrate/defects/native-frame-000103.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000103.png",
+      "exists": true,
+      "target_sha256": "447d17781a808a914d358c2f0be3162cc1037f0f28dcde3f8938f50899f3efdc"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 48,
+      "target": "voltcrate/defects/native-crop-000103.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000103.png",
+      "exists": true,
+      "target_sha256": "dc0523bf07bb495742f227cb658a215671407e99996f2f6fa6856cd544773cac"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 50,
+      "target": "voltcrate/defects/native-frame-000630.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000630.png",
+      "exists": true,
+      "target_sha256": "e61bd45d8c22955fbb2239f5330dd6ebac30e0d93cbfcf505f590b5ae9b8ee09"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 50,
+      "target": "voltcrate/defects/native-frame-000631.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000631.png",
+      "exists": true,
+      "target_sha256": "f08846a68a08da3a83f93318caac22824db6e4df378672b57ccdfed41021f0d8"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 50,
+      "target": "voltcrate/defects/README.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "exists": true,
+      "target_sha256": "5535979e3b904d60bb0c8392d8bde8b44ef24fa67ddff18cffd83a2dcc2f295a"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 50,
+      "target": "voltcrate/defects/evidence.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/evidence.json",
+      "exists": true,
+      "target_sha256": "02d87d441e3564b4c6a59ff691d073a52fefb8318500156666b496302a39ce87"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 54,
+      "target": "northvale/native-review.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/native-review.json",
+      "exists": true,
+      "target_sha256": "9fc2540305542c21bcb176d8545a2e5a1a1b41d31991736606482d636bc89be7"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 54,
+      "target": "voltcrate/native-review.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/native-review.json",
+      "exists": true,
+      "target_sha256": "588e41adb79d206a9faa7a5fe16b68c441e33655df6feeb6c0f98a95bb1debb8"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 54,
+      "target": "northvale/final-design-validation.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/final-design-validation.json",
+      "exists": true,
+      "target_sha256": "fd6a95d12c9fbf29c2d7f3d7f2b832e306cf41f7e5cff8766f64068f9dd6de81"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 54,
+      "target": "voltcrate/final-design-validation.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/final-design-validation.json",
+      "exists": true,
+      "target_sha256": "5e1c61778d6b2fc5167182a05e55d345ea29f65ffd7348421697826b165a80fc"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 54,
+      "target": "northvale/reviewed-shot-ledger.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/reviewed-shot-ledger.json",
+      "exists": true,
+      "target_sha256": "02741ecd7ff3f0b02998d65764f0059f4f0feedabe41fc90973bdea822ce5a86"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 54,
+      "target": "voltcrate/reviewed-shot-ledger.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/reviewed-shot-ledger.json",
+      "exists": true,
+      "target_sha256": "de33170744192d9dab6f250856f048b1e3ad51807352ffcf38d46ea38172e2fa"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 54,
+      "target": "root-inspection-journal.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/root-inspection-journal.json",
+      "exists": true,
+      "target_sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 72,
+      "target": "northvale/SELF_SCORE.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/SELF_SCORE.md",
+      "exists": true,
+      "target_sha256": "2f9ac1a58ce8607f3932cf7ab5578bcba2438dea1bb406168da65f7ea7da2939"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 72,
+      "target": "voltcrate/SELF_SCORE.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/SELF_SCORE.md",
+      "exists": true,
+      "target_sha256": "4cb80997a62c1ca15d0b40f9165376ff5ec5f9b305258ee84f41230791bc6f88"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 72,
+      "target": "northvale/self-score.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/self-score.json",
+      "exists": true,
+      "target_sha256": "5d2f60842a0d00d6ed4fde89d3c46b890510d8ca25b0571739846e00a84107a9"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 72,
+      "target": "voltcrate/self-score.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/self-score.json",
+      "exists": true,
+      "target_sha256": "f2f709a5ebb8a1cfd782facc04c3dd319d47256b42ac037a25bdc6c506ee46b5"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 78,
+      "target": "../../../validation/documentary-integration/section-5-final/README.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/validation/documentary-integration/section-5-final/README.md",
+      "exists": true,
+      "target_sha256": "1a07ab97226bce3a6bc5b5b26107c1705d55cabfe26948475d5c76c34d31af36"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 78,
+      "target": "../../../validation/documentary-integration/section-5-final/summary.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/validation/documentary-integration/section-5-final/summary.json",
+      "exists": true,
+      "target_sha256": "c3e2ed13a60b6d4a51a9584ef5eecfd91339481a17791618c05d04a4be2cf448"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 80,
+      "target": "source-freeze-and-test-evidence-audit.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.md",
+      "exists": true,
+      "target_sha256": "ff8cf94afb8fc3dfaa394994345535695aad69ca8297f5c935b4108cd8f16d52"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 80,
+      "target": "source-freeze-and-test-evidence-audit.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.json",
+      "exists": true,
+      "target_sha256": "22c344b048f53415db0da1edf50ffa517fe3f1231ba50c79a3f450b5560e7693"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 80,
+      "target": "production-freeze.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/production-freeze.json",
+      "exists": true,
+      "target_sha256": "7fcaf4b271942fe1fbdd2bb1cf2c7946471eb7b1fd874080d53fb277c80c0c0a"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 80,
+      "target": "source-publication.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/source-publication.json",
+      "exists": true,
+      "target_sha256": "2828c0917b1057587b13054c3e87dc7420675516207279be2da31f592d76aac5"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 84,
+      "target": "independent-final-export-audit.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/independent-final-export-audit.md",
+      "exists": true,
+      "target_sha256": "6be7b2aac38cef551d392ee734c2fde6e99c78f8d489d8e9924c8e7cbfaf6cab"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 84,
+      "target": "independent-final-export-audit.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/independent-final-export-audit.json",
+      "exists": true,
+      "target_sha256": "7cc85d68a96f1b2b2ca4cc8fee91e90181b2d64a7792a5829d49d7c6bbc371d9"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 86,
+      "target": "northvale/cache-removal.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/cache-removal.json",
+      "exists": true,
+      "target_sha256": "1ec52b4af256b68d440fbe6335e1f21ad4173c7fd3afc7eb40d0ea4d470d4368"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "line": 86,
+      "target": "voltcrate/cache-removal.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/cache-removal.json",
+      "exists": true,
+      "target_sha256": "72c1c97b02053f4d8c0cad7616ec42099363f4ac61038bb8949f8556f85f4340"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/independent-audio-audit.md",
+      "line": 59,
+      "target": "northvale-audio/audio-review.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale-audio/audio-review.json",
+      "exists": true,
+      "target_sha256": "d99e8602e04ba912de17ec4b6c1e30151901eb5bb6aa0b99a929e2af8cf278be"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/independent-audio-audit.md",
+      "line": 73,
+      "target": "voltcrate-audio/audio-review.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate-audio/audio-review.json",
+      "exists": true,
+      "target_sha256": "34024d08caefded34cdf8368db4e92306d20f296182711f00720f79d76bc65cb"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/independent-audio-audit.md",
+      "line": 87,
+      "target": "independent-audio-audit.json",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/independent-audio-audit.json",
+      "exists": true,
+      "target_sha256": "2c8bb888fcb46a7feb258045efa8134825677dbd3a6bcb8eb7b5614b207bfa5a"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "line": 11,
+      "target": "native-crop-000103.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000103.png",
+      "exists": true,
+      "target_sha256": "dc0523bf07bb495742f227cb658a215671407e99996f2f6fa6856cd544773cac"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "line": 13,
+      "target": "native-crop-000105.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000105.png",
+      "exists": true,
+      "target_sha256": "37ed0680322c9af3f72507e7cbe19c44dba227fb1eaa857564f155cbec777393"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "line": 21,
+      "target": "native-crop-000630.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000630.png",
+      "exists": true,
+      "target_sha256": "65c9da31e88a584574a9fc949ba476e5e24b73826cf623d30bb9e4ec332363ce"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "line": 23,
+      "target": "native-crop-000631.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000631.png",
+      "exists": true,
+      "target_sha256": "d0942dc2b98604783403f52a20a4979783d78f1225369597387e0d86753f7488"
+    },
+    {
+      "document": "examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "line": 25,
+      "target": "native-crop-000633.png",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000633.png",
+      "exists": true,
+      "target_sha256": "cc322f90832aeb5bd2596cb8065b50754fc8e0e6f398ee169c7d0164225d38bb"
+    },
+    {
+      "document": "examples/documentary-demo/README.md",
+      "line": 3,
+      "target": "research/sources.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/research/sources.md",
+      "exists": true,
+      "target_sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9"
+    },
+    {
+      "document": "examples/documentary-demo/README.md",
+      "line": 137,
+      "target": "acceptance/ACCEPTANCE.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "exists": true,
+      "target_sha256": "2f7c271d4b7b548328a26f46b4f6f9b42900da64d319fdd74b5f181149380fd0"
+    },
+    {
+      "document": "CHANGELOG.md",
+      "line": 13,
+      "target": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "exists": true,
+      "target_sha256": "2f7c271d4b7b548328a26f46b4f6f9b42900da64d319fdd74b5f181149380fd0"
+    },
+    {
+      "document": "CHANGELOG.md",
+      "line": 50,
+      "target": "examples/documentary-grade-demo/acceptance/SECTION14_ACCEPTANCE.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-grade-demo/acceptance/SECTION14_ACCEPTANCE.md",
+      "exists": true,
+      "target_sha256": "7a30d2da894815a7b24ae7f08d3df8ea0101a56982f0badcb36390a6b4d0972a"
+    },
+    {
+      "document": "CHANGELOG.md",
+      "line": 60,
+      "target": "examples/documentary-grade-demo/acceptance/SECTION15_ACCEPTANCE.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-grade-demo/acceptance/SECTION15_ACCEPTANCE.md",
+      "exists": true,
+      "target_sha256": "2b5b97b82d7a794f27d7a54ea8924c24bc3170ec53732168e3fb22b0040cad17"
+    },
+    {
+      "document": "CHANGELOG.md",
+      "line": 60,
+      "target": "examples/documentary-grade-demo/acceptance/tests-section15/SUMMARY.md",
+      "resolved": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-grade-demo/acceptance/tests-section15/SUMMARY.md",
+      "exists": true,
+      "target_sha256": "8eaaefd437798c777b9c0f197f4de7c4cf1d5ed774141a2503feccc347f54845"
+    }
+  ],
+  "external_links": [],
+  "errors": [],
+  "counts": {
+    "documents": 9,
+    "local_links": 87,
+    "external_links": 0
+  }
+}

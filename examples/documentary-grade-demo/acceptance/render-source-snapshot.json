@@ -1,0 +1,187 @@
+{
+  "schema": "mental-world-acceptance-source-snapshot/1",
+  "base_commit": "8eb3875655632a5bb08cf8316ce394d3a5ee0685",
+  "scope": "Exact source bytes used by both Section14 renders before Section15 integration",
+  "sources": [
+    {
+      "path": "examples/documentary-grade-demo/assets/voice/northline-narration.flac",
+      "sha256": "7bc254375490428ac0c933e4fa81e7e2016fa74735abb4cef48c801525012c6a"
+    },
+    {
+      "path": "examples/documentary-grade-demo/assets/voice/script.txt",
+      "sha256": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2"
+    },
+    {
+      "path": "examples/documentary-grade-demo/assets/voice/timing.json",
+      "sha256": "192f1c58342318bdf3ec8a42d006bdaa8a2f54932356dad4ed075b074e03f5a5"
+    },
+    {
+      "path": "examples/documentary-grade-demo/audio_demo.py",
+      "sha256": "da17eaa910805274fd5a044c55986ae0e84c70d9cd1adf7ca1e9c0ffa9af60e9"
+    },
+    {
+      "path": "examples/documentary-grade-demo/blender_plates.py",
+      "sha256": "2ff073ebbc93a22383b2cd4bd282531a8ade2043d42e8c5a9a2526891e85fa7e"
+    },
+    {
+      "path": "examples/documentary-grade-demo/blender_scene.py",
+      "sha256": "e46162684b585dc99c31a4da9e4f76f36ae061776ff93a4d5b5e6602a1b7602b"
+    },
+    {
+      "path": "examples/documentary-grade-demo/brief.json",
+      "sha256": "892dc3d4b8bdc30fea6252909bf9453bf5d302e6ad47d8a6ebccfa345ca5dc5b"
+    },
+    {
+      "path": "examples/documentary-grade-demo/demo_art.py",
+      "sha256": "a0bedc96861e2ebce0c94c2a5b559da13f3b279d2001889f042ec9d4c48afc02"
+    },
+    {
+      "path": "examples/documentary-grade-demo/demo_plan.py",
+      "sha256": "99abdfb4b446d45319d6a906f5120e7e7ccc986633c48d15beb222aa26bb9ace"
+    },
+    {
+      "path": "examples/documentary-grade-demo/notices/FLITE-DEBIAN-COPYRIGHT.txt",
+      "sha256": "77d13a5e6cbe7277b4721033f9ad15707241c2832baa8c74ec823c9ee5ebf71c"
+    },
+    {
+      "path": "examples/documentary-grade-demo/notices/FLITE-VOICE-PROVENANCE.md",
+      "sha256": "24852948ab5f9d80e80be6c357f63829361d5704b72db235da49d37530e602cc"
+    },
+    {
+      "path": "examples/documentary-grade-demo/run_demo.py",
+      "sha256": "ecce4a3e3baa8e4ee833e9a4f61173570d2c1706e2ae01e9013fb5847d424e68"
+    },
+    {
+      "path": "examples/documentary-grade-demo/script.txt",
+      "sha256": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/align_words.py",
+      "sha256": "189fb74a9256e094939b52557eda1fee7f9c6622be48ab404b2e883f72cd10f6"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/asset_manifest.py",
+      "sha256": "8977266c299194b30181bc616126569c0fa2b38bd7de1baaebe5d6727bb8d9fb"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/choreography_test.py",
+      "sha256": "4e1d4cba18d8efd8847e6b973167ce52832520c79841957c574c96117755b593"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/__init__.py",
+      "sha256": "9ae543a057c7ec94ae4961af1cdceb4607752143af17d724f8be1d4c742ca07f"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/__main__.py",
+      "sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+      "sha256": "a4fd19f538b929b68813c5d8e98344f206ea3b2998adc8a2528aedac528b7405"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/components.py",
+      "sha256": "3e95d629f744896e3d014e774837cf24edff17048690c9de8c3d1ca2a1eabfab"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/easing.py",
+      "sha256": "e53fb3728bcb898e511d88c5bec24943a0d2e6bcdeb1593ca2575c46c05a2721"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVu-LICENSE.txt",
+      "sha256": "0176ab9956cca76ec646bd86ae18b62a8d10b8a03c9b8669a4c3e7545afb92bb"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVuSans.ttf",
+      "sha256": "d5de6e26f38030920860115764ca92d76451e8de5beed78196f7d641d641c900"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVuSerif-Bold.ttf",
+      "sha256": "bbe9edba304f763c19316fc5ef15fd14d66af4a38876878940340077e5199047"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/build_example.py",
+      "sha256": "49c4c9f4b59c336a074d3d891f92366fc6deaa7f80fb126531838da70505c0aa"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/finishing.py",
+      "sha256": "f38b17820029397141ab97a76e5ead48ba6c8d23a20d59ee54e5051de3c3a6f3"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+      "sha256": "f10f260b5f282324ae832a57a0b466b6dacbc8d9e1f63f3110574629b7cfa75f"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/textures.py",
+      "sha256": "62148ac202d4f6d95cc0184768457707b97e852a11f8d4250ea61a85e15fb403"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/typography.py",
+      "sha256": "91e83a2f037791655bfa16cfad4179907207db9cc72665938ee8f309987e496c"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/detect_environment.py",
+      "sha256": "5ca0299e43d31c6aa2e2b661915f5c79704d9fbd7876a8378978bc542d1ea37d"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/extract_review_evidence.py",
+      "sha256": "3351d60e74d61c9641d6b0c57143540f49541b612a83c791d05f2c29716d3f9a"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/media_tools.py",
+      "sha256": "8ec9cf05104e68879ff1a01691a59c9ba1fc8c8d2ad139343e55d83a62b8696a"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/mix_audio.py",
+      "sha256": "8943166616aa23ca87ab663b373bfbf85815415ef9d98f9ca97752e61a8fc384"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/plan_timing.py",
+      "sha256": "eca99c517ab6a29cab93bb312cbdf3a64bb1980ee8a20ef2f053593b1d862612"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/prepare_cutouts.py",
+      "sha256": "006a0ae9f01d9f75f3bb9fcbe05f6f20d254a1d1d6508fde1304ac166914a051"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/quality_metrics.py",
+      "sha256": "171e7f4c526de5bc220d20327cb81284fce5332464ef6f5c51888270e9ce3ade"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/quality_triage.py",
+      "sha256": "a30f7b8f5c580fb101c41143bdae390437bd784701b96c26b0a6d94402bdb4ed"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/render_scene.py",
+      "sha256": "ab6056b3a8191860722053de3dcc988993389406335436f5fedae2b635606096"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/sfx_kit.py",
+      "sha256": "8a681ee927ffa9efb2dc6b2b4b5446cb816ee9044adf2b507dd5c093c3899158"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/timing_test.py",
+      "sha256": "18cede39fc82a804de012d62e816e4c19896f3549c9d3025989108a695458675"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_choreography.py",
+      "sha256": "2176ef1c7ba41dbc8679fd4b7424013de0b4cdc567b3b3620d88d8abf6b53ac4"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_shot_design.py",
+      "sha256": "000850cee201946a3c03b35e1c3d65d4e2d3765775a41f583d0d7699ec080599"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_style_mode.py",
+      "sha256": "7d6a7bf389af08f733de16a632ee8f4925e9ce48a6383452d3963bcc48442c42"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_timeline.py",
+      "sha256": "816b44805b2654f7a63845894a2eb9e90a26392ca79d652cfffb6355d1a1f626"
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/world_lookup.py",
+      "sha256": "fc0ad1bbd76bfc507f98517bd51189605be1737faa1abe40c783e44558a40ec0"
+    }
+  ]
+}

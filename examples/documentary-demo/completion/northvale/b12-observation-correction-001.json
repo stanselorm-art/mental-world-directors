@@ -1,0 +1,159 @@
+{
+  "schema": "documentary-native-review-correction/1",
+  "reviewer": "ChatGPT northvale_review_completion",
+  "movie_sha256": "7be7d5fa2d81cab3bc78cde90a152177aa0eceac4aeebd0b46c8d7cbd7afb337",
+  "index": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.review/index.json",
+    "sha256": "1ac285b9fc3972cc028ce5dbd7670891b5a65a95f91fe09613d65dfd465bb50b"
+  },
+  "supersedes_observation_in": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-native-review/early-continuation-017.json",
+    "sha256": "281b53b257ddc6fcfcb56817c5caf5d70b49b196b13c2ca5d70fdaaaa3b96286"
+  },
+  "preserved_original_records": [
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-native-review/early-native-notes.json",
+      "sha256": "4cbfe100923caf8d871745306ebb16197e7a0b0d30be87dd6ad40dcb338cf60f"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-native-review/native-review-notes.json",
+      "sha256": "27a90118531f263ff95f537227c7f494af9293ffbd47278472fe8a49d93e50a3"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-native-review/early-continuation-017.json",
+      "sha256": "281b53b257ddc6fcfcb56817c5caf5d70b49b196b13c2ca5d70fdaaaa3b96286"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-final-bound-review/reviewed-shot-ledger.json",
+      "sha256": "7fa33256270346618b3c769a9283840db1b2b5a44d7a540fa8fec2cbdf650fe6"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-final-bound-review/final-design-validation.json",
+      "sha256": "701048187910a10b58ac63688f630d1192026fced204956b74af527d30f6e290"
+    }
+  ],
+  "reason": "The root reviewer disputed the claimed clipping after opening the canonical frame. Individual native-image reopening and exact decoded-pixel comparison contradict the earlier batched visual observation.",
+  "original_claim": "early-continuation-017 and derived B12 notes incorrectly asserted missing leading disclosure glyphs at frame 389.",
+  "correction": "The complete ASTER RELAY / FICTIONAL STORY disclosure is present at frame 389 and adjacent frame 388. There is no substantiated disclosure clipping in the complete B12 window 387–394. The original failure is retracted; it was an erroneous visual inspection, not a changed movie or changed image.",
+  "investigation_disclosure": "A follow-up two-image display again appeared to omit leading glyphs, initially suggesting frame 388. Opening frame 388 alone showed the complete line. That provisional frame reassignment was also retracted. The exact cause of the inconsistent visual display or perception is not established; no tool defect is asserted.",
+  "individual_native_images_reopened": [
+    {
+      "frame": 387,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.review/frames/frame_000387.png",
+      "sha256": "bfa12009cb73a397a9289680c178cb72791be05bace211e28680cc3ac9787558",
+      "disclosure_rgb_region_sha256": "5cf9c0cc492750140d929ed91e50036a049c59a42e8531418650a49df942b6fc",
+      "disclosure_bright_pixel_count": 2054
+    },
+    {
+      "frame": 388,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.review/frames/frame_000388.png",
+      "sha256": "0737647d1ce7c8ba32bd9db211e278c3fc0d8f019a6d9649fd28d5dfa05484f9",
+      "disclosure_rgb_region_sha256": "2b0d600ff93d79435ddb101b899fd0d211ef50ed9c868d23c9a79946aaa19dff",
+      "disclosure_bright_pixel_count": 2054
+    },
+    {
+      "frame": 389,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.review/frames/frame_000389.png",
+      "sha256": "fd8ef2d7ba0bd279c9f667ab5b44c2f658e931d0484b1078f83758ac3000071a",
+      "disclosure_rgb_region_sha256": "7f060124398ac74a3e4eeefe7b8b0b337321297a5f74701e9b1d30595aeaab5b",
+      "disclosure_bright_pixel_count": 2054
+    },
+    {
+      "frame": 390,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.review/frames/frame_000390.png",
+      "sha256": "c4af25c76c42fb6b451b01e0a28b6c8967feb189e7cf27400da9029f9169674d",
+      "disclosure_rgb_region_sha256": "6e5810c263d81e0aa70806f1e1c4bad73b76157195242ce8502c11bed10e6048",
+      "disclosure_bright_pixel_count": 2053
+    },
+    {
+      "frame": 391,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.review/frames/frame_000391.png",
+      "sha256": "e61ad385bbdd33e182486ad2d4857f802ab593a9126711f3a2b4f4c4f0f4c049",
+      "disclosure_rgb_region_sha256": "35d6c337233456f28c9460f3097a7fb7a9cb8ea983f2aad7b9988ea810b42b5d",
+      "disclosure_bright_pixel_count": 2053
+    },
+    {
+      "frame": 392,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.review/frames/frame_000392.png",
+      "sha256": "c7a826d4a716f82af10429fbd2fa3eca30b6c22775a0a17680d7ab1a25b0212b",
+      "disclosure_rgb_region_sha256": "ad3db2eaab7613bc4b32c0e6c505850d4d942cf07cb686a39c7824e0a6e5c03d",
+      "disclosure_bright_pixel_count": 2055
+    },
+    {
+      "frame": 393,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.review/frames/frame_000393.png",
+      "sha256": "fb778dce9840a181dde35a7e12f77c3ba68c5adc136beece2b23d37086eab0eb",
+      "disclosure_rgb_region_sha256": "cd0443241be32456f1c11e5f28f2d7c33c47bb1e62f3015fbf04799df654bba1",
+      "disclosure_bright_pixel_count": 2055
+    },
+    {
+      "frame": 394,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final/pipeline-work/review/05c2c675a3db278e440f/attempt-lvf49v1a/review.review/frames/frame_000394.png",
+      "sha256": "a81aa82a654695c46a135f5344f3dd61406121c53976945e5267d77186683f0d",
+      "disclosure_rgb_region_sha256": "c4c88c7a6dddbc90da0d563e575449439488dbdbae9b23afbf350258d5148072",
+      "disclosure_bright_pixel_count": 2055
+    }
+  ],
+  "pixel_comparison": {
+    "region_xyxy_exclusive": [
+      100,
+      40,
+      800,
+      120
+    ],
+    "purpose": "Corroborate the direct native-image observation of the disclosure; no OCR or whole-film aesthetic certification is inferred.",
+    "comparisons": [
+      {
+        "reference_frame": 388,
+        "frame": 387,
+        "maximum_channel_difference": 6,
+        "pixels_with_any_channel_difference_over_30": 0
+      },
+      {
+        "reference_frame": 388,
+        "frame": 388,
+        "maximum_channel_difference": 0,
+        "pixels_with_any_channel_difference_over_30": 0
+      },
+      {
+        "reference_frame": 388,
+        "frame": 389,
+        "maximum_channel_difference": 7,
+        "pixels_with_any_channel_difference_over_30": 0
+      },
+      {
+        "reference_frame": 388,
+        "frame": 390,
+        "maximum_channel_difference": 8,
+        "pixels_with_any_channel_difference_over_30": 0
+      },
+      {
+        "reference_frame": 388,
+        "frame": 391,
+        "maximum_channel_difference": 9,
+        "pixels_with_any_channel_difference_over_30": 0
+      },
+      {
+        "reference_frame": 388,
+        "frame": 392,
+        "maximum_channel_difference": 9,
+        "pixels_with_any_channel_difference_over_30": 0
+      },
+      {
+        "reference_frame": 388,
+        "frame": 393,
+        "maximum_channel_difference": 11,
+        "pixels_with_any_channel_difference_over_30": 0
+      },
+      {
+        "reference_frame": 388,
+        "frame": 394,
+        "maximum_channel_difference": 11,
+        "pixels_with_any_channel_difference_over_30": 0
+      }
+    ]
+  },
+  "corrected_boundary_decision": "pass",
+  "scope": "Sampled native frames, disclosure readability, and old/new headline clearance only. Continuous playback, listening and overall craft certification remain unverified.",
+  "preservation": "Original journals, original notes, original reviewed ledger and original invalid gate remain untouched. Separate amended notes and binding carry this correction."
+}

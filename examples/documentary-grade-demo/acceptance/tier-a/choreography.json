@@ -1,0 +1,1269 @@
+{
+  "fps": "24",
+  "narration_seconds": "2903/200",
+  "total_frames": 349,
+  "picture_tail_frames": 0,
+  "shots": [
+    {
+      "id": "S01",
+      "kind": "shot",
+      "unit": "delay",
+      "start_frame": 0,
+      "end_frame": 27,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S01"
+        },
+        "midground": {
+          "purpose": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension. Visible layers: mechanism_S01"
+        },
+        "foreground": {
+          "purpose": "delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper. Visible layers: hero_S01, copy_S01"
+        }
+      },
+      "hold": {
+        "start_frame": 12,
+        "end_frame": 24
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 27,
+          "from": {
+            "x": -5.998807831059726,
+            "y": -1.999602610353242,
+            "zoom": 1.0000007947792935
+          },
+          "to": {
+            "x": 5.998807831059725,
+            "y": 1.999602610353242,
+            "zoom": 1.0079992052207065
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S01:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 934.0,
+            "y": 550.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension."
+        },
+        {
+          "layer": "foreground",
+          "property": "hero_S01:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 967.0,
+            "y": 535.5
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S01",
+          "text": "delay",
+          "start_frame": 1,
+          "end_frame": 24,
+          "min_read_frames": 14
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "delay",
+          "start_frame": 14,
+          "end_frame": 22,
+          "source_start_frame": 14,
+          "source_end_frame": 22,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "iris",
+        "duration_frames": 6,
+        "reason": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension. leads to The separated components spread along their shared shaft and settle into an intelligible system.",
+        "anchor": "closed iris centre; scale reference is the full-frame matte, not a zero-radius object",
+        "global_window": {
+          "start_frame": 24,
+          "end_frame": 30
+        }
+      }
+    },
+    {
+      "id": "S02",
+      "kind": "shot",
+      "unit": "hidden-system",
+      "start_frame": 27,
+      "end_frame": 49,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S02"
+        },
+        "midground": {
+          "purpose": "The separated components spread along their shared shaft and settle into an intelligible system. Visible layers: mechanism_S02"
+        },
+        "foreground": {
+          "purpose": "system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft. Visible layers: hero_S02, copy_S02"
+        }
+      },
+      "hold": {
+        "start_frame": 12,
+        "end_frame": 19
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 22,
+          "from": {
+            "x": 5.997289075980246,
+            "y": -1.999096358660082,
+            "zoom": 1.0000018072826797
+          },
+          "to": {
+            "x": -5.997289075980246,
+            "y": 1.9990963586600823,
+            "zoom": 1.0079981927173203
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S02:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 805.0,
+            "y": 620.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The separated components spread along their shared shaft and settle into an intelligible system."
+        },
+        {
+          "layer": "foreground",
+          "property": "hero_S02:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 1007.5,
+            "y": 507.5
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The separated components spread along their shared shaft and settle into an intelligible system."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S02",
+          "text": "system",
+          "start_frame": 4,
+          "end_frame": 19,
+          "min_read_frames": 14
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "system",
+          "start_frame": 5,
+          "end_frame": 19,
+          "source_start_frame": 32,
+          "source_end_frame": 46,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "dissolve",
+        "duration_frames": 6,
+        "reason": "The separated components spread along their shared shaft and settle into an intelligible system. leads to Order cards advance down the intake strip toward the receiving opening.",
+        "anchor": "shared half-weight full-frame dissolve field",
+        "global_window": {
+          "start_frame": 46,
+          "end_frame": 52
+        }
+      }
+    },
+    {
+      "id": "S03",
+      "kind": "shot",
+      "unit": "workshop-intake",
+      "start_frame": 49,
+      "end_frame": 87,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S03"
+        },
+        "midground": {
+          "purpose": "Order cards advance down the intake strip toward the receiving opening. Visible layers: mechanism_S03"
+        },
+        "foreground": {
+          "purpose": "Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark. Visible layers: hero_S03, copy_S03"
+        }
+      },
+      "hold": {
+        "start_frame": 12,
+        "end_frame": 35
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 38,
+          "from": {
+            "x": -5.9997170927221815,
+            "y": -1.9999056975740603,
+            "zoom": 1.000000188604852
+          },
+          "to": {
+            "x": 5.999717092722181,
+            "y": 1.9999056975740603,
+            "zoom": 1.007999811395148
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S03:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 1140.0,
+            "y": 490.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "Order cards advance down the intake strip toward the receiving opening."
+        },
+        {
+          "layer": "foreground",
+          "property": "hero_S03:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 967.0,
+            "y": 535.5
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "Order cards advance down the intake strip toward the receiving opening."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S03",
+          "text": "Northline",
+          "start_frame": 4,
+          "end_frame": 35,
+          "min_read_frames": 14
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "Northline",
+          "start_frame": 4,
+          "end_frame": 23,
+          "source_start_frame": 53,
+          "source_end_frame": 72,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "wipe",
+        "duration_frames": 6,
+        "reason": "Order cards advance down the intake strip toward the receiving opening. leads to The packet travels above the seven desk islands and settles near the last handoff.",
+        "anchor": "moving full-frame right reveal edge",
+        "global_window": {
+          "start_frame": 84,
+          "end_frame": 90
+        }
+      }
+    },
+    {
+      "id": "S04",
+      "kind": "shot",
+      "unit": "seven-handoffs",
+      "start_frame": 87,
+      "end_frame": 115,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S04"
+        },
+        "midground": {
+          "purpose": "The packet travels above the seven desk islands and settles near the last handoff. Visible layers: mechanism_S04"
+        },
+        "foreground": {
+          "purpose": "seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs. Visible layers: hero_S04, copy_S04"
+        }
+      },
+      "hold": {
+        "start_frame": 12,
+        "end_frame": 25
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 28,
+          "from": {
+            "x": 5.998973136027079,
+            "y": -1.9996577120090262,
+            "zoom": 1.000000684575982
+          },
+          "to": {
+            "x": -5.998973136027079,
+            "y": 1.9996577120090264,
+            "zoom": 1.007999315424018
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S04:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 934.0,
+            "y": 550.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The packet travels above the seven desk islands and settles near the last handoff."
+        },
+        {
+          "layer": "foreground",
+          "property": "hero_S04:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 735.0,
+            "y": 610.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The packet travels above the seven desk islands and settles near the last handoff."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S04",
+          "text": "seven\ndesks",
+          "start_frame": 4,
+          "end_frame": 25,
+          "min_read_frames": 21
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "seven",
+          "start_frame": 6,
+          "end_frame": 14,
+          "source_start_frame": 93,
+          "source_end_frame": 101,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "word": "desks",
+          "start_frame": 14,
+          "end_frame": 24,
+          "source_start_frame": 101,
+          "source_end_frame": 111,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "passing",
+        "duration_frames": 6,
+        "reason": "The packet travels above the seven desk islands and settles near the last handoff. leads to The last stretch of route meets the workshop threshold and settles there.",
+        "anchor": "incoming_jamb_S05 leading alpha edge",
+        "global_window": {
+          "start_frame": 112,
+          "end_frame": 118
+        }
+      }
+    },
+    {
+      "id": "S05",
+      "kind": "shot",
+      "unit": "workshop-destination",
+      "start_frame": 115,
+      "end_frame": 149,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S05"
+        },
+        "midground": {
+          "purpose": "The last stretch of route meets the workshop threshold and settles there. Visible layers: mechanism_S05, incoming_jamb_S05"
+        },
+        "foreground": {
+          "purpose": "workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space. Visible layers: hero_S05, arrival_S05, copy_S05"
+        }
+      },
+      "hold": {
+        "start_frame": 12,
+        "end_frame": 31
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 34,
+          "from": {
+            "x": -5.999544375,
+            "y": -1.999848125,
+            "zoom": 1.00000030375
+          },
+          "to": {
+            "x": 5.999544375000001,
+            "y": 1.9998481250000002,
+            "zoom": 1.00799969625
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S05:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 934.0,
+            "y": 550.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The last stretch of route meets the workshop threshold and settles there."
+        },
+        {
+          "layer": "foreground",
+          "property": "hero_S05:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 967.0,
+            "y": 535.5
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The last stretch of route meets the workshop threshold and settles there."
+        },
+        {
+          "layer": "foreground",
+          "property": "arrival_S05:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 725.0,
+            "y": 610.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The last stretch of route meets the workshop threshold and settles there."
+        },
+        {
+          "layer": "midground",
+          "property": "incoming_jamb_S05:x",
+          "start_frame": 0,
+          "end_frame": 3,
+          "from": {
+            "x": 807.5
+          },
+          "to": {
+            "x": 1865.0
+          },
+          "phase": "entrance",
+          "purpose": "The last stretch of route meets the workshop threshold and settles there."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S05",
+          "text": "workshop",
+          "start_frame": 4,
+          "end_frame": 31,
+          "min_read_frames": 14
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "workshop",
+          "start_frame": 16,
+          "end_frame": 31,
+          "source_start_frame": 131,
+          "source_end_frame": 146,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "fade",
+        "duration_frames": 6,
+        "reason": "The last stretch of route meets the workshop threshold and settles there. leads to The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+        "anchor": "opaque Northline ink field at complete fade closure",
+        "global_window": {
+          "start_frame": 146,
+          "end_frame": 152
+        }
+      }
+    },
+    {
+      "id": "S06",
+      "kind": "shot",
+      "unit": "missing-note",
+      "start_frame": 149,
+      "end_frame": 171,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S06"
+        },
+        "midground": {
+          "purpose": "The folder opens away from the stack, exposing an empty slot instead of an expected note. Visible layers: mechanism_S06"
+        },
+        "foreground": {
+          "purpose": "missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Visible layers: hero_S06, copy_S06"
+        }
+      },
+      "hold": {
+        "start_frame": 12,
+        "end_frame": 19
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 22,
+          "from": {
+            "x": 5.997289075980246,
+            "y": -1.999096358660082,
+            "zoom": 1.0000018072826797
+          },
+          "to": {
+            "x": -5.997289075980246,
+            "y": 1.9990963586600823,
+            "zoom": 1.0079981927173203
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S06:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 934.0,
+            "y": 550.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The folder opens away from the stack, exposing an empty slot instead of an expected note."
+        },
+        {
+          "layer": "foreground",
+          "property": "hero_S06:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 967.0,
+            "y": 535.5
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The folder opens away from the stack, exposing an empty slot instead of an expected note."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S06",
+          "text": "missing",
+          "start_frame": 4,
+          "end_frame": 19,
+          "min_read_frames": 14
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "missing",
+          "start_frame": 4,
+          "end_frame": 13,
+          "source_start_frame": 153,
+          "source_end_frame": 162,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "wipe",
+        "duration_frames": 6,
+        "reason": "The folder opens away from the stack, exposing an empty slot instead of an expected note. leads to The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+        "anchor": "moving full-frame right reveal edge",
+        "global_window": {
+          "start_frame": 168,
+          "end_frame": 174
+        }
+      }
+    },
+    {
+      "id": "S07",
+      "kind": "shot",
+      "unit": "stopped-line",
+      "start_frame": 171,
+      "end_frame": 197,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S07"
+        },
+        "midground": {
+          "purpose": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. Visible layers: mechanism_S07"
+        },
+        "foreground": {
+          "purpose": "line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Visible layers: hero_S07, parcel_S07, copy_S07"
+        }
+      },
+      "hold": {
+        "start_frame": 8,
+        "end_frame": 23
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 26,
+          "from": {
+            "x": -5.99860954284668,
+            "y": -1.9995365142822266,
+            "zoom": 1.0000009269714356
+          },
+          "to": {
+            "x": 5.99860954284668,
+            "y": 1.9995365142822266,
+            "zoom": 1.0079990730285644
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S07:x",
+          "start_frame": 3,
+          "end_frame": 7,
+          "from": {
+            "x": 934.0
+          },
+          "to": {
+            "x": 960.0
+          },
+          "phase": "action",
+          "purpose": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible."
+        },
+        {
+          "layer": "foreground",
+          "property": "parcel_S07:x",
+          "start_frame": 3,
+          "end_frame": 7,
+          "from": {
+            "x": 915.0
+          },
+          "to": {
+            "x": 970.0
+          },
+          "phase": "action",
+          "purpose": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S07",
+          "text": "line",
+          "start_frame": 4,
+          "end_frame": 23,
+          "min_read_frames": 14
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "line",
+          "start_frame": 14,
+          "end_frame": 23,
+          "source_start_frame": 185,
+          "source_end_frame": 194,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "dissolve",
+        "duration_frames": 6,
+        "reason": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. leads to The old handoff cards converge toward the one stable record.",
+        "anchor": "shared half-weight full-frame dissolve field",
+        "global_window": {
+          "start_frame": 194,
+          "end_frame": 200
+        }
+      }
+    },
+    {
+      "id": "S08",
+      "kind": "shot",
+      "unit": "replace-handoffs",
+      "start_frame": 197,
+      "end_frame": 234,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S08"
+        },
+        "midground": {
+          "purpose": "The old handoff cards converge toward the one stable record. Visible layers: mechanism_S08"
+        },
+        "foreground": {
+          "purpose": "replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Visible layers: hero_S08, copy_S08"
+        }
+      },
+      "hold": {
+        "start_frame": 28,
+        "end_frame": 37
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 29,
+          "from": {
+            "x": -4.999420642852783,
+            "y": -1.9997682571411133,
+            "zoom": 1.0059993047714233
+          },
+          "to": {
+            "x": 0.0,
+            "y": 0.0,
+            "zoom": 1.0
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S08:x,y",
+          "start_frame": 3,
+          "end_frame": 28,
+          "from": {
+            "x": 825.0,
+            "y": 648.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 680.0
+          },
+          "phase": "action",
+          "purpose": "The old handoff cards converge toward the one stable record."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S08",
+          "text": "replaced",
+          "start_frame": 4,
+          "end_frame": 36,
+          "min_read_frames": 14
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "replaced",
+          "start_frame": 14,
+          "end_frame": 27,
+          "source_start_frame": 211,
+          "source_end_frame": 224,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "foreground_match_cut",
+        "duration_frames": 0,
+        "reason": "The old handoff cards converge toward the one stable record. leads to New shared connections extend from the stable record to the separated stations and settle.",
+        "anchor": "hero_S09"
+      }
+    },
+    {
+      "id": "S09",
+      "kind": "shot",
+      "unit": "shared-record",
+      "start_frame": 234,
+      "end_frame": 275,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S09"
+        },
+        "midground": {
+          "purpose": "New shared connections extend from the stable record to the separated stations and settle. Visible layers: mechanism_S09"
+        },
+        "foreground": {
+          "purpose": "shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Visible layers: hero_S09, copy_S09"
+        }
+      },
+      "hold": {
+        "start_frame": 15,
+        "end_frame": 38
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 8,
+          "end_frame": 41,
+          "from": {
+            "x": 0.0,
+            "y": 0.0,
+            "zoom": 1.0
+          },
+          "to": {
+            "x": 4.999678497942387,
+            "y": 1.9998713991769548,
+            "zoom": 1.0079994855967078
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S09:x,opacity",
+          "start_frame": 0,
+          "end_frame": 15,
+          "from": {
+            "x": 1000.0,
+            "opacity": 0.25
+          },
+          "to": {
+            "x": 960.0,
+            "opacity": 1.0
+          },
+          "phase": "entrance",
+          "purpose": "New shared connections extend from the stable record to the separated stations and settle."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S09",
+          "text": "shared\nrecord",
+          "start_frame": 1,
+          "end_frame": 38,
+          "min_read_frames": 21
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "shared",
+          "start_frame": 17,
+          "end_frame": 25,
+          "source_start_frame": 251,
+          "source_end_frame": 259,
+          "timing_basis": "synthetic_timing"
+        },
+        {
+          "word": "record",
+          "start_frame": 25,
+          "end_frame": 38,
+          "source_start_frame": 259,
+          "source_end_frame": 272,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "wipe",
+        "duration_frames": 6,
+        "reason": "New shared connections extend from the stable record to the separated stations and settle. leads to The short direct route advances across the old zigzag and settles as the dominant path.",
+        "anchor": "moving full-frame down reveal edge",
+        "global_window": {
+          "start_frame": 272,
+          "end_frame": 278
+        }
+      }
+    },
+    {
+      "id": "S10",
+      "kind": "shot",
+      "unit": "fewer-steps",
+      "start_frame": 275,
+      "end_frame": 298,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S10"
+        },
+        "midground": {
+          "purpose": "The short direct route advances across the old zigzag and settles as the dominant path. Visible layers: mechanism_S10"
+        },
+        "foreground": {
+          "purpose": "Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Visible layers: hero_S10, copy_S10"
+        }
+      },
+      "hold": {
+        "start_frame": 12,
+        "end_frame": 20
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 23,
+          "from": {
+            "x": 5.99772533464605,
+            "y": -1.9992417782153502,
+            "zoom": 1.0000015164435694
+          },
+          "to": {
+            "x": -5.99772533464605,
+            "y": 1.99924177821535,
+            "zoom": 1.0079984835564306
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S10:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 934.0,
+            "y": 550.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The short direct route advances across the old zigzag and settles as the dominant path."
+        },
+        {
+          "layer": "foreground",
+          "property": "hero_S10:x,y",
+          "start_frame": 3,
+          "end_frame": 12,
+          "from": {
+            "x": 967.0,
+            "y": 535.5
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The short direct route advances across the old zigzag and settles as the dominant path."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S10",
+          "text": "Fewer",
+          "start_frame": 4,
+          "end_frame": 20,
+          "min_read_frames": 14
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "Fewer",
+          "start_frame": 3,
+          "end_frame": 9,
+          "source_start_frame": 278,
+          "source_end_frame": 284,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "dissolve",
+        "duration_frames": 6,
+        "reason": "The short direct route advances across the old zigzag and settles as the dominant path. leads to The stamp presses the record; contact precedes the visible ownership imprint and a settled hold.",
+        "anchor": "shared half-weight full-frame dissolve field",
+        "global_window": {
+          "start_frame": 295,
+          "end_frame": 301
+        }
+      }
+    },
+    {
+      "id": "S11",
+      "kind": "shot",
+      "unit": "clear-ownership",
+      "start_frame": 298,
+      "end_frame": 322,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S11"
+        },
+        "midground": {
+          "purpose": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Visible layers: mechanism_S11, imprint_S11"
+        },
+        "foreground": {
+          "purpose": "ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Visible layers: hero_S11, copy_S11"
+        }
+      },
+      "hold": {
+        "start_frame": 11,
+        "end_frame": 21
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 24,
+          "from": {
+            "x": -5.99808,
+            "y": -1.99936,
+            "zoom": 1.00000128
+          },
+          "to": {
+            "x": 5.99808,
+            "y": 1.9993599999999998,
+            "zoom": 1.00799872
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "foreground",
+          "property": "hero_S11:y",
+          "start_frame": 3,
+          "end_frame": 7,
+          "from": {
+            "y": 500.0
+          },
+          "to": {
+            "y": 565.0
+          },
+          "phase": "action",
+          "purpose": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold."
+        },
+        {
+          "layer": "foreground",
+          "property": "hero_S11:y",
+          "start_frame": 7,
+          "end_frame": 11,
+          "from": {
+            "y": 565.0
+          },
+          "to": {
+            "y": 520.0
+          },
+          "phase": "action",
+          "purpose": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold."
+        },
+        {
+          "layer": "midground",
+          "property": "imprint_S11:opacity",
+          "start_frame": 8,
+          "end_frame": 9,
+          "from": {
+            "opacity": 0.0
+          },
+          "to": {
+            "opacity": 1.0
+          },
+          "phase": "action",
+          "purpose": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S11",
+          "text": "ownership",
+          "start_frame": 4,
+          "end_frame": 21,
+          "min_read_frames": 14
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "ownership",
+          "start_frame": 8,
+          "end_frame": 21,
+          "source_start_frame": 306,
+          "source_end_frame": 319,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": {
+        "type": "wipe",
+        "duration_frames": 6,
+        "reason": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. leads to The packet moves along the reopened route into the portal, then the clear path holds through the end.",
+        "anchor": "moving full-frame right reveal edge",
+        "global_window": {
+          "start_frame": 319,
+          "end_frame": 325
+        }
+      }
+    },
+    {
+      "id": "S12",
+      "kind": "shot",
+      "unit": "work-moving-again",
+      "start_frame": 322,
+      "end_frame": 349,
+      "layers": {
+        "background": {
+          "purpose": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S12"
+        },
+        "midground": {
+          "purpose": "The packet moves along the reopened route into the portal, then the clear path holds through the end. Visible layers: mechanism_S12"
+        },
+        "foreground": {
+          "purpose": "moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Visible layers: hero_S12, parcel_S12, copy_S12"
+        }
+      },
+      "hold": {
+        "start_frame": 14,
+        "end_frame": 27
+      },
+      "events": [
+        {
+          "layer": "camera",
+          "property": "camera:x,y,zoom",
+          "start_frame": 0,
+          "end_frame": 27,
+          "from": {
+            "x": 5.998807831059726,
+            "y": -1.999602610353242,
+            "zoom": 1.0000007947792935
+          },
+          "to": {
+            "x": -5.998807831059725,
+            "y": 1.999602610353242,
+            "zoom": 1.0079992052207065
+          },
+          "phase": "ambient",
+          "purpose": "Ambient perspective drift carries depth without substituting for the meaningful action."
+        },
+        {
+          "layer": "midground",
+          "property": "mechanism_S12:x,y",
+          "start_frame": 3,
+          "end_frame": 14,
+          "from": {
+            "x": 934.0,
+            "y": 550.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The packet moves along the reopened route into the portal, then the clear path holds through the end."
+        },
+        {
+          "layer": "foreground",
+          "property": "hero_S12:x,y",
+          "start_frame": 3,
+          "end_frame": 14,
+          "from": {
+            "x": 967.0,
+            "y": 535.5
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The packet moves along the reopened route into the portal, then the clear path holds through the end."
+        },
+        {
+          "layer": "foreground",
+          "property": "parcel_S12:x,y",
+          "start_frame": 3,
+          "end_frame": 14,
+          "from": {
+            "x": 735.0,
+            "y": 635.0
+          },
+          "to": {
+            "x": 960.0,
+            "y": 540.0
+          },
+          "phase": "action",
+          "purpose": "The packet moves along the reopened route into the portal, then the clear path holds through the end."
+        }
+      ],
+      "copy": [
+        {
+          "id": "copy_S12",
+          "text": "moving",
+          "start_frame": 4,
+          "end_frame": 27,
+          "min_read_frames": 14
+        }
+      ],
+      "word_cues": [
+        {
+          "word": "moving",
+          "start_frame": 7,
+          "end_frame": 15,
+          "source_start_frame": 329,
+          "source_end_frame": 337,
+          "timing_basis": "synthetic_timing"
+        }
+      ],
+      "transition": null
+    }
+  ],
+  "read_groups": [],
+  "settlement_groups": []
+}

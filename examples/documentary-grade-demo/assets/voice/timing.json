@@ -1,0 +1,350 @@
+{
+  "schema": "mental-world-demo-synthetic-voice/1",
+  "script": "Every delay hides a system. At Northline, orders crossed seven desks before they reached the workshop. One missing note stopped the line. So the team replaced the handoffs with a single shared record. Fewer steps. Clear ownership. Work moving again.",
+  "script_file": "script.txt",
+  "script_sha256": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2",
+  "voice_file": "northline-narration.flac",
+  "voice_sha256": "7bc254375490428ac0c933e4fa81e7e2016fa74735abb4cef48c801525012c6a",
+  "source_pcm": {
+    "sample_rate": 16000,
+    "sample_count": 232240,
+    "channels": 1,
+    "sample_width": 2,
+    "format": "signed little-endian PCM16",
+    "payload_sha256": "41613a822329bd76eee81cf80f793cfb14a58ecaa79d8e9a79fead647563ae17",
+    "duration_fraction": {
+      "numerator": 2903,
+      "denominator": 200
+    },
+    "duration_seconds": 14.515
+  },
+  "timing_basis": "synthetic_timing",
+  "timing_method": "Flite Word -> SylStructure -> Segment relation: previous first segment end through final segment end",
+  "timing_limitations": "Synthesis engine metadata, not ASR, forced alignment or independent perceptual verification. C float timestamps are preserved.",
+  "engine": {
+    "name": "CMU Flite",
+    "voice": "cmu_us_slt",
+    "version": "2.2",
+    "invocation": "ctypes flite_synth_text with installed libraries; no network",
+    "libraries": [
+      {
+        "name": "flite",
+        "installed_filename": "libflite.so.2.2",
+        "sha256": "490ffd91ee67acbe4279a6b736dafdacba7a88211985960282e27c0d2d7c6eaf",
+        "distributed": false
+      },
+      {
+        "name": "flite_usenglish",
+        "installed_filename": "libflite_usenglish.so.2.2",
+        "sha256": "bd46f4507c4cfd14a470ea4775778518af55d7ce9a688c77606607c3414b0357",
+        "distributed": false
+      },
+      {
+        "name": "flite_cmulex",
+        "installed_filename": "libflite_cmulex.so.2.2",
+        "sha256": "0bbf45f1cdc8f045ea04723494e6f870fe695f9926e75a4c8c2c9916e3970bb8",
+        "distributed": false
+      },
+      {
+        "name": "flite_cmu_us_slt",
+        "installed_filename": "libflite_cmu_us_slt.so.2.2",
+        "sha256": "bc025b00db2d651a244f66e85d80a234284921e8d141d96e3189d75839a7980a",
+        "distributed": false
+      }
+    ],
+    "runtime_dependency": false
+  },
+  "words": [
+    {
+      "index": 0,
+      "text": "Every",
+      "normalized_text": "every",
+      "start": 0.2147361934185028,
+      "end": 0.5857276320457458
+    },
+    {
+      "index": 1,
+      "text": "delay",
+      "normalized_text": "delay",
+      "start": 0.5857276320457458,
+      "end": 0.9227377772331238
+    },
+    {
+      "index": 2,
+      "text": "hides",
+      "normalized_text": "hides",
+      "start": 0.9227377772331238,
+      "end": 1.2936687469482422
+    },
+    {
+      "index": 3,
+      "text": "a",
+      "normalized_text": "a",
+      "start": 1.2936687469482422,
+      "end": 1.3294812440872192
+    },
+    {
+      "index": 4,
+      "text": "system.",
+      "normalized_text": "system",
+      "start": 1.3294812440872192,
+      "end": 1.902310848236084
+    },
+    {
+      "index": 5,
+      "text": "At",
+      "normalized_text": "at",
+      "start": 2.0311224460601807,
+      "end": 2.2051119804382324
+    },
+    {
+      "index": 6,
+      "text": "Northline,",
+      "normalized_text": "northline",
+      "start": 2.2051119804382324,
+      "end": 2.9823458194732666
+    },
+    {
+      "index": 7,
+      "text": "orders",
+      "normalized_text": "orders",
+      "start": 3.1048648357391357,
+      "end": 3.4316518306732178
+    },
+    {
+      "index": 8,
+      "text": "crossed",
+      "normalized_text": "crossed",
+      "start": 3.4316518306732178,
+      "end": 3.890613079071045
+    },
+    {
+      "index": 9,
+      "text": "seven",
+      "normalized_text": "seven",
+      "start": 3.890613079071045,
+      "end": 4.214653491973877
+    },
+    {
+      "index": 10,
+      "text": "desks",
+      "normalized_text": "desks",
+      "start": 4.214653491973877,
+      "end": 4.6063737869262695
+    },
+    {
+      "index": 11,
+      "text": "before",
+      "normalized_text": "before",
+      "start": 4.6063737869262695,
+      "end": 4.95495080947876
+    },
+    {
+      "index": 12,
+      "text": "they",
+      "normalized_text": "they",
+      "start": 4.95495080947876,
+      "end": 5.06312894821167
+    },
+    {
+      "index": 13,
+      "text": "reached",
+      "normalized_text": "reached",
+      "start": 5.06312894821167,
+      "end": 5.417716026306152
+    },
+    {
+      "index": 14,
+      "text": "the",
+      "normalized_text": "the",
+      "start": 5.417716026306152,
+      "end": 5.468227863311768
+    },
+    {
+      "index": 15,
+      "text": "workshop.",
+      "normalized_text": "workshop",
+      "start": 5.468227863311768,
+      "end": 6.089625358581543
+    },
+    {
+      "index": 16,
+      "text": "One",
+      "normalized_text": "one",
+      "start": 6.192823886871338,
+      "end": 6.387303352355957
+    },
+    {
+      "index": 17,
+      "text": "missing",
+      "normalized_text": "missing",
+      "start": 6.387303352355957,
+      "end": 6.769082069396973
+    },
+    {
+      "index": 18,
+      "text": "note",
+      "normalized_text": "note",
+      "start": 6.769082069396973,
+      "end": 7.056503772735596
+    },
+    {
+      "index": 19,
+      "text": "stopped",
+      "normalized_text": "stopped",
+      "start": 7.056503772735596,
+      "end": 7.633051872253418
+    },
+    {
+      "index": 20,
+      "text": "the",
+      "normalized_text": "the",
+      "start": 7.633051872253418,
+      "end": 7.697490215301514
+    },
+    {
+      "index": 21,
+      "text": "line.",
+      "normalized_text": "line",
+      "start": 7.697490215301514,
+      "end": 8.10197925567627
+    },
+    {
+      "index": 22,
+      "text": "So",
+      "normalized_text": "so",
+      "start": 8.20712947845459,
+      "end": 8.460366249084473
+    },
+    {
+      "index": 23,
+      "text": "the",
+      "normalized_text": "the",
+      "start": 8.460366249084473,
+      "end": 8.56845760345459
+    },
+    {
+      "index": 24,
+      "text": "team",
+      "normalized_text": "team",
+      "start": 8.56845760345459,
+      "end": 8.799003601074219
+    },
+    {
+      "index": 25,
+      "text": "replaced",
+      "normalized_text": "replaced",
+      "start": 8.799003601074219,
+      "end": 9.331809043884277
+    },
+    {
+      "index": 26,
+      "text": "the",
+      "normalized_text": "the",
+      "start": 9.331809043884277,
+      "end": 9.395023345947266
+    },
+    {
+      "index": 27,
+      "text": "handoffs",
+      "normalized_text": "handoffs",
+      "start": 9.395023345947266,
+      "end": 9.913000106811523
+    },
+    {
+      "index": 28,
+      "text": "with",
+      "normalized_text": "with",
+      "start": 9.913000106811523,
+      "end": 10.055564880371094
+    },
+    {
+      "index": 29,
+      "text": "a",
+      "normalized_text": "a",
+      "start": 10.055564880371094,
+      "end": 10.09972858428955
+    },
+    {
+      "index": 30,
+      "text": "single",
+      "normalized_text": "single",
+      "start": 10.09972858428955,
+      "end": 10.445661544799805
+    },
+    {
+      "index": 31,
+      "text": "shared",
+      "normalized_text": "shared",
+      "start": 10.445661544799805,
+      "end": 10.800734519958496
+    },
+    {
+      "index": 32,
+      "text": "record.",
+      "normalized_text": "record",
+      "start": 10.800734519958496,
+      "end": 11.370308876037598
+    },
+    {
+      "index": 33,
+      "text": "Fewer",
+      "normalized_text": "fewer",
+      "start": 11.496451377868652,
+      "end": 11.815654754638672
+    },
+    {
+      "index": 34,
+      "text": "steps.",
+      "normalized_text": "steps",
+      "start": 11.815654754638672,
+      "end": 12.332118034362793
+    },
+    {
+      "index": 35,
+      "text": "Clear",
+      "normalized_text": "clear",
+      "start": 12.42972183227539,
+      "end": 12.72946548461914
+    },
+    {
+      "index": 36,
+      "text": "ownership.",
+      "normalized_text": "ownership",
+      "start": 12.72946548461914,
+      "end": 13.346354484558105
+    },
+    {
+      "index": 37,
+      "text": "Work",
+      "normalized_text": "work",
+      "start": 13.449553489685059,
+      "end": 13.71160888671875
+    },
+    {
+      "index": 38,
+      "text": "moving",
+      "normalized_text": "moving",
+      "start": 13.71160888671875,
+      "end": 14.045039176940918
+    },
+    {
+      "index": 39,
+      "text": "again.",
+      "normalized_text": "again",
+      "start": 14.045039176940918,
+      "end": 14.342948913574219
+    }
+  ],
+  "notices": [
+    {
+      "path": "../../notices/FLITE-DEBIAN-COPYRIGHT.txt",
+      "sha256": "77d13a5e6cbe7277b4721033f9ad15707241c2832baa8c74ec823c9ee5ebf71c"
+    }
+  ],
+  "fiction": "Northline is an invented workshop for this demonstration, unrelated to actual companies.",
+  "narrator": "Synthetic stock SLT voice; no impersonation or endorsement is claimed.",
+  "processing": "Original synthesis retained as lossless FLAC; playback/render preparation decodes and resamples to 48000 Hz without padding or time stretching.",
+  "listening_review": "not_performed",
+  "authorship": "Original demonstration text written for this repository; audio synthesized locally with the installed stock CMU SLT voice."
+}

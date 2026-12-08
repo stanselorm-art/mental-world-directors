@@ -1,0 +1,77 @@
+{
+  "schema": "documentary-packaging-visual-review/1",
+  "reviewer": "assistant root",
+  "date": "2026-12-07",
+  "images": [
+    {
+      "brand": "northvale",
+      "file": "/tmp/documentary-packaging-smoke/northvale/package-v2/thumbnail-hidden-cost-168x94.png",
+      "sha256": "ba2bbb69341cd0bd5343206acad41328017e18f88ecfaadd83034518bc986f16",
+      "inspection_scope": "actual saved small PNG at 168x94",
+      "observation": "All three headline words are readable; the parcel is one unambiguous hero. A receipt emerges beneath it. The quieter Northvale receipt remains less prominent than the Voltcrate receipt.",
+      "result": "no blocking defect observed in this inspected still"
+    },
+    {
+      "brand": "northvale",
+      "file": "/tmp/documentary-packaging-smoke/northvale/package-v2/thumbnail-broken-promise-168x94.png",
+      "sha256": "a1ce9b14ece4ee1f08cd5446cf4aad36f9d1956f7214ee2848107a0ffceacb94",
+      "inspection_scope": "actual saved small PNG at 168x94",
+      "observation": "All three headline words are readable; the left parcel and visibly broken tether create a distinct trust-related proposition.",
+      "result": "no blocking defect observed in this inspected still"
+    },
+    {
+      "brand": "northvale",
+      "file": "/tmp/documentary-packaging-smoke/northvale/package-v2/thumbnail-success-hides-168x94.png",
+      "sha256": "450fb0d8043ecd4c4a81c2f503a45d7fd68f6ae2a466f26916b595f583ed4ee9",
+      "inspection_scope": "actual saved small PNG at 168x94",
+      "observation": "All three headline words are readable; the centered parcel conceals part of a rising structure, distinct from the other two compositions.",
+      "result": "no blocking defect observed in this inspected still"
+    },
+    {
+      "brand": "northvale",
+      "file": "/tmp/documentary-packaging-smoke/northvale/package-v2/flyer.png",
+      "sha256": "dd4f4ee57a39902ac4a0f8c45ce6ad5974f304242133081b483df2a53dcf7a85",
+      "inspection_scope": "native 1080x1350 PNG",
+      "observation": "Title, subtitle, footer and original mark are readable without clipping or collisions; the hero is recomposed below the title with a separate footer/mark zone.",
+      "result": "no blocking defect observed in this inspected still"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "/tmp/documentary-packaging-smoke/voltcrate/package-v2/thumbnail-hidden-cost-168x94.png",
+      "sha256": "dcd31c80c15ea827ebc1008ca37ca8acbaa83cc8ea78020e502c43f3f8838cfe",
+      "inspection_scope": "actual saved small PNG at 168x94",
+      "observation": "All three headline words are readable; the parcel is one unambiguous hero. A receipt emerges beneath it. The quieter Northvale receipt remains less prominent than the Voltcrate receipt.",
+      "result": "no blocking defect observed in this inspected still"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "/tmp/documentary-packaging-smoke/voltcrate/package-v2/thumbnail-broken-promise-168x94.png",
+      "sha256": "84c0a7f1c73719e553365b250ff06246b0c033f923791370f00cb09102c53f46",
+      "inspection_scope": "actual saved small PNG at 168x94",
+      "observation": "All three headline words are readable; the left parcel and visibly broken tether create a distinct trust-related proposition.",
+      "result": "no blocking defect observed in this inspected still"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "/tmp/documentary-packaging-smoke/voltcrate/package-v2/thumbnail-success-hides-168x94.png",
+      "sha256": "e7433c23e9e41ea703d6e60fd5bb4897dd4f3f6d56bac86f96a2a5b78139906c",
+      "inspection_scope": "actual saved small PNG at 168x94",
+      "observation": "All three headline words are readable; the centered parcel conceals part of a rising structure, distinct from the other two compositions.",
+      "result": "no blocking defect observed in this inspected still"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "/tmp/documentary-packaging-smoke/voltcrate/package-v2/flyer.png",
+      "sha256": "b99199f6986c7892c57dc2a35e0d177212e45dac91e83e94b09e548378b479dc",
+      "inspection_scope": "native 1080x1350 PNG",
+      "observation": "Title, subtitle, footer and original mark are readable without clipping or collisions; the hero is recomposed below the title with a separate footer/mark zone.",
+      "result": "no blocking defect observed in this inspected still"
+    }
+  ],
+  "brand_comparison": "Northvale uses serif display type, deep green, fine texture and gold accents. Voltcrate uses condensed display type, near-black, visibly coarser texture and acid accents. The parcel/receipt relationship is retained while the profile changes its styling.",
+  "scope_limitations": [
+    "This is inspection of actual saved still images, not a human user approval or measured audience response.",
+    "Thumbnail source checker remains a technical result; incidental text, rights and aesthetic judgments are separate.",
+    "These are Section 4 integration outputs; final delivery files must retain their own hashes."
+  ]
+}

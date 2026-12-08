@@ -1,0 +1,120 @@
+{
+  "schema": "mental-world-environment/1",
+  "status": "ok",
+  "project_dir": "/workspace/scratch/96206dc4d584/acceptance/tier-b",
+  "recommended_tier": "B",
+  "tier_name": "Sandbox",
+  "reasons": [
+    "Python, Pillow, NumPy and FFmpeg support the local 2.5D pipeline."
+  ],
+  "python": {
+    "version": "3.12.16",
+    "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "implementation": "CPython"
+  },
+  "platform": {
+    "system": "Linux",
+    "machine": "x86_64"
+  },
+  "modules": {
+    "pillow": {
+      "available": true,
+      "version": "13.0.0",
+      "error": null
+    },
+    "numpy": {
+      "available": true,
+      "version": "2.3.5",
+      "error": null
+    }
+  },
+  "tools": {
+    "ffmpeg": {
+      "available": true,
+      "path": "/usr/bin/ffmpeg",
+      "version": "7.1.5-0+deb13u1",
+      "version_tuple": [
+        7,
+        1,
+        5
+      ],
+      "error": null
+    },
+    "ffprobe": {
+      "available": false,
+      "path": null,
+      "version": null,
+      "version_tuple": null,
+      "error": null
+    },
+    "node": {
+      "available": false,
+      "path": null,
+      "version": null,
+      "version_tuple": null,
+      "error": null
+    },
+    "blender": {
+      "available": false,
+      "path": "/usr/bin/blender",
+      "version": null,
+      "version_tuple": null,
+      "error": "[Errno 1] Offline acceptance permits only the current Python and explicit FFmpeg: '/usr/bin/blender'"
+    }
+  },
+  "remotion": {
+    "available": false,
+    "packages": {},
+    "browser": {
+      "available": false,
+      "path": null,
+      "version": null
+    },
+    "version_consistent": false,
+    "local_only": true,
+    "verification": "local_package_and_browser_preflight; render_not_tested",
+    "error": "Node is unavailable; no Remotion probe was run"
+  },
+  "resources": {
+    "physical_ram_bytes": 10451402752,
+    "available_ram_bytes": 9410465792,
+    "ram_observation_source": "/proc/meminfo",
+    "memory_limit_bytes": null,
+    "cgroup_memory_limit_bytes": null,
+    "process_address_space_limit_bytes": null,
+    "wall_time_limit_seconds": null,
+    "wall_time_limit_source": null,
+    "cpu_time_limit_seconds": null,
+    "note": "Null means unknown or unlimited. CPU limits are not wall-clock limits; no host runtime budget is guessed."
+  },
+  "capabilities": {
+    "python_compositor": true,
+    "blender_3d": false,
+    "remotion_render": false,
+    "video_encoding": true,
+    "ffprobe": false,
+    "pcm_wav_probe": true,
+    "brand_engine_recalculation": false,
+    "png_styleboard": true
+  },
+  "render_defaults": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "max_pass_seconds": 60,
+    "max_pass_frames": 1800,
+    "frames_per_chunk": 30,
+    "preview_scale": 0.25,
+    "resume_required": true,
+    "checkpoint_each_chunk": true,
+    "chunk_policy": "Conservative initial frame count, not a throughput estimate. Benchmark the preview and reduce chunks to fit the actual runtime budget."
+  },
+  "warnings": [
+    "Node is unavailable: brand-engine recalculation cannot run here. Use a previously confirmed brand result or run the unchanged engine on a machine with Node; do not invent its output.",
+    "ffprobe is unavailable. PCM WAV probing uses Python wave; other formats require the FFmpeg fallback, with its method and precision recorded.",
+    "blender: [Errno 1] Offline acceptance permits only the current Python and explicit FFmpeg: '/usr/bin/blender'"
+  ],
+  "limit": "Capability preflight is not a rendered acceptance test or a Documentary Grade quality score. Report the tier actually used after production.",
+  "demo_selected_tier": "B",
+  "demo_probe_scope": "The detector may inspect installed optional tool versions, including Blender and Node. Tier B renders with Python/Pillow/NumPy/FFmpeg only and does not depend on or install those optional tools."
+}

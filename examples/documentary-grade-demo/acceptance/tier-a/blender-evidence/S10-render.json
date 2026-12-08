@@ -1,0 +1,89 @@
+{
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "motif": "direct_route",
+  "size": [
+    1685,
+    370
+  ],
+  "samples": 48,
+  "denoise": false,
+  "denoise_reason": "Portable CPU route without optional compiled denoiser; final delivery finishing remains in the compositor.",
+  "view_transform": "Standard",
+  "exposure": -1.0,
+  "gamma": 1.0,
+  "lights": [
+    {
+      "name": "key softbox",
+      "type": "AREA",
+      "location": [
+        -5.006249904632568,
+        -5.537499904632568,
+        7.052999973297119
+      ],
+      "target": [
+        -0.0062500000931322575,
+        -0.5375000238418579,
+        0.05299999937415123
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "fill softbox",
+      "type": "AREA",
+      "location": [
+        4.993750095367432,
+        -2.5374999046325684,
+        5.052999973297119
+      ],
+      "target": [
+        -0.0062500000931322575,
+        -0.5375000238418579,
+        0.05299999937415123
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "rim softbox",
+      "type": "AREA",
+      "location": [
+        0.9937499761581421,
+        4.462500095367432,
+        6.052999973297119
+      ],
+      "target": [
+        -0.0062500000931322575,
+        -0.5375000238418579,
+        0.05299999937415123
+      ],
+      "parent": "Hero-following light target"
+    }
+  ],
+  "camera_sensor_fit": "VERTICAL",
+  "ortho_scale": 0.925000011920929,
+  "geometry_fit": "Front orthographic XY extrusion; exact native source bbox, 400 pixels per world unit, no fit margin or projected recentering. Independently animated contact coordinates are preserved.",
+  "source_bbox": [
+    115,
+    570,
+    1800,
+    940
+  ],
+  "camera_geometry_scope": "pixel_calibrated_front_extrusion",
+  "actor_scope": "Primary foreground hero only; no replacement of independently animated midground mechanisms, parcel, record or imprint planes.",
+  "volume": null,
+  "geometry_objects": 2,
+  "geometry_names": [
+    "single folded direction arrow",
+    "arrow paper highlight"
+  ],
+  "light_target": [
+    -0.0062500000931322575,
+    -0.5375000238418579,
+    0.05299999937415123
+  ],
+  "motion_blur_enabled": true,
+  "motion_blur_shutter": 0.5,
+  "motion_scope": "Static 3D plate; actual animated temporal blur is applied by the 2.5D compositor. This setting alone does not prove a moving 3D render.",
+  "dependencies": "Blender and standard library only; system Python prepared the texture image."
+}

@@ -1,0 +1,37 @@
+{
+  "schema": "documentary-matrix-resumption/1",
+  "resumed_at_utc": "2026-12-08T00:46:27+00:00",
+  "reason": "The agent turn was interrupted and process session67474 no longer exists; its unfinished motion log has no unittest summary. Nine successful groups are retained and reverified. Only the incomplete motion group is rerun.",
+  "preserved_initial_summary_sha256": "be30c94356a531624f558d6706cb3a59c994a7e8be686ed1a7ac9bf8669c8267",
+  "retained_successful_groups": [
+    "flyer-brand-engine",
+    "flyer-metadata",
+    "flyer-unittest",
+    "motion-brand-engine",
+    "motion-choreography",
+    "motion-metadata",
+    "motion-timing",
+    "offline-harness",
+    "repository-unittest"
+  ],
+  "repeated_incomplete_group": "motion-unittest",
+  "interrupted_logs": [
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/interrupted-motion-tests-6c255564/motion-unittest.stdout.log",
+      "sha256": "ebd051dc9e0a8ba31e8a78861662bd9b2fde0c7c3ca5d561c1d4c89364dd2192",
+      "bytes": 1967
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/interrupted-motion-tests-6c255564/motion-unittest.stderr.log",
+      "sha256": "56f831d53aeaa281aa6c595dcd884ab272b791dcea0b9d60f68f584a33f2b984",
+      "bytes": 41920
+    }
+  ],
+  "source_inventory_at_resume": "54e87a76d33612a051806a3354cc4164c32db773d8b8316a7ddbd8155dae6d2e",
+  "sources_unchanged_from_initial_before": true,
+  "maximum_suite_concurrency_across_attempts": 2,
+  "status": "complete",
+  "finished_at_utc": "2026-12-08T00:54:17+00:00",
+  "resumed_wall_seconds": 469.556,
+  "passed": true
+}

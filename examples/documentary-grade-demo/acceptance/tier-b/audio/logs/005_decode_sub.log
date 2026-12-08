@@ -1,0 +1,14 @@
+[aist#0:0/pcm_s24le @ 0x55f400429140] Guessed Channel Layout: stereo
+Input #0, wav, from '/workspace/scratch/96206dc4d584/acceptance/tier-b/audio-cues/sub.wav':
+  Duration: 00:00:14.54, bitrate: 2304 kb/s
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s24le (native) -> pcm_f32le (native))
+Output #0, f32le, to 'work/source_sub.f32':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Stream #0:0: Audio: pcm_f32le, 48000 Hz, stereo, flt, 3072 kb/s
+      Metadata:
+        encoder         : Lavc61.19.101 pcm_f32le
+[out#0/f32le @ 0x55f400429300] video:0KiB audio:5453KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+size=    5453KiB time=00:00:14.54 bitrate=3072.0kbits/s speed= 772x    

@@ -1,0 +1,1553 @@
+{
+  "schema": "mental-world-shot-design/1",
+  "fps": "24",
+  "total_frames": 349,
+  "expected_shots": 12,
+  "shots": [
+    {
+      "id": "S01",
+      "start_frame": 0,
+      "end_frame": 27,
+      "script_unit": "Every delay",
+      "design": {
+        "tableau_key": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+        "motif_group": "mechanical-system",
+        "subject_roles": [
+          "inanimate clock",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+        "meaning": "delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S01",
+          "midground": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension. Visible layers: mechanism_S01",
+          "foreground": "delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper. Visible layers: hero_S01, copy_S01"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": null,
+        "closest_prior": null,
+        "same_motif_prior": [],
+        "comparisons": []
+      },
+      "action": {
+        "start_frame": 3,
+        "settled_from_frame": 12
+      }
+    },
+    {
+      "id": "S02",
+      "start_frame": 27,
+      "end_frame": 49,
+      "script_unit": "hides a system.",
+      "design": {
+        "tableau_key": "The separated components spread along their shared shaft and settle into an intelligible system.",
+        "motif_group": "mechanical-system",
+        "subject_roles": [
+          "inanimate exploded system",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "The separated components spread along their shared shaft and settle into an intelligible system.",
+        "meaning": "system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S02",
+          "midground": "The separated components spread along their shared shaft and settle into an intelligible system. Visible layers: mechanism_S02",
+          "foreground": "system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft. Visible layers: hero_S02, copy_S02"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S01",
+        "closest_prior": "S01",
+        "same_motif_prior": [
+          "S01"
+        ],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S02: The separated components spread along their shared shaft and settle into an intelligible system. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 30,
+        "settled_from_frame": 39
+      }
+    },
+    {
+      "id": "S03",
+      "start_frame": 49,
+      "end_frame": 87,
+      "script_unit": "At Northline, orders crossed",
+      "design": {
+        "tableau_key": "Order cards advance down the intake strip toward the receiving opening.",
+        "motif_group": "workshop-architecture",
+        "subject_roles": [
+          "inanimate intake workshop",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "Order cards advance down the intake strip toward the receiving opening.",
+        "meaning": "Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S03",
+          "midground": "Order cards advance down the intake strip toward the receiving opening. Visible layers: mechanism_S03",
+          "foreground": "Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark. Visible layers: hero_S03, copy_S03"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S02",
+        "closest_prior": "S02",
+        "same_motif_prior": [],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S03: Order cards advance down the intake strip toward the receiving opening. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          },
+          {
+            "prior": "S02",
+            "composition_delta": "S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark. Previous S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+            "action_or_relationship_delta": "S03: Order cards advance down the intake strip toward the receiving opening. Previous S02: The separated components spread along their shared shaft and settle into an intelligible system.",
+            "meaning_delta": "S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark. Previous S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 52,
+        "settled_from_frame": 61
+      }
+    },
+    {
+      "id": "S04",
+      "start_frame": 87,
+      "end_frame": 115,
+      "script_unit": "seven desks",
+      "design": {
+        "tableau_key": "The packet travels above the seven desk islands and settles near the last handoff.",
+        "motif_group": "paper-information",
+        "subject_roles": [
+          "inanimate desk packet",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "The packet travels above the seven desk islands and settles near the last handoff.",
+        "meaning": "seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S04",
+          "midground": "The packet travels above the seven desk islands and settles near the last handoff. Visible layers: mechanism_S04",
+          "foreground": "seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs. Visible layers: hero_S04, copy_S04"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S03",
+        "closest_prior": "S03",
+        "same_motif_prior": [],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S04: The packet travels above the seven desk islands and settles near the last handoff. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          },
+          {
+            "prior": "S02",
+            "composition_delta": "S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs. Previous S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+            "action_or_relationship_delta": "S04: The packet travels above the seven desk islands and settles near the last handoff. Previous S02: The separated components spread along their shared shaft and settle into an intelligible system.",
+            "meaning_delta": "S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs. Previous S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft."
+          },
+          {
+            "prior": "S03",
+            "composition_delta": "S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs. Previous S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+            "action_or_relationship_delta": "S04: The packet travels above the seven desk islands and settles near the last handoff. Previous S03: Order cards advance down the intake strip toward the receiving opening.",
+            "meaning_delta": "S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs. Previous S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 90,
+        "settled_from_frame": 99
+      }
+    },
+    {
+      "id": "S05",
+      "start_frame": 115,
+      "end_frame": 149,
+      "script_unit": "before they reached the workshop.",
+      "design": {
+        "tableau_key": "The last stretch of route meets the workshop threshold and settles there.",
+        "motif_group": "workshop-architecture",
+        "subject_roles": [
+          "inanimate workshop destination",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "The last stretch of route meets the workshop threshold and settles there.",
+        "meaning": "workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S05",
+          "midground": "The last stretch of route meets the workshop threshold and settles there. Visible layers: mechanism_S05, incoming_jamb_S05",
+          "foreground": "workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space. Visible layers: hero_S05, arrival_S05, copy_S05"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S04",
+        "closest_prior": "S03",
+        "same_motif_prior": [
+          "S03"
+        ],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S05: The last stretch of route meets the workshop threshold and settles there. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          },
+          {
+            "prior": "S02",
+            "composition_delta": "S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space. Previous S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+            "action_or_relationship_delta": "S05: The last stretch of route meets the workshop threshold and settles there. Previous S02: The separated components spread along their shared shaft and settle into an intelligible system.",
+            "meaning_delta": "S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space. Previous S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft."
+          },
+          {
+            "prior": "S03",
+            "composition_delta": "S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space. Previous S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+            "action_or_relationship_delta": "S05: The last stretch of route meets the workshop threshold and settles there. Previous S03: Order cards advance down the intake strip toward the receiving opening.",
+            "meaning_delta": "S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space. Previous S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark."
+          },
+          {
+            "prior": "S04",
+            "composition_delta": "S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space. Previous S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+            "action_or_relationship_delta": "S05: The last stretch of route meets the workshop threshold and settles there. Previous S04: The packet travels above the seven desk islands and settles near the last handoff.",
+            "meaning_delta": "S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space. Previous S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 118,
+        "settled_from_frame": 127
+      }
+    },
+    {
+      "id": "S06",
+      "start_frame": 149,
+      "end_frame": 171,
+      "script_unit": "One missing note",
+      "design": {
+        "tableau_key": "The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+        "motif_group": "paper-information",
+        "subject_roles": [
+          "inanimate missing note slot",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+        "meaning": "missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S06",
+          "midground": "The folder opens away from the stack, exposing an empty slot instead of an expected note. Visible layers: mechanism_S06",
+          "foreground": "missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Visible layers: hero_S06, copy_S06"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S05",
+        "closest_prior": "S03",
+        "same_motif_prior": [
+          "S04"
+        ],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S06: The folder opens away from the stack, exposing an empty slot instead of an expected note. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          },
+          {
+            "prior": "S02",
+            "composition_delta": "S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Previous S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+            "action_or_relationship_delta": "S06: The folder opens away from the stack, exposing an empty slot instead of an expected note. Previous S02: The separated components spread along their shared shaft and settle into an intelligible system.",
+            "meaning_delta": "S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Previous S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft."
+          },
+          {
+            "prior": "S03",
+            "composition_delta": "S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Previous S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+            "action_or_relationship_delta": "S06: The folder opens away from the stack, exposing an empty slot instead of an expected note. Previous S03: Order cards advance down the intake strip toward the receiving opening.",
+            "meaning_delta": "S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Previous S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark."
+          },
+          {
+            "prior": "S04",
+            "composition_delta": "S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Previous S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+            "action_or_relationship_delta": "S06: The folder opens away from the stack, exposing an empty slot instead of an expected note. Previous S04: The packet travels above the seven desk islands and settles near the last handoff.",
+            "meaning_delta": "S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Previous S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs."
+          },
+          {
+            "prior": "S05",
+            "composition_delta": "S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Previous S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+            "action_or_relationship_delta": "S06: The folder opens away from the stack, exposing an empty slot instead of an expected note. Previous S05: The last stretch of route meets the workshop threshold and settles there.",
+            "meaning_delta": "S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence. Previous S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 152,
+        "settled_from_frame": 161
+      }
+    },
+    {
+      "id": "S07",
+      "start_frame": 171,
+      "end_frame": 197,
+      "script_unit": "stopped the line.",
+      "design": {
+        "tableau_key": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+        "motif_group": "transport-path",
+        "subject_roles": [
+          "inanimate conveyor stop",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+        "meaning": "line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S07",
+          "midground": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. Visible layers: mechanism_S07",
+          "foreground": "line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Visible layers: hero_S07, parcel_S07, copy_S07"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S06",
+        "closest_prior": "S04",
+        "same_motif_prior": [],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          },
+          {
+            "prior": "S02",
+            "composition_delta": "S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+            "action_or_relationship_delta": "S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. Previous S02: The separated components spread along their shared shaft and settle into an intelligible system.",
+            "meaning_delta": "S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft."
+          },
+          {
+            "prior": "S03",
+            "composition_delta": "S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+            "action_or_relationship_delta": "S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. Previous S03: Order cards advance down the intake strip toward the receiving opening.",
+            "meaning_delta": "S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark."
+          },
+          {
+            "prior": "S04",
+            "composition_delta": "S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+            "action_or_relationship_delta": "S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. Previous S04: The packet travels above the seven desk islands and settles near the last handoff.",
+            "meaning_delta": "S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs."
+          },
+          {
+            "prior": "S05",
+            "composition_delta": "S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+            "action_or_relationship_delta": "S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. Previous S05: The last stretch of route meets the workshop threshold and settles there.",
+            "meaning_delta": "S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space."
+          },
+          {
+            "prior": "S06",
+            "composition_delta": "S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+            "action_or_relationship_delta": "S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. Previous S06: The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+            "meaning_delta": "S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt. Previous S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 174,
+        "settled_from_frame": 179,
+        "contact_frame": 178,
+        "first_consequence_frame": 179
+      }
+    },
+    {
+      "id": "S08",
+      "start_frame": 197,
+      "end_frame": 234,
+      "script_unit": "So the team replaced the handoffs",
+      "design": {
+        "tableau_key": "The old handoff cards converge toward the one stable record.",
+        "motif_group": "paper-information",
+        "subject_roles": [
+          "inanimate converging record",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "An inward cascade of five handoff cards crowds the left; one tall record is held at the right.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "The old handoff cards converge toward the one stable record.",
+        "meaning": "replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S08",
+          "midground": "The old handoff cards converge toward the one stable record. Visible layers: mechanism_S08",
+          "foreground": "replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Visible layers: hero_S08, copy_S08"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S07",
+        "closest_prior": "S04",
+        "same_motif_prior": [
+          "S04",
+          "S06"
+        ],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S08: The old handoff cards converge toward the one stable record. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          },
+          {
+            "prior": "S02",
+            "composition_delta": "S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+            "action_or_relationship_delta": "S08: The old handoff cards converge toward the one stable record. Previous S02: The separated components spread along their shared shaft and settle into an intelligible system.",
+            "meaning_delta": "S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft."
+          },
+          {
+            "prior": "S03",
+            "composition_delta": "S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+            "action_or_relationship_delta": "S08: The old handoff cards converge toward the one stable record. Previous S03: Order cards advance down the intake strip toward the receiving opening.",
+            "meaning_delta": "S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark."
+          },
+          {
+            "prior": "S04",
+            "composition_delta": "S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+            "action_or_relationship_delta": "S08: The old handoff cards converge toward the one stable record. Previous S04: The packet travels above the seven desk islands and settles near the last handoff.",
+            "meaning_delta": "S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs."
+          },
+          {
+            "prior": "S05",
+            "composition_delta": "S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+            "action_or_relationship_delta": "S08: The old handoff cards converge toward the one stable record. Previous S05: The last stretch of route meets the workshop threshold and settles there.",
+            "meaning_delta": "S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space."
+          },
+          {
+            "prior": "S06",
+            "composition_delta": "S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+            "action_or_relationship_delta": "S08: The old handoff cards converge toward the one stable record. Previous S06: The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+            "meaning_delta": "S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence."
+          },
+          {
+            "prior": "S07",
+            "composition_delta": "S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt.",
+            "action_or_relationship_delta": "S08: The old handoff cards converge toward the one stable record. Previous S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+            "meaning_delta": "S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right. Previous S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 200,
+        "settled_from_frame": 225
+      }
+    },
+    {
+      "id": "S09",
+      "start_frame": 234,
+      "end_frame": 275,
+      "script_unit": "with a single shared record.",
+      "design": {
+        "tableau_key": "New shared connections extend from the stable record to the separated stations and settle.",
+        "motif_group": "paper-information",
+        "subject_roles": [
+          "inanimate shared record",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "A single right-hand record radiates connections to four separated workstations, freeing a large left reading space.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "New shared connections extend from the stable record to the separated stations and settle.",
+        "meaning": "shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S09",
+          "midground": "New shared connections extend from the stable record to the separated stations and settle. Visible layers: mechanism_S09",
+          "foreground": "shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Visible layers: hero_S09, copy_S09"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S08",
+        "closest_prior": "S08",
+        "same_motif_prior": [
+          "S04",
+          "S06",
+          "S08"
+        ],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S09: New shared connections extend from the stable record to the separated stations and settle. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          },
+          {
+            "prior": "S02",
+            "composition_delta": "S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+            "action_or_relationship_delta": "S09: New shared connections extend from the stable record to the separated stations and settle. Previous S02: The separated components spread along their shared shaft and settle into an intelligible system.",
+            "meaning_delta": "S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft."
+          },
+          {
+            "prior": "S03",
+            "composition_delta": "S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+            "action_or_relationship_delta": "S09: New shared connections extend from the stable record to the separated stations and settle. Previous S03: Order cards advance down the intake strip toward the receiving opening.",
+            "meaning_delta": "S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark."
+          },
+          {
+            "prior": "S04",
+            "composition_delta": "S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+            "action_or_relationship_delta": "S09: New shared connections extend from the stable record to the separated stations and settle. Previous S04: The packet travels above the seven desk islands and settles near the last handoff.",
+            "meaning_delta": "S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs."
+          },
+          {
+            "prior": "S05",
+            "composition_delta": "S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+            "action_or_relationship_delta": "S09: New shared connections extend from the stable record to the separated stations and settle. Previous S05: The last stretch of route meets the workshop threshold and settles there.",
+            "meaning_delta": "S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space."
+          },
+          {
+            "prior": "S06",
+            "composition_delta": "S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+            "action_or_relationship_delta": "S09: New shared connections extend from the stable record to the separated stations and settle. Previous S06: The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+            "meaning_delta": "S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence."
+          },
+          {
+            "prior": "S07",
+            "composition_delta": "S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt.",
+            "action_or_relationship_delta": "S09: New shared connections extend from the stable record to the separated stations and settle. Previous S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+            "meaning_delta": "S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt."
+          },
+          {
+            "prior": "S08",
+            "composition_delta": "S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right.",
+            "action_or_relationship_delta": "S09: New shared connections extend from the stable record to the separated stations and settle. Previous S08: The old handoff cards converge toward the one stable record.",
+            "meaning_delta": "S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space. Previous S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 237,
+        "settled_from_frame": 249
+      }
+    },
+    {
+      "id": "S10",
+      "start_frame": 275,
+      "end_frame": 298,
+      "script_unit": "Fewer steps.",
+      "design": {
+        "tableau_key": "The short direct route advances across the old zigzag and settles as the dominant path.",
+        "motif_group": "transport-path",
+        "subject_roles": [
+          "inanimate direct route",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "The short direct route advances across the old zigzag and settles as the dominant path.",
+        "meaning": "Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S10",
+          "midground": "The short direct route advances across the old zigzag and settles as the dominant path. Visible layers: mechanism_S10",
+          "foreground": "Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Visible layers: hero_S10, copy_S10"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S09",
+        "closest_prior": "S05",
+        "same_motif_prior": [
+          "S07"
+        ],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S10: The short direct route advances across the old zigzag and settles as the dominant path. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          },
+          {
+            "prior": "S02",
+            "composition_delta": "S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+            "action_or_relationship_delta": "S10: The short direct route advances across the old zigzag and settles as the dominant path. Previous S02: The separated components spread along their shared shaft and settle into an intelligible system.",
+            "meaning_delta": "S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft."
+          },
+          {
+            "prior": "S03",
+            "composition_delta": "S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+            "action_or_relationship_delta": "S10: The short direct route advances across the old zigzag and settles as the dominant path. Previous S03: Order cards advance down the intake strip toward the receiving opening.",
+            "meaning_delta": "S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark."
+          },
+          {
+            "prior": "S04",
+            "composition_delta": "S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+            "action_or_relationship_delta": "S10: The short direct route advances across the old zigzag and settles as the dominant path. Previous S04: The packet travels above the seven desk islands and settles near the last handoff.",
+            "meaning_delta": "S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs."
+          },
+          {
+            "prior": "S05",
+            "composition_delta": "S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+            "action_or_relationship_delta": "S10: The short direct route advances across the old zigzag and settles as the dominant path. Previous S05: The last stretch of route meets the workshop threshold and settles there.",
+            "meaning_delta": "S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space."
+          },
+          {
+            "prior": "S06",
+            "composition_delta": "S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+            "action_or_relationship_delta": "S10: The short direct route advances across the old zigzag and settles as the dominant path. Previous S06: The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+            "meaning_delta": "S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence."
+          },
+          {
+            "prior": "S07",
+            "composition_delta": "S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt.",
+            "action_or_relationship_delta": "S10: The short direct route advances across the old zigzag and settles as the dominant path. Previous S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+            "meaning_delta": "S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt."
+          },
+          {
+            "prior": "S08",
+            "composition_delta": "S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right.",
+            "action_or_relationship_delta": "S10: The short direct route advances across the old zigzag and settles as the dominant path. Previous S08: The old handoff cards converge toward the one stable record.",
+            "meaning_delta": "S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right."
+          },
+          {
+            "prior": "S09",
+            "composition_delta": "S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space.",
+            "action_or_relationship_delta": "S10: The short direct route advances across the old zigzag and settles as the dominant path. Previous S09: New shared connections extend from the stable record to the separated stations and settle.",
+            "meaning_delta": "S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field. Previous S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 278,
+        "settled_from_frame": 287
+      }
+    },
+    {
+      "id": "S11",
+      "start_frame": 298,
+      "end_frame": 322,
+      "script_unit": "Clear ownership.",
+      "design": {
+        "tableau_key": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold.",
+        "motif_group": "marking-mechanism",
+        "subject_roles": [
+          "inanimate ownership stamp",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold.",
+        "meaning": "ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S11",
+          "midground": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Visible layers: mechanism_S11, imprint_S11",
+          "foreground": "ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Visible layers: hero_S11, copy_S11"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S10",
+        "closest_prior": "S06",
+        "same_motif_prior": [],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          },
+          {
+            "prior": "S02",
+            "composition_delta": "S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+            "action_or_relationship_delta": "S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Previous S02: The separated components spread along their shared shaft and settle into an intelligible system.",
+            "meaning_delta": "S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft."
+          },
+          {
+            "prior": "S03",
+            "composition_delta": "S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+            "action_or_relationship_delta": "S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Previous S03: Order cards advance down the intake strip toward the receiving opening.",
+            "meaning_delta": "S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark."
+          },
+          {
+            "prior": "S04",
+            "composition_delta": "S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+            "action_or_relationship_delta": "S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Previous S04: The packet travels above the seven desk islands and settles near the last handoff.",
+            "meaning_delta": "S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs."
+          },
+          {
+            "prior": "S05",
+            "composition_delta": "S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+            "action_or_relationship_delta": "S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Previous S05: The last stretch of route meets the workshop threshold and settles there.",
+            "meaning_delta": "S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space."
+          },
+          {
+            "prior": "S06",
+            "composition_delta": "S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+            "action_or_relationship_delta": "S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Previous S06: The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+            "meaning_delta": "S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence."
+          },
+          {
+            "prior": "S07",
+            "composition_delta": "S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt.",
+            "action_or_relationship_delta": "S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Previous S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+            "meaning_delta": "S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt."
+          },
+          {
+            "prior": "S08",
+            "composition_delta": "S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right.",
+            "action_or_relationship_delta": "S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Previous S08: The old handoff cards converge toward the one stable record.",
+            "meaning_delta": "S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right."
+          },
+          {
+            "prior": "S09",
+            "composition_delta": "S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space.",
+            "action_or_relationship_delta": "S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Previous S09: New shared connections extend from the stable record to the separated stations and settle.",
+            "meaning_delta": "S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space."
+          },
+          {
+            "prior": "S10",
+            "composition_delta": "S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field.",
+            "action_or_relationship_delta": "S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. Previous S10: The short direct route advances across the old zigzag and settles as the dominant path.",
+            "meaning_delta": "S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact. Previous S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 301,
+        "settled_from_frame": 309,
+        "contact_frame": 305,
+        "first_consequence_frame": 306
+      }
+    },
+    {
+      "id": "S12",
+      "start_frame": 322,
+      "end_frame": 349,
+      "script_unit": "Work moving again.",
+      "design": {
+        "tableau_key": "The packet moves along the reopened route into the portal, then the clear path holds through the end.",
+        "motif_group": "transport-path",
+        "subject_roles": [
+          "inanimate open portal",
+          "paper information mechanism",
+          "exact narration keyword"
+        ],
+        "spatial_structure": "An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left.",
+        "focal_hierarchy": "Quiet eased lateral/push parallax around an independently changing mechanism; 0.4:1:2 projection ratios.",
+        "dominant_action": "The packet moves along the reopened route into the portal, then the clear path holds through the end.",
+        "meaning": "moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left.",
+        "layer_roles": {
+          "background": "The Northline paper workshop/archive expresses the organization as a material information system. Visible layers: world_S12",
+          "midground": "The packet moves along the reopened route into the portal, then the clear path holds through the end. Visible layers: mechanism_S12",
+          "foreground": "moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Visible layers: hero_S12, parcel_S12, copy_S12"
+        }
+      },
+      "audit": {
+        "scope": "all_prior_shots",
+        "compared_through": "S11",
+        "closest_prior": "S07",
+        "same_motif_prior": [
+          "S07",
+          "S10"
+        ],
+        "comparisons": [
+          {
+            "prior": "S01",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S01: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S01: The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S01: delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper."
+          },
+          {
+            "prior": "S02",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S02: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S02: The separated components spread along their shared shaft and settle into an intelligible system.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S02: system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft."
+          },
+          {
+            "prior": "S03",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S03: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S03: Order cards advance down the intake strip toward the receiving opening.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S03: Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark."
+          },
+          {
+            "prior": "S04",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S04: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S04: The packet travels above the seven desk islands and settles near the last handoff.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S04: seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs."
+          },
+          {
+            "prior": "S05",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S05: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S05: The last stretch of route meets the workshop threshold and settles there.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S05: workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space."
+          },
+          {
+            "prior": "S06",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S06: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S06: The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S06: missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence."
+          },
+          {
+            "prior": "S07",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S07: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S07: The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S07: line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt."
+          },
+          {
+            "prior": "S08",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S08: An inward cascade of five handoff cards crowds the left; one tall record is held at the right.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S08: The old handoff cards converge toward the one stable record.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S08: replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right."
+          },
+          {
+            "prior": "S09",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S09: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S09: New shared connections extend from the stable record to the separated stations and settle.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S09: shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space."
+          },
+          {
+            "prior": "S10",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S10: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S10: The short direct route advances across the old zigzag and settles as the dominant path.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S10: Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field."
+          },
+          {
+            "prior": "S11",
+            "composition_delta": "S12: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S11: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact.",
+            "action_or_relationship_delta": "S12: The packet moves along the reopened route into the portal, then the clear path holds through the end. Previous S11: The stamp presses the record; contact precedes the visible ownership imprint and a settled hold.",
+            "meaning_delta": "S12: moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left. Previous S11: ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact."
+          }
+        ]
+      },
+      "action": {
+        "start_frame": 325,
+        "settled_from_frame": 336
+      }
+    }
+  ],
+  "read_holds": [
+    {
+      "id": "S01:copy_S01",
+      "text": "delay",
+      "start_frame": 1,
+      "end_frame": 24
+    },
+    {
+      "id": "S02:copy_S02",
+      "text": "system",
+      "start_frame": 31,
+      "end_frame": 46
+    },
+    {
+      "id": "S03:copy_S03",
+      "text": "Northline",
+      "start_frame": 53,
+      "end_frame": 84
+    },
+    {
+      "id": "S04:copy_S04",
+      "text": "seven\ndesks",
+      "start_frame": 91,
+      "end_frame": 112
+    },
+    {
+      "id": "S05:copy_S05",
+      "text": "workshop",
+      "start_frame": 119,
+      "end_frame": 146
+    },
+    {
+      "id": "S06:copy_S06",
+      "text": "missing",
+      "start_frame": 153,
+      "end_frame": 168
+    },
+    {
+      "id": "S07:copy_S07",
+      "text": "line",
+      "start_frame": 175,
+      "end_frame": 194
+    },
+    {
+      "id": "S08:copy_S08",
+      "text": "replaced",
+      "start_frame": 201,
+      "end_frame": 233
+    },
+    {
+      "id": "S09:copy_S09",
+      "text": "shared\nrecord",
+      "start_frame": 235,
+      "end_frame": 272
+    },
+    {
+      "id": "S10:copy_S10",
+      "text": "Fewer",
+      "start_frame": 279,
+      "end_frame": 295
+    },
+    {
+      "id": "S11:copy_S11",
+      "text": "ownership",
+      "start_frame": 302,
+      "end_frame": 319
+    },
+    {
+      "id": "S12:copy_S12",
+      "text": "moving",
+      "start_frame": 326,
+      "end_frame": 349
+    }
+  ],
+  "boundaries": [
+    {
+      "id": "B01",
+      "from": "S01",
+      "to": "S02",
+      "start_frame": 24,
+      "cut_frame": 27,
+      "end_frame": 30,
+      "operation": "iris",
+      "semantic_cause": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension. leads to The separated components spread along their shared shaft and settle into an intelligible system.",
+      "motion_path": "Continue both authored mechanisms through their handles; protect the completed keyword reading interval.",
+      "handoff": {
+        "kind": "aperture",
+        "frame": 27,
+        "outgoing_anchor": "closed iris centre; scale reference is the full-frame matte, not a zero-radius object",
+        "incoming_anchor": "closed iris centre; scale reference is the full-frame matte, not a zero-radius object",
+        "owner": "shared",
+        "out_state": {
+          "x": 0.755,
+          "y": 0.515,
+          "scale": 1,
+          "vx": 0,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 0
+        },
+        "in_state": {
+          "x": 0.755,
+          "y": 0.515,
+          "scale": 1,
+          "vx": 0,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 0
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection"
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S01",
+        "to": "S02",
+        "type": "iris",
+        "start_frame": 24,
+        "cut_frame": 27,
+        "end_frame": 30,
+        "field": "#192c35",
+        "direction": "right",
+        "anchor": [
+          0.755,
+          0.515
+        ]
+      }
+    },
+    {
+      "id": "B02",
+      "from": "S02",
+      "to": "S03",
+      "start_frame": 46,
+      "cut_frame": 49,
+      "end_frame": 52,
+      "operation": "dissolve",
+      "semantic_cause": "The separated components spread along their shared shaft and settle into an intelligible system. leads to Order cards advance down the intake strip toward the receiving opening.",
+      "motion_path": "Continue both authored mechanisms through their handles; protect the completed keyword reading interval.",
+      "handoff": {
+        "kind": "field",
+        "frame": 49,
+        "outgoing_anchor": "shared half-weight full-frame dissolve field",
+        "incoming_anchor": "shared half-weight full-frame dissolve field",
+        "owner": "shared",
+        "out_state": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 0,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 0.5
+        },
+        "in_state": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 0,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 0.5
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection"
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S02",
+        "to": "S03",
+        "type": "dissolve",
+        "start_frame": 46,
+        "cut_frame": 49,
+        "end_frame": 52,
+        "field": "#192c35",
+        "direction": "right",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "B03",
+      "from": "S03",
+      "to": "S04",
+      "start_frame": 84,
+      "cut_frame": 87,
+      "end_frame": 90,
+      "operation": "wipe",
+      "semantic_cause": "Order cards advance down the intake strip toward the receiving opening. leads to The packet travels above the seven desk islands and settles near the last handoff.",
+      "motion_path": "Continue both authored mechanisms through their handles; protect the completed keyword reading interval.",
+      "handoff": {
+        "kind": "edge",
+        "frame": 87,
+        "outgoing_anchor": "moving full-frame right reveal edge",
+        "incoming_anchor": "moving full-frame right reveal edge",
+        "owner": "shared",
+        "out_state": {
+          "x": 0.5002604166666667,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 4.002083333333333,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 1
+        },
+        "in_state": {
+          "x": 0.5002604166666667,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 4.002083333333333,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 1
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection"
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S03",
+        "to": "S04",
+        "type": "wipe",
+        "start_frame": 84,
+        "cut_frame": 87,
+        "end_frame": 90,
+        "field": "#192c35",
+        "direction": "right",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "B04",
+      "from": "S04",
+      "to": "S05",
+      "start_frame": 112,
+      "cut_frame": 115,
+      "end_frame": 118,
+      "operation": "passing",
+      "semantic_cause": "The packet travels above the seven desk islands and settles near the last handoff. leads to The last stretch of route meets the workshop threshold and settles there.",
+      "motion_path": "Continue both authored mechanisms through their handles; protect the completed keyword reading interval.",
+      "handoff": {
+        "kind": "object",
+        "frame": 115,
+        "outgoing_anchor": "incoming_jamb_S05 leading alpha edge",
+        "incoming_anchor": "incoming_jamb_S05 leading alpha edge",
+        "owner": "S05",
+        "out_state": {
+          "x": 0.4575518331350191,
+          "y": 0.5018517117893091,
+          "scale": 1.00000030375,
+          "rotation": 0.0,
+          "opacity": 1.0,
+          "vx": 4.406241330483951,
+          "vy": -5.602503794222002e-06,
+          "scale_rate": 1.2150003669830767e-05,
+          "omega": 0.0
+        },
+        "in_state": {
+          "x": 0.4575518331350191,
+          "y": 0.5018517117893091,
+          "scale": 1.00000030375,
+          "rotation": 0.0,
+          "opacity": 1.0,
+          "vx": 4.406241330483951,
+          "vy": -5.602503794222002e-06,
+          "scale_rate": 1.2150003669830767e-05,
+          "omega": 0.0
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection",
+        "incoming_role": "The incoming workshop's right door jamb crosses the frame and settles as part of that architecture.",
+        "persists_until_frame": 149
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S04",
+        "to": "S05",
+        "type": "passing",
+        "start_frame": 112,
+        "cut_frame": 115,
+        "end_frame": 118,
+        "field": "#192c35",
+        "direction": "right",
+        "anchor": [
+          0.5,
+          0.5
+        ],
+        "passing_layer": "incoming_jamb_S05"
+      }
+    },
+    {
+      "id": "B05",
+      "from": "S05",
+      "to": "S06",
+      "start_frame": 146,
+      "cut_frame": 149,
+      "end_frame": 152,
+      "operation": "fade",
+      "semantic_cause": "The last stretch of route meets the workshop threshold and settles there. leads to The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+      "motion_path": "Continue both authored mechanisms through their handles; protect the completed keyword reading interval.",
+      "handoff": {
+        "kind": "field",
+        "frame": 149,
+        "outgoing_anchor": "opaque Northline ink field at complete fade closure",
+        "incoming_anchor": "opaque Northline ink field at complete fade closure",
+        "owner": "shared",
+        "out_state": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 0,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 1
+        },
+        "in_state": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 0,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 1
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection"
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S05",
+        "to": "S06",
+        "type": "fade",
+        "start_frame": 146,
+        "cut_frame": 149,
+        "end_frame": 152,
+        "field": "#192c35",
+        "direction": "right",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "B06",
+      "from": "S06",
+      "to": "S07",
+      "start_frame": 168,
+      "cut_frame": 171,
+      "end_frame": 174,
+      "operation": "wipe",
+      "semantic_cause": "The folder opens away from the stack, exposing an empty slot instead of an expected note. leads to The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+      "motion_path": "Continue both authored mechanisms through their handles; protect the completed keyword reading interval.",
+      "handoff": {
+        "kind": "edge",
+        "frame": 171,
+        "outgoing_anchor": "moving full-frame right reveal edge",
+        "incoming_anchor": "moving full-frame right reveal edge",
+        "owner": "shared",
+        "out_state": {
+          "x": 0.5002604166666667,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 4.002083333333333,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 1
+        },
+        "in_state": {
+          "x": 0.5002604166666667,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 4.002083333333333,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 1
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection"
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S06",
+        "to": "S07",
+        "type": "wipe",
+        "start_frame": 168,
+        "cut_frame": 171,
+        "end_frame": 174,
+        "field": "#192c35",
+        "direction": "right",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "B07",
+      "from": "S07",
+      "to": "S08",
+      "start_frame": 194,
+      "cut_frame": 197,
+      "end_frame": 200,
+      "operation": "dissolve",
+      "semantic_cause": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. leads to The old handoff cards converge toward the one stable record.",
+      "motion_path": "Continue both authored mechanisms through their handles; protect the completed keyword reading interval.",
+      "handoff": {
+        "kind": "field",
+        "frame": 197,
+        "outgoing_anchor": "shared half-weight full-frame dissolve field",
+        "incoming_anchor": "shared half-weight full-frame dissolve field",
+        "owner": "shared",
+        "out_state": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 0,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 0.5
+        },
+        "in_state": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 0,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 0.5
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection"
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S07",
+        "to": "S08",
+        "type": "dissolve",
+        "start_frame": 194,
+        "cut_frame": 197,
+        "end_frame": 200,
+        "field": "#192c35",
+        "direction": "right",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "B08",
+      "from": "S08",
+      "to": "S09",
+      "start_frame": 233,
+      "cut_frame": 234,
+      "end_frame": 235,
+      "operation": "foreground_match_cut",
+      "semantic_cause": "The old handoff cards converge toward the one stable record. leads to New shared connections extend from the stable record to the separated stations and settle.",
+      "motion_path": "Hold the record's actual source outline and screen anchor while the surrounding system changes.",
+      "handoff": {
+        "kind": "object",
+        "frame": 234,
+        "outgoing_anchor": "hero_S08",
+        "incoming_anchor": "hero_S09",
+        "owner": "shared",
+        "out_state": {
+          "x": 0.734375,
+          "y": 0.5231481481481481,
+          "scale": 1.0,
+          "rotation": 0.0,
+          "opacity": 1.0,
+          "vx": 0.0,
+          "vy": 0.0,
+          "scale_rate": 0.0,
+          "omega": 0.0
+        },
+        "in_state": {
+          "x": 0.734375,
+          "y": 0.5231481481481481,
+          "scale": 1.0,
+          "rotation": 0.0,
+          "opacity": 1.0,
+          "vx": 0.0,
+          "vy": 0.0,
+          "scale_rate": 0.0,
+          "omega": 0.0
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection"
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S08",
+        "to": "S09",
+        "type": "foreground_match_cut",
+        "start_frame": 234,
+        "cut_frame": 234,
+        "end_frame": 234,
+        "field": "#192c35",
+        "direction": "right",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "B09",
+      "from": "S09",
+      "to": "S10",
+      "start_frame": 272,
+      "cut_frame": 275,
+      "end_frame": 278,
+      "operation": "wipe",
+      "semantic_cause": "New shared connections extend from the stable record to the separated stations and settle. leads to The short direct route advances across the old zigzag and settles as the dominant path.",
+      "motion_path": "Continue both authored mechanisms through their handles; protect the completed keyword reading interval.",
+      "handoff": {
+        "kind": "edge",
+        "frame": 275,
+        "outgoing_anchor": "moving full-frame down reveal edge",
+        "incoming_anchor": "moving full-frame down reveal edge",
+        "owner": "shared",
+        "out_state": {
+          "x": 0.5,
+          "y": 0.500462962962963,
+          "scale": 1,
+          "vx": 0,
+          "vy": 4.003703703703704,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 1
+        },
+        "in_state": {
+          "x": 0.5,
+          "y": 0.500462962962963,
+          "scale": 1,
+          "vx": 0,
+          "vy": 4.003703703703704,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 1
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection"
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S09",
+        "to": "S10",
+        "type": "wipe",
+        "start_frame": 272,
+        "cut_frame": 275,
+        "end_frame": 278,
+        "field": "#192c35",
+        "direction": "down",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "B10",
+      "from": "S10",
+      "to": "S11",
+      "start_frame": 295,
+      "cut_frame": 298,
+      "end_frame": 301,
+      "operation": "dissolve",
+      "semantic_cause": "The short direct route advances across the old zigzag and settles as the dominant path. leads to The stamp presses the record; contact precedes the visible ownership imprint and a settled hold.",
+      "motion_path": "Continue both authored mechanisms through their handles; protect the completed keyword reading interval.",
+      "handoff": {
+        "kind": "field",
+        "frame": 298,
+        "outgoing_anchor": "shared half-weight full-frame dissolve field",
+        "incoming_anchor": "shared half-weight full-frame dissolve field",
+        "owner": "shared",
+        "out_state": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 0,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 0.5
+        },
+        "in_state": {
+          "x": 0.5,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 0,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 0.5
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection"
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S10",
+        "to": "S11",
+        "type": "dissolve",
+        "start_frame": 295,
+        "cut_frame": 298,
+        "end_frame": 301,
+        "field": "#192c35",
+        "direction": "right",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    },
+    {
+      "id": "B11",
+      "from": "S11",
+      "to": "S12",
+      "start_frame": 319,
+      "cut_frame": 322,
+      "end_frame": 325,
+      "operation": "wipe",
+      "semantic_cause": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. leads to The packet moves along the reopened route into the portal, then the clear path holds through the end.",
+      "motion_path": "Continue both authored mechanisms through their handles; protect the completed keyword reading interval.",
+      "handoff": {
+        "kind": "edge",
+        "frame": 322,
+        "outgoing_anchor": "moving full-frame right reveal edge",
+        "incoming_anchor": "moving full-frame right reveal edge",
+        "owner": "shared",
+        "out_state": {
+          "x": 0.5002604166666667,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 4.002083333333333,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 1
+        },
+        "in_state": {
+          "x": 0.5002604166666667,
+          "y": 0.5,
+          "scale": 1,
+          "vx": 4.002083333333333,
+          "vy": 0,
+          "scale_rate": 0,
+          "rotation": 0,
+          "omega": 0,
+          "opacity": 1
+        },
+        "state_units": "x/y normalized viewport; velocities per second; scale relative to full source-plane projection"
+      },
+      "protected_copy": [],
+      "render_transition": {
+        "from": "S11",
+        "to": "S12",
+        "type": "wipe",
+        "start_frame": 319,
+        "cut_frame": 322,
+        "end_frame": 325,
+        "field": "#192c35",
+        "direction": "right",
+        "anchor": [
+          0.5,
+          0.5
+        ]
+      }
+    }
+  ],
+  "authored_scope": "Original fictional plan and comparisons; visual uniqueness/continuity acceptance is pending actual final-movie review."
+}

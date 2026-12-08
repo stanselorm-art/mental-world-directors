@@ -1,0 +1,66 @@
+Blender 4.3.2
+Fra:1 Mem:12.75M (Peak 12.75M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | workshop shell
+Fra:1 Mem:12.77M (Peak 12.77M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | open workshop doorway
+Fra:1 Mem:12.79M (Peak 12.79M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | window frame
+Fra:1 Mem:12.80M (Peak 12.80M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | window inset
+Fra:1 Mem:12.82M (Peak 12.82M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | window mullion
+Fra:1 Mem:12.83M (Peak 12.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | printed record line.003
+Fra:1 Mem:12.83M (Peak 12.83M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | window frame.001
+Fra:1 Mem:12.86M (Peak 12.86M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | printed record line.002
+Fra:1 Mem:12.87M (Peak 12.87M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | window inset.001
+Fra:1 Mem:12.89M (Peak 12.89M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | printed record line.001
+Fra:1 Mem:12.90M (Peak 12.90M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | window mullion.001
+Fra:1 Mem:12.91M (Peak 12.91M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | printed record line
+Fra:1 Mem:12.93M (Peak 12.93M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | individual paper leaf.004
+Fra:1 Mem:12.94M (Peak 12.94M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | roof near panel
+Fra:1 Mem:12.96M (Peak 12.96M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | individual paper leaf.003
+Fra:1 Mem:12.98M (Peak 12.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | roof far panel
+Fra:1 Mem:12.98M (Peak 12.98M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | individual paper leaf.002
+Fra:1 Mem:12.99M (Peak 12.99M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | individual paper leaf.001
+Fra:1 Mem:13.00M (Peak 13.00M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Synchronizing object | individual paper leaf
+Fra:1 Mem:13.03M (Peak 13.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Initializing
+Fra:1 Mem:12.57M (Peak 13.03M) | Time:00:00.00 | Mem:0.00M, Peak:0.00M | Scene, ViewLayer | Updating Images | Loading prepared-paper.png
+Fra:1 Mem:12.73M (Peak 14.58M) | Time:00:00.02 | Mem:1.00M, Peak:1.00M | Scene, ViewLayer | Waiting for render to start
+Fra:1 Mem:12.73M (Peak 14.58M) | Time:00:00.02 | Mem:1.00M, Peak:1.00M | Scene, ViewLayer | Loading render kernels (may take a few minutes the first time)
+Fra:1 Mem:12.73M (Peak 14.58M) | Time:00:00.02 | Mem:1.00M, Peak:1.00M | Scene, ViewLayer | Updating Scene
+Fra:1 Mem:12.73M (Peak 14.58M) | Time:00:00.02 | Mem:1.00M, Peak:1.00M | Scene, ViewLayer | Updating Shaders
+Fra:1 Mem:12.81M (Peak 14.58M) | Time:00:00.02 | Mem:1.00M, Peak:1.00M | Scene, ViewLayer | Updating Procedurals
+Fra:1 Mem:12.81M (Peak 14.58M) | Time:00:00.02 | Mem:1.00M, Peak:1.00M | Scene, ViewLayer | Updating Background
+Fra:1 Mem:12.81M (Peak 14.58M) | Time:00:00.02 | Mem:1.00M, Peak:1.00M | Scene, ViewLayer | Updating Camera
+Fra:1 Mem:12.82M (Peak 14.58M) | Time:00:00.02 | Mem:1.00M, Peak:1.00M | Scene, ViewLayer | Updating Meshes Flags
+Fra:1 Mem:12.82M (Peak 14.58M) | Time:00:00.02 | Mem:1.00M, Peak:1.00M | Scene, ViewLayer | Updating Objects
+Fra:1 Mem:12.82M (Peak 14.58M) | Time:00:00.02 | Mem:1.00M, Peak:1.00M | Scene, ViewLayer | Updating Objects | Copying Transformations to device
+Fra:1 Mem:12.82M (Peak 14.58M) | Time:00:00.02 | Mem:1.01M, Peak:1.01M | Scene, ViewLayer | Updating Objects | Applying Static Transformations
+Fra:1 Mem:12.82M (Peak 14.58M) | Time:00:00.02 | Mem:1.01M, Peak:1.01M | Scene, ViewLayer | Updating Particle Systems
+Fra:1 Mem:12.82M (Peak 14.58M) | Time:00:00.02 | Mem:1.01M, Peak:1.01M | Scene, ViewLayer | Updating Particle Systems | Copying Particles to device
+Fra:1 Mem:12.82M (Peak 14.58M) | Time:00:00.02 | Mem:1.01M, Peak:1.01M | Scene, ViewLayer | Updating Meshes
+Fra:1 Mem:12.87M (Peak 14.58M) | Time:00:00.02 | Mem:1.01M, Peak:1.01M | Scene, ViewLayer | Updating Mesh | Computing attributes
+Fra:1 Mem:12.91M (Peak 14.58M) | Time:00:00.02 | Mem:1.01M, Peak:1.01M | Scene, ViewLayer | Updating Mesh | Copying Attributes to device
+Fra:1 Mem:12.90M (Peak 14.58M) | Time:00:00.02 | Mem:1.03M, Peak:1.03M | Scene, ViewLayer | Updating Scene BVH | Building
+Fra:1 Mem:12.90M (Peak 14.58M) | Time:00:00.02 | Mem:1.03M, Peak:1.03M | Scene, ViewLayer | Updating Scene BVH | Building BVH
+Fra:1 Mem:12.90M (Peak 14.58M) | Time:00:00.02 | Mem:1.14M, Peak:1.14M | Scene, ViewLayer | Updating Scene BVH | Building BVH 0%
+Fra:1 Mem:12.90M (Peak 14.58M) | Time:00:00.02 | Mem:1.27M, Peak:1.38M | Scene, ViewLayer | Updating Scene BVH | Copying BVH to device
+Fra:1 Mem:12.90M (Peak 14.58M) | Time:00:00.02 | Mem:1.27M, Peak:1.38M | Scene, ViewLayer | Updating Mesh | Computing normals
+Fra:1 Mem:13.02M (Peak 14.58M) | Time:00:00.02 | Mem:1.27M, Peak:1.38M | Scene, ViewLayer | Updating Mesh | Copying Mesh to device
+Fra:1 Mem:13.02M (Peak 14.58M) | Time:00:00.02 | Mem:1.39M, Peak:1.39M | Scene, ViewLayer | Updating Objects Flags
+Fra:1 Mem:13.02M (Peak 14.58M) | Time:00:00.02 | Mem:1.39M, Peak:1.39M | Scene, ViewLayer | Updating Primitive Offsets
+Fra:1 Mem:13.02M (Peak 14.58M) | Time:00:00.02 | Mem:1.39M, Peak:1.39M | Scene, ViewLayer | Updating Images
+Fra:1 Mem:13.02M (Peak 14.58M) | Time:00:00.02 | Mem:1.39M, Peak:1.39M | Scene, ViewLayer | Updating Camera Volume
+Fra:1 Mem:13.02M (Peak 14.58M) | Time:00:00.02 | Mem:1.39M, Peak:1.39M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:13.02M (Peak 14.58M) | Time:00:00.02 | Mem:1.47M, Peak:1.47M | Scene, ViewLayer | Updating Lights
+Fra:1 Mem:13.02M (Peak 14.58M) | Time:00:00.02 | Mem:1.47M, Peak:1.47M | Scene, ViewLayer | Updating Lights | Computing tree
+Fra:1 Mem:13.02M (Peak 14.58M) | Time:00:00.02 | Mem:1.47M, Peak:1.47M | Scene, ViewLayer | Updating Integrator
+Fra:1 Mem:13.02M (Peak 14.58M) | Time:00:00.02 | Mem:1.47M, Peak:1.47M | Scene, ViewLayer | Updating Film
+Fra:1 Mem:13.03M (Peak 14.58M) | Time:00:00.02 | Mem:1.39M, Peak:1.47M | Scene, ViewLayer | Updating Lookup Tables
+Fra:1 Mem:13.03M (Peak 14.58M) | Time:00:00.02 | Mem:1.48M, Peak:1.48M | Scene, ViewLayer | Updating Baking
+Fra:1 Mem:13.03M (Peak 14.58M) | Time:00:00.02 | Mem:1.48M, Peak:1.48M | Scene, ViewLayer | Updating Device | Writing constant memory
+Fra:1 Mem:13.03M (Peak 14.58M) | Time:00:00.02 | Mem:1.48M, Peak:1.48M | Scene, ViewLayer | Sample 0/48
+Fra:1 Mem:39.95M (Peak 39.95M) | Time:00:00.58 | Remaining:00:26.10 | Mem:28.41M, Peak:28.41M | Scene, ViewLayer | Sample 1/48
+Fra:1 Mem:51.92M (Peak 75.84M) | Time:00:20.42 | Mem:28.41M, Peak:28.41M | Scene, ViewLayer | Sample 48/48
+Fra:1 Mem:51.92M (Peak 75.84M) | Time:00:20.42 | Mem:28.41M, Peak:28.41M | Scene, ViewLayer | Finished
+Saved: '/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S03-crop.png'
+Time: 00:20.50 (Saving: 00:00.07)
+
+Info: Saved "S03.blend"
+
+Blender quit

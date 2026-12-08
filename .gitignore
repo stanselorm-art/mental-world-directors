@@ -11,3 +11,8 @@ node_modules/
 /outputs/
 /renders/
 /verification/
+
+# Complete acceptance movies are generated from tracked, hash-verified parts.
+/examples/documentary-grade-demo/acceptance/tier-a/film.mp4
+/examples/documentary-grade-demo/acceptance/tier-b/film.mp4
+/examples/documentary-grade-demo/acceptance/tier-*/.film-restore-*.tmp

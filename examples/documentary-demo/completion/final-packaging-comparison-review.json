@@ -1,0 +1,40 @@
+{
+  "schema": "documentary-packaging-comparison-review/1",
+  "reviewer": "ChatGPT root",
+  "scope": "Actual full-size thumbnail/flyer images, both168x94 thumbnail previews, and the reduced-cell seven-row comparison image were displayed. This is not continuous playback or listening. Native-frame review is recorded separately.",
+  "images": [
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/deliverables/northvale/thumbnail.png",
+      "sha256": "c1a71f60416bf5f4b389098709a39b8e868fe05902537cd10444d40fdfa70281"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/deliverables/northvale/thumbnail-168x94.png",
+      "sha256": "e0fcdb032d9c8bc96ad0133b516085600051e2d20239917dcbc0ccf7fc9cff44"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/deliverables/northvale/flyer.png",
+      "sha256": "885eed12e75955d38849de2722a4f410f85b442402a5be37c6fb96489ebf6051"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/deliverables/voltcrate/thumbnail.png",
+      "sha256": "942bca8f140975fecbbee1d2ba89c9af5833654f60af429b16686c576db59394"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/deliverables/voltcrate/thumbnail-168x94.png",
+      "sha256": "355ac76c5edcf94e43eb45d54aa5a4c691e01fc7a90e91af8c14cc8f17afa792"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/deliverables/voltcrate/flyer.png",
+      "sha256": "a88cc97f5ba0f8764eb093047c0a34e5ba416e9e29558d4bfa3008df5e43ab0b"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/deliverables/comparison/brand_comparison.jpg",
+      "sha256": "f180c310699e384b949a717b7d53a9eb420ae4f2000c04e11deb92e237d45299"
+    }
+  ],
+  "observations": {
+    "northvale": "Cream Yrsa serif headlines, forest-green textured ground and restrained gold tape/linework. THE HIDDEN COST is fully readable at168x94; the parcel silhouette is recognizable. The1080x1350 flyer has readable title, two-line fictional-documentary description, complete ASTER RELAY / FICTIONAL STORY footer and Northvale mark. Fine diagonal parcel and shadow edges remain illustrative and visibly stepped.",
+    "voltcrate": "Condensed sans headlines, black rough texture and bright lime tape/linework. THE HIDDEN COST remains readable at168x94; parcel and lime graphic stay distinct. The1080x1350 flyer has complete title/subtitle/footer and bolt logo; rough material and edge stepping remain visible.",
+    "comparison": "All seven matched encoded samples show a consistent identity difference: Northvale forest/gold rectangular warm paper and serif display copy; Voltcrate dark/lime/magenta with torn stock and condensed display copy. Same fictional subject, chapter/data values and composition family are retained. DISTRICTS chart and DISTRICTS12 / CROSSINGS1 comparisons are printed and readable in the reduced views. Both have restrained background contrast and clearly procedural geometry, which do not establish a4/5 material/depth pass."
+  }
+}

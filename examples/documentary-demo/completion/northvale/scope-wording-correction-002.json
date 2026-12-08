@@ -1,0 +1,40 @@
+{
+  "schema": "documentary-native-review-wording-correction/1",
+  "reviewer": "ChatGPT northvale_review_completion",
+  "movie_sha256": "7be7d5fa2d81cab3bc78cde90a152177aa0eceac4aeebd0b46c8d7cbd7afb337",
+  "version": 2,
+  "previous_amended_notes": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-native-review/native-review-notes-amended.json",
+    "sha256": "3b684abeaa9684d464da38ca14cb0c3cae851204b419e851cf76f37d54373ed1"
+  },
+  "changed_field": "scope",
+  "previous_scope_preserved_verbatim": "All382 extraction-selected native PNGs were actually inspected, covering50 shots and49 complete boundary windows. B12 fails for a clipped fiction disclosure at frame389. Other pass findings are limited to sampled held-copy/composition. No continuous playback, listening or overall Documentary Grade certification is claimed. A separate preserved correction retracts the erroneous B12 disclosure failure after individual native reopening and pixel corroboration; original records remain available.",
+  "corrected_scope": "All 382 extraction-selected native PNGs were actually inspected, covering 50 shots and 49 complete boundary windows. The original B12 disclosure-clipping claim was an erroneous visual observation and has been explicitly superseded by exact-image reinspection and the preserved correction journal. B12 currently passes its stated sampled-copy scope. All pass findings are limited to sampled held-copy and composition; no continuous playback, listening or overall Documentary Grade certification is claimed. Original and version 1 amended records are preserved as history.",
+  "reason": "The first amendment appended a retraction but retained a stale present-tense failure sentence in the top-level scope. This second amendment removes that contradictory current-failure wording and explicitly marks the original allegation as erroneous and superseded. No image, source, runtime, review decision or craft score changed.",
+  "underlying_visual_correction": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-native-review/b12-observation-correction-001.json",
+    "sha256": "9c321dcc213af10d1f7c7d561167c1065d24342b489403b9a3ca42b3932688ce"
+  },
+  "preserved_version_1_records": [
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-native-review/native-review-notes-amended.json",
+      "sha256": "3b684abeaa9684d464da38ca14cb0c3cae851204b419e851cf76f37d54373ed1"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-native-review/self-score-amended.json",
+      "sha256": "068e122807df67de20a8a96a996482f1d6a630152f06016f1d3a3c6f382a6acb"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-final-bound-review-amended/reviewed-shot-ledger.json",
+      "sha256": "60d738fffc5f2629ec3ffc97469af77fba3e3bc12dba5567b80a7878b937e54c"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-final-bound-review-amended/final-design-validation.json",
+      "sha256": "6cf326692f5f48eca529f570c48d3be252c75c163eb0921533352d54582ebd77"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-final-bound-review-amended/amendment-binding.json",
+      "sha256": "3debc8f3dd6017350addbf0587687599deca5ddf584ee4481377012ae0944357"
+    }
+  ]
+}

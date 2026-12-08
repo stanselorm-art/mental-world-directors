@@ -1,0 +1,411 @@
+{
+  "reviewer": "root assistant with attributed delegated native-frame reviews",
+  "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+  "status": "native_frame_review_complete",
+  "shot_reviews": [
+    {
+      "id": "S01",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        3,
+        7,
+        12,
+        23
+      ],
+      "key_frame": 12,
+      "observation": "The oversized clock is intentionally cropped by the top, right and bottom edges. Its pose changes relative to the diagonal blue restraint before settling; quiet camera drift continues. The cream delay title stays legible at lower left, and paper grain, rim layers and shadows survive the native encode.",
+      "comparison_observation": "Opening tableau: one restrained clock establishes delay; no prior shots exist.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "S02",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        30,
+        34,
+        39,
+        45
+      ],
+      "key_frame": 39,
+      "observation": "Three separate gear elements spread along the diagonal shaft from the large foreground gear toward the smaller upper-right gear, then hold as a readable system. The system title and underline remain clear at lower right. Frame34 shows visibly stepped ghost edges from the three temporal samples; this is a finishing limitation, not evidence of a fully smooth blur.",
+      "comparison_observation": "Compared with S01, a linked multi-part gear train replaces the single constrained clock; foreground position, composition and the relationship revealed all change. Shared circular mechanical forms do not repeat the whole tableau.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "S03",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        52,
+        56,
+        61,
+        83
+      ],
+      "key_frame": 61,
+      "observation": "The isometric cream-and-blue factory occupies the left and the Northline title remains clear at upper right. The separate lower-right order/intake strip moves left toward the factory between frames52,56,61 and then holds; it does not literally reach or join the doorway. Native texture, shadows and layered edges remain visible; frame56 has stepped motion traces.",
+      "comparison_observation": "Against S01 and S02, an establishing industrial place and incoming strip replace a constrained clock and diagonal gear train; the hero, layout and revealed relationship change.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "S04",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        90,
+        94,
+        99
+      ],
+      "key_frame": 99,
+      "observation": "Seven cream desks with blue supports and gold zigzag connections form a distributed group. A cream record travels toward the upper-right part of the group and settles by99; the selected images show a group crossing rather than seven distinct handoff stops. The seven desks title stays separate at left. Frame94 exposes three sampled motion contours.",
+      "comparison_observation": "Against S01–S03, distributed desk islands with a crossing record replace the clock, gear train and single factory exterior. The desk-to-record relationship and composition provide a new tableau.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "S05",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        122,
+        127,
+        145
+      ],
+      "key_frame": 127,
+      "observation": "A cream workshop with gold roof and blue windows stands at right while a diagonal blue belt enters from lower left. The gold paper moves from a partly bottom-cropped incoming position at122 to the doorway by127, then holds at145. Workshop remains legible at left; grain, relief and soft shadows survive. The initial bottom crop is an entrance, and the fast move has visible finite-sample ghost contours.",
+      "comparison_observation": "Against S02–S04, the frontal receiving doorway and delivery belt establish a destination, distinct from the gear train, isometric factory intake and distributed desks.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "S06",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        152,
+        156,
+        161,
+        167
+      ],
+      "key_frame": 161,
+      "observation": "The large folder shows a conspicuously empty blue inset, with a blue back layer shifting slightly upward relative to the cream face. Missing is clear at right. This is a close-up of absence, not an observed note being removed; the selected images preserve the empty slot and layered paper edges.",
+      "comparison_observation": "Against S03–S05, a close-up empty folder opening replaces the factory, desk network and workshop doorway. The negative-space subject and lack-of-note relationship differ despite recurring paper materials.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "S07",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196
+      ],
+      "key_frame": 179,
+      "observation": "Native encoded frames show a parcel with a clear gap to the right stop gate before motion, a rightward approach with finite edge traces at 176, near contact at 177, contact by 178, then sustained adjacency through 179–194 and the outgoing dissolve at 195–196. No visible large gap, penetration or rebound. Cream line type is clear at 175–193; the gold underline draws at 185–188. The stopped result remains visually readable through the hold. Layered paper relief and shadows remain coherent on the gate and platform.",
+      "comparison_observation": "Against S04–S06, the wide low roller platform, small travelling cube and tall stop gate establish physical blockage, distinct from the distributed desk handoffs, workshop delivery and empty folder. The horizontal approach and stopped consequence also differ from the later vertical stamp action; this comparison uses the attributed full native contact review.",
+      "reviewer": "acceptance_audit (contact sequence); root assistant (cross-shot comparison using native frames and attributed contact review)",
+      "source_review": "tier-b-contact-review.json"
+    },
+    {
+      "id": "S08",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        200,
+        212,
+        225
+      ],
+      "key_frame": 225,
+      "observation": "Five blue paper forms and their gold connectors move toward the cream record at right. At200 the convergence point is separated from the record; by225 the connectors meet its left edge. The replaced title remains clear at upper left. Frame212 shows finite motion traces. The five papers remain separately visible; they do not literally morph into the record.",
+      "comparison_observation": "Against S05–S07, a many-to-one information convergence replaces delivery into a building, an empty folder and a stopped parcel. The full arrangement and action differ from those prior tableaus.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "S09",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        237,
+        243,
+        249,
+        271
+      ],
+      "key_frame": 249,
+      "observation": "The cream record is retained at right while four blue network cards and gold spokes become brighter and drift relative to it. Shared record is readable at left. The cards are restrained at237 and fully established by243/249; the record itself holds, preserving the intended continuity.",
+      "comparison_observation": "Against S06–S08, the four-node shared-access network supplies new information. S08 intentionally shares the exact record across B08; the incoming network replaces the five-note fan-in. The continuity exception is specific to that record, not an unnoticed duplicate tableau.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "S10",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        278,
+        282,
+        287,
+        294
+      ],
+      "key_frame": 287,
+      "observation": "A large gold straight arrow lies in front of a blue zigzag route. The blue route shifts relative to the arrow between278,282,287; the arrow holds with a clear Fewer title at upper right. The image communicates a direct alternative to a multi-stop route; no literal deletion of individual stops is visible in these samples.",
+      "comparison_observation": "Against S07–S09, the direct arrow and winding comparison route replace physical blockage and document networks. The hero, horizontal framing and relationship change.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "S11",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321
+      ],
+      "key_frame": 309,
+      "observation": "Native encoded frames show the raised stamp after the incoming dissolve, a descending pose at 303, a low press at 304–305, the first faint ring/check at 306 as the stamp lifts, a clear mark at 307 and the settled raised stamp from 309 onward. The mark stays registered on the cream card through 321. No premature mark, detached consequence or obvious paper penetration. Ownership type is clear at 302–318 and fades at 319; the underline grows at 306–310. Finite edge traces during descent/recovery disappear at the held result. The layered paper handle, neck, trapezoid and base retain coherent relief and shadow throughout the hold.",
+      "comparison_observation": "Against S08–S10, the tall stamp pressing and lifting over a cream card supplies a new causal approval action and persistent ring/check consequence. It differs from the five-document fan-in, four-node shared-record network and direct-route arrow. The comparison uses the attributed native contact sequence plus the visible stamp on outgoing boundary322–324.",
+      "reviewer": "acceptance_audit (contact sequence); root assistant (cross-shot comparison using native frames and attributed contact review)",
+      "source_review": "tier-b-contact-review.json"
+    },
+    {
+      "id": "S12",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        325,
+        330,
+        336
+      ],
+      "key_frame": 336,
+      "observation": "A gold paper moves along the blue belt from beside a gear toward the cream open arch and reaches the opening by336. Moving is fully readable at left. Frame330 has conspicuous three-position ghost traces; settled336 is clean. The arch is already open, and the inspected sequence does not show a door mechanically opening.",
+      "comparison_observation": "Against S09–S11, an open route with a travelling paper and gear replaces the shared record, direct-route symbol and approval stamp. The destination and forward movement form a new closing tableau.",
+      "reviewer": "root assistant"
+    }
+  ],
+  "boundary_reviews": [
+    {
+      "id": "B01",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "observation": "The iris contracts around the clock axis to a small shutter-blurred aperture at frame27, then expands to reveal the gear train through frames28-30. The finite shutter samples produce visible aperture bands, which are recorded as a finishing limitation. The outgoing and incoming worlds remain spatially organized.",
+      "copy_observation": "Delay is fully readable at23, fades at24 and is absent by25. System begins entering at30. No two competing readable titles occupy the boundary.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "B02",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "observation": "The gear train dissolves into the factory and lower intake strip through47–51. The overlap is confined to the dissolve, and the incoming factory is established at52. No blank edge flash or unintended extra object persists.",
+      "copy_observation": "System is clear45, faint46 and absent47. Northline begins at52 after the outgoing text has cleared; there are no competing readable titles.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "B03",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "observation": "A left-to-right wipe replaces the factory and intake strip with the desks and record through85–90. The three temporal samples leave translucent vertical shoulders. A tiny far-right residual of the outgoing strip at90 clears by94; no essential object or word is accidentally split.",
+      "copy_observation": "Northline is clear83, fades84 and is absent85. Seven desks enters faintly at90 and is clear94, with no readable outgoing title remaining.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "B04",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "observation": "Every native frame in the requested 111–118 window was inspected. The incoming gold jamb advances visibly rightward on delivered frames 113–118, exposing the workshop scene behind it. No blank edge flash appears. The incoming architecture and jamb persist at frame 118. The jamb has stepped translucent shoulders consistent with sparse temporal sampling; these are retained as a visible limitation, not represented as verified playback smoothness.",
+      "copy_observation": "'seven desks' is intact at 111, fades as complete words at 112 and is absent before the jamb crosses its former area. 'workshop' appears intact at 118. No partial word is split across the inspected transition.",
+      "reviewer": "/root/section15_design (assistant native-frame visual inspection)",
+      "source_review": "tier-b-section15-boundary-review.json"
+    },
+    {
+      "id": "B05",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "observation": "The workshop dims through147–148 into a deep-blue minimum at149 with faint residual geometry, then the empty folder brightens150–152. This is the documented fade between states; there is no unexpected white/black edge flash or foreign geometry.",
+      "copy_observation": "Workshop is clear145, fades146 and is absent147. Missing starts entering152 after the fade; neither title is cut through its glyphs.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "B06",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174
+      ],
+      "observation": "Root inspected167–170: the empty folder gives way to a left-to-right wipe with visible three-sample shoulders, first revealing the blue roller platform at169. Acceptance_audit inspected171–174 and observed the incoming parcel/gate scene fully established by174. Together the complete boundary has coherent covered edges and no unexpected blank flash.",
+      "copy_observation": "Missing is clear167, fades168 and is absent169. The contact reviewer observes line entering174 and clear175; no outgoing title remains during that entrance.",
+      "reviewer": "root assistant and acceptance_audit, with explicit frame ownership in observation",
+      "source_review": "tier-b-contact-review.json"
+    },
+    {
+      "id": "B07",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "observation": "Acceptance_audit inspected193–196: held parcel contact remains intact while the paper compilation starts dissolving over it at195–196. Root inspected197–200: the gate/platform overlay fades through199 and the five-paper fan-in and cream record are fully established at200. The superposition belongs to the authored dissolve and does not persist after it.",
+      "copy_observation": "The contact reviewer observes line clear193, fading194. Root sees no outgoing line copy197–199; replaced starts entering200. No competing readable titles occupy the reviewed dissolve.",
+      "reviewer": "root assistant and acceptance_audit, with explicit frame ownership in observation",
+      "source_review": "tier-b-contact-review.json"
+    },
+    {
+      "id": "B08",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        232,
+        233,
+        234,
+        235
+      ],
+      "observation": "Every native frame in the requested 232–235 window was inspected. The ivory record remains visibly stable across the 233→234 cut while the surrounding blue-paper scene changes to subdued network cards. The same identified record feature is measurable on the exact final outgoing and first incoming frames. No blank edge flash, duplicate record or visible positional jump is present.",
+      "copy_observation": "'replaced' is complete at 232 and 233. 'shared record' replaces it as two complete, readable words at 234 and remains intact at 235. The cut does not splice glyphs.",
+      "reviewer": "/root/section15_design (assistant native-frame visual inspection)",
+      "source_review": "tier-b-section15-boundary-review.json"
+    },
+    {
+      "id": "B09",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278
+      ],
+      "observation": "A top-to-bottom wipe reveals the blue zigzag route and the large gold arrow, clearing the shared record by278. The finite temporal samples create visible horizontal shoulders. The incoming route is spatially coherent and no unintended scene edge remains.",
+      "copy_observation": "Shared record is clear271, fades272 and is absent273. Fewer begins at278, leaving no competing title during the wipe.",
+      "reviewer": "root assistant"
+    },
+    {
+      "id": "B10",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301
+      ],
+      "observation": "Root inspected294–297: the arrow and zigzag route dissolve over the incoming raised stamp from296. Acceptance_audit inspected298–301: that outgoing overlay clears by301, leaving the stamp and unmarked card. No blank edge flash or persistent stray route remains.",
+      "copy_observation": "Fewer is clear294, fades295 and is absent296. Ownership starts entering301 and is clear302 according to the contact review; its first-frame entry remains explicitly limited to that reviewer’s observation.",
+      "reviewer": "root assistant and acceptance_audit, with explicit frame ownership in observation",
+      "source_review": "tier-b-contact-review.json"
+    },
+    {
+      "id": "B11",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325
+      ],
+      "observation": "Acceptance_audit inspected318–321: the settled stamp and registered ring/check persist while the next left-to-right wipe starts320–321. Root inspected322–325: the gear, incoming paper, blue belt and cream arch replace the stamp scene. Three-sample wipe shoulders are visible; the open arch is fully established325 and no old stamp geometry persists.",
+      "copy_observation": "The contact reviewer observes ownership clear318, fading319 and absent320. Moving begins entering325 after the old copy is gone. No two readable titles compete in the complete window.",
+      "reviewer": "root assistant and acceptance_audit, with explicit frame ownership in observation",
+      "source_review": "tier-b-contact-review.json"
+    }
+  ],
+  "review_scope": "140 distinct native encoded-master PNGs: root inspected78, acceptance_audit inspected50 complete contact-shot frames, section15_design inspected12 complete B04/B08 boundary frames. No continuous normal-speed playback or listening was performed.",
+  "limitations": [
+    "Fast motion and wipe/iris edges reveal sparse temporal sampling; scoped shot/boundary passes are not a smoothness or overall artistic certificate.",
+    "The original triage warnings remain retained and require their own interpretation; visual observations do not erase numeric contrast warnings."
+  ]
+}

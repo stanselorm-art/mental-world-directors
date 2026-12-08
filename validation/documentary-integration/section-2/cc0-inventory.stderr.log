@@ -1,0 +1,8 @@
+test_all_vendored_audio_has_pinned_bytes_and_license_evidence (test_cc0_inventory.CC0InventoryTests.test_all_vendored_audio_has_pinned_bytes_and_license_evidence) ... ok
+test_core_categories_are_present_and_paper_fallback_is_explicit (test_cc0_inventory.CC0InventoryTests.test_core_categories_are_present_and_paper_fallback_is_explicit) ... ok
+test_operational_inventory_contains_local_audio_and_no_excluded_sources (test_cc0_inventory.CC0InventoryTests.test_operational_inventory_contains_local_audio_and_no_excluded_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.042s
+
+OK

@@ -1,0 +1,91 @@
+{
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "motif": "ownership_stamp",
+  "size": [
+    590,
+    679
+  ],
+  "samples": 48,
+  "denoise": false,
+  "denoise_reason": "Portable CPU route without optional compiled denoiser; final delivery finishing remains in the compositor.",
+  "view_transform": "Standard",
+  "exposure": -1.0,
+  "gamma": 1.0,
+  "lights": [
+    {
+      "name": "key softbox",
+      "type": "AREA",
+      "location": [
+        -4.162499904632568,
+        -4.861249923706055,
+        7.132500171661377
+      ],
+      "target": [
+        0.8374999761581421,
+        0.13875000178813934,
+        0.13249999284744263
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "fill softbox",
+      "type": "AREA",
+      "location": [
+        5.837500095367432,
+        -1.8612500429153442,
+        5.132500171661377
+      ],
+      "target": [
+        0.8374999761581421,
+        0.13875000178813934,
+        0.13249999284744263
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "rim softbox",
+      "type": "AREA",
+      "location": [
+        1.837499976158142,
+        5.138750076293945,
+        6.132500171661377
+      ],
+      "target": [
+        0.8374999761581421,
+        0.13875000178813934,
+        0.13249999284744263
+      ],
+      "parent": "Hero-following light target"
+    }
+  ],
+  "camera_sensor_fit": "VERTICAL",
+  "ortho_scale": 1.6974999904632568,
+  "geometry_fit": "Front orthographic XY extrusion; exact native source bbox, 400 pixels per world unit, no fit margin or projected recentering. Independently animated contact coordinates are preserved.",
+  "source_bbox": [
+    1000,
+    145,
+    1590,
+    824
+  ],
+  "camera_geometry_scope": "pixel_calibrated_front_extrusion",
+  "actor_scope": "Primary foreground hero only; no replacement of independently animated midground mechanisms, parcel, record or imprint planes.",
+  "volume": null,
+  "geometry_objects": 4,
+  "geometry_names": [
+    "stamp foot",
+    "stamp neck",
+    "stamp handle",
+    "stamp cap"
+  ],
+  "light_target": [
+    0.8374999761581421,
+    0.13875000178813934,
+    0.13249999284744263
+  ],
+  "motion_blur_enabled": true,
+  "motion_blur_shutter": 0.5,
+  "motion_scope": "Static 3D plate; actual animated temporal blur is applied by the 2.5D compositor. This setting alone does not prove a moving 3D render.",
+  "dependencies": "Blender and standard library only; system Python prepared the texture image."
+}

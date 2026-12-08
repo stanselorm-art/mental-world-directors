@@ -1,0 +1,123 @@
+{
+  "schema": "mental-world-acceptance-film-parts/1",
+  "source_validation_commit": "beb97dd30be62182eb8fe1a79ec8dd35d1b263d6",
+  "scope": "Lossless byte partitions of the original Section14 encoded movies; no transcoding or new render. Original manifests describe the complete files after restoration.",
+  "part_size_limit_exclusive_bytes": 25165824,
+  "nominal_part_bytes": 8388608,
+  "films": [
+    {
+      "tier": "A",
+      "output": "examples/documentary-grade-demo/acceptance/tier-a/film.mp4",
+      "bytes": 53030352,
+      "sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "parts": [
+        {
+          "index": 1,
+          "path": "parts/tier-a/film.mp4.part-001",
+          "bytes": 8388608,
+          "sha256": "f27dc9eaecb3738bbba3ea2dee80ff3c1b3fed1876a7cf777184863232eeb3e4",
+          "git_blob_sha1": "f08a5862c05dcb556c97a9896d594dbf0ac9b76e"
+        },
+        {
+          "index": 2,
+          "path": "parts/tier-a/film.mp4.part-002",
+          "bytes": 8388608,
+          "sha256": "0eb5622bf65326c7e3f2602d9c86838529e8bbcafdecdabcb98b855f6302f922",
+          "git_blob_sha1": "888a9614b6ffe799cf8eef69ec1c20ed552cc3a5"
+        },
+        {
+          "index": 3,
+          "path": "parts/tier-a/film.mp4.part-003",
+          "bytes": 8388608,
+          "sha256": "56ebfe1928ee78799003fafbb7981c082997696aee55352963fafbc286d286a8",
+          "git_blob_sha1": "10e4c92779ff4979e2e3f758c2c9f1d3f22ce029"
+        },
+        {
+          "index": 4,
+          "path": "parts/tier-a/film.mp4.part-004",
+          "bytes": 8388608,
+          "sha256": "5661411d1d18862111280a745f43bf6936f088e05c2db493c7efcd2bbc3bfb80",
+          "git_blob_sha1": "0ee0ffeac5482f17ed345c8dd681f8c257247e58"
+        },
+        {
+          "index": 5,
+          "path": "parts/tier-a/film.mp4.part-005",
+          "bytes": 8388608,
+          "sha256": "5a316f25bf40788525f9800e49efb198cf816436fe406d9fbac924a0a19fe416",
+          "git_blob_sha1": "e2ad0bb2c0f5c0cf5fdef78c8c804733b689fd03"
+        },
+        {
+          "index": 6,
+          "path": "parts/tier-a/film.mp4.part-006",
+          "bytes": 8388608,
+          "sha256": "87e214aa599e4f56296a622a9801f82b61a55e184e615284e0e4678c9be67b82",
+          "git_blob_sha1": "88b75aa8341ea8eac510084f9f3e025eaf0118db"
+        },
+        {
+          "index": 7,
+          "path": "parts/tier-a/film.mp4.part-007",
+          "bytes": 2698704,
+          "sha256": "4e639b7a196692718b66ce1d20192f6cf609e0737551df2f1be76bc02129474b",
+          "git_blob_sha1": "cf1c132a64126eb18304a8a0d218fb8fede9d2c1"
+        }
+      ]
+    },
+    {
+      "tier": "B",
+      "output": "examples/documentary-grade-demo/acceptance/tier-b/film.mp4",
+      "bytes": 52187371,
+      "sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "parts": [
+        {
+          "index": 1,
+          "path": "parts/tier-b/film.mp4.part-001",
+          "bytes": 8388608,
+          "sha256": "020fbab1c3b48d93c4fd5740ae6d4d50a5c0ec2370516b915b0b153728507920",
+          "git_blob_sha1": "312c8a2d734d906ce9ce3f8d761a37d3cfa420ad"
+        },
+        {
+          "index": 2,
+          "path": "parts/tier-b/film.mp4.part-002",
+          "bytes": 8388608,
+          "sha256": "c89582530806164fbaa4e42369b1d5daa3ddb57ac9609d86171e5cde9923e17b",
+          "git_blob_sha1": "7067c1643719f54234e8dcc09f44adddda64b521"
+        },
+        {
+          "index": 3,
+          "path": "parts/tier-b/film.mp4.part-003",
+          "bytes": 8388608,
+          "sha256": "d59fc562af5407cc4b067fd753a1133e9bc2bca59c32dda3787b2fcedc055348",
+          "git_blob_sha1": "b6e7e13683b2659fb11d18eb0b84ee187d7c0297"
+        },
+        {
+          "index": 4,
+          "path": "parts/tier-b/film.mp4.part-004",
+          "bytes": 8388608,
+          "sha256": "90b581b0bcf6e07977bf6c8a4082b36a0436413eeb8cd46c5faa8947edf154a5",
+          "git_blob_sha1": "d19dea5fcf9378aff25c68c21da5da6593b52a89"
+        },
+        {
+          "index": 5,
+          "path": "parts/tier-b/film.mp4.part-005",
+          "bytes": 8388608,
+          "sha256": "0fa0e4ca5a388f991344eb49a2a4f9268720b017082fe613cf51708503305907",
+          "git_blob_sha1": "c64f28a9d381bc6ef2e9b72445e8f3e1015dab23"
+        },
+        {
+          "index": 6,
+          "path": "parts/tier-b/film.mp4.part-006",
+          "bytes": 8388608,
+          "sha256": "728273aaed0682d5bdd077d526901879ae6bbc85a19e75afb6e897c6143110a3",
+          "git_blob_sha1": "08401331490cb06f62ef9a465bf1b838e993d2ef"
+        },
+        {
+          "index": 7,
+          "path": "parts/tier-b/film.mp4.part-007",
+          "bytes": 1855723,
+          "sha256": "8dd2010ccdc273d86b254cd72531898feb4815d08499fbeb0e0727a3a0def0d7",
+          "git_blob_sha1": "25b8ab83d4efa3ca470347072fd789b587be97c8"
+        }
+      ]
+    }
+  ]
+}

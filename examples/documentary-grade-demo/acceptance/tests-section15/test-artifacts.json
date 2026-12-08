@@ -1,0 +1,126 @@
+{
+  "schema": "mental-world-section15-test-artifacts/1",
+  "created_utc": "2026-12-06T21:50:26.658723+00:00",
+  "scope": "Exact Section15 complete regression logs, IDs, outcomes, immutable source evidence and independent review. This inventory excludes itself.",
+  "files": [
+    {
+      "path": "SUMMARY.md",
+      "sha256": "8eaaefd437798c777b9c0f197f4de7c4cf1d5ed774141a2503feccc347f54845",
+      "bytes": 1752
+    },
+    {
+      "path": "choreography.log",
+      "sha256": "c0f9c76dcc945edaf6349ae2b11873437a70383c97ebed89d73a7ddeb8090066",
+      "bytes": 5796
+    },
+    {
+      "path": "commands.json",
+      "sha256": "9aa769e5e637b552b7ad5873461643a61c362cc84c947fec3d2537f43e804874",
+      "bytes": 2886
+    },
+    {
+      "path": "flyer-brand-engine.log",
+      "sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "bytes": 641
+    },
+    {
+      "path": "flyer-skill-metadata.log",
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "bytes": 16
+    },
+    {
+      "path": "flyer-unittest-results.json",
+      "sha256": "bcab8f995d198d49e441180131a1761bcf8ebff4c06f15d08d4ea4f5741971c6",
+      "bytes": 4059
+    },
+    {
+      "path": "flyer-unittest-selection.json",
+      "sha256": "a2c08507f7c0c6f1ba16a4ffb8d2ffe4b556f6da9b2a71d226e1b18e4071b61e",
+      "bytes": 2325
+    },
+    {
+      "path": "flyer-unittest.log",
+      "sha256": "3227741d31cab38126ea585c1d100be65c3ecfa022d6959ad111c014208df50e",
+      "bytes": 3724
+    },
+    {
+      "path": "independent-audit.json",
+      "sha256": "d96d1be47020d140f3683e026c509f80e5fa48e2b325e982190946472ae0b21d",
+      "bytes": 1075
+    },
+    {
+      "path": "motion-brand-engine.log",
+      "sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+      "bytes": 641
+    },
+    {
+      "path": "motion-skill-metadata.log",
+      "sha256": "db349825903d66adffea3ecf1bd8e1803043e8a71cf1a051235dabc5371f5bb0",
+      "bytes": 16
+    },
+    {
+      "path": "motion-unittest-results.json",
+      "sha256": "d9b8503078a9c4a5299957f8cd185119280beb1be89c64e965d4af055156f625",
+      "bytes": 61676
+    },
+    {
+      "path": "motion-unittest-selection.json",
+      "sha256": "03e5e09f510f2656df02b0f328068b19b2517dc543170079b3397be4683992a4",
+      "bytes": 35184
+    },
+    {
+      "path": "motion-unittest.log",
+      "sha256": "582fc9394a7c51c3a24d608e8be89217d81348c0e91eec3ed9d249993aa80d97",
+      "bytes": 56085
+    },
+    {
+      "path": "offline-harness-results.json",
+      "sha256": "fc5c09879d5a25673c695630c038ef1eef632f628ce0021d2f888828f1b1d5d1",
+      "bytes": 1016
+    },
+    {
+      "path": "offline-harness-selection.json",
+      "sha256": "9a3955b3d817b29f74caf4fd446ab10b2f60534397091251e9cce032e2a8eb67",
+      "bytes": 522
+    },
+    {
+      "path": "offline-harness.log",
+      "sha256": "1bb1bc3bd654e6868546060556f68a7463c2cc46365d64a4eb4b477126daad73",
+      "bytes": 814
+    },
+    {
+      "path": "progress.json",
+      "sha256": "d1880e765434fa987e893eb0fa67e7340c6c4d30eb0016a0959f4266a3ccef9c",
+      "bytes": 100518
+    },
+    {
+      "path": "results.json",
+      "sha256": "5ee8c19b72c5234bc629eb53d676a76d0006e12afaacb7d0bc2285a08dd69140",
+      "bytes": 100889
+    },
+    {
+      "path": "run_section15_regression.py",
+      "sha256": "f1a6bdae385bbc6931820ac3d7decf1864d23fdcb4bd2f5769b755c0d1656d21",
+      "bytes": 13478
+    },
+    {
+      "path": "source-snapshot.json",
+      "sha256": "882b5f07b04424b3e8bf4095558283471d0eceec076f838bc4090f455e55243a",
+      "bytes": 28237
+    },
+    {
+      "path": "source-verification.json",
+      "sha256": "f06d8dc7d6ad25edb14cddc583c389a802e9ce51be51643069a65f64beb55c40",
+      "bytes": 302
+    },
+    {
+      "path": "timing.log",
+      "sha256": "e5646c348ed4e9550e5d8a8055aba2aeb986e39327bbb1071f7bc27f2a4a6131",
+      "bytes": 6591
+    }
+  ],
+  "total_bytes": 428243,
+  "total_tests_and_checks_passed": 529,
+  "metadata_checks_passed": 2,
+  "quality_pass": null
+}

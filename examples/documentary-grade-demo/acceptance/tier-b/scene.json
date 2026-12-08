@@ -1,0 +1,2695 @@
+{
+  "schema": "mental-world-compositor/1",
+  "width": 1920,
+  "height": 1080,
+  "fps": "24",
+  "total_frames": 349,
+  "seed": 713031,
+  "background": "#192c35",
+  "brand_colors": [
+    "#192c35",
+    "#ece2d0",
+    "#d6a15f",
+    "#78969c"
+  ],
+  "purpose": "Original fictional Northline production demo; local authored identity, measured voice and synthetic word timings.",
+  "motion_blur": {
+    "subframes": 3,
+    "shutter": 0.5
+  },
+  "finishing": {
+    "grade": {
+      "saturation": 1
+    },
+    "bloom": {
+      "threshold": 0.84,
+      "radius": 7,
+      "strength": 0.055
+    },
+    "halation": {
+      "radius": 6,
+      "strength": 0.022,
+      "color": "#d6a15f"
+    },
+    "vignette": {
+      "strength": 0.12,
+      "roundness": 1.6
+    },
+    "grain": {
+      "strength": 0.008,
+      "size": 1,
+      "luminance_weight": 0.7
+    },
+    "aberration_px": 0,
+    "sharpen": {
+      "radius": 0.65,
+      "percent": 12,
+      "threshold": 2
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start_frame": 0,
+      "end_frame": 27,
+      "hero_layer": "hero_S01",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": -3,
+            "x": -6,
+            "y": -2,
+            "zoom": 1
+          },
+          {
+            "frame": 30,
+            "x": 6,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S01",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S01-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S01",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S01-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 3,
+              "x": 934.0,
+              "y": 550.0,
+              "scale": 1.0
+            },
+            {
+              "frame": 12,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 1.0,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S01",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S01-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 3,
+              "x": 967.0,
+              "y": 535.5,
+              "scale": 0.5
+            },
+            {
+              "frame": 12,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S01",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            710,
+            250
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 180,
+          "text": "delay",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "delay",
+              "start_frame": 14,
+              "end_frame": 22
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": -1,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 0,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 23,
+              "opacity": 1
+            },
+            {
+              "frame": 24,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 715.0,
+          "y": 657.5,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S01",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713831,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension.",
+        "foreground": "delay: A giant clock is cropped by the top, right and lower edges; the single word sits low left against dark paper.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S02",
+      "start_frame": 27,
+      "end_frame": 49,
+      "hero_layer": "hero_S02",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 24,
+            "x": 6,
+            "y": -2,
+            "zoom": 1
+          },
+          {
+            "frame": 52,
+            "x": -6,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S02",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S02-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S02",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S02-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 30,
+              "x": 805.0,
+              "y": 620.0,
+              "scale": 1.0
+            },
+            {
+              "frame": 39,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 1.0,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S02",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S02-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 30,
+              "x": 1007.5,
+              "y": 507.5,
+              "scale": 0.5
+            },
+            {
+              "frame": 39,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S02",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            760,
+            240
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 172,
+          "text": "system",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "system",
+              "start_frame": 32,
+              "end_frame": 46
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 29,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 30,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 45,
+              "opacity": 1
+            },
+            {
+              "frame": 46,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 1185.0,
+          "y": 705.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S02",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713832,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The separated components spread along their shared shaft and settle into an intelligible system.",
+        "foreground": "system: A large lower-left gear balances a lower-right keyword in clear negative space, with smaller exploded parts receding along a rising shaft.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S03",
+      "start_frame": 49,
+      "end_frame": 87,
+      "hero_layer": "hero_S03",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 46,
+            "x": -6,
+            "y": -2,
+            "zoom": 1
+          },
+          {
+            "frame": 90,
+            "x": 6,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S03",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S03-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S03",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S03-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 52,
+              "x": 1140.0,
+              "y": 490.0,
+              "scale": 1.0
+            },
+            {
+              "frame": 61,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 1.0,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S03",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S03-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 52,
+              "x": 967.0,
+              "y": 535.5,
+              "scale": 0.5
+            },
+            {
+              "frame": 61,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S03",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            800,
+            220
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 132,
+          "text": "Northline",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "Northline",
+              "start_frame": 53,
+              "end_frame": 72
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 51,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 52,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 83,
+              "opacity": 1
+            },
+            {
+              "frame": 84,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 1190.0,
+          "y": 420.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S03",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713833,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "Order cards advance down the intake strip toward the receiving opening.",
+        "foreground": "Northline: A low isometric workshop fills the left and bottom; an order-loading strip arrives from the right, below the Northline wordmark.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S04",
+      "start_frame": 87,
+      "end_frame": 115,
+      "hero_layer": "hero_S04",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 84,
+            "x": 6,
+            "y": -2,
+            "zoom": 1
+          },
+          {
+            "frame": 118,
+            "x": -6,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S04",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S04-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S04",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S04-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 90,
+              "x": 934.0,
+              "y": 550.0,
+              "scale": 1.0
+            },
+            {
+              "frame": 99,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 1.0,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S04",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S04-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 90,
+              "x": 735.0,
+              "y": 610.0,
+              "scale": 0.5
+            },
+            {
+              "frame": 99,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S04",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            560,
+            385
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 150,
+          "text": "seven\ndesks",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "seven",
+              "start_frame": 93,
+              "end_frame": 101
+            },
+            {
+              "text": "desks",
+              "start_frame": 101,
+              "end_frame": 111
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 89,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 90,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 111,
+              "opacity": 1
+            },
+            {
+              "frame": 112,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 675.0,
+          "y": 441.25,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S04",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713834,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The packet travels above the seven desk islands and settles near the last handoff.",
+        "foreground": "seven desks: Seven small physical desks form a zigzag across the lower right; a large paper packet and tall left copy reveal the cost of the handoffs.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S05",
+      "start_frame": 115,
+      "end_frame": 149,
+      "hero_layer": "hero_S05",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 112,
+            "x": -6,
+            "y": -2,
+            "zoom": 1
+          },
+          {
+            "frame": 152,
+            "x": 6,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S05",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S05-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S05",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S05-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 118,
+              "x": 934.0,
+              "y": 550.0,
+              "scale": 1.0
+            },
+            {
+              "frame": 127,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 1.0,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S05",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S05-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 118,
+              "x": 967.0,
+              "y": 535.5,
+              "scale": 0.5
+            },
+            {
+              "frame": 127,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "arrival_S05",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S05-arrival.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 118,
+              "x": 725.0,
+              "y": 610.0,
+              "scale": 0.5
+            },
+            {
+              "frame": 127,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S05",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1000,
+            210
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 145,
+          "text": "workshop",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "workshop",
+              "start_frame": 131,
+              "end_frame": 146
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 117,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 118,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 145,
+              "opacity": 1
+            },
+            {
+              "frame": 146,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 775.0,
+          "y": 440.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S05",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713835,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        },
+        {
+          "id": "incoming_jamb_S05",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            130,
+            1240
+          ],
+          "primitives": [
+            {
+              "shape": "rectangle",
+              "box": [
+                0,
+                0,
+                130,
+                1240
+              ],
+              "fill": "#d6a15f"
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 713931
+          },
+          "keyframes": [
+            {
+              "frame": 112,
+              "x": -250,
+              "y": 540
+            },
+            {
+              "frame": 118,
+              "x": 1865,
+              "y": 540,
+              "easing": "linear"
+            },
+            {
+              "frame": 149,
+              "x": 1865,
+              "y": 540
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The last stretch of route meets the workshop threshold and settles there.",
+        "foreground": "workshop: A steep diagonal route reaches a tall lit workshop at the far right; the destination keyword sits to the left in open space.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S06",
+      "start_frame": 149,
+      "end_frame": 171,
+      "hero_layer": "hero_S06",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 146,
+            "x": 6,
+            "y": -2,
+            "zoom": 1
+          },
+          {
+            "frame": 174,
+            "x": -6,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S06",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S06-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S06",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S06-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 152,
+              "x": 934.0,
+              "y": 550.0,
+              "scale": 1.0
+            },
+            {
+              "frame": 161,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 1.0,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S06",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S06-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 152,
+              "x": 967.0,
+              "y": 535.5,
+              "scale": 0.5
+            },
+            {
+              "frame": 161,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S06",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            590,
+            200
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 112,
+          "text": "missing",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "missing",
+              "start_frame": 153,
+              "end_frame": 162
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 151,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 152,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 167,
+              "opacity": 1
+            },
+            {
+              "frame": 168,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 1262.5,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S06",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713836,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The folder opens away from the stack, exposing an empty slot instead of an expected note.",
+        "foreground": "missing: A cropped, off-axis paper folder exposes a large empty note-shaped aperture; a small right-hand keyword names the absence.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S07",
+      "start_frame": 171,
+      "end_frame": 197,
+      "hero_layer": "hero_S07",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 168,
+            "x": -6,
+            "y": -2,
+            "zoom": 1
+          },
+          {
+            "frame": 200,
+            "x": 6,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S07",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S07-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S07",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S07-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 174,
+              "x": 934.0,
+              "y": 540.0,
+              "scale": 1.0
+            },
+            {
+              "frame": 178,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 1.0,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S07",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S07-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 168,
+              "x": 960,
+              "y": 540,
+              "scale": 0.5
+            },
+            {
+              "frame": 200,
+              "x": 960,
+              "y": 540,
+              "scale": 0.5
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "parcel_S07",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S07-parcel.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 174,
+              "x": 915.0,
+              "y": 540.0,
+              "scale": 0.5
+            },
+            {
+              "frame": 178,
+              "x": 970.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S07",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            800,
+            250
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 172,
+          "text": "line",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "line",
+              "start_frame": 185,
+              "end_frame": 194
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 173,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 174,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 193,
+              "opacity": 1
+            },
+            {
+              "frame": 194,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 767.5,
+          "y": 442.5,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S07",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713837,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible.",
+        "foreground": "line: A broad low conveyor runs into a tall right-hand stop gate; one parcel physically reaches that gate while the restrained copy sits above the belt.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S08",
+      "start_frame": 197,
+      "end_frame": 234,
+      "hero_layer": "hero_S08",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 194,
+            "x": -5,
+            "y": -2,
+            "zoom": 1.006
+          },
+          {
+            "frame": 226,
+            "x": 0,
+            "y": 0,
+            "zoom": 1
+          },
+          {
+            "frame": 237,
+            "x": 0,
+            "y": 0,
+            "zoom": 1
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S08",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S08-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S08",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S08-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 200,
+              "x": 825.0,
+              "y": 648.0,
+              "scale": 1.0
+            },
+            {
+              "frame": 225,
+              "x": 960.0,
+              "y": 680.0,
+              "scale": 1.0,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S08",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S08-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 194,
+              "x": 960,
+              "y": 540,
+              "scale": 0.5
+            },
+            {
+              "frame": 237,
+              "x": 960,
+              "y": 540,
+              "scale": 0.5
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S08",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            950,
+            230
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 154,
+          "text": "replaced",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "replaced",
+              "start_frame": 211,
+              "end_frame": 224
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 199,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 200,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 233,
+              "opacity": 1
+            },
+            {
+              "frame": 234,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 770.0,
+          "y": 365.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S08",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713838,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The old handoff cards converge toward the one stable record.",
+        "foreground": "replaced: An inward cascade of five handoff cards crowds the left; one tall record is held at the right.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S09",
+      "start_frame": 234,
+      "end_frame": 275,
+      "hero_layer": "hero_S09",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 231,
+            "x": 0,
+            "y": 0,
+            "zoom": 1
+          },
+          {
+            "frame": 242,
+            "x": 0,
+            "y": 0,
+            "zoom": 1
+          },
+          {
+            "frame": 278,
+            "x": 5,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S09",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S09-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S09",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S09-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 234,
+              "x": 1000,
+              "y": 540,
+              "opacity": 0.25
+            },
+            {
+              "frame": 249,
+              "x": 960,
+              "y": 540,
+              "opacity": 1,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S09",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S09-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 231,
+              "x": 960,
+              "y": 540,
+              "scale": 0.5
+            },
+            {
+              "frame": 278,
+              "x": 960,
+              "y": 540,
+              "scale": 0.5
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S09",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            810,
+            390
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 151,
+          "text": "shared\nrecord",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "shared",
+              "start_frame": 251,
+              "end_frame": 259
+            },
+            {
+              "text": "record",
+              "start_frame": 259,
+              "end_frame": 272
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 233,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 234,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 271,
+              "opacity": 1
+            },
+            {
+              "frame": 272,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 725.0,
+          "y": 577.5,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S09",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713839,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "New shared connections extend from the stable record to the separated stations and settle.",
+        "foreground": "shared record: A single right-hand record radiates connections to four separated workstations, freeing a large left reading space.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S10",
+      "start_frame": 275,
+      "end_frame": 298,
+      "hero_layer": "hero_S10",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 272,
+            "x": 6,
+            "y": -2,
+            "zoom": 1
+          },
+          {
+            "frame": 301,
+            "x": -6,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S10",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S10-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S10",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S10-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 278,
+              "x": 934.0,
+              "y": 550.0,
+              "scale": 1.0
+            },
+            {
+              "frame": 287,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 1.0,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S10",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S10-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 278,
+              "x": 967.0,
+              "y": 535.5,
+              "scale": 0.5
+            },
+            {
+              "frame": 287,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S10",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            680,
+            230
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 160,
+          "text": "Fewer",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "Fewer",
+              "start_frame": 278,
+              "end_frame": 284
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 277,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 278,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 294,
+              "opacity": 1
+            },
+            {
+              "frame": 295,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 1185.0,
+          "y": 407.5,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S10",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713840,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The short direct route advances across the old zigzag and settles as the dominant path.",
+        "foreground": "Fewer: A long low folded-paper arrow replaces the tall zigzag; the keyword occupies the quiet upper-right field.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S11",
+      "start_frame": 298,
+      "end_frame": 322,
+      "hero_layer": "hero_S11",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 295,
+            "x": -6,
+            "y": -2,
+            "zoom": 1
+          },
+          {
+            "frame": 325,
+            "x": 6,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S11",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S11-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S11",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S11-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 295,
+              "x": 960,
+              "y": 540
+            },
+            {
+              "frame": 325,
+              "x": 960,
+              "y": 540
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S11",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S11-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 301,
+              "x": 960,
+              "y": 500,
+              "scale": 0.5
+            },
+            {
+              "frame": 305,
+              "x": 960,
+              "y": 565,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            },
+            {
+              "frame": 309,
+              "x": 960,
+              "y": 520,
+              "scale": 0.5,
+              "easing": "ease_out_cubic"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "imprint_S11",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S11-imprint.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 306,
+              "opacity": 0
+            },
+            {
+              "frame": 307,
+              "opacity": 1,
+              "easing": "ease_out_cubic"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "copy_S11",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            970,
+            215
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 142,
+          "text": "ownership",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "ownership",
+              "start_frame": 306,
+              "end_frame": 319
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 300,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 301,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 318,
+              "opacity": 1
+            },
+            {
+              "frame": 319,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 767.5,
+          "y": 426.25,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S11",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713841,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold.",
+        "foreground": "ownership: A giant stamp hangs over a low right-hand record; one large left headline names ownership while the imprint appears only after contact.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    },
+    {
+      "id": "S12",
+      "start_frame": 322,
+      "end_frame": 349,
+      "hero_layer": "hero_S12",
+      "camera": {
+        "focal_length": 1200,
+        "easing": "ease_in_out_quint",
+        "keyframes": [
+          {
+            "frame": 319,
+            "x": 6,
+            "y": -2,
+            "zoom": 1
+          },
+          {
+            "frame": 352,
+            "x": -6,
+            "y": 2,
+            "zoom": 1.008
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world_S12",
+          "role": "background",
+          "kind": "image",
+          "path": "assets/demo-art/S12-background.png",
+          "size": [
+            2112,
+            1188
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism_S12",
+          "role": "midground",
+          "kind": "image",
+          "path": "assets/demo-art/S12-midground.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 325,
+              "x": 934.0,
+              "y": 550.0,
+              "scale": 1.0
+            },
+            {
+              "frame": 336,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 1.0,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        },
+        {
+          "id": "hero_S12",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S12-hero.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 325,
+              "x": 967.0,
+              "y": 535.5,
+              "scale": 0.5
+            },
+            {
+              "frame": 336,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "parcel_S12",
+          "role": "foreground",
+          "kind": "image",
+          "path": "assets/demo-art/S12-parcel.png",
+          "size": [
+            1920,
+            1080
+          ],
+          "keyframes": [
+            {
+              "frame": 325,
+              "x": 735.0,
+              "y": 635.0,
+              "scale": 0.5
+            },
+            {
+              "frame": 336,
+              "x": 960.0,
+              "y": 540.0,
+              "scale": 0.5,
+              "easing": "ease_in_out_quint"
+            }
+          ],
+          "x": 960.0,
+          "y": 540.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "copy_S12",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            980,
+            250
+          ],
+          "font": "assets/demo-art/DejaVuSerif-Bold.ttf",
+          "font_size": 186,
+          "text": "moving",
+          "color": "#ece2d0",
+          "padding": 8,
+          "align": "left",
+          "vertical_align": "middle",
+          "tracking": -0.5,
+          "line_spacing": 1.01,
+          "wrap": false,
+          "words": [
+            {
+              "text": "moving",
+              "start_frame": 329,
+              "end_frame": 337
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 7
+          },
+          "keyframes": [
+            {
+              "frame": 324,
+              "opacity": 0,
+              "easing": "hold"
+            },
+            {
+              "frame": 325,
+              "opacity": 1,
+              "easing": "hold"
+            },
+            {
+              "frame": 348,
+              "opacity": 1
+            },
+            {
+              "frame": 349,
+              "opacity": 0,
+              "easing": "hold"
+            }
+          ],
+          "x": 785.0,
+          "y": 485.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "air_S12",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 713842,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.12,
+            "count": 22,
+            "radius": 1.4,
+            "velocity": [
+              0.07,
+              -0.1
+            ]
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ],
+      "meaning": {
+        "background": "The Northline paper workshop/archive expresses the organization as a material information system.",
+        "midground": "The packet moves along the reopened route into the portal, then the clear path holds through the end.",
+        "foreground": "moving: An open paper portal rises on the right; a working gear and routed packet advance toward its bright opening while the final word sits left.",
+        "atmosphere": "Sparse drifting paper dust and film grain give the shared workshop a coherent air and surface."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      }
+    }
+  ],
+  "transitions": [
+    {
+      "from": "S01",
+      "to": "S02",
+      "type": "iris",
+      "start_frame": 24,
+      "cut_frame": 27,
+      "end_frame": 30,
+      "field": "#192c35",
+      "direction": "right",
+      "anchor": [
+        0.755,
+        0.515
+      ]
+    },
+    {
+      "from": "S02",
+      "to": "S03",
+      "type": "dissolve",
+      "start_frame": 46,
+      "cut_frame": 49,
+      "end_frame": 52,
+      "field": "#192c35",
+      "direction": "right",
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "from": "S03",
+      "to": "S04",
+      "type": "wipe",
+      "start_frame": 84,
+      "cut_frame": 87,
+      "end_frame": 90,
+      "field": "#192c35",
+      "direction": "right",
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "from": "S04",
+      "to": "S05",
+      "type": "passing",
+      "start_frame": 112,
+      "cut_frame": 115,
+      "end_frame": 118,
+      "field": "#192c35",
+      "direction": "right",
+      "anchor": [
+        0.5,
+        0.5
+      ],
+      "passing_layer": "incoming_jamb_S05"
+    },
+    {
+      "from": "S05",
+      "to": "S06",
+      "type": "fade",
+      "start_frame": 146,
+      "cut_frame": 149,
+      "end_frame": 152,
+      "field": "#192c35",
+      "direction": "right",
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "from": "S06",
+      "to": "S07",
+      "type": "wipe",
+      "start_frame": 168,
+      "cut_frame": 171,
+      "end_frame": 174,
+      "field": "#192c35",
+      "direction": "right",
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "from": "S07",
+      "to": "S08",
+      "type": "dissolve",
+      "start_frame": 194,
+      "cut_frame": 197,
+      "end_frame": 200,
+      "field": "#192c35",
+      "direction": "right",
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "from": "S08",
+      "to": "S09",
+      "type": "foreground_match_cut",
+      "start_frame": 234,
+      "cut_frame": 234,
+      "end_frame": 234,
+      "field": "#192c35",
+      "direction": "right",
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "from": "S09",
+      "to": "S10",
+      "type": "wipe",
+      "start_frame": 272,
+      "cut_frame": 275,
+      "end_frame": 278,
+      "field": "#192c35",
+      "direction": "down",
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "from": "S10",
+      "to": "S11",
+      "type": "dissolve",
+      "start_frame": 295,
+      "cut_frame": 298,
+      "end_frame": 301,
+      "field": "#192c35",
+      "direction": "right",
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "from": "S11",
+      "to": "S12",
+      "type": "wipe",
+      "start_frame": 319,
+      "cut_frame": 322,
+      "end_frame": 325,
+      "field": "#192c35",
+      "direction": "right",
+      "anchor": [
+        0.5,
+        0.5
+      ]
+    }
+  ]
+}

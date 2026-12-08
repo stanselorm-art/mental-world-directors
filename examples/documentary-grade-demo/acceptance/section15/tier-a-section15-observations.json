@@ -1,0 +1,217 @@
+{
+  "schema": "mental-world-section15-observed-positions/1",
+  "movie_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+  "reviewer": "/root/section15_design (assistant native-frame visual inspection)",
+  "inspection_method": "Assistant visual inspection of all actual full-resolution extracted PNGs 111–118 and 232–235; colour measurements of manually identified features from those exact PNGs. No playback or listening claim.",
+  "measurement_script": {
+    "path": "/workspace/scratch/96206dc4d584/acceptance/record_section15_observations.py",
+    "sha256": "7317ab4a7d5a5f1859f92c362e78bbc5c87914f3b9fa26e2f9819d434ab61140"
+  },
+  "match_cut_anchors": [
+    {
+      "id": "B08-observed-record-anchor",
+      "boundary_id": "B08",
+      "anchor_description": "Visually identified gold rectangular plaque on the lower right of the ivory ring-bound record; centre estimated from the colour-selected area in the actual final native PNG inside a manually selected feature ROI. Positions are measured independently on frames 233 and 234, not copied from planned handoff coordinates.",
+      "outgoing": {
+        "frame": 233,
+        "position": [
+          1454.21238,
+          725.419691
+        ]
+      },
+      "incoming": {
+        "frame": 234,
+        "position": [
+          1454.215676,
+          725.407891
+        ]
+      }
+    }
+  ],
+  "passing_motion": [
+    {
+      "id": "B04-observed-incoming-jamb",
+      "boundary_id": "B04",
+      "anchor_description": "Centre of the visually identified narrow brightest gold jamb trim at native y=50, measured from actual PNG colour extents. Only the observed interval 113–118 inclusive is declared; no unseen handle motion is asserted.",
+      "element_id": "incoming_jamb_S05",
+      "owner": "S05",
+      "motion_start_frame": 113,
+      "motion_end_frame": 119,
+      "visible_start_frame": 113,
+      "visible_end_frame": 119,
+      "samples": [
+        {
+          "frame": 113,
+          "position": [
+            107.5,
+            50
+          ]
+        },
+        {
+          "frame": 114,
+          "position": [
+            461.0,
+            50
+          ]
+        },
+        {
+          "frame": 115,
+          "position": [
+            813.0,
+            50
+          ]
+        },
+        {
+          "frame": 116,
+          "position": [
+            1165.5,
+            50
+          ]
+        },
+        {
+          "frame": 117,
+          "position": [
+            1518.0,
+            50
+          ]
+        }
+      ]
+    }
+  ],
+  "measurement_details": [
+    {
+      "frame": 113,
+      "kind": "passing_jamb_trim",
+      "native_row": 50,
+      "search_x_inclusive": [
+        68,
+        148
+      ],
+      "qualified_x_extent_inclusive": [
+        102,
+        113
+      ],
+      "qualified_pixels": 10,
+      "position": [
+        107.5,
+        50
+      ]
+    },
+    {
+      "frame": 114,
+      "kind": "passing_jamb_trim",
+      "native_row": 50,
+      "search_x_inclusive": [
+        420,
+        500
+      ],
+      "qualified_x_extent_inclusive": [
+        456,
+        466
+      ],
+      "qualified_pixels": 11,
+      "position": [
+        461.0,
+        50
+      ]
+    },
+    {
+      "frame": 115,
+      "kind": "passing_jamb_trim",
+      "native_row": 50,
+      "search_x_inclusive": [
+        773,
+        853
+      ],
+      "qualified_x_extent_inclusive": [
+        807,
+        819
+      ],
+      "qualified_pixels": 13,
+      "position": [
+        813.0,
+        50
+      ]
+    },
+    {
+      "frame": 116,
+      "kind": "passing_jamb_trim",
+      "native_row": 50,
+      "search_x_inclusive": [
+        1126,
+        1206
+      ],
+      "qualified_x_extent_inclusive": [
+        1160,
+        1171
+      ],
+      "qualified_pixels": 12,
+      "position": [
+        1165.5,
+        50
+      ]
+    },
+    {
+      "frame": 117,
+      "kind": "passing_jamb_trim",
+      "native_row": 50,
+      "search_x_inclusive": [
+        1478,
+        1558
+      ],
+      "qualified_x_extent_inclusive": [
+        1512,
+        1524
+      ],
+      "qualified_pixels": 13,
+      "position": [
+        1518.0,
+        50
+      ]
+    },
+    {
+      "frame": 233,
+      "kind": "match_cut_record_feature",
+      "feature": "gold rectangular plaque on the lower right of the ivory ring-bound record",
+      "roi_xyxy_half_open": [
+        1380,
+        680,
+        1530,
+        770
+      ],
+      "qualified_pixels": 3748,
+      "qualified_bbox_inclusive": [
+        1396,
+        697,
+        1513,
+        753
+      ],
+      "position": [
+        1454.21238,
+        725.419691
+      ]
+    },
+    {
+      "frame": 234,
+      "kind": "match_cut_record_feature",
+      "feature": "gold rectangular plaque on the lower right of the ivory ring-bound record",
+      "roi_xyxy_half_open": [
+        1380,
+        680,
+        1530,
+        770
+      ],
+      "qualified_pixels": 3751,
+      "qualified_bbox_inclusive": [
+        1396,
+        697,
+        1513,
+        753
+      ],
+      "position": [
+        1454.215676,
+        725.407891
+      ]
+    }
+  ]
+}

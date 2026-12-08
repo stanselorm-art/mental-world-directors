@@ -1,0 +1,142 @@
+{
+  "schema": "documentary-brand-kit/1",
+  "fictional": true,
+  "brand_role": "creator",
+  "subject": "Aster Relay, a fictional delivery company in an original demonstration story",
+  "name": "Northvale",
+  "description": "Fictional heritage banking brand. Deliberate, reassuring, archival and precise.",
+  "archetypes": [
+    "Ruler",
+    "Sage",
+    "Caregiver"
+  ],
+  "worlds": [
+    "Neutral"
+  ],
+  "palette": {
+    "base": "#0C2923",
+    "ink": "#F5EDD5",
+    "primary_accent": "#C7A55B",
+    "secondary_accent": "#AAB59B",
+    "warning": "#AF5D4B",
+    "paper": "#EBDFC4",
+    "paper_ink": "#183A30",
+    "accent_ink": "#0C2923"
+  },
+  "fonts": {
+    "display": "yrsa-bold",
+    "text": "lato-regular",
+    "numerals": "yrsa-bold"
+  },
+  "textures": {
+    "paper_kind": "parchment",
+    "surface": "velvet",
+    "edge": "clean",
+    "grain_character": "fine",
+    "strength": 0.035
+  },
+  "finishing": {
+    "bloom": {
+      "threshold": 0.86,
+      "radius": 6,
+      "strength": 0.04
+    },
+    "halation": {
+      "radius": 6,
+      "strength": 0.025,
+      "color": "#C7A55B"
+    },
+    "vignette": {
+      "strength": 0.14,
+      "roundness": 1.5
+    },
+    "grain": {
+      "strength": 0.006,
+      "size": 0.8,
+      "luminance_weight": 0.7
+    },
+    "aberration_px": 0,
+    "light_leak": null,
+    "dust": null,
+    "scratches": null
+  },
+  "motion": {
+    "easing": "ease_in_out_quint",
+    "overshoot": 0,
+    "speed": 0.75,
+    "highlight_style": "swipe",
+    "transition_seconds": 0.5
+  },
+  "transition_preferences": [
+    "dissolve",
+    "foreground_match_cut",
+    "fade"
+  ],
+  "component_skin": {
+    "corner_radius": 3,
+    "line_width": 2,
+    "padding": 28,
+    "tracking": 1,
+    "line_spacing": 1.2,
+    "icon_style": "line",
+    "shadow_opacity": 0.22
+  },
+  "sound": {
+    "genre": "chamber documentary score",
+    "instruments": [
+      "bowed strings",
+      "felt piano",
+      "wood percussion"
+    ],
+    "timbre": "organic",
+    "reverb_space": "small hall",
+    "bpm": 100,
+    "voice_gain_db": 0,
+    "music_gain_db": -17,
+    "sfx_gain_db": -5,
+    "ambience_gain_db": -24,
+    "sfx_brightness": 0.3,
+    "sfx_pitch": 0.85,
+    "reverb_delay_ms": 74,
+    "reverb_decay": 0.22,
+    "score_density": 0.35,
+    "sting_notes": [
+      0,
+      7,
+      12,
+      4
+    ],
+    "rhythm_division": 1,
+    "sfx_parameters": {
+      "paper_rustle": {
+        "brightness": 0.35
+      },
+      "mechanical_click": {
+        "frequency": 1200
+      }
+    }
+  },
+  "thumbnail": {
+    "background_role": "base",
+    "text_role": "ink",
+    "accent_role": "primary_accent",
+    "hero_treatment": "paper_object",
+    "max_words": 4,
+    "display_weight": "heavy"
+  },
+  "grade_options": {
+    "strength": 0.22,
+    "contrast": 1.025,
+    "gamma": 1,
+    "saturation": 0.97,
+    "shadow_strength": 0.018,
+    "highlight_strength": 0.018,
+    "lut_size": 17
+  },
+  "logo": {
+    "path": "logo.svg",
+    "license": "LicenseRef-Original-Project",
+    "license_path": "NOTICE.txt",
+    "source": "Original procedural vector authored for this fictional repository demonstration; no external mark or artwork used"
+  }
+}

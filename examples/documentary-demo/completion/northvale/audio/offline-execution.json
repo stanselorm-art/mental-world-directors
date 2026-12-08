@@ -1,0 +1,107 @@
+{
+  "schema": "documentary-audio-offline-execution/1",
+  "status": "scope_completed",
+  "repository": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes",
+  "project": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final",
+  "arguments": [
+    "--project",
+    "/workspace/scratch/88533087315f/documentary-final/projects/northvale-final",
+    "--out",
+    "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-final-audio-review",
+    "--ffmpeg",
+    "/usr/bin/ffmpeg"
+  ],
+  "sources": [
+    {
+      "path": "/workspace/scratch/88533087315f/run_verify_audio_offline.py",
+      "sha256": "fb33ec08edc2e01bd0652a0db11a699ff77400016019a6e42f15978ba79451e1"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/examples/documentary-demo/run_offline.py",
+      "sha256": "ba430a1177624a7a8134738d240ac76398dc997f4d2f24866ea14f4fc6485481"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/tools/run_offline_acceptance.py",
+      "sha256": "9d2afad2a8177445f7f84917057a07604fa8944bd87e93d07e18254224c3c4c2"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/examples/documentary-demo/verify_audio.py",
+      "sha256": "2e09146d53eface50406696b93e3346102fb146551c71cc478fb99cbfcb3f7f2"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-copy-fixes/examples/documentary-demo/export_demo.py",
+      "sha256": "960f39d748924d5eef83029babe63738477e4e2d8bb144316065685f08f4137a"
+    }
+  ],
+  "state_sha256_before": "f52ece50ce2961edc4a38ab71c080c0dc7f56fbdc2b466fced3c08e4ce4c2ded",
+  "allowed_executables": [
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+      "sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5"
+    },
+    {
+      "path": "/usr/bin/ffmpeg",
+      "sha256": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a"
+    },
+    {
+      "path": "/usr/bin/ffprobe",
+      "sha256": "cefc5f81c0b18429cdbf8fa5a89e1e9c759235e10f93f9b329ff1b2fdff26f46"
+    }
+  ],
+  "scope": "Existing verify_audio.main runs unchanged under existing inherited kernel network denial. Actual encoded loudness, stem replay and provenance measurements only; no listening assessment or artistic approval.",
+  "limit": "The existing sandbox and local runtime are used; this is not an independent workstation test.",
+  "network_restriction": {
+    "mechanism": "libseccomp native syscall filter",
+    "library": "libseccomp.so.2",
+    "denied_syscalls": [
+      "socket",
+      "socketpair",
+      "connect",
+      "bind",
+      "listen",
+      "accept",
+      "accept4",
+      "sendto",
+      "recvfrom",
+      "sendmsg",
+      "recvmsg",
+      "sendmmsg",
+      "recvmmsg",
+      "getpeername",
+      "getsockname",
+      "setsockopt",
+      "getsockopt",
+      "io_uring_setup",
+      "io_uring_enter",
+      "io_uring_register"
+    ],
+    "unavailable_native_syscalls": [
+      "socketcall"
+    ],
+    "errno": "EPERM",
+    "inherited_by_children": true,
+    "scope": "This process and descendants only; no host configuration is changed."
+  },
+  "self_test": {
+    "parent_socket_errno": 1,
+    "child_socket_errno": 1,
+    "external_connection_attempted": false
+  },
+  "state_sha256_after": "f52ece50ce2961edc4a38ab71c080c0dc7f56fbdc2b466fced3c08e4ce4c2ded",
+  "project_state_unchanged": true,
+  "sources_unchanged": true,
+  "result": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-final-audio-review/audio-review.json",
+    "sha256": "e5f17c048e613a4b7a1272cd4c7055ca07c9ad567d992ddcd8ac10106e658327"
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 221.895,
+  "process_audit": {
+    "allowed_counts": {
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12": 1,
+      "/usr/bin/ffmpeg": 5,
+      "/usr/bin/ffprobe": 1
+    },
+    "denied": []
+  }
+}

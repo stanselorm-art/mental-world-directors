@@ -1,0 +1,19 @@
+{
+  "motif": "open_portal",
+  "size": [
+    560,
+    885
+  ],
+  "bbox": [
+    1220,
+    110,
+    1780,
+    995
+  ],
+  "texture": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/prepared-paper.png",
+  "samples": 48,
+  "threads": 2,
+  "output": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S12-crop.png",
+  "blend": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S12.blend",
+  "report": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S12-render.json"
+}

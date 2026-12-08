@@ -1,16 +1,18 @@
 # Complete shot and flyer specification
 
-Use this as a production record, not a checklist to fill with irrelevant invention. Mark fields not applicable and explain omissions that affect the image. Preserve the original eleven sections while adapting human-only terms to inanimate direction.
+Use this as a production record, not a checklist to fill with irrelevant invention. Mark fields not applicable and explain omissions that affect the image. Preserve the original eleven sections. Record `style_mode` in the brief: `mental_world` is the unchanged default; `documentary` requires an actual user choice or approved inherited mode. Follow `style-modes.md` for source rights, authentic person photos, truthful context and reconstruction labels. This field does not impose motion or audio requirements on a still.
 
 ## 1. Subject
 
-- Type: object, word, symbol, number or object/type ensemble.
+- Type in `mental_world`: object, word, symbol, number or object/type ensemble. In explicit `documentary` mode, an authentic rights-cleared photograph/cutout of a person or another supported subject is also permitted.
 - Count; identity; exact relationship to the message; physical attributes and silhouette.
 - Surface design instead of clothing: target → material → finish/roughness → texture scale → narrative meaning.
 - Orientation/stance instead of pose; action or frozen transformation state.
 - Conveyed state instead of facial expression: dormant, constrained, ordered, unfolding, resolved, etc.
 - Directional axis and viewer eye path instead of gaze.
 - Scale; relationships among subjects; intentional primary/secondary importance.
+
+The surface/orientation/conveyed-state substitutions above govern the default object treatment. For a documentary person photograph, record its actual source clothing, pose, visible expression and gaze only as supported by the photograph; do not fabricate a new appearance, action or implied mental state. Include original/derivative paths and hashes, rights/credit evidence, source context, exact caption and any visible illustrative-reconstruction disclosure.
 
 ## 2. Setting
 
@@ -58,7 +60,7 @@ Use this as a production record, not a checklist to fill with irrelevant inventi
 
 ## 8. Emotional direction
 
-- Object's conveyed state; intended viewer mood; intensity and its change.
+- Object's conveyed state in `mental_world`, or source-supported visible state of a permitted documentary subject; intended viewer mood and intensity. A depicted expression does not prove a real person's feelings or intent.
 - Link the feeling to a visible formal choice; do not claim an inevitable audience response.
 
 ## 9. Intent
@@ -94,6 +96,7 @@ For animated derivatives, use Mental World Motion Director and its current shot-
 
 ## Flyer extension
 
+- Explicit `style_mode` and the actual authorizing choice for a documentary treatment; source/depiction records and disclosure labels when people or reconstructions appear. Keep all three layer meanings in either mode.
 - Output ID; concept ID; `adaptation_of` where applicable; requested concept count versus adaptation/format count.
 - Canvas pixels/aspect or physical print size; output color space and print requirements if applicable.
 - Selected journey moment; implied movement; headline-to-action read path.

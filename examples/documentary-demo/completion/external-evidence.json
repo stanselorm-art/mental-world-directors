@@ -1,0 +1,406 @@
+{
+  "schema": "documentary-compact-publication-inventory/1",
+  "reason": "Full media and large raw review records are delivered externally. The repository retains exact compact proof records, source code, and explicitly labelled reduced previews.",
+  "full_local_evidence_checkpoint": "c653d78e4f15d830b28b225f5ad357096acfb609",
+  "full_checkpoint_is_not_a_published_commit": true,
+  "external_full_records": [
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000004.png",
+      "sha256": "91880fc4690ac776e80238d78466ebd53bd52399da2ebd517787ee623c9385f6",
+      "size_bytes": 1364046,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_000004.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000369.png",
+      "sha256": "6ec4d9f189afa6a78f808adb67bc5ad0b3c2855b189698a6d3b4d06107473e68",
+      "size_bytes": 1475425,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_000369.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000387.png",
+      "sha256": "d64388914b507abb0dd3a718ab4cb2dd2d6fac37ab68d3ad8b2265447c9f84e9",
+      "size_bytes": 1486442,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_000387.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000388.png",
+      "sha256": "56bd18f05d8eb71d0fe11787bd04c0675b88772e6bbcdb7bb6c3c15379c414d6",
+      "size_bytes": 1288637,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_000388.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000389.png",
+      "sha256": "d967bcff9d940498443e72d2c8a740d7c054eb35e392b92f1baee9bb616db8f9",
+      "size_bytes": 1313745,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_000389.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000390.png",
+      "sha256": "ac9ecd7215e03138e826e4ab1d28ec3abf5218d0441c929f5df6d90f66ce8dbd",
+      "size_bytes": 1294386,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_000390.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000391.png",
+      "sha256": "6df327ac6c5285f613b7b123da4944c10f85d6d0068accb36efb61d8019ed8f5",
+      "size_bytes": 1348571,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_000391.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000395.png",
+      "sha256": "c30d10dbe58ec0e8fa2cd6553515a66f0680fdd659c39e271014ae4930efb309",
+      "size_bytes": 1281615,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_000395.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000831.png",
+      "sha256": "2ee8c627e939f3a870a830e929c161beceb54822bb0a2b7ba0c10537641341e9",
+      "size_bytes": 1507566,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_000831.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_000989.png",
+      "sha256": "ae81f6c536325359add18c9ced829ff9f826451975a91cbc05a1300bf5ba11c5",
+      "size_bytes": 1469178,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_000989.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_001055.png",
+      "sha256": "3191888724d9747bbbc807398d3872eb81ae6583854517e2a1191c87a7ba323a",
+      "size_bytes": 1572772,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_001055.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/frames/frame_001411.png",
+      "sha256": "c758b84948e61da54e28aaf7cf0488db2b97b72422398389f8109ff43b7a0eb4",
+      "size_bytes": 1411825,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale-tier-a/frame_001411.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/look_profile.json",
+      "sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474",
+      "size_bytes": 161611,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/native-index.json",
+      "sha256": "cd1955b58a66317cd4a959985a55b8f263657a988f339248b835fa4cbec410c3",
+      "size_bytes": 570832,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/offline-execution.json",
+      "sha256": "60e0122a331b7e43957081eade7ea6ae65ad1c3918637e3424fa5a57b199e92a",
+      "size_bytes": 95168,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/pipeline-triage.json",
+      "sha256": "b37dd01927128fb3e3a61272bcff37c1d0890e73700c20bea502e5459f4390b3",
+      "size_bytes": 74695,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale-tier-a/project-state.json",
+      "sha256": "a987b34093ea5cebca441fe19dc6e3043c2edb9e34abead5ed957051129b8e9b",
+      "size_bytes": 1279781,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000388.png",
+      "sha256": "0737647d1ce7c8ba32bd9db211e278c3fc0d8f019a6d9649fd28d5dfa05484f9",
+      "size_bytes": 1216368,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_000388.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000389.png",
+      "sha256": "fd8ef2d7ba0bd279c9f667ab5b44c2f658e931d0484b1078f83758ac3000071a",
+      "size_bytes": 1225360,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_000389.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000390.png",
+      "sha256": "c4af25c76c42fb6b451b01e0a28b6c8967feb189e7cf27400da9029f9169674d",
+      "size_bytes": 1257863,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_000390.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/disclosure-recheck/frame_000395.png",
+      "sha256": "d026a32432cbaf8b48c24dbcad7c2e923e96798347bc379652a1f2694993558e",
+      "size_bytes": 1286248,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_000395.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/flyer.png",
+      "sha256": "885eed12e75955d38849de2722a4f410f85b442402a5be37c6fb96489ebf6051",
+      "size_bytes": 2201059,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/flyer.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/frames/frame_000020.png",
+      "sha256": "c4c55b6850e219c643d75df95e1b52b2c58708162c443c6434a978ffa83a58e3",
+      "size_bytes": 1287801,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_000020.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/frames/frame_000204.png",
+      "sha256": "868eea20312d2f98a13723c85ff71bcf580393a4ffd41b55da71888a1a973a39",
+      "size_bytes": 1612571,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_000204.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/frames/frame_000240.png",
+      "sha256": "99a5e6a5ef8b8be30b1261e0e8e7ef99de70104c63bc4cccf4af46550859e14f",
+      "size_bytes": 1462839,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_000240.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/frames/frame_000638.png",
+      "sha256": "f5e3cca8e24b56d191de84754dc59d18d878c96a5de1194ca98bf42956405d0f",
+      "size_bytes": 1547371,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_000638.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/frames/frame_000810.png",
+      "sha256": "0c611ac4f960516c273459aa056bd88e8c2e93e1bbd6558846d15d2017526b4a",
+      "size_bytes": 1334376,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_000810.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/frames/frame_001000.png",
+      "sha256": "124799ea905bb5afb33552c86a08b9583e1395c6f2e72ab19cf200a3ec18410a",
+      "size_bytes": 1426366,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_001000.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/frames/frame_001427.png",
+      "sha256": "634257133ba05946fabb226f7ff0ad35731ab774248a0bffb55145efdf810136",
+      "size_bytes": 1436589,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/frame_001427.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/look_profile.json",
+      "sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474",
+      "size_bytes": 161611,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/native-index.json",
+      "sha256": "1ac285b9fc3972cc028ce5dbd7670891b5a65a95f91fe09613d65dfd465bb50b",
+      "size_bytes": 570803,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/native-review.json",
+      "sha256": "92e7dd767aa12a185784003366015b9700f3da7700e38fc82b697c42aeff845b",
+      "size_bytes": 72772,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/offline-execution.json",
+      "sha256": "2991cc63de3b40d4d438e6862c00f426d7a1342d315d41febeed53468b655742",
+      "size_bytes": 77553,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/pipeline-triage.json",
+      "sha256": "274b40eb7c3ca0b867dd182bc06931ddbf55853a3b4bbfd0a8a9bdba3b0b604f",
+      "size_bytes": 74335,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/project-state.json",
+      "sha256": "f52ece50ce2961edc4a38ab71c080c0dc7f56fbdc2b466fced3c08e4ce4c2ded",
+      "size_bytes": 1259980,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/review-history/amendment-v1/native-review.json",
+      "sha256": "3b684abeaa9684d464da38ca14cb0c3cae851204b419e851cf76f37d54373ed1",
+      "size_bytes": 72449,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/review-history/amendment-v1/reviewed-shot-ledger.json",
+      "sha256": "60d738fffc5f2629ec3ffc97469af77fba3e3bc12dba5567b80a7878b937e54c",
+      "size_bytes": 1349649,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/review-history/native-review.json",
+      "sha256": "27a90118531f263ff95f537227c7f494af9293ffbd47278472fe8a49d93e50a3",
+      "size_bytes": 71704,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/review-history/reviewed-shot-ledger.json",
+      "sha256": "7fa33256270346618b3c769a9283840db1b2b5a44d7a540fa8fec2cbdf650fe6",
+      "size_bytes": 1349068,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/reviewed-shot-ledger.json",
+      "sha256": "8735621432d6342db4f6016d5be49cfe1841b7e95ff9a81608142cd425140d03",
+      "size_bytes": 1349909,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/northvale/thumbnail.png",
+      "sha256": "c1a71f60416bf5f4b389098709a39b8e868fe05902537cd10444d40fdfa70281",
+      "size_bytes": 1376458,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/northvale/thumbnail.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/flyer.png",
+      "sha256": "a88cc97f5ba0f8764eb093047c0a34e5ba416e9e29558d4bfa3008df5e43ab0b",
+      "size_bytes": 2806686,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/voltcrate/flyer.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/frames/frame_000020.png",
+      "sha256": "3d87d886f50caa6a40632203b3238eed59592fd18d3241758ab844698f6b12c3",
+      "size_bytes": 1824558,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/voltcrate/frame_000020.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/frames/frame_000204.png",
+      "sha256": "2ca5bc32fb4176711690d63b6ce685cf1c0bd39cb8bdc26ddf4a263319000920",
+      "size_bytes": 2167354,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/voltcrate/frame_000204.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/frames/frame_000240.png",
+      "sha256": "653bb047a40ec70e32c02f148a72553268fc453c00fedc1a7900cb14996c9fe5",
+      "size_bytes": 1965089,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/voltcrate/frame_000240.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/frames/frame_000638.png",
+      "sha256": "5abaea8e40b82fbde7fc07540b52b32031f912b7c82bd2f85d94d43e408dd5f5",
+      "size_bytes": 2022736,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/voltcrate/frame_000638.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/frames/frame_000810.png",
+      "sha256": "381a85a1004e3e969a36abbb8b84097977ae82a988fa0b81ca9a36f921375812",
+      "size_bytes": 1864191,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/voltcrate/frame_000810.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/frames/frame_001000.png",
+      "sha256": "8041a38276dda239c72717607e6227929a61bb37f15ec428a0be0580721501fa",
+      "size_bytes": 1888608,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/voltcrate/frame_001000.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/frames/frame_001427.png",
+      "sha256": "2db42778b4c3b77f4bffa720e8d769828d71473883fc0ed94ddba6f5b193fe09",
+      "size_bytes": 1938847,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/voltcrate/frame_001427.jpg"
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/look_profile.json",
+      "sha256": "a8315367daa7c0216b70338c26f1e66f55c97acb8650f32288b330a7f61e7031",
+      "size_bytes": 165319,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/native-index.json",
+      "sha256": "fdcd9ba5bcf6c1da440cf7f46b7e655094e99c224c44f809641b01a999bd858f",
+      "size_bytes": 570608,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/native-review.json",
+      "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f",
+      "size_bytes": 84633,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/offline-execution.json",
+      "sha256": "5ed54134cb0ce5fde0d95efc93ac3b798f90028a85343ffc8a152bd444b3997e",
+      "size_bytes": 93106,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/pipeline-triage.json",
+      "sha256": "77d9730e4f76efd24f76815be8eb1ea2eb12908b5280cd309dcfb8b747dddc3f",
+      "size_bytes": 69748,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/project-state.json",
+      "sha256": "d4fdaeccb0736cba9bcacde6822c448b44960f18f314bf8451d825cac7421af5",
+      "size_bytes": 1260000,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/reviewed-shot-ledger.json",
+      "sha256": "d93410c491f7fed8455bd6004cb1b7cfd644bf667eab9d9fed84fa01c708c56a",
+      "size_bytes": 1354821,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index."
+    },
+    {
+      "original_repository_path": "examples/documentary-demo/completion/voltcrate/thumbnail.png",
+      "sha256": "942bca8f140975fecbbee1d2ba89c9af5833654f60af429b16686c576db59394",
+      "size_bytes": 1735160,
+      "location": "Full-resolution delivery archives and the producing project; see completion report and delivered archive index.",
+      "repository_preview": "examples/documentary-demo/completion/previews/voltcrate/thumbnail.jpg"
+    }
+  ],
+  "native_review_scope_unchanged": true,
+  "note": "No runtime, movie, review observation or full-resolution delivery bytes changed. This inventory describes repository publication only. Omitted paths are listed explicitly rather than represented by placeholder files.",
+  "exact_copies": {
+    "manifest": "publication-exact-copies.json",
+    "count": 62,
+    "sha256": "54c23c93f12404b12f88cab860f8474a411f27b68866fd2101204df1694ca1db",
+    "bytes": 18263
+  },
+  "previews": {
+    "manifest": "preview-manifest.json",
+    "count": 35,
+    "sha256": "ab3c31c303a0f76a6c331d90c58c4ea4b63fa2d4c306a1070793b5ad67bad55b",
+    "bytes": 17904
+  },
+  "derived_record_changes": [
+    {
+      "path": "comparison-history.json",
+      "original_source_sha256": "e0949bd87f33391f51b301a7417594cff2134e62771d1c44c88686968b46dca0",
+      "published_sha256": "8d1c9ab36435942be9857e1ef6516bcb5e44f47910148affeb578f49f2a77966",
+      "reason": "Preserved full comparison history and added explicit repository-preview metadata and external location."
+    }
+  ]
+}

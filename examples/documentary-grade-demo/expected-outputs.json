@@ -1,0 +1,76 @@
+{
+  "schema": "mental-world-demo-expected-outputs/1",
+  "project": "Northline — a fictional workshop demonstration",
+  "source_script_words": 40,
+  "source_narration": {
+    "duration_seconds": 14.515,
+    "samples_at_48000_hz": 696720,
+    "timing_basis": "synthetic_timing",
+    "padding_before_formula": 0
+  },
+  "picture": {
+    "width": 1920,
+    "height": 1080,
+    "fps": "24",
+    "frames": 349,
+    "bpm": 140,
+    "shots": 12,
+    "temporal_samples": 3,
+    "codec": "H.264 High, yuv420p, BT.709 limited range",
+    "audio_codec": "AAC, 48000 Hz stereo, requested 320 kb/s",
+    "container": "MP4 with faststart"
+  },
+  "audio": {
+    "stem_names": ["voice", "music", "sfx", "ambience"],
+    "stem_format": "48000 Hz stereo PCM24 WAV",
+    "timeline_origin_sample": 0,
+    "samples_per_stem": 698000,
+    "integrated_loudness_target_lufs": -14,
+    "integrated_loudness_tolerance_lu": 1,
+    "maximum_true_peak_dbtp": -1,
+    "reconstruction": "Four processed stems reproduce the premaster bit for bit. The retained mastering filter then reproduces the PCM master bit for bit. The raw stems are not claimed to sum directly to the nonlinear mastered delivery."
+  },
+  "required_after_preparation": [
+    "project-state.json", "environment.json", "brief.json", "script.txt",
+    "demo-plan.json", "word-timing.json", "scene.json", "shot-ledger.json",
+    "timing-plan.json", "choreography.json", "plan-validation.json",
+    "art-metadata.json", "art-direction.json", "art-provenance.json",
+    "audio-source/narration.wav", "audio-source/word-cues.json", "audio-source/source-report.json",
+    "sfx-events.json", "audio-summary.json", "audio-score/score.json", "audio-cues/cues.json",
+    "audio/voice.wav", "audio/music.wav", "audio/sfx.wav", "audio/ambience.wav",
+    "audio/mix_premaster.wav", "audio/mix_master.wav", "audio/mix_aac_320k.m4a", "audio/mix_report.json",
+    "style-frames/frame-000018.png", "style-frames/frame-000135.png", "style-frames/frame-000260.png",
+    "style-frames/index.json"
+  ],
+  "required_after_complete_master_render": [
+    "film.mp4", "master/checkpoint.json", "review/evidence/index.json",
+    "review/annotations.json", "review/sfx-cues.json", "review/sfx-cues-source.json",
+    "review/audio-buses/sfx.wav", "review/audio-buses/sub.wav", "review/audio-buses/ambience.wav", "review/triage.json",
+    "review/self-score.json", "review/report.json"
+  ],
+  "additional_generated_files": [
+    "assets/demo-art/ contains the original separate per-shot material world, mechanism, hero, exact-font and texture sources.",
+    "master/frames/frame_00000000.png through frame_00000348.png retain all native rendered frames.",
+    "review/evidence/ retains every selected native PNG, complete transition windows and full contact-action shots S07/S11, plus navigation sheets.",
+    "review/masks/S01.png through S12.png retain actual projected glyph masks for final-movie contrast triage.",
+    "audio/mix_report.json retains every actual native processing command; audio/logs/ retains the corresponding processing and measurement output."
+  ],
+  "optional_preview": {
+    "path": "preview/film.mp4",
+    "size": [480, 270],
+    "delivery_master": false,
+    "checkpoint": "preview/checkpoint.json"
+  },
+  "optional_tier_a": {
+    "scene": "scene-tier-a.json",
+    "manifest": "assets/plates-3d/plates.json",
+    "per_shot_artifacts": ["Sxx.png", "Sxx.blend", "Sxx-crop.png", "Sxx-render.json", "Sxx-input.json", "Sxx-blender.log"],
+    "scope": "Twelve original static Blender hero plates inside the same animated 2.5D film; editable Blender sources and worker reports are retained. Supplied external plate bundles remain explicit hash-bound dependencies."
+  },
+  "review_contract": {
+    "automatic_delivery_status": "rendered_pending_visual_and_listening_review",
+    "quality_pass": null,
+    "rubric_scores": null,
+    "required_inspection": "Native style/read/contact frames, every complete boundary, normal-speed film and actual audio must be inspected before recording final visual/listening acceptance. Warnings and numerical tests do not establish aesthetic quality."
+  }
+}

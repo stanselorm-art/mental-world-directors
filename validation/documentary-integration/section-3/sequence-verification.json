@@ -1,0 +1,30 @@
+{
+  "method": "full_sequential_decode",
+  "decoded_frames": 288,
+  "fps": "24",
+  "size": [
+    1920,
+    1080
+  ],
+  "pts_verified": true,
+  "square_pixels": true,
+  "bt709_verified": true,
+  "command": [
+    "/usr/bin/ffmpeg",
+    "-hide_banner",
+    "-nostdin",
+    "-i",
+    "/tmp/documentary-pipeline-final-smoke/pipeline-work/sequence/427dcd822eb8c6f1f127/attempt-x56tx6f9/sequence.mp4",
+    "-map",
+    "0:v:0",
+    "-an",
+    "-sn",
+    "-vf",
+    "showinfo=checksum=0",
+    "-fps_mode",
+    "passthrough",
+    "-f",
+    "null",
+    "-"
+  ]
+}

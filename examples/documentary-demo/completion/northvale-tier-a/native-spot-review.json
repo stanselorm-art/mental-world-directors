@@ -1,0 +1,147 @@
+{
+  "schema": "documentary-native-spot-review/1",
+  "reviewer": "ChatGPT /root/tier_a_completion",
+  "status": "bounded_native_spot_inspection_complete_overall_acceptance_unverified",
+  "scope": "Twelve existing native1920x1080 PNGs decoded by the unchanged pipeline from the exact final TierA encoded film were opened. This covers selected depot/desk/bridge context, a sampled transition and closing brand card. It is not all50 shots, all49 boundaries, all382 indexed native frames or continuous playback; no overall Documentary Grade,4/5 craft, animation smoothness or listening approval is granted.",
+  "movie_path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/finish/ba95579f2234fca79f98/attempt-1z8ogq1x/film.mp4",
+  "movie_sha256": "f4219b77542e3cdfe6ad43e46814ec8d33d407d3ea479e1e62c5a0e4278f782f",
+  "index_path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/index.json",
+  "index_sha256": "cd1955b58a66317cd4a959985a55b8f263657a988f339248b835fa4cbec410c3",
+  "project_state": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/project_state.json",
+    "sha256": "a987b34093ea5cebca441fe19dc6e3043c2edb9e34abead5ed957051129b8e9b",
+    "status": "complete",
+    "revision": 87,
+    "next_stage": null
+  },
+  "source_assignment": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-native-spot-assignment.json",
+    "sha256": "06c154a19a34baf25543ed6a6bb1174d079a3a20f94983c17b93c2ae5d4b63f1"
+  },
+  "source_journals": [
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-native-spot-journal-00.json",
+      "sha256": "68ff8a86be6dc9dffbed9152bd42f2ddd4b1fc70d1c9860c812e268143f03158"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-native-spot-journal-01.json",
+      "sha256": "a8d348c7c1ffce8917ff310b146b856ded97a1c1f9245375dd411b22b84e62e3"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-native-spot-journal-02.json",
+      "sha256": "70f2c0c15404e40810d0ae635f70d73baa0cf573f2417dccb0b0ffb71fd66079"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-native-spot-journal-03.json",
+      "sha256": "ccf85b855861035663cb1a4a8ede156e22783a21c1133bc3bbc8733cca7fecdd"
+    }
+  ],
+  "amendment": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-native-spot-review-amendment.json",
+    "sha256": "5041416ac0d966f2b77f67c1b1138ed289192a7ada831fefa9b14938e859db8a",
+    "supersedes_initial_frame389_failure": true
+  },
+  "inspected_unique_frames": 12,
+  "frames": [
+    {
+      "frame": 4,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000004.png",
+      "sha256": "91880fc4690ac776e80238d78466ebd53bd52399da2ebd517787ee623c9385f6",
+      "observation": "ASTER RELAY is clear, dark green on cream with gold left rule, separate from large pale parcel at right. Upper-left fictional-story disclosure is legible. The added local 3D depot is visible as a subdued translucent layer over/behind the existing warehouse; this gives extra geometry but also overlapping ghostlike roof/door surfaces, not rich physical depth. Parcel and warehouse diagonal edges remain stepped."
+    },
+    {
+      "frame": 369,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000369.png",
+      "sha256": "6ec4d9f189afa6a78f808adb67bc5ad0b3c2855b189698a6d3b4d06107473e68",
+      "observation": "SHARED ROUTE reads clearly on cream with gold left rule and partially drawn gold underline. Pale checked ledger dominates right. The low-opacity reconciliation desk and coin appear behind the ledger and existing route graphic at lower left; route/desk geometry overlaps without covering the title. Thin ledger rules are visibly stepped. Disclosure is clear."
+    },
+    {
+      "frame": 387,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000387.png",
+      "sha256": "d64388914b507abb0dd3a718ab4cb2dd2d6fac37ab68d3ad8b2265447c9f84e9",
+      "observation": "The SHARED ROUTE hold retains readable title and disclosure. Foreground ledger and subdued desk/route remain layered; no new shot copy has entered yet. The faint layered background is visible as compositing rather than a unified photoreal scene."
+    },
+    {
+      "frame": 388,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000388.png",
+      "sha256": "56bd18f05d8eb71d0fe11787bd04c0675b88772e6bbcdb7bb6c3c15379c414d6",
+      "observation": "SHARED ROUTE card and title are removed; old bright ledger and subdued desk/route remain. The upper-left ASTER RELAY / FICTIONAL STORY disclosure is complete and legible."
+    },
+    {
+      "frame": 389,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000389.png",
+      "sha256": "d967bcff9d940498443e72d2c8a740d7c054eb35e392b92f1baee9bb616db8f9",
+      "observation": "Complete ASTER RELAY / FICTIONAL STORY is legible on the separate single-image reopen, with unchanged PNG hash. Local OCR independently reads the full phrase and the slash/FI boxes have the same bright-pixel counts as388 and390. The initial missing-glyph observation in journal01 is retracted by the attached amendment. KNOWN CUSTOMERS begins faintly at left over the still-visible old ledger/desk/route."
+    },
+    {
+      "frame": 390,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000390.png",
+      "sha256": "ac9ecd7215e03138e826e4ab1d28ec3abf5218d0441c929f5df6d90f66ce8dbd",
+      "observation": "The full upper-left fictional-story disclosure is restored. KNOWN CUSTOMERS is readable but translucent over dark backing while the incoming three people and warehouse dissolve through the outgoing ledger, whose rules cross the people. The title is distinct from outgoing SHARED ROUTE (which remains absent); this is visibly a layered transition, not a clean held tableau."
+    },
+    {
+      "frame": 391,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000391.png",
+      "sha256": "6df327ac6c5285f613b7b123da4944c10f85d6d0068accb36efb61d8019ed8f5",
+      "observation": "KNOWN CUSTOMERS remains readable but translucent in two serif lines on dark backing. Old ledger rules still cross the incoming three faceted people; underlying route, desk and warehouse overlap. Complete fictional-story disclosure is legible. This is an entry dissolve with visible world-image mixture."
+    },
+    {
+      "frame": 395,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000395.png",
+      "sha256": "c30d10dbe58ec0e8fa2cd6553515a66f0680fdd659c39e271014ae4930efb309",
+      "observation": "KNOWN CUSTOMERS now holds sharply in cream on dark backing, with three separate faceted figures at right and dim warehouse behind. Old bright ledger and route have cleared. Disclosure is complete and legible. Simplified hands/faces, shallow architecture and stepped outlines remain; no cinematic realism claim."
+    },
+    {
+      "frame": 831,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000831.png",
+      "sha256": "2ee8c627e939f3a870a830e929c161beceb54822bb0a2b7ba0c10537641341e9",
+      "observation": "BRIDGE CLOSED is clear on cream at upper left, with full gold/dark rule ending in a small circle. The native suspension bridge and red X are distinct at right. The added low-opacity 3D bridge/deck/railings overlap the parcel stack and original bridge below, creating visibly superposed geometry rather than unified physical staging. Disclosure is complete. Stepped cable/deck edges and flat illumination remain."
+    },
+    {
+      "frame": 989,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000989.png",
+      "sha256": "ae81f6c536325359add18c9ced829ff9f826451975a91cbc05a1300bf5ba11c5",
+      "observation": "DISTRICTS 12 and CROSSINGS 1 are clear, separated by a fine gold rule on cream, with complete disclosure above. Open checked ledger at lower right stays outside the card. Low-opacity desk/coin appear through the dim original bridge at lower left, visibly layered. Fine ruled lines and diagonal edges step; added 3D context has not made the staging photoreal."
+    },
+    {
+      "frame": 1055,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_001055.png",
+      "sha256": "3191888724d9747bbbc807398d3872eb81ae6583854517e2a1191c87a7ba323a",
+      "observation": "ONE CROSSING and its gold Y route/junction read clearly on the left cream card. Native suspension bridge and red X are distinct on the right; dim districts left and added low-opacity 3D bridge rail/deck overlap behind both below the card. Disclosure remains legible. This has coherent informational hierarchy but multiple translucent background structures and stepped diagonals."
+    },
+    {
+      "frame": 1411,
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_001411.png",
+      "sha256": "c758b84948e61da54e28aaf7cf0488db2b97b72422398389f8109ff43b7a0eb4",
+      "observation": "Closing cream card has clean dark-green MAKE / PROBLEMS / VISIBLE, gold Northvale N in a separate dark square, and complete gold/dark underline. Background route and parcel stay outside the title/logo. Fictional-story disclosure is complete and legible. This inspected ending still is clear; end fade, continuous motion and sound remain unassessed."
+    }
+  ],
+  "representative_frame_ids": [
+    4,
+    369,
+    831
+  ],
+  "representative_selection_reason": "One actual encoded still from each added local3D setting: depot, reconciliation desk and bridge. These document the visible result, including transparent layering limitations.",
+  "observed_strengths": [
+    "Northvale green/cream/gold treatment and varied sans/serif copy remain visible.",
+    "Selected held title/data/logo layouts are legible with a clear foreground hierarchy.",
+    "Added local3D depot,desk and bridge context is visible in the encoded film."
+  ],
+  "observed_limitations": [
+    "Added3D context is subdued and translucent over existing procedural world forms, creating visibly superposed geometry in several selected frames rather than unified cinematic physical staging.",
+    "Thin diagonal rules, roofs, bridge cables and object outlines show pixel stepping; figures and lighting remain simplified.",
+    "Entry frame391 visibly combines ledger rules, people and background world; selected held frame395 clears the old ledger.",
+    "The initial apparent missing disclosure glyphs at389 were not reproducible from unchanged pixels and have been explicitly retracted, not silently corrected."
+  ],
+  "continuous_playback": "not_performed",
+  "listening": "not_performed",
+  "full_native_coverage": "not_performed",
+  "overall_documentary_grade_acceptance": "unverified",
+  "numeric_craft_score": null,
+  "audio_evidence": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-audio/audio-review.json",
+    "sha256": "e9785523b1212cc09fca962e7c53f8492d2c86a7ffb9cacc9286d1015e39f376",
+    "scope": "Separate mechanical measurement/reconstruction only; listening not performed."
+  },
+  "source_files_unchanged": true
+}

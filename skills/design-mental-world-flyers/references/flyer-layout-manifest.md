@@ -2,6 +2,8 @@
 
 Use the manifest to preserve exact copy, canvas dimensions, three layer meanings and the assets needed to reproduce the flyer. The checker uses Python's standard library, performs no network calls, and never executes or renders the SVG.
 
+Record `style_mode` in the production brief and mirror it in new layout manifests: `mental_world` by default, or `documentary` when explicitly selected. Follow `style-modes.md` independently of this checker. It currently does not validate that field, authenticate people or establish photo rights; its objective pass must not be reported as a subject-policy pass. The same three layer records remain required in both modes, with no narration/BPM/timing fields added for a still.
+
 ## Run the checker
 
 ```bash
@@ -15,6 +17,7 @@ The manifest path may also be positional. Supply exactly one of the positional p
 ```json
 {
   "name": "Campaign name",
+  "style_mode": "mental_world",
   "canvas": {"width": 1080, "height": 1350, "aspect_ratio": "4:5", "color_space": "sRGB"},
   "copy": {
     "headline": {"text": "Exact headline.", "svg_id": "headline"},

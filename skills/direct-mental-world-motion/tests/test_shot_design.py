@@ -113,6 +113,35 @@ class ShotDesignTests(unittest.TestCase):
         self.assertEqual(report["declared_all_prior_pairs"], 3)
         self.assertEqual(report["visual_quality"], "not_certified")
 
+    def test_tier_finishing_and_documentary_metadata_cannot_waive_uniqueness(self):
+        data = manifest()
+        data.update(style_mode="documentary", production_tier="B",
+                    finishing={"grain": {"strength": 0.01}, "motion_blur": {"subframes": 5}})
+        self.assertEqual(validator.validate(data)["status"], "valid")
+        data["shots"][2]["design"] = copy.deepcopy(data["shots"][0]["design"])
+        data["shots"][2]["design"]["tableau_key"] = "retitled-and-regraded"
+        self.assert_invalid(data, "repeated subject/spatial tableau")
+
+    def test_all_six_meanings_preserve_strict_declared_handoff_states(self):
+        for operation in ("fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"):
+            with self.subTest(operation=operation):
+                data = manifest()
+                boundary = data["boundaries"][0]
+                boundary["operation"] = operation
+                boundary["handoff"]["kind"] = {"fade": "field", "iris": "aperture"}.get(operation, "object")
+                if operation == "passing":
+                    boundary["handoff"].update(owner="S02", incoming_role="The incoming beam opens the new mechanism.", persists_until_frame=50)
+                self.assertEqual(validator.validate(data)["status"], "valid")
+                boundary["handoff"]["in_state"]["x"] += 0.000001
+                self.assert_invalid(data, "abrupt anchor reset")
+
+    def test_quality_scores_cannot_replace_missing_final_observations(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            data = final_manifest(Path(tmp))
+            data["evidence"]["quality_report"] = {"status": "technical_pass", "scores": {"finishing": 5}}
+            data["evidence"]["shot_reviews"][0]["decision"] = "unverified"
+            self.assert_invalid(data, "reviews are unresolved", stage="final", base_dir=Path(tmp))
+
     def test_renamed_tableau_with_camera_variant_fails(self):
         data = manifest()
         data["shots"][2]["design"] = copy.deepcopy(data["shots"][0]["design"])

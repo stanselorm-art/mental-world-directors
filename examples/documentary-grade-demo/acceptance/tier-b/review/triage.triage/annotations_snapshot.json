@@ -1,0 +1,277 @@
+{
+  "schema": "mental-world-quality-annotations/1",
+  "video_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+  "plan_sha256": "92beac75febd5bb2c5ab2b6a9dd8291247b8744693cb2506abe8c0bf84b3ced5",
+  "fps": "24",
+  "total_frames": 349,
+  "intentional_fades": [
+    {
+      "id": "B05",
+      "start_frame": 146,
+      "end_frame": 152,
+      "reason": "The last stretch of route meets the workshop threshold and settles there. leads to The folder opens away from the stack, exposing an empty slot instead of an expected note."
+    }
+  ],
+  "motivated_cuts": [],
+  "text_regions": [
+    {
+      "id": "type-S01",
+      "frame": 12,
+      "region": [
+        126,
+        697,
+        539,
+        189
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S01.png",
+        "sha256": "485a45116e8327e00547a4801047d99cf35255fbf2c16159acefb2c5bad34def"
+      }
+    },
+    {
+      "id": "type-S02",
+      "frame": 38,
+      "region": [
+        1031,
+        808,
+        679,
+        167
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S02.png",
+        "sha256": "0f662f3118ab7f898e82d633e6169efb1c47bcf42f4e2aa3a3099cd432c9b9ff"
+      }
+    },
+    {
+      "id": "type-S03",
+      "frame": 68,
+      "region": [
+        1022,
+        238,
+        728,
+        127
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S03.png",
+        "sha256": "7aa51f98b694b216b8babc6a0fb329ebe12cb3a9907caf4fec0841262ce5f573"
+      }
+    },
+    {
+      "id": "type-S04",
+      "frame": 101,
+      "region": [
+        108,
+        219,
+        483,
+        286
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S04.png",
+        "sha256": "7b8624d3a1006e6b831d74d1a264655f378e85c1594798d5b92a34323a06a99a"
+      }
+    },
+    {
+      "id": "type-S05",
+      "frame": 132,
+      "region": [
+        86,
+        274,
+        793,
+        153
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S05.png",
+        "sha256": "0c4e1dbf3fa3869b0def0f441ab93393a21959afb8af174d9e448cf3c5cd9ea6"
+      }
+    },
+    {
+      "id": "type-S06",
+      "frame": 160,
+      "region": [
+        1272,
+        488,
+        503,
+        122
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S06.png",
+        "sha256": "9bb876071c1ffa0dfb759d45274dfb8b90bc87b06fb4d226d1323feb8aecbd5e"
+      }
+    },
+    {
+      "id": "type-S07",
+      "frame": 184,
+      "region": [
+        179,
+        267,
+        365,
+        145
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S07.png",
+        "sha256": "51ada2458063472129d514336269513d7b7c80a47fe1182bef60a33e3b6410db"
+      }
+    },
+    {
+      "id": "type-S08",
+      "frame": 216,
+      "region": [
+        107,
+        121,
+        755,
+        161
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S08.png",
+        "sha256": "685bc8d0277c0b780c6f9e6b1cfd86fada23fd2bfc3705d71c729c9cd823a685"
+      }
+    },
+    {
+      "id": "type-S09",
+      "frame": 253,
+      "region": [
+        86,
+        457,
+        581,
+        308
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S09.png",
+        "sha256": "093b32026c4e55ab592b4eadb19142ac11ee262345f1eeb98d4c8688433ff615"
+      }
+    },
+    {
+      "id": "type-S10",
+      "frame": 286,
+      "region": [
+        1077,
+        207,
+        547,
+        132
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S10.png",
+        "sha256": "ac571bf00d2d550c3e0167f4d03c285de52b42c0aad2a0372db58bf9260a3d18"
+      }
+    },
+    {
+      "id": "type-S11",
+      "frame": 310,
+      "region": [
+        88,
+        247,
+        835,
+        151
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S11.png",
+        "sha256": "44504345773e97426828ae2211d98e60983b7c01a08325547913ce4a58a65c85"
+      }
+    },
+    {
+      "id": "type-S12",
+      "frame": 337,
+      "region": [
+        121,
+        345,
+        780,
+        195
+      ],
+      "text_size": "large",
+      "foreground_mask": {
+        "path": "masks/S12.png",
+        "sha256": "d777d5581f92cfd1add467bb79dfccf37631dd65029fa64af959e5c364254bd4"
+      }
+    }
+  ],
+  "logo_regions": [],
+  "meaningful_visual_events": [
+    {
+      "id": "result-S01",
+      "shot_id": "S01",
+      "frame": 12,
+      "new_information": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension."
+    },
+    {
+      "id": "result-S02",
+      "shot_id": "S02",
+      "frame": 39,
+      "new_information": "The separated components spread along their shared shaft and settle into an intelligible system."
+    },
+    {
+      "id": "result-S03",
+      "shot_id": "S03",
+      "frame": 61,
+      "new_information": "Order cards advance down the intake strip toward the receiving opening."
+    },
+    {
+      "id": "result-S04",
+      "shot_id": "S04",
+      "frame": 99,
+      "new_information": "The packet travels above the seven desk islands and settles near the last handoff."
+    },
+    {
+      "id": "result-S05",
+      "shot_id": "S05",
+      "frame": 127,
+      "new_information": "The last stretch of route meets the workshop threshold and settles there."
+    },
+    {
+      "id": "result-S06",
+      "shot_id": "S06",
+      "frame": 161,
+      "new_information": "The folder opens away from the stack, exposing an empty slot instead of an expected note."
+    },
+    {
+      "id": "result-S07",
+      "shot_id": "S07",
+      "frame": 179,
+      "new_information": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible."
+    },
+    {
+      "id": "result-S08",
+      "shot_id": "S08",
+      "frame": 225,
+      "new_information": "The old handoff cards converge toward the one stable record."
+    },
+    {
+      "id": "result-S09",
+      "shot_id": "S09",
+      "frame": 249,
+      "new_information": "New shared connections extend from the stable record to the separated stations and settle."
+    },
+    {
+      "id": "result-S10",
+      "shot_id": "S10",
+      "frame": 287,
+      "new_information": "The short direct route advances across the old zigzag and settles as the dominant path."
+    },
+    {
+      "id": "result-S11",
+      "shot_id": "S11",
+      "frame": 309,
+      "new_information": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold."
+    },
+    {
+      "id": "result-S12",
+      "shot_id": "S12",
+      "frame": 336,
+      "new_information": "The packet moves along the reopened route into the portal, then the clear path holds through the end."
+    }
+  ],
+  "sfx_cues": {
+    "path": "sfx-cues.json",
+    "sha256": "719b5f2e78f5a73f59523c3e4ba95a3b8e6b044bc8492e0af06291f3d275025b"
+  }
+}

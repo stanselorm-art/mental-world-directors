@@ -1,0 +1,27 @@
+{
+  "name": "motion-choreography",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "skills/direct-mental-world-motion/scripts/choreography_test.py"
+  ],
+  "started_at_utc": "2026-12-07T23:34:00+00:00",
+  "finished_at_utc": "2026-12-07T23:34:00+00:00",
+  "returncode": 0,
+  "seconds": 0.064,
+  "stdout": "motion-choreography.stdout.log",
+  "stderr": "motion-choreography.stderr.log",
+  "stdout_sha256": "c0f9c76dcc945edaf6349ae2b11873437a70383c97ebed89d73a7ddeb8090066",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "kind": "json-checks",
+  "unittest_count": null,
+  "custom_check_count": 55,
+  "skipped": 0,
+  "failures": 0,
+  "errors": 0,
+  "expected_failures": 0,
+  "unexpected_successes": 0,
+  "count_evidence_valid": true,
+  "custom_checks_passed": 55,
+  "passed": true
+}

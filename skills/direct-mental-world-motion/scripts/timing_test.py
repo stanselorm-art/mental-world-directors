@@ -8,6 +8,10 @@ import json
 from pathlib import Path
 import subprocess
 import sys
+import tempfile
+from unittest import mock
+import wave
+from media_tools import MediaProbeError, tool_command
 from plan_timing import TimingError, build_plan, equation_values, estimated_duration, measure_audio
 from validate_timeline import validate_manifest
 
@@ -81,6 +85,11 @@ def main() -> int:
     check('Pending transition is rejected in directed mode', lambda: require(validate_manifest(plan,require_directed=True)['status'] == 'invalid'))
     check('Reject overlapping supplied sections', lambda: expected_error(lambda: build_plan(estimated_duration(24),segments=[{'text':'A','start_seconds':0,'end_seconds':10},{'text':'B','start_seconds':9,'end_seconds':24}]),'overlapping_segments'))
     check('Reject invalid claimed timing basis', lambda: expected_error(lambda: build_plan(estimated_duration(24),segments=[{'text':'A','start_seconds':0,'end_seconds':24,'timing_basis':'invented_from_waveform'}]),'invalid_timing_basis'))
+    approximate = build_plan(estimated_duration(24), segments=[{'text':'Estimated words.', 'start_seconds':0, 'end_seconds':24, 'timing_basis':'approximate_alignment'}])
+    check('Approximate alignment stays explicitly approximate', lambda: require(approximate['sections'][0]['timing_basis'] == 'approximate_alignment' and validate_manifest(approximate)['status'] == 'valid'))
+    check('Approximate alignment reports acoustic accuracy limitation', lambda: require(any('does not establish word recognition' in warning for warning in validate_manifest(approximate)['warnings'])))
+    manual = build_plan(estimated_duration(24), segments=[{'text':'Manually aligned words.', 'start_seconds':0, 'end_seconds':24, 'timing_basis':'audio_alignment'}])
+    check('Existing caller-supplied manual alignment remains accepted without claiming an imported artifact', lambda: require(validate_manifest(manual)['status'] == 'valid' and 'alignment' not in manual and 'Caller-supplied' in manual['sections'][0]['timing_provenance']))
 
     def mutation(name, fn, source=directed):
         def run():
@@ -103,6 +112,36 @@ def main() -> int:
     mutation('Reject changed source text', lambda p:p['shots'][0].update(script_text='Invented words'))
     mutation('Reject corrupt beat event', lambda p:p['grid']['beat_events'][1].update(seconds=0.7))
     mutation('Reject corrupt parametric eventcount', lambda p:p['grid'].update(beat_event_count=1),parametric)
+
+    def exact_wav_without_any_media_executable():
+        # One sample below 24 seconds changes the approved count from 20 to 19.
+        # This regression catches rounded header parsing and accidental padding.
+        with tempfile.TemporaryDirectory(prefix='timing no probe ') as directory:
+            source = Path(directory) / 'voice master.wav'
+            with wave.open(str(source), 'wb') as handle:
+                handle.setparams((1, 2, 48000, 0, 'NONE', 'not compressed'))
+                handle.writeframes(b'\0\0' * (24 * 48000 - 1))
+            with mock.patch('media_tools.resolve_tool', return_value=None):
+                actual = measure_audio(source)
+                result = build_plan(actual, '24')
+                require(actual['measurement']['tool'] == 'python.wave')
+                require(actual['measurement']['sample_count'] == 1151999)
+                require(result['equation']['rounded_shots'] == 19)
+                require(result['timing']['frame_count'] == 576)
+                require(validate_manifest(result, verify_audio=True)['status'] == 'valid')
+    check('Exact WAV fallback preserves the one-sample formula boundary with no tools', exact_wav_without_any_media_executable)
+
+    def windows_native_argv():
+        executable = r'C:\Program Files\Media Tools\ffmpeg.exe'
+        source = r'C:\Users\Editor\Film & Sound\voice master.wav'
+        require(tool_command(executable, ['-i', source]) == [executable, '-i', source])
+        try:
+            tool_command(r'C:\Program Files\Media Tools\ffmpeg.CMD', ['-i', source])
+        except MediaProbeError as exc:
+            require(exc.code == 'batch_shim_unsupported')
+        else:
+            raise AssertionError('Shell-only Windows shim accepted')
+    check('Native Windows paths remain literal argv while shell shims fail', windows_native_argv)
 
     if args.audio:
         audio = measure_audio(args.audio)

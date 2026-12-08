@@ -1,0 +1,370 @@
+{
+  "schema": "documentary-self-score/1",
+  "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+  "movie_path": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/finish/dd721e16bec76a37dc1b/attempt-rnbjklbr/film.mp4",
+  "production_source_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+  "status": "target_not_met_or_unverified",
+  "reviewer": "ChatGPT voltcrate_completion, with attributed native-frame review team and ChatGPT root packaging/comparison review",
+  "review_scope": {
+    "native_dimensions": [
+      1920,
+      1080
+    ],
+    "total_movie_frames": 1444,
+    "fps": 24,
+    "selected_frames_actually_inspected": 382,
+    "shots_covered": 50,
+    "complete_boundary_windows_covered": 49,
+    "continuous_normal_speed_playback": false,
+    "listening": false
+  },
+  "gate": {
+    "status": "valid",
+    "stage": "final",
+    "scope": "Supplied literal observations, complete selected native-frame coverage and unchanged final gate",
+    "shot_count": 50,
+    "declared_all_prior_pairs": 1225,
+    "boundary_count": 49,
+    "recorded_review_scopes": [
+      "sampled_frames"
+    ],
+    "errors": [],
+    "visual_quality": "not_certified",
+    "limit": "No rendered-image similarity detector or aesthetic judge is implemented. Declarations and file/hash links cannot prove that the render implements them. Inspect actual images and motion; sampled frames do not establish continuous playback quality.",
+    "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+    "source_inventory_count": 209
+  },
+  "categories": [
+    {
+      "category": "Layering/depth",
+      "score": 3,
+      "review_status": "reviewed",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+          "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+          "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+          "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/final-packaging-comparison-review.json",
+          "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360"
+        }
+      ],
+      "observation": "The 382 actually inspected native states separate foreground information from parcels, maps, clocks, ledgers, people and background settings. The chart, route and twelve-district/one-crossing comparisons have distinguishable information and world layers.",
+      "limitation": "Object faces and lighting remain plainly procedural, figures are faceted and faceless, and dark objects sometimes merge into black backgrounds. Repeated clock and hand-transfer motifs reduce variety. Native stills do not establish differential motion throughout.",
+      "corrective_action": "Improve material response, subordinate object contrast and repeated arrangements, then review each shot in motion."
+    },
+    {
+      "category": "Camera",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+          "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+          "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+          "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/final-packaging-comparison-review.json",
+          "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360"
+        }
+      ],
+      "observation": "Selected native states and every complete extracted boundary window were inspected; no continuous normal-speed movie playback was performed.",
+      "limitation": "The still images cannot establish camera smoothness, perceptual easing, settlement or every move between samples.",
+      "corrective_action": "Watch the exact hashed movie at normal speed and inspect any suspect camera moves and joins."
+    },
+    {
+      "category": "Finishing",
+      "score": 3,
+      "review_status": "reviewed",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+          "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+          "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+          "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/final-packaging-comparison-review.json",
+          "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360"
+        }
+      ],
+      "observation": "Black rough texture, pale torn-paper information fields, lime accents and magenta object details survive the final encoded native frames. The title and major objects are separated in the sampled held states.",
+      "limitation": "Thin diagonals, clock ticks, bicycle spokes and paper edges show stepping. Grain and flat shading remain evident, and some entry wipes temporarily mix old and new object worlds. This is not an artifact-free Documentary Grade finish.",
+      "corrective_action": "Refine antialiasing, material shading and world transition treatment, then inspect the new encode at native dimensions."
+    },
+    {
+      "category": "Typography/information design",
+      "score": 3,
+      "review_status": "reviewed",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+          "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+          "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+          "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/final-packaging-comparison-review.json",
+          "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360"
+        }
+      ],
+      "observation": "Held headings, numerical values, chapter numbers, route labels and the DISTRICTS chart are readable in the reviewed states. Old headline copy clears before new held copy. The complete B12 window, including frame 389, retains readable fictional-story disclosure in this Voltcrate movie.",
+      "limitation": "Entry reveals sometimes crop or dim incoming words. HIDDEN at 1082 and RECOVERY at 1273 briefly intersect outgoing world geometry, and the closing phrase is not fully exposed through 1407. Scoped boundary passes do not certify these entries as pristine.",
+      "corrective_action": "Separate incoming text reveal from outgoing world overlap and preserve readable full-word entry holds; rerender and review the exact affected windows."
+    },
+    {
+      "category": "Editing rhythm",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+          "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+          "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+          "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/final-packaging-comparison-review.json",
+          "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/script/9b6d7c0c20f1e8f412bf/attempt-rkqnveg3/script.txt",
+          "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/research/6beb14dc5180b281e348/attempt-vok7jugs/research/sources.md",
+          "sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9"
+        }
+      ],
+      "observation": "The read fictional script and visible 50-shot sequence establish promise, growth, bridge crisis, hidden-cost reveal and repair; sampled boundaries show copy handoffs.",
+      "limitation": "No continuous playback with sound was available to judge phrase-led pacing, tension, transitions or rhythm.",
+      "corrective_action": "Review the exact movie in motion with sound and record phrase-level timing findings without inferring rhythm from extraction coverage."
+    },
+    {
+      "category": "Sound design",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+          "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+          "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+          "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/final-packaging-comparison-review.json",
+          "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360"
+        }
+      ],
+      "observation": "Independent final-AAC measurement passes at -14.0 LUFS, 1.4 LU LRA and -2.8 dBTP. Four aligned 48 kHz stereo 24-bit stems and exact premaster/master reconstruction are verified.",
+      "limitation": "Technical loudness and reconstruction do not establish cue appropriateness, balance, intelligibility, music development or sound quality. No listening review occurred.",
+      "corrective_action": "Listen to the final AAC and isolated stems, then record concrete cue, balance and material findings."
+    },
+    {
+      "category": "Voice",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+          "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+          "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+          "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/final-packaging-comparison-review.json",
+          "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360"
+        }
+      ],
+      "observation": "The offline narration source and aligned processed mix are recorded and reconstruction is exact.",
+      "limitation": "Narrator performance, pronunciation, naturalness and intelligibility remain unverified without listening.",
+      "corrective_action": "Listen against the actual script and record phrase-level voice findings."
+    },
+    {
+      "category": "Writing",
+      "score": 4,
+      "review_status": "reviewed",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+          "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+          "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+          "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/final-packaging-comparison-review.json",
+          "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/script/9b6d7c0c20f1e8f412bf/attempt-rkqnveg3/script.txt",
+          "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/research/6beb14dc5180b281e348/attempt-vok7jugs/research/sources.md",
+          "sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9"
+        }
+      ],
+      "observation": "The actual source text establishes a next-day promise, three riders at one market, growth to twelve districts, omitted refunds, a bridge closure and the defect in counting late work as completed. A dispatcher reveals the twelve-to-one crossing dependency; a second route, published delays and paid refunds resolve the causal problem. The source pack explicitly identifies the company and numerical assumptions as fictional.",
+      "limitation": "This score applies to the written fictional narrative and visible explanatory labels. Spoken phrasing and emotional delivery remain unverified; no real-company history or externally sourced statistics are claimed.",
+      "corrective_action": "Retain explicit fiction labeling and verify spoken phrasing and emphasis by listening to the exact narration."
+    },
+    {
+      "category": "Brand fit",
+      "score": 3,
+      "review_status": "reviewed",
+      "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+          "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+          "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+          "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d"
+        },
+        {
+          "path": "/workspace/scratch/88533087315f/documentary-final/evidence/final-packaging-comparison-review.json",
+          "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360"
+        }
+      ],
+      "observation": "Attributed native-frame reviews and root packaging/comparison inspection consistently identify condensed display type, dark rough ground, lime and magenta details and torn stock. The thumbnail remains readable at 168x94, the 4:5 flyer has complete copy and bolt mark, and seven matched comparison rows distinguish Voltcrate from Northvale.",
+      "limitation": "The identity is recognizable, while recurring paper/clock arrangements and flat materials limit its crafted expression. Static inspection does not verify the profile-driven sound or movement character across the whole film.",
+      "corrective_action": "Refine material quality and repeated arrangements, then review sound and motion alongside the actual packaging and brand profile."
+    }
+  ],
+  "technical_loudness": {
+    "integrated_lufs": -14.0,
+    "loudness_range_lu": 1.4,
+    "true_peak_dbtp": -2.8,
+    "meter": "FFmpeg ebur128 peak=true",
+    "report_resolution_db": 0.1,
+    "true_peak_upper_bound_dbtp": -2.75,
+    "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+    "command": [
+      "/usr/bin/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-protocol_whitelist",
+      "file,pipe",
+      "-i",
+      "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/finish/dd721e16bec76a37dc1b/attempt-rnbjklbr/film.mp4",
+      "-map",
+      "0:a:0",
+      "-vn",
+      "-sn",
+      "-dn",
+      "-af",
+      "ebur128=peak=true:framelog=verbose",
+      "-f",
+      "null",
+      "-"
+    ],
+    "passed": true
+  },
+  "evidence": [
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-native-review/native-review-notes.json",
+      "sha256": "2d73bc6b4a680cb383c6413ffbbe7b3c88ddbf482d47b420326c4bc7e3255d0f"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-bound-review/final-design-validation.json",
+      "sha256": "7954312412c7b9c658a013d5182f72d7c9c903ab9f46f7843b7fdbb81fcd3ce9"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/voltcrate-final-audio-review/audio-review.json",
+      "sha256": "faeb43ea04f7e6844e71fbf4b1c909dfe2827f5585b6f5aea251770e0299971d"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/evidence/final-packaging-comparison-review.json",
+      "sha256": "7694b6ca3edbe733afd360e3380e5cc8d383400b76f5b895633e3b5e20383360"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/script/9b6d7c0c20f1e8f412bf/attempt-rkqnveg3/script.txt",
+      "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c"
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/voltcrate-final/pipeline-work/research/6beb14dc5180b281e348/attempt-vok7jugs/research/sources.md",
+      "sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9"
+    }
+  ],
+  "notice": "Below-target and unverified categories remain unresolved. The valid sampled-frame gate is not overall Documentary Grade certification. Disclosure of limitations does not satisfy the Section 5 requirement of at least 4/5 in every category. No playback or listening review is fabricated.",
+  "target": {
+    "minimum_each_category": 4,
+    "met": false,
+    "categories_below_target": [
+      "Layering/depth",
+      "Finishing",
+      "Typography/information design",
+      "Brand fit"
+    ],
+    "unverified_categories": [
+      "Camera",
+      "Editing rhythm",
+      "Sound design",
+      "Voice"
+    ]
+  }
+}

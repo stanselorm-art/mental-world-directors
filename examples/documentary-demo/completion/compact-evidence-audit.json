@@ -1,0 +1,74 @@
+{
+  "schema": "documentary-compact-publication-peer-audit/1",
+  "reviewer": "ChatGPT voltcrate_completion",
+  "completed_at_utc": "2026-12-08T04:12:00.180913+00:00",
+  "status": "verified",
+  "publication_checkout": "/workspace/scratch/88533087315f/mental-world-directors-publication",
+  "publication_base_commit": "d82e8d3a8e36a1fa9e9dd1f2eb5ff73f91fcf524",
+  "full_local_evidence_checkpoint": "c653d78e4f15d830b28b225f5ad357096acfb609",
+  "full_checkpoint_is_not_a_published_commit": true,
+  "scope": "Read-only hash, byte-count, source-identity, JPEG-format and dimension audit of compact publication records against immutable local c653 checkpoint and the frozen 167-file runtime inventory. Markdown changes intentionally excluded while another agent edits them. No tests, render, upload, playback, listening or image-quality review performed.",
+  "counts": {
+    "exact_copies": 62,
+    "exact_copy_manifest_entries_marked_existing_remote_blob": 4,
+    "jpeg_previews": 35,
+    "external_full_records": 57,
+    "external_records_with_preview_links": 34,
+    "same_path_comparison_preview_source": 1,
+    "derived_history_records": 1,
+    "linked_manifest_hashes": 2,
+    "runtime_files_unchanged": 167,
+    "comparison_descriptor_and_original_sidecar_checks": 2,
+    "root_preview_reference_hashes": 2,
+    "failure_count": 0
+  },
+  "preview_dimensions": {
+    "512x1135": 1,
+    "640x360": 32,
+    "640x800": 2
+  },
+  "source_image_dimensions": {
+    "1080x1350": 2,
+    "1280x720": 2,
+    "1920x1080": 30,
+    "1920x4256": 1
+  },
+  "inputs": [
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-publication/examples/documentary-demo/completion/publication-exact-copies.json",
+      "sha256": "54c23c93f12404b12f88cab860f8474a411f27b68866fd2101204df1694ca1db",
+      "size_bytes": 18263
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-publication/examples/documentary-demo/completion/preview-manifest.json",
+      "sha256": "ab3c31c303a0f76a6c331d90c58c4ea4b63fa2d4c306a1070793b5ad67bad55b",
+      "size_bytes": 17904
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-publication/examples/documentary-demo/completion/external-evidence.json",
+      "sha256": "852104bc47791cad2767c994bc9f3f7611758079adfdaea619980ea5e78ff5ce",
+      "size_bytes": 26029
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-publication/examples/documentary-demo/completion/comparison-history.json",
+      "sha256": "8d1c9ab36435942be9857e1ef6516bcb5e44f47910148affeb578f49f2a77966",
+      "size_bytes": 1275
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/mental-world-directors-publication/examples/documentary-demo/completion/preview-checks.json",
+      "sha256": "b67396dabd9095e913dc5cab37d296b82ed40fd20f56ec51232d11e0c8ee4acf",
+      "size_bytes": 1205
+    }
+  ],
+  "runtime_inventory": {
+    "path": "/workspace/scratch/88533087315f/mental-world-directors-publication/validation/documentary-integration/completion-copy-tests/sources-before.json",
+    "sha256": "a76aa562b9a3d4cb874c6c1b2be5225ef6f5a600554338bbe7ec4b4a821ce4f0",
+    "count": 167
+  },
+  "failures": [],
+  "limits": [
+    "Existing-remote-blob flags were counted as manifest metadata; remote GitHub availability was not probed.",
+    "The 52 external downloads were not reuploaded or re-audited in this compact-publication-only check.",
+    "Source image hashes and dimensions were verified from immutable local Git blobs; no perceptual quality or exact resampling method is asserted."
+  ]
+}

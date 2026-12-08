@@ -1,0 +1,90 @@
+{
+  "method": "Read-only decoded PNG crop in memory; local Tesseract psm 7 and fixed-box bright-pixel counts. OCR is supporting evidence, not a substitute for inspection. No source image changed.",
+  "ocr_tool": "/usr/bin/tesseract",
+  "disclosure_box_xyxy": [
+    110,
+    55,
+    620,
+    102
+  ],
+  "frames": [
+    {
+      "frame": 388,
+      "ocr": "ASTER RELAY / FICTIONAL STORY",
+      "source_png_sha256": "56bd18f05d8eb71d0fe11787bd04c0675b88772e6bbcdb7bb6c3c15379c414d6",
+      "disclosure_rgb_sha256": "3a9c9f388f97030fb2943b7f7760ca309d1cd16465869fe6bd82f63e5b74b1a8",
+      "glyph_regions": {
+        "slash": {
+          "box_xyxy": [
+            318,
+            67,
+            334,
+            92
+          ],
+          "light_pixels_min_channel_gt_140": 33
+        },
+        "FI": {
+          "box_xyxy": [
+            348,
+            67,
+            372,
+            92
+          ],
+          "light_pixels_min_channel_gt_140": 110
+        }
+      }
+    },
+    {
+      "frame": 389,
+      "ocr": "ASTER RELAY / FICTIONAL STORY",
+      "source_png_sha256": "d967bcff9d940498443e72d2c8a740d7c054eb35e392b92f1baee9bb616db8f9",
+      "disclosure_rgb_sha256": "5bd7fd419bf0bacf445e39a0a53fb68e8a2038cc3fad93f5e143e35483b210f3",
+      "glyph_regions": {
+        "slash": {
+          "box_xyxy": [
+            318,
+            67,
+            334,
+            92
+          ],
+          "light_pixels_min_channel_gt_140": 33
+        },
+        "FI": {
+          "box_xyxy": [
+            348,
+            67,
+            372,
+            92
+          ],
+          "light_pixels_min_channel_gt_140": 110
+        }
+      }
+    },
+    {
+      "frame": 390,
+      "ocr": "ASTER RELAY / FICTIONAL STORY",
+      "source_png_sha256": "ac9ecd7215e03138e826e4ab1d28ec3abf5218d0441c929f5df6d90f66ce8dbd",
+      "disclosure_rgb_sha256": "4fd94113ecef8b36e376d17abdfd8f60403a56bf767f296d2a29265ccb4995fd",
+      "glyph_regions": {
+        "slash": {
+          "box_xyxy": [
+            318,
+            67,
+            334,
+            92
+          ],
+          "light_pixels_min_channel_gt_140": 33
+        },
+        "FI": {
+          "box_xyxy": [
+            348,
+            67,
+            372,
+            92
+          ],
+          "light_pixels_min_channel_gt_140": 110
+        }
+      }
+    }
+  ]
+}

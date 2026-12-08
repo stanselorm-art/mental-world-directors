@@ -1,0 +1,850 @@
+{
+  "schema_version": "2.1",
+  "kind": "motion_timing_scaffold",
+  "status": "requires_shot_direction",
+  "unit": "seconds",
+  "narration": {
+    "mode": "measured_audio",
+    "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio-source/narration.wav",
+    "sha256": "bdf426ea4203b5fdd5fd1f3f317a2d02f5766ed946ea54c5f5c4d7a644384856",
+    "size_bytes": 2090204,
+    "duration_seconds": 14.515,
+    "duration_fraction": {
+      "numerator": 2903,
+      "denominator": 200
+    },
+    "unit": "seconds",
+    "measurement": {
+      "tool": "ffprobe",
+      "tool_path": "/usr/bin/ffprobe",
+      "command": [
+        "/usr/bin/ffprobe",
+        "-v",
+        "error",
+        "-select_streams",
+        "a:0",
+        "-show_entries",
+        "stream=duration,duration_ts,time_base,sample_rate,codec_name:format=duration",
+        "-of",
+        "json",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio-source/narration.wav"
+      ],
+      "duration_source": "audio_stream.duration_ts * audio_stream.time_base",
+      "precision": "stream_time_base",
+      "sample_rate": "48000",
+      "codec_name": "pcm_s24le"
+    }
+  },
+  "equation": {
+    "version": "bounded-v2",
+    "expression": "max(1, floor(T / max(1.2, min(T, 1/k) / exp(a + k * min(T, 1/k) + c * BPM)))) for T > 0; 0 for T = 0",
+    "bpm": 140,
+    "bpm_fraction": {
+      "numerator": 140,
+      "denominator": 1
+    },
+    "duration_seconds": 14.515,
+    "unit": "seconds",
+    "coefficients": {
+      "intercept": "4.38497557809117",
+      "duration": "0.0010261209765289",
+      "bpm": "0.000567125093082194"
+    },
+    "rounding": "max(1, floor(raw_value)) for positive duration; 0 for zero duration",
+    "arithmetic": "Python Decimal, 60 significant digits, exact decimal coefficients and duration/BPM fractions",
+    "precision_digits": 60,
+    "peak_duration_seconds": 974.5439600920542,
+    "peak_duration_full_precision": "974.543960092054194112208204906682543467326607657351853228295",
+    "bounded_duration_seconds": 14.515,
+    "target_average_shot_seconds": 1.2,
+    "target_average_full_precision": "1.2",
+    "unclamped_average_seconds": 0.16462507890450007,
+    "unclamped_average_status": "computed",
+    "pacing_branch": "minimum_average_cap",
+    "minimum_average_seconds": 1.2,
+    "subminimum_duration_exception": false,
+    "raw_value": 12.095833333333333,
+    "raw_value_full_precision": "12.0958333333333333333333333333333333333333333333333333333333",
+    "rounded_shots": 12,
+    "original_exponential_comparison": {
+      "status": "historical comparison only; not used for production count",
+      "expression": "exp(4.38497557809117 + 0.0010261209765289 * T + 0.000567125093082194 * BPM)",
+      "log_value": 4.479267237096994,
+      "log_value_full_precision": "4.4792672370969941435",
+      "raw_value": 88.17004126339847,
+      "raw_value_full_precision": "88.1700412633984706502536365846961614434627244944265116284554",
+      "raw_status": "computed"
+    },
+    "average_notice": "The 1.2-second floor concerns average shot duration. Individual shots may be shorter or longer; a positive video shorter than 1.2 seconds uses one shorter shot.",
+    "chosen_shots": 12,
+    "override": null
+  },
+  "timing": {
+    "fps": {
+      "numerator": 24,
+      "denominator": 1,
+      "value": 24.0
+    },
+    "frame_count": 349,
+    "duration_seconds": 14.541666666666666,
+    "audio_duration_seconds": 14.515,
+    "quantization_delta_seconds": 0.02666666666666667,
+    "rounding": "ceil total frames to cover all narration samples; internal cues round half up",
+    "mean_shot_seconds_from_audio": 1.2095833333333335,
+    "mean_shot_seconds_on_timeline": 1.2118055555555556,
+    "beat_seconds": 0.42857142857142855,
+    "bar_seconds": 1.7142857142857142
+  },
+  "grid": {
+    "bpm": 140,
+    "bpm_fraction": {
+      "numerator": 140,
+      "denominator": 1
+    },
+    "time_signature": "4/4",
+    "beats_per_bar": 4,
+    "beat_seconds": 0.42857142857142855,
+    "beat_fraction": "3/7",
+    "bar_seconds": 1.7142857142857142,
+    "origin_seconds": 0.0,
+    "alignment": "Music grid at timeline zero; not a claim that speech is beat-aligned.",
+    "quantization": "Each exact beat time is rounded independently to its nearest frame, half up; the audio grid remains exact.",
+    "events_materialized": true,
+    "beat_event_count": 34,
+    "beat_events": [
+      {
+        "beat_index": 0,
+        "bar_index": 0,
+        "beat_in_bar": 1,
+        "seconds": 0.0,
+        "nearest_frame": 0
+      },
+      {
+        "beat_index": 1,
+        "bar_index": 0,
+        "beat_in_bar": 2,
+        "seconds": 0.42857142857142855,
+        "nearest_frame": 10
+      },
+      {
+        "beat_index": 2,
+        "bar_index": 0,
+        "beat_in_bar": 3,
+        "seconds": 0.8571428571428571,
+        "nearest_frame": 21
+      },
+      {
+        "beat_index": 3,
+        "bar_index": 0,
+        "beat_in_bar": 4,
+        "seconds": 1.2857142857142858,
+        "nearest_frame": 31
+      },
+      {
+        "beat_index": 4,
+        "bar_index": 1,
+        "beat_in_bar": 1,
+        "seconds": 1.7142857142857142,
+        "nearest_frame": 41
+      },
+      {
+        "beat_index": 5,
+        "bar_index": 1,
+        "beat_in_bar": 2,
+        "seconds": 2.142857142857143,
+        "nearest_frame": 51
+      },
+      {
+        "beat_index": 6,
+        "bar_index": 1,
+        "beat_in_bar": 3,
+        "seconds": 2.5714285714285716,
+        "nearest_frame": 62
+      },
+      {
+        "beat_index": 7,
+        "bar_index": 1,
+        "beat_in_bar": 4,
+        "seconds": 3.0,
+        "nearest_frame": 72
+      },
+      {
+        "beat_index": 8,
+        "bar_index": 2,
+        "beat_in_bar": 1,
+        "seconds": 3.4285714285714284,
+        "nearest_frame": 82
+      },
+      {
+        "beat_index": 9,
+        "bar_index": 2,
+        "beat_in_bar": 2,
+        "seconds": 3.857142857142857,
+        "nearest_frame": 93
+      },
+      {
+        "beat_index": 10,
+        "bar_index": 2,
+        "beat_in_bar": 3,
+        "seconds": 4.285714285714286,
+        "nearest_frame": 103
+      },
+      {
+        "beat_index": 11,
+        "bar_index": 2,
+        "beat_in_bar": 4,
+        "seconds": 4.714285714285714,
+        "nearest_frame": 113
+      },
+      {
+        "beat_index": 12,
+        "bar_index": 3,
+        "beat_in_bar": 1,
+        "seconds": 5.142857142857143,
+        "nearest_frame": 123
+      },
+      {
+        "beat_index": 13,
+        "bar_index": 3,
+        "beat_in_bar": 2,
+        "seconds": 5.571428571428571,
+        "nearest_frame": 134
+      },
+      {
+        "beat_index": 14,
+        "bar_index": 3,
+        "beat_in_bar": 3,
+        "seconds": 6.0,
+        "nearest_frame": 144
+      },
+      {
+        "beat_index": 15,
+        "bar_index": 3,
+        "beat_in_bar": 4,
+        "seconds": 6.428571428571429,
+        "nearest_frame": 154
+      },
+      {
+        "beat_index": 16,
+        "bar_index": 4,
+        "beat_in_bar": 1,
+        "seconds": 6.857142857142857,
+        "nearest_frame": 165
+      },
+      {
+        "beat_index": 17,
+        "bar_index": 4,
+        "beat_in_bar": 2,
+        "seconds": 7.285714285714286,
+        "nearest_frame": 175
+      },
+      {
+        "beat_index": 18,
+        "bar_index": 4,
+        "beat_in_bar": 3,
+        "seconds": 7.714285714285714,
+        "nearest_frame": 185
+      },
+      {
+        "beat_index": 19,
+        "bar_index": 4,
+        "beat_in_bar": 4,
+        "seconds": 8.142857142857142,
+        "nearest_frame": 195
+      },
+      {
+        "beat_index": 20,
+        "bar_index": 5,
+        "beat_in_bar": 1,
+        "seconds": 8.571428571428571,
+        "nearest_frame": 206
+      },
+      {
+        "beat_index": 21,
+        "bar_index": 5,
+        "beat_in_bar": 2,
+        "seconds": 9.0,
+        "nearest_frame": 216
+      },
+      {
+        "beat_index": 22,
+        "bar_index": 5,
+        "beat_in_bar": 3,
+        "seconds": 9.428571428571429,
+        "nearest_frame": 226
+      },
+      {
+        "beat_index": 23,
+        "bar_index": 5,
+        "beat_in_bar": 4,
+        "seconds": 9.857142857142858,
+        "nearest_frame": 237
+      },
+      {
+        "beat_index": 24,
+        "bar_index": 6,
+        "beat_in_bar": 1,
+        "seconds": 10.285714285714286,
+        "nearest_frame": 247
+      },
+      {
+        "beat_index": 25,
+        "bar_index": 6,
+        "beat_in_bar": 2,
+        "seconds": 10.714285714285714,
+        "nearest_frame": 257
+      },
+      {
+        "beat_index": 26,
+        "bar_index": 6,
+        "beat_in_bar": 3,
+        "seconds": 11.142857142857142,
+        "nearest_frame": 267
+      },
+      {
+        "beat_index": 27,
+        "bar_index": 6,
+        "beat_in_bar": 4,
+        "seconds": 11.571428571428571,
+        "nearest_frame": 278
+      },
+      {
+        "beat_index": 28,
+        "bar_index": 7,
+        "beat_in_bar": 1,
+        "seconds": 12.0,
+        "nearest_frame": 288
+      },
+      {
+        "beat_index": 29,
+        "bar_index": 7,
+        "beat_in_bar": 2,
+        "seconds": 12.428571428571429,
+        "nearest_frame": 298
+      },
+      {
+        "beat_index": 30,
+        "bar_index": 7,
+        "beat_in_bar": 3,
+        "seconds": 12.857142857142858,
+        "nearest_frame": 309
+      },
+      {
+        "beat_index": 31,
+        "bar_index": 7,
+        "beat_in_bar": 4,
+        "seconds": 13.285714285714286,
+        "nearest_frame": 319
+      },
+      {
+        "beat_index": 32,
+        "bar_index": 8,
+        "beat_in_bar": 1,
+        "seconds": 13.714285714285714,
+        "nearest_frame": 329
+      },
+      {
+        "beat_index": 33,
+        "bar_index": 8,
+        "beat_in_bar": 2,
+        "seconds": 14.142857142857142,
+        "nearest_frame": 339
+      }
+    ],
+    "bar_events": [
+      {
+        "bar_index": 0,
+        "seconds": 0.0,
+        "nearest_frame": 0
+      },
+      {
+        "bar_index": 1,
+        "seconds": 1.7142857142857142,
+        "nearest_frame": 41
+      },
+      {
+        "bar_index": 2,
+        "seconds": 3.4285714285714284,
+        "nearest_frame": 82
+      },
+      {
+        "bar_index": 3,
+        "seconds": 5.142857142857143,
+        "nearest_frame": 123
+      },
+      {
+        "bar_index": 4,
+        "seconds": 6.857142857142857,
+        "nearest_frame": 165
+      },
+      {
+        "bar_index": 5,
+        "seconds": 8.571428571428571,
+        "nearest_frame": 206
+      },
+      {
+        "bar_index": 6,
+        "seconds": 10.285714285714286,
+        "nearest_frame": 247
+      },
+      {
+        "bar_index": 7,
+        "seconds": 12.0,
+        "nearest_frame": 288
+      },
+      {
+        "bar_index": 8,
+        "seconds": 13.714285714285714,
+        "nearest_frame": 329
+      }
+    ]
+  },
+  "allocation_method": "At least one shot per explicit section/gap; distribute remaining shots by bounded largest remainder using duration × supplied importance. Within each interval distribute its exact frames by largest remainder, minimum one frame per actual shot.",
+  "sections": [
+    {
+      "id": "SEC001",
+      "kind": "script_section",
+      "text": "Every delay",
+      "start_seconds": 0.0,
+      "end_seconds": 1.125,
+      "start_frame": 0,
+      "end_frame_exclusive": 27,
+      "frames": 27,
+      "importance": 1.0,
+      "source_segment_index": 1,
+      "source_time_fractions": {
+        "start": "0",
+        "end": "9/8"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 1.125
+    },
+    {
+      "id": "SEC002",
+      "kind": "script_section",
+      "text": "hides a system.",
+      "start_seconds": 1.125,
+      "end_seconds": 2.0416666666666665,
+      "start_frame": 27,
+      "end_frame_exclusive": 49,
+      "frames": 22,
+      "importance": 1.0,
+      "source_segment_index": 2,
+      "source_time_fractions": {
+        "start": "9/8",
+        "end": "49/24"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 0.9166666666666665
+    },
+    {
+      "id": "SEC003",
+      "kind": "script_section",
+      "text": "At Northline, orders crossed",
+      "start_seconds": 2.0416666666666665,
+      "end_seconds": 3.625,
+      "start_frame": 49,
+      "end_frame_exclusive": 87,
+      "frames": 38,
+      "importance": 1.0,
+      "source_segment_index": 3,
+      "source_time_fractions": {
+        "start": "49/24",
+        "end": "29/8"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 1.5833333333333335
+    },
+    {
+      "id": "SEC004",
+      "kind": "script_section",
+      "text": "seven desks",
+      "start_seconds": 3.625,
+      "end_seconds": 4.791666666666667,
+      "start_frame": 87,
+      "end_frame_exclusive": 115,
+      "frames": 28,
+      "importance": 1.0,
+      "source_segment_index": 4,
+      "source_time_fractions": {
+        "start": "29/8",
+        "end": "115/24"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 1.166666666666667
+    },
+    {
+      "id": "SEC005",
+      "kind": "script_section",
+      "text": "before they reached the workshop.",
+      "start_seconds": 4.791666666666667,
+      "end_seconds": 6.208333333333333,
+      "start_frame": 115,
+      "end_frame_exclusive": 149,
+      "frames": 34,
+      "importance": 1.0,
+      "source_segment_index": 5,
+      "source_time_fractions": {
+        "start": "115/24",
+        "end": "149/24"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 1.416666666666666
+    },
+    {
+      "id": "SEC006",
+      "kind": "script_section",
+      "text": "One missing note",
+      "start_seconds": 6.208333333333333,
+      "end_seconds": 7.125,
+      "start_frame": 149,
+      "end_frame_exclusive": 171,
+      "frames": 22,
+      "importance": 1.0,
+      "source_segment_index": 6,
+      "source_time_fractions": {
+        "start": "149/24",
+        "end": "57/8"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 0.916666666666667
+    },
+    {
+      "id": "SEC007",
+      "kind": "script_section",
+      "text": "stopped the line.",
+      "start_seconds": 7.125,
+      "end_seconds": 8.208333333333334,
+      "start_frame": 171,
+      "end_frame_exclusive": 197,
+      "frames": 26,
+      "importance": 1.0,
+      "source_segment_index": 7,
+      "source_time_fractions": {
+        "start": "57/8",
+        "end": "197/24"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 1.083333333333334
+    },
+    {
+      "id": "SEC008",
+      "kind": "script_section",
+      "text": "So the team replaced the handoffs",
+      "start_seconds": 8.208333333333334,
+      "end_seconds": 9.75,
+      "start_frame": 197,
+      "end_frame_exclusive": 234,
+      "frames": 37,
+      "importance": 1.0,
+      "source_segment_index": 8,
+      "source_time_fractions": {
+        "start": "197/24",
+        "end": "39/4"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 1.541666666666666
+    },
+    {
+      "id": "SEC009",
+      "kind": "script_section",
+      "text": "with a single shared record.",
+      "start_seconds": 9.75,
+      "end_seconds": 11.458333333333334,
+      "start_frame": 234,
+      "end_frame_exclusive": 275,
+      "frames": 41,
+      "importance": 1.0,
+      "source_segment_index": 9,
+      "source_time_fractions": {
+        "start": "39/4",
+        "end": "275/24"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 1.708333333333334
+    },
+    {
+      "id": "SEC010",
+      "kind": "script_section",
+      "text": "Fewer steps.",
+      "start_seconds": 11.458333333333334,
+      "end_seconds": 12.416666666666666,
+      "start_frame": 275,
+      "end_frame_exclusive": 298,
+      "frames": 23,
+      "importance": 1.0,
+      "source_segment_index": 10,
+      "source_time_fractions": {
+        "start": "275/24",
+        "end": "149/12"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 0.9583333333333321
+    },
+    {
+      "id": "SEC011",
+      "kind": "script_section",
+      "text": "Clear ownership.",
+      "start_seconds": 12.416666666666666,
+      "end_seconds": 13.416666666666666,
+      "start_frame": 298,
+      "end_frame_exclusive": 322,
+      "frames": 24,
+      "importance": 1.0,
+      "source_segment_index": 11,
+      "source_time_fractions": {
+        "start": "149/12",
+        "end": "161/12"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 1.0
+    },
+    {
+      "id": "SEC012",
+      "kind": "script_section",
+      "text": "Work moving again.",
+      "start_seconds": 13.416666666666666,
+      "end_seconds": 14.515,
+      "start_frame": 322,
+      "end_frame_exclusive": 349,
+      "frames": 27,
+      "importance": 1.0,
+      "source_segment_index": 12,
+      "source_time_fractions": {
+        "start": "161/12",
+        "end": "2903/200"
+      },
+      "timing_basis": "authored_visual_window",
+      "timing_provenance": "Caller-supplied authored_visual_window timestamps; internal boundaries rounded half up and final endpoint ceiled to cover all audio. No automatic word alignment was performed.",
+      "shot_count": 1,
+      "allocation_weight": 1.0983333333333345
+    }
+  ],
+  "omitted_subframe_gaps": [],
+  "shots": [
+    {
+      "id": "SH001",
+      "kind": "shot",
+      "section_id": "SEC001",
+      "start_frame": 0,
+      "end_frame_exclusive": 27,
+      "frames": 27,
+      "start_seconds": 0.0,
+      "end_seconds": 1.125,
+      "script_text": "Every delay",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "iris",
+        "duration_frames": 6,
+        "reason": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension. leads to The separated components spread along their shared shaft and settle into an intelligible system."
+      }
+    },
+    {
+      "id": "SH002",
+      "kind": "shot",
+      "section_id": "SEC002",
+      "start_frame": 27,
+      "end_frame_exclusive": 49,
+      "frames": 22,
+      "start_seconds": 1.125,
+      "end_seconds": 2.0416666666666665,
+      "script_text": "hides a system.",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "dissolve",
+        "duration_frames": 6,
+        "reason": "The separated components spread along their shared shaft and settle into an intelligible system. leads to Order cards advance down the intake strip toward the receiving opening."
+      }
+    },
+    {
+      "id": "SH003",
+      "kind": "shot",
+      "section_id": "SEC003",
+      "start_frame": 49,
+      "end_frame_exclusive": 87,
+      "frames": 38,
+      "start_seconds": 2.0416666666666665,
+      "end_seconds": 3.625,
+      "script_text": "At Northline, orders crossed",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "wipe",
+        "duration_frames": 6,
+        "reason": "Order cards advance down the intake strip toward the receiving opening. leads to The packet travels above the seven desk islands and settles near the last handoff."
+      }
+    },
+    {
+      "id": "SH004",
+      "kind": "shot",
+      "section_id": "SEC004",
+      "start_frame": 87,
+      "end_frame_exclusive": 115,
+      "frames": 28,
+      "start_seconds": 3.625,
+      "end_seconds": 4.791666666666667,
+      "script_text": "seven desks",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "passing",
+        "duration_frames": 6,
+        "reason": "The packet travels above the seven desk islands and settles near the last handoff. leads to The last stretch of route meets the workshop threshold and settles there."
+      }
+    },
+    {
+      "id": "SH005",
+      "kind": "shot",
+      "section_id": "SEC005",
+      "start_frame": 115,
+      "end_frame_exclusive": 149,
+      "frames": 34,
+      "start_seconds": 4.791666666666667,
+      "end_seconds": 6.208333333333333,
+      "script_text": "before they reached the workshop.",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "fade",
+        "duration_frames": 6,
+        "reason": "The last stretch of route meets the workshop threshold and settles there. leads to The folder opens away from the stack, exposing an empty slot instead of an expected note."
+      }
+    },
+    {
+      "id": "SH006",
+      "kind": "shot",
+      "section_id": "SEC006",
+      "start_frame": 149,
+      "end_frame_exclusive": 171,
+      "frames": 22,
+      "start_seconds": 6.208333333333333,
+      "end_seconds": 7.125,
+      "script_text": "One missing note",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "wipe",
+        "duration_frames": 6,
+        "reason": "The folder opens away from the stack, exposing an empty slot instead of an expected note. leads to The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible."
+      }
+    },
+    {
+      "id": "SH007",
+      "kind": "shot",
+      "section_id": "SEC007",
+      "start_frame": 171,
+      "end_frame_exclusive": 197,
+      "frames": 26,
+      "start_seconds": 7.125,
+      "end_seconds": 8.208333333333334,
+      "script_text": "stopped the line.",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "dissolve",
+        "duration_frames": 6,
+        "reason": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible. leads to The old handoff cards converge toward the one stable record."
+      }
+    },
+    {
+      "id": "SH008",
+      "kind": "shot",
+      "section_id": "SEC008",
+      "start_frame": 197,
+      "end_frame_exclusive": 234,
+      "frames": 37,
+      "start_seconds": 8.208333333333334,
+      "end_seconds": 9.75,
+      "script_text": "So the team replaced the handoffs",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "foreground_match_cut",
+        "duration_frames": 0,
+        "reason": "The old handoff cards converge toward the one stable record. leads to New shared connections extend from the stable record to the separated stations and settle."
+      }
+    },
+    {
+      "id": "SH009",
+      "kind": "shot",
+      "section_id": "SEC009",
+      "start_frame": 234,
+      "end_frame_exclusive": 275,
+      "frames": 41,
+      "start_seconds": 9.75,
+      "end_seconds": 11.458333333333334,
+      "script_text": "with a single shared record.",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "wipe",
+        "duration_frames": 6,
+        "reason": "New shared connections extend from the stable record to the separated stations and settle. leads to The short direct route advances across the old zigzag and settles as the dominant path."
+      }
+    },
+    {
+      "id": "SH010",
+      "kind": "shot",
+      "section_id": "SEC010",
+      "start_frame": 275,
+      "end_frame_exclusive": 298,
+      "frames": 23,
+      "start_seconds": 11.458333333333334,
+      "end_seconds": 12.416666666666666,
+      "script_text": "Fewer steps.",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "dissolve",
+        "duration_frames": 6,
+        "reason": "The short direct route advances across the old zigzag and settles as the dominant path. leads to The stamp presses the record; contact precedes the visible ownership imprint and a settled hold."
+      }
+    },
+    {
+      "id": "SH011",
+      "kind": "shot",
+      "section_id": "SEC011",
+      "start_frame": 298,
+      "end_frame_exclusive": 322,
+      "frames": 24,
+      "start_seconds": 12.416666666666666,
+      "end_seconds": 13.416666666666666,
+      "script_text": "Clear ownership.",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": {
+        "id": "wipe",
+        "duration_frames": 6,
+        "reason": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold. leads to The packet moves along the reopened route into the portal, then the clear path holds through the end."
+      }
+    },
+    {
+      "id": "SH012",
+      "kind": "shot",
+      "section_id": "SEC012",
+      "start_frame": 322,
+      "end_frame_exclusive": 349,
+      "frames": 27,
+      "start_seconds": 13.416666666666666,
+      "end_seconds": 14.541666666666666,
+      "script_text": "Work moving again.",
+      "direction_status": "authored_plan_pending_final_visual_review",
+      "transition_to_next": null
+    }
+  ],
+  "alignment_notice": "Section times, if present, are supplied input. This helper performs no speech recognition or forced word alignment. Proposed shot boundaries are a timing scaffold, not measured visual events.",
+  "direction_notice": "Every shot needs meaningful visual direction and a justified transition. Null transition_to_next means pending; use validate_timeline.py --require-directed after directing. No audio mood is inferred."
+}

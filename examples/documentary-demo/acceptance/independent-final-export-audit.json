@@ -1,0 +1,348 @@
+{
+  "schema": "documentary-independent-final-export-audit/1",
+  "review_context_date": "2026-12-07",
+  "auditor": "Independent exporter, audio and Voltcrate late-native reviewer",
+  "status": "byte_integrity_verified_artistic_target_unmet_or_unverified",
+  "scope": "Read-only inspection of the finalization helper and actual exported delivery files. No source or original project changed. No Git operation, render, continuous playback or listening performed by this audit.",
+  "reviewed_helpers": [
+    {
+      "path": "/tmp/finalize-documentary-review-export.py",
+      "sha256": "ece1b1daa5e03569f5d43bebe8522db9b91f8196a90cac64369c7837c8ffa0e2",
+      "size_bytes": 15853
+    },
+    {
+      "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/export_demo.py",
+      "sha256": "46e2c5bb3cf09f2c799bedc60bad4a3d36ff2bebecb8ffa6579639415e702590",
+      "size_bytes": 53042
+    },
+    {
+      "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/bind_review.py",
+      "sha256": "1bb1b47d28e17918c907c57a6fbb53cbd3e3461da921ef778e837e65542141f2",
+      "size_bytes": 12295
+    }
+  ],
+  "production_source_binding": {
+    "freeze": {
+      "path": "/workspace/scratch/8348ad39a651/documentary-revised/production-freeze.json",
+      "sha256": "7fcaf4b271942fe1fbdd2bb1cf2c7946471eb7b1fd874080d53fb277c80c0c0a",
+      "size_bytes": 13389
+    },
+    "publication": {
+      "path": "/workspace/scratch/8348ad39a651/documentary-revised/source-publication.json",
+      "sha256": "2828c0917b1057587b13054c3e87dc7420675516207279be2da31f592d76aac5",
+      "size_bytes": 259
+    },
+    "local_commit": "f05e9ec84ec1437aad3bfc766d569527e9af4fbb",
+    "published_commit": "59c6db157b954a807daf07f281ef916bb8488734",
+    "identical_tree": "75e42844e1d3226826d8089ccb18ed697768f3a9",
+    "qualification": "The recorded identical-tree binding and individual artifact hashes were read; this audit made no new Git/server verification."
+  },
+  "projects": [
+    {
+      "brand": "northvale",
+      "export_index": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/export-index.json",
+        "sha256": "189ac6bd5fa9b58e141be736b0b9208c26e8858825f680b90bb3ad9484b51539"
+      },
+      "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+      "checks": 4314,
+      "failures": [],
+      "archive_members_checked": 770,
+      "uncompressed_member_bytes_hashed": 980183746,
+      "archive_parts_checked": 7,
+      "extra_evidence_checked": 74,
+      "native_review": {
+        "included": true,
+        "shots": 50,
+        "boundaries": 49,
+        "frames": 382
+      },
+      "rubric_scores": {
+        "Layering/depth": 3,
+        "Camera": null,
+        "Finishing": 4,
+        "Typography": 3,
+        "Editing rhythm": null,
+        "Sound design": null,
+        "Voice": null,
+        "Writing": 4,
+        "Brand fit": 4
+      },
+      "scope": "Read-only independent byte and linkage audit; no visual review, playback or listening added. Every ZIP member was decompressed and SHA-256 checked against its recorded manifest. No original project changed.",
+      "export_completion": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-export-completion.json",
+        "sha256": "85c0661ca61bef510251b6429b03c07b8327d8758cc6907accc3e01773de5171",
+        "size_bytes": 1274
+      },
+      "cache_removal_receipt": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/cache-removal.json",
+        "sha256": "1ec52b4af256b68d440fbe6335e1f21ad4173c7fd3afc7eb40d0ea4d470d4368",
+        "size_bytes": 410675
+      },
+      "reviewed_rubric": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/reviewed-self-score.json",
+        "sha256": "5d2f60842a0d00d6ed4fde89d3c46b890510d8ca25b0571739846e00a84107a9",
+        "size_bytes": 15240
+      },
+      "small_repo_proofs_checked": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/self-score.json",
+          "sha256": "5d2f60842a0d00d6ed4fde89d3c46b890510d8ca25b0571739846e00a84107a9",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-self-score.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/native-review.json",
+          "sha256": "9fc2540305542c21bcb176d8545a2e5a1a1b41d31991736606482d636bc89be7",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-native-review-complete.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/reviewed-shot-ledger.json",
+          "sha256": "02741ecd7ff3f0b02998d65764f0059f4f0feedabe41fc90973bdea822ce5a86",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-bound-review/reviewed-shot-ledger.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/final-design-validation.json",
+          "sha256": "fd6a95d12c9fbf29c2d7f3d7f2b832e306cf41f7e5cff8766f64068f9dd6de81",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-bound-review/final-design-validation.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/audio-review.json",
+          "sha256": "d99e8602e04ba912de17ec4b6c1e30151901eb5bb6aa0b99a929e2af8cf278be",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/northvale-audio/audio-review.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/loudness.json",
+          "sha256": "9666a8dfec0238fa9acf0de80ce56ff28a4edf9352abef6be775c06dc3795d0f",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/proofs/loudness.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/offline-execution.json",
+          "sha256": "79a31b69216856a12362977809d4b6104d2b23dcbd4c526c009be1a8c9b7f35a",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/northvale-offline.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/look_profile.json",
+          "sha256": "675d451637b9a4d05d25130ffa147bd07a6fdcf5a9be961100c3d1ba1799f042",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/proofs/look-profile.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/brand_board.png",
+          "sha256": "e57d9c1dd5d07816d54a65060aeb501cec36390eb86d810558746522c481ea18",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/proofs/brand-board.png"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/thumbnail.png",
+          "sha256": "42dcc0fb3054fd895aaa05becdd7494f7639ef969043fdb5a3e00f301d6db9a5",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/proofs/thumbnail.png"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/flyer.png",
+          "sha256": "bfbfc3340862bb75bcb520020e322dcb20c8a2170762b64b198ecf5fee1f19e9",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/proofs/flyer-4x5.png"
+        }
+      ],
+      "final_design_status": "invalid",
+      "unresolved_visual_records": [
+        {
+          "category": "shot_reviews",
+          "id": "S22",
+          "decision": "fail",
+          "observation": "The left chart builds to 1/2018 and12/2021 beside the parcel-stack print. At630 the labels are clear near the baseline with minimal bars; at 631 the growing2021 bar has three vertically separated translucent12 labels. The exact manifest declares coverage-chart read hold 630–687, so631 is a held-copy defect despite the later clean settled633 sample. The original interpretation that631 was outside the numeric hold was wrong and is explicitly corrected in the amendment. The later full bars, labels and disclosure are clear."
+        }
+      ],
+      "snapshot_labeling": {
+        "unchanged_pipeline_rubric": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/proofs/self-score.json",
+          "sha256": "306d9741c02c814b223b1472a88daead7dd2556760f96d60e7d5d43ebbf34e58",
+          "size_bytes": 4273
+        },
+        "later_actual_review_rubric": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/northvale/reviewed-self-score.json",
+          "sha256": "5d2f60842a0d00d6ed4fde89d3c46b890510d8ca25b0571739846e00a84107a9",
+          "size_bytes": 15240
+        },
+        "later_review_is_inside_verified_extra_evidence": true
+      }
+    },
+    {
+      "brand": "voltcrate",
+      "export_index": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/export-index.json",
+        "sha256": "f700c29bf8690927bafe223ff719b4b42e172f892ea689f3e5ffe84f67e0f7a2"
+      },
+      "movie_sha256": "394f0bb1768dba80a644bb4401a7a61466e8d36476c8b7fb3f8b36c25c80454a",
+      "checks": 4321,
+      "failures": [],
+      "archive_members_checked": 771,
+      "uncompressed_member_bytes_hashed": 1235438348,
+      "archive_parts_checked": 8,
+      "extra_evidence_checked": 75,
+      "native_review": {
+        "included": true,
+        "shots": 50,
+        "boundaries": 49,
+        "frames": 382
+      },
+      "rubric_scores": {
+        "Layering/depth": 3,
+        "Camera": null,
+        "Finishing": 4,
+        "Typography": 3,
+        "Editing rhythm": null,
+        "Sound design": null,
+        "Voice": null,
+        "Writing": 4,
+        "Brand fit": 4
+      },
+      "scope": "Read-only independent byte and linkage audit; no visual review, playback or listening added. Every ZIP member was decompressed and SHA-256 checked against its recorded manifest. No original project changed.",
+      "export_completion": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-export-completion.json",
+        "sha256": "8212f7915e02b70be19313edeffb27eb11586b27d44fd48326ae304e5168e7a7",
+        "size_bytes": 2640
+      },
+      "cache_removal_receipt": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/cache-removal.json",
+        "sha256": "72c1c97b02053f4d8c0cad7616ec42099363f4ac61038bb8949f8556f85f4340",
+        "size_bytes": 410675
+      },
+      "reviewed_rubric": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/reviewed-self-score.json",
+        "sha256": "f2f709a5ebb8a1cfd782facc04c3dd319d47256b42ac037a25bdc6c506ee46b5",
+        "size_bytes": 15236
+      },
+      "small_repo_proofs_checked": [
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/self-score.json",
+          "sha256": "f2f709a5ebb8a1cfd782facc04c3dd319d47256b42ac037a25bdc6c506ee46b5",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-self-score.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/native-review.json",
+          "sha256": "588e41adb79d206a9faa7a5fe16b68c441e33655df6feeb6c0f98a95bb1debb8",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-native-review-complete.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/reviewed-shot-ledger.json",
+          "sha256": "de33170744192d9dab6f250856f048b1e3ad51807352ffcf38d46ea38172e2fa",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-bound-review/reviewed-shot-ledger.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/final-design-validation.json",
+          "sha256": "5e1c61778d6b2fc5167182a05e55d345ea29f65ffd7348421697826b165a80fc",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-bound-review/final-design-validation.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/audio-review.json",
+          "sha256": "34024d08caefded34cdf8368db4e92306d20f296182711f00720f79d76bc65cb",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-audio/audio-review.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/loudness.json",
+          "sha256": "c134a2a42c787387cee5bf16cebcae1146294fbae301c6e96d0a40d5e3fffcf2",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/proofs/loudness.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/offline-execution.json",
+          "sha256": "b5448a285646b20cdecf8e32df31caefed6e49c672b7ea3b2aeda504268f1a6e",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate-offline.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/look_profile.json",
+          "sha256": "a7945a0517ad1580d60f01bbc27601334f275eca842267bdef0c1716507b064b",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/proofs/look-profile.json"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/brand_board.png",
+          "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/proofs/brand-board.png"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/thumbnail.png",
+          "sha256": "1a3ad634e93ef07ba86baced6f49da4cfc2680f60bbb2568d2226ce36f9e2d46",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/proofs/thumbnail.png"
+        },
+        {
+          "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/flyer.png",
+          "sha256": "aef369509bcf4c3470276d39fac25bee52684536f096345681b8afceb50b8dde",
+          "matches": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/proofs/flyer-4x5.png"
+        }
+      ],
+      "final_design_status": "invalid",
+      "unresolved_visual_records": [
+        {
+          "category": "shot_reviews",
+          "id": "S04",
+          "decision": "fail",
+          "observation": "The receipt in front of the market print and THE PROMISE headline fit cleanly; settled105 and held123 keep every letter, including final E, readable. However, at103—the first declared S04 information-read frame—the highlight handoff blends opposite letter/block colors and visibly weakens contrast. Native5×5 median spot checks give H stroke versus block2.82:1 and P stem versus block2.66:1. This is a transient held-copy contrast failure, distinct from the corrected persistent exposed-E defect. Disclosure remains readable."
+        },
+        {
+          "category": "shot_reviews",
+          "id": "S22",
+          "decision": "fail",
+          "observation": "Inspected declared states629,631,633,656 plus630. The chart's 12 label is duplicated vertically at629 and remains ghosted at630–631 while the 2021 bar grows. The protected coverage-chart hold is [630,687), so630–631 violate a clean held-value reading state. Settled633 and late656 have crisp 1/2018 and12/2021 labels and cased acid bars; disclosure remains clear."
+        },
+        {
+          "category": "boundary_reviews",
+          "id": "B03",
+          "decision": "fail",
+          "observation": "A short wipe replaces clock/parcel prints with a receipt in front of a market print. Incoming THE and outgoing TOMORROW are masked at99; receipt and clock overlap at100–101, with a clean receipt destination by102. The103 word-highlight handoff briefly lowers main-title contrast; it is preserved here as a transient weakness, not ignored."
+        },
+        {
+          "category": "boundary_reviews",
+          "id": "B21",
+          "decision": "fail",
+          "observation": "All frames 627–630 inspected. 628 overlays the incoming chart with the old route/counter. 629 exposes the full chart, with duplicated moving 12 label positions and mixed district/parcel art. 630 resolves the parcel art, but the 12 label still has three vertically offset positions as the bar grows."
+        }
+      ],
+      "snapshot_labeling": {
+        "unchanged_pipeline_rubric": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/proofs/self-score.json",
+          "sha256": "a85e23f50719e2e62066f48315e355c7ec4ae003718239cd5ecddfd71d8b66ec",
+          "size_bytes": 4273
+        },
+        "later_actual_review_rubric": {
+          "path": "/workspace/scratch/8348ad39a651/documentary-revised/downloads/voltcrate/reviewed-self-score.json",
+          "sha256": "f2f709a5ebb8a1cfd782facc04c3dd319d47256b42ac037a25bdc6c506ee46b5",
+          "size_bytes": 15236
+        },
+        "later_review_is_inside_verified_extra_evidence": true
+      }
+    }
+  ],
+  "totals": {
+    "archive_parts": 15,
+    "archive_members": 1541,
+    "uncompressed_member_bytes_hashed": 2215622094,
+    "extra_evidence_records_per_export": 149,
+    "repo_proof_copies": 22,
+    "byte_or_link_failures": 0
+  },
+  "finalizer_review": {
+    "decisions": "All existing source decisions are preserved; the unchanged final design validator remains invalid for both films. No overall acceptance is manufactured.",
+    "rubric": "The later actual rubric binds each movie, assigns 3 to layering and typography, 4 only to the expressly scoped finishing/writing/visual-brand observations, and null to camera/editing/sound/voice.",
+    "coverage": "50 shot reviews and 49 boundary reviews per film; each native evidence inventory has 382 selected frames. This is not every movie frame or continuous playback.",
+    "portability": "Original bytes and paths are preserved. The scene has a separately hashed path-only derivative; archive-member inventories locate original evidence after moving. Original pipeline state is explicitly not a portable resume point.",
+    "source_scope": "No git source tree is duplicated. A caller-supplied published commit reference is distinguished from verified runtime/input hashes.",
+    "supplementary_evidence": "Part reviews, amendments, journals, audio reports/annotations/buses/logs, source licences, test summary, production/publication binding, comparison and native frames are preserved through member inventories and verified hashes."
+  },
+  "delivery_labeling_notes": [
+    {
+      "topic": "Two self-score files",
+      "observation": "proofs/self-score.json is the unchanged original pipeline rubric with unverified categories. reviewed-self-score.json and the numbered supplementary review entry contain the later actual review.",
+      "required_presentation": "Present the later reviewed rubric as the final self-score; retain the original as an audit snapshot."
+    },
+    {
+      "topic": "Cache snapshot and later deletion",
+      "observation": "The export README and export-index describe the original cache retention at export time. The separately bound cache-removal.json records subsequent deletion of reproducible render/sequence PNGs after verified export.",
+      "required_presentation": "Include the removal receipt in final delivery and describe the moved original state as non-resumable. Native review PNGs, movies, stems, generated editables and unchanged audit records remain in the preserved delivery."
+    }
+  ],
+  "limits": [
+    "No listening occurred; numerical audio acceptance cannot establish soundtrack appropriateness or voice performance.",
+    "No normal-speed continuous playback occurred; camera and editing rhythm remain unverified.",
+    "Known held-copy defects remain in both films and are retained as failures.",
+    "Geometric illustration and repeated arrangements remain below the stated craft target.",
+    "Windows execution and an independent local-machine Tier A run were not observed.",
+    "This audit verifies exported bytes and evidence linkage, not GitHub publication or Library availability."
+  ]
+}

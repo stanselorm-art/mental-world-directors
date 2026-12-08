@@ -1,0 +1,63 @@
+{
+  "schema": "mental-world-independent-acceptance-audit/1",
+  "reviewer": "acceptance_verifier",
+  "review_date": "2026-12-06",
+  "repo": "/workspace/scratch/96206dc4d584/mental-world-directors",
+  "base_commit": "0c5132503e14d6236927a82a00e51cb7671c0372",
+  "tested_working_head": "8eb3875655632a5bb08cf8316ce394d3a5ee0685",
+  "source_edit_freeze": "Active Tier A/B source snapshot; no source changes by this reviewer after harness delivery.",
+  "immutable_contracts": [
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_shot_design.py",
+      "sha256": "000850cee201946a3c03b35e1c3d65d4e2d3765775a41f583d0d7699ec080599",
+      "identical_to_published_baseline": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_choreography.py",
+      "sha256": "2176ef1c7ba41dbc8679fd4b7424013de0b4cdc567b3b3620d88d8abf6b53ac4",
+      "identical_to_published_baseline": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/brand_engine_cli.cjs",
+      "sha256": "4eb0c3d11b94e97af1ce7fbd1f744e59cdca2f9732ad0c558b9bd2e062174d67",
+      "identical_to_published_baseline": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/brand_engine_cli.cjs",
+      "sha256": "4eb0c3d11b94e97af1ce7fbd1f744e59cdca2f9732ad0c558b9bd2e062174d67",
+      "identical_to_published_baseline": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/references/transition-grammar.md",
+      "sha256": "842f21877d1c3da8cfaedca3e8f5dbe3ea4ce573b46448ef6352b1d5b26fc3d0",
+      "identical_to_published_baseline": true
+    }
+  ],
+  "prior_targeted_test_results": {
+    "timing_test.py": "68/68 passed",
+    "choreography_test.py": "55/55 passed",
+    "motion brand_engine_test.cjs": "10/10 passed",
+    "flyer brand_engine_test.cjs": "10/10 passed",
+    "test_style_mode.py": "17/17 passed",
+    "test_shot_design.py": "26/26 passed",
+    "test_offline_acceptance.py": "4/4 passed"
+  },
+  "static_findings": [
+    "No applicable AGENTS.md found in repository or parent directories.",
+    "Exact names and mode behavior preserved: mental_world is the default; documentary remains opt-in.",
+    "No named hosted AI generation service or API endpoint was added to tracked text; generic hosted-service mentions are prohibitions.",
+    "Production demo/compositor/audio code paths use local tools; no network imports or network calls observed.",
+    "Existing timing allocation/formula functions remain AST-identical; changes concern actual alignment and audio-measurement support."
+  ],
+  "new_evidence": [
+    "tools/run_offline_acceptance.py enforces inherited Linux syscall network denial with no permissive fallback and limits parent Python process execution to current Python/explicit FFmpeg.",
+    "Parent and child socket creation actually returned EPERM without an external connection attempt; Blender, Node and FFprobe probes were actually rejected.",
+    "Fresh actual Tier A and B integrated outputs are still in progress."
+  ],
+  "scope_limits": [
+    "Static/tests prove their specific invariants, not final-film artistic quality.",
+    "Offline harness is a Linux capability-restriction acceptance run, not a freshly provisioned OS or general adversarial sandbox.",
+    "Final native-frame review, final gate and final muxed-audio measurements must bind the completed integrated outputs.",
+    "No normal-speed playback or listening is claimed."
+  ]
+}

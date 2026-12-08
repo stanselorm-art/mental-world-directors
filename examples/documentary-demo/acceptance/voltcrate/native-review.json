@@ -1,0 +1,1503 @@
+{
+  "schema": "documentary-native-review/1",
+  "reviewer": "Documentary integration review team; individual reviewers retained per item",
+  "movie_sha256": "394f0bb1768dba80a644bb4401a7a61466e8d36476c8b7fb3f8b36c25c80454a",
+  "shot_reviews": [
+    {
+      "id": "S01",
+      "decision": "pass",
+      "key_frame": 4,
+      "inspected_frame_ids": [
+        0,
+        2,
+        4,
+        31
+      ],
+      "observation": "The opening parcel occupies a pale foreground print at right, a darker warehouse print sits behind it, and the ASTER RELAY lower-third reads clearly at left. At0,2,4 the parcel shifts right and settles; the31 held state keeps text and object clear. The persistent fictional-story disclosure remains readable against dark ground; no clipping observed.",
+      "comparison_observation": "Opening composition; there are no prior shots. The separated left identity label and right parcel/warehouse stack establish a spatial reference for later motifs.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S02",
+      "decision": "pass",
+      "key_frame": 39,
+      "inspected_frame_ids": [
+        35,
+        37,
+        39,
+        64
+      ],
+      "observation": "The parcel is now an isolated cutout below a route print, with EVERY PARCEL in large display type at left. The acid word block is clear in the settled state; the unhighlighted64 hold is also readable. Disclosure stays clear. The35 transition contains temporary doubled parcel geometry, gone in37/39.",
+      "comparison_observation": "Compared with S01, the repeated parcel loses its large foreground print and shifts below a route context; the left lower-third becomes bold word type. The motif continues the story but the object/context relationship and typography are visibly different.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S03",
+      "decision": "pass",
+      "key_frame": 72,
+      "inspected_frame_ids": [
+        68,
+        70,
+        72,
+        98
+      ],
+      "observation": "A large clock print becomes the foreground subject at right, with a smaller parcel print upper left and TOMORROW below it. Clock face, word and disclosure are clear at70/72 and98; the68 state is a documented wipe overlap with the previous parcel/route. No persistent copy collision or clipping observed.",
+      "comparison_observation": "Compared with S01–S02, the parcel is demoted to a small context print while the clock becomes the dominant object. The left word moves lower, and the two-print diagonal differs from the opening label/parcel stack and the isolated travelling-parcel layout.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S04",
+      "decision": "fail",
+      "key_frame": 105,
+      "inspected_frame_ids": [
+        101,
+        103,
+        105,
+        123
+      ],
+      "observation": "The receipt in front of the market print and THE PROMISE headline fit cleanly; settled105 and held123 keep every letter, including final E, readable. However, at103—the first declared S04 information-read frame—the highlight handoff blends opposite letter/block colors and visibly weakens contrast. Native5×5 median spot checks give H stroke versus block2.82:1 and P stem versus block2.66:1. This is a transient held-copy contrast failure, distinct from the corrected persistent exposed-E defect. Disclosure remains readable.",
+      "comparison_observation": "Compared with S01–S03, a receipt is the new foreground evidence, with market context behind rather than the earlier parcel/route/clock relationships. Left display type retains a familiar layout but the paper-document proposition is distinct. The contrast failure is in highlight timing rather than repeated geometry.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S05",
+      "decision": "pass",
+      "key_frame": 131,
+      "inspected_frame_ids": [
+        127,
+        129,
+        131,
+        173
+      ],
+      "observation": "The count animates from0 in the127 entrance to1 by129;1 PROMISE is clear at settled131 and held173. Four parcels occupy the right foreground under a warehouse context print. Neither card text nor disclosure is clipped or obscured in the held states.",
+      "comparison_observation": "Compared with S01–S04, this returns to warehouse/parcel motifs but replaces the single hero with a stack and uses a numerical proposition at left. It is closest to S01 in subject family, yet the multiple parcels, dominant count and reduced individual object sizes alter the hierarchy and meaning.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S06",
+      "decision": "pass",
+      "key_frame": 181,
+      "inspected_frame_ids": [
+        177,
+        179,
+        181,
+        223
+      ],
+      "observation": "The title card spans the centre with a dark bolt-logo tile left and THE PROMISE OF TOMORROW in two lines to its right. Title, exact supplied mark and acid rule are clean at181 and223. Background ledger/clock prints remain subordinate. The177 entrance masks part of title temporarily; completed states have no clipping or lost letters.",
+      "comparison_observation": "Compared with S01–S05, this is the first broad central title-and-logo card. The clock returns as background rather than S03's dominant subject, and the left/right object proposition gives way to one unified title panel.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S07",
+      "decision": "pass",
+      "key_frame": 231,
+      "inspected_frame_ids": [
+        227,
+        229,
+        231,
+        252
+      ],
+      "observation": "The chapter card resolves to ORIGIN / 01 on a large torn pale sheet, with an expanding cased accent rule. Both words and number have generous paper margins at the settled and pre-transition states; the continuous disclosure remains separate and readable. The initial 227 state retains some ordinary outgoing title fragments, cleared before settlement.",
+      "comparison_observation": "Compared with all prior S01–S06, this reuses S06's central paper dominance but changes to chapter hierarchy: right-aligned number, wide empty upper-left field, long rule and low-left ORIGIN. The background route and market prints establish the origin section rather than repeating the film-title lockup.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S08",
+      "decision": "pass",
+      "key_frame": 260,
+      "inspected_frame_ids": [
+        256,
+        258,
+        260,
+        284
+      ],
+      "observation": "3 RIDERS resolves on the left paper card and stays clear at 258, 260 and 284. The three pale-and-acid bicycle cutouts read cleanly against the dark ground; the upper-right market paper is secondary. The animated 0/1 mix at 256 is confined to the entrance. No held text clipping or disclosure collision is visible.",
+      "comparison_observation": "Against all prior S01–S07, the left counter resembles S05's information position, but the three exposed bicycle silhouettes and top-right market context create a new lower-right rhythm and explain the original team. S07's central chapter slab has been replaced by separated information and object groups.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S09",
+      "decision": "pass",
+      "key_frame": 292,
+      "inspected_frame_ids": [
+        288,
+        290,
+        292,
+        315
+      ],
+      "observation": "The route trace progresses to a single outlined acid endpoint by 292 and remains fully visible at 315. The large right market print and smaller upper-left bicycle print are distinct from the lower-left route. The disclosure's dark backing prevents its pale letters merging into the bicycle paper. No text or route crop is visible in the held states.",
+      "comparison_observation": "Compared with all prior S01–S08, this is the first dominant market print paired with a separate active route plane. S08's exposed bicycles become a subdued upper-left context image; the bright route card occupies the lower-left position, creating a three-paper triangle rather than the prior counter-plus-cutouts arrangement.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S10",
+      "decision": "pass",
+      "key_frame": 323,
+      "inspected_frame_ids": [
+        319,
+        321,
+        323,
+        341
+      ],
+      "observation": "The left TRUST callout reads clearly on pale paper beside the large handoff illustration. The selected entrance state has layered market/hand fragments, but the midpoint, settled and pre-transition states show a clean destination. The single word, parcel and disclosure are uncropped and distinct.",
+      "comparison_observation": "Compared with all prior S01–S09, this first close handoff illustration changes the evidence from logistics objects to an exchange. Its left callout/right foreground arrangement resembles the opening asymmetry, but the one-word callout, pair of hands and secondary market sliver create a different hierarchy than either the parcel hero or route triptych.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S11",
+      "decision": "pass",
+      "key_frame": 347,
+      "inspected_frame_ids": [
+        345,
+        346,
+        347,
+        348,
+        362
+      ],
+      "observation": "The right clock cutout and upper bicycle print are clear, with SPEED on the left. The action-start highlight at 345 is visibly muted, while 346–348 show crisp black letters on acid and 362 shows crisp pale letters on dark. The declared information hold is [348,363), and its inspected first/last states are readable. Disclosure remains clear.",
+      "comparison_observation": "Compared with all prior S01–S10, the clock returns from S03 as an isolated circular cutout rather than a dominant rectangular print. Its lower-right placement below the subdued bicycle sheet and the one-word left headline create a more open silhouette than S03's diagonal paper arrangement or S10's handoff rectangle.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S12",
+      "decision": "pass",
+      "key_frame": 369,
+      "inspected_frame_ids": [
+        365,
+        367,
+        369,
+        387
+      ],
+      "observation": "SHARED ROUTE is readable throughout its selected states, first with an acid emphasis behind SHARED and then as black text on pale. The large ledger print and upper-left route print remain distinct. The small acid ledger checkmarks are softer than the dark page outline, a decorative contrast weakness retained in these notes; no held text clips or loses readability.",
+      "comparison_observation": "Compared with all prior S01–S11, the open ledger becomes the dominant right evidence object for the first time. The upper-left route and lower-left callout form a stacked pair, closest in broad layout to S09's triptych but with a written shared system rather than the market/active-route emphasis. S11's isolated clock is replaced by a broad paper object.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S13",
+      "decision": "pass",
+      "key_frame": 395,
+      "inspected_frame_ids": [
+        391,
+        393,
+        395,
+        414
+      ],
+      "observation": "The three-person print becomes the dominant right object, with a market sheet behind. KNOWN CUSTOMERS is fully readable, including letters adjacent to the pale paper where the correction's dark backing is visible. The initial ledger/person overlay at 391 resolves before settlement; all held text and figure heads remain uncropped.",
+      "comparison_observation": "Compared with all prior S01–S12, the first prominent human-group print shifts the story from routes and objects to customers. It uses the recurring left-copy/right-evidence balance, but the long low headline, three different-sized figures and market context distinguish it from S10's exchange and S12's ledger. The layout language is consistent rather than a completely new template.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S14",
+      "decision": "pass",
+      "key_frame": 422,
+      "inspected_frame_ids": [
+        418,
+        420,
+        422,
+        450
+      ],
+      "observation": "HAND TO HAND remains large and clear against the dark background once the wipe resolves. Exposed pale and acid hand shapes and the small parcel are visible with separation below the subdued parcel print. The entrance overlaps the outgoing people paper at 418; midpoint, settled and late held states show no remaining strip, clipping or disclosure obstruction.",
+      "comparison_observation": "Compared with all prior S01–S13, this deliberately revisits S10's handoff in a new treatment: the foreground paper is removed so the hands and parcel become exposed silhouettes, the text becomes a broad upper-left headline, and the context object is a parcel rather than a market. The repeated subject strengthens continuity while changing its framing and emphasis.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S15",
+      "decision": "pass",
+      "observation": "Inspected declared states 454, 456, 458 and 475. The initial clock/hand overlap clears by 456; EVENING, the warehouse context and the large clock print are clean at settled 458 and pre-transition 475. The acid clock hand and black ring remain distinguishable, and disclosure/backing stays clear.",
+      "comparison_observation": "Compared with all S01–S14: this returns to the dominant clock-print arrangement seen in S03, but pairs it with warehouse context and a lower-left single-word evening cue; S11 instead had an isolated cutout clock. The immediate S14 handoff cutout is replaced by a large paper-backed clock, changing the foreground material and focus while retaining the recurring left-copy/right-evidence structure.",
+      "inspected_frame_ids": [
+        454,
+        456,
+        458,
+        475
+      ],
+      "key_frame": 458,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S16",
+      "decision": "pass",
+      "observation": "Inspected 478, 479, 480 and 494. The checklist replaces the clock by 479; CHECK and the disclosure are clear at settled 480 and last hold 494. The six acid check marks remain a low-contrast decorative detail on the pale ledger, with a strong dark border and visible grey rules; no primary text is clipped.",
+      "comparison_observation": "Compared with all S01–S15: S12 also used a dominant ledger, but this is a larger, lower, right-side ledger with a bicycle context behind rather than a route sheet above left and a SHARED ROUTE card. It retains the established left-copy/right-paper grammar; the immediate S15 clock is replaced by the document being checked, giving a distinct evidence subject though the layout family repeats.",
+      "inspected_frame_ids": [
+        478,
+        479,
+        480,
+        494
+      ],
+      "key_frame": 480,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S17",
+      "decision": "pass",
+      "observation": "Inspected 497, 498, 499 and 512. The entering 497 BOOK highlight is muted grey on olive, outside the declared information hold [499,513). The held 499 and 512 words are readable, first black on acid then pale on dark. The exposed open book is clear on the right beneath a shelf print; acid check details are weaker than the black outlines but the primary word and disclosure remain intact.",
+      "comparison_observation": "Compared with all S01–S16: this is the first large exposed open-book silhouette rather than a rectangular document print. It follows S16's checklist with a related evidence object, but changes its outline, lower-right occupancy and upper shelf context. The left single-word headline/right foreground hierarchy recurs; the open-book silhouette prevents an exact composition repeat.",
+      "inspected_frame_ids": [
+        497,
+        498,
+        499,
+        512
+      ],
+      "key_frame": 499,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S18",
+      "decision": "pass",
+      "observation": "Inspected 515, 517, 519 and 551. The early shelf/open-book overlap clears by 517. The held scene has a complete DAILY CHECK card lower left, a subdued checklist above and five parcels across three shelves on the large right print. Primary copy and the always-on disclosure are readable without clipping; thin acid decoration is softer than the dark copy.",
+      "comparison_observation": "Compared with all S01–S17: the shelf that was upper context in S17 becomes dominant evidence on the right, with the checklist moved to upper-left context and a paper-backed callout below. This resembles S09/S12's three-panel hierarchy but uses a new subject and a different horizontal shelf rhythm, making a deliberate book-to-shelf evidence comparison rather than an exact visual repeat.",
+      "inspected_frame_ids": [
+        515,
+        517,
+        519,
+        551
+      ],
+      "key_frame": 519,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S19",
+      "decision": "pass",
+      "observation": "Inspected 555, 557, 559 and 584. The timeline fill progresses to its endpoint while 2018 and 2021 remain readable; settled 559 and held 584 show a fully cased acid line and clear year labels. The route paper and warehouse context resolve without collision with the left information card; disclosure is intact.",
+      "comparison_observation": "Compared with all S01–S18: route imagery appeared in S02/S09/S12, but this is the first date-timeline card paired with a large route print and warehouse context. It reuses the left-card/right-paper framework of S18 while changing the semantic focus from parcel stock to dated growth; the thin horizontal information graphic differs from prior headline/counter cards.",
+      "inspected_frame_ids": [
+        555,
+        557,
+        559,
+        584
+      ],
+      "key_frame": 559,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S20",
+      "decision": "pass",
+      "observation": "Inspected 587, 588, 589 and 603. The entering overlap clears by 588. At settled 589 and held 603 REACH is readable, the twelve-tile array is complete with two acid tiles, and the storefront illustration stays behind the grid. Disclosure remains clear and no primary text reaches the canvas edge.",
+      "comparison_observation": "Compared with all S01–S19: this is the first open twelve-tile array against the dark background, paired with a three-shop print. The word-left/evidence-right arrangement repeats the established grammar, but the grid's compact rows and large negative space differ from S19's broad paper-backed timeline/route and all earlier parcel, bicycle, clock and document silhouettes.",
+      "inspected_frame_ids": [
+        587,
+        588,
+        589,
+        603
+      ],
+      "key_frame": 589,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S21",
+      "decision": "pass",
+      "observation": "Inspected 605, 607, 609 and 627. The entering 605 counter has averaged intermediate digits; first held frame 607 and settled/late frames 609/627 show a clear 12 DISTRICTS. All twelve cells are visible, with two acid cells on a pale print. Disclosure and card text are readable and margins are intact.",
+      "comparison_observation": "Compared with all S01–S20: this deliberately develops S20's exposed twelve-tile array into a larger paper-backed grid and adds an explicit numeric count, while route context moves upper left. Earlier S05/S08 also used counters, but their parcel/bicycle evidence and smaller values differ. The immediate sequence is recognizably related, with material and hierarchy changes rather than an unrelated composition.",
+      "inspected_frame_ids": [
+        605,
+        607,
+        609,
+        627
+      ],
+      "key_frame": 609,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S22",
+      "decision": "fail",
+      "observation": "Inspected declared states629,631,633,656 plus630. The chart's 12 label is duplicated vertically at629 and remains ghosted at630–631 while the 2021 bar grows. The protected coverage-chart hold is [630,687), so630–631 violate a clean held-value reading state. Settled633 and late656 have crisp 1/2018 and12/2021 labels and cased acid bars; disclosure remains clear.",
+      "comparison_observation": "Compared with all S01–S21: this is the first two-bar 1-to-12 comparison, using the prior timeline years as categories and parcel stacks as evidence. Earlier S05 had parcel cutouts, but this uses a dominant paper print beside a smaller measured chart, with district grid context behind. The left-information/right-evidence layout repeats, while the chart type and proportional comparison are new.",
+      "inspected_frame_ids": [
+        629,
+        630,
+        631,
+        633,
+        656
+      ],
+      "key_frame": 633,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S23",
+      "decision": "pass",
+      "observation": "Inspected660,662,664 and686. The chart is carried unchanged and legible as the right parcel print is replaced by a dark gauge with a pale dial and acid needle, with an open-book context above. The final held686 labels are all clear; disclosure and chart are not occluded by the transition. The decorative book checks remain muted on the context paper.",
+      "comparison_observation": "Compared with all S01–S22: the exact chart is intentionally carried from S22, preserving its reading position while evidence shifts from parcel volume to a gauge/dashboard and ledger context. Earlier clock scenes S03/S11/S15 share a circular motif, but this dark rectangular instrument body and persistent measured chart form a distinct composition. Repetition here supports the comparison rather than resetting the information.",
+      "inspected_frame_ids": [
+        660,
+        662,
+        664,
+        686
+      ],
+      "key_frame": 664,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S24",
+      "decision": "pass",
+      "observation": "Inspected690,692,694 and721 plus693. Early690 has averaged counter digits and gauge overlap before the hold. By692 and the first held693,100COMPLETED is singular and clear, and remains clear at694/721. The paper-backed gauge and parcel context are visually separated; disclosure remains readable.",
+      "comparison_observation": "Compared with all S01–S23: this expands S23's gauge into a prominent pale-framed print and replaces the left chart with a large completion counter, using parcel context above it. The counter recalls S05/S08/S21, but its three-digit value, dashboard evidence and larger right print distinguish the state. It is an intentional close development of the preceding measurement scene, not a wholly new layout family.",
+      "inspected_frame_ids": [
+        690,
+        692,
+        693,
+        694,
+        721
+      ],
+      "key_frame": 694,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S25",
+      "decision": "pass",
+      "observation": "At723 the incoming COMPLETED highlight has averaged gray-on-olive strokes and the stamp overlaps the outgoing gauge, before its read hold. The first held724, settled725 and last held737 show the full word in crisp black on bright acid, with all letters clear and ample canvas margin. A pale stamp with a dark check and cased acid base dominates a torn-paper print at right; the subdued checklist remains behind it. Disclosure is clear in every inspected state.",
+      "comparison_observation": "Compared with all S01–S24: the completion claim advances from S24's numeric100 and gauge to a dominant approval stamp/check, a new silhouette. It retains the recurring left-copy/right-evidence composition, but changes the foreground from a round gauge to a large angular stamp and moves the checklist behind. Earlier receipt/checklist checkmarks were details; here the check is the primary object.",
+      "inspected_frame_ids": [
+        723,
+        724,
+        725,
+        737
+      ],
+      "key_frame": 725,
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "S26",
+      "decision": "pass",
+      "key_frame": 742,
+      "observation": "The sampled reveal includes gray REFUNDS over the lime emphasis at f740; by f742 REFUNDS is dark and clear on lime, with an envelope print lower right and ledger context above. At f760 the word is pale on its dark backing and remains unobstructed. The disclosure is readable in all sampled states.",
+      "comparison_observation": "Compared with outgoing COMPLETED at f737, the word and hero change while the left headline/right print arrangement repeats. This is a sampled legibility judgment, not an assessment of edit rhythm.",
+      "inspected_frame_ids": [
+        740,
+        741,
+        742,
+        760
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S27",
+      "decision": "pass",
+      "key_frame": 766,
+      "observation": "OTHER PAGE is fully readable on the lower-left cream card at f762 while prints overlap during entry. By f766 the envelope context sits upper left and the open ledger print fills the right. At f784 the same wording stays inside its card with no crop.",
+      "comparison_observation": "The text treatment changes from a bare highlighted word in S26 to a cream information card, and the envelope becomes secondary context. Paper textures and the dominant right-hand hero repeat.",
+      "inspected_frame_ids": [
+        762,
+        764,
+        766,
+        784
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S28",
+      "decision": "pass",
+      "key_frame": 788,
+      "observation": "NIGHT remains readable on the dark backed headline at f786, f787, f788 and f801. The weather print settles at right. Lime rain marks are conspicuous; its gray cloud and lightning are faint against the light paper but still discernible in these stills. Disclosure stays clear.",
+      "comparison_observation": "The left card of S27 is replaced by a bare word, and the ledger becomes a weather graphic. The large right print and left text placement continue the same broad composition.",
+      "inspected_frame_ids": [
+        786,
+        787,
+        788,
+        801
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S29",
+      "decision": "pass",
+      "key_frame": 807,
+      "observation": "CRISIS reads clearly at f803 while the chapter number is still revealing. At f805 the 02 is clear and the rule is nearly complete; f807 and f824 show a clean 02 / CRISIS chapter card. The disclosure remains readable above.",
+      "comparison_observation": "This introduces a numbered chapter and a broader card after the single-word NIGHT frame. The chapter-card hierarchy is distinct even though layered paper context persists.",
+      "inspected_frame_ids": [
+        803,
+        805,
+        807,
+        824
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S30",
+      "decision": "pass",
+      "key_frame": 831,
+      "observation": "At f827 the left route card begins drawing while the old chapter overlaps the incoming bridge print. F829, f831 and f866 resolve to parcel context upper left, an unlabelled route/leader line with endpoint circle lower left, and bridge print at right. Dark bridge structure stays visible on light paper. No CLOSED label is visible; the actual art record declares map_route with empty visible_copy.",
+      "comparison_observation": "The numbered CRISIS card gives way to three geometric information/illustration areas. This is a route graphic, so I have not treated the editorial headline BRIDGE CLOSED as an onscreen text requirement.",
+      "inspected_frame_ids": [
+        827,
+        829,
+        831,
+        866
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S31",
+      "decision": "pass",
+      "key_frame": 870,
+      "observation": "GREEN is clear on its dark backing at f868 during the bridge/dashboard overlap, and f869/f870 resolve to the dashboard hero. At f882 the pale dial, dark rim and lime hand/dot remain distinct, with no headline or disclosure crop.",
+      "comparison_observation": "The route card and bridge of S30 are replaced by a single word and dashboard. The word remains on the left and the largest illustration stays on the right.",
+      "inspected_frame_ids": [
+        868,
+        869,
+        870,
+        882
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S32",
+      "decision": "pass",
+      "key_frame": 886,
+      "observation": "The upper-left GREEN is the single resolved headline at f884 after the boundary's two-word overlap. F885/f886 show an exposed cream ticket cutout with barcode and lime check lower right, plus clock print above; f900 holds the same clean copy. Disclosure remains readable.",
+      "comparison_observation": "GREEN repeats from S31 but moves upward, while the dashboard changes to a ticket with clock context. The exposed ticket differs from a fully backed paper print, though the right-heavy hierarchy persists.",
+      "inspected_frame_ids": [
+        884,
+        885,
+        886,
+        900
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S33",
+      "decision": "pass",
+      "key_frame": 908,
+      "observation": "At f904 LATE is gray over its lime emphasis during the wipe; f906 and f908 resolve to dark LATE on lime with parcel context upper left and large clock print at right. By f925 LATE is pale on dark, still fully readable. Disclosure stays clear.",
+      "comparison_observation": "The repeated GREEN is replaced by LATE, and the lower-right ticket is replaced by a larger clock. The headline returns to the lower-left area rather than changing the broad left/right structure.",
+      "inspected_frame_ids": [
+        904,
+        906,
+        908,
+        925
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S34",
+      "decision": "pass",
+      "key_frame": 933,
+      "observation": "The counter digits overlap while changing at f929, with COMPLETED stable underneath. F931 and f933 show an unambiguous 100 COMPLETED; f959 preserves the settled value. A checked stamp print is the right hero with document context behind. Disclosure remains readable.",
+      "comparison_observation": "The single-word LATE frame becomes a numeric card and checked stamp. The cream value card provides a different information hierarchy, but remains opposite the right-hand hero.",
+      "inspected_frame_ids": [
+        929,
+        931,
+        933,
+        959
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S35",
+      "decision": "pass",
+      "key_frame": 965,
+      "observation": "DISPATCHER stays clear on the left cream strip at f963 as the right prints overlap. F964/f965 resolve to three exposed people below an open-ledger print. All three heads are pale and distinguishable against the dark base; the centre torso is lime and side bodies pale. F981 holds this cleanly, including the disclosure slash.",
+      "comparison_observation": "The numeric card of S34 becomes a narrow text strip, and the stamp print becomes an exposed group of people. The corrected pale exposed heads make the silhouette readable without changing the light-paper details.",
+      "inspected_frame_ids": [
+        963,
+        964,
+        965,
+        981
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S36",
+      "decision": "pass",
+      "key_frame": 989,
+      "observation": "At f985 DISTRICTS 12 and CROSSINGS 1 are readable on the lower-left two-column card while prints transition at right. F987/f989 resolve to bridge context upper left and a large ledger print right; f1023 holds the labels, numbers and divider without clipping. Disclosure remains clear.",
+      "comparison_observation": "The people of S35 are replaced by a comparative numeric card plus bridge/ledger imagery. The values supply a distinct semantic state while the three-part left information/right hero layout repeats.",
+      "inspected_frame_ids": [
+        985,
+        987,
+        989,
+        1023
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S37",
+      "decision": "pass",
+      "key_frame": 1031,
+      "observation": "F1027 shows TWELVE gray on its dim lime emphasis during the wipe. F1029/f1031 show dark TWELVE clearly on lime, with a 3-by-4 grid print at right and subdued ledger context behind. At f1047 the word is pale on dark and still clear. Disclosure stays protected.",
+      "comparison_observation": "The 12/1 comparison becomes the word TWELVE alongside a visible twelve-cell grid. This is a meaningful change in information representation, with the same left headline/right illustration organization.",
+      "inspected_frame_ids": [
+        1027,
+        1029,
+        1031,
+        1047
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S38",
+      "decision": "pass",
+      "key_frame": 1055,
+      "observation": "The left network branches reveal progressively at f1051/f1053; f1055 shows the full three-branch lime network with central node. The exposed bridge at right has clearly visible pale posts, deck and waves against dark base, plus lime cable and red X. F1079 holds the structure cleanly. Disclosure remains clear.",
+      "comparison_observation": "TWELVE and its large grid become a small branching diagram and exposed bridge. The grid is now secondary context. Corrected exposed linework is visibly distinct from the dark backdrop.",
+      "inspected_frame_ids": [
+        1051,
+        1053,
+        1055,
+        1079
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S39",
+      "decision": "pass",
+      "key_frame": 1084,
+      "observation": "HIDDEN is readable at f1082 while parcel and bridge/grid prints overlap. F1083/f1084 resolve to envelope context upper left and parcel-stack hero right; f1097 holds HIDDEN in dark type on lime emphasis. Disclosure remains readable even over the upper-left print.",
+      "comparison_observation": "The abstract network/bridge pairing becomes a word with parcel imagery, while retaining a lower-left headline and larger right print. The pale backing prevents the headline from blending into nearby paper.",
+      "inspected_frame_ids": [
+        1082,
+        1083,
+        1084,
+        1097
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S40",
+      "decision": "pass",
+      "key_frame": 1105,
+      "observation": "COST OF PROMISE is clear on the left cream quote card at f1101 during the right-side parcel/envelope overlap. F1103/f1105 show the envelope hero with partial clock context behind. At f1135 the one-line quote remains fully inside its card despite adjacent cream paper edges touching. Disclosure is clear.",
+      "comparison_observation": "HIDDEN's bold single-word emphasis becomes a longer quote on a cream card. The envelope returns as a large hero, so the material vocabulary is cohesive but repetitive.",
+      "inspected_frame_ids": [
+        1101,
+        1103,
+        1105,
+        1135
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S41",
+      "decision": "pass",
+      "key_frame": 1143,
+      "observation": "At f1139 REPAIR is readable and its rule has started drawing. F1141/f1143 resolve to the 03 / REPAIR chapter card with full rule, warehouse context and a partial barrier at right. F1189 holds the chapter copy within safe margins. Disclosure stays readable.",
+      "comparison_observation": "The phrase card becomes a numbered chapter like S29, separating a new narrative phase. The repeated chapter visual creates continuity rather than a new spatial layout.",
+      "inspected_frame_ids": [
+        1139,
+        1141,
+        1143,
+        1189
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S42",
+      "decision": "pass",
+      "key_frame": 1197,
+      "observation": "At f1193 the lower-left angular route begins its lime reveal while old chapter 03 still overlaps the incoming right graph. F1195 shows moving endpoint ghosts on the final route segment. F1197 and f1218 show the fully highlighted route with one endpoint, bridge context above, and distinct rising lime/falling gray lines on the larger right print. No graph labels are visible; disclosure is clear.",
+      "comparison_observation": "The chapter card becomes two related path/graph illustrations with the bridge as context. Both diagrams are geometric and unlabelled; the familiar information-left/hero-right arrangement remains.",
+      "inspected_frame_ids": [
+        1193,
+        1195,
+        1197,
+        1218
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S43",
+      "decision": "pass",
+      "key_frame": 1226,
+      "observation": "DELAYS PUBLISHED is fully readable on the lower-left cream card at f1222 while incoming document/clock and outgoing graph overlap on the right. F1224/f1226 show a clean document hero with black exclamation on lime and partial clock context above. F1247 preserves the wording and margins, with clear disclosure.",
+      "comparison_observation": "The two diagrams of S42 are replaced by an explicit phrase and warning document. The claim is easier to read directly, though the paper-card/right-hero composition is repeated.",
+      "inspected_frame_ids": [
+        1222,
+        1224,
+        1226,
+        1247
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S44",
+      "decision": "pass",
+      "key_frame": 1253,
+      "observation": "0 OWED is fully readable at f1249 during the right-side transition. F1251/f1253 show three distinct cream/lime coin stacks exposed on the dark base and an envelope print above. F1270 holds the same unambiguous value and label with safe spacing. Disclosure remains clear.",
+      "comparison_observation": "DELAYS PUBLISHED becomes a numeric counter and coin stacks, changing the information hierarchy. The exposed stacks reduce the amount of paper backing compared with the previous warning document.",
+      "inspected_frame_ids": [
+        1249,
+        1251,
+        1253,
+        1270
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S45",
+      "decision": "pass",
+      "key_frame": 1275,
+      "observation": "At f1273 RECOVERY is gray over a dim lime plate during the right-side coin/envelope/warehouse overlap. F1274/f1275 resolve to dark RECOVERY on bright lime, graph context upper left and warehouse print right. By f1288 the word is pale on dark and still clear. Disclosure remains backed over the graph.",
+      "comparison_observation": "The zero-value card becomes a bold word, with warehouse hero and graph context. These are changed props in a recurring left-word/right-print layout; stills do not establish the camera or editing rhythm.",
+      "inspected_frame_ids": [
+        1273,
+        1274,
+        1275,
+        1288
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S46",
+      "decision": "pass",
+      "key_frame": 1295,
+      "observation": "SLOWER and STEADIER remain readable under the timeline at f1291 as its lime reveal begins. F1293 shows the nearly complete line, with clock hero and partly occluded bicycle context at right. F1295 and f1323 show the full lime line between outlined endpoints and clean labels/disclosure.",
+      "comparison_observation": "RECOVERY's large word changes to two smaller labels linked by a timeline, with the clock taking over as hero. This adds a distinct graphic state while retaining the paper card on the left.",
+      "inspected_frame_ids": [
+        1291,
+        1293,
+        1295,
+        1323
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S47",
+      "decision": "pass",
+      "key_frame": 1331,
+      "observation": "USEFUL NUMBERS is fully readable on the left cream quote card at f1327 during the right-side wipe. F1329/f1331 show an exposed open ledger with pale pages, gray rules, lime spine/checks and dashboard print above. F1355 holds all letters inside the card after a slight framing shift. Disclosure is clear.",
+      "comparison_observation": "The timeline labels become a one-line quote, and the clock becomes a ledger with dashboard context. The ledger cutout contrasts with the backed quote card, but the broad left/right layout remains familiar.",
+      "inspected_frame_ids": [
+        1327,
+        1329,
+        1331,
+        1355
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S48",
+      "decision": "pass",
+      "key_frame": 1363,
+      "observation": "REVEAL PROBLEMS is readable at f1359 while warning document and ledger/dashboard overlap at right. F1361/f1363 resolve to grid context upper left, cream quote card lower left and large warning document right. F1383 holds the complete final S with spacing before the torn edge, despite adjacent cream pieces touching. Disclosure stays clear.",
+      "comparison_observation": "The wording changes from USEFUL NUMBERS to REVEAL PROBLEMS and the right hero becomes a warning document. The repeated quote-card treatment connects the two statements but is not a large compositional change.",
+      "inspected_frame_ids": [
+        1359,
+        1361,
+        1363,
+        1383
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S49",
+      "decision": "pass",
+      "key_frame": 1389,
+      "observation": "EARLY is clear on its dark-backed lower-left headline at f1387 during the right-side transition. F1388 reveals the envelope with lime flap/red ring and people context; f1389 and f1403 show clean settled imagery and copy. The context heads are dark on light paper and remain visible. Disclosure is readable.",
+      "comparison_observation": "The cream quote card becomes a bare word and the document changes to an envelope with people context. Its hierarchy repeats earlier single-word plus right-print shots; this remains a sampled legibility pass only.",
+      "inspected_frame_ids": [
+        1387,
+        1388,
+        1389,
+        1403
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "S50",
+      "decision": "pass",
+      "key_frame": 1411,
+      "observation": "At f1407 the end card is still revealing: portions of MAKE PROBLEMS / VISIBLE are dimmed/overlaid and the bolt is faint. By f1409 the complete two-line phrase and bright lime bolt are clear. F1411 shows the full underline, generous whitespace and no outgoing obstruction; disclosure remains readable. The authoritative S50 samples stop at 1411, so this record does not inspect the last movie frame.",
+      "comparison_observation": "The end card replaces the recurring split layout with one broad foreground panel containing a logo inset and two-line statement. A subdued graph remains partly behind at upper right. This is a clearer closing hierarchy, without a playback or duration judgment.",
+      "inspected_frame_ids": [
+        1407,
+        1409,
+        1411
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    }
+  ],
+  "boundary_reviews": [
+    {
+      "id": "B01",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "observation": "A right-moving wipe replaces the opening parcel-on-paper and warehouse with a parcel cutout and route print. Frames32–35 temporarily mask incoming letters and show parcel/print overlap; frame36 retains a narrow outgoing paper strip, gone by37–38. No persistent seam or missing destination content observed.",
+      "copy_observation": "The continuous fictional-story disclosure stays readable throughout31–38. The ordinary ASTER RELAY/EVERY PARCEL replacement is transiently masked during the declared transition, outside its information reading holds; it is not treated as protected-copy failure.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B02",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "observation": "The wipe reveals a small parcel context at upper left and a larger clock print at right. A trailing EL from EVERY PARCEL appears briefly at66, and clock/parcel silhouettes overlap at68 before the outgoing right strip clears by70. Destination text is complete and unobscured at70–71.",
+      "copy_observation": "Disclosure remains readable throughout64–71, including where pale context paper enters behind its dark backing. Ordinary headline fragments during65–69 are outside their declared reading holds and are recorded as transient masking.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B03",
+      "decision": "fail",
+      "inspected_frame_ids": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "observation": "A short wipe replaces clock/parcel prints with a receipt in front of a market print. Incoming THE and outgoing TOMORROW are masked at99; receipt and clock overlap at100–101, with a clean receipt destination by102. The103 word-highlight handoff briefly lowers main-title contrast; it is preserved here as a transient weakness, not ignored.",
+      "copy_observation": "The continuously protected disclosure stays readable in every98–103 frame. Outgoing and incoming title fragments occur before the relevant information hold. At103 the incoming THE PROMISE has already entered S04's declared [103,124) information hold yet its averaged gray strokes on olive/acid blocks have visibly reduced contrast; this held-copy defect makes the boundary window fail as well as S04, even though the always-protected disclosure passes.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B04",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "observation": "The receipt scene wipes to a pale numerical card and parcel stack. The outgoing title briefly leaves an E at125 and paper/parcel silhouettes overlap at127. Counter shows0 during entrance, reaches1 by128; outgoing market strip clears by129–130.",
+      "copy_observation": "The fictional-story disclosure stays fully readable throughout123–130. Counter values and outgoing title are in the ordinary reveal/replacement window, outside the counter's held reading interval; the settled1 PROMISE is readable by the destination state.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B05",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "observation": "The parcel/count composition wipes to the film title card. Frames175–177 show partial title words and temporarily empty logo tile while outgoing parcels overlap the moving edge. By178 the complete title is readable; the bolt mark and underline finish their entrance through180.",
+      "copy_observation": "Disclosure remains readable on every173–180 frame, with its dark backing over the ledger. The incoming title is intentionally masked before its reading hold; no protected disclosure loss is observed.",
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B06",
+      "decision": "pass",
+      "observation": "The wipe from the large film title to ORIGIN briefly mixes partial title words with the incoming chapter at 225–227. At 228 the chapter card is fully readable while a faint right-hand outgoing print remains, gone at 229–230. The growing horizontal rule has visible dark casing and no native-frame crop.",
+      "copy_observation": "All eight native frames 223–230 show the continuous ASTER RELAY / FICTIONAL STORY disclosure readable. Ordinary title/chapter fragments occur in their transition window and are not counted as held-copy failures.",
+      "inspected_frame_ids": [
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B07",
+      "decision": "pass",
+      "observation": "Across 252–259 the chapter wipes into a left counter and three bicycle cutouts. At 254–256 the outgoing 01/ORIGIN fragments coexist with the incoming count; the animated numeral briefly overlaps 0 and 1 at 256, resolves to 3 at 257, and the final right-edge strip is gone at 258.",
+      "copy_observation": "The continuous disclosure is readable in all eight native images. The changing counter and outgoing chapter fragments are outside their settled information holds; no protected-copy obstruction is visible.",
+      "inspected_frame_ids": [
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B08",
+      "decision": "pass",
+      "observation": "The wipe at 284–291 replaces the counter and exposed bicycle group with a lower-left route, a bicycle context print above it and the larger market print on the right. Transitional duplicate market and bicycle silhouettes at 286–289 resolve by 290; the path reaches its endpoint by 291.",
+      "copy_observation": "The disclosure is readable in every native frame, including 286–291 where pale paper passes behind its new dark backing. No additional ordinary information text is required to stay held during this transition.",
+      "inspected_frame_ids": [
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B09",
+      "decision": "pass",
+      "observation": "At 315–322 the route/market scene wipes into TRUST and the parcel handoff. Transitional vertical strips and overlapping market/hand drawings are visible at 317–320, resolving by 321. No ordinary held word is clipped in the destination state.",
+      "copy_observation": "The continuous disclosure remains readable across all eight native frames: its backing remains dark when paper is beneath it, then blends into the dark ground. TRUST enters during the ordinary information transition window and is clear before settlement.",
+      "inspected_frame_ids": [
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B10",
+      "decision": "pass",
+      "observation": "The complete 341–348 wipe briefly mixes partial SPEED with TRUST at 342 and shows a muted entering highlight at 345. The outgoing handoff paper and new clock overlap at 344–345; the scene resolves at 347. The one-frame weak highlight is explicitly preserved as a visual weakness outside the reading hold.",
+      "copy_observation": "The disclosure remains readable through all eight frames. S11's actual information hold begins at 348, when SPEED is clear black on acid; its weak action-start frame 345 does not intersect that hold.",
+      "inspected_frame_ids": [
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B11",
+      "decision": "pass",
+      "observation": "Across the complete six-frame window 362–367, SPEED briefly overlaps incoming route/callout strips at 363, the new ledger overlaps the departing clock at 365, and the destination resolves at 366–367. The paper strip transition does not obscure the continuously protected disclosure.",
+      "copy_observation": "Disclosure remains readable in all six images, including over the new route paper. The outgoing SPEED hold ends at 363, before its transient strip overlap; SHARED ROUTE is clear in the destination states.",
+      "inspected_frame_ids": [
+        362,
+        363,
+        364,
+        365,
+        366,
+        367
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B12",
+      "decision": "pass",
+      "observation": "All eight native frames 387–394 show the ledger/route scene wiping to the people/market composition. Partial incoming KNOWN CUSTOMERS at 388–389 and a ledger/person overlap at 391 are transient; by 393 the figures and full phrase are cleanly separated.",
+      "copy_observation": "Continuous disclosure remains readable throughout. The dark backing behind KNOWN CUSTOMERS preserves the full phrase where it crosses pale paper from 390 onward; early incomplete words occur during the ordinary information transition window.",
+      "inspected_frame_ids": [
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B13",
+      "decision": "pass",
+      "observation": "The eight-frame window 414–421 shows a faint entering H, then overlapping HAND TO HAND/CUSTOMERS fragments at 415–416. People-paper and handoff cutout overlap at 418; the final right strip clears by 420. The full destination phrase is already clear at 417.",
+      "copy_observation": "All eight disclosure samples remain readable. The mixed ordinary headlines occur in the declared transition window, and the destination phrase is clear by its held state without a pale-paper collision.",
+      "inspected_frame_ids": [
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B14",
+      "decision": "pass",
+      "observation": "Frames 450–457 were inspected. 450 is the clean HAND TO HAND state; 451 introduces a thin strip and partial E; 452–453 show EVENING and the incoming warehouse while fragments of the outgoing headline and hand/parcel remain. 454–455 blend the clock print over the outgoing hand/parcel, with a right strip at 455. By 456–457 the clock, warehouse and EVENING are cleanly separated.",
+      "copy_observation": "The always-protected ASTER RELAY / FICTIONAL STORY disclosure stays legible on its dark backing across the incoming warehouse. The temporary headline fragments and object double exposure occur in the ordinary transition window, outside the incoming main reading hold.",
+      "inspected_frame_ids": [
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B15",
+      "decision": "pass",
+      "observation": "All frames 475–480 inspected. 476 shows partial CH and outgoing EVENING; 477 CHECK is complete while a new paper edge enters under the outgoing clock. 478 overlaps clock and ledger; 479–480 resolve to the checklist print and small bicycle context.",
+      "copy_observation": "The disclosure remains readable throughout. Main-word fragments are confined to the ordinary wipe; the incoming CHECK is already whole at 477 and remains clear through the settled 480 state. The checklist's acid decoration is lower contrast than its outline but contains no held textual labels.",
+      "inspected_frame_ids": [
+        475,
+        476,
+        477,
+        478,
+        479,
+        480
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B16",
+      "decision": "pass",
+      "observation": "All six frames 494–499 inspected. 495 briefly overlaps partial BOOK with CHECK. 496 presents whole BOOK and the incoming background edge. 497 combines old/new ledgers with a muted grey-on-olive entering highlight; 498 resolves to the open book plus shelf with a residual right strip. 499 is clean.",
+      "copy_observation": "The disclosure stays clear in every frame. The muted BOOK entry at 497 is a recorded transient contrast weakness, outside the BOOK information hold [499,513); the held 499 state is crisp black on acid. Ordinary outgoing word fragments clear before that hold.",
+      "inspected_frame_ids": [
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B17",
+      "decision": "pass",
+      "observation": "All frames 512–517 inspected. 513 brings a paper strip across the outgoing BOOK. 514 introduces a complete DAILY CHECK card and checklist context while the old open book remains. 515 has layered old/new shelf/book shapes; 516–517 resolve cleanly to the parcel shelf and two left cards.",
+      "copy_observation": "The continuous disclosure remains legible on its dark backing over incoming paper. DAILY CHECK is whole by 514, before its reading hold; transition-layer overlap affects the illustration, not the protected disclosure. The old BOOK fragments occur only after its hold [499,513) ends.",
+      "inspected_frame_ids": [
+        512,
+        513,
+        514,
+        515,
+        516,
+        517
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B18",
+      "decision": "pass",
+      "observation": "All frames 551–558 inspected. 552 introduces a timeline strip. 553–554 expose clear 2018/2021 labels while replacing the left card and introducing warehouse/route context. 555 overlays shelf and route art; 556 leaves a narrow right strip; 557–558 resolve cleanly while the cased timeline fill completes.",
+      "copy_observation": "The continuous disclosure remains legible through all layers. The ordinary DAILY CHECK card gives way to the whole year labels by 553; all years remain readable as the line animates. The right illustration overlap is transient and does not obscure protected text.",
+      "inspected_frame_ids": [
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B19",
+      "decision": "pass",
+      "observation": "All frames 584–589 inspected. 585 introduces partial REA over the departing timeline. 586 has whole REACH while the old route print remains; 587 overlaps new grid and shops with old route/warehouse; 588–589 resolve to the twelve-tile grid and shop print.",
+      "copy_observation": "The protected disclosure is clear throughout. The ordinary incoming REACH word is complete before its held state; route/timeline elements disappear within the transition window. No held text collision was observed.",
+      "inspected_frame_ids": [
+        584,
+        585,
+        586,
+        587,
+        588,
+        589
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B20",
+      "decision": "pass",
+      "observation": "All four frames 603–606 inspected. 604 brings route/card strips over the outgoing REACH. 605 overlays old/new district arrays and intermediate counter digits. 606 resolves the new paper-backed grid while the final counter digit is still averaged; the adjacent inspected held frame 607 is crisp 12.",
+      "copy_observation": "The protected disclosure stays readable across the incoming route paper. Intermediate 0/4 and 11/12 counter ghosts occur before the declared 12 DISTRICTS hold [607,628), and do not persist into the observed first held frame 607. DISTRICTS itself is clear once the card is exposed.",
+      "inspected_frame_ids": [
+        603,
+        604,
+        605,
+        606
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B21",
+      "decision": "fail",
+      "observation": "All frames 627–630 inspected. 628 overlays the incoming chart with the old route/counter. 629 exposes the full chart, with duplicated moving 12 label positions and mixed district/parcel art. 630 resolves the parcel art, but the 12 label still has three vertically offset positions as the bar grows.",
+      "copy_observation": "The disclosure remains readable throughout. However coverage-chart is declared held starting at frame630 ([630,687)), and the value label is visibly ghosted at this final boundary frame and the additionally inspected631. This is a real hold-start defect, not fully outside the read window. At633 the label is clean.",
+      "inspected_frame_ids": [
+        627,
+        628,
+        629,
+        630
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B22",
+      "decision": "pass",
+      "observation": "All eight frames656–663 inspected. 656–658 keep the prior clean parcel/chart arrangement; 659 introduces the upper book edge; 660 mixes new book/gauge with old parcels on the right; 661 has a right-side strip; 662 has only a tiny far-right sliver; 663 resolves to the gauge and open-book context.",
+      "copy_observation": "Both declared protected planes pass this actual boundary: the coverage chart stays fixed and every 1/2018/12/2021 label remains singular and readable through all eight frames, with its acid bars cased in dark. The disclosure also remains clear. This successful carry does not remove the separate hold-start ghosting at630–631 recorded underS22/B21.",
+      "inspected_frame_ids": [
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B23",
+      "decision": "pass",
+      "observation": "All eight frames686–693 inspected. 686 is the final clean chart hold; 687 introduces a left strip. 688 exposes0COMPLETED with a departing chart fragment;689–690 mix old/new gauges;690–691 contain rapidly changing counter digits.692–693 resolve to clear100COMPLETED and the new gauge print.",
+      "copy_observation": "The chart remains readable through the last protected frame686; its wipe begins after hold[630,687) ends. The100COMPLETED hold starts693, when its value and label are clean; the earlier averaged digits are pre-hold animation. The always-protected disclosure remains readable throughout.",
+      "inspected_frame_ids": [
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B24",
+      "decision": "pass",
+      "observation": "All four frames721–724 inspected.721 is the clean100COMPLETED counter.722 overlaps the incoming large word with that departing counter;723 has an entering muted grey-on-olive highlight and mixed gauge/stamp art;724 resolves to clear black-on-acid COMPLETED and the stamp print.",
+      "copy_observation": "The disclosure stays legible throughout. The100COMPLETED hold ends at722, before outgoing overlap; the incoming COMPLETED hold starts724, when its letters are clear. The weak723 highlight is recorded as a transient pre-hold weakness rather than an observed held-copy failure.",
+      "inspected_frame_ids": [
+        721,
+        722,
+        723,
+        724
+      ],
+      "reviewer": "assistant /root/profile_render"
+    },
+    {
+      "id": "B25",
+      "decision": "pass",
+      "observation": "Across f737–742 the outgoing COMPLETED/stamp composition transitions to REFUNDS with envelope and ledger. F738 contains partial incoming REFU with fading COMPLETED; f739 has a complete pale REFUNDS; f740 shows gray-on-lime mid-wipe; f741/f742 resolve to clean dark REFUNDS on lime.",
+      "copy_observation": "Outgoing and incoming words coexist transiently inside this window, and f740 has reduced contrast during emphasis/transition. By the endpoint REFUNDS is unambiguous. The persistent disclosure is readable in every inspected frame.",
+      "inspected_frame_ids": [
+        737,
+        738,
+        739,
+        740,
+        741,
+        742
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B26",
+      "decision": "pass",
+      "observation": "F760 holds REFUNDS, f761 overlaps the outgoing word with the incoming envelope/OTHER PAGE arrangement, f762 has the full OTHER PAGE card while prints overlap, and f763 resolves the new envelope-left/book-right arrangement.",
+      "copy_observation": "The outgoing REFUNDS briefly lies over a print at f761. OTHER PAGE is clearly readable by f762/f763; no lingering old word remains at the endpoint. Disclosure stays readable.",
+      "inspected_frame_ids": [
+        760,
+        761,
+        762,
+        763
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B27",
+      "decision": "pass",
+      "observation": "From f784's OTHER PAGE composition, f785 introduces NIGHT over the outgoing envelope. F786 shows NIGHT with overlapping weather/book prints, and f787 resolves the weather print at right.",
+      "copy_observation": "NIGHT crosses the outgoing print during the transition, then becomes clearly separated on its dark backing. The outgoing card text disappears by the endpoint, and disclosure is protected throughout.",
+      "inspected_frame_ids": [
+        784,
+        785,
+        786,
+        787
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B28",
+      "decision": "pass",
+      "observation": "F801 holds NIGHT/weather. F802 introduces a chapter strip through the outgoing headline, f803 has readable CRISIS with 02 still revealing and overlapping weather context, and f804 resolves the chapter card while its rule is still drawing.",
+      "copy_observation": "The outgoing NIGHT and incoming chapter occupy the same area briefly. CRISIS is readable by f803 and the 02 chapter number resolves at f804. Disclosure remains readable.",
+      "inspected_frame_ids": [
+        801,
+        802,
+        803,
+        804
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B29",
+      "decision": "pass",
+      "observation": "F824 holds the 02/CRISIS chapter. F825/f826 introduce parcel context and a route card; f827 begins the route line while bridge and chapter overlap. F828/f829 resolve the bridge and route arrangement with no chapter remnants.",
+      "copy_observation": "CRISIS/02 disappear during the wipe; the incoming route card has no visible label. Its actual art record declares empty visible_copy, so absence of CLOSED is not treated as missing onscreen copy. Disclosure remains readable.",
+      "inspected_frame_ids": [
+        824,
+        825,
+        826,
+        827,
+        828,
+        829
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B30",
+      "decision": "pass",
+      "observation": "F866 holds the unlabelled route/bridge arrangement. F867 introduces GREEN briefly over the old cream route card; f868 places GREEN clearly on dark while dashboard/bridge overlap; f869 resolves the dashboard hero.",
+      "copy_observation": "GREEN crosses light paper in the intermediate frame before its dark-backed endpoint resolves. By f868/f869 all letters are clear. Disclosure remains readable across the window.",
+      "inspected_frame_ids": [
+        866,
+        867,
+        868,
+        869
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B31",
+      "decision": "pass",
+      "observation": "F882 holds GREEN with dashboard. F883 shows the outgoing lower GREEN and incoming upper GREEN together. F884 has a single upper-left GREEN while ticket/clock/dashboard overlap, and f885 resolves the ticket and clock.",
+      "copy_observation": "GREEN is duplicated at two heights for one inspected intermediate frame, then returns to a single readable word. There is no persistent double headline at the endpoint; disclosure stays clear.",
+      "inspected_frame_ids": [
+        882,
+        883,
+        884,
+        885
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B32",
+      "decision": "pass",
+      "observation": "Across f900–907, GREEN/ticket gives way to LATE with parcel context and clock hero. F901 shows partial LA, f902/f903 show the full pale LATE, f904 turns it gray over lime during the wipe, and f905/f906 clear the right-side remnants before f907's clean highlighted LATE.",
+      "copy_observation": "The incoming word is partial and then temporarily lower-contrast within the transition. F907 shows all of LATE dark on lime with no old GREEN. Disclosure remains readable throughout the eight inspected frames.",
+      "inspected_frame_ids": [
+        900,
+        901,
+        902,
+        903,
+        904,
+        905,
+        906,
+        907
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B33",
+      "decision": "pass",
+      "observation": "F925 holds LATE/clock. F926 begins the wipe; f927/f928 show a 0 COMPLETED card while the clock persists. F929/f930 contain changing overlapping counter digits and stamp/clock overlap. F931/f932 resolve to 100 COMPLETED and checked stamp.",
+      "copy_observation": "The counter's intermediate numerals overlap during its animation; the label COMPLETED remains stable and the final value is unambiguously 100. The outgoing LATE disappears, and disclosure remains clear throughout.",
+      "inspected_frame_ids": [
+        925,
+        926,
+        927,
+        928,
+        929,
+        930,
+        931,
+        932
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B34",
+      "decision": "pass",
+      "observation": "F959 holds 100 COMPLETED. F960 shows partial DIS, f961 shows full DISPATCHER, and f962/f963 overlap stamp with incoming people/book. F964 exposes all three people, f965 clears the residual strip, and f966 holds the clean people/book composition.",
+      "copy_observation": "DISPATCHER is fully readable before the right-side wipe finishes. All exposed heads are pale against dark base by the resolved frames. The disclosure, including its slash, is visible at f966; no persistent text obstruction is observed.",
+      "inspected_frame_ids": [
+        959,
+        960,
+        961,
+        962,
+        963,
+        964,
+        965,
+        966
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B35",
+      "decision": "pass",
+      "observation": "F981 holds DISPATCHER/people. F982 begins incoming DI; f983/f984 reveal the DISTRICTS 12 / CROSSINGS 1 card and bridge context while people/book imagery overlaps. F985/f986 continue the right-side change; f987/f988 resolve the comparison card with large ledger hero.",
+      "copy_observation": "The initial comparison label is partial during entry, then both labels and values are readable and remain inside their columns. The outgoing DISPATCHER disappears. Disclosure remains readable across the complete window.",
+      "inspected_frame_ids": [
+        981,
+        982,
+        983,
+        984,
+        985,
+        986,
+        987,
+        988
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B36",
+      "decision": "pass",
+      "observation": "F1023 holds the two-column comparison. F1024 starts the wipe across its first letters; f1025/f1026 reveal TWELVE while right-side books/grid overlap. F1027 shows gray TWELVE on a dim lime plate, f1028 clears most remnants, and f1029/f1030 resolve TWELVE with the twelve-cell grid.",
+      "copy_observation": "Outgoing labels are temporarily cut by the wipe and the incoming highlight has an intermediate reduced-contrast state. The endpoint has complete dark TWELVE on lime with no old comparison text. Disclosure stays clear.",
+      "inspected_frame_ids": [
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B37",
+      "decision": "pass",
+      "observation": "F1047 holds TWELVE/grid. F1048 starts the incoming strip; f1049/f1050 reveal a network card while bridge, grid and book overlap. F1051 starts highlighting branches; f1052/f1053 clear the wipe and expose the pale bridge structure; f1054 shows the network nearly/fully highlighted.",
+      "copy_observation": "TWELVE disappears during the transition; the incoming network is unlabelled. Persistent disclosure remains readable. Pale bridge posts/deck/waves are clearly distinguishable from the dark base at the endpoint.",
+      "inspected_frame_ids": [
+        1047,
+        1048,
+        1049,
+        1050,
+        1051,
+        1052,
+        1053,
+        1054
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B38",
+      "decision": "pass",
+      "observation": "F1079 holds the network/exposed bridge. F1080 shows partial dim HID; f1081 reveals HIDDEN with envelope context while old bridge/grid remain. F1082 overlaps parcel imagery with the outgoing props; f1083/f1084 resolve HIDDEN and parcel-stack hero.",
+      "copy_observation": "HIDDEN is partial during its first entry and then fully readable on its dark backing. No outgoing diagram crosses the final word. Disclosure stays readable, including over the incoming envelope context.",
+      "inspected_frame_ids": [
+        1079,
+        1080,
+        1081,
+        1082,
+        1083,
+        1084
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B39",
+      "decision": "pass",
+      "observation": "F1097 holds HIDDEN. F1098 begins incoming CO; f1099 shows COST OF PROMISE with a gray band over trailing letters, f1100 clears the quote, and f1101 overlaps parcel/envelope images. F1102/f1103 clear the residual strip; f1104 holds the clean quote and envelope.",
+      "copy_observation": "COST OF PROMISE resolves as a full one-line quote after its partial/banded entry. The touching cream cards do not obscure its held text. Disclosure remains readable across the window.",
+      "inspected_frame_ids": [
+        1097,
+        1098,
+        1099,
+        1100,
+        1101,
+        1102,
+        1103,
+        1104
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B40",
+      "decision": "pass",
+      "observation": "F1135 holds COST OF PROMISE. F1136 starts dimming its leading letters; f1137 reveals REPAIR with faint outgoing SE above; f1138 has clear REPAIR. F1139 begins the chapter rule; f1140 reveals 03 and new context, f1141 nearly completes the rule, and f1142 reaches the full chapter treatment.",
+      "copy_observation": "Outgoing phrase fragments coexist briefly with REPAIR, then clear. The resolved 03 / REPAIR chapter is readable and its rule does not cross the letters. Disclosure remains clear in every inspected frame.",
+      "inspected_frame_ids": [
+        1135,
+        1136,
+        1137,
+        1138,
+        1139,
+        1140,
+        1141,
+        1142
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B41",
+      "decision": "pass",
+      "observation": "F1189 holds 03/REPAIR; f1190 starts the wipe. F1191/f1192 show bridge and thin route while old chapter fragments remain. F1193 starts lime route drawing and overlaps old 03 with the new graph. F1194 clears the old chapter; f1195 advances endpoint ghosts and f1196 reaches the route endpoint.",
+      "copy_observation": "Chapter 03 and fragments of REPAIR disappear within the wipe. The incoming route/graph has no visible label. Disclosure stays clear on backing over the bridge print; no old chapter copy remains at the endpoint.",
+      "inspected_frame_ids": [
+        1189,
+        1190,
+        1191,
+        1192,
+        1193,
+        1194,
+        1195,
+        1196
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B42",
+      "decision": "pass",
+      "observation": "F1218 holds both route/graph illustrations. F1219 begins the wipe; f1220 reveals DELAYS PUBLISHED with a trailing old route segment, f1221 clears its text area, and f1222 overlaps graph with document/clock. F1223 retains one far-right strip; f1224/f1225 resolve the warning document.",
+      "copy_observation": "The old descending route briefly crosses the trailing part of the incoming card at f1220. DELAYS PUBLISHED is unobstructed from f1221 through the endpoint. Disclosure remains readable throughout.",
+      "inspected_frame_ids": [
+        1218,
+        1219,
+        1220,
+        1221,
+        1222,
+        1223,
+        1224,
+        1225
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B43",
+      "decision": "pass",
+      "observation": "F1247 holds DELAYS PUBLISHED and warning document. F1248 partly reveals an upper-left counter while the outgoing phrase remains beneath. F1249 shows 0 OWED clearly with coin/envelope/document overlap on the right; f1250 resolves the exposed coins and envelope.",
+      "copy_observation": "The incoming value/label are partial at f1248, then cleanly read 0 OWED at f1249/f1250. The old phrase disappears by the endpoint. Disclosure remains clear in all four inspected frames.",
+      "inspected_frame_ids": [
+        1247,
+        1248,
+        1249,
+        1250
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B44",
+      "decision": "pass",
+      "observation": "F1270 holds 0 OWED/coins/envelope. F1271 introduces partial REC; f1272 shows full pale RECOVERY and graph context. F1273 has gray RECOVERY on dim lime while warehouse and old props overlap; f1274/f1275 resolve to bright lime headline plate and warehouse.",
+      "copy_observation": "The incoming headline is briefly partial and reduced-contrast during entry, then reads clearly as RECOVERY. No old counter remains at the endpoint. Disclosure remains readable over the incoming graph.",
+      "inspected_frame_ids": [
+        1270,
+        1271,
+        1272,
+        1273,
+        1274,
+        1275
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B45",
+      "decision": "pass",
+      "observation": "F1288 holds RECOVERY/warehouse. F1289 begins the timeline card; f1290 reveals SLOWER and STEADIER, f1291 starts the lime line and overlaps clock/warehouse, and f1292/f1293 resolve clock plus bicycle context while the timeline nears completion.",
+      "copy_observation": "RECOVERY's first letters dim during the wipe and then disappear. Both incoming timeline labels are readable from f1290 onward, and the line stays above them. Disclosure remains readable.",
+      "inspected_frame_ids": [
+        1288,
+        1289,
+        1290,
+        1291,
+        1292,
+        1293
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B46",
+      "decision": "pass",
+      "observation": "F1323 holds the SLOWER/STEADIER timeline. F1324 introduces partial US; f1325 reveals USEFUL NUMBERS with the old line tail still at its upper-right edge. F1326/f1327 overlap incoming ledger/dashboard with clock/bicycle. F1328 leaves a far-right bicycle strip, and f1329/f1330 clear it.",
+      "copy_observation": "USEFUL NUMBERS is fully readable after its initial partial reveal, with the timeline tail away from the letters. The settled quote is unobstructed and the disclosure remains clear throughout.",
+      "inspected_frame_ids": [
+        1323,
+        1324,
+        1325,
+        1326,
+        1327,
+        1328,
+        1329,
+        1330
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B47",
+      "decision": "pass",
+      "observation": "F1355 holds USEFUL NUMBERS/ledger. F1356 starts a narrow incoming strip, f1357 reveals REVEAL PROBLEMS with a temporary band over its last S and an outgoing S fragment above, and f1358 clears the phrase. F1359 overlaps document/ledger, f1360 leaves one right strip, and f1361/f1362 resolve the warning document and grid.",
+      "copy_observation": "The final S of the new quote is briefly under the wipe band, then fully visible from f1358 onward. It remains spaced inside its ragged card even where two cream pieces touch. Disclosure stays readable on backing over the grid.",
+      "inspected_frame_ids": [
+        1355,
+        1356,
+        1357,
+        1358,
+        1359,
+        1360,
+        1361,
+        1362
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B48",
+      "decision": "pass",
+      "observation": "F1383 holds REVEAL PROBLEMS. F1384 starts a left wipe; f1385 shows EARLY with outgoing EMS near the middle, and f1386/f1387 overlap envelope/people with the warning document. F1388 leaves a final right strip; f1389/f1390 resolve the clean envelope composition.",
+      "copy_observation": "EARLY is fully readable from f1385 through the endpoint; outgoing quote fragments clear during the wipe. Persistent disclosure remains clear. Dark heads in the people context remain visible because they are on light paper.",
+      "inspected_frame_ids": [
+        1383,
+        1384,
+        1385,
+        1386,
+        1387,
+        1388,
+        1389,
+        1390
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    },
+    {
+      "id": "B49",
+      "decision": "pass",
+      "observation": "F1403 holds EARLY/envelope. F1404 dims the first E; f1405/f1406 reveal a partial end-card panel and text. F1407 still overlays/dims the partial MAKE PROBLEMS / VISIBLE and faint emerging bolt. F1408 shows the complete phrase/logo with one far-right strip; f1409/f1410 clear it and complete the underline.",
+      "copy_observation": "The end-card phrase and logo are intentionally incomplete in intermediate stills. By f1409/f1410 the two-line phrase, bolt and underline are clear and unobstructed, with disclosure readable above. This assesses the extracted window only, not continuous playback or the final hold duration.",
+      "inspected_frame_ids": [
+        1403,
+        1404,
+        1405,
+        1406,
+        1407,
+        1408,
+        1409,
+        1410
+      ],
+      "reviewer": "/root/brand_grade (native still inspection)"
+    }
+  ],
+  "source_notes": [
+    {
+      "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-native-review-early.json",
+      "sha256": "18a9b196ee7f80dec226bc18d9c98bb73a119e07f7c4fb648a4f5ffb20b9693a"
+    },
+    {
+      "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-native-review-late.json",
+      "sha256": "80eb3e8f821451fc3bf30b5a86f2f6096ccceca915df241055e5a9693b79bd0d"
+    }
+  ],
+  "scope": "Actual native selected shot PNGs and every complete boundary window. No continuous playback or listening.",
+  "global_composition_review": {
+    "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/composition-overview.jpg",
+    "sha256": "14c58940b5c51992af8809caca4b65b5c127aea580a834846c9673fb92973620",
+    "inspection_scope": "All 50 reduced key-frame cells actually viewed together; qualitative global composition comparison only. Native reading and boundary checks are separately journaled.",
+    "observation": "The whole sequence repeatedly uses a left information plane with a large right-hand hero print and smaller context print. Counters, exposed cutouts, chapter/title cards, timeline, chart, split comparison and route card vary the silhouette, but many shots remain close members of the same layout family. The props are visibly geometric drawings on simulated paper, not photographic cutouts. This supports a below-target layering/depth score despite genuine separation of the planes and matching brand texture."
+  }
+}

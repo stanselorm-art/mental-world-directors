@@ -1,0 +1,12 @@
+{
+  "name": "motion-brand-engine",
+  "command": [
+    "node",
+    "skills/direct-mental-world-motion/scripts/brand_engine_test.cjs"
+  ],
+  "returncode": 0,
+  "seconds": 0.642,
+  "unittest_count": null,
+  "stdout_sha256": "14e380a7974a3a56de6fe10656c9f2d8ceabb5f56a8b42b3009767cec358c128",
+  "stderr_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+}

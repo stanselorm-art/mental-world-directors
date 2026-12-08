@@ -1,55 +1,59 @@
 ---
 name: direct-mental-world-motion
-description: "Direct and produce reference-led brand motion-graphics films with distinct authored shots, smooth meaningful transitions, layered art direction and editable Remotion or other suitable sources. Use for complete motion films, animated flyers, symbolic explainers, shot prompts, narration, music and sound design. Reject recycled compositions disguised by camera or copy changes. Preserve archetypes, worlds, journeys and the approved measured-duration/BPM formula; default to 140 BPM. Inspect style frames, shot uniqueness and every transition before delivery."
+description: "Direct Documentary Grade brand motion films with distinct authored shots, meaningful layers, smooth transitions and editable sources. Select verified local Tier A (Blender/Remotion), Tier B (Python/Pillow/NumPy/FFmpeg 2.5D) or Tier C (honest plan-only delivery). Default mental_world uses inanimate subjects and typography; explicit documentary mode permits rights-cleared people imagery with truthful context and labeled reconstructions. Use for complete films, animated flyers, explainers, narration, music and sound design. Preserve the brand engine, approved measured-duration/BPM formula, uniqueness and continuity gates; default to 140 BPM. Inspect native-resolution final-film evidence and report real limitations."
 ---
 
 # Mental World Motion Director
 
-Make a motion picture in which each object, material, movement and transition advances the message. Use inanimate subjects and typography throughout; exclude ordinary B-roll and human protagonists. Treat the consciousness mapping as the user's artistic directing model, not a scientifically proven influence mechanism.
+Make a motion picture in which each subject, material, movement and transition advances the message. **Every counted shot must be visually distinct and every adjacent pair must connect smoothly.** Exclude ordinary B-roll in both modes. The consciousness mapping is the user's artistic directing model, not a scientifically proven influence mechanism.
 
-**Every counted shot must be visually distinct and every adjacent pair must connect smoothly.** A new shot ID, cut, camera angle, crop, zoom, color, number or text swap does not make a repeated composition a new shot. Keep recurring brand materials and useful objects, but give each shot a distinct visual proposition, spatial arrangement and meaningful action or changed relationship. Read `references/shot-uniqueness-and-continuity.md` before allocating or approving shots. Reject repeated tableaux and redesign them before rendering; never pad the formula count with alternate views of one design.
+Use `references/documentary-grade.md` as the craft standard and `references/production-qa.md` as the completion gate. Read `references/directing-core.md`, `reference-led-direction.md` and `shot-specification.md` before directing. For complete films/remakes also read `causal-contact-and-copy.md` and `final-export-evidence.md`. For Spearix use its latest approved benchmark in `spearix-example.md` while authoring new script-specific designs.
 
-Read `references/directing-core.md`, `references/reference-led-direction.md` and `references/shot-specification.md` before directing. Use the source brand engine for new decisions and the measured timing helpers for production. Complete a finished-film request with actual media, not only plans or prompts. A technically valid export is not evidence of good art direction.
+## Documentary production route
 
-For complete films and remakes, also read `references/causal-contact-and-copy.md` and `references/final-export-evidence.md`. They preserve the practical contact, native-label, fresh-asset and sequential-render checks learned from the user-approved production. For Spearix, use the latest approved benchmark in `references/spearix-example.md` as a quality reference while designing new script-specific compositions.
+When `style_mode: documentary` is explicitly selected, use **[references/documentary-recipe.md](references/documentary-recipe.md) as the main end-to-end route**: brief and factual-source status → brand look and board → research/script → voice and measured timing → assets and distinct layered shots → style frames/representative sequence → chunked picture → four-stem sound and finishing → actual-film review → master, thumbnail and flyer. This route organizes the existing gates; it does not replace the approved formula, six transition meanings, uniqueness/continuity checks or subject honesty rules. Omitted mode remains `mental_world`.
 
-## 1. Establish the brief and evidence
+Build and validate the single `direction/look_profile.json` under [references/brand-look-system.md](references/brand-look-system.md). Its craft layer is fixed; palette, fonts, material, motion, finishing amounts and sound identity come from the supplied/confirmed creator brand. A film's subject company does not automatically become its creator brand. Render the brand board and apply the actual approval already present in the brief or obtain the needed style decision before full production. Keep original logo/font rights and per-value provenance. Permission to execute a demonstration does not imply its board, motion or soundtrack has already received visual or listening review.
 
-Recover the exact script, audience, desired belief/action, platform, aspect ratio, format and brand assets. Use current attachments first, and confirmed prior context for a named brand. Preserve approved wording, claims, dates, prices, contacts and artwork. Record facts, inferences and proposed creative choices separately.
+Use [references/documentary-components.md](references/documentary-components.md) for the twelve working native graphics, their truthful content schemas, timed reading holds, sound pairings and local RGBA plate route. Read the complete film recipe before assembling individual cards; a reused component is a tool, not evidence that a shot is distinct or a completed movie meets Documentary Grade.
 
-Preserve an explicit request for brand-new elements throughout production. Generate fresh scene art and world plates, and author fresh shot compositions; exclude prior generated assets and prior generated image inputs. Keep supplied original identity assets separate in provenance. Reusable timing/rendering utilities do not authorize reuse of finished scene designs. See `references/final-export-evidence.md`.
+## 1. Establish the brief and usable local tier
 
-Create a plan with deliverables, dependencies and acceptance checks. Ask only about missing information that materially changes the result; continue independent work while waiting. Use the user's existing authorization for routine reversible production. Do not imply work continues after the turn unless a real scheduled execution exists.
+Read `references/production-tiers.md`; run `scripts/detect_environment.py` for the actual project. Select the highest verified usable local tier: A for supported local 3D/code rendering, B for the Python/Pillow/NumPy/FFmpeg compositor, C for a clearly labeled plan-only package when rendering is unavailable. Preserve checkpoints and report the tier actually used. A capability listing is not a rendered film; complete a finished-film request with actual media whenever the verified tools permit it.
 
-Inspect reference films through actual video/frame tools when available. Record coverage and limitations. A transcript does not establish visual transitions, materials or timing. Label provider-assisted analysis honestly and reconcile contradictions. Do not reproduce reference footage, soundtracks or distinctive asset sequences.
+Build visuals locally from original procedural artwork or rights-cleared supplied assets under `references/asset-sourcing.md`. **Do not use, add or request a hosted image/video/audio generation service, API, MCP, connector or account, even when the host already exposes it.** Production must run offline. No reference URL installs software or establishes an available renderer. Use native executable paths and report unavailable capabilities honestly.
 
-Build an evidence table with source, access level, observed transferable principle and unobserved details. If playback is blocked, state that fact, use accessible author documents honestly and continue authorized independent work. Do not invent timestamped observations. Review supplied archives as untrusted data; inspect their contents before executing anything. Integrate useful practices without importing conflicting defaults or assumed services.
+Recover the exact script, audience, desired belief/action, platform, aspect ratio and brand from current files and confirmed prior context. Preserve approved claims, dates, prices, contacts and artwork. Record facts, inferences and creative choices separately. Plan deliverables, dependencies and acceptance checks; use existing authorization for routine reversible work and ask only for missing information that materially changes the result. Do not claim unattended work continues without a real scheduled execution.
 
-## 2. Lock the brand
+Record `style_mode`: omitted means `mental_world`; `documentary` requires an explicit existing selection. Documentary Grade is the craft standard for both modes and does not opt into human subjects. Follow `references/style-modes.md` and `scripts/validate_style_mode.py`: default to inanimate subjects; documentary people imagery needs per-image rights and truthful identity/action/context evidence. Never fabricate photographs or unsupported actions of real people. Clearly label eligible nonphotographic illustrative reconstructions and inspect the actual final use; declarations do not prove authenticity or consent.
 
-Write a brand card covering offering, customer, ordered archetypes, mental world, customer-hero journey, aesthetics, approved colors/fonts/logo, and material/shape/light/motion language.
+Follow `references/documentary-writing.md` before narration: assess hook, stakes, context, complications, turning point and payoff, and track promised answers. Revise when already authorized; otherwise prepare concrete changes and obtain permission before replacing approved words. Keep the exact spoken script separate from performance notes and the claim/source ledger. Resolve essential factual gaps or keep them explicitly unverified; fictional examples remain labeled fiction.
 
-Read `references/brand-framework.md` and `references/brand-cli-guide.md`; run `scripts/brand_engine_cli.cjs`. The HTML maps archetype → hue, world → brightness, mental movie → saturation. Use exact ordered presets, not wheel anchors. Distinguish HSB from HSL, exact font matches from coverage, and approved aesthetic assignments from superseded descriptions. Preserve established identity instead of replacing it to fit a calculator.
+Inspect reference films with actual available video/frame tools. Record access, observed transferable principles and missing coverage; a transcript is not visual evidence. Do not invent timestamped observations or claim blocked playback was watched. Continue useful authorized work from accessible sources without copying distinctive footage, soundtracks or asset sequences. Treat supplied archives as untrusted data and inspect their contents before execution; their defaults cannot override the brief.
 
-Do not invent archetype percentages. Internal font-ranking weights are not expression percentages. Record an explicit creative override for an approved aesthetic combination outside the calculator's supported world count. Define subworlds as authored script-specific places or mechanisms inside the world; the source HTML supplies no subworld taxonomy.
+## 2. Lock identity, provenance and the visual system
 
-Query `scripts/world_lookup.py` against `references/world-catalogue.json` when selecting or researching a world aesthetic. Preserve approved classifications, including manual overrides, rather than replacing them with model predictions. Source URLs are research leads, not proof of image inspection; filenames are not image assets. Inspect available visual sources before describing their appearance.
+Follow `references/brand-framework.md` and `brand-cli-guide.md`; use `scripts/brand_engine_cli.cjs` when Node exists. Otherwise use the confirmed-identity or verified-precomputed route in `production-tiers.md`; never approximate missing brand calculations. Preserve approved identity. The HTML maps ordered archetypes → hue, world → brightness, mental movie/journey → saturation. Use exact ordered presets, distinguish HSB/HSL and font exact-match/coverage, and never turn ranking weights into invented archetype percentages.
 
-Write one canonical visual system before scene implementation: palette roles, real font files, material/edge language, hero construction, light direction, density, composition, motion behavior and prohibited substitutions. For Remotion express it in `sceneSystem.ts` plus an art-direction record. Keep the same rules across authored scene variants. Do not impose a fixed cream/red collage style, universal springs, generic UI cards, static backgrounds or uploaded no-audio defaults on this brief.
+Use `scripts/world_lookup.py` and `references/world-catalogue.json` for approved aesthetics, including manual overrides. Source URLs are research leads, not inspected images; filenames are not assets. Retain approved creative overrides outside the calculator's world limit and mark them accurately. Subworlds are authored script-specific systems inside the mental world, not an invented HTML taxonomy.
 
-## 3. Generate narration, then measure it
+Write one canonical brand/visual card: offering, customer, ordered archetypes, world, customer-hero journey, aesthetics, palette roles, real fonts, logo geometry/clear space, materials, shape, light, density, composition and motion. Verify actual font files, weights and glyphs. Keep exact copy/original logos controllable separately from scene art. Do not impose a generic collage palette, UI-card layout, universal spring or static background. For Remotion keep this system in `sceneSystem.ts` plus the art-direction record.
 
-Prepare exact spoken words, pronunciation, pauses and emphasis. Generate actual narration using an authorized suitable voice or use supplied audio. Do not assume permission to clone a real person. Keep raw speech and the authored narration master.
+Honor a request for brand-new elements throughout: author fresh hero art, world plates and compositions; exclude previous generated images, crops, recolors, traces and prior generated inputs. Retain supplied original identity assets with separate provenance. Reusable code/primitives do not authorize reusing a finished scene design. Follow `references/final-export-evidence.md`.
 
-Include deliberate performance pauses in the master and document them. Exclude unrelated music tails from narration duration. Never add silence solely to manipulate the formula. Measure with `ffprobe` through `scripts/plan_timing.py --audio ...`; record seconds, file hash, sample rate and method. Re-measure after a performance change. A word-count estimate is provisional, not measured audio.
+Use `references/asset-sourcing.md` and `scripts/asset_manifest.py` to verify supplied/licensed assets, rights declarations and actual hashes; missing or incompatible permission blocks use. Prepare separable cutouts with `scripts/prepare_cutouts.py`, inspect light/dark edge previews and retain source, mask, shadow and provenance. Optional local models must already exist with their licence evidence; no implicit downloads. Label 2.5D, full 3D, generated artwork and editable source accurately.
 
-Align clauses to actual audio using generation timestamps, forced alignment or manual inspection. Label approximate alignment. Do not infer words or semantic emphasis from a waveform alone.
+## 3. Prepare narration and lock its measured clock
 
-If a service lacks credits or access, avoid purchases and repeated charged calls. Use an appropriate available local method if it satisfies the task, identify a synthetic fallback accurately, and preserve any step that remains blocked. Never invent an audio file.
+Follow `references/voice-recording-guide.md`. Prefer the user's recording, then another supplied voice, an installed local synthesizer with a licensed local voice, or an available operating-system voice. Respect an already selected fallback; request the recording first only when no recording/authorized choice is established. Preserve raw takes, pickups, exact approved words, pronunciation and intended pauses. Identify synthetic narration and its limits; do not assume permission to clone a real person or add a voice service.
 
-## 4. Calculate the approved duration-and-BPM rule
+Measure the unpadded narration master with `scripts/plan_timing.py --audio ...`: record seconds, hash, sample rate, method and precision. FFprobe is optional; supported PCM-WAV measurement is exact, other FFmpeg metadata may be rounded. Resolve duration ambiguity before locking count/frame endpoints, and remeasure changed performances. Deliberate performance pauses belong to the master; unrelated tails and silence added to manipulate the count do not. Word-count estimates are not audio measurements; never invent an audio file.
 
-Use measured narration seconds T and positive project BPM B, defaulting to 140 unless specified. The user approved this revision after reviewing the original exponential equation's short- and long-duration failures. Apply the revised rule, not the superseded uncapped exponential:
+Run `scripts/align_words.py` against that exact master/script using `references/timing-cli.md`. Use only existing local models, accept recognition times only after the complete transcript matches, and retain genuine supplied synthesis/manual timing evidence. Label the energy/phrase/syllable fallback `approximate_alignment`; it does not hear words or infer stress. Keep hashes/method, resolve frame conflicts and review emphasized-word cues before driving type, cuts or SFX.
+
+## 4. Apply the approved duration-and-BPM rule
+
+Use measured narration seconds T and positive project BPM B, default **140**. Apply this approved revision, not the superseded uncapped exponential:
 
 ```text
 a = 4.38497557809117
@@ -64,51 +68,39 @@ beat_seconds = 60 / B
 bar_seconds = 4 * beat_seconds  # chosen 4/4 production grid
 ```
 
-Read `references/timing-cli.md`. Use the tested helper to avoid floating-point floor errors near integer boundaries. Report the measured duration/hash, BPM, raw count, floor-rounded count, mean seconds per shot and frame budget. This is an approved creative production rule, not an empirically validated law of editing.
+Use the tested helper in `references/timing-cli.md` to avoid floating-point floor errors. Report measured duration/hash, BPM, raw and floor-rounded counts, mean shot duration and exact frame budget. This is an approved creative production rule, not a scientific law. Do not request permission to use it again.
 
-At 140 BPM, 24 seconds gives **20 shots**, 60 seconds gives 50, 5 minutes gives 118, and 120 minutes gives 1,744. The original 24-second result of 89 shots is retained only as historical comparison; it is not the production count. The revised rule uses a minimum target average of 1.2 seconds, preserves the original useful rising-duration branch and stabilizes long-film average duration near 4.127 seconds at 140 BPM. BPM remains adjustable, although the 1.2-second limit means changing tempo may leave short-ad counts unchanged.
+A counted shot is a distinct composition and meaningful action/relationship bounded by an editorial transition. A different camera view, crop, zoom, color, number, text, entrance or ID cannot make the same tableau another shot. Distribute the required count through script meaning, preserving exact frame coverage and comprehension. The 1.2-second limit controls target average, not every shot; enforce a separately requested per-shot minimum independently. A positive piece shorter than 1.2 seconds uses one shorter shot. Resolve a count exceeding available frames; an override needs an actual recorded user-approved reason while retaining the formula result. Cuts need not follow every music beat.
 
-For this directing system, a **counted shot** is a distinct designed composition and meaningful action or relationship, bounded by an editorial transition. A separately framed camera view alone does not satisfy the user's uniqueness requirement. A scene/chapter can contain several distinct shots; entrances, word reveals, beats, camera keyframes and crops of the same tableau remain events or variants within one shot. The formula controls the total and average; distribute durations through script meaning rather than making every shot identical. If the user also requires an individual-shot minimum, enforce that separately with the frame rate. A positive piece shorter than 1.2 seconds necessarily uses one shorter shot.
+## 5. Turn the script into distinct layered arguments
 
-Protect comprehension with deliberate holds, continuity and legible type. A count override needs an actual recorded user-approved reason while preserving the formula result; do not ask for permission to use this already approved revised rule. If the count cannot fit one frame per shot, resolve that concrete infeasibility. The music grid does not require every cut to land on a beat.
+Identify premise, friction, cause, action, consequence, proof and invitation. Allocate the computed shots across actual semantic units without gaps/overlaps. For each unit record audio phrase/time, intended thought, subject, world/subworld mechanism, foreground claim, energy, meaningful change, continuity anchor and transition reason.
 
-## 5. Translate the script into a visual argument
-
-Identify actual semantic units: premise, friction, cause, action, consequence, proof or invitation. Establish the customer's before-state and after-state. Allocate the computed shots across the units and distribute exact frames without gaps or overlaps.
-
-For each unit record audio phrase/time, intended thought, symbolic object/word, world, subworld mechanism, foreground claim, emotional energy, change, continuity anchor and transition reason. Express abstractions through physical relationships—alignment for precision, opening for possibility, connection for belonging—when that helps the actual message.
-
-Before implementation, build the shot-design manifest specified in `references/shot-uniqueness-and-continuity.md`. Compare each proposed shot with every earlier shot, including nonadjacent ones. Record its visual proposition, composition structure, hero role, meaningful action and noncosmetic difference from the nearest similar design. Reusing a material or object identity is allowed when its role, arrangement and action create a different shot; renaming a view or swapping a price is not. Redesign duplicates and redistribute the required count across actual script ideas. Preserve the approved count and narration timing; neither repetition nor an unapproved count reduction fixes a weak plan.
-
-| Layer | Artistic role | Production decision |
+| Layer | Artistic role | Required function |
 |---|---|---|
-| Background | Collective unconscious / mental world | Environment, laws, atmosphere, recurring materials and spatial depth |
-| Midground | Subconscious / subworld movement | A system, force or transformation explaining how the message happens |
-| Foreground | Conscious / explicit message | Inanimate hero, word, number or symbol with the strongest readable hierarchy |
+| Background | Collective unconscious / mental world | Environment, laws, atmosphere, materials and spatial depth |
+| Midground | Subconscious / subworld movement | The system, force or transformation explaining how the message happens |
+| Foreground | Conscious / explicit message | Inanimate hero/type by default; eligible documentary person imagery only in that mode; strongest readable hierarchy |
 
-Let sentence logic determine entry order. Use background → midground → foreground for world → mechanism → result; reverse for claim → explanation → context. Record a reason for other orders. A layer may persist but retains a defined role.
+Let sentence logic govern entry: background → midground → foreground for world → mechanism → result, or reverse for claim → explanation → context. Record another order's reason. A persistent layer still has a defined role; zooming one flattened picture does not create meaningful depth.
 
-## 6. Design and animate every shot
+Before mass rendering, build `references/shot-uniqueness-and-continuity.md`'s shot-design ledger. Compare every shot with **all earlier shots**, including nonadjacent motif relatives; record the nearest visual comparison and noncosmetic differences in proposition, arrangement and action/relationship. Shared objects/materials are allowed, repeated tableaux are rejected. Redesign and redistribute the approved count; repetitions or an unauthorized count reduction do not repair a weak plan.
 
-**Complete the art-direction gate before mass production.** Follow `references/reference-led-direction.md`: render finished keyframes for the opening, hardest comparison and a different energy state; inspect them at full size and a phone-size thumbnail; correct the metaphor, silhouette, hierarchy and material quality. Decompose approved internal style frames into real independent layers. Then render a representative sequence containing an entrance, meaningful transformation, readable settlement and transition. Inspect actual motion before expanding the film. These are internal quality gates, not automatic user-approval pauses.
+## 6. Pass art direction and choreography before expansion
 
-Complete `references/shot-specification.md`, preserving all eleven original sections: subject, setting, composition, camera, palette, lighting, style, emotional direction, intent, archetypes and text. Include start/end frames, script fragment, visible layers and meanings, entry order, key poses, camera movement, sound cues and outgoing transition.
+Use `references/reference-led-direction.md`: render finished opening, hardest-comparison and different-energy keyframes; inspect full size and phone size; fix metaphor, silhouette, hierarchy, edges and materials. Decompose them into independent layers, then render and inspect an entrance → transformation → readable settlement → transition proof. These are internal quality gates, not automatic user-approval pauses.
 
-Choose a painterly composition principle for a concrete reason. Define focal position, visual mass, eye path, depth and negative space. Do not invent a universal master-painter position or an unsupported golden-ratio construction. Source examples are in `references/directing-core.md`.
+Complete all eleven sections of `references/shot-specification.md`: subject, setting, composition, camera, palette, lighting, style, emotional direction, intent, archetypes and text, with script/frame bounds, layer meanings, poses, movement, cues and outgoing handoff. Choose a sourced painterly principle for a concrete eye-path/mass/depth reason; do not invent a universal master-painter position or golden-ratio claim.
 
-Make hero/world surfaces, scale, reflections, light and behavior coherent. A textured word remains legible. Control exact text and original logos separately from generated art whenever possible. Verify actual fonts, weights and glyphs.
+Author property-level start/end values, global frames, easing, triggers and purpose. Give materials distinct motion, with one dominant action and legible textured copy. Use `references/causal-contact-and-copy.md` for approach → visible contact → consequence → settlement: account for actual material/alpha geometry, padding and perspective; attach objects to their moving supports; inspect the complete short contact sequence after a failure.
 
-Specify starting state → anticipation/action → transformation → readable settlement. For each animated property record layer, frame/time, start/end values, easing, trigger and purpose. Distinguish camera motion from object motion. A zoom on one flattened picture alone does not fulfill a layered motion-film brief.
+Keep key lights following the hero or inspect lighting style frames for every shot at its moved positions; keep emitters outside the camera frustum. Follow the production lessons in `references/production-qa.md`, including visible passing motion after trimming and final-frame match-cut position checks.
 
-For physical mechanisms, author approach → visible contact → consequence → settlement. Map contact to actual material/alpha geometry, including contain-fit padding and baked perspective, and keep the object attached to the animated support or receiving point. Record contact and first-response frames; inspect their complete short sequence after a contact failure. Use `references/causal-contact-and-copy.md` for the construction and review method.
+Use `references/choreography-schema.md` and run `scripts/validate_choreography.py` on actual frames. Continuing major actions may use a contiguous same-unit settlement group ending in a readable hold; do not label them ambient or invent settlement at each cut. Every member remains a distinct shot. Run `scripts/validate_shot_design.py` at plan and final stages with actual evidence; declaration checks cannot prove beauty, uniqueness or observed motion. Preserve failures and frame-based fixes.
 
-Use one dominant action at a time. Heavy objects, paper, liquid and machinery need different motion. A spring is an option, not a universal entrance. Carry visual anchors and readable copy across short shots when the script requires continuity. Do not turn every formula shot into a new title card, or count entrances as separate shots. A longer sequence may span several shots only when each has a distinct visual proposition, arrangement and meaningful action or relationship. Alternate angles, crops or zooms of one composition remain one design. Shared code, assets and world materials are implementation conveniences, not proof of separate shot designs.
+## 7. Keep the six transition meanings
 
-Use `references/choreography-schema.md` and run `scripts/validate_choreography.py` on the actual frame ledger. When a major action continues through several distinct shots, declare a contiguous same-unit settlement group with its final readable hold; the group protects comprehension and does not exempt any shot from uniqueness. Do not relabel a continuing action as ambient or invent a settled pose inside every cut. Run `scripts/validate_shot_design.py` at the plan stage before mass rendering and at the final stage against actual review evidence. Check the render against both records; schemas enforce declared constraints and evidence coverage but cannot establish beauty, detect every visual duplicate or replace inspection. Keep failures and fixes as frame-based evidence.
-
-## 7. Use the six transition meanings
-
-Read `references/transition-grammar.md`. The user's repeated “dissolve” item describing a foreground cut is named `foreground_match_cut` without changing its intent.
+Follow `references/transition-grammar.md`; the user's second “dissolve” describing a foreground cut is `foreground_match_cut`:
 
 | ID | Visible operation | Typical meaning |
 |---|---|---|
@@ -119,53 +111,47 @@ Read `references/transition-grammar.md`. The user's repeated “dissolve” item
 | `iris` | Aperture closes/opens around a focal point | Concentration, concealment, revelation |
 | `passing` | Incoming-scene elements sweep in and reveal/assemble it | Entering the next system |
 
-Design all N−1 adjacent-shot handoffs before rendering. Record exact boundary and transition frames, ownership, semantic reason, outgoing/incoming anchor poses, position, scale, rotation, direction and velocity. Continue motion coherently or specify a motivated settlement, occlusion or cut; do not accidentally reset the camera or object at the boundary. Let an outgoing element become an incoming object, support, aperture or surface when that advances the script. Incoming elements in `passing` must belong to and help construct the next shot.
+Design all **N−1** handoffs before rendering: exact boundary frames, ownership, semantic cause, outgoing/incoming anchors, pose, scale, rotation, direction and velocity. Carry coherent motion or a motivated settlement/occlusion/cut; accidental camera/object resets are unacceptable. A passing element must belong to the incoming shot, help construct it and persist there. Do not rotate effects, force all six, impose one universal duration or assume smoothness requires dissolves.
 
-Choose timing and easing for each handoff. Avoid a universal fixed-length fade/wipe, random effects and forced use of all six. A deliberate matched cut can be smooth; smoothness does not require a dissolve on every boundary. Protect readable text, count overlaps once inside the fixed timeline, and keep narration synchronized.
+Protect the complete reading hold of both titles and native scene labels. A wipe must not splice unrelated fragments into false words. Inspect risky handoffs in full, keep numeric reveals aligned to spoken cues including pre-roll, count overlap once inside the fixed timeline and preserve narration sync.
 
-Protect native labels inside the scene as well as global titles. A wipe must not splice unrelated fragments into a false word or phrase. Inspect the entire risky handoff window and choose a coherent baseline replacement, reveal direction or protected text group. Keep numerical reveals tied to aligned spoken cues, including incoming pre-roll.
+## 8. Render picture and four-stem sound locally
 
-## 8. Produce picture and sound
+For Tier B follow `references/compositor.md` and `scripts/render_scene.py`: independent depth planes, global-frame motion, exact fonts/word cues, separate quarter-size previews, native-size style frames, temporal blur, recorded finishing and checkpointed master rendering. Validate brand swatches; previews are never full-resolution delivery.
 
-Use available image generation for original raster assets and authored 2D/3D scenes for controlled animation. Read the relevant production-tool skill. Use separable plates/cutouts for independent motion. Label 2.5D, full 3D, generated art and native editable sources accurately.
+Use `references/tool-routing.md` only for a concrete job; verify local tools, capabilities and licences rather than adding every dependency. Remotion implementation follows `references/remotion-production.md`, with deterministic frames, working controls and a pinned reproducible project. Already installed Remotion skills may supplement that reference; they are optional, not a prerequisite or a new service requirement.
 
-Read `references/tool-routing.md` to choose among Remotion, Manim, PixelFX, librosa, Video Shotcraft, React Three Rapier and Lemo Opuscar for a concrete visual or audio job. Verify installed capabilities and licenses; links do not install tools, and no external renderer or credit balance is guaranteed. Do not add all dependencies by default. For editable code films read `references/remotion-production.md` and the current Remotion skills; use deterministic frames, working controls and a pinned reproducible project.
+Create original/licensed music at the **same project BPM as the formula**, normally **140**; shape density, harmony, register and articulation around script energy, including sparse/half-time passages. Keep exact beat/score timestamps or independently verify tempo; a BPM prompt is not measurement.
 
-Create original/licensed music at the **same project BPM used in the formula**, default **140 BPM**. Match energy through density, harmony, register, instrumentation and articulation, including half-time or sparse passages at the same underlying tempo. Keep exact beat timestamps or independently verify a generated track; a prompt naming the BPM is not verification.
+Follow `references/sound-design.md` and `scripts/sfx_kit.py`: prefer category-matched licensed local sounds or use seeded procedural effects, mapping every camera move, transition, type pop and graphic event to a purposeful cue. Preserve actual peak placement, gains, material character, sub routing, atmosphere and intentional tails. Keep narration, music, SFX and ambience/room tone as four separate stems, with editable score/MIDI, cue and licence records.
 
-Maintain narration, music and SFX stems. Use material-consistent atmosphere, mechanisms, movement and transformation sounds. Place accents on meaningful changes and speech stress. Duck music under speech, preserve transients/headroom, check loudness and true peak, and avoid clipping. Keep tails intentional.
+Use `scripts/mix_audio.py` with the correct raw/prepared voice route, music sidechain ducking and sample-zero alignment. Preserve the unpadded narration clock; delivery stems have equal lengths. Verify the processed stem sum reproduces the pre-master and the recorded mastering graph reproduces the delivery PCM; a nonlinear master is not a raw stem sum. Measure actual PCM and encoded audio independently against **−14 LUFS integrated ±1 LU, true peak ≤−1 dBTP**. Decoding, transcription and level analysis are not listening.
 
-Preserve the measured narration master separately from picture-length stems. Align delivery stems to sample zero and equal sample counts; verify their mix reconstruction. Keep editable score events/MIDI, semantic SFX cues and instrument licenses when those sources are authored. Measure encoded audio as well as the uncompressed mix; transcription and level analysis are not listening.
+## 9. Inspect the final movie and deliver honest evidence
 
-## 9. Render, inspect and deliver
+Render the full playable movie and inspect every shot, every adjacent boundary, title/CTA hold and final frame. Keep separate uniqueness and continuity audits covering every shot/closest relative and all N−1 boundaries, including nonadjacent recurring families. Use actual playback when available and exact before/during/after sequences. Record hashes, frame windows, concrete observations, corrections and inspection scope; unobserved motion remains unverified. Recheck revisions and both adjoining boundaries.
 
-Render the full playable video. Inspect every shot, every adjacent boundary, title/CTA holds and the final frame. Produce two separate review records: a uniqueness audit covering every shot and its closest visual relatives, and a continuity audit covering all N−1 boundaries. Compare decisive frames across the whole film, including nonadjacent recurring families; inspect full-size frames where thumbnails conceal repetition. For every boundary, inspect the outgoing action, handoff and incoming settlement using actual playback when available and before/during/after frame sequences. A contact sheet of shot centers cannot verify smooth transitions. Record file hashes, frame/time windows, concrete observations, corrections and actual inspection method; unobserved motion remains unverified. Recheck affected shots and both adjoining boundaries after revisions.
+Inspect **at least one native-resolution frame per shot and every complete boundary window**, in addition to required action-state evidence and contact sheets. Thumbnails cannot certify finishing or smooth handoffs. Read copy at intended size and listen through an audio-capable interface when available; otherwise disclose the narrower checks performed.
 
-Run actual media and timeline checks; compare the shot count to the approved rule. Read text at the intended size. Listen when an audio-capable interface exists; otherwise distinguish decoding/level checks from listening.
+Freeze actual inputs and extract from the final integrated movie with `scripts/extract_review_evidence.py --full-resolution`, following `references/final-export-evidence.md`. Verify every decoded-frame mapping and unchanged source hash. Targeted still/clip repairs do not approve an older full export; regenerate and review the integrated movie and its evidence. Keep failed reviews. Extraction creates no artistic acceptance decision.
 
-Freeze the concrete render inputs and extract evidence from the actual final integrated movie using `scripts/extract_review_evidence.py` where suitable. Verify exact decoded-frame mapping and unchanged inputs. A corrected isolated still or targeted clip does not approve an older full export. Preserve failed reviews, recheck the new movie and bind current observations to its hash. The helper extracts evidence; it creates no artistic pass decisions. Follow `references/final-export-evidence.md`.
+Run `scripts/quality_triage.py` using `references/quality-triage.md`; resolve or explain warnings without treating missing annotations as absent content. Keep all existing timing, uniqueness, continuity, rights, brand and source-integrity gates. Triage, successful encoding and nonblank frames do not certify art direction. Compare the actual render with accessible reference evidence and the locked visual system; redesign rejected visual families.
 
-Separate artistic review from technical verification. Compare rendered imagery with the actual accessible reference evidence and the visual system: asset richness, edge quality, composition, motion character, visual variety and readability. A successful encoder, nonblank-frame scan or formula test cannot pass this review. If the result repeats a rejected treatment, redesign the relevant visual family before final export.
+Include the **nine-category Documentary Grade self-score rubric**, with evidence and limitations. Fix or disclose each category below 4; uninspected categories stay unverified and scores waive no gate. Missing audits, repeated tableaux, accidental pose/velocity resets or unresolved meaning/identity/timing failures block a claim of completion. Use `references/production-qa.md`.
 
-Use `references/production-qa.md`. Missing uniqueness or boundary evidence, an unresolved repeated tableau, or an accidental pose/velocity reset blocks a claim that the film is complete. Fix meaning, hierarchy, identity, continuity, timing or delivery failures. Deliver video, representative still/storyboard, actual editable scene or reproducible source, script/shot ledger, audio stems and a concise direction/verification note including the two audits. Never rename interchange data to `.aep` or imply an untested native project.
+Deliver video, representative still/storyboard, actual editable or reproducible scene source, script/shot ledger, four audio stems and a concise direction/verification note containing both audits. Never rename interchange data to `.aep` or imply an untested native project. **Save deliverables to the project output folder, provide the paths, and use the host's normal file-delivery method.** Report actual results and blockers; never claim references watched, media rendered, audio listened to or installation verified without evidence.
 
-Save final media through the available Library workflow and skill changes through skill-creator. Report actual result and remaining blockers. Do not claim references watched, media rendered, audio listened to or installation verified without evidence.
+## Reference routes
 
-## Resources
+All abbreviated reference filenames above are under `references/`.
 
-- `references/directing-core.md`: shared symbolic method and sourced composition examples.
-- `references/brand-framework.md`, `brand-cli-guide.md`: exact HTML logic and offline lookup.
-- `references/shot-specification.md`: full image and shot fields.
-- `references/shot-uniqueness-and-continuity.md`, `scripts/validate_shot_design.py`: distinct-shot planning, all-boundary handoffs and evidence gates.
-- `references/transition-grammar.md`: operational transition definitions.
-- `references/timing-cli.md`: measurement, formula, frame allocation and validation.
-- `references/production-qa.md`: completion gate.
-- `references/spearix-example.md`: confirmed identity, latest user-approved film benchmark and historical sample; never a default for other brands.
-- `references/causal-contact-and-copy.md`: visible contact, supported motion, native-label transitions and spoken reveal timing.
-- `references/final-export-evidence.md`, `scripts/extract_review_evidence.py`: fresh-asset provenance, sequential-render repairs, exact final-movie evidence and aligned source delivery.
-- `references/reference-study.md`: original video-study evidence and limits.
-- `references/reference-led-direction.md`: finished-frame design, layered construction and motion proof gates.
-- `references/world-catalogue.json`, `scripts/world_lookup.py`: supplied 300-style taxonomy with approved classifications and provenance.
-- `references/choreography-schema.md`, `scripts/validate_choreography.py`: actual frame, cue, settlement and coverage checks.
-- `references/remotion-production.md`: editable, reproducible motion implementation.
-- `references/tool-routing.md`: purpose, integration and licensing boundaries for the supplied repositories.
+| Work | Detailed route |
+|---|---|
+| Complete documentary films | `documentary-recipe.md`, `brand-look-system.md`, `documentary-components.md` |
+| Local capabilities and rendering | `production-tiers.md`, `compositor.md`, `remotion-production.md`, `tool-routing.md` |
+| Craft and subject policy | `documentary-grade.md`, `style-modes.md`, `asset-sourcing.md` |
+| Brand/world decisions | `brand-look-system.md`, `brand-framework.md`, `brand-cli-guide.md`, `world-catalogue.json`, `spearix-example.md` |
+| Story, performance and clock | `documentary-writing.md`, `voice-recording-guide.md`, `timing-cli.md` |
+| Shot construction and motion | `directing-core.md`, `shot-specification.md`, `reference-led-direction.md`, `choreography-schema.md` |
+| Continuity and evidence | `shot-uniqueness-and-continuity.md`, `transition-grammar.md`, `causal-contact-and-copy.md`, `final-export-evidence.md` |
+| Sound and final review | `sound-design.md`, `quality-triage.md`, `production-qa.md`, `reference-study.md` |

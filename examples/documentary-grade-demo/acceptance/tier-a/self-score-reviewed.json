@@ -1,0 +1,181 @@
+{
+  "schema": "mental-world-demo-reviewed-rubric/1",
+  "tier": "A",
+  "status": "partial_artistic_review_with_known_limits",
+  "reviewer": "acceptance_verifier, with attributed independent contact and transition reviews",
+  "movie": {
+    "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/film.mp4",
+    "sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f"
+  },
+  "native_evidence_index": {
+    "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/index.json",
+    "sha256": "cd8ab4c8b64ca9750e33301ab89c09ceb69ebd3e0314c660dd4a5bd6de831c95"
+  },
+  "manual_notes": {
+    "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a-manual-notes.json",
+    "sha256": "e6e082c6a780d0630468292848d8eafead0f14f6f1fc39b5a2c5b40cc2bfda45"
+  },
+  "rubric_scale": "0–5; below4 must be fixed or explicitly disclosed as a known limitation. Null means not reviewed and cannot count as passing.",
+  "rubric": [
+    {
+      "category": "Layering/depth",
+      "score": 4,
+      "status": "reviewed_sampled_frames",
+      "evidence_frames": [
+        12,
+        39,
+        61,
+        99,
+        127,
+        161,
+        179,
+        225,
+        249,
+        287,
+        309,
+        336
+      ],
+      "reason": "Native key poses and action samples show separate front subjects, middle supporting mechanisms and atmospheric back planes, with differential movement and coherent lit material. Near-flat warnings remain contextualized as negative space; this score concerns observed layered composition, not full3D animation or playback."
+    },
+    {
+      "category": "Camera",
+      "score": 3,
+      "status": "known_limitation",
+      "evidence_frames": [
+        34,
+        56,
+        94,
+        122,
+        212,
+        330
+      ],
+      "reason": "Native samples show varied framing and differential parallax, but fast-motion contours and mask shoulders from the three-subframe shutter are plainly visible. Normal-speed camera feel is unverified. The bounded demonstration rendering budget retains these traces rather than claiming score4."
+    },
+    {
+      "category": "Finishing",
+      "score": 3,
+      "status": "known_limitation",
+      "evidence_frames": [
+        12,
+        26,
+        34,
+        94,
+        127,
+        179,
+        249,
+        309,
+        330,
+        336
+      ],
+      "reason": "Warm lit cream/brass plates, texture, grain and dark edge atmosphere survive encode without obvious luminous light-source blobs or dark alpha fringes in the inspected samples. Sparse temporal integration produces multiple outlines and mask bands, so finishing remains below target4. Grade-only palette measurements do not certify all spatial/encoded colours."
+    },
+    {
+      "category": "Typography/information design",
+      "score": 3,
+      "status": "known_limitation",
+      "evidence_frames": [
+        12,
+        39,
+        61,
+        99,
+        127,
+        161,
+        179,
+        225,
+        249,
+        287,
+        309,
+        336
+      ],
+      "reason": "Exact large headline words, stable hierarchy and whole-word exits/entries are readable in inspected native frames and small sample cells. Nevertheless all12 measured contrast warnings remain unresolved (1.014438–2.670407 vs3.0), and several late holds approach4% left inset. No accessibility, strict safe-area or normal-speed reading certificate is claimed."
+    },
+    {
+      "category": "Editing rhythm",
+      "score": null,
+      "status": "unverified",
+      "evidence_frames": [],
+      "reason": "All11 transition windows and action-state samples were reviewed as static native sequences. No continuous normal-speed film playback occurred, so rhythm, musical synchronization and temporal ease cannot be honestly scored."
+    },
+    {
+      "category": "Sound design",
+      "score": null,
+      "status": "unverified",
+      "evidence_frames": [],
+      "reason": "The actual muxed film fully decodes and measures−13.9LUFS and−3.5dBTP, with aligned prepared narration/music/SFX/ambience stems. No audio was listened to; these signal checks do not score the artistic mix, SFX choice or masking."
+    },
+    {
+      "category": "Voice",
+      "score": null,
+      "status": "unverified",
+      "evidence_frames": [],
+      "reason": "The demonstration uses bundled locally synthesized Flite narration and real synthesis word times, expressly not human performance or forced alignment. No listening occurred, so intelligibility, cadence and performance remain unverified."
+    },
+    {
+      "category": "Writing",
+      "score": 4,
+      "status": "reviewed_script_and_visual_samples",
+      "evidence_frames": [
+        12,
+        61,
+        99,
+        161,
+        179,
+        225,
+        249,
+        287,
+        309,
+        336
+      ],
+      "reason": "The exact40-word fictional script has a clear cause, operational consequence, intervention and three concise outcome phrases. The selected visuals map delay/system/place/handoffs/missing note/stopped line/shared record/outcomes to specific material mechanisms. It is a disclosed teaching story rather than a factual company case study; vocal delivery is not included in this score."
+    },
+    {
+      "category": "Brand fit",
+      "score": 4,
+      "status": "reviewed_authored_identity",
+      "evidence_frames": [
+        12,
+        39,
+        61,
+        99,
+        127,
+        161,
+        179,
+        225,
+        249,
+        287,
+        309,
+        336
+      ],
+      "reason": "Native material, palette, serif copy and paper/brass workshop metaphors consistently follow the authored Northline brief and its obstruction-to-shared-clarity journey. This is the explicit fictional identity-input route, with no claim of brand-engine calculation or a newly approved archetype formula."
+    }
+  ],
+  "overall_score": null,
+  "overall_quality_pass": null,
+  "all_categories_at_least4": false,
+  "continuous_playback": "unverified",
+  "listening": "unverified",
+  "technical_signal_evidence": {
+    "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a-movie-measurement/report.json",
+    "sha256": "7c119e21d59cfa539b2e4d9aeaa987492f6fb0e280bfe4e2552db382f22bae79"
+  },
+  "actual_muxed_audio": {
+    "integrated_lufs": -13.9,
+    "loudness_range_lu": 1.2,
+    "true_peak_dbtp": -3.5,
+    "meter": "FFmpeg ebur128 peak=true",
+    "report_resolution_db": 0.1,
+    "true_peak_upper_bound_dbtp": -3.45
+  },
+  "triage_warning_count": 24,
+  "known_limitations": [
+    "No continuous normal-speed film playback or audio listening was performed. Editing rhythm, sound-design quality, speech intelligibility and vocal performance remain unverified; numeric signal tests do not replace listening.",
+    "Fast movement has visibly separated three-sample contours (notably34,94,122,330); moving wipe/iris masks show finite temporal shoulders/bands. Camera and Finishing are scored3, below the target4, because the demonstration uses a bounded three-subframe shutter for reproducible native rendering. Normal-speed severity is unverified.",
+    "All12 annotated text-contrast warnings remain unresolved, with local ratios1.014438–2.670407 below the declared large-text threshold3. Native and small-sheet copy is readable in the inspected examples, but this does not invalidate measured warnings. Mask correspondence may merit investigation; no false-positive conclusion is claimed. Typography is scored3.",
+    "All12 near-flat-area warnings are retained (fractions0.700000–0.848126). The inspected frames contain purposeful negative space, distinct heroes and supporting geometry; a scalar near-flat fraction does not establish absent design. No automated visual-quality pass is inferred.",
+    "Tier A uses Blender-rendered static lit plates within a moving2.5D composition. Clock hands and the final supporting gear do not visibly animate independently in the inspected poses; this is not a fully animated volumetric film.",
+    "Some authored descriptive prose is more literal than the actual pictures: S01 clock is fully visible rather than edge-cropped; S03/S05 path/parcel relationships are illustrative; S06 is an empty inset panel; S08 translates a note group rather than individually merging documents; S10 contrasts routes rather than physically straightening the zigzag. Literal results are recorded in shot observations.",
+    "Copy remains unclipped in inspected frames, but workshop145, shared record271 and ownership318 approach about4% left inset. This review does not certify a strict5% safe area or platform overlay fit.",
+    "The bundled Flite synthetic voice and original procedural music/SFX are disclosed demonstrations with limited performance nuance. They were not listened to in this review and are not scored."
+  ],
+  "required_followup_for_full_artistic_acceptance": "Normal-speed film playback and listening; investigate/fix the retained contrast warnings and finite temporal-sampling edges, then rerender/review if changes are made. Technical acceptance evidence does not waive that artistic review."
+}

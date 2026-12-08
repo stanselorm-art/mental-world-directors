@@ -1,0 +1,92 @@
+{
+  "schema": "documentary-compact-publication-checks/1",
+  "status": "pass",
+  "scope": "Frozen runtime identity plus actual compact publication evidence/preview hashes, local Markdown destinations, complete change list and content-policy tests. No new full regression, native review, playback or listening is claimed.",
+  "runtime_source_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+  "test_evidence_commit": "d82e8d3a8e36a1fa9e9dd1f2eb5ff73f91fcf524",
+  "frozen_runtime_files_unchanged": 167,
+  "runtime_changes": 0,
+  "policy_unittest": {
+    "tests": 5,
+    "argv": [
+      "python",
+      "-B",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-p",
+      "test_no_connectors.py",
+      "-v"
+    ],
+    "exit_code": 0,
+    "elapsed_seconds": 32.341,
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "stderr_sha256": "2f8c66f5c7e282ffad329d046b527a47bc98f157dd5e8c7f91ea10619d0b6e5c",
+    "stdout_bytes": 0,
+    "stderr_bytes": 1006
+  },
+  "policy_new_report_and_logs_violations": 0,
+  "exact_evidence_copies_verified": 62,
+  "preview_hashes_formats_and_dimensions_verified": 35,
+  "external_full_records_explicit": 57,
+  "linked_manifest_hashes_verified": 2,
+  "history_derivatives_explicit": 1,
+  "local_markdown": {
+    "occurrences": 201,
+    "missing": 0,
+    "documents": [
+      "README.md",
+      "examples/documentary-demo/README.md",
+      "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "examples/documentary-demo/completion/COMPLETION.md",
+      "examples/documentary-demo/completion/CHANGED_FILES.md"
+    ],
+    "scope": "Local destination file/directory existence; external pages and headings were not re-fetched."
+  },
+  "change_manifest": {
+    "base": "0c5132503e14d6236927a82a00e51cb7671c0372",
+    "files": 1380,
+    "status_counts": {
+      "A": 1345,
+      "M": 35
+    },
+    "sha256": "416549e2676f676b58176cc50ee589bf79ef30b1ea09312941285cb52f3f3025",
+    "exact_set_matches": true
+  },
+  "git_whitespace_check": {
+    "all_staged_files_exit_code": 2,
+    "raw_output": "examples/documentary-demo/completion/northvale-tier-a/audio/final-movie-loudness.log:45: trailing whitespace.\n+size=N/A time=00:01:00.18 bitrate=N/A speed= 186x    \nexamples/documentary-demo/completion/northvale/audio/final-movie-loudness.log:45: trailing whitespace.\n+size=N/A time=00:01:00.18 bitrate=N/A speed= 237x    \nexamples/documentary-demo/completion/voltcrate/audio/final-movie-loudness.log:45: trailing whitespace.\n+size=N/A time=00:01:00.18 bitrate=N/A speed= 195x    \n",
+    "exact_source_bound_raw_logs": [
+      "examples/documentary-demo/completion/northvale/audio/final-movie-loudness.log",
+      "examples/documentary-demo/completion/voltcrate/audio/final-movie-loudness.log",
+      "examples/documentary-demo/completion/northvale-tier-a/audio/final-movie-loudness.log"
+    ],
+    "remaining_staged_files_exit_code": 0,
+    "remaining_staged_files_argv": [
+      "git",
+      "diff",
+      "--cached",
+      "--check",
+      "--",
+      ".",
+      ":(exclude)examples/documentary-demo/completion/northvale/audio/final-movie-loudness.log",
+      ":(exclude)examples/documentary-demo/completion/voltcrate/audio/final-movie-loudness.log",
+      ":(exclude)examples/documentary-demo/completion/northvale-tier-a/audio/final-movie-loudness.log"
+    ],
+    "note": "Original FFmpeg progress-line trailing spaces are preserved in these three exact immutable measurement logs. Their source-bound hashes are verified in the exact-copy inventory. No source, prose or general file class is exempted."
+  },
+  "peer_audit": {
+    "path": "compact-evidence-audit.json",
+    "sha256": "f6277a87e96f71249012ed7a1765262e505c5a3d0679a48e7dd75df4d3af7dd8",
+    "status": "verified"
+  },
+  "changed_document_sha256": {
+    "README.md": "c5804676e2f663096c18138ffa81db6afcd881efb84cc24851610e0485a3fb6c",
+    "examples/documentary-demo/README.md": "e9674867f58ca5be4b2e86e89eacfb4a2e9ccf7de9943a75e4acb17c2abfbe40",
+    "examples/documentary-demo/acceptance/ACCEPTANCE.md": "425c004033fb25f09d0638c14d88f09b225f2aa261d6a32f8786040aefa821dd",
+    "examples/documentary-demo/completion/COMPLETION.md": "0eb6643dc9ba7bd347f8775fc523b481f533a35882ffdb7e527439d74ffe763a",
+    "examples/documentary-demo/completion/CHANGED_FILES.md": "416549e2676f676b58176cc50ee589bf79ef30b1ea09312941285cb52f3f3025"
+  }
+}

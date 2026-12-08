@@ -1,0 +1,19 @@
+{
+  "motif": "intake_workshop",
+  "size": [
+    1120,
+    700
+  ],
+  "bbox": [
+    95,
+    305,
+    1215,
+    1005
+  ],
+  "texture": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/prepared-paper.png",
+  "samples": 48,
+  "threads": 2,
+  "output": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S03-crop.png",
+  "blend": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S03.blend",
+  "report": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S03-render.json"
+}

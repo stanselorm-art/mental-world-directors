@@ -1,0 +1,72 @@
+{
+  "schema": "mental-world-shared-demo-audio/1",
+  "files": [
+    {
+      "path": "voice.wav",
+      "sha256": "5f9b239fa7fc00fbb80019f547b827edf10e7c60f054069f20a7310aafd35e5b",
+      "bytes": 4188138,
+      "original_paths": [
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio/voice.wav",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/voice.wav"
+      ],
+      "scope": "Byte-identical audio output from both actual demo preparations"
+    },
+    {
+      "path": "music.wav",
+      "sha256": "f802609fb2a824146fe5bf20559963069e3e2bdbd36477ea7b2bd9d8296598d6",
+      "bytes": 4188138,
+      "original_paths": [
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio/music.wav",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/music.wav"
+      ],
+      "scope": "Byte-identical audio output from both actual demo preparations"
+    },
+    {
+      "path": "sfx.wav",
+      "sha256": "6bea73fa4f381982822122b5c7a2a7290edfe8a097177fffda41fa61e3c075a4",
+      "bytes": 4188138,
+      "original_paths": [
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio/sfx.wav",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/sfx.wav"
+      ],
+      "scope": "Byte-identical audio output from both actual demo preparations"
+    },
+    {
+      "path": "ambience.wav",
+      "sha256": "46107f1c62d7df2fe7339723f1ce45473eae63e5a0e2771097a1fce5daf622e0",
+      "bytes": 4188138,
+      "original_paths": [
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio/ambience.wav",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/ambience.wav"
+      ],
+      "scope": "Byte-identical audio output from both actual demo preparations"
+    },
+    {
+      "path": "mix_premaster.wav",
+      "sha256": "16dcfca336466f78e73397744028b760e295a8565f3e16bb6fa3a38ddf250654",
+      "bytes": 5584128,
+      "original_paths": [
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio/mix_premaster.wav",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/mix_premaster.wav"
+      ],
+      "scope": "Byte-identical audio output from both actual demo preparations"
+    },
+    {
+      "path": "mix_master.wav",
+      "sha256": "956aa28ae78d0354715f9cf7b41f65a8e9cf1b1fcad980e9884b00614bee12a9",
+      "bytes": 4188138,
+      "original_paths": [
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio/mix_master.wav",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/mix_master.wav"
+      ],
+      "scope": "Byte-identical audio output from both actual demo preparations"
+    }
+  ],
+  "stem_stage": "processed_pre_master",
+  "sample_rate": 48000,
+  "channels": 2,
+  "bits_per_sample": 24,
+  "sample_count": 698000,
+  "timeline_origin_sample": 0,
+  "limitation": "The processed stem sum reconstructs mix_premaster.wav; the recorded mastering graph reconstructs mix_master.wav. Signal integrity and loudness do not establish a listening review."
+}

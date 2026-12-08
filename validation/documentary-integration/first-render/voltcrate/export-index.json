@@ -1,0 +1,2133 @@
+{
+  "schema": "documentary-demo-export/1",
+  "status": "exported_verified_review_limits_preserved",
+  "project_state_sha256": "76ee50fb5caea5ad0abe022dd547215bdad92b7f48b55260074dc36b39cf0def",
+  "movie": {
+    "path": "film.mp4",
+    "sha256": "2870a514e3e562a05068fb676263a9ab525486e15e5630773e481a9b63d1ace7",
+    "size_bytes": 224605977
+  },
+  "archives": {
+    "audio": [
+      {
+        "path": "audio-01-of-02.zip",
+        "sha256": "69238c2d732feebb7ddd4b0848467a9da0dbe9913be6ef8781ee5eb1888147a7",
+        "size_bytes": 114665671,
+        "part": 1,
+        "parts": 2,
+        "members": [
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/cues/ambience.wav",
+            "sha256": "55709e106e40cb3466c31fedac1e1a19c08282662bf43e86d59ee1db1c6aa161",
+            "size_bytes": 17328044
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/cues/cues.json",
+            "sha256": "40090f8af8ac91ab9101b50e837435d581ce3129bb39342177fd1c719746e2cf",
+            "size_bytes": 793650
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/cues/sfx.wav",
+            "sha256": "382325ebe4d769aa0393f0d53c0b2d4c8b168a1569001043b2c8bfef4e928a2c",
+            "size_bytes": 17328044
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/cues/sub.wav",
+            "sha256": "2a4ab3d4589739b73f70ea6d0cce39c93b1483694924d415070be97c8b080903",
+            "size_bytes": 17328044
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/ambience.wav",
+            "sha256": "33fb1e6fc1a71d1894ea8809dd106bb806707d3492a13e29bd9977b4fe0b03aa",
+            "size_bytes": 17328138
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/000_ffmpeg_version.log",
+            "sha256": "b241942a091ee91966e5b04017a34f1f2a3bcfb1cf80a195e274db03874459d9",
+            "size_bytes": 1872
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/001_decode_voice.log",
+            "sha256": "f35173c7a00318fa7a2dad038260ac07838c84006a27a217cf3bb7fecbacdcc6",
+            "size_bytes": 884
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/002_decode_music.log",
+            "sha256": "0bc0b5dee0f3df8b5892304d246208aa0e33ec3ae9e36416f5a5a4af3ca6afbf",
+            "size_bytes": 903
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/003_decode_sfx.log",
+            "sha256": "4a959091f2798560f9985e5dc482af37865d2e02c4710674eaa10790ca446309",
+            "size_bytes": 889
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/004_decode_ambience.log",
+            "sha256": "aa675ba539bb28f6f40e83e49808e350dd5c1e609d86a10eea4ea0a87604db13",
+            "size_bytes": 909
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/005_decode_sub.log",
+            "sha256": "69522a1776f69d490f948110fd3e44c821ce3dba54210da62a9168647c689c97",
+            "size_bytes": 885
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/006_voice_stem.log",
+            "sha256": "c9a0d6892ad89e82e18f90a82d15303789401938f4adf654d0de8e5344dadd75",
+            "size_bytes": 840
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/007_music_ducked_stem.log",
+            "sha256": "6a91ec558a65df8db51013e3bb7e3d87f88c21ef507d46219fce7b3298be3109",
+            "size_bytes": 1139
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/008_sfx_with_sub_stem.log",
+            "sha256": "f43e6f9c919165b367d6aa017cace8e02c7962db7a8bae6c176e4ca96f559e9e",
+            "size_bytes": 1209
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/009_ambience_stem.log",
+            "sha256": "99cb12dac99e4f874ca9ba43ec32718f076ad6882301fcb8f65803471d3b2bb7",
+            "size_bytes": 850
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/010_sum_stems.log",
+            "sha256": "31d99fc4f4b4b18eda935e0599fa0e5213c618a0bd94a505732268ca81854054",
+            "size_bytes": 1537
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/011_loudnorm_first_1.log",
+            "sha256": "436447e546887f84f7bb51c54b53e1f56616907bd89bd9923cec7b1d29d48de0",
+            "size_bytes": 1070
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/012_loudnorm_second_1.log",
+            "sha256": "9b3f6e316f9b6d0cf2cd48908b286d72d6d7ea5475cb063b80d2212a387e2623",
+            "size_bytes": 1132
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/013_pcm_ebur128_1.log",
+            "sha256": "3619e64abe80d2615575c284187d6ab5c600b8b6e8a3993555d8a12db9790fbf",
+            "size_bytes": 990
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/014_aac_encode_1.log",
+            "sha256": "d947efc4d32bc67505101dd66f4e5e0cd55dff2235ead021190870dc63c62f00",
+            "size_bytes": 878
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/015_aac_ebur128_1.log",
+            "sha256": "dcf437b765f95dc6ca44a6b0d9cbbbd37f54114be4762a6663e8844663d92f34",
+            "size_bytes": 1388
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/016_aac_full_decode_1.log",
+            "sha256": "805fb2b48902466f55b5ba796dd16bf6fd12290e817dd68fd646e15dc4ac4244",
+            "size_bytes": 1143
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/017_sum_stems.log",
+            "sha256": "f88a537bdba59148bd794f4ad515e1d204500a785fb1a7c884d4995eee8e1231",
+            "size_bytes": 1552
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/logs/018_reconstruct_master.log",
+            "sha256": "4913395523e61a747bb573d3e094ecca2811c3f42c46edaa534df0506910610b",
+            "size_bytes": 1159
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/mix_aac_320k.m4a",
+            "sha256": "6f7d055c36dba350b2e4374560a548584503c6368d0af7387c04fcb7d2a0a6db",
+            "size_bytes": 2295038
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/mix_master.wav",
+            "sha256": "c5dd3a53730533e0da0525166d3bd0df2aad115d61e95ce22b55bfd9a6100cee",
+            "size_bytes": 17328138
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/mix_premaster.wav",
+            "sha256": "4079d6b215e7e9165db24db1e70e6cf9780ca6407a782840e7f39082bf90f5be",
+            "size_bytes": 23104128
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/mix_report.json",
+            "sha256": "00f633427f57978909ffa76fcd189454a6dd74d757aea405c4926d4f42d24318",
+            "size_bytes": 33282
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/music.wav",
+            "sha256": "718c10c58c1fdc3c2f72581b68504620cf80d15c96e9673f539beb10d1f63f39",
+            "size_bytes": 17328138
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/sfx.wav",
+            "sha256": "759ae51906d5bb9048bc947dc199adfec4778308002a1b375bf01341650888e3",
+            "size_bytes": 17328138
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/voice.wav",
+            "sha256": "4ac89b5442a1d6dd9fc4c412109aa7c00de567761b361c8c6cd34af33138c0a9",
+            "size_bytes": 17328138
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/score/ambience-original.wav",
+            "sha256": "4217d841254e45688032801ef1dca20b4f6622231292c8578ac4ec74d23b8c6d",
+            "size_bytes": 17328044
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/score/ambience.json",
+            "sha256": "6f78f6e419bc1ecd129dbbe74881ab78a993b3e1d7cef032f0ba747aef322a41",
+            "size_bytes": 1191
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/score/music-original.wav",
+            "sha256": "bb310e5a67c315e93741ff6a127ad451486ea9d59812a9cf01bbec89ee1fa96a",
+            "size_bytes": 17328044
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/score/score.json",
+            "sha256": "e980542f538eadea0435c4f9d9c9ef26156f3228d01fe7257d2ecb16b92c9bcf",
+            "size_bytes": 193049
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/sfx-events.json",
+            "sha256": "bc838210e02d3ddab04a0f2eae0a9d83dc73e0484b3e01851eec369fa2989e95",
+            "size_bytes": 71172
+          },
+          {
+            "path": "project/original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/sound-report.json",
+            "sha256": "9920246bbe508753580b09e52eb54b17f4b0b742ba1a07e9a77ad2539ca6c10c",
+            "size_bytes": 17936
+          }
+        ]
+      },
+      {
+        "path": "audio-02-of-02.zip",
+        "sha256": "822027ccba0dc0edba6d3fc121fd69dbff9aae7cd0534a5c78b56ab472b18935",
+        "size_bytes": 7711437,
+        "part": 2,
+        "parts": 2,
+        "members": [
+          {
+            "path": "project/original/pipeline-work/voice/39fd13d4906149e403df/attempt-6fq9yzfk/voice/narration.wav",
+            "sha256": "0ad3dddcdd8a0fe4f5cdc08b57ff2c0819527f588ff6fa0997141deb66c49f59",
+            "size_bytes": 8658764
+          }
+        ]
+      }
+    ],
+    "editable-project": [
+      {
+        "path": "editable-project.zip",
+        "sha256": "57637e1846673bc3c5eabf564ae6d7e603f633cd31f1eb3db35fd95f2e8cd08d",
+        "size_bytes": 154304642,
+        "part": 1,
+        "parts": 1,
+        "members": [
+          {
+            "path": "project/README.md",
+            "sha256": "8f75ad3db8dbbd7abd6ae88fcb2e4e8e26a3a8b337b0ec63580047687704c313",
+            "size_bytes": 2340
+          },
+          {
+            "path": "project/export-members.json",
+            "sha256": "8463cd22ddaf531fe37288484287195c578327f77de91cabbd33e03770afd33e",
+            "size_bytes": 875451
+          },
+          {
+            "path": "project/original/pipeline-work/assets/d717cdc4bb443f23c077/attempt-qqg6cvga/asset-plan.json",
+            "sha256": "1b6d59c1049f3eeac84423ce70e0a29e5a5a39b92338d8ad80d5c5a87678540d",
+            "size_bytes": 21235
+          },
+          {
+            "path": "project/original/pipeline-work/assets/d717cdc4bb443f23c077/attempt-qqg6cvga/assets/REQUEST.md",
+            "sha256": "b2064fb8fff573846d817ea21accd7d377a69437dd4ec8b999027ce1f14f237b",
+            "size_bytes": 1350
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/brand_board.json",
+            "sha256": "40d3371ed2aa827211594b00b7b1908c1009cee49a7a1e499b5e0ad4bb2923ae",
+            "size_bytes": 113601
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/brand_board.png",
+            "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+            "size_bytes": 4374088
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/fonts/display-3ea7a58a137e-LICENSE.txt",
+            "sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "size_bytes": 12426
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+            "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "size_bytes": 264372
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/fonts/numerals-3ea7a58a137e-LICENSE.txt",
+            "sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "size_bytes": 12426
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+            "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "size_bytes": 264372
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/fonts/text-1e6ccc54aa0b-LICENSE.txt",
+            "sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+            "size_bytes": 5157
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+            "size_bytes": 657212
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/grade/brand_grade.cube",
+            "sha256": "968eddf67c4080d09ce794490967e8cc9da83b6cdcc0aba6bbf816c66b4a0fd1",
+            "size_bytes": 177017
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/grade/brand_grade.json",
+            "sha256": "74443eed5f7ef38ba2e42aad1f470aad66e9a93f8a7d7066f4318e92fe3f971c",
+            "size_bytes": 14567
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/grade/brand_grade.png",
+            "sha256": "8a457cdc0c1c7f042aca796b1bdec4a045c00cf8065e8bc93c63d136d177f27b",
+            "size_bytes": 61791
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/logos/logo-05c1bdeb3725.svg",
+            "sha256": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+            "size_bytes": 237
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/logos/logo-32f9fae301cd-LICENSE.txt",
+            "sha256": "32f9fae301cd61cfb785f7456e669e85aa067682fb5868911e0ba101a5916390",
+            "size_bytes": 622
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/sources/brand-kit.json",
+            "sha256": "451f4895d3195a6326f9d035fa4fbf141ef9a09ff735e13aeec5eb8a71656589",
+            "size_bytes": 3256
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.assets/sources/font-catalog.json",
+            "sha256": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5",
+            "size_bytes": 3766
+          },
+          {
+            "path": "project/original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.json",
+            "sha256": "a7945a0517ad1580d60f01bbc27601334f275eca842267bdef0c1716507b064b",
+            "size_bytes": 163867
+          },
+          {
+            "path": "project/original/pipeline-work/brief/c587390e82d3634c87aa/attempt-4wazofea/brief.json",
+            "sha256": "bf624dd7c21e09a5d5d715536216b831722a76dd0cbd9628119e9b7572b58f39",
+            "size_bytes": 1219
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/delivery-manifest.json",
+            "sha256": "8c422fae75d298cd8e35560270b9fd629b31bef10ff58466c8e9a5755e067972",
+            "size_bytes": 713853
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging-brief.json",
+            "sha256": "17a0f4c450e11fbb830ea1f08be65dc1d79e3d7ce5dd9567bcc1fc673b5943b4",
+            "size_bytes": 1184
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging-hero.png",
+            "sha256": "35a6e8311137e78964e095e7e57778710900f2a3b820e68af6aebd411ca80c86",
+            "size_bytes": 6174
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/SOURCE_NOTES.md",
+            "sha256": "78f1e0f2d7ef530ceba5a963645076e08ff48cab80546fb64c2de2507f51db7b",
+            "size_bytes": 1665
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/assets/flyer-background.png",
+            "sha256": "85917e31c6cab676ed0f1616038544d8f263273ceabefa1513b445f1f19bc787",
+            "size_bytes": 2064325
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/assets/flyer-contact-shadow.png",
+            "sha256": "35816fe8ca9e6470f7bfee60ebfb1d775e5dce47e90a004801ef4baa535808bf",
+            "size_bytes": 23472
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/assets/hero-render.png",
+            "sha256": "0cbc2209b351439b2e8a7049e043c23dda822c5eb0d8f7714a80f15f2c475274",
+            "size_bytes": 4708
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/assets/hero.png",
+            "sha256": "35a6e8311137e78964e095e7e57778710900f2a3b820e68af6aebd411ca80c86",
+            "size_bytes": 6174
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/assets/thumbnail-broken-promise-background.png",
+            "sha256": "bd39474fdc5dcfc27382f3c739b364d430710ce7cf0ec4af7ed21d446c840625",
+            "size_bytes": 1308038
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/assets/thumbnail-broken-promise-contact-shadow.png",
+            "sha256": "854eeec484eb180f5be0da5edd9354d32c5ef339c9468b1a5bc2966bb152b395",
+            "size_bytes": 15744
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/assets/thumbnail-hidden-cost-background.png",
+            "sha256": "bd39474fdc5dcfc27382f3c739b364d430710ce7cf0ec4af7ed21d446c840625",
+            "size_bytes": 1308038
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/assets/thumbnail-hidden-cost-contact-shadow.png",
+            "sha256": "b2e9983fb0230b91611ded5c07fc649e0b08ddd74495954525ecfcd69d47d35a",
+            "size_bytes": 15738
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/assets/thumbnail-success-hides-background.png",
+            "sha256": "bd39474fdc5dcfc27382f3c739b364d430710ce7cf0ec4af7ed21d446c840625",
+            "size_bytes": 1308038
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/assets/thumbnail-success-hides-contact-shadow.png",
+            "sha256": "7d1b25448cfe4ce3f80d809e45b3ff2dd8741c9daec10d941d7ae1df6e889a66",
+            "size_bytes": 13052
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/brief.json",
+            "sha256": "668b0cdd7b24967c85db8451c24bb4ba6f145fb74080d7b10d5461004c06ce1a",
+            "size_bytes": 1061
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/concepts-168x94.png",
+            "sha256": "ad8ba4c26aa0b83d32a881096dcc6750b23aaafdccbaf41f3b130d5001dbc6f7",
+            "size_bytes": 58820
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/concepts-contact-sheet.jpg",
+            "sha256": "d147cc2406c9331e7d009d2e4fa25e278fa73275e1d3da2328c4666ef651dca6",
+            "size_bytes": 1383482
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/fonts/display-3ea7a58a137e-LICENSE.txt",
+            "sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "size_bytes": 12426
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/fonts/display-a859a4380187.ttf",
+            "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "size_bytes": 264372
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/fonts/numerals-3ea7a58a137e-LICENSE.txt",
+            "sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "size_bytes": 12426
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/fonts/numerals-a859a4380187.ttf",
+            "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "size_bytes": 264372
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/fonts/text-1e6ccc54aa0b-LICENSE.txt",
+            "sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+            "size_bytes": 5157
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/fonts/text-6f6940be0835.ttf",
+            "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+            "size_bytes": 657212
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/grade/brand_grade.cube",
+            "sha256": "968eddf67c4080d09ce794490967e8cc9da83b6cdcc0aba6bbf816c66b4a0fd1",
+            "size_bytes": 177017
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/grade/brand_grade.json",
+            "sha256": "74443eed5f7ef38ba2e42aad1f470aad66e9a93f8a7d7066f4318e92fe3f971c",
+            "size_bytes": 14567
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/grade/brand_grade.png",
+            "sha256": "8a457cdc0c1c7f042aca796b1bdec4a045c00cf8065e8bc93c63d136d177f27b",
+            "size_bytes": 61791
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/logos/logo-05c1bdeb3725.svg",
+            "sha256": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+            "size_bytes": 237
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/logos/logo-32f9fae301cd-LICENSE.txt",
+            "sha256": "32f9fae301cd61cfb785f7456e669e85aa067682fb5868911e0ba101a5916390",
+            "size_bytes": 622
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/sources/brand-kit.json",
+            "sha256": "451f4895d3195a6326f9d035fa4fbf141ef9a09ff735e13aeec5eb8a71656589",
+            "size_bytes": 3256
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.assets/sources/font-catalog.json",
+            "sha256": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5",
+            "size_bytes": 3766
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/direction/look_profile.json",
+            "sha256": "a7945a0517ad1580d60f01bbc27601334f275eca842267bdef0c1716507b064b",
+            "size_bytes": 163867
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/flyer-check.json",
+            "sha256": "988b2c947f4a584feb9c50ef2d2dad54046f9337c0a9a4ab3d8f3738beea88fb",
+            "size_bytes": 12033
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/flyer-layout.json",
+            "sha256": "67c00c51c1fee4ceddd3cae57c88d9afae9778ee054571e8624989de4df47a8d",
+            "size_bytes": 14666
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/flyer-prefinish.png",
+            "sha256": "d094292650791678b11b9bea88f962e885f7f5f7e53829a08f624b2659cb3cab",
+            "size_bytes": 1730177
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/flyer.png",
+            "sha256": "aef369509bcf4c3470276d39fac25bee52684536f096345681b8afceb50b8dde",
+            "size_bytes": 2740542
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/flyer.svg",
+            "sha256": "b3c95a6bfc0d60d9ed19c04ee0953de6edfc3f6c109c8799fb924cdf43be25bc",
+            "size_bytes": 4024344
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/masks/flyer-footer.png",
+            "sha256": "8248a8de476557d6aef567734a6db897ba61401b0e6d8c9285343e24f3e3360a",
+            "size_bytes": 3871
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/masks/flyer-subtitle.png",
+            "sha256": "4c3340d8275ec09d0646304ec44a2b49788a1f0f5ba145dbe40635376900574f",
+            "size_bytes": 7565
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/masks/flyer-title.png",
+            "sha256": "f4c94750b1a87d9321817e0f14d069e256dd04ed4b166da6b047221710c300fb",
+            "size_bytes": 9828
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/masks/thumbnail-broken-promise-headline.png",
+            "sha256": "f1d798421186ff2a7989e9585ab0c921e8982741fca2bb920982dc52fae8cc92",
+            "size_bytes": 13300
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/masks/thumbnail-hidden-cost-headline.png",
+            "sha256": "79463971ea3135c3315ad2c9febb72da370b878491bddf06e2d4f896cd4bf88e",
+            "size_bytes": 6999
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/masks/thumbnail-success-hides-headline.png",
+            "sha256": "a3bc201a8a86c262ad6ae7f7489285524e7db8206e08862aba2ecc7e4c73f642",
+            "size_bytes": 7945
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/package-report.json",
+            "sha256": "9954cdfc08dd38fe6377418a8cad346ef75f841be3be434cb5ca6bf346ce5aad",
+            "size_bytes": 16495
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/sources/brief.original.json",
+            "sha256": "17a0f4c450e11fbb830ea1f08be65dc1d79e3d7ce5dd9567bcc1fc673b5943b4",
+            "size_bytes": 1184
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-168x94.png",
+            "sha256": "dcd31c80c15ea827ebc1008ca37ca8acbaa83cc8ea78020e502c43f3f8838cfe",
+            "size_bytes": 26048
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-broken-promise-168x94.png",
+            "sha256": "84c0a7f1c73719e553365b250ff06246b0c033f923791370f00cb09102c53f46",
+            "size_bytes": 27198
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-broken-promise-check.json",
+            "sha256": "dd354702e50e843c490cdfbb5c467d8185f2862cc8b7b89de51361c6b0fd3f9e",
+            "size_bytes": 8178
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-broken-promise-prefinish.png",
+            "sha256": "01ccf6c6a9504745d7967cf6591137e6ac322a64ac6b18bb0e849aa29c761358",
+            "size_bytes": 1080378
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-broken-promise.json",
+            "sha256": "eb1582efa3cef73c41422fc2946762d7fb5c4e4e8e59f36d9473f6e91fb82e80",
+            "size_bytes": 8276
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-broken-promise.png",
+            "sha256": "49d7aa9b38fedb7ba3e265ab8df50348d45499564936dda2433b160bd27f9edd",
+            "size_bytes": 1733467
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-broken-promise.svg",
+            "sha256": "dc9167608acfb957d759df19ee6e28c2fd00acf7d30dd697982d1e1e08516eb1",
+            "size_bytes": 2127463
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-hidden-cost-168x94.png",
+            "sha256": "dcd31c80c15ea827ebc1008ca37ca8acbaa83cc8ea78020e502c43f3f8838cfe",
+            "size_bytes": 26048
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-hidden-cost-check.json",
+            "sha256": "0861e2f04b84fc5832febc9c3e8bb30dd413e5f909ce48d00859b4c4d55c4984",
+            "size_bytes": 8138
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-hidden-cost-prefinish.png",
+            "sha256": "7000ca9db0bcac89bdca36f720d64bc728ff66e3a34009daf3e468b3901b4cc3",
+            "size_bytes": 1096796
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-hidden-cost.json",
+            "sha256": "7e5c63775df457859ba55e525435d7110586ebe5fe73a4b62d887766fca5fb86",
+            "size_bytes": 8241
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-hidden-cost.png",
+            "sha256": "1a3ad634e93ef07ba86baced6f49da4cfc2680f60bbb2568d2226ce36f9e2d46",
+            "size_bytes": 1707274
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-hidden-cost.svg",
+            "sha256": "a8f15fa0499ed6cb4faf1a24424afbb094b556ab1a6509bc126c0d714a1fba32",
+            "size_bytes": 2127651
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-success-hides-168x94.png",
+            "sha256": "e7433c23e9e41ea703d6e60fd5bb4897dd4f3f6d56bac86f96a2a5b78139906c",
+            "size_bytes": 25482
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-success-hides-check.json",
+            "sha256": "d4aade9dacebfc148bb43c164f83fb9ee07b7915d6035ac494f744e01c801479",
+            "size_bytes": 8207
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-success-hides-prefinish.png",
+            "sha256": "429086a2905f75a04c7251347e6a83b4374a9357acbf72a33d828536d2672d0a",
+            "size_bytes": 1194247
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-success-hides.json",
+            "sha256": "bd743e92b54e66b03a8979d5e3ff841340d42c9f796d4b832da6adb76c0f7fec",
+            "size_bytes": 8336
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-success-hides.png",
+            "sha256": "ea2597f535d6cb4353c80a601c3c7b1e2a75b5af5b9e1ca67ec9d56ed0cfa567",
+            "size_bytes": 1790830
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail-success-hides.svg",
+            "sha256": "3456a57d616660d54af22c4edb9c399e6ad3ac542b203099099a47d7f70ff146",
+            "size_bytes": 2123664
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail.png",
+            "sha256": "1a3ad634e93ef07ba86baced6f49da4cfc2680f60bbb2568d2226ce36f9e2d46",
+            "size_bytes": 1707274
+          },
+          {
+            "path": "project/original/pipeline-work/deliver/4aa7d17a45557978bdc3/attempt-qevam0m3/packaging/thumbnail.svg",
+            "sha256": "a8f15fa0499ed6cb4faf1a24424afbb094b556ab1a6509bc126c0d714a1fba32",
+            "size_bytes": 2127651
+          },
+          {
+            "path": "project/original/pipeline-work/finish/806612c7a892587cbf44/attempt-7bdlh6ok/encode.json",
+            "sha256": "6d712148ecfea7e614e32269cd3fa7e46a0dc0d1117d4965f93e1822c11491e1",
+            "size_bytes": 7785
+          },
+          {
+            "path": "project/original/pipeline-work/finish/806612c7a892587cbf44/attempt-7bdlh6ok/final-loudness.log",
+            "sha256": "848a33701d7dfa582b3f24038d82d0384e6936ad9b725c47f5d4abb062e42739",
+            "size_bytes": 1829
+          },
+          {
+            "path": "project/original/pipeline-work/finish/806612c7a892587cbf44/attempt-7bdlh6ok/loudness.json",
+            "sha256": "57a1c4af47bcc30f67bb0f8bf6f8d021ba171ffd2bb1306a5d0151d729454f57",
+            "size_bytes": 298
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/art-direction.json",
+            "sha256": "ac9a74f950da201aae0cf2944eb193f18d4fb05dea720d14c2334aec9ea13cf4",
+            "size_bytes": 56563
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/procedural-assets.json",
+            "sha256": "1166f98ad5679c980a84b9a13d113f6784e021ffad87dc62f09ba4113e91bade",
+            "size_bytes": 29990
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/01-context-warehouse.png",
+            "sha256": "a05dbf186422ade3943529e5006a7ba428afafce97bf3352c427fa04f8fab782",
+            "size_bytes": 463676
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/01-hero-parcel.png",
+            "sha256": "862efab47d3c464214abec93d464e0de340fa0f2f5b72fc350c1283771f60189",
+            "size_bytes": 657316
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/02-context-route.png",
+            "sha256": "acec17c84c3d388a2aa7b95ff3f2d73f318a6cb1ab2ae378f94006e02546ad69",
+            "size_bytes": 815873
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/02-hero-parcel.png",
+            "sha256": "effbca7e950d8653beac16372d8b5da941fdc64f3bce0c85d72d6eca0c6c77f3",
+            "size_bytes": 15588
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/03-context-parcel.png",
+            "sha256": "3bbb61d7261a548b0e41e69e3ac3c340a1f7bd4b16ed046780b151a5a8e1e716",
+            "size_bytes": 657327
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/03-hero-clock.png",
+            "sha256": "20ade8fbb2480fbb305928a963ee87791bbb86a3b25826631022f8b9d650e92e",
+            "size_bytes": 638396
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/04-context-market.png",
+            "sha256": "73d1db4b791e8d56c9de7ddccba4c242382b91b30c04c35cc5ef247d885694d2",
+            "size_bytes": 558419
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/04-hero-ticket.png",
+            "sha256": "d923c4bde786224de37f1054020d70d2dda346503704bd5372b52c8a76ee1427",
+            "size_bytes": 454443
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/05-context-warehouse.png",
+            "sha256": "9393ee664304e6b80a92669dbb1db14b2a94b7ec8602849baa8e1b8d5835ad3f",
+            "size_bytes": 465981
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/05-hero-parcel_stack.png",
+            "sha256": "d52c7e27f42ea8b3fe2b1332a23a219c107bbb2dfda03832bd84499b5f832c54",
+            "size_bytes": 20637
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/06-context-ledger.png",
+            "sha256": "b0a1d208d3ab266fb59c2912e223d8be2ecb4fa37ad753f91ce16327b8c9950e",
+            "size_bytes": 430689
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/06-hero-clock.png",
+            "sha256": "aff92ea55b87811c617028ec31eb3c6bf7c4ba1f61953ee2057805a089e07629",
+            "size_bytes": 639886
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/07-context-route.png",
+            "sha256": "e696b067a4eb3ee7515b36ac6824bab70311c6c069759b3b5273794827dba63f",
+            "size_bytes": 812559
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/07-hero-market.png",
+            "sha256": "96ddee47de440830e11243e1520915b89b2d6546be7be72d416f649d0f4db612",
+            "size_bytes": 560318
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/08-context-market.png",
+            "sha256": "ece8688ad914d4496d88ea1003b90748417b0936618006695c7532b4e639509d",
+            "size_bytes": 559943
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/08-hero-bicycle.png",
+            "sha256": "018c518b4e69ef11d7b9747a5af15fd7026cac97301ec8fc91762425cb0a8ad0",
+            "size_bytes": 19173
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/09-context-bicycle.png",
+            "sha256": "fe42e17ec5762b5068866c18b3873157342c55c801c08c0fc467f8701dca7b6d",
+            "size_bytes": 810733
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/09-hero-market.png",
+            "sha256": "467c7781a7e9ceb1561cea69195e1b8026c2f6f7d062e4428e1dcad83421ffd0",
+            "size_bytes": 561824
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/10-context-ticket.png",
+            "sha256": "cdf5eb29d42258210af395d0aa8874f8a74d15d8826e745d3af3c09aa7fa1606",
+            "size_bytes": 456757
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/10-hero-handshake.png",
+            "sha256": "9113d6069871002431a19fc8f68c970be038faaa059e5ed399849da10059314e",
+            "size_bytes": 671554
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/11-context-bicycle.png",
+            "sha256": "10edad4d39a8a4295cb8eace6b8b11caa24bd1398a8ae5d77f0a95db346d005e",
+            "size_bytes": 807749
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/11-hero-clock.png",
+            "sha256": "a275b029e00671061047cea054b34b6f81dd78227c157ec6ab948951cb0a0686",
+            "size_bytes": 20934
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/12-context-route.png",
+            "sha256": "e658b4c9c75e8bd397b23dd2e9ba7aa429fc9775ccd34eed036583a108a371fa",
+            "size_bytes": 810690
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/12-hero-ledger.png",
+            "sha256": "a6c6908a69e98571ee3e6cd79381c8cae52991eeec0819a704234f1eb669bab9",
+            "size_bytes": 432191
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/13-context-market.png",
+            "sha256": "6a8652ea80af348eaea161f6b3dfb9f5aa041400f86de31bc0c479f3711ec23e",
+            "size_bytes": 564238
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/13-hero-people.png",
+            "sha256": "4eda5c330b8cef232edd0f0e7f349104101f1171933851624bae4489878fb918",
+            "size_bytes": 667456
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/14-context-parcel.png",
+            "sha256": "14fa658e397a27f4a99f1873e1441430ce623aa77366fd0967927a749893726a",
+            "size_bytes": 661599
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/14-hero-handshake.png",
+            "sha256": "413f45c074db8872657d26e3dfda28d3be5d0e4b1fd8c14419fb774ac3586a07",
+            "size_bytes": 17546
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/15-context-warehouse.png",
+            "sha256": "62aec103bafc60c9d11cc43636720b7203b1019498a99107fc9a9fde6a07232f",
+            "size_bytes": 462394
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/15-hero-clock.png",
+            "sha256": "530c73bcfdc29ba0870539665f423feed75fbb7942d5d960bb79f9ef9ca93bb8",
+            "size_bytes": 639210
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/16-context-bicycle.png",
+            "sha256": "8fd292a925e2421e91faa2e3610a868a70c54e8708b32b408886361a7e789081",
+            "size_bytes": 809001
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/16-hero-checklist.png",
+            "sha256": "3ad679ba7660d8918adae3605dad8dcdd22c0c13cf6159858d2c9cea4f17c096",
+            "size_bytes": 458592
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/17-context-shelf.png",
+            "sha256": "017c66cdaf824edab9b2bfbbcb9353422b7f8748547a5eb887b167ad91603c30",
+            "size_bytes": 705297
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/17-hero-ledger.png",
+            "sha256": "e3532aecc6674e1036504caf4610584692a466cfbadd2580ab80d4d081d1a08d",
+            "size_bytes": 15369
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/18-context-checklist.png",
+            "sha256": "9578ebc04cc40cf2dabf325121600313d970f8968c53f9938ab9f299739b2b6d",
+            "size_bytes": 454194
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/18-hero-shelf.png",
+            "sha256": "b5b7f5e4502f5ae1f79b53d9688e71de51f6527df76ee574b43c8056ded46edd",
+            "size_bytes": 701214
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/19-context-warehouse.png",
+            "sha256": "c597bef40f6e42fabe109093987c3ee826d6132f84c27cea9068f1cb1425ebb2",
+            "size_bytes": 465244
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/19-hero-route.png",
+            "sha256": "d0a115140c2b8397741fce9bbcbe4539259c609ef6587fbe4ce7893cf7c4737d",
+            "size_bytes": 809987
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/20-context-market.png",
+            "sha256": "00f98db8136c8d8ba3ef891c865647cbc66327dff6f7d5271dba2e01df09d3b8",
+            "size_bytes": 556926
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/20-hero-districts.png",
+            "sha256": "59f554a8ce12bf860883d349a8240047de07997cc15007f513690c85dd6550ca",
+            "size_bytes": 11282
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/21-context-route.png",
+            "sha256": "959bf6f69d0f5f32cb9bb3b45333263c7d54e04c1b82b0e869d2f26bcb7661d8",
+            "size_bytes": 812647
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/21-hero-districts.png",
+            "sha256": "4ed675688b46fab3bb0d6c43908fbdef3e4db7c42534688100047c793a3aeb82",
+            "size_bytes": 616397
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/22-context-districts.png",
+            "sha256": "16e679e06c0c00baa350df437a69f1f902b67a504130f6c907f5deeb429558f8",
+            "size_bytes": 608841
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/22-hero-parcel_stack.png",
+            "sha256": "b2d4368101e561249c29fab62e89701118b13bc4d4a5a80110b401e0ab20f834",
+            "size_bytes": 633254
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/23-context-ledger.png",
+            "sha256": "b0e65e73c6f438f4b3958bf8d4f7038d58afd437d71efb369233e807360b24a8",
+            "size_bytes": 438123
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/23-hero-dashboard.png",
+            "sha256": "9e35ab481689069f492b0e43a0f64e16dadfed9538d503850c1c37d0923a590e",
+            "size_bytes": 16245
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/24-context-parcel_stack.png",
+            "sha256": "c90b3c0b21eaf531e4865d63683a20ef90d1e5dad2ec49a4f0a5a7129eb87225",
+            "size_bytes": 637427
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/24-hero-dashboard.png",
+            "sha256": "d4e546ca11ef842ea843eb5add299e0b27be2688a9b75f900fe0d3060c116fb2",
+            "size_bytes": 398705
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/25-context-ticket.png",
+            "sha256": "4f4e89d75bda37b21328e1467812393234e803790fc39e916de0c0a07d828d6b",
+            "size_bytes": 455866
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/25-hero-stamp.png",
+            "sha256": "319924e6b44dc6893e5382138044c71fc18769be15221c09faa855cd16cfeb55",
+            "size_bytes": 637230
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/26-context-ledger.png",
+            "sha256": "8da2a8a6dd03a09899d007d95943d5e731c9603266c5accde312620266674163",
+            "size_bytes": 435270
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/26-hero-envelope.png",
+            "sha256": "64a00b597e84d3b8f5069ccdc0efe3dc30641c5656f5e979e5c4ac03df1a0f48",
+            "size_bytes": 18680
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/27-context-envelope.png",
+            "sha256": "cd63bae11aeb462f8275cccd6bfddf1049eef94da649eeaadf4dfc0bc5e93e95",
+            "size_bytes": 547289
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/27-hero-ledger.png",
+            "sha256": "048a66e32bce091a2a5993c94b0cf21134a5c7ffd60a5e5e500382a1da8f1082",
+            "size_bytes": 436108
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/28-context-bridge.png",
+            "sha256": "31273ab28fc2f7f9043407d5e7ada3e1b5c7a1421db2a31e9e11a2771efd0269",
+            "size_bytes": 731398
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/28-hero-rain.png",
+            "sha256": "9d5a3b123139ae67a35ccb59bf16ff2d6fef80f81bb75ee3884a2fa3c2184d65",
+            "size_bytes": 756212
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/29-context-rain.png",
+            "sha256": "21f13ac7a7bd604dd0aa3b6e288e821c2d1e0c73a73e23de1c90c06d90d8ac44",
+            "size_bytes": 758426
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/29-hero-bridge.png",
+            "sha256": "a9042bd6cd6b16e0f266cce9a2970b0123838e34164f48f064df523df08a8ae9",
+            "size_bytes": 19692
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/30-context-parcel_stack.png",
+            "sha256": "1de86990936e6a56218e5f62b5c4fa13aaf3774d88c47dd0df2c98776babe7cd",
+            "size_bytes": 639072
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/30-hero-bridge.png",
+            "sha256": "07a04113c35b47acb7e2db42298580bc5f7817fe0f6f5269e90e39bfb8a8886b",
+            "size_bytes": 727519
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/31-context-bridge.png",
+            "sha256": "63a0c411b1300f2d9a7eeb6274982ad2210ef85b3ab22ca4e99984696deaed36",
+            "size_bytes": 722251
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/31-hero-dashboard.png",
+            "sha256": "f32d304552ee460b95e9d7d0f09aeee8a74d68528ab9e13880e3d937595e17ed",
+            "size_bytes": 393184
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/32-context-clock.png",
+            "sha256": "fa411f35391d38553216064302e35c7a24f8c7274fcf4e8f9e13393e75d40e17",
+            "size_bytes": 645184
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/32-hero-ticket.png",
+            "sha256": "c109d260261e196e01f2eba98959120f8e945810b918c7896b1e0494be1fb6b6",
+            "size_bytes": 12349
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/33-context-parcel_stack.png",
+            "sha256": "fced0147442740fcb1d61a0099eac24db5ad95c5d554b73b4ee5a48445652268",
+            "size_bytes": 638302
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/33-hero-clock.png",
+            "sha256": "5af5f7c2227175a6c47025a75b4322487b6033316027a8c1e4ea6c51ea990e3a",
+            "size_bytes": 641146
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/34-context-dashboard.png",
+            "sha256": "8323b679645270cdbcd5a9a4ef27e984e4c68b5f92676393ddcf62151a8a6fb3",
+            "size_bytes": 398215
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/34-hero-stamp.png",
+            "sha256": "84e9506085969d11ff0bd5068d8155ec6517d3371329f70f4e95e416596e527f",
+            "size_bytes": 637208
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/35-context-ledger.png",
+            "sha256": "127459617d5ebfdc954ced762f6b592f5b3c54171b9866309508f442181016c6",
+            "size_bytes": 436980
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/35-hero-people.png",
+            "sha256": "dbafd7c1b3076ac3111526f4a5bcda499a2e1c0e6df3e5341e1ac6c35e5e25d6",
+            "size_bytes": 14447
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/36-context-bridge.png",
+            "sha256": "bfba7c13176130c0a92c23b7b937c33985c8a422320ac3761716d26b37b5ab53",
+            "size_bytes": 729258
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/36-hero-ledger.png",
+            "sha256": "661530870f4976c742302a827022dc493aa0407aeecd6f8cc07f1186121e87f0",
+            "size_bytes": 430923
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/37-context-ledger.png",
+            "sha256": "6675128858817a2f9de7a02604c2874449776f181f1b2512a54e7ba428bf047b",
+            "size_bytes": 435061
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/37-hero-districts.png",
+            "sha256": "85b0e69dec796453bb1d424c60413234a3031c4e11970440adbe8993ad0b3038",
+            "size_bytes": 615798
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/38-context-districts.png",
+            "sha256": "174a5cc8d4d7e98ee0d88e6a7ae6b027c57bf384019f7c91e796754f7aad752d",
+            "size_bytes": 620868
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/38-hero-bridge.png",
+            "sha256": "a9042bd6cd6b16e0f266cce9a2970b0123838e34164f48f064df523df08a8ae9",
+            "size_bytes": 19692
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/39-context-envelope.png",
+            "sha256": "e8665dc60b2ebdd45c3186531987152d2884bb147fc8d71eaddc8c9c6a5dd37d",
+            "size_bytes": 547783
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/39-hero-parcel_stack.png",
+            "sha256": "03893e3ed252ee962572e0b6c3a493d6571cf96e48c7b06d9d3bbf5f5f7e847a",
+            "size_bytes": 642360
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/40-context-clock.png",
+            "sha256": "c6ec0adbf53d1b21c8fc4433704fcc3f55f56dd17a41c30d23759c624667fadc",
+            "size_bytes": 642873
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/40-hero-envelope.png",
+            "sha256": "aceaa937e3002ddc8c795121c2585dd784ee7b7b73db69b266acce3bd6ad7216",
+            "size_bytes": 549968
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/41-context-warehouse.png",
+            "sha256": "2f248550c72c7c8af78de617d29004e0f212093156270456fcc6b56ddb2112e6",
+            "size_bytes": 463093
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/41-hero-barrier.png",
+            "sha256": "41c438ca59bcd804f519a209c2bb6dab9a2694a9ad2912ba90337e9d56fbb339",
+            "size_bytes": 15010
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/42-context-bridge.png",
+            "sha256": "5d59db88a1f904afe4f31051da31baa36a9bab99cd3c52123fbd79d48f7e4872",
+            "size_bytes": 735156
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/42-hero-route.png",
+            "sha256": "569483f70c290d5e16ba03b7f8476f50387aa01304ddc35df16d023588ac591b",
+            "size_bytes": 809780
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/43-context-clock.png",
+            "sha256": "7f86474abcfa04670c53503d7ffb293d3eb9d5ec9c4220d0811744d63adfaea8",
+            "size_bytes": 640964
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/43-hero-notice.png",
+            "sha256": "ebf4db21e0dcd8cb38d5463b94bcc5082f115ebd7c8a0843c796706e171cfa4d",
+            "size_bytes": 454881
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/44-context-envelope.png",
+            "sha256": "18095829240b7c625e0e40d86df155444077e190cfbe9b9b26f23319ed0c5168",
+            "size_bytes": 546452
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/44-hero-coins.png",
+            "sha256": "8522efcdec5af44b035beee892c78faed077d15a61f9213108c242e3619b7b4e",
+            "size_bytes": 16601
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/45-context-route.png",
+            "sha256": "8b73bc906da0dbe5ab4b5be15a118384c8a53e09886183bb38e6125c2044c5ff",
+            "size_bytes": 810657
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/45-hero-warehouse.png",
+            "sha256": "9b625e4a4ac81bb02694a44daaa5025f46743d2b56e4e526e94fcef2c4a88192",
+            "size_bytes": 465161
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/46-context-bicycle.png",
+            "sha256": "4094228d25f3a65a5794955e484d090d1907c9ee736de36df522d47d7edf078e",
+            "size_bytes": 809409
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/46-hero-clock.png",
+            "sha256": "deb538ffa12cd15918b6bf4921e7912863bbcf1146fb1335ed22586c84ab53cf",
+            "size_bytes": 642403
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/47-context-dashboard.png",
+            "sha256": "8c53ed1ed1ca36e79032a7b0014efa7a2c75f909c45eea9c468a6c6644965da1",
+            "size_bytes": 399546
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/47-hero-ledger.png",
+            "sha256": "e3532aecc6674e1036504caf4610584692a466cfbadd2580ab80d4d081d1a08d",
+            "size_bytes": 15369
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/48-context-districts.png",
+            "sha256": "c9ab430d9e3c93bfcea4996b5c0ca9156f9e2a2876602192de8ef56801170df0",
+            "size_bytes": 615942
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/48-hero-notice.png",
+            "sha256": "517d8229fcc698c9fc7e7ac0c1b1d077877463fc625ce2badd10f148f54c7764",
+            "size_bytes": 455630
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/49-context-people.png",
+            "sha256": "18e4689f564cc1232268afbf56665868d97673fa977c7dceb90f73c1c0bb21cb",
+            "size_bytes": 669183
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/49-hero-envelope.png",
+            "sha256": "bf3ca4fa6856251932acf6c952e02050af0125bf7490a7836708b1811b30a84e",
+            "size_bytes": 550598
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/50-context-route.png",
+            "sha256": "b6c2774eff8c55d011082cdd82bd084213dfa837dd2192860a69c2be53b8d9ec",
+            "size_bytes": 810417
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/50-hero-parcel.png",
+            "sha256": "effbca7e950d8653beac16372d8b5da941fdc64f3bce0c85d72d6eca0c6c77f3",
+            "size_bytes": 15588
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/scene.json",
+            "sha256": "bfc23ac10d4ebb5eb00e92284087aa15e2453594f865e8906e65779335c3fd92",
+            "size_bytes": 268202
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/choreography.json",
+            "sha256": "8f05ad5db24b54c18ca3f50d59444fa7e5c690ae4e90afc8d95c8caee6ff067a",
+            "size_bytes": 133027
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/directed-timing.json",
+            "sha256": "e11c0f4f39cc37a19b98b6a2d72ac438c36a09e716a7c7a419d055994bf75939",
+            "size_bytes": 99667
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/plan-validation.json",
+            "sha256": "6ae95ac90b3536111b9c50ccb29b452ce18498e98a4059db4858a3feab507fa8",
+            "size_bytes": 2019
+          },
+          {
+            "path": "project/original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/shot-ledger.json",
+            "sha256": "e4d6414283252ed4fc4a79b7be07646f1d531ecbbb1245954fb2ba21986804a0",
+            "size_bytes": 870979
+          },
+          {
+            "path": "project/original/pipeline-work/render/613c7531f2b25a206ee2/attempt-wdjpek0d/picture/checkpoint.json",
+            "sha256": "c728ce3ed5ec986ba9b4e23553a94607f6c57143c3c15132dec10dd792f706a6",
+            "size_bytes": 16137440
+          },
+          {
+            "path": "project/original/pipeline-work/render/613c7531f2b25a206ee2/attempt-wdjpek0d/picture/finishing.json",
+            "sha256": "e54f765e8282c06475f6028cf9f011fadd36ea58572990b0f2d747b5011c1056",
+            "size_bytes": 8446
+          },
+          {
+            "path": "project/original/pipeline-work/render/613c7531f2b25a206ee2/attempt-wdjpek0d/picture/render_manifest.json",
+            "sha256": "c728ce3ed5ec986ba9b4e23553a94607f6c57143c3c15132dec10dd792f706a6",
+            "size_bytes": 16137440
+          },
+          {
+            "path": "project/original/pipeline-work/research/3fc3d95c622d611dc50d/attempt-5_t3ucyt/research/claims.json",
+            "sha256": "2eaf37ce7a906a71107a2c82cabee11ab37bed1223406a914b9572ec02e1c4ae",
+            "size_bytes": 612
+          },
+          {
+            "path": "project/original/pipeline-work/research/3fc3d95c622d611dc50d/attempt-5_t3ucyt/research/sources.md",
+            "sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9",
+            "size_bytes": 2706
+          },
+          {
+            "path": "project/original/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.json",
+            "sha256": "f94f77e97b01b9690fe2d39268854f1d78cfee16cda83a2bd76ebd56d5dc72ca",
+            "size_bytes": 70759
+          },
+          {
+            "path": "project/original/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.triage/commands.json",
+            "sha256": "cda51b439fdd733783af6334f9dd4e3adec643f806659f2e06d738afccfbb889",
+            "size_bytes": 926
+          },
+          {
+            "path": "project/original/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.triage/decode_pts.jsonl",
+            "sha256": "0f47e1ce33ddb73f8f7a51491f000afe8b0bb173664c4622d1816c8bc1cef39e",
+            "size_bytes": 83142
+          },
+          {
+            "path": "project/original/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.triage/ffmpeg.log",
+            "sha256": "1fc356c7385a1ef73df82dcc7faf22e33a54e2e30658f6e07bd93fe628fda7d9",
+            "size_bytes": 400836
+          },
+          {
+            "path": "project/original/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.triage/ffmpeg_version.txt",
+            "sha256": "b241942a091ee91966e5b04017a34f1f2a3bcfb1cf80a195e274db03874459d9",
+            "size_bytes": 1872
+          },
+          {
+            "path": "project/original/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.triage/frame_metrics.jsonl",
+            "sha256": "5a1a9215bea2d9ac02bbb16feaecfce06e261c362d42482740dfef8c8ebc068d",
+            "size_bytes": 362076
+          },
+          {
+            "path": "project/original/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.triage/manifest_snapshot.json",
+            "sha256": "e4d6414283252ed4fc4a79b7be07646f1d531ecbbb1245954fb2ba21986804a0",
+            "size_bytes": 870979
+          },
+          {
+            "path": "project/original/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.triage/probe.json",
+            "sha256": "308ddf918065a8dae4e142d25c41835b5c66d13fd39c38180755c7b18cb1d606",
+            "size_bytes": 2873
+          },
+          {
+            "path": "project/original/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/self-score.json",
+            "sha256": "cdbcc2675cfb0d249f8e6b41acf320306161a7f244729bab4ba10dad8a24e0a5",
+            "size_bytes": 4273
+          },
+          {
+            "path": "project/original/pipeline-work/script/92fa273d92370343a7bd/attempt-4h3r0_2r/script.txt",
+            "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c",
+            "size_bytes": 1071
+          },
+          {
+            "path": "project/original/pipeline-work/sequence/d4704d83f30975c1a83c/attempt-edewsz8c/sequence-encode.log",
+            "sha256": "fc94ef969ca290d76cb9b590165e71fcd6b105c1ac1232888d7c8160ca77994b",
+            "size_bytes": 16348
+          },
+          {
+            "path": "project/original/pipeline-work/sequence/d4704d83f30975c1a83c/attempt-edewsz8c/sequence-frames/checkpoint.json",
+            "sha256": "6ba8fb90f9729733ebd98ca587b40a86d08bceaad1510d4715e38859c3d887bc",
+            "size_bytes": 3657963
+          },
+          {
+            "path": "project/original/pipeline-work/sequence/d4704d83f30975c1a83c/attempt-edewsz8c/sequence-verification.json",
+            "sha256": "782a4f405a8561b3e2d58c00ca799cc08b16678251ecfe8e7131f9f025d2dfe1",
+            "size_bytes": 573
+          },
+          {
+            "path": "project/original/pipeline-work/sequence/d4704d83f30975c1a83c/attempt-edewsz8c/sequence.mp4",
+            "sha256": "2869dbaafb01bb90fb4f26ba37cce828a65a258e5a7268946b0600e3f08c2207",
+            "size_bytes": 45039222
+          },
+          {
+            "path": "project/original/pipeline-work/styleframes/9c2d07c528a5ae12698f/attempt-753hff77/styleframes.json",
+            "sha256": "45d68e5262bcc31af1d24c0c63dcbdf457b71dbcfbd47ae2e6ce4307c184537c",
+            "size_bytes": 1724
+          },
+          {
+            "path": "project/original/pipeline-work/styleframes/9c2d07c528a5ae12698f/attempt-753hff77/styleframes/frame_00000020.png",
+            "sha256": "827631f92efbc7aebe93d53ef51b9beda26662f1c44747729d59af1a72dd07eb",
+            "size_bytes": 2914551
+          },
+          {
+            "path": "project/original/pipeline-work/styleframes/9c2d07c528a5ae12698f/attempt-753hff77/styleframes/frame_00000204.png",
+            "sha256": "4137dd285206b184b5a0f2815b1b08b4a4a91fe6f178dc629401c473fd7a5b9e",
+            "size_bytes": 3030483
+          },
+          {
+            "path": "project/original/pipeline-work/styleframes/9c2d07c528a5ae12698f/attempt-753hff77/styleframes/frame_00000240.png",
+            "sha256": "227b4737e19641d270ed78873008dfeb44659a11be3a38b67b91c281bd6cd849",
+            "size_bytes": 2960385
+          },
+          {
+            "path": "project/original/pipeline-work/styleframes/9c2d07c528a5ae12698f/attempt-753hff77/styleframes/frame_00000638.png",
+            "sha256": "8e75c38186132ec705f87104cc150189c14c61d32319ee7a83cf874e0cc5e454",
+            "size_bytes": 2942065
+          },
+          {
+            "path": "project/original/pipeline-work/styleframes/9c2d07c528a5ae12698f/attempt-753hff77/styleframes/frame_00000810.png",
+            "sha256": "565ba376d7c188b8aa2a55b3908bb0fa3c7895a8f79be6040d9cdc515f039466",
+            "size_bytes": 2884154
+          },
+          {
+            "path": "project/original/pipeline-work/styleframes/9c2d07c528a5ae12698f/attempt-753hff77/styleframes/frame_00001000.png",
+            "sha256": "297f624163faec871df82748dd67eb183a2d855842ac77db1c2e63c70e5bd8d8",
+            "size_bytes": 2962285
+          },
+          {
+            "path": "project/original/pipeline-work/styleframes/9c2d07c528a5ae12698f/attempt-753hff77/styleframes/frame_00001427.png",
+            "sha256": "ab2934719408fd3fa9cf9c4b6dc24c4b99c96424decd86cd52705a4648b0fb59",
+            "size_bytes": 2910527
+          },
+          {
+            "path": "project/original/pipeline-work/timing/b076d9d75e7b3795ab1e/attempt-n_pr8ib9/demo-plan.json",
+            "sha256": "dda2da7907afd3fae5e9bc5e665039d559ea494010047ac5e4c9ff80bad9a1c6",
+            "size_bytes": 100702
+          },
+          {
+            "path": "project/original/pipeline-work/timing/b076d9d75e7b3795ab1e/attempt-n_pr8ib9/timing-plan.json",
+            "sha256": "d6801eb9e043a7444bbc522bab6e705135f578b8a541c7ec491083db4bf46acd",
+            "size_bytes": 86967
+          },
+          {
+            "path": "project/original/pipeline-work/voice/39fd13d4906149e403df/attempt-6fq9yzfk/synthetic-timing.json",
+            "sha256": "84ad6fc96dd2442aefe1266e858fa1b044d28bf9489dfdadfccd1271f48f3984",
+            "size_bytes": 57613
+          },
+          {
+            "path": "project/original/pipeline-work/voice/39fd13d4906149e403df/attempt-6fq9yzfk/voice-measurement.json",
+            "sha256": "567efe13002955d7b99c4b9b227a44d427e06bb8c855c46fb387f468b9463866",
+            "size_bytes": 1065
+          },
+          {
+            "path": "project/original/pipeline-work/voice/39fd13d4906149e403df/attempt-6fq9yzfk/voice/FLITE-DEBIAN-COPYRIGHT.txt",
+            "sha256": "77d13a5e6cbe7277b4721033f9ad15707241c2832baa8c74ec823c9ee5ebf71c",
+            "size_bytes": 16340
+          },
+          {
+            "path": "project/original/pipeline-work/voice/39fd13d4906149e403df/attempt-6fq9yzfk/voice/VOICE-PROVENANCE.md",
+            "sha256": "7b8bd8fb540c1790f55ab2421a9d06338a97202b5b8add4d4fa2878c697aeb46",
+            "size_bytes": 2066
+          },
+          {
+            "path": "project/original/pipeline-work/voice/39fd13d4906149e403df/attempt-6fq9yzfk/voice/script.txt",
+            "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c",
+            "size_bytes": 1071
+          },
+          {
+            "path": "project/original/pipeline-work/voice/39fd13d4906149e403df/attempt-6fq9yzfk/voice/source-report.json",
+            "sha256": "295b45f12964129d9b6058523564d70baf376c74f1f6fe1c86633ab4e363940c",
+            "size_bytes": 66326
+          },
+          {
+            "path": "project/original/pipeline-work/voice/39fd13d4906149e403df/attempt-6fq9yzfk/voice/word-cues.json",
+            "sha256": "84ad6fc96dd2442aefe1266e858fa1b044d28bf9489dfdadfccd1271f48f3984",
+            "size_bytes": 57613
+          },
+          {
+            "path": "project/original/project_state.json",
+            "sha256": "76ee50fb5caea5ad0abe022dd547215bdad92b7f48b55260074dc36b39cf0def",
+            "size_bytes": 1237497
+          },
+          {
+            "path": "project/relocation.json",
+            "sha256": "ac76c706351b9cf44de61e9f76c33c709ce5eac4e50d052ea78ded3ea370a030",
+            "size_bytes": 31975
+          },
+          {
+            "path": "project/runtime-sources.json",
+            "sha256": "effffdfe5494680e24181ebf1b9dccef2e41691e7b4bf3f6ca798a67ccca3410",
+            "size_bytes": 71303
+          },
+          {
+            "path": "project/scene.portable.json",
+            "sha256": "8bda88724995ecd56f4144831ad8e496128987d43025ad438dfc7d5f7b6f9452",
+            "size_bytes": 275351
+          }
+        ]
+      }
+    ]
+  },
+  "proofs": {
+    "brand-board.png": {
+      "path": "proofs/brand-board.png",
+      "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+      "size_bytes": 4374088
+    },
+    "look-profile.json": {
+      "path": "proofs/look-profile.json",
+      "sha256": "a7945a0517ad1580d60f01bbc27601334f275eca842267bdef0c1716507b064b",
+      "size_bytes": 163867
+    },
+    "loudness.json": {
+      "path": "proofs/loudness.json",
+      "sha256": "57a1c4af47bcc30f67bb0f8bf6f8d021ba171ffd2bb1306a5d0151d729454f57",
+      "size_bytes": 298
+    },
+    "self-score.json": {
+      "path": "proofs/self-score.json",
+      "sha256": "cdbcc2675cfb0d249f8e6b41acf320306161a7f244729bab4ba10dad8a24e0a5",
+      "size_bytes": 4273
+    },
+    "thumbnail.png": {
+      "path": "proofs/thumbnail.png",
+      "sha256": "1a3ad634e93ef07ba86baced6f49da4cfc2680f60bbb2568d2226ce36f9e2d46",
+      "size_bytes": 1707274
+    },
+    "flyer-4x5.png": {
+      "path": "proofs/flyer-4x5.png",
+      "sha256": "aef369509bcf4c3470276d39fac25bee52684536f096345681b8afceb50b8dde",
+      "size_bytes": 2740542
+    }
+  },
+  "native_review": {
+    "included": false,
+    "shots": 50,
+    "boundaries": 49,
+    "frames": 382
+  },
+  "cache_exclusions": {
+    "files": 1732,
+    "size_bytes": 5112905567,
+    "deleted_from_source": false
+  },
+  "max_zip_bytes": 209715200,
+  "source_commit": "6208368b759ed53b59a3b057b95fbb08485e10f2",
+  "approval_records": {
+    "styleframes": {
+      "status": "execution_authorized_unreviewed",
+      "checkpoint_digest": "0ebbba3b00f56f856dffbfa3b9a8d44ddabf9489ccd8e1a7bc2f69f745038014",
+      "authorization": {
+        "scope": "fictional_demo_execution",
+        "actor": "user",
+        "statement": "Run the same original fictional documentary with both specified brand kits; continue, finish everything and commit."
+      },
+      "review_status": "not_reviewed",
+      "notice": "Permission to execute this fictional fixture does not assert prior board/script/frame approval or quality acceptance."
+    },
+    "brand_look": {
+      "status": "execution_authorized_unreviewed",
+      "checkpoint_digest": "299aef86407ad6682e837547052feffc67bb52372adbcd813d6ea7a864bc4287",
+      "authorization": {
+        "scope": "fictional_demo_execution",
+        "actor": "user",
+        "statement": "Run the same original fictional documentary with both specified brand kits; continue, finish everything and commit."
+      },
+      "review_status": "not_reviewed",
+      "notice": "Permission to execute this fictional fixture does not assert prior board/script/frame approval or quality acceptance."
+    },
+    "script": {
+      "status": "execution_authorized_unreviewed",
+      "checkpoint_digest": "2053092b8de26add8621e10c5d7d99d2c90ea078db6c5a43a08e1fb9c3bc22b6",
+      "authorization": {
+        "scope": "fictional_demo_execution",
+        "actor": "user",
+        "statement": "Run the same original fictional documentary with both specified brand kits; continue, finish everything and commit."
+      },
+      "review_status": "not_reviewed",
+      "notice": "Permission to execute this fictional fixture does not assert prior board/script/frame approval or quality acceptance."
+    }
+  },
+  "review": {
+    "unresolved_rubric_categories": [
+      "Layering/depth",
+      "Camera",
+      "Finishing",
+      "Typography",
+      "Editing rhythm",
+      "Sound design",
+      "Voice",
+      "Writing",
+      "Brand fit"
+    ],
+    "warning_count": 72,
+    "artistic_acceptance": "not_automatically_assigned",
+    "scope": "Executed technical triage and extracted actual evidence. Recorded human review, uniqueness, continuity, factuality and listening remain separate decisions."
+  },
+  "extra_evidence": [],
+  "portable_scene": {
+    "schema": "documentary-demo-project-relocation/1",
+    "original_scene": {
+      "path": "/workspace/scratch/8348ad39a651/documentary-final/voltcrate/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/scene.json",
+      "sha256": "bfc23ac10d4ebb5eb00e92284087aa15e2453594f865e8906e65779335c3fd92"
+    },
+    "portable_scene": {
+      "path": "scene.portable.json",
+      "sha256": "8bda88724995ecd56f4144831ad8e496128987d43025ad438dfc7d5f7b6f9452"
+    },
+    "path_changes": [
+      {
+        "field": "look_profile",
+        "original": "/workspace/scratch/8348ad39a651/documentary-final/voltcrate/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.json",
+        "portable": "original/pipeline-work/brand_look/adef43a9c3dad8f2c79e/attempt-pvk6zjw8/direction/look_profile.json",
+        "sha256": "a7945a0517ad1580d60f01bbc27601334f275eca842267bdef0c1716507b064b"
+      },
+      {
+        "field": "shots[0].layers[0].path",
+        "original": "props/01-context-warehouse.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/01-context-warehouse.png",
+        "sha256": "a05dbf186422ade3943529e5006a7ba428afafce97bf3352c427fa04f8fab782"
+      },
+      {
+        "field": "shots[0].layers[1].path",
+        "original": "props/01-hero-parcel.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/01-hero-parcel.png",
+        "sha256": "862efab47d3c464214abec93d464e0de340fa0f2f5b72fc350c1283771f60189"
+      },
+      {
+        "field": "shots[1].layers[0].path",
+        "original": "props/02-context-route.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/02-context-route.png",
+        "sha256": "acec17c84c3d388a2aa7b95ff3f2d73f318a6cb1ab2ae378f94006e02546ad69"
+      },
+      {
+        "field": "shots[1].layers[1].path",
+        "original": "props/02-hero-parcel.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/02-hero-parcel.png",
+        "sha256": "effbca7e950d8653beac16372d8b5da941fdc64f3bce0c85d72d6eca0c6c77f3"
+      },
+      {
+        "field": "shots[2].layers[0].path",
+        "original": "props/03-context-parcel.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/03-context-parcel.png",
+        "sha256": "3bbb61d7261a548b0e41e69e3ac3c340a1f7bd4b16ed046780b151a5a8e1e716"
+      },
+      {
+        "field": "shots[2].layers[1].path",
+        "original": "props/03-hero-clock.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/03-hero-clock.png",
+        "sha256": "20ade8fbb2480fbb305928a963ee87791bbb86a3b25826631022f8b9d650e92e"
+      },
+      {
+        "field": "shots[3].layers[0].path",
+        "original": "props/04-context-market.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/04-context-market.png",
+        "sha256": "73d1db4b791e8d56c9de7ddccba4c242382b91b30c04c35cc5ef247d885694d2"
+      },
+      {
+        "field": "shots[3].layers[1].path",
+        "original": "props/04-hero-ticket.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/04-hero-ticket.png",
+        "sha256": "d923c4bde786224de37f1054020d70d2dda346503704bd5372b52c8a76ee1427"
+      },
+      {
+        "field": "shots[4].layers[0].path",
+        "original": "props/05-context-warehouse.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/05-context-warehouse.png",
+        "sha256": "9393ee664304e6b80a92669dbb1db14b2a94b7ec8602849baa8e1b8d5835ad3f"
+      },
+      {
+        "field": "shots[4].layers[1].path",
+        "original": "props/05-hero-parcel_stack.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/05-hero-parcel_stack.png",
+        "sha256": "d52c7e27f42ea8b3fe2b1332a23a219c107bbb2dfda03832bd84499b5f832c54"
+      },
+      {
+        "field": "shots[5].layers[0].path",
+        "original": "props/06-context-ledger.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/06-context-ledger.png",
+        "sha256": "b0a1d208d3ab266fb59c2912e223d8be2ecb4fa37ad753f91ce16327b8c9950e"
+      },
+      {
+        "field": "shots[5].layers[1].path",
+        "original": "props/06-hero-clock.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/06-hero-clock.png",
+        "sha256": "aff92ea55b87811c617028ec31eb3c6bf7c4ba1f61953ee2057805a089e07629"
+      },
+      {
+        "field": "shots[6].layers[0].path",
+        "original": "props/07-context-route.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/07-context-route.png",
+        "sha256": "e696b067a4eb3ee7515b36ac6824bab70311c6c069759b3b5273794827dba63f"
+      },
+      {
+        "field": "shots[6].layers[1].path",
+        "original": "props/07-hero-market.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/07-hero-market.png",
+        "sha256": "96ddee47de440830e11243e1520915b89b2d6546be7be72d416f649d0f4db612"
+      },
+      {
+        "field": "shots[7].layers[0].path",
+        "original": "props/08-context-market.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/08-context-market.png",
+        "sha256": "ece8688ad914d4496d88ea1003b90748417b0936618006695c7532b4e639509d"
+      },
+      {
+        "field": "shots[7].layers[1].path",
+        "original": "props/08-hero-bicycle.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/08-hero-bicycle.png",
+        "sha256": "018c518b4e69ef11d7b9747a5af15fd7026cac97301ec8fc91762425cb0a8ad0"
+      },
+      {
+        "field": "shots[8].layers[0].path",
+        "original": "props/09-context-bicycle.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/09-context-bicycle.png",
+        "sha256": "fe42e17ec5762b5068866c18b3873157342c55c801c08c0fc467f8701dca7b6d"
+      },
+      {
+        "field": "shots[8].layers[1].path",
+        "original": "props/09-hero-market.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/09-hero-market.png",
+        "sha256": "467c7781a7e9ceb1561cea69195e1b8026c2f6f7d062e4428e1dcad83421ffd0"
+      },
+      {
+        "field": "shots[9].layers[0].path",
+        "original": "props/10-context-ticket.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/10-context-ticket.png",
+        "sha256": "cdf5eb29d42258210af395d0aa8874f8a74d15d8826e745d3af3c09aa7fa1606"
+      },
+      {
+        "field": "shots[9].layers[1].path",
+        "original": "props/10-hero-handshake.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/10-hero-handshake.png",
+        "sha256": "9113d6069871002431a19fc8f68c970be038faaa059e5ed399849da10059314e"
+      },
+      {
+        "field": "shots[10].layers[0].path",
+        "original": "props/11-context-bicycle.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/11-context-bicycle.png",
+        "sha256": "10edad4d39a8a4295cb8eace6b8b11caa24bd1398a8ae5d77f0a95db346d005e"
+      },
+      {
+        "field": "shots[10].layers[1].path",
+        "original": "props/11-hero-clock.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/11-hero-clock.png",
+        "sha256": "a275b029e00671061047cea054b34b6f81dd78227c157ec6ab948951cb0a0686"
+      },
+      {
+        "field": "shots[11].layers[0].path",
+        "original": "props/12-context-route.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/12-context-route.png",
+        "sha256": "e658b4c9c75e8bd397b23dd2e9ba7aa429fc9775ccd34eed036583a108a371fa"
+      },
+      {
+        "field": "shots[11].layers[1].path",
+        "original": "props/12-hero-ledger.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/12-hero-ledger.png",
+        "sha256": "a6c6908a69e98571ee3e6cd79381c8cae52991eeec0819a704234f1eb669bab9"
+      },
+      {
+        "field": "shots[12].layers[0].path",
+        "original": "props/13-context-market.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/13-context-market.png",
+        "sha256": "6a8652ea80af348eaea161f6b3dfb9f5aa041400f86de31bc0c479f3711ec23e"
+      },
+      {
+        "field": "shots[12].layers[1].path",
+        "original": "props/13-hero-people.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/13-hero-people.png",
+        "sha256": "4eda5c330b8cef232edd0f0e7f349104101f1171933851624bae4489878fb918"
+      },
+      {
+        "field": "shots[13].layers[0].path",
+        "original": "props/14-context-parcel.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/14-context-parcel.png",
+        "sha256": "14fa658e397a27f4a99f1873e1441430ce623aa77366fd0967927a749893726a"
+      },
+      {
+        "field": "shots[13].layers[1].path",
+        "original": "props/14-hero-handshake.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/14-hero-handshake.png",
+        "sha256": "413f45c074db8872657d26e3dfda28d3be5d0e4b1fd8c14419fb774ac3586a07"
+      },
+      {
+        "field": "shots[14].layers[0].path",
+        "original": "props/15-context-warehouse.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/15-context-warehouse.png",
+        "sha256": "62aec103bafc60c9d11cc43636720b7203b1019498a99107fc9a9fde6a07232f"
+      },
+      {
+        "field": "shots[14].layers[1].path",
+        "original": "props/15-hero-clock.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/15-hero-clock.png",
+        "sha256": "530c73bcfdc29ba0870539665f423feed75fbb7942d5d960bb79f9ef9ca93bb8"
+      },
+      {
+        "field": "shots[15].layers[0].path",
+        "original": "props/16-context-bicycle.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/16-context-bicycle.png",
+        "sha256": "8fd292a925e2421e91faa2e3610a868a70c54e8708b32b408886361a7e789081"
+      },
+      {
+        "field": "shots[15].layers[1].path",
+        "original": "props/16-hero-checklist.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/16-hero-checklist.png",
+        "sha256": "3ad679ba7660d8918adae3605dad8dcdd22c0c13cf6159858d2c9cea4f17c096"
+      },
+      {
+        "field": "shots[16].layers[0].path",
+        "original": "props/17-context-shelf.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/17-context-shelf.png",
+        "sha256": "017c66cdaf824edab9b2bfbbcb9353422b7f8748547a5eb887b167ad91603c30"
+      },
+      {
+        "field": "shots[16].layers[1].path",
+        "original": "props/17-hero-ledger.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/17-hero-ledger.png",
+        "sha256": "e3532aecc6674e1036504caf4610584692a466cfbadd2580ab80d4d081d1a08d"
+      },
+      {
+        "field": "shots[17].layers[0].path",
+        "original": "props/18-context-checklist.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/18-context-checklist.png",
+        "sha256": "9578ebc04cc40cf2dabf325121600313d970f8968c53f9938ab9f299739b2b6d"
+      },
+      {
+        "field": "shots[17].layers[1].path",
+        "original": "props/18-hero-shelf.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/18-hero-shelf.png",
+        "sha256": "b5b7f5e4502f5ae1f79b53d9688e71de51f6527df76ee574b43c8056ded46edd"
+      },
+      {
+        "field": "shots[18].layers[0].path",
+        "original": "props/19-context-warehouse.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/19-context-warehouse.png",
+        "sha256": "c597bef40f6e42fabe109093987c3ee826d6132f84c27cea9068f1cb1425ebb2"
+      },
+      {
+        "field": "shots[18].layers[1].path",
+        "original": "props/19-hero-route.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/19-hero-route.png",
+        "sha256": "d0a115140c2b8397741fce9bbcbe4539259c609ef6587fbe4ce7893cf7c4737d"
+      },
+      {
+        "field": "shots[19].layers[0].path",
+        "original": "props/20-context-market.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/20-context-market.png",
+        "sha256": "00f98db8136c8d8ba3ef891c865647cbc66327dff6f7d5271dba2e01df09d3b8"
+      },
+      {
+        "field": "shots[19].layers[1].path",
+        "original": "props/20-hero-districts.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/20-hero-districts.png",
+        "sha256": "59f554a8ce12bf860883d349a8240047de07997cc15007f513690c85dd6550ca"
+      },
+      {
+        "field": "shots[20].layers[0].path",
+        "original": "props/21-context-route.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/21-context-route.png",
+        "sha256": "959bf6f69d0f5f32cb9bb3b45333263c7d54e04c1b82b0e869d2f26bcb7661d8"
+      },
+      {
+        "field": "shots[20].layers[1].path",
+        "original": "props/21-hero-districts.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/21-hero-districts.png",
+        "sha256": "4ed675688b46fab3bb0d6c43908fbdef3e4db7c42534688100047c793a3aeb82"
+      },
+      {
+        "field": "shots[21].layers[0].path",
+        "original": "props/22-context-districts.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/22-context-districts.png",
+        "sha256": "16e679e06c0c00baa350df437a69f1f902b67a504130f6c907f5deeb429558f8"
+      },
+      {
+        "field": "shots[21].layers[1].path",
+        "original": "props/22-hero-parcel_stack.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/22-hero-parcel_stack.png",
+        "sha256": "b2d4368101e561249c29fab62e89701118b13bc4d4a5a80110b401e0ab20f834"
+      },
+      {
+        "field": "shots[22].layers[0].path",
+        "original": "props/23-context-ledger.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/23-context-ledger.png",
+        "sha256": "b0e65e73c6f438f4b3958bf8d4f7038d58afd437d71efb369233e807360b24a8"
+      },
+      {
+        "field": "shots[22].layers[1].path",
+        "original": "props/23-hero-dashboard.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/23-hero-dashboard.png",
+        "sha256": "9e35ab481689069f492b0e43a0f64e16dadfed9538d503850c1c37d0923a590e"
+      },
+      {
+        "field": "shots[23].layers[0].path",
+        "original": "props/24-context-parcel_stack.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/24-context-parcel_stack.png",
+        "sha256": "c90b3c0b21eaf531e4865d63683a20ef90d1e5dad2ec49a4f0a5a7129eb87225"
+      },
+      {
+        "field": "shots[23].layers[1].path",
+        "original": "props/24-hero-dashboard.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/24-hero-dashboard.png",
+        "sha256": "d4e546ca11ef842ea843eb5add299e0b27be2688a9b75f900fe0d3060c116fb2"
+      },
+      {
+        "field": "shots[24].layers[0].path",
+        "original": "props/25-context-ticket.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/25-context-ticket.png",
+        "sha256": "4f4e89d75bda37b21328e1467812393234e803790fc39e916de0c0a07d828d6b"
+      },
+      {
+        "field": "shots[24].layers[1].path",
+        "original": "props/25-hero-stamp.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/25-hero-stamp.png",
+        "sha256": "319924e6b44dc6893e5382138044c71fc18769be15221c09faa855cd16cfeb55"
+      },
+      {
+        "field": "shots[25].layers[0].path",
+        "original": "props/26-context-ledger.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/26-context-ledger.png",
+        "sha256": "8da2a8a6dd03a09899d007d95943d5e731c9603266c5accde312620266674163"
+      },
+      {
+        "field": "shots[25].layers[1].path",
+        "original": "props/26-hero-envelope.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/26-hero-envelope.png",
+        "sha256": "64a00b597e84d3b8f5069ccdc0efe3dc30641c5656f5e979e5c4ac03df1a0f48"
+      },
+      {
+        "field": "shots[26].layers[0].path",
+        "original": "props/27-context-envelope.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/27-context-envelope.png",
+        "sha256": "cd63bae11aeb462f8275cccd6bfddf1049eef94da649eeaadf4dfc0bc5e93e95"
+      },
+      {
+        "field": "shots[26].layers[1].path",
+        "original": "props/27-hero-ledger.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/27-hero-ledger.png",
+        "sha256": "048a66e32bce091a2a5993c94b0cf21134a5c7ffd60a5e5e500382a1da8f1082"
+      },
+      {
+        "field": "shots[27].layers[0].path",
+        "original": "props/28-context-bridge.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/28-context-bridge.png",
+        "sha256": "31273ab28fc2f7f9043407d5e7ada3e1b5c7a1421db2a31e9e11a2771efd0269"
+      },
+      {
+        "field": "shots[27].layers[1].path",
+        "original": "props/28-hero-rain.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/28-hero-rain.png",
+        "sha256": "9d5a3b123139ae67a35ccb59bf16ff2d6fef80f81bb75ee3884a2fa3c2184d65"
+      },
+      {
+        "field": "shots[28].layers[0].path",
+        "original": "props/29-context-rain.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/29-context-rain.png",
+        "sha256": "21f13ac7a7bd604dd0aa3b6e288e821c2d1e0c73a73e23de1c90c06d90d8ac44"
+      },
+      {
+        "field": "shots[28].layers[1].path",
+        "original": "props/29-hero-bridge.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/29-hero-bridge.png",
+        "sha256": "a9042bd6cd6b16e0f266cce9a2970b0123838e34164f48f064df523df08a8ae9"
+      },
+      {
+        "field": "shots[29].layers[0].path",
+        "original": "props/30-context-parcel_stack.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/30-context-parcel_stack.png",
+        "sha256": "1de86990936e6a56218e5f62b5c4fa13aaf3774d88c47dd0df2c98776babe7cd"
+      },
+      {
+        "field": "shots[29].layers[1].path",
+        "original": "props/30-hero-bridge.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/30-hero-bridge.png",
+        "sha256": "07a04113c35b47acb7e2db42298580bc5f7817fe0f6f5269e90e39bfb8a8886b"
+      },
+      {
+        "field": "shots[30].layers[0].path",
+        "original": "props/31-context-bridge.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/31-context-bridge.png",
+        "sha256": "63a0c411b1300f2d9a7eeb6274982ad2210ef85b3ab22ca4e99984696deaed36"
+      },
+      {
+        "field": "shots[30].layers[1].path",
+        "original": "props/31-hero-dashboard.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/31-hero-dashboard.png",
+        "sha256": "f32d304552ee460b95e9d7d0f09aeee8a74d68528ab9e13880e3d937595e17ed"
+      },
+      {
+        "field": "shots[31].layers[0].path",
+        "original": "props/32-context-clock.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/32-context-clock.png",
+        "sha256": "fa411f35391d38553216064302e35c7a24f8c7274fcf4e8f9e13393e75d40e17"
+      },
+      {
+        "field": "shots[31].layers[1].path",
+        "original": "props/32-hero-ticket.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/32-hero-ticket.png",
+        "sha256": "c109d260261e196e01f2eba98959120f8e945810b918c7896b1e0494be1fb6b6"
+      },
+      {
+        "field": "shots[32].layers[0].path",
+        "original": "props/33-context-parcel_stack.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/33-context-parcel_stack.png",
+        "sha256": "fced0147442740fcb1d61a0099eac24db5ad95c5d554b73b4ee5a48445652268"
+      },
+      {
+        "field": "shots[32].layers[1].path",
+        "original": "props/33-hero-clock.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/33-hero-clock.png",
+        "sha256": "5af5f7c2227175a6c47025a75b4322487b6033316027a8c1e4ea6c51ea990e3a"
+      },
+      {
+        "field": "shots[33].layers[0].path",
+        "original": "props/34-context-dashboard.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/34-context-dashboard.png",
+        "sha256": "8323b679645270cdbcd5a9a4ef27e984e4c68b5f92676393ddcf62151a8a6fb3"
+      },
+      {
+        "field": "shots[33].layers[1].path",
+        "original": "props/34-hero-stamp.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/34-hero-stamp.png",
+        "sha256": "84e9506085969d11ff0bd5068d8155ec6517d3371329f70f4e95e416596e527f"
+      },
+      {
+        "field": "shots[34].layers[0].path",
+        "original": "props/35-context-ledger.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/35-context-ledger.png",
+        "sha256": "127459617d5ebfdc954ced762f6b592f5b3c54171b9866309508f442181016c6"
+      },
+      {
+        "field": "shots[34].layers[1].path",
+        "original": "props/35-hero-people.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/35-hero-people.png",
+        "sha256": "dbafd7c1b3076ac3111526f4a5bcda499a2e1c0e6df3e5341e1ac6c35e5e25d6"
+      },
+      {
+        "field": "shots[35].layers[0].path",
+        "original": "props/36-context-bridge.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/36-context-bridge.png",
+        "sha256": "bfba7c13176130c0a92c23b7b937c33985c8a422320ac3761716d26b37b5ab53"
+      },
+      {
+        "field": "shots[35].layers[1].path",
+        "original": "props/36-hero-ledger.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/36-hero-ledger.png",
+        "sha256": "661530870f4976c742302a827022dc493aa0407aeecd6f8cc07f1186121e87f0"
+      },
+      {
+        "field": "shots[36].layers[0].path",
+        "original": "props/37-context-ledger.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/37-context-ledger.png",
+        "sha256": "6675128858817a2f9de7a02604c2874449776f181f1b2512a54e7ba428bf047b"
+      },
+      {
+        "field": "shots[36].layers[1].path",
+        "original": "props/37-hero-districts.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/37-hero-districts.png",
+        "sha256": "85b0e69dec796453bb1d424c60413234a3031c4e11970440adbe8993ad0b3038"
+      },
+      {
+        "field": "shots[37].layers[0].path",
+        "original": "props/38-context-districts.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/38-context-districts.png",
+        "sha256": "174a5cc8d4d7e98ee0d88e6a7ae6b027c57bf384019f7c91e796754f7aad752d"
+      },
+      {
+        "field": "shots[37].layers[1].path",
+        "original": "props/38-hero-bridge.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/38-hero-bridge.png",
+        "sha256": "a9042bd6cd6b16e0f266cce9a2970b0123838e34164f48f064df523df08a8ae9"
+      },
+      {
+        "field": "shots[38].layers[0].path",
+        "original": "props/39-context-envelope.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/39-context-envelope.png",
+        "sha256": "e8665dc60b2ebdd45c3186531987152d2884bb147fc8d71eaddc8c9c6a5dd37d"
+      },
+      {
+        "field": "shots[38].layers[1].path",
+        "original": "props/39-hero-parcel_stack.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/39-hero-parcel_stack.png",
+        "sha256": "03893e3ed252ee962572e0b6c3a493d6571cf96e48c7b06d9d3bbf5f5f7e847a"
+      },
+      {
+        "field": "shots[39].layers[0].path",
+        "original": "props/40-context-clock.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/40-context-clock.png",
+        "sha256": "c6ec0adbf53d1b21c8fc4433704fcc3f55f56dd17a41c30d23759c624667fadc"
+      },
+      {
+        "field": "shots[39].layers[1].path",
+        "original": "props/40-hero-envelope.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/40-hero-envelope.png",
+        "sha256": "aceaa937e3002ddc8c795121c2585dd784ee7b7b73db69b266acce3bd6ad7216"
+      },
+      {
+        "field": "shots[40].layers[0].path",
+        "original": "props/41-context-warehouse.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/41-context-warehouse.png",
+        "sha256": "2f248550c72c7c8af78de617d29004e0f212093156270456fcc6b56ddb2112e6"
+      },
+      {
+        "field": "shots[40].layers[1].path",
+        "original": "props/41-hero-barrier.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/41-hero-barrier.png",
+        "sha256": "41c438ca59bcd804f519a209c2bb6dab9a2694a9ad2912ba90337e9d56fbb339"
+      },
+      {
+        "field": "shots[41].layers[0].path",
+        "original": "props/42-context-bridge.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/42-context-bridge.png",
+        "sha256": "5d59db88a1f904afe4f31051da31baa36a9bab99cd3c52123fbd79d48f7e4872"
+      },
+      {
+        "field": "shots[41].layers[1].path",
+        "original": "props/42-hero-route.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/42-hero-route.png",
+        "sha256": "569483f70c290d5e16ba03b7f8476f50387aa01304ddc35df16d023588ac591b"
+      },
+      {
+        "field": "shots[42].layers[0].path",
+        "original": "props/43-context-clock.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/43-context-clock.png",
+        "sha256": "7f86474abcfa04670c53503d7ffb293d3eb9d5ec9c4220d0811744d63adfaea8"
+      },
+      {
+        "field": "shots[42].layers[1].path",
+        "original": "props/43-hero-notice.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/43-hero-notice.png",
+        "sha256": "ebf4db21e0dcd8cb38d5463b94bcc5082f115ebd7c8a0843c796706e171cfa4d"
+      },
+      {
+        "field": "shots[43].layers[0].path",
+        "original": "props/44-context-envelope.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/44-context-envelope.png",
+        "sha256": "18095829240b7c625e0e40d86df155444077e190cfbe9b9b26f23319ed0c5168"
+      },
+      {
+        "field": "shots[43].layers[1].path",
+        "original": "props/44-hero-coins.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/44-hero-coins.png",
+        "sha256": "8522efcdec5af44b035beee892c78faed077d15a61f9213108c242e3619b7b4e"
+      },
+      {
+        "field": "shots[44].layers[0].path",
+        "original": "props/45-context-route.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/45-context-route.png",
+        "sha256": "8b73bc906da0dbe5ab4b5be15a118384c8a53e09886183bb38e6125c2044c5ff"
+      },
+      {
+        "field": "shots[44].layers[1].path",
+        "original": "props/45-hero-warehouse.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/45-hero-warehouse.png",
+        "sha256": "9b625e4a4ac81bb02694a44daaa5025f46743d2b56e4e526e94fcef2c4a88192"
+      },
+      {
+        "field": "shots[45].layers[0].path",
+        "original": "props/46-context-bicycle.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/46-context-bicycle.png",
+        "sha256": "4094228d25f3a65a5794955e484d090d1907c9ee736de36df522d47d7edf078e"
+      },
+      {
+        "field": "shots[45].layers[1].path",
+        "original": "props/46-hero-clock.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/46-hero-clock.png",
+        "sha256": "deb538ffa12cd15918b6bf4921e7912863bbcf1146fb1335ed22586c84ab53cf"
+      },
+      {
+        "field": "shots[46].layers[0].path",
+        "original": "props/47-context-dashboard.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/47-context-dashboard.png",
+        "sha256": "8c53ed1ed1ca36e79032a7b0014efa7a2c75f909c45eea9c468a6c6644965da1"
+      },
+      {
+        "field": "shots[46].layers[1].path",
+        "original": "props/47-hero-ledger.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/47-hero-ledger.png",
+        "sha256": "e3532aecc6674e1036504caf4610584692a466cfbadd2580ab80d4d081d1a08d"
+      },
+      {
+        "field": "shots[47].layers[0].path",
+        "original": "props/48-context-districts.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/48-context-districts.png",
+        "sha256": "c9ab430d9e3c93bfcea4996b5c0ca9156f9e2a2876602192de8ef56801170df0"
+      },
+      {
+        "field": "shots[47].layers[1].path",
+        "original": "props/48-hero-notice.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/48-hero-notice.png",
+        "sha256": "517d8229fcc698c9fc7e7ac0c1b1d077877463fc625ce2badd10f148f54c7764"
+      },
+      {
+        "field": "shots[48].layers[0].path",
+        "original": "props/49-context-people.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/49-context-people.png",
+        "sha256": "18e4689f564cc1232268afbf56665868d97673fa977c7dceb90f73c1c0bb21cb"
+      },
+      {
+        "field": "shots[48].layers[1].path",
+        "original": "props/49-hero-envelope.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/49-hero-envelope.png",
+        "sha256": "bf3ca4fa6856251932acf6c952e02050af0125bf7490a7836708b1811b30a84e"
+      },
+      {
+        "field": "shots[49].layers[0].path",
+        "original": "props/50-context-route.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/50-context-route.png",
+        "sha256": "b6c2774eff8c55d011082cdd82bd084213dfa837dd2192860a69c2be53b8d9ec"
+      },
+      {
+        "field": "shots[49].layers[1].path",
+        "original": "props/50-hero-parcel.png",
+        "portable": "original/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/art/props/50-hero-parcel.png",
+        "sha256": "effbca7e950d8653beac16372d8b5da941fdc64f3bce0c85d72d6eca0c6c77f3"
+      }
+    ],
+    "master_audio": "original/pipeline-work/sound/3ecb69cc7a2c641c66d2/attempt-j6v9c94g/sound/mix/mix_master.wav",
+    "scope": "Path-only scene derivative. All original reports/state/assets remain byte-identical. The moved state cannot resume; rerender into a fresh directory with the matching repository runtime."
+  },
+  "output": "/workspace/scratch/8348ad39a651/documentary-final/superseded-downloads/voltcrate",
+  "notice": "Verified files and measurements do not establish visual, listening, factual or artistic acceptance."
+}

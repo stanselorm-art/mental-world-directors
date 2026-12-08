@@ -1,0 +1,10 @@
+{
+  "background": "#111820",
+  "shape_fill": "#d6a15f",
+  "neutral_modulation": "#808080",
+  "component_paper": "#ece2d0",
+  "component_ink": "#192c35",
+  "component_accent": "#b06f27",
+  "text_ink": "#ffffff",
+  "text_highlight": "#d6a15f"
+}

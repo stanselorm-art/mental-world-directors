@@ -1,0 +1,620 @@
+{
+  "schema": "documentary-native-review-partial/1",
+  "reviewer": "ChatGPT / profile_render — native decoded-frame visual review",
+  "movie_sha256": "2870a514e3e562a05068fb676263a9ab525486e15e5630773e481a9b63d1ace7",
+  "scope": "90 genuinely opened native 1920×1080 PNGs: all 50 settled keyframes plus the recorded opening shot states and five complete boundary windows. Continuous playback, editing rhythm at speed, and listening remain unverified.",
+  "shot_reviews": [
+    {
+      "id": "S01",
+      "decision": "pass",
+      "key_frame": 4,
+      "inspected_frame_ids": [
+        0,
+        2,
+        4,
+        31
+      ],
+      "observation": "The large parcel print sits in front of the smaller warehouse print, with the ASTER RELAY label separate at left. Parcel edges move between the opening states and settle cleanly; the company name and top fictional-story disclosure remain readable and inside the picture.",
+      "comparison_observation": "Opening tableau establishes the parcel/warehouse relationship; there is no preceding shot to compare."
+    },
+    {
+      "id": "S02",
+      "decision": "pass",
+      "key_frame": 39,
+      "inspected_frame_ids": [
+        35,
+        37,
+        39,
+        64
+      ],
+      "observation": "EVERY PARCEL is large and readable at left; the box highlight moves off by64 without removing the words. A detached parcel sits below the distant route print, with separation from the header and headline.",
+      "comparison_observation": "Compared with S01, the warehouse and label card are replaced by a route print and open type; the parcel is detached and smaller, making travel rather than company identification the relationship."
+    },
+    {
+      "id": "S03",
+      "decision": "unverified",
+      "key_frame": 72,
+      "inspected_frame_ids": [
+        68,
+        70,
+        72,
+        98
+      ],
+      "observation": "The clock print overtakes the parcel in scale; TOMORROW stays fully readable at lower left and the clock is settled by70. The persistent pale disclosure now crosses the grey parcel print at upper left, visibly reducing its contrast from S02; the words remain decipherable, but this protected small-copy treatment needs a contrast decision.",
+      "comparison_observation": "The route is replaced by a dominant clock, and the parcel becomes a distant upper-left print. This is a distinct deadline tableau, with the disclosure-contrast weakness left unresolved."
+    },
+    {
+      "id": "S04",
+      "decision": "pass",
+      "key_frame": 105,
+      "inspected_frame_ids": [
+        101,
+        103,
+        105,
+        123
+      ],
+      "observation": "The Promise headline is clear in open left space; its accent box changes from THE to PROMISE, then clears by123. A large ticket/check print fronts a small market print at right. The top disclosure returns to the dark field and is readable.",
+      "comparison_observation": "Compared with the clock/parcel scene, the foreground is now a check-marked ticket over market stalls; the document and retail setting distinguish the customer promise."
+    },
+    {
+      "id": "S05",
+      "decision": "pass",
+      "key_frame": 131,
+      "inspected_frame_ids": [
+        127,
+        129,
+        131,
+        173
+      ],
+      "observation": "A pale counter card at left shows 1 with PROMISE beneath and an acid rule above. Four detached parcel boxes form a group at right beneath a warehouse print. The value holds from 131 to 173; text fits and the disclosure remains legible on a dark backdrop.",
+      "comparison_observation": "The many parcel forms paired with one numeric promise establish a different relationship from the single boxed parcel of S01 and the travel-route parcel of S02."
+    }
+  ],
+  "boundary_reviews": [
+    {
+      "id": "B01",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ],
+      "observation": "A left-to-right field wipe replaces the lower-third label and warehouse with the EVERY PARCEL headline, detached parcel and route print. The narrow temporal edge is visible through the middle frames and clears completely by37; no residual double scene remains at38.",
+      "copy_observation": "The top ASTER RELAY / FICTIONAL STORY disclosure stays readable and in the same visual track across all eight frames. The outgoing label clears as the incoming headline is revealed; EVERY is fully legible in its accent box at36–38."
+    },
+    {
+      "id": "B02",
+      "decision": "unverified",
+      "inspected_frame_ids": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ],
+      "observation": "The rightward wipe visibly replaces the route and detached parcel with the clock/parcel print composition, clearing at70. The narrow mixed edge progresses without a frozen residual scene.",
+      "copy_observation": "EVERY PARCEL clears and TOMORROW is exposed in a different left-side position. The persistent disclosure stays at the same location, but its backdrop becomes the grey parcel print from66 onward, visibly lowering small-copy contrast; this remains unresolved."
+    },
+    {
+      "id": "B03",
+      "decision": "unverified",
+      "inspected_frame_ids": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ],
+      "observation": "The clock print is replaced by the large ticket and market scene through a clear rightward wipe. At102 the ticket is dominant, and the only later change shown is the word-highlight handoff.",
+      "copy_observation": "The small disclosure is visibly pale on the outgoing grey parcel print at98–99, then returns to a dark clear field by100. This inherits the unresolved outgoing disclosure-contrast weakness. THE PROMISE becomes readable as TOMORROW clears."
+    },
+    {
+      "id": "B04",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ],
+      "observation": "The rightward wipe replaces the ticket/market composition with a pale counter card at left and a group of detached parcels at right beneath a warehouse print. The counter progresses from 0 in frames 125–127 to 1 at 128; the outgoing scene clears by 130.",
+      "copy_observation": "THE PROMISE wipes away as the 1 PROMISE counter arrives; the counter label is readable once revealed and the persistent fictional-story disclosure remains on the dark background throughout this window."
+    },
+    {
+      "id": "B05",
+      "decision": "unverified",
+      "inspected_frame_ids": [
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180
+      ],
+      "observation": "The rightward wipe replaces the counter and parcel group with a large pale title card. Its dark logo tile is initially empty and the exact acid lightning mark slides/fades into it at 178–180. The title fits in two lines; the accent rule reveals beneath it. The ledger and clock prints create a distinct background.",
+      "copy_observation": "The main title THE PROMISE OF / TOMORROW is readable when revealed. The persistent disclosure remains present, but the grey ledger print passes behind its left portion from 175 onward, recurring reduced contrast. This was reported for a corrected render; continuous playback has not been reviewed."
+    }
+  ],
+  "review_status": "First-render audit only; replaced by a corrected render. No final-gate pass and no complete native review is claimed.",
+  "keyframe_sweep": [
+    {
+      "id": "S01",
+      "frame": 4,
+      "decision": "pass",
+      "observation": "The large parcel print sits in front of the smaller warehouse print, with the ASTER RELAY label separate at left. Parcel edges move between the opening states and settle cleanly; the company name and top fictional-story disclosure remain readable and inside the picture."
+    },
+    {
+      "id": "S02",
+      "frame": 39,
+      "decision": "pass",
+      "observation": "EVERY PARCEL is large and readable at left; the box highlight moves off by64 without removing the words. A detached parcel sits below the distant route print, with separation from the header and headline."
+    },
+    {
+      "id": "S03",
+      "frame": 72,
+      "decision": "unverified",
+      "observation": "The clock print overtakes the parcel in scale; TOMORROW stays fully readable at lower left and the clock is settled by70. The persistent pale disclosure now crosses the grey parcel print at upper left, visibly reducing its contrast from S02; the words remain decipherable, but this protected small-copy treatment needs a contrast decision."
+    },
+    {
+      "id": "S04",
+      "frame": 105,
+      "decision": "pass",
+      "observation": "The Promise headline is clear in open left space; its accent box changes from THE to PROMISE, then clears by123. A large ticket/check print fronts a small market print at right. The top disclosure returns to the dark field and is readable."
+    },
+    {
+      "id": "S05",
+      "frame": 131,
+      "decision": "pass",
+      "observation": "A pale counter card at left shows 1 with PROMISE beneath and an acid rule above. Four detached parcel boxes form a group at right beneath a warehouse print. The value holds from 131 to 173; text fits and the disclosure remains legible on a dark backdrop."
+    },
+    {
+      "id": "S06",
+      "frame": 181,
+      "decision": "unverified",
+      "observation": "The two-line title and lightning logo fit the large pale torn card cleanly. The persistent disclosure crosses the pale ledger artwork and loses contrast; correction requested."
+    },
+    {
+      "id": "S07",
+      "frame": 231,
+      "decision": "pass",
+      "observation": "The 01 / ORIGIN chapter card fits without type collision, with route and market prints behind. Disclosure clear on dark base."
+    },
+    {
+      "id": "S08",
+      "frame": 260,
+      "decision": "unverified",
+      "observation": "The 3 RIDERS counter card is readable. The three detached bicycle frames are acid-yellow, but wheels/handlebars/outlines nearly disappear on the dark base, reducing recognizability; reported for correction."
+    },
+    {
+      "id": "S09",
+      "frame": 292,
+      "decision": "unverified",
+      "observation": "Market-stalls print dominates right, route mark is cased on a pale lower-left card, and bicycles are clear on their own pale print. Persistent disclosure again crosses the bicycle print, reducing contrast."
+    },
+    {
+      "id": "S10",
+      "frame": 323,
+      "decision": "pass",
+      "observation": "TRUST fits the left pale callout with vertical acid rule. A parcel handover illustration dominates right; no protected text collision."
+    },
+    {
+      "id": "S11",
+      "frame": 347,
+      "decision": "pass",
+      "observation": "SPEED is readable black on acid at left; large detached clock and the bicycle print establish the visual relationship at right. No persistent clipping."
+    },
+    {
+      "id": "S12",
+      "frame": 369,
+      "decision": "unverified",
+      "observation": "SHARED ROUTE callout and ledger illustration are readable and fit. Disclosure crosses the grey route print at upper left; recurring contrast weakness."
+    },
+    {
+      "id": "S13",
+      "frame": 395,
+      "decision": "pass",
+      "observation": "KNOWN CUSTOMERS is readable at left with the final S close to, but not overlapped by, the large people print in this frame. Distinct customer/market relationship. Disclosure clear."
+    },
+    {
+      "id": "S14",
+      "frame": 422,
+      "decision": "pass",
+      "observation": "HAND TO HAND fits at left. Detached pale and acid hands pass a parcel beneath a parcel print at right; filled silhouettes remain distinguishable against base."
+    },
+    {
+      "id": "S15",
+      "frame": 458,
+      "decision": "unverified",
+      "observation": "EVENING fits on dark base beneath a warehouse print; large clock clear at right. Disclosure overlaps the grey warehouse print and loses contrast."
+    },
+    {
+      "id": "S16",
+      "frame": 480,
+      "decision": "pass",
+      "observation": "CHECK is readable at left and the checklist print is fully inside frame. Acid checkmarks on pale paper have modest contrast, but remain distinguishable in this native frame; no type clipping."
+    },
+    {
+      "id": "S17",
+      "frame": 499,
+      "decision": "pass",
+      "observation": "BOOK is clear on acid at left and the detached open ledger is recognizable against dark base. Shelved parcels appear on the background print. Small acid checkmarks remain discernible on pale pages."
+    },
+    {
+      "id": "S18",
+      "frame": 519,
+      "decision": "unverified",
+      "observation": "DAILY CHECK card, parcels on shelves and checklist print are clear. Disclosure crosses the grey checklist at upper left, recurring reduced contrast."
+    },
+    {
+      "id": "S19",
+      "frame": 559,
+      "decision": "pass",
+      "observation": "2018 and 2021 are clearly separated under the cased timeline. Route print and warehouse provide context at right; disclosure remains on dark base."
+    },
+    {
+      "id": "S20",
+      "frame": 589,
+      "decision": "pass",
+      "observation": "REACH is clear at left. Twelve detached filled squares are distinct on dark base beneath a market print; no protected text overlap."
+    },
+    {
+      "id": "S21",
+      "frame": 609,
+      "decision": "unverified",
+      "observation": "12 DISTRICTS counter and twelve-square print are clear and mutually consistent. Disclosure again crosses the grey route print."
+    },
+    {
+      "id": "S22",
+      "frame": 633,
+      "decision": "pass",
+      "observation": "2018/2021 bars are cased, numbers 1/12 and dates are fully legible. Parcel stack print dominates right. No clipping in this settled frame."
+    },
+    {
+      "id": "S23",
+      "frame": 664,
+      "decision": "pass",
+      "observation": "The 1/12 bar chart remains clearly visible at left while a detached dashboard gauge replaces the parcel hero at right. Ledger background is distinct and disclosure remains clear."
+    },
+    {
+      "id": "S24",
+      "frame": 694,
+      "decision": "unverified",
+      "observation": "100 COMPLETED counter and dashboard print fit and read clearly. Disclosure overlaps the grey parcel-stack print at upper left."
+    },
+    {
+      "id": "S25",
+      "frame": 725,
+      "decision": "pass",
+      "observation": "COMPLETED is clear black on acid at left and the large stamped-check illustration reads at right. No persistent text collision."
+    },
+    {
+      "id": "S26",
+      "frame": 742,
+      "decision": "pass",
+      "observation": "REFUNDS is clear at left. A detached envelope with a warning-colour seal appears beneath the ledger print; its filled envelope silhouette is visible against dark base."
+    },
+    {
+      "id": "S27",
+      "frame": 766,
+      "decision": "unverified",
+      "observation": "OTHER PAGE callout and ledger print fit clearly. Disclosure overlaps grey envelope print at upper left."
+    },
+    {
+      "id": "S28",
+      "frame": 788,
+      "decision": "pass",
+      "observation": "NIGHT is clear at left. A pale storm-cloud/rain print is recognizable against the dark base; cloud and rain marks have subtler contrast than other illustrated objects but remain visible."
+    },
+    {
+      "id": "S29",
+      "frame": 807,
+      "decision": "pass",
+      "observation": "02 / CRISIS chapter card is readable and uncropped. Storm print and partial crossing artwork appear behind; the card intentionally occludes much of the crossing."
+    },
+    {
+      "id": "S30",
+      "frame": 831,
+      "decision": "unverified",
+      "observation": "Closed bridge with warning X is recognizable, and the cased route mark fits its lower-left card. Disclosure overlaps the parcel-stack print and loses contrast."
+    },
+    {
+      "id": "S31",
+      "frame": 870,
+      "decision": "pass",
+      "observation": "GREEN fits at left; dashboard gauge at right contrasts with the closed crossing behind it. No text/art overlap in this settled frame."
+    },
+    {
+      "id": "S32",
+      "frame": 886,
+      "decision": "pass",
+      "observation": "GREEN remains readable at upper left. Detached ticket/check mark and a clock print create a distinct completion-versus-time relationship; no clipping."
+    },
+    {
+      "id": "S33",
+      "frame": 908,
+      "decision": "unverified",
+      "observation": "LATE is clear on acid beneath a parcel stack print and large clock. Persistent disclosure overlaps the grey stack print."
+    },
+    {
+      "id": "S34",
+      "frame": 933,
+      "decision": "pass",
+      "observation": "100 COMPLETED counter and large stamp illustration fit without text overflow. Disclosure clear on dark base."
+    },
+    {
+      "id": "S35",
+      "frame": 965,
+      "decision": "unverified",
+      "observation": "DISPATCHER fits its callout. Detached people torsos are visible, but their dark circular heads nearly disappear on the base; central head partly survives against the background ledger. Reported as same detached-ink contrast issue as bicycles."
+    },
+    {
+      "id": "S36",
+      "frame": 989,
+      "decision": "unverified",
+      "observation": "DISTRICTS 12 / CROSSINGS 1 comparison fits the two columns and is clear. The ledger/bridge imagery supports it. Disclosure crosses the grey bridge print."
+    },
+    {
+      "id": "S37",
+      "frame": 1031,
+      "decision": "pass",
+      "observation": "TWELVE is clear on acid at left and the twelve-square print is fully visible at right. No persistent text collision."
+    },
+    {
+      "id": "S38",
+      "frame": 1055,
+      "decision": "unverified",
+      "observation": "Cased route inset is clear. Detached closed bridge loses its dark deck and posts against the base; cables, warning X and pale water remain, weakening the crossing silhouette. Reported for correction."
+    },
+    {
+      "id": "S39",
+      "frame": 1084,
+      "decision": "unverified",
+      "observation": "HIDDEN fits at left, parcel stack at right and refund envelope behind. Disclosure loses contrast on the grey envelope print."
+    },
+    {
+      "id": "S40",
+      "frame": 1105,
+      "decision": "pass",
+      "observation": "COST OF PROMISE fits its callout without clipping. Large refund-envelope print and clock behind connect consequence and delay. Disclosure clear."
+    },
+    {
+      "id": "S41",
+      "frame": 1143,
+      "decision": "pass",
+      "observation": "03 / REPAIR chapter card fits and is legible. Warehouse and barrier artwork appear partly behind the dominant chapter card."
+    },
+    {
+      "id": "S42",
+      "frame": 1197,
+      "decision": "unverified",
+      "observation": "Alternate-route inset is clearly cased and fully in its card; large route print and open crossing explain redundancy. Disclosure crosses the grey crossing print."
+    },
+    {
+      "id": "S43",
+      "frame": 1226,
+      "decision": "pass",
+      "observation": "DELAYS PUBLISHED fits the pale card. Notice illustration has a clear exclamation sign on acid and clock behind; no persistent text collision."
+    },
+    {
+      "id": "S44",
+      "frame": 1253,
+      "decision": "pass",
+      "observation": "0 OWED counter is clearly legible; detached filled coin stacks remain recognizable against the base under a refund-envelope print."
+    },
+    {
+      "id": "S45",
+      "frame": 1275,
+      "decision": "unverified",
+      "observation": "RECOVERY is readable on acid beneath route and warehouse prints. Disclosure crosses the grey route print and loses contrast."
+    },
+    {
+      "id": "S46",
+      "frame": 1295,
+      "decision": "pass",
+      "observation": "SLOWER and STEADIER are clear beneath the cased timeline, with large clock and bicycle print behind. No text collision."
+    },
+    {
+      "id": "S47",
+      "frame": 1331,
+      "decision": "pass",
+      "observation": "USEFUL NUMBERS fits the callout with comfortable right margin. Detached ledger remains clear against the base and dashboard print provides context."
+    },
+    {
+      "id": "S48",
+      "frame": 1363,
+      "decision": "unverified",
+      "observation": "REVEAL PROBLEMS fits its lower-left callout and the large notice print has a clear exclamation mark. Disclosure crosses the grey district grid above."
+    },
+    {
+      "id": "S49",
+      "frame": 1389,
+      "decision": "pass",
+      "observation": "EARLY is clear at left, with a large refund envelope and customer figures on separate prints at right. No main-type overflow."
+    },
+    {
+      "id": "S50",
+      "frame": 1411,
+      "decision": "pass",
+      "observation": "MAKE PROBLEMS / VISIBLE is fully legible in the closing pale card, lightning logo fits its dark tile and cased accent rule is clear. Disclosure remains on dark base."
+    }
+  ],
+  "status": "superseded_partial",
+  "source_index_path": "/workspace/scratch/8348ad39a651/documentary-final/voltcrate/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.review/index.json",
+  "inspected_unique_frame_ids": [
+    0,
+    2,
+    4,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    105,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    231,
+    260,
+    292,
+    323,
+    347,
+    369,
+    395,
+    422,
+    458,
+    480,
+    499,
+    519,
+    559,
+    589,
+    609,
+    633,
+    664,
+    694,
+    725,
+    742,
+    766,
+    788,
+    807,
+    831,
+    870,
+    886,
+    908,
+    933,
+    965,
+    989,
+    1031,
+    1055,
+    1084,
+    1105,
+    1143,
+    1197,
+    1226,
+    1253,
+    1275,
+    1295,
+    1331,
+    1363,
+    1389,
+    1411
+  ],
+  "coverage": {
+    "inspected_unique_frames": 90,
+    "indexed_unique_frames_required_for_full_review": 382,
+    "settled_keyframes_inspected": 50,
+    "total_shots": 50,
+    "complete_shot_state_rows": 5,
+    "complete_boundary_windows": 5,
+    "total_boundaries": 49,
+    "complete_native_review": false,
+    "final_gate_pass": false
+  },
+  "protected_copy_scope": {
+    "source_ledger": "/workspace/scratch/8348ad39a651/documentary-final/voltcrate/pipeline-work/ledger/2cd1efb8aa00951a8c1d/attempt-7q126apk/shot-ledger.json",
+    "observation": "The actual ledger protects fiction-disclosure from frame 0 through 1444. Its first five transition windows are [32,38), [65,71), [99,103), [124,130), [174,180); only the disclosure is protected through those windows. Individual information-copy read holds sit outside those transition windows. The coverage-chart is additionally protected through B22, whose complete boundary window was not reviewed here.",
+    "distinction": "Outgoing/incoming main-copy masking and temporal blend during B01–B05 is recorded as transition behaviour, not itself a violation of an information-copy read hold. The disclosure contrast weakness is a protected-copy concern because its reading obligation spans the full film. B22 chart continuity is not passed from two settled samples; its boundary remains unverified."
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "status": "correction_requested",
+      "kind": "protected_disclosure_contrast",
+      "frames": [
+        66,
+        70,
+        71,
+        72,
+        98,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        292,
+        369,
+        458,
+        519,
+        609,
+        694,
+        766,
+        831,
+        908,
+        989,
+        1084,
+        1197,
+        1275,
+        1363
+      ],
+      "observation": "Pale fictional-story disclosure crosses pale/grey upper-left context prints, reducing local contrast. It remains decipherable in the inspected stills, but does not maintain the clear dark backdrop seen in other shots. A constant profile-derived backing is being prepared in a separate corrected edition."
+    },
+    {
+      "id": "F02",
+      "status": "correction_requested",
+      "kind": "detached_dark_ink_contrast",
+      "frames": [
+        260,
+        965,
+        1055
+      ],
+      "observation": "Exposed dark illustration details nearly disappear on the charcoal base: bicycle wheels/handlebars at 260, people heads at 965, and bridge deck/posts at 1055. Filled pale and acid object parts remain, weakening silhouette recognition. Reported for profile-derived contrast repair."
+    }
+  ],
+  "unverified": [
+    "Complete per-shot state review beyond S01–S05",
+    "Complete boundary-window review beyond B01–B05",
+    "Full-film motion/editing in continuous playback",
+    "Narration, music and SFX by listening",
+    "Final corrected-edition visual quality"
+  ]
+}

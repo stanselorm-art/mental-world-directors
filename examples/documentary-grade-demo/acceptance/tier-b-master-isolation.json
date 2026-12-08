@@ -1,0 +1,114 @@
+{
+  "schema": "mental-world-offline-acceptance/1",
+  "status": "scope_completed",
+  "tier": "B",
+  "scope": "run_demo",
+  "harness": {
+    "path": "/workspace/scratch/96206dc4d584/mental-world-directors/tools/run_offline_acceptance.py",
+    "sha256": "9d2afad2a8177445f7f84917057a07604fa8944bd87e93d07e18254224c3c4c2"
+  },
+  "runner": {
+    "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/run_demo.py",
+    "sha256": "ecce4a3e3baa8e4ee833e9a4f61173570d2c1706e2ae01e9013fb5847d424e68",
+    "arguments": [
+      "--out",
+      "/workspace/scratch/96206dc4d584/acceptance/tier-b",
+      "--tier",
+      "B",
+      "--resume",
+      "--pass-seconds",
+      "55",
+      "--chunk-frames",
+      "6",
+      "--ffmpeg",
+      "/usr/bin/ffmpeg"
+    ]
+  },
+  "allowed_executables": [
+    {
+      "path": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+      "sha256": "23bc148d2b48964b621c5561ff2b81c1d9c7b717967a7491efbf12f4304882b5"
+    },
+    {
+      "path": "/usr/bin/ffmpeg",
+      "sha256": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a"
+    }
+  ],
+  "executable_audit_scope": "Current harness/renderer Python process; kernel network denial also covers all descendants.",
+  "limitation": "Linux capability-restriction acceptance run, not a freshly provisioned OS or a general adversarial sandbox.",
+  "path_entries": [
+    "python",
+    "python3",
+    "ffmpeg"
+  ],
+  "cleared_tool_override_names": [
+    "NODE_PATH"
+  ],
+  "network_restriction": {
+    "mechanism": "libseccomp native syscall filter",
+    "library": "libseccomp.so.2",
+    "denied_syscalls": [
+      "socket",
+      "socketpair",
+      "connect",
+      "bind",
+      "listen",
+      "accept",
+      "accept4",
+      "sendto",
+      "recvfrom",
+      "sendmsg",
+      "recvmsg",
+      "sendmmsg",
+      "recvmmsg",
+      "getpeername",
+      "getsockname",
+      "setsockopt",
+      "getsockopt",
+      "io_uring_setup",
+      "io_uring_enter",
+      "io_uring_register"
+    ],
+    "unavailable_native_syscalls": [
+      "socketcall"
+    ],
+    "errno": "EPERM",
+    "inherited_by_children": true,
+    "scope": "This process and descendants only; no host configuration is changed."
+  },
+  "self_test": {
+    "parent_socket_errno": 1,
+    "child_socket_errno": 1,
+    "external_connection_attempted": false,
+    "optional_executable_probes_denied": 3
+  },
+  "exit_code": 0,
+  "elapsed_seconds": 2023.65,
+  "process_audit": {
+    "allowed_counts": {
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12": 1,
+      "/usr/bin/ffmpeg": 9
+    },
+    "blocked_probe_count": 3,
+    "blocked_probes": [
+      {
+        "phase": "self_test",
+        "event": "subprocess.Popen",
+        "executable": "/usr/bin/blender",
+        "allowed": false
+      },
+      {
+        "phase": "self_test",
+        "event": "subprocess.Popen",
+        "executable": "/usr/bin/node",
+        "allowed": false
+      },
+      {
+        "phase": "self_test",
+        "event": "subprocess.Popen",
+        "executable": "/usr/bin/ffprobe",
+        "allowed": false
+      }
+    ]
+  }
+}

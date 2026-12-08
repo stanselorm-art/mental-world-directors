@@ -1,0 +1,531 @@
+{
+  "schema": "mental-world-demo-reviewed-self-score/1",
+  "status": "technical_acceptance_with_known_visual_limits_and_unverified_playback_audio",
+  "reviewer": "root assistant, incorporating attributed acceptance_audit and section15_design native-frame observations",
+  "movie": {
+    "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/film.mp4",
+    "sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+  },
+  "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+  "quality_pass": null,
+  "rubric": [
+    {
+      "category": "Layering/depth",
+      "score": 4,
+      "review_status": "reviewed_with_stated_scope",
+      "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "evidence": [
+        {
+          "frame": 12,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000012.png",
+          "sha256": "4834bf39696a24fb8544f56ba9d81887607bc92e17ef47a94f37ee615dd8b1df",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 39,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000039.png",
+          "sha256": "54e28e352f9e775c69afa6418da8bee89689bbcac6ef7b5f5e27c43cb0830793",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 61,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000061.png",
+          "sha256": "d9efc1cecb2381a353dbecc63d84ac4f3071f3ff22f56bf514b32f6039aa93d0",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 99,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000099.png",
+          "sha256": "da19fc79d58efffabe8832521be4b6f6664f623217962b14acc3e332dd73f4dc",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 127,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000127.png",
+          "sha256": "e43df51362fd3e84dcfe0657022620852ad809f592a6ee6712521896cea031e8",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 161,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000161.png",
+          "sha256": "88c4953b094541306fe7e7d8d0c0aee5435e8ef8b627b97d6d3222f9aa46c626",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 179,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000179.png",
+          "sha256": "dda9b7fd0256cb53864de85fbd16808e9960e06a47f069f9898fae366976bc89",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 225,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000225.png",
+          "sha256": "c49fa4bbf3aeba8788c58b9666b99ad9c0d0955b24051c57b677c5f4b5e86383",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 249,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000249.png",
+          "sha256": "c3beed491a4151ab1542b3293b30808f7a5a7bb2fa41c772f2b9bf9ee8898d4a",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 287,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000287.png",
+          "sha256": "492c3a9ea0cd52c72073a0c6fc58e3831de0439ba0b4e6543b62f907e9ebd5b2",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 309,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000309.png",
+          "sha256": "aa055bc6f6dabd0fdfa1d65bc30951633e1bac922f7a59d14e972d90c1972b22",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 336,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000336.png",
+          "sha256": "f52a1283571fc6b8f2bd6b09577cd8e8b9c367a7c900673503140735d23410bb",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b-manual-notes.json",
+          "sha256": "4f66d74094fada4bd2be99403680cc6a7b4631697da1b9243d01b010aef9748e"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b-contact-review.json",
+          "sha256": "51353e1af9cae6633661c2f2e819101cad8af3e71d2bd11a9a8f0aa1a184f1ec"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/scene.json",
+          "sha256": "7fb9809c4edff5ddcf3f607ccc466459188c4ae0dad3e5a3c068503c8fc61b07"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b-small-preview-review.json",
+          "sha256": "268ff42d18846c98c8f1aabb2eba8d0d5a679072e2085aac7d08fcad67c321ef"
+        }
+      ],
+      "observation": "The inspected shot states consistently separate the textured teal environment, the mechanism and the cream/gold hero or copy. Independent action and relative camera drift appear in the native start/move/settled samples. Layered paper edges and shadows remain visible after encoding. All 12 distinct visual relationships were considered; contact images are attributed to acceptance_audit. The three small shot-sample sheets and complete overview were also inspected; settled titles and heroes remain identifiable at approximately200-pixel picture width per cell.",
+      "unresolved_limitation": "Large quiet fields trigger 12 near-flat-area warnings; they have an explicit reading-space function. Small still previews were inspected, but physical phone playback and continuous normal-speed review were not performed.",
+      "corrective_action": "Retain the meaningful quiet fields; verify the complete film at its actual small viewing size before claiming a delivery-wide depth/readability pass."
+    },
+    {
+      "category": "Camera",
+      "score": 3,
+      "review_status": "reviewed_with_stated_scope",
+      "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "evidence": [
+        {
+          "frame": 7,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000007.png",
+          "sha256": "2942b5bca84d742f146767267b7160f4aef6f4c172931ef6279887fd7e71060c",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 12,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000012.png",
+          "sha256": "4834bf39696a24fb8544f56ba9d81887607bc92e17ef47a94f37ee615dd8b1df",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 34,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000034.png",
+          "sha256": "62343764a6e177bdb8cb45bfba5beb865fad437a4b2bc44d954a2bcb9382da90",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 39,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000039.png",
+          "sha256": "54e28e352f9e775c69afa6418da8bee89689bbcac6ef7b5f5e27c43cb0830793",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 94,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000094.png",
+          "sha256": "b9f663d7269d6896ef377321eba87a25c3a4bad04dd2619547c17ac59f2e53cd",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 99,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000099.png",
+          "sha256": "da19fc79d58efffabe8832521be4b6f6664f623217962b14acc3e332dd73f4dc",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 122,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000122.png",
+          "sha256": "6cd660c00dd308ae26eb8bc8b099d5b41813c14c8ec0b35cc74a8035ee325b86",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 127,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000127.png",
+          "sha256": "e43df51362fd3e84dcfe0657022620852ad809f592a6ee6712521896cea031e8",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 212,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000212.png",
+          "sha256": "73dcdc12d05f12d7fbb8addaf946c40af1a4596b60e6665cc82d3771c55c0e68",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 225,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000225.png",
+          "sha256": "c49fa4bbf3aeba8788c58b9666b99ad9c0d0955b24051c57b677c5f4b5e86383",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 330,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000330.png",
+          "sha256": "9ea0209a560efdeed7ffab714a2d95ada3bdb44da7c72e6fd04f6625b22f9c97",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 336,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000336.png",
+          "sha256": "f52a1283571fc6b8f2bd6b09577cd8e8b9c367a7c900673503140735d23410bb",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        }
+      ],
+      "observation": "Object and plane relationships change between sampled action states and settle into readable held poses; the native boundary records show coherent handoffs. Fast motion exposes separate translucent temporal contours, notably 34, 94, 122 and 330.",
+      "unresolved_limitation": "Three-sample blur does not produce a continuously smooth edge in these fast intervals. Playback pacing and fluidity remain unverified.",
+      "corrective_action": "For a production finish, increase temporal samples or use the recorded velocity-directed option, reduce displacement if needed, then render and inspect the affected frames and normal-speed joins. The retained demo is not claimed to meet Camera 4."
+    },
+    {
+      "category": "Finishing",
+      "score": 3,
+      "review_status": "reviewed_with_stated_scope",
+      "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "evidence": [
+        {
+          "frame": 12,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000012.png",
+          "sha256": "4834bf39696a24fb8544f56ba9d81887607bc92e17ef47a94f37ee615dd8b1df",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 34,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000034.png",
+          "sha256": "62343764a6e177bdb8cb45bfba5beb865fad437a4b2bc44d954a2bcb9382da90",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 94,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000094.png",
+          "sha256": "b9f663d7269d6896ef377321eba87a25c3a4bad04dd2619547c17ac59f2e53cd",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 127,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000127.png",
+          "sha256": "e43df51362fd3e84dcfe0657022620852ad809f592a6ee6712521896cea031e8",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 249,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000249.png",
+          "sha256": "c3beed491a4151ab1542b3293b30808f7a5a7bb2fa41c772f2b9bf9ee8898d4a",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 330,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000330.png",
+          "sha256": "9ea0209a560efdeed7ffab714a2d95ada3bdb44da7c72e6fd04f6625b22f9c97",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 336,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000336.png",
+          "sha256": "f52a1283571fc6b8f2bd6b09577cd8e8b9c367a7c900673503140735d23410bb",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/master/finishing.json",
+          "sha256": "6f67572e8d58e07f5383dfd60bff41f3e689ab14559cd992901fd03c7bb00725"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b-movie-measurement/report.json",
+          "sha256": "d4b16141ada37b08bcc2ee16b3f679f16dc0903c7c4165f671c286ca9bf60cb9"
+        }
+      ],
+      "observation": "Paper texture, animated-grain frame differences, shadows, vignette and recorded grade survive the delivered frames. The deterministic four-swatch grade-only chart reports maximum ΔE76 = 0. Both final streams fully decode; picture is native 1080p.",
+      "unresolved_limitation": "Sparse temporal averaging leaves stepped moving contours and mask shoulders. The grade chart tests the numeric grade only, not the complete material/lighting/encode pipeline or calibrated final brand appearance.",
+      "corrective_action": "Improve fast-edge integration and recheck encoded examples. Retain the grade-only measurement scope; do not call it complete final-color certification."
+    },
+    {
+      "category": "Typography/information design",
+      "score": 3,
+      "review_status": "reviewed_with_stated_scope",
+      "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "evidence": [
+        {
+          "frame": 12,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000012.png",
+          "sha256": "4834bf39696a24fb8544f56ba9d81887607bc92e17ef47a94f37ee615dd8b1df",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 39,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000039.png",
+          "sha256": "54e28e352f9e775c69afa6418da8bee89689bbcac6ef7b5f5e27c43cb0830793",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 61,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000061.png",
+          "sha256": "d9efc1cecb2381a353dbecc63d84ac4f3071f3ff22f56bf514b32f6039aa93d0",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 99,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000099.png",
+          "sha256": "da19fc79d58efffabe8832521be4b6f6664f623217962b14acc3e332dd73f4dc",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 127,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000127.png",
+          "sha256": "e43df51362fd3e84dcfe0657022620852ad809f592a6ee6712521896cea031e8",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 161,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000161.png",
+          "sha256": "88c4953b094541306fe7e7d8d0c0aee5435e8ef8b627b97d6d3222f9aa46c626",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 179,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000179.png",
+          "sha256": "dda9b7fd0256cb53864de85fbd16808e9960e06a47f069f9898fae366976bc89",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 225,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000225.png",
+          "sha256": "c49fa4bbf3aeba8788c58b9666b99ad9c0d0955b24051c57b677c5f4b5e86383",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 249,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000249.png",
+          "sha256": "c3beed491a4151ab1542b3293b30808f7a5a7bb2fa41c772f2b9bf9ee8898d4a",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 287,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000287.png",
+          "sha256": "492c3a9ea0cd52c72073a0c6fc58e3831de0439ba0b4e6543b62f907e9ebd5b2",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 309,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000309.png",
+          "sha256": "aa055bc6f6dabd0fdfa1d65bc30951633e1bac922f7a59d14e972d90c1972b22",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 336,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000336.png",
+          "sha256": "f52a1283571fc6b8f2bd6b09577cd8e8b9c367a7c900673503140735d23410bb",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/triage.json",
+          "sha256": "5ecba5be1442ea86e669f58b74e755625881eacd6dee7958f294b1261d8feb1f"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/word-timing.json",
+          "sha256": "6d49df3ac2179381ef4328d7d0a74030f964bb8067f68e50defefc6afe05009b"
+        }
+      ],
+      "observation": "The main titles are readable in native inspected frames, remain separate from the dominant mechanism and leave complete words across the reviewed boundaries. Word-timed underline emphasis is visible. All 12 conservative local-contrast warnings are retained.",
+      "unresolved_limitation": "Measured annotated contrast ratios range from 1.026179 to 2.912984, below the 3.0 large-type threshold. Native apparent legibility does not dismiss these warnings. Mask registration/local-ring sensitivity and intended-size contrast have not been independently resolved; normal-speed stress alignment and reading intervals were not assessed by listening/playback.",
+      "corrective_action": "Verify each glyph mask against the exact final sampled frame, inspect the local background ring, and adjust opacity/value/placement if the low ratio is real. Remeasure and review the intended display size before target 4 can be claimed."
+    },
+    {
+      "category": "Editing rhythm",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/script.txt",
+          "sha256": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/timing-plan.json",
+          "sha256": "cbe09b3f83ca7e02ed8379814004f61879091beb24f956790e75ae843581f976"
+        }
+      ],
+      "observation": "The preserved 40-word fictional script moves from delay through seven desks and a missing note to a shared record and resumed work; the approved duration/BPM helper produces 12 counted shots. Frame-scope continuity was reviewed.",
+      "unresolved_limitation": "No normal-speed continuous viewing was performed. Still-frame sequences and a valid count cannot establish pacing, reading time or the perceived hook/payoff.",
+      "corrective_action": "View the complete final film at normal speed and record timing-specific findings before assigning a score."
+    },
+    {
+      "category": "Sound design",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b-movie-measurement/report.json",
+          "sha256": "d4b16141ada37b08bcc2ee16b3f679f16dc0903c7c4165f671c286ca9bf60cb9"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/mix_report.json",
+          "sha256": "fe03285074acf16d69fa206a43ddb47ab22727ff9255ca2b51ab1471782989f4"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio-summary.json",
+          "sha256": "e314f7cb7cb8e27dd3164945d43d88fe14c64491654d12cf5181402dbe97907a"
+        }
+      ],
+      "observation": "Four aligned 48 kHz stereo PCM24 stems and the common master are retained. Independent final AAC measurement is −13.9 LUFS integrated, −3.5 dBTP with complete audio/video decode; the cue map and voice-ducking mix report are preserved.",
+      "unresolved_limitation": "No listening was performed. Original procedural music/SFX and room tone are reproducible demo sources, and numerical levels cannot establish material richness, cue impact, continuity or intelligibility.",
+      "corrective_action": "Listen to the full mix and stems; use rights-cleared local recordings or a stronger original score where appropriate, then remeasure any changed encode."
+    },
+    {
+      "category": "Voice",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "evidence": [
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/word-timing.json",
+          "sha256": "6d49df3ac2179381ef4328d7d0a74030f964bb8067f68e50defefc6afe05009b"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio-summary.json",
+          "sha256": "e314f7cb7cb8e27dd3164945d43d88fe14c64491654d12cf5181402dbe97907a"
+        }
+      ],
+      "observation": "The demo uses a declared pre-baked Flite SLT synthetic read. Its measured unpadded duration is 14.515 seconds; supplied word timings remain labelled synthetic_timing rather than recognition alignment.",
+      "unresolved_limitation": "Performance, pronunciation and intelligibility were not assessed by listening. Synthetic source provenance does not support a human-narration or convincing-performance claim.",
+      "corrective_action": "For production, prefer a supplied practiced human read or other approved local voice, measure/align that actual master and perform a listening review."
+    },
+    {
+      "category": "Writing",
+      "score": 4,
+      "review_status": "reviewed_with_stated_scope",
+      "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "evidence": [
+        {
+          "frame": 12,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000012.png",
+          "sha256": "4834bf39696a24fb8544f56ba9d81887607bc92e17ef47a94f37ee615dd8b1df",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 99,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000099.png",
+          "sha256": "da19fc79d58efffabe8832521be4b6f6664f623217962b14acc3e332dd73f4dc",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 161,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000161.png",
+          "sha256": "88c4953b094541306fe7e7d8d0c0aee5435e8ef8b627b97d6d3222f9aa46c626",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 249,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000249.png",
+          "sha256": "c3beed491a4151ab1542b3293b30808f7a5a7bb2fa41c772f2b9bf9ee8898d4a",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 336,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000336.png",
+          "sha256": "f52a1283571fc6b8f2bd6b09577cd8e8b9c367a7c900673503140735d23410bb",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/brief.json",
+          "sha256": "892dc3d4b8bdc30fea6252909bf9453bf5d302e6ad47d8a6ebccfa345ca5dc5b"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/script.txt",
+          "sha256": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2"
+        }
+      ],
+      "observation": "The brief explicitly labels Northline and its story as fictional. The 40-word script uses concrete objects and a causal sequence: a missing note stops work, the shared record replaces repeated handoffs, and the ending resolves the delay. It introduces no unsupported claim about a real business.",
+      "unresolved_limitation": "This score is for the short labelled demonstration text, not factual documentary reporting. The native visuals communicate grouped handoffs; they do not literally animate all seven individual stops.",
+      "corrective_action": "A real client version needs independently supported claims and sources, then a fresh read and timing plan."
+    },
+    {
+      "category": "Brand fit",
+      "score": 4,
+      "review_status": "reviewed_with_stated_scope",
+      "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "evidence": [
+        {
+          "frame": 12,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000012.png",
+          "sha256": "4834bf39696a24fb8544f56ba9d81887607bc92e17ef47a94f37ee615dd8b1df",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 61,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000061.png",
+          "sha256": "d9efc1cecb2381a353dbecc63d84ac4f3071f3ff22f56bf514b32f6039aa93d0",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 99,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000099.png",
+          "sha256": "da19fc79d58efffabe8832521be4b6f6664f623217962b14acc3e332dd73f4dc",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 127,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000127.png",
+          "sha256": "e43df51362fd3e84dcfe0657022620852ad809f592a6ee6712521896cea031e8",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 249,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000249.png",
+          "sha256": "c3beed491a4151ab1542b3293b30808f7a5a7bb2fa41c772f2b9bf9ee8898d4a",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "frame": 336,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000336.png",
+          "sha256": "f52a1283571fc6b8f2bd6b09577cd8e8b9c367a7c900673503140735d23410bb",
+          "movie_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/brief.json",
+          "sha256": "892dc3d4b8bdc30fea6252909bf9453bf5d302e6ad47d8a6ebccfa345ca5dc5b"
+        },
+        {
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/art-direction.json",
+          "sha256": "aaff1195a9af0f47cf3cf7b6aec04385cb150c6cbcd2a0a611f5fab0c85eaf22"
+        }
+      ],
+      "observation": "The declared original Northline fixture retains the cream, teal, muted blue and gold world, serif display hierarchy, paper relief and mechanical/document relationships across the inspected movie. It is explicitly a fictional authored identity, not a newly calculated client brand.",
+      "unresolved_limitation": "No fresh brand-engine calculation, real-client approval, or client-logo fidelity is asserted. The retained grade chart checks the numeric grade on fixture swatches only.",
+      "corrective_action": "For a real brand, supply its approved identity and verified engine result and review the full rendered mark/typography at delivery size."
+    }
+  ],
+  "scope": "Native sampled frames and all-frame decode/measurement. Scores below 4 remain disclosed limitations; null categories are unresolved, not passes. No overall mean is used.",
+  "native_review": {
+    "distinct_frames": 140,
+    "shot_count": 12,
+    "boundary_count": 11,
+    "normal_speed_playback": false,
+    "audio_listened": false
+  },
+  "retained_triage_warnings": {
+    "near_flat_area": 12,
+    "text_contrast": 12
+  },
+  "known_limits": [
+    "Sparse three-sample temporal blur exposes stepped contours/transition shoulders.",
+    "All 12 local-contrast warnings remain unresolved even though native titles are visually readable.",
+    "No normal-speed playback or listening review was possible through the available inspection tools.",
+    "Synthetic narration and original procedural score/SFX are labelled demonstration sources.",
+    "Tier B is 2.5D layered artwork, not volumetric animated 3D."
+  ]
+}

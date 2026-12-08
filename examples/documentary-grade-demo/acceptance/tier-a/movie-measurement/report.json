@@ -1,0 +1,73 @@
+{
+  "schema": "mental-world-final-movie-measurement/1",
+  "movie": {
+    "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/film.mp4",
+    "sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+    "bytes": 53030352
+  },
+  "ffmpeg": {
+    "path": "/usr/bin/ffmpeg",
+    "sha256": "e8a8d46f5225f3062cec7c07fb145d58ae73c603cb740dcd5bad34bfb54e455a"
+  },
+  "commands": {
+    "full_decode": {
+      "argv": [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-v",
+        "error",
+        "-xerror",
+        "-i",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/film.mp4",
+        "-map",
+        "0:v:0",
+        "-map",
+        "0:a:0",
+        "-f",
+        "null",
+        "-"
+      ],
+      "exit_code": 0,
+      "log": "full_decode.log",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "audio_ebur128": {
+      "argv": [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-i",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-a/film.mp4",
+        "-map",
+        "0:a:0",
+        "-vn",
+        "-sn",
+        "-dn",
+        "-af",
+        "ebur128=peak=true:framelog=verbose",
+        "-f",
+        "null",
+        "-"
+      ],
+      "exit_code": 0,
+      "log": "audio_ebur128.log",
+      "log_sha256": "e6f75a1de89c4d57ba12c5fffc3980b2577d3b78e8f61083a91c100f1f8aacff"
+    }
+  },
+  "full_decode": "passed",
+  "audio_measurement": {
+    "integrated_lufs": -13.9,
+    "loudness_range_lu": 1.2,
+    "true_peak_dbtp": -3.5,
+    "meter": "FFmpeg ebur128 peak=true",
+    "report_resolution_db": 0.1,
+    "true_peak_upper_bound_dbtp": -3.45
+  },
+  "loudness_target_lufs": -14,
+  "loudness_tolerance_lu": 1,
+  "true_peak_ceiling_dbtp": -1,
+  "audio_signal_targets_passed": true,
+  "measurement_source": "Actual final MP4 audio stream, not the prepared WAV or a separate test encode",
+  "scope": "Complete FFmpeg video/audio decode and technical signal measurement; normal-speed visual playback and listening are unverified"
+}

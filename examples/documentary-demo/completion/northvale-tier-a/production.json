@@ -1,0 +1,236 @@
+{
+  "schema": "documentary-final-production/1",
+  "brand": "northvale-tier-a",
+  "runtime_source_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+  "tested_source_commit": "6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f",
+  "test_evidence_commit": "d82e8d3a8e36a1fa9e9dd1f2eb5ff73f91fcf524",
+  "state_sha256": "a987b34093ea5cebca441fe19dc6e3043c2edb9e34abead5ed957051129b8e9b",
+  "state_revision": 87,
+  "status": "complete",
+  "stages": {
+    "brief": "complete",
+    "brand_look": "complete",
+    "research": "complete",
+    "script": "complete",
+    "voice": "complete",
+    "timing": "complete",
+    "assets": "complete",
+    "ledger": "complete",
+    "styleframes": "complete",
+    "sequence": "complete",
+    "render": "complete",
+    "sound": "complete",
+    "finish": "complete",
+    "review": "complete",
+    "deliver": "complete"
+  },
+  "movie": {
+    "path": "pipeline-work/finish/ba95579f2234fca79f98/attempt-1z8ogq1x/film.mp4",
+    "sha256": "f4219b77542e3cdfe6ad43e46814ec8d33d407d3ea479e1e62c5a0e4278f782f",
+    "size_bytes": 91026378
+  },
+  "native_review": {
+    "selected_frames": 382,
+    "shots": 50,
+    "boundaries": 49
+  },
+  "audio_stems": {
+    "voice": {
+      "path": "pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/voice.wav",
+      "sha256": "4ac89b5442a1d6dd9fc4c412109aa7c00de567761b361c8c6cd34af33138c0a9",
+      "size_bytes": 17328138
+    },
+    "music": {
+      "path": "pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/music.wav",
+      "sha256": "1f539a6f9874d1ed9e961f0c48db1fb5ac445277430389ecb99102baf64158ce",
+      "size_bytes": 17328138
+    },
+    "sfx": {
+      "path": "pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/sfx.wav",
+      "sha256": "dacdb13759c17a291b0a93fa9563d0bfa0702f065d462d32f6f18f1418bb4a14",
+      "size_bytes": 17328138
+    },
+    "ambience": {
+      "path": "pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/ambience.wav",
+      "sha256": "ba8f898be09aa9a63a77b11052778da5daa65bca2e074083b99955d8b42f8019",
+      "size_bytes": 17328138
+    }
+  },
+  "exact_copied_evidence": [
+    {
+      "path": "audio/audio-review.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-audio/audio-review.json",
+      "sha256": "e9785523b1212cc09fca962e7c53f8492d2c86a7ffb9cacc9286d1015e39f376",
+      "bytes": 14721
+    },
+    {
+      "path": "audio/binding.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-audio/binding.json",
+      "sha256": "1ae91e238aa6953919642008f02b0d8415e1071948b4542409db8bab3f2fab58",
+      "bytes": 7636
+    },
+    {
+      "path": "audio/cue-provenance.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-audio/cue-provenance.json",
+      "sha256": "a4e1fd79c4f4b6a23ec5453b245dc47e56efcf437ef597e7cd93740a4b24506e",
+      "bytes": 7511
+    },
+    {
+      "path": "audio/final-movie-loudness.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-audio/final-movie-loudness.json",
+      "sha256": "aa7768c27e5b55370904eb1fbda083690f5f5167ca41b2652703ee7400d40f50",
+      "bytes": 743
+    },
+    {
+      "path": "audio/final-movie-loudness.log",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-audio/final-movie-loudness.log",
+      "sha256": "06a619fd0eab0d188dfefd1c8806eef02b6f0a6378385bf4848e437d45ad74db",
+      "bytes": 1851
+    },
+    {
+      "path": "audio/offline-execution.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-audio-offline.json",
+      "sha256": "ee2f108c7be54ccc54d8534d0e78fb352737868d0a0467f5ee62df3cbe2a501a",
+      "bytes": 4009
+    },
+    {
+      "path": "audio/replay/replay.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-audio/replay/replay.json",
+      "sha256": "e5e1ea17a7bdbaa94f8528193ffb10d650cbda71f7cb187236d762f6ae68aed3",
+      "bytes": 9212
+    },
+    {
+      "path": "disclosure-pixel-recheck.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-disclosure-pixel-recheck.json",
+      "sha256": "0a13cb2fb869878b6a08c4e01ae8c24516ade826477e833b19f7a55503551431",
+      "bytes": 2308
+    },
+    {
+      "path": "encode.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/finish/ba95579f2234fca79f98/attempt-1z8ogq1x/encode.json",
+      "sha256": "e4bf3f30aac666f20b58f0d03ff19835f57d2a099c00166ada63276b8a35279e",
+      "bytes": 7960
+    },
+    {
+      "path": "frames/frame_000004.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000004.png",
+      "sha256": "91880fc4690ac776e80238d78466ebd53bd52399da2ebd517787ee623c9385f6",
+      "bytes": 1364046
+    },
+    {
+      "path": "frames/frame_000369.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000369.png",
+      "sha256": "6ec4d9f189afa6a78f808adb67bc5ad0b3c2855b189698a6d3b4d06107473e68",
+      "bytes": 1475425
+    },
+    {
+      "path": "frames/frame_000387.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000387.png",
+      "sha256": "d64388914b507abb0dd3a718ab4cb2dd2d6fac37ab68d3ad8b2265447c9f84e9",
+      "bytes": 1486442
+    },
+    {
+      "path": "frames/frame_000388.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000388.png",
+      "sha256": "56bd18f05d8eb71d0fe11787bd04c0675b88772e6bbcdb7bb6c3c15379c414d6",
+      "bytes": 1288637
+    },
+    {
+      "path": "frames/frame_000389.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000389.png",
+      "sha256": "d967bcff9d940498443e72d2c8a740d7c054eb35e392b92f1baee9bb616db8f9",
+      "bytes": 1313745
+    },
+    {
+      "path": "frames/frame_000390.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000390.png",
+      "sha256": "ac9ecd7215e03138e826e4ab1d28ec3abf5218d0441c929f5df6d90f66ce8dbd",
+      "bytes": 1294386
+    },
+    {
+      "path": "frames/frame_000391.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000391.png",
+      "sha256": "6df327ac6c5285f613b7b123da4944c10f85d6d0068accb36efb61d8019ed8f5",
+      "bytes": 1348571
+    },
+    {
+      "path": "frames/frame_000395.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000395.png",
+      "sha256": "c30d10dbe58ec0e8fa2cd6553515a66f0680fdd659c39e271014ae4930efb309",
+      "bytes": 1281615
+    },
+    {
+      "path": "frames/frame_000831.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000831.png",
+      "sha256": "2ee8c627e939f3a870a830e929c161beceb54822bb0a2b7ba0c10537641341e9",
+      "bytes": 1507566
+    },
+    {
+      "path": "frames/frame_000989.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_000989.png",
+      "sha256": "ae81f6c536325359add18c9ced829ff9f826451975a91cbc05a1300bf5ba11c5",
+      "bytes": 1469178
+    },
+    {
+      "path": "frames/frame_001055.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_001055.png",
+      "sha256": "3191888724d9747bbbc807398d3872eb81ae6583854517e2a1191c87a7ba323a",
+      "bytes": 1572772
+    },
+    {
+      "path": "frames/frame_001411.png",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/frames/frame_001411.png",
+      "sha256": "c758b84948e61da54e28aaf7cf0488db2b97b72422398389f8109ff43b7a0eb4",
+      "bytes": 1411825
+    },
+    {
+      "path": "look_profile.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/brand_look/254f05223643b4fe8a27/attempt-cmychuyy/direction/look_profile.json",
+      "sha256": "5c606b3d11fd04cecb05547db4f1a023bcae7378ebc1e6effeda5f87fa4e2474",
+      "bytes": 161611
+    },
+    {
+      "path": "loudness.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/finish/ba95579f2234fca79f98/attempt-1z8ogq1x/loudness.json",
+      "sha256": "dadfcac1c18041ae558545356cf2225db5d37d3d7e66fe2eedc9b76ac894fb3b",
+      "bytes": 312
+    },
+    {
+      "path": "native-index.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.review/index.json",
+      "sha256": "cd1955b58a66317cd4a959985a55b8f263657a988f339248b835fa4cbec410c3",
+      "bytes": 570832
+    },
+    {
+      "path": "native-spot-review-amendment.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-native-spot-review-amendment.json",
+      "sha256": "5041416ac0d966f2b77f67c1b1138ed289192a7ada831fefa9b14938e859db8a",
+      "bytes": 1281
+    },
+    {
+      "path": "native-spot-review.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-tier-a-final-native-spot-review.json",
+      "sha256": "82dc175b73f93569649b03cc9da0d88c547a66fcb1df69f6cf1e9901adadde0f",
+      "bytes": 12807
+    },
+    {
+      "path": "pipeline-self-score.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/self-score.json",
+      "sha256": "ed5fd59ce5c70f0b0948165c717ced0fd526ec9adee709e93f1f8091367078ba",
+      "bytes": 4273
+    },
+    {
+      "path": "pipeline-triage.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/review/1e745df154f3f0290bf5/attempt-oy3a8ogf/review.json",
+      "sha256": "b37dd01927128fb3e3a61272bcff37c1d0890e73700c20bea502e5459f4390b3",
+      "bytes": 74695
+    },
+    {
+      "path": "project-state.json",
+      "source": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/project_state.json",
+      "sha256": "a987b34093ea5cebca441fe19dc6e3043c2edb9e34abead5ed957051129b8e9b",
+      "bytes": 1279781
+    }
+  ],
+  "scope": "Completed technical production. Original absolute paths are provenance; full native PNGs, audio and portable editable assets are separately delivered. A closed state is not an artistic pass or a portable resumable checkpoint. No continuous-playback or listening certification is assigned."
+}

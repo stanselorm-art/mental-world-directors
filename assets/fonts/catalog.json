@@ -1,0 +1,83 @@
+{
+  "schema": "documentary-font-catalog/1",
+  "fonts": {
+    "yrsa-bold": {
+      "path": "Yrsa-Bold.ttf",
+      "family": "Yrsa",
+      "style": "Bold",
+      "license": "OFL-1.1",
+      "license_path": "notices/Yrsa-copyright.txt",
+      "source": "Unmodified preinstalled font Yrsa-Bold.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+      "tags": [
+        "serif",
+        "heritage",
+        "display"
+      ],
+      "sha256": "4b4576484f8ec8b094a86656432a4ddadd2f34518fee8d484c1fabca32b3ad54",
+      "license_sha256": "84881a969454a4f91d8294ea0731221cc45dbd3d418b711815dc3ad65fc94dca",
+      "font_version": "Version 2.004; ttfautohint (v1.8.3)",
+      "copyright": "Copyright 2015 The Yrsa-Rasa Project Authors (https://github.com/rosettatype/yrsa-rasa/)",
+      "original_path": "/usr/share/fonts/truetype/fonts-yrsa-rasa/Yrsa-Bold.ttf"
+    },
+    "lato-regular": {
+      "path": "Lato-Regular.ttf",
+      "family": "Lato",
+      "style": "Regular",
+      "license": "OFL-1.1",
+      "license_path": "notices/Lato-copyright.txt",
+      "source": "Unmodified preinstalled font Lato-Regular.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+      "tags": [
+        "sans",
+        "text",
+        "neutral"
+      ],
+      "sha256": "6f6940be0835c3ddec9199e5fc42be4cbc61ebcfd58c623fdf719366253f1780",
+      "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+      "font_version": "Version 2.015; 2015-08-06; http://www.latofonts.com/",
+      "copyright": "Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL). ",
+      "original_path": "/usr/share/fonts/truetype/lato/Lato-Regular.ttf"
+    },
+    "lato-bold": {
+      "path": "Lato-Bold.ttf",
+      "family": "Lato",
+      "style": "Bold",
+      "license": "OFL-1.1",
+      "license_path": "notices/Lato-copyright.txt",
+      "source": "Unmodified preinstalled font Lato-Bold.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+      "tags": [
+        "sans",
+        "display",
+        "neutral"
+      ],
+      "sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+      "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+      "font_version": "Version 2.015; 2015-08-06; http://www.latofonts.com/",
+      "copyright": "Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL). ",
+      "original_path": "/usr/share/fonts/truetype/lato/Lato-Bold.ttf"
+    },
+    "open-sans-condensed-bold": {
+      "path": "OpenSans-CondBold.ttf",
+      "family": "Open Sans Condensed",
+      "style": "Bold",
+      "license": "Apache-2.0",
+      "license_path": "notices/OpenSans-LICENSE.txt",
+      "source": "Unmodified preinstalled font OpenSans-CondBold.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+      "tags": [
+        "condensed",
+        "sans",
+        "display",
+        "rebel"
+      ],
+      "sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+      "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+      "font_version": "Version 1.11",
+      "copyright": "Digitized data copyright © 2010-2011, Google Corporation.",
+      "original_path": "/usr/share/fonts/truetype/open-sans/OpenSans-CondBold.ttf"
+    }
+  },
+  "defaults": {
+    "display": "lato-bold",
+    "text": "lato-regular",
+    "numerals": "lato-bold"
+  }
+}

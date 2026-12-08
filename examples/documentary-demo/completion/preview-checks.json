@@ -1,0 +1,18 @@
+{
+  "schema": "documentary-repository-preview-inspection/1",
+  "reviewer": "ChatGPT root",
+  "scope": "Two actual displayed reduced previews checked for successful publication conversion only. Native-frame quality review and full comparison observations remain separate.",
+  "files": [
+    {
+      "path": "examples/documentary-demo/brand_comparison.jpg",
+      "sha256": "41de45b784c340dcf268b1f263bc8d671def0a48fb3e1bba212d9d065ae96ed8",
+      "observation": "Both brand columns and all seven paired rows are visible. The small comparison shows the intended broad palette/material difference; small labels require the full delivered image."
+    },
+    {
+      "path": "examples/documentary-demo/completion/previews/voltcrate/frame_000638.jpg",
+      "sha256": "f4e02f11edb5a0d097f52580a1516337233086e10ddfb773888ab2c84ba2e977",
+      "observation": "The actual district chart, numeric values and scene objects are present in the 640x360 preview. This check claims no native-size or whole-film certification."
+    }
+  ],
+  "limitations": "Lossy JPEG navigation views reduce detail and text size. They do not replace the original native PNGs, full comparison or the recorded native-frame observations."
+}

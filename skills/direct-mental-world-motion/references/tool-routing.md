@@ -1,10 +1,12 @@
 # Tool routing for motion production
 
-Choose a tool to solve a named shot requirement after the art direction is clear. Do not install every repository in a list. Verify current versions, interfaces, access and license before integration; the December 2026 source audit below is a starting point, not a promise of an available runtime or external service.
+Choose an **already available local tool** to solve a named shot requirement after the art direction is clear. Start with `production-tiers.md` and the actual environment report; Tier B supplies the Python/Pillow/NumPy/FFmpeg route when an advanced renderer is unavailable. Verify installed versions, interfaces, runtime dependencies and permission for this project's use before integration. The December 2026 source audit below is a starting point, not a promise of an available runtime.
+
+Do not add a hosted generation service, API, MCP, connector or paid production dependency. External host skills are optional when already present. Do not acquire packages, browsers, model weights or repositories during production, and do not use `npx` as an implicit installer. Use local/supplied assets and the fallback in `asset-sourcing.md`; no host image generator or speech service is required. A missing optional tool selects an available tier or leaves its specific capability honestly unverified, while other authorized work continues.
 
 | Tool/source | Use when | Integration and limits |
 |---|---|---|
-| Remotion | Exact typography, editorial timing, masks, collage planes, repeatable rendering and editable React scenes | Pin compatible Remotion packages. Read current Remotion skills and `remotion-production.md`. Preserve true asset separation and authored choreography. |
+| Remotion | Exact typography, editorial timing, masks, collage planes, repeatable rendering and editable React scenes | Verify already installed compatible packages, browser/binaries and the applicable licence. Read `remotion-production.md`; any external Remotion skills are optional. Preserve true asset separation and authored choreography. |
 | Video Shotcraft | A concrete camera, object or transition recipe helps a scene | Study and adapt selected recipes, including their full helper dependencies; do not import its product-UI identity. Match real references with rendered frames and test the resulting edit. |
 | librosa | Duration, onsets, energy or beat analysis is needed offline | It analyzes audio; it does not narrate, compose or master. PCM sample count remains exact for narration duration. Keep the authored BPM grid and semantic word cues authoritative. |
 | Manim Community | A numerical or geometric transformation is more clearly implemented as a specialist insert | Render a branded element/scene with declared FPS, dimensions and alpha handling, then compose it into the one master timeline. Simple native SVG may be sufficient. |
@@ -38,7 +40,7 @@ Choose a tool to solve a named shot requirement after the art direction is clear
 | https://github.com/lemomo-ai/lemo-opuscar | Split license: MIT code, CC BY-NC documents, CC BY demo media with exclusions. Extra permission covers making/delivering one's own films, including client films; it does not grant unrestricted documentation redistribution in a commercial plugin. |
 | https://www.remotion.dev/docs/license | Remotion has separate terms. An example repository's license does not relicense Remotion. |
 
-Record the actual selected version/commit, used files, changes, asset provenance and notices in the project. Do not bundle unused repositories, model weights or sample libraries. No listed source authorizes purchases, credential collection or bypassing access controls. A failed optional tool does not justify silently claiming it was used.
+Record the actual selected local version/commit, used files, changes, asset provenance and notices in the project. Verify the installed version's licence rather than treating this historical table as permission for every later version or use. Remotion has its own [licensing terms](https://www.remotion.dev/docs/license); use it only when this project is permitted without adding a paid dependency, otherwise select Tier B. Do not bundle unused repositories, model weights or sample libraries. No listed source authorizes purchases, credential collection or bypassing access controls. A failed optional tool does not justify silently claiming it was used.
 
 ## Supplied builder adaptations
 

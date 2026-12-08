@@ -1,0 +1,118 @@
+{
+  "schema": "documentary-root-inspection-journal/1",
+  "reviewer": "root assistant",
+  "date": "2026-12-07",
+  "boards": [
+    {
+      "brand": "northvale",
+      "path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/brand_look/51786c54da5561e68b19/attempt-awx9ay4m/direction/brand_board.png",
+      "sha256": "e57d9c1dd5d07816d54a65060aeb501cec36390eb86d810558746522c481ea18",
+      "inspection_scope": "entire_rendered_brand_board",
+      "observation": "Full brand board inspected: deep green/cream/gold roles and original/graded swatches; Yrsa serif display and Lato body; twelve legible component examples; parchment/velvet/fine-grain texture strip; gold highlight thumbnail mock; original N mark in title/end samples. No visible clipping in the board."
+    },
+    {
+      "brand": "voltcrate",
+      "path": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/brand_look/b1a46be4762a24f58baa/attempt-zi5e8hmb/direction/brand_board.png",
+      "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+      "inspection_scope": "entire_rendered_brand_board",
+      "observation": "Full brand board inspected: near-black/cream/acid yellow plus recorded magenta secondary role; Open Sans Condensed display and Lato body; twelve legible component examples; newsprint/metal/torn/coarse-grain strip; acid highlight thumbnail mock; exact lightning mark in title/end samples. No visible clipping in the board."
+    }
+  ],
+  "script": {
+    "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/script.txt",
+    "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c",
+    "inspection_scope": "complete_written_script_and_fictional_sources_pack",
+    "observation": "The 171-word written story has an immediate promise-versus-collapse question, chronological growth, a specific misleading metric, rain and bridge closure as the causal crisis, a dispatcher comparing two records, a concrete corrective response and an earned reflective close. The sources pack explicitly identifies invented dates/counts/props; it makes no real-company or archival claims. This reading does not assess spoken delivery."
+  },
+  "notice": "These are actual board and written-script observations only. Final-film native frames, normal-speed playback and listening are separate inspections.",
+  "audio_capability_check": {
+    "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+    "local_probe_seconds": 4,
+    "local_probe_sha256": "5ace5307c15b91e7fbb3e94af4750d4eab002b5dbfe289cea99570ff2f70aa61",
+    "tool_result": "audio content omitted because you do not support audio input",
+    "listening_performed": false,
+    "implication": "The available media output route did not expose audio for assistant perception. No listening or naturalness score is inferred; measured audio evidence remains separate."
+  },
+  "packaging": {
+    "northvale": [
+      {
+        "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/thumbnail.png",
+        "sha256": "42dcc0fb3054fd895aaa05becdd7494f7639ef969043fdb5a3e00f301d6db9a5",
+        "inspection_scope": "actual_saved_raster",
+        "decision": "pass",
+        "observation": "Native1280x720 recommended thumbnail viewed. THE HIDDEN COST appears as three large cream serif words, with one dominant parcel and a gold paper/ledger accent against the textured dark-green base. No clipped headline or competing focal object observed."
+      },
+      {
+        "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/thumbnail-168x94.png",
+        "sha256": "ba2bbb69341cd0bd5343206acad41328017e18f88ecfaadd83034518bc986f16",
+        "inspection_scope": "actual_saved_raster",
+        "decision": "pass",
+        "observation": "Actual168x94 preview viewed at its saved size. All three words THE HIDDEN COST are readable and the parcel silhouette remains recognizable."
+      },
+      {
+        "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/thumbnail-concepts-168x94.png",
+        "sha256": "38755491dc7e8baa080c83603311e51b19edd23fc8ed8eb312dd0a72965a7594",
+        "inspection_scope": "actual_saved_raster",
+        "decision": "pass",
+        "observation": "All three saved168x94 concept previews viewed in the exact three-up strip: THE HIDDEN COST, ONE BROKEN PROMISE and WHAT SUCCESS HIDES. Each proposition is readable; hero positions and text arrangement differ. Hidden Cost has the strongest immediate type hierarchy and is the recommended concept."
+      },
+      {
+        "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/flyer.png",
+        "sha256": "bfbfc3340862bb75bcb520020e322dcb20c8a2170762b64b198ecf5fee1f19e9",
+        "inspection_scope": "actual_saved_raster",
+        "decision": "pass",
+        "observation": "Native1080x1350 flyer viewed. The complete title The Promise of Tomorrow is readable on two lines, the two-line fiction subtitle remains separated from the hero, the parcel is recomposed centrally with generous margins, the fiction footer is intact and the supplied N mark is visible at lower right. No clipping or unwanted text/hero overlap observed."
+      }
+    ],
+    "voltcrate": [
+      {
+        "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/thumbnail.png",
+        "sha256": "1a3ad634e93ef07ba86baced6f49da4cfc2680f60bbb2568d2226ce36f9e2d46",
+        "inspection_scope": "actual_saved_raster",
+        "decision": "pass",
+        "observation": "Native 1280×720 recommended thumbnail opened: THE HIDDEN COST is legible as three large cream condensed words on the black grain texture, beside a dominant acid-taped parcel and ledger accent. No clipped glyphs or overprinted text observed."
+      },
+      {
+        "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/thumbnail-168x94.png",
+        "sha256": "dcd31c80c15ea827ebc1008ca37ca8acbaa83cc8ea78020e502c43f3f8838cfe",
+        "inspection_scope": "actual_saved_raster",
+        "decision": "pass",
+        "observation": "Actual 168×94 saved recommended preview opened: all three headline words remain readable and the pale parcel with acid tape remains the clear single hero."
+      },
+      {
+        "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/flyer.png",
+        "sha256": "aef369509bcf4c3470276d39fac25bee52684536f096345681b8afceb50b8dde",
+        "inspection_scope": "actual_saved_raster",
+        "decision": "pass",
+        "observation": "Native 1080×1350 flyer opened: The Promise of Tomorrow appears in two large condensed lines, the fictional documentary subtitle is readable below, the oversized parcel anchors the lower half, and the fictional-story footer and lightning mark are intact. Coarse black grain and acid rules reflect the profile; no copy clipping observed."
+      },
+      {
+        "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/thumbnail-concepts-168x94.png",
+        "sha256": "ad8ba4c26aa0b83d32a881096dcc6750b23aaafdccbaf41f3b130d5001dbc6f7",
+        "inspection_scope": "actual_saved_raster",
+        "decision": "pass",
+        "observation": "Actual 504×94 strip of three 168×94 concepts opened: THE HIDDEN COST, ONE BROKEN PROMISE and WHAT SUCCESS HIDES all remain readable; the parcel is dominant in each. This is small-size visual review, not click-through evidence."
+      }
+    ]
+  },
+  "brand_comparison": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/comparison/brand_comparison.jpg",
+    "sha256": "9b06595496e10a442e42346e3d56b83a842038024691252c4eaa2d222b43d427",
+    "inspection_scope": "entire seven-pair comparison JPEG; reduced navigation cells, not native review replacement",
+    "observation": "All seven same-frame pairs visibly preserve the same story/data while changing brand treatment. Northvale has restrained green/cream/gold, serif headings, fine texture and straight paper edges; Voltcrate has black/acid/cream, condensed headings, rough grain and torn edges. Title and closing marks change with the brand. Both share the same recurring paper-print arrangements, a visible limitation in scene variety. These static pairs do not establish motion cadence or audible score quality."
+  },
+  "all_shot_composition_comparison": {
+    "northvale": {
+      "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/northvale/composition-overview.jpg",
+      "sha256": "189f64aad5e080cc47744d269181ee319fbc49157ef869e36894d03b00167dd6",
+      "inspection_scope": "All 50 reduced key-frame cells actually viewed together; qualitative global composition comparison only. Native reading and boundary checks are separately journaled.",
+      "observation": "The whole sequence repeatedly uses a left information plane with a large right-hand hero print and smaller context print. Counters, exposed cutouts, chapter/title cards, timeline, chart, split comparison and route card vary the silhouette, but many shots remain close members of the same layout family. The props are visibly geometric drawings on simulated paper, not photographic cutouts. This supports a below-target layering/depth score despite genuine separation of the planes and matching brand texture."
+    },
+    "voltcrate": {
+      "path": "/workspace/scratch/8348ad39a651/mental-world-directors/examples/documentary-demo/acceptance/voltcrate/composition-overview.jpg",
+      "sha256": "14c58940b5c51992af8809caca4b65b5c127aea580a834846c9673fb92973620",
+      "inspection_scope": "All 50 reduced key-frame cells actually viewed together; qualitative global composition comparison only. Native reading and boundary checks are separately journaled.",
+      "observation": "The whole sequence repeatedly uses a left information plane with a large right-hand hero print and smaller context print. Counters, exposed cutouts, chapter/title cards, timeline, chart, split comparison and route card vary the silhouette, but many shots remain close members of the same layout family. The props are visibly geometric drawings on simulated paper, not photographic cutouts. This supports a below-target layering/depth score despite genuine separation of the planes and matching brand texture."
+    }
+  }
+}

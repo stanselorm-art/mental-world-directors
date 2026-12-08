@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Extract auditable review frames from a final movie; never decide acceptance.
 
-Requires FFmpeg, FFprobe and Pillow. Manifest shot bounds are global, zero-based,
+Requires FFmpeg and Pillow; FFprobe is optional. Manifest shot bounds are global, zero-based,
 half-open; boundary review windows include start_frame - 1 through end_frame.
 The existing boundary contract needs a frame after the transition: it cannot
 represent a terminal one-frame shot in a multi-shot movie.
@@ -19,18 +19,23 @@ import json
 import os
 from pathlib import Path
 import re
-import shutil
 import subprocess
 import sys
 from typing import Any
 
 from PIL import Image, ImageDraw, ImageFont
 
+# Support both direct execution and importlib-based test loading by file path.
+if str(Path(__file__).resolve().parent) not in sys.path:
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+from media_tools import probe_video_metadata, resolve_tool, tool_command
+
 SCHEMA = "mental-world-review-extraction/1"
 FRAME_BASIS = "zero_based_decoded_master_frame"
 FRAME_RE = re.compile(r"\bn:\s*(\d+)\s+pts:\s*(-?\d+)\s+pts_time:\s*([^\s]+)")
 CONFIG_RE = re.compile(r"config in time_base:\s*(\d+/\d+),\s*frame_rate:\s*(\d+/\d+)")
 SIZE_RE = re.compile(r"\bs:(\d+)x(\d+)\b")
+SAR_RE = re.compile(r"\bsar:(\d+)/(\d+)\b")
 LANDMARKS = ("start_frame", "contact_frame", "first_consequence_frame", "decisive_frame", "settled_from_frame", "settled_frame")
 
 
@@ -241,9 +246,9 @@ def select_expression(frames: list[int]) -> str:
     return terms[0]
 
 
-def probe_movie(ffprobe: str, movie: Path, fps: Fraction, total: int) -> tuple[dict, list[str], tuple[int, int]]:
-    command = [ffprobe, "-v", "error", "-select_streams", "v:0", "-show_streams", "-show_format", "-of", "json", str(movie)]
-    probe = json.loads(subprocess.run(command, check=True, capture_output=True, text=True).stdout)
+def probe_movie(ffprobe: str | None, movie: Path, fps: Fraction, total: int,
+                ffmpeg: str | None = None) -> tuple[dict, list[str], tuple[int, int]]:
+    probe, command = probe_video_metadata(movie, ffmpeg=ffmpeg, ffprobe=ffprobe)
     streams = probe.get("streams", [])
     if len(streams) != 1:
         raise ValueError("Could not identify the selected source video stream v:0")
@@ -258,10 +263,13 @@ def probe_movie(ffprobe: str, movie: Path, fps: Fraction, total: int) -> tuple[d
         rotations.append(stream["tags"]["rotate"])
     if any(float(rotation) % 360 for rotation in rotations):
         raise ValueError("Source has display rotation; normalize its orientation explicitly before extraction")
-    for field in ("r_frame_rate", "avg_frame_rate"):
-        observed = rational(stream.get(field), f"Source {field}")
-        if observed != fps:
-            raise ValueError(f"Source {field}={observed} differs from manifest FPS={fps}")
+    if probe["measurement"]["tool"] == "ffprobe":
+        for field in ("r_frame_rate", "avg_frame_rate"):
+            observed = rational(stream.get(field), f"Source {field}")
+            if observed != fps:
+                raise ValueError(f"Source {field}={observed} differs from manifest FPS={fps}")
+    # FFmpeg's header FPS is rounded. validate_decode below still requires exact
+    # decoded FPS, every PTS and the complete frame count; no metadata shortcut.
     if stream.get("nb_frames") not in (None, "N/A") and int(stream["nb_frames"]) != total:
         raise ValueError(f"Container declares {stream['nb_frames']} frames; manifest declares {total}")
     return probe, command, (width, height)
@@ -302,6 +310,9 @@ def decode_and_extract(command: list[str], log_path: Path, total: int, size: tup
                 observed_size = SIZE_RE.search(line)
                 if observed_size is None or tuple(map(int, observed_size.groups())) != size:
                     raise ValueError("Decoded frame dimensions are missing or differ from the probed source")
+                sar = SAR_RE.search(line)
+                if sar is None or sar.groups() not in {("1", "1"), ("0", "1")}:
+                    raise ValueError("Decoded source has missing or non-square sample aspect ratio; normalize display geometry before extraction")
                 collection.append(record)
                 if is_decoded and len(decoded) % 1000 == 0:
                     print(json.dumps({"event": "decoded", "frames": len(decoded), "expected": total}), flush=True)
@@ -312,6 +323,11 @@ def decode_and_extract(command: list[str], log_path: Path, total: int, size: tup
             process.kill()
             process.wait()
             raise
+        finally:
+            # Waiting reaps the child but does not close its Python pipe wrapper.
+            # Release it on both a successful decode and a failed audit so long
+            # review sessions do not accumulate descriptors or cleanup warnings.
+            process.stderr.close()
     if time_base is None or frame_rate is None or time_base <= 0:
         raise ValueError("FFmpeg input time-base/frame-rate audit is missing or invalid")
     return decoded, selected, time_base, frame_rate
@@ -326,7 +342,10 @@ def validate_decode(decoded: list[dict], selected: list[dict], requests: list[in
     if frame_rate != fps:
         raise ValueError(f"Decoded frame rate {frame_rate} differs from manifest {fps}")
     first_pts = decoded[0]["pts"]
-    tolerance = time_base + Fraction(1, 1000000)
+    # Relative PTS subtract two quantized clock values, so their rounding error
+    # can approach a full tick. Cap that allowance below a complete frame: a
+    # coarse one-tick-per-frame time base must not hide a skipped frame.
+    tolerance = min(time_base + Fraction(1, 1000000), Fraction(1, 2) / fps)
     for frame, record in enumerate(decoded):
         if record["n"] != frame:
             raise ValueError("Decoded frame indices are not a complete zero-based sequence")
@@ -426,16 +445,19 @@ def extract(args: argparse.Namespace) -> dict:
         raise ValueError("--out must be new or empty; previous evidence will not be overwritten")
     if args.max_edge < 1:
         raise ValueError("--max-edge must be positive")
-    ffmpeg, ffprobe = shutil.which(args.ffmpeg), shutil.which(args.ffprobe)
-    if not ffmpeg or not ffprobe:
-        raise ValueError("FFmpeg and FFprobe must both be available")
+    ffmpeg = resolve_tool("ffmpeg", args.ffmpeg, required=True)
+    ffprobe = resolve_tool("ffprobe", args.ffprobe)
     plan, manifest_raw, fps = load_plan(manifest)
     full, extras = explicit_requests(plan, args.full_shots, args.extra_frames)
     requests, uses, shots, boundaries = request_frames(plan, full, extras)
     total = plan["total_frames"]
     movie_sha, manifest_sha = digest(movie), hashlib.sha256(manifest_raw).hexdigest()
-    probe, probe_command, source_size = probe_movie(ffprobe, movie, fps, total)
-    size = fit_size(source_size, args.max_edge)
+    probe, probe_command, source_size = probe_movie(ffprobe, movie, fps, total, ffmpeg)
+    probe_method = probe["measurement"]["tool"]
+    probe_filename = "ffprobe.json" if probe_method == "ffprobe" else "ffmpeg_probe.json"
+    full_resolution = bool(getattr(args, "full_resolution", False))
+    size = source_size if full_resolution else fit_size(source_size, args.max_edge)
+    suffix = "png" if full_resolution else "jpg"
     out.mkdir(parents=True, exist_ok=True)
     # Recheck immediately before the exclusive marker; do not mix with old output.
     if any(out.iterdir()):
@@ -448,28 +470,32 @@ def extract(args: argparse.Namespace) -> dict:
         temporary.mkdir()
         frames_dir.mkdir()
         (out / "manifest_snapshot.json").write_bytes(manifest_raw)
-        write_json(out / "ffprobe.json", probe)
+        write_json(out / probe_filename, probe)
         filter_path = out / "selection_filter.ffscript"
         filter_path.write_text(f"showinfo@decoded=checksum=0,select='{select_expression(requests)}',showinfo@selected=checksum=0,scale={size[0]}:{size[1]}:flags=lanczos,setsar=1\n", encoding="utf-8")
+        image_encoding = (["-c:v", "png", "-pix_fmt", "rgb24"] if full_resolution else
+                          ["-c:v", "mjpeg", "-q:v", "2", "-pix_fmt", "yuvj444p"])
         command = [ffmpeg, "-hide_banner", "-nostats", "-loglevel", "info", "-xerror", "-err_detect", "explode",
                    "-threads", "1", "-filter_threads", "1", "-copyts", "-noautorotate", "-i", str(movie),
                    "-map", "0:v:0", "-an", "-sn", "-dn", "-filter_script:v", str(filter_path),
-                   "-fps_mode", "passthrough", "-c:v", "mjpeg", "-q:v", "2", "-pix_fmt", "yuvj444p",
-                   "-threads", "1", "-start_number", "0", "-f", "image2", str(temporary / "selected_%08d.jpg")]
-        version = subprocess.run([ffmpeg, "-version"], check=True, capture_output=True, text=True).stdout
+                   "-fps_mode", "passthrough", *image_encoding,
+                   "-threads", "1", "-start_number", "0", "-f", "image2", str(temporary / f"selected_%08d.{suffix}")]
+        version = subprocess.run(tool_command(ffmpeg, ["-version"]), check=True, capture_output=True, text=True).stdout
         (out / "ffmpeg_version.txt").write_text(version, encoding="utf-8")
-        write_json(out / "commands.json", {"ffprobe_argv": probe_command, "ffmpeg_argv": command})
+        write_json(out / "commands.json", {"probe_method": probe_method, "probe_argv": probe_command,
+                                            "ffprobe_argv": probe_command if probe_method == "ffprobe" else None,
+                                            "ffmpeg_argv": command})
         decoded, selected, time_base, decoded_fps = decode_and_extract(command, out / "ffmpeg.log", total, source_size)
         validate_decode(decoded, selected, requests, total, fps, time_base, decoded_fps)
-        exported = sorted(temporary.glob("selected_*.jpg"))
+        exported = sorted(temporary.glob(f"selected_*.{suffix}"))
         if len(exported) != len(requests):
-            raise ValueError(f"FFmpeg wrote {len(exported)} JPEGs; requested {len(requests)}")
+            raise ValueError(f"FFmpeg wrote {len(exported)} {suffix.upper()} frames; requested {len(requests)}")
         records, frame_files = [], {}
         for sequence, frame in enumerate(requests):
-            source = temporary / f"selected_{sequence:08d}.jpg"
+            source = temporary / f"selected_{sequence:08d}.{suffix}"
             if not source.is_file():
                 raise ValueError(f"Missing sequential output index {sequence}")
-            destination = frames_dir / f"frame_{frame:06d}.jpg"
+            destination = frames_dir / f"frame_{frame:06d}.{suffix}"
             source.rename(destination)
             with Image.open(destination) as check:
                 check.load()
@@ -496,17 +522,20 @@ def extract(args: argparse.Namespace) -> dict:
             raise ValueError("Source movie or manifest changed during extraction; discard this evidence")
         plan_sha = hashlib.sha256(json.dumps({key: value for key, value in plan.items() if key != "evidence"},
                                             sort_keys=True, separators=(",", ":"), ensure_ascii=False, allow_nan=False).encode()).hexdigest()
-        auxiliary = ["manifest_snapshot.json", "ffprobe.json", "selection_filter.ffscript", "commands.json", "ffmpeg_version.txt", "ffmpeg.log", "decode_audit.json"]
+        auxiliary = ["manifest_snapshot.json", probe_filename, "selection_filter.ffscript", "commands.json", "ffmpeg_version.txt", "ffmpeg.log", "decode_audit.json"]
         index = {"schema": SCHEMA, "status": "extracted_only", "created_utc": datetime.now(timezone.utc).isoformat(),
                  "scope": "Frame extraction and mapping integrity only; no visual review, playback, listening, uniqueness or aesthetic acceptance decision.",
                  "path_basis": "file paths are relative to this index directory; manifest_artifact.path is relative to the original manifest directory",
                  "source": {"video": relative(movie, out), "video_sha256": movie_sha, "manifest": relative(manifest, out),
                             "manifest_sha256": manifest_sha, "plan_sha256": plan_sha, "source_files_unchanged": True,
-                            "width": source_size[0], "height": source_size[1], "fps": str(fps), "total_frames": total},
+                            "width": source_size[0], "height": source_size[1], "fps": str(fps), "total_frames": total,
+                            "measurement": probe["measurement"]},
                  "extraction": {"frame_basis": FRAME_BASIS, "method": "Full sequential decode with showinfo before/after select(n), exact PTS correspondence, no input seeking or fps resampling",
                                 "render_sha256": movie_sha, "ffmpeg_argv": command, "time_base": str(time_base),
                                 "decoded_frames": len(decoded), "selected_frames": len(selected), "max_edge": args.max_edge,
-                                "width": size[0], "height": size[1], "geometry": "Uniform downscale rounded to nearest integer dimensions; no crop or upscale",
+                                "width": size[0], "height": size[1], "full_resolution": full_resolution,
+                                "frame_format": "lossless RGB PNG" if full_resolution else "review JPEG",
+                                "geometry": "Native decoded dimensions; no resize or crop" if full_resolution else "Uniform downscale rounded to nearest integer dimensions; no crop or upscale",
                                 "full_shots": [shot["id"] for shot in shots if shot["full_shot_requested"]], "extra_frames": extras},
                  "shots": shots, "boundaries": boundaries, "frames": records, "sheets": sheets,
                  "files": [{"file": name, "sha256": digest(out / name)} for name in auxiliary]}
@@ -529,8 +558,9 @@ def main() -> int:
     parser.add_argument("--full-shots", default="", help="Comma-separated exact shot IDs; extract every nominal shot frame")
     parser.add_argument("--extra-frames", default="", help="Comma-separated exact zero-based global frame numbers")
     parser.add_argument("--max-edge", type=int, default=960, help="Maximum extracted frame edge in pixels; never upscale (default: 960)")
-    parser.add_argument("--ffmpeg", default="ffmpeg")
-    parser.add_argument("--ffprobe", default="ffprobe")
+    parser.add_argument("--full-resolution", action="store_true", help="Export native-size lossless RGB PNG frames for finishing review; overrides --max-edge. Contact sheets remain previews.")
+    parser.add_argument("--ffmpeg", help="Native executable path; otherwise FFMPEG_PATH, FFMPEG, then PATH.")
+    parser.add_argument("--ffprobe", help="Optional native executable path; otherwise FFPROBE_PATH, FFPROBE, then PATH.")
     args = parser.parse_args()
     try:
         index = extract(args)

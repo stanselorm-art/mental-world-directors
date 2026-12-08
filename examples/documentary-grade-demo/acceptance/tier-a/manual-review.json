@@ -1,0 +1,1830 @@
+{
+  "schema": "mental-world-manual-frame-review/1",
+  "status": "completed_native_sampled_review",
+  "reviewer": "acceptance_verifier; contact scope contributed by acceptance_audit; B04/B08 scope contributed by section15_design",
+  "movie_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+  "viewing_method": "Native decoded-master lossless PNGs opened with image inspection, with separate comparison contact sheets; no playback/listening claim.",
+  "shot_reviews": [
+    {
+      "id": "S01",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        3,
+        7,
+        12,
+        23
+      ],
+      "key_frame": 12,
+      "observation": "The actual encoded samples show a fully visible cream-faced brass clock at right, separate slate diagonal binding behind it and exact delay at lower left. Differential movement precedes a stable hold. Light, grain and edges are coherent. The hands remain static within the rendered plate. The clock is fully visible, contrary to the authored plan prose describing an edge crop; that prose departure is retained as a limitation.",
+      "comparison_observation": "Opening composition: a single circular clock in the upper/right region with low-left type. In the complete twelve-shot overview it differs from the later exploded gears through object count, axis and location, and from the open arch through closed circular silhouette and the different relationship of the diagonal binding.",
+      "reviewer": "acceptance_verifier",
+      "decision_scope": "Distinct composition and coherent action-state samples only; disclosed quality limitations remain."
+    },
+    {
+      "id": "S02",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        30,
+        34,
+        39,
+        45
+      ],
+      "key_frame": 39,
+      "observation": "A large brass gear moves lower/left while a cream ring and slate components spread upper/right along the shaft. The39/45 poses show a settled exploded relationship and readable system at lower right. Frame34 has conspicuous separated three-sample contours; these resolve at the hold and limit the motion/finishing score.",
+      "comparison_observation": "Compared with S01, this is a diagonal multi-part explanation rather than one complete clock. Compared with the later S12 gear, this gear is the dominant exploded mechanism rather than a small supporting element beside an open passage. The overview shows a different spatial organization, not only a colour or text change.",
+      "reviewer": "acceptance_verifier",
+      "decision_scope": "Distinct composition and coherent action-state samples only; disclosed quality limitations remain."
+    },
+    {
+      "id": "S03",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        52,
+        56,
+        61,
+        83
+      ],
+      "key_frame": 61,
+      "observation": "The cream/slate/brass workshop sits lower left, a separate cream note sits in front, and a slate strip carrying small cards advances diagonally from the right. Northline is exact at upper right. The strip/card motion has finite traces56 and a clean hold61/83. The strip approaches the building region but does not literally join its front door; the intake is illustrative rather than a connected conveyor simulation.",
+      "comparison_observation": "Compared with S01/S02, this establishes a place with an oblique building, front note and separate intake strip. Compared with later S05/S12 architecture it is a low building at left with a right-side stream; S05 is a right-side workbench/ramp and S12 a tall front arch. The whole-film overview supports distinct location, silhouette and explanatory function.",
+      "reviewer": "acceptance_verifier",
+      "decision_scope": "Distinct composition and coherent action-state samples only; disclosed quality limitations remain."
+    },
+    {
+      "id": "S04",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        90,
+        94,
+        99
+      ],
+      "key_frame": 99,
+      "observation": "Seven cream desk islands are joined by a zigzag brass route. A cream lined record travels diagonally up/right and is settled at99. Seven desks remains intact at upper left. The94 record shows widely separated translucent positions from the finite three-sample shutter; its99 outline is clean. The90 boundary sample retains a narrow outgoing right-edge strip that is gone by94.",
+      "comparison_observation": "Compared with S03, this is a multi-handoff network rather than one location. It differs from S02 mechanical parts through seven desk islands and an explicit route, and from later S08/S09 through the zigzag seven-desk arrangement rather than fan-in notes or four nodes around one record. The repeated palette does not conceal a repeated composition.",
+      "reviewer": "acceptance_verifier",
+      "decision_scope": "Distinct composition and coherent action-state samples only; disclosed quality limitations remain."
+    },
+    {
+      "id": "S05",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        122,
+        127,
+        145
+      ],
+      "key_frame": 127,
+      "observation": "The cream gateway/workbench and brass ramp sit at right, a slate striped path enters from lower left and a brass note rises from below the frame into a settled foreground position by127/145. Workshop is intact at upper left. The122 moving note has separated temporal silhouettes. The settled note sits in front of the ramp; this is illustrative destination choreography, not proof of physical conveyor support. The copy approaches about4% left inset at145 but remains fully visible.",
+      "comparison_observation": "Compared with S03, the destination is a large right-side open threshold/ramp, with the approach line coming from the opposite side. It differs from S04 desks and from later S12 through its box-shaped workbench and oblique ramp rather than the tall arch and parcel inside the opening. Those relationship and silhouette changes are visible in the overview and native key poses.",
+      "reviewer": "acceptance_verifier",
+      "decision_scope": "Distinct composition and coherent action-state samples only; disclosed quality limitations remain."
+    },
+    {
+      "id": "S06",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        152,
+        156,
+        161,
+        167
+      ],
+      "key_frame": 161,
+      "observation": "A large cream folder dominates the left, with an empty slate inset and a separate slate insert visible behind. The insert rises/shifts slightly between the selected poses. Missing is complete and readable at right, underlined156/161 and without underline167. Cream edges and the settled inset are clean. The visible panel is an empty inset; it is not established as a literal hole through the folder.",
+      "comparison_observation": "Compared with all earlier shots, this is a near-frontal document close-up with deliberate empty information area. It is neither the workshop destination nor the distributed desk network. Later S08/S09 use lined multiple notes or a bound shared record; S11 uses a wide card receiving a mark. The common paper material serves different visible relationships.",
+      "reviewer": "acceptance_verifier",
+      "decision_scope": "Distinct composition and coherent action-state samples only; disclosed quality limitations remain."
+    },
+    {
+      "id": "S07",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181,
+        182,
+        183,
+        184,
+        185,
+        186,
+        187,
+        188,
+        189,
+        190,
+        191,
+        192,
+        193,
+        194,
+        195,
+        196
+      ],
+      "key_frame": 179,
+      "observation": "Native encoded frames show a parcel with clear gap to the right stop gate before motion, a rightward approach with finite edge traces at176, near contact177, contact by178, then sustained adjacency through179–194 and the outgoing dissolve195–196. No visible large gap, penetration or rebound. Cream line type is clear175–193; gold underline draws185–188. The stopped result remains visually readable through the hold.",
+      "comparison_observation": "Compared with S11, this contact action is horizontal and terminates at a tall gate on a wide low roller platform; S11 is a vertical press and lift over a cream card with a persistent ring/check consequence. Their silhouette, action axis and consequence differ. Broader all-prior-shot uniqueness was not assessed by this reviewer. Acceptance_verifier additionally inspected native174/179/193 and the complete overview: unlike S03/S05 oblique intake/destination views or S06 close folder, this is a wide near-frontal production line with a small cube meeting a tall stop. Compared with earlier S04 desk network it represents an actual stopping relationship rather than multiple handoffs.",
+      "reviewer": "acceptance_audit",
+      "original_contributor_decision": "accept",
+      "decision_scope": "Contact geometry/order and distinct sampled composition only; no overall artistic certification.",
+      "comparison_contributors": [
+        "acceptance_audit",
+        "acceptance_verifier"
+      ]
+    },
+    {
+      "id": "S08",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        200,
+        212,
+        225
+      ],
+      "key_frame": 225,
+      "observation": "Five slate notes and their converging gold connectors advance collectively toward one cream bound record. The convergence point approaches the lower gold binding loop by225. Replaced remains complete; its underline progresses212 and is absent225. Small contour traces appear212;225 is settled. The actual animation translates the note group toward the record; it does not physically merge five separately animated notes.",
+      "comparison_observation": "Compared with S04, this is a grouped fan-in relationship rather than seven desks connected by a zigzag. Compared with S06, it uses multiple lined notes and a bound record rather than one empty folder panel. S09 intentionally preserves the same record but changes the surrounding relationship to four peripheral nodes; this repeated hero is motivated continuity, not a claim of a wholly new object.",
+      "reviewer": "acceptance_verifier",
+      "decision_scope": "Distinct composition and coherent action-state samples only; disclosed quality limitations remain."
+    },
+    {
+      "id": "S09",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        237,
+        243,
+        249,
+        271
+      ],
+      "key_frame": 249,
+      "observation": "The same cream record is retained while four slate cards with cream dots and gold links replace the five-note group. The nodes are dim237 and clear243, then shift left slightly relative to the record. Shared record is complete in two lines, with a gold underline on record271. Rings, raised rules and cream edges remain coherent. At271 the text approaches about4% left inset without clipping; strict5% safe area is not certified.",
+      "comparison_observation": "Compared with S08, the record is intentionally matched while the dense diagonal note fan is replaced by an open peripheral-node network. This differs from S04 seven desks through topology, scale and the central shared-record relationship, and from S06 through a complete lined document instead of an empty inset. The whole-film overview supports this change despite the deliberate repeated hero.",
+      "reviewer": "acceptance_verifier",
+      "decision_scope": "Distinct composition and coherent action-state samples only; disclosed quality limitations remain."
+    },
+    {
+      "id": "S10",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        278,
+        282,
+        287,
+        294
+      ],
+      "key_frame": 287,
+      "observation": "A large brass direct arrow crosses the lower frame in front of a muted slate zigzag route. The route moves subtly relative to the arrow. Fewer is exact at upper right, underlined282 and clear without underline287/294. Native arrow texture and cream inset line remain intact. The image contrasts direct and indirect routes; it does not show the zigzag itself straightening.",
+      "comparison_observation": "Compared with earlier network diagrams, the dominant horizontal arrow creates a different silhouette and direction of attention. It differs from S04 seven desks, S08 converging papers and S09 shared record in both subject relationship and large foreground form. The earlier S07 horizontal conveyor is a physical stop relationship, whereas this is a route comparison.",
+      "reviewer": "acceptance_verifier",
+      "decision_scope": "Distinct composition and coherent action-state samples only; disclosed quality limitations remain."
+    },
+    {
+      "id": "S11",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        298,
+        299,
+        300,
+        301,
+        302,
+        303,
+        304,
+        305,
+        306,
+        307,
+        308,
+        309,
+        310,
+        311,
+        312,
+        313,
+        314,
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321
+      ],
+      "key_frame": 309,
+      "observation": "Native encoded frames show the raised stamp after incoming dissolve, a descending303 pose, low press304–305, first faint ring/check306 as the stamp lifts, clear mark307 and settled raised stamp309 onward. The mark stays registered on the cream card through321. No premature mark or obvious paper penetration. Ownership type is clear302–318 and fades319; underline grows306–310. Finite edge traces during descent/recovery disappear at the held result.",
+      "comparison_observation": "Compared with S07, the dominant stamp is tall, vertical and right-weighted over a broad cream record card; it descends and recovers, leaving a mark. S07 carries a small cube horizontally across a low roller platform and stops at a gate. Broader all-prior-shot uniqueness was not assessed by this reviewer. Acceptance_verifier additionally inspected native301/309/318 and the complete overview: unlike the empty folder S06, the lined bound record S08/S09 and the route comparison S10, this is a tall press over a broad receiving card whose new mark is a visible consequence. The composition differs from all earlier mechanisms despite shared paper/brass materials.",
+      "reviewer": "acceptance_audit",
+      "original_contributor_decision": "accept",
+      "decision_scope": "Contact geometry/order and distinct sampled composition only; no overall artistic certification.",
+      "comparison_contributors": [
+        "acceptance_audit",
+        "acceptance_verifier"
+      ]
+    },
+    {
+      "id": "S12",
+      "decision": "pass",
+      "inspected_frame_ids": [
+        325,
+        330,
+        336
+      ],
+      "key_frame": 336,
+      "observation": "A brass note/parcel travels diagonally along a slate path toward a tall cream arch and is held inside its opening336. The330 travel has conspicuous separated translucent note positions, while336 is clean. Moving and its growing gold underline are intact. The supporting gear does not visibly rotate in the inspected poses. This is a layered open-passage composition, not a claim of fully animated 3D geometry.",
+      "comparison_observation": "Compared with S03 and S05 architecture, this uses a tall front arch and a visible parcel inside it rather than an oblique building or box-shaped workshop ramp. Compared with S07, the closed gate/stop becomes an open passage. The gear reprises S02 material vocabulary in a supporting position, while the full silhouette and action change. The overview shows a distinct final destination rather than a reused earlier layout.",
+      "reviewer": "acceptance_verifier",
+      "decision_scope": "Distinct composition and coherent action-state samples only; disclosed quality limitations remain."
+    }
+  ],
+  "boundary_reviews": [
+    {
+      "id": "B01",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "acceptance_verifier",
+      "inspected_frame_ids": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30
+      ],
+      "observation": "Clock and diagonal binding remain established23; the iris closes25–27 around the right-side clock hub, then opens28–30 onto the exploded gear system. The27 small circular remnant remains at the same aperture centre. Visible concentric temporal bands during the fast mask movement are retained as a limitation. There is no unexplained light-source blob or blank flash.",
+      "copy_observation": "Delay dims intact24, is absent25–29, and system first appears dim30 as a complete word. No mixed or clipped phrase appears."
+    },
+    {
+      "id": "B02",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "acceptance_verifier",
+      "inspected_frame_ids": [
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52
+      ],
+      "observation": "The entire gear scene progressively dissolves into the oblique workshop, front note and intake strip47–51;52 is established. Overlap is full-scene and motivated by the change of subject. No blank flash, isolated paint rectangle or unexplained reset is visible.",
+      "copy_observation": "System fades intact46, is absent47–51, and Northline appears intact52. No old/new glyph mixture appears."
+    },
+    {
+      "id": "B03",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "acceptance_verifier",
+      "inspected_frame_ids": [
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90
+      ],
+      "observation": "A rightward vertical wipe replaces the workshop/card strip with the seven-desk network and floating record85–90. Three translucent temporal shoulders are visible at its edge. A narrow outgoing strip remains at extreme right90 within the shutter and is gone in native94. No unexplained blank flash or detached paint loss is visible.",
+      "copy_observation": "Northline fades intact84 and is absent85–89. Seven desks appears as complete words90, with no clipped old letters at the wipe."
+    },
+    {
+      "id": "B04",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "/root/section15_design (assistant native-frame visual inspection)",
+      "inspected_frame_ids": [
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118
+      ],
+      "observation": "Every native frame in the requested 111–118 window was inspected. The incoming gold jamb advances visibly rightward on delivered frames 113–118, exposing the workshop scene behind it. No blank edge flash appears. The incoming architecture and jamb persist at frame 118. The jamb has stepped translucent shoulders consistent with sparse temporal sampling; these are retained as a visible limitation, not represented as verified playback smoothness.",
+      "copy_observation": "'seven desks' is intact at 111, fades as complete words at 112 and is absent before the jamb crosses its former area. 'workshop' appears intact at 118. No partial word is split across the inspected transition.",
+      "source_review": {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a-section15-boundary-review.json",
+        "sha256": "38d1f8f39da7020bd8e95ecb22b1758875f496d67f1944a5a74a7ebc5eb913c3"
+      }
+    },
+    {
+      "id": "B05",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "acceptance_verifier",
+      "inspected_frame_ids": [
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152
+      ],
+      "observation": "The workshop/ramp scene darkens147–148, reaches the intentional near-dark midpoint149 and reveals a folder150–152. Faint geometry remains at149. This is the authored fade through the dark field, not a bright flash or accidental missing asset. No isolated paint blocks are visible.",
+      "copy_observation": "Workshop dims intact146 and is absent147–151. Missing appears intact152; old and new words do not combine."
+    },
+    {
+      "id": "B06",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "acceptance_verifier",
+      "inspected_frame_ids": [
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174
+      ],
+      "observation": "A rightward vertical wipe replaces the large folder with a long roller bed169–174. The folder narrows to a right-side strip172 and is removed as the conveyor, parcel and gate establish173–174. Three translucent temporal shoulders occur at the edge; no unexplained blank flash is visible.",
+      "copy_observation": "Missing fades intact168 and is absent169–173. Line appears intact174, without split glyphs."
+    },
+    {
+      "id": "B07",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "acceptance_verifier",
+      "inspected_frame_ids": [
+        193,
+        194,
+        195,
+        196,
+        197,
+        198,
+        199,
+        200
+      ],
+      "observation": "The stopped parcel/gate relationship remains stable193–194 and dissolves with the entire roller scene into a five-note fan and cream bound record195–199. At200 the incoming composition is established. No parcel reset or intervening blank field is visible.",
+      "copy_observation": "Line fades intact194 and is absent195–199. Replaced appears intact200. No broken word fragments or false phrase are visible."
+    },
+    {
+      "id": "B08",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "/root/section15_design (assistant native-frame visual inspection)",
+      "inspected_frame_ids": [
+        232,
+        233,
+        234,
+        235
+      ],
+      "observation": "Every native frame in the requested 232–235 window was inspected. The ivory record remains visibly stable across the 233→234 cut while the surrounding blue-paper scene changes to subdued network cards. The same identified record feature is measurable on the exact final outgoing and first incoming frames. No blank edge flash, duplicate record or visible positional jump is present.",
+      "copy_observation": "'replaced' is complete at 232 and 233. 'shared record' replaces it as two complete, readable words at 234 and remains intact at 235. The cut does not splice glyphs.",
+      "source_review": {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a-section15-boundary-review.json",
+        "sha256": "38d1f8f39da7020bd8e95ecb22b1758875f496d67f1944a5a74a7ebc5eb913c3"
+      }
+    },
+    {
+      "id": "B09",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "acceptance_verifier",
+      "inspected_frame_ids": [
+        271,
+        272,
+        273,
+        274,
+        275,
+        276,
+        277,
+        278
+      ],
+      "observation": "A downward horizontal wipe replaces the shared-record network273–278, revealing upper zigzag nodes first, then a large brass arrow. Three translucent temporal shoulders are visible at the moving edge. Incoming composition is established278, without an unexplained bright or blank strip.",
+      "copy_observation": "Shared record and underline fade intact272, are absent273–277, and Fewer appears complete278. The boundary does not splice glyphs."
+    },
+    {
+      "id": "B10",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "acceptance_verifier",
+      "inspected_frame_ids": [
+        294,
+        295,
+        296,
+        297,
+        298,
+        299,
+        300,
+        301
+      ],
+      "observation": "The direct arrow and zigzag field dissolve progressively into a cream/brass stamp and blank receiving card296–300. At301 the incoming stamp is established. Full-scene overlap is coherent and no blank transition field is visible.",
+      "copy_observation": "Fewer fades intact295 and is absent296–300. Ownership appears complete301, with no old/new word fragments."
+    },
+    {
+      "id": "B11",
+      "decision": "pass",
+      "scope": "sampled_frames",
+      "reviewer": "acceptance_verifier",
+      "inspected_frame_ids": [
+        318,
+        319,
+        320,
+        321,
+        322,
+        323,
+        324,
+        325
+      ],
+      "observation": "The marked card/stamp holds318–319 while a rightward wipe320–325 reveals the belt, gear/note and cream arch. A right-side card strip persists324 within the edge and is gone from the established arch tableau325. Three temporal shoulders are visible. The check remains registered until the wipe removes it, without an unexplained blank flash.",
+      "copy_observation": "Ownership fades intact319 and is absent320–324. Moving appears intact325; no chopped word or mixed phrase appears."
+    }
+  ],
+  "continuous_playback": "unverified",
+  "listening": "unverified",
+  "review_batches": [
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "S01 native action and pre-boundary states",
+      "frames": [
+        {
+          "frame": 3,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000003.png",
+          "sha256": "87d8181001525ec89432c2bb391b06465b0ae38532286924eee8015351d3a184",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 7,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000007.png",
+          "sha256": "648fade34ad1261199d3650c151780284c8dfa1882b708e8571d835eb0b0ec0b",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 12,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000012.png",
+          "sha256": "4745ad2f2705f1d43deba4063ac0b6b07cee8d725ca90f23d9156c2937b1ab16",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 23,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000023.png",
+          "sha256": "ca05f302d1b07d10fd86b83332ba1c96391b435793c60a1ee11bd7618572fb2a",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "The encoded frame sequence shows a fully visible cream-faced brass clock at right, a separate slate diagonal binding behind it, and exact delay copy low left. The clock and binding change relative position before settlement; the hands remain part of the static lit plate, so this is not evidence of ticking hands or animated volumetric geometry. Warm object light, grain and readable letter edges survive the encode without dark alpha fringe or a luminous light-source blob. The actual clock remains fully visible, unlike the plan prose claiming an edge-cropped clock.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "B01 complete iris window remaining frames",
+      "frames": [
+        {
+          "frame": 24,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000024.png",
+          "sha256": "362e32b1f58fa0161c57570e182da9c44306638f1f8438bd700120539438c285",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 25,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000025.png",
+          "sha256": "714c5c017d782178f60cf5fd30e73b8f202943d54e92b71f5da97af793487fe2",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 26,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000026.png",
+          "sha256": "09e3c58bdca9b2fa6afe2b88df394064fe3b4f8efdde7372d645e9277b105764",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 27,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000027.png",
+          "sha256": "dd10377e720c39ced984cb024877212dbb4d2cf6ede04e9d691927bd4dbe9e46",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 28,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000028.png",
+          "sha256": "3ee88ddc078bf803f6ddc2ac837d473c4f5ea4da62aa01060a0d8e22084f64fc",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 29,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000029.png",
+          "sha256": "ffcd6d0360e1ee4b069b244a28ad11b01a05a1ee6718162093bfe21a79f9569d",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 30,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000030.png",
+          "sha256": "30eb7c6ff274d712996bcc3cb5b931125cf704d6e375a410dc37094da9413a8b",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "Together with already inspected frame23, every frame23–30 of B01 is viewed. The clock contracts toward its hub into a small dim circular remnant at27; an aperture at the same right-side centre opens onto the gear system at28–30. Temporal accumulation leaves three visible concentric mask bands during rapid closure/opening. Those are finite-sample transition edges, not an unexplained flash or light-source blob. Delay fades at24 and is absent25–29; system first appears dim at30, so no false combined phrase is visible. The incoming gear scene is coherent at30.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "S02 native action and read hold",
+      "frames": [
+        {
+          "frame": 34,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000034.png",
+          "sha256": "5f65899e1aacdaf879d8264fdfcf5bb4cb1692a2e57a703337cb2d402f1ed347",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 39,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000039.png",
+          "sha256": "07320f4178f0ab7232f601ce439453cbb782da816489192d5142b2abae3e589b",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 45,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000045.png",
+          "sha256": "856508ddb117d16dd9eb76261c466126a64eb3b5a9f46498bb03b26b15d287da",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "From30 through34 to39 the large brass gear moves lower-left while the two slate components and cream ring spread upper-right along their shaft;39 and45 show the settled exploded relationship. This materially differs from S01's single restrained clock. Exact system copy remains low right and its brass underline visibly extends from34 to39. Three offset gear/ring contours are conspicuous during fast motion at34, then disappear at settlement; this is a disclosed finite temporal-sampling limitation. Settled gear edges, warm lighting and type are intact in the encoded master.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "B02 complete dissolve window remaining frames",
+      "frames": [
+        {
+          "frame": 46,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000046.png",
+          "sha256": "ca4940a7cdc7167aa6639fa477d7c28bd68fd0cb1f4b82290e1696b6f4181834",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 47,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000047.png",
+          "sha256": "03d7c1314ee2c082999955e079dd191d8ac91d5c19f53101896e1bbf45f42646",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 48,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000048.png",
+          "sha256": "3415398ec5117c9f4c2f7c78f53cd78158cd7a1722173325723c5a5f835e23ad",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 49,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000049.png",
+          "sha256": "1822de22aadaefbb5cb6bdded982fe68187f0c17d8e4ea2679d4fd040a73db62",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 50,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000050.png",
+          "sha256": "b3986c4d9cd09b7e02855bc9694c9f1fe61868064c788ce920aff41820ada80e",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 51,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000051.png",
+          "sha256": "ee0fc052926544cf9b4cd2f48a113792c9bc77d1558ba934fa26e429137ce753",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 52,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000052.png",
+          "sha256": "bb690fbdedfdb3bb4ef98e1979540a9d7c4f5fe7787ee7657093f629f1887ea5",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "With frame45 already viewed, every native frame45–52 is inspected. Gear-system opacity progressively falls as the workshop, front note and diagonal card strip become visible. Frame49 is a legible half-overlap of the two scenes, and52 resolves into the workshop. There is no blank flash, rectangular paint loss or unexplained position reset. System copy fades at46 and is absent47–51; Northline first appears at52, with no overlapping false phrase.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "S03 native intake states",
+      "frames": [
+        {
+          "frame": 56,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000056.png",
+          "sha256": "ea0df1b9ec9678b861a5bee13b0e074534bf5c30978b6ca15730c22834484cbf",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 61,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000061.png",
+          "sha256": "153484fdf0dc785e320cffa5ed73e99b0e984157e22a9f6bde00a46b5ddcf431",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 83,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000083.png",
+          "sha256": "5dff6dd15f61060f74ae9e9dcddf664be17d0a60f9e3096211e939237e683ce1",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "The card-bearing slate strip shifts lower-left toward the workshop region between52,56 and61, while the cream/slate/brass building and separate front note retain a different, subtler camera drift;83 preserves the read hold. Northline is exact, large and separated in the upper-right negative space; its underline advances from56 to61 and is absent by83. The strip and cards show finite-sample offset edges during56, then clean settled edges at61. The strip does not literally connect to the front doorway, so the intake relation is illustrative. This organization/location tableau is distinct from the preceding clock and exploded mechanism.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "B03 complete rightward wipe remaining frames",
+      "frames": [
+        {
+          "frame": 84,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000084.png",
+          "sha256": "7c54a8264d08656df0207899da1c450029d608429e3c14b46f99af2736f83b31",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 85,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000085.png",
+          "sha256": "b67700453c894297207fb5d13d4aa31f4ee13153c877ba570a680b448e5a863f",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 86,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000086.png",
+          "sha256": "2144bc9fcd5eb64c767cef8534e75e7c55e80fe908a1444f6f0e3293da05366b",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 87,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000087.png",
+          "sha256": "34cbf2cda61f7f413dc603e7517bc510253d12729aa66d5a2b65276a07e2e2d6",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 88,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000088.png",
+          "sha256": "ce03916a3e097d0fa8e5a880a37608062660933ec4ca6219f05b62f08bd86738",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 89,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000089.png",
+          "sha256": "eceb7d5331520c9ea36b66016da262d407594ffa9ce3c380d3a72c28934cd578",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 90,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000090.png",
+          "sha256": "4cc4196d4e230af4aac8a6e497c2ad0b96a93579a328f994b9c29421f72c162a",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "Together with83, every native B03 frame83–90 is inspected. A vertical reveal travels left-to-right, replacing the workshop/card strip with the seven-desk network and its floating record. Temporal sampling produces visible translucent edge shoulders; at90 a narrow outgoing strip remnant remains at the extreme right within the shutter, while the incoming desk scene is established and is clean by94. There is no unexplained blank flash or detached paint erasure. Northline fades intact at84, is absent85–89, and complete seven/desks copy appears dim at90 without colliding fragments.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "S04 native packet travel and settlement",
+      "frames": [
+        {
+          "frame": 94,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000094.png",
+          "sha256": "014ec045d6204f71baf764e0feb37d1e7dd70bbb10427b60db140243b08fb8ee",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 99,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000099.png",
+          "sha256": "77f86017f5fb40a080207c83f58f8c6706e52d15e5341e1ae2a2ce7744655b60",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "The three observed native action states90,94,99 show the cream order record moving diagonally upward/right above a zigzag route joining exactly seven cream desk islands. At99 the record is settled upper right, with the seven/desks copy separated upper left; seven is underlined. The packet has conspicuous three-position translucent afterimages at94, which disappear at settlement. This explains a multi-handoff network, unlike S03's single workshop intake and unlike S02's mechanical shaft. Native desk, record and type edges remain intact.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "S05 native receiver approach and hold",
+      "frames": [
+        {
+          "frame": 122,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000122.png",
+          "sha256": "32f1b5a20f36ab9550db93b22798cbf46017d49281c39baf8fe906ee9ffdbef9",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 127,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000127.png",
+          "sha256": "0629419808b0b9b46e776329968cc2dc688f20d7670f3eb16c5fc97342ef03e7",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 145,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000145.png",
+          "sha256": "1ac84ff8b82f7f7758bc1d57497966b68d404e6766675298acd0e959d5e0d84d",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "A cream gateway/workbench and brass ramp occupy the right, a slate path approaches from lower left, and a brass packet rises from partly below-frame at122 to a settled position in front of the ramp at127/145. The incoming gold jamb persists along the extreme right as architecture. Workshop is exact and readable at upper left; its underline is complete at145. The packet has finite-sample offset silhouettes during122, but the settled geometry, ramp texture and cream edges remain intact. This is a destination/threshold relationship rather than S03's building-and-intake tableau or S04's seven-stage handoff network; the packet is an illustrative foreground element, not proof of a physical conveyor/support simulation.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "B05 native fade through dark field",
+      "frames": [
+        {
+          "frame": 146,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000146.png",
+          "sha256": "3eb3afd5675dd7af5cc1aeab680caa2bdc343458b208ea0cb54a14b5377920b0",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 147,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000147.png",
+          "sha256": "76184c86eb075cd4d2f7c6426d2f967290eac3597eb7198ae400b4171585e78e",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 148,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000148.png",
+          "sha256": "95c970e8548197dec0e0203aba58df3338fac2d7a90cca5a3ad0f343d971cc21",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 149,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000149.png",
+          "sha256": "32b16d59ca92d0b01cbdd2378fb751a54fbced662057a47d5555608f78cca083",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 150,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000150.png",
+          "sha256": "26c8ac05f64d77578048062401f06df58e6bee396a3338f63a60d563397e42ac",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 151,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000151.png",
+          "sha256": "8446a9dac2efaacd12cf4d49c50c911c06d70bdff89cacb58fea13bd25c0b074",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 152,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000152.png",
+          "sha256": "11ef5f3129b43eaf27a89fcfdfbfd99f591e068ad480bb9abc8ec2a0095d31c9",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "The exact workshop word dims intact at146 and is absent147–151. The outgoing ramp and building progressively darken at147–148;149 is the intended near-dark midpoint with faint outgoing/incoming geometry, rather than a bright edge flash. The incoming folder is visible150, brighter151, and the complete missing word appears dim at152. No isolated paint rectangles or clipped word remnants are visible in these seven native samples. This is a sampled-frame fade check, not a normal-speed playback judgment.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "S06 empty folder close-up",
+      "frames": [
+        {
+          "frame": 156,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000156.png",
+          "sha256": "9d4ff6fc0640d22ba5ed80cd244fbb7a141fbb4efa663bd52b030a4b64efe3a7",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 161,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000161.png",
+          "sha256": "cecc6d5fd24cc0f67355abf7c90c2291945af54111c4a471c5a415e7e3f6faa7",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 167,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000167.png",
+          "sha256": "c2452c5b27810ac5b4d61d4909cab0e95ffbbaffd0cfccfeed4f979040c35d86",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "Compared with152, the slate insert behind the cream folder rises and shifts slightly while the foreground folder stays dominant at left. The large empty slate label/slot remains the visual point; missing is fully readable at right, underlined156/161 and without underline167. No clipped letters or dark fringe on the cream edges is visible. This is a quiet near-frontal document close-up, distinct from the previous workshop threshold, seven-desk network, mechanical gears and clock. The image shows an empty inset panel; it does not establish a literal hole through the folder.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "B06 wipe and S07 settled comparison",
+      "frames": [
+        {
+          "frame": 168,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000168.png",
+          "sha256": "15370d6e173c875cb86997448e8f2c6d2e5c21ea06b3cdf7aa8f1e2dd156987b",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 169,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000169.png",
+          "sha256": "f1687d81e471980bbf343338d7b3e565a6f409053bfec1ffb10a463136f53a42",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 170,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000170.png",
+          "sha256": "2b42e94553f51dae3825432f6186f798de94ca3eb96fad58fdbbdffa07aaa388",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 171,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000171.png",
+          "sha256": "d9ed57007df1d860931f5a79412d3dafd6ff9476dfc306295693d469ed684964",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 172,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000172.png",
+          "sha256": "a0620d79df9389b29ff3d56cc2580e3cc8af8629b1199e9a597ec45e505bed45",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 173,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000173.png",
+          "sha256": "e416c9a81732204ba3c3322398a5cd952b8d2b47f170ca3452ec51ad3d1c3836",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 174,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000174.png",
+          "sha256": "eebc907cf0721d16cede447e5e6b72e2057eb3099fb32283a0106711d2776884",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 179,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000179.png",
+          "sha256": "a64eb5b36160948d73dd3eead04fc2b450bf620a81c5800bea60aa6c71de22a1",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "The exact missing word fades intact at168, is absent169–173, and line appears intact at174. The rightward vertical wipe reveals a long roller bed from the left at169–171; the folder is reduced to a narrow right strip172 and gone from the established conveyor tableau173–174. Three translucent shutter shoulders are visible at the moving wipe edge. No unexplained blank flash occurs. At179 the cream/slate/brass parcel has moved from the left approach pose174 to the brass gate's left edge, with a clean settled outline and readable line at upper left. This near-frontal wide production line is a distinct relationship from the prior folder close-up and the oblique workshop ramp. Detailed contact continuity is independently reviewed by acceptance_audit across all171–196 frames.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "B07 native dissolve",
+      "frames": [
+        {
+          "frame": 193,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000193.png",
+          "sha256": "ec21c554494a4ce250c9b814a5fe92404a3760b874895dcf49344a6e6d22bba6",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 194,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000194.png",
+          "sha256": "22631bd9c6d4243e78e2f09a7a7d02c838fccba3eee8c98fdda4155442adbbaf",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 195,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000195.png",
+          "sha256": "595b9deca0ff4bece4eabda834839cb765d352c6581315509737b64d253d211d",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 196,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000196.png",
+          "sha256": "a6a9490c301016233496607fb7e4ef52419d99378831e5d6139e0896df22669d",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 197,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000197.png",
+          "sha256": "e0765a4a986c8996a477102b41f2a79319d945327c1601c20538244712cab5dd",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 198,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000198.png",
+          "sha256": "b867459dbad826c95de8e1d473ddf7bcbee3ce7893c65f49f473b2f38972a5ea",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 199,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000199.png",
+          "sha256": "06679d6df565e74984e5e3b32d170b994307f966946f990e0b233a25c7ed4662",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 200,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000200.png",
+          "sha256": "488058ae3cc9c54e595d4f163cdd5d4746066e7bd3c2ce156e8de35dc825e118",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "At193 the parcel remains against the gate with line readable and underlined. The exact word dims intact194 and is absent195–199. The roller/gate/parcel field dissolves across195–199 into five layered slate notes whose gold connectors converge left of a cream bound record. At200 the incoming composition is fully established and the complete replaced word appears at upper left. The dissolve is visible as intended full-scene overlap, without an intervening blank field or a reset of the outgoing parcel contact. This is complete native boundary-window inspection, not normal-speed playback.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "S08 converging note stack",
+      "frames": [
+        {
+          "frame": 212,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000212.png",
+          "sha256": "671812ce285ac7f49778ab80568518f057ff21ffb4cccb525c643b44eb85429b",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 225,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000225.png",
+          "sha256": "57dddca0bf5a433fd3e0df181ac9d399dc4e05bf63cbfa6931c4a4b30f808112",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "Five slate notes advance diagonally toward the cream bound record between200,212 and225; the converging gold-line point approaches the lower brass binding loop. Small temporal contour traces are visible on notes and connectors212 but the225 hold is clean. The complete replaced word remains readable, with a short progressing underline212 and no underline225. The exact visible action is collective note-stack translation toward one record, not five separately animated documents physically merging. Compared with S04, this uses one grouped fan-in relationship rather than seven desk islands and a zigzag route; compared with S06 it uses multiple lined notes and a bound record rather than a single empty folder panel.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "S09 shared record and network",
+      "frames": [
+        {
+          "frame": 237,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000237.png",
+          "sha256": "6ae1883e060bb8298a2df56dc2fc9f6df2ec6073711247b6df89ff3458285a72",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 243,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000243.png",
+          "sha256": "659af87b056c638daabfdb9181606621dc9a3aa1b6d9d98b8a6193e36bff0254",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 249,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000249.png",
+          "sha256": "d482f700b2fbf9766fa5328231935fd23ec32746a7f13baf57014395e1b149a1",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 271,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000271.png",
+          "sha256": "158f77f5cbcd4cfbc5ffa12d0e5dcf74e46092a37dc91069587a216b558fcd9e",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "The cream record intentionally repeats the preceding hero while four small slate nodes with cream dots and gold lines replace the five-note stack. The network is dim237 and clear243, then drifts left slightly relative to the record by249/271. Shared record is complete and readable in two lines; record has a gold underline271. The gold rings, raised slate rules and cream edge remain clean. This is a changed one-record network relationship, not a claim that every shot uses a new hero object. Its more open peripheral-node layout differs from both the dense S08 note fan and S04 seven-desk zigzag; it also differs from S06's empty folder close-up. By271 the text approaches about4% left inset but remains fully visible, so this review does not certify a strict5% safe-area rule.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "B09 downward wipe",
+      "frames": [
+        {
+          "frame": 272,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000272.png",
+          "sha256": "1b47df970628da6e6aa0020f627394dc9e7995acebe55192dfbbee59b608ead5",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 273,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000273.png",
+          "sha256": "bcb17430fdb8b8d4dc4b7ef28ac534d89775ad18d79df1f41a05dc299b1c307b",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 274,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000274.png",
+          "sha256": "3d327211453dc5f99da790ad6448c34f7be3ec2c27d99db0c1537d5e50ed24f3",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 275,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000275.png",
+          "sha256": "f6c12a6ced49258e7fb2d372d6c425215f17bd7bb70478c790c38249526cde56",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 276,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000276.png",
+          "sha256": "ca634067a244a4e99ffb54c43a4c9837de7605ebb336d14af3256a2a409c8e93",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 277,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000277.png",
+          "sha256": "16c18c977af7a373e84278e8539038df11749b37eb2efa9e324b6e28ae42aea7",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 278,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000278.png",
+          "sha256": "f8d4166bd3a929c4af596e37ed2edf36ea29e32dedb187a4075014222e4c6f4f",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "The complete shared record phrase and underline fade272 and are absent273–277. A horizontal wipe edge moves downward, replacing the network first at the top273–274, revealing the zigzag route275 and the wide gold direct arrow276–277. Three translucent temporal shoulders are visible at that edge. At278 the incoming arrow/route tableau is established, with the complete Fewer word first appearing and its underline beginning. There is no unexplained bright/blank edge flash, nor broken mixed letter fragments in the inspected native window.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "S10 direct route contrast",
+      "frames": [
+        {
+          "frame": 282,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000282.png",
+          "sha256": "2ff830a2098da0d40230f21540c6a6bbafd1e2f29f17e75e4d592c6aab32ab69",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 287,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000287.png",
+          "sha256": "e2b57e7451cd64a9bb27109faed048adc595864898868afd4beaa136604dc8fc",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 294,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000294.png",
+          "sha256": "ed335651c91285a53602cb66145a90ea7e0eb29a234e59e43134a9416992d690",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "The wide brass arrow stays across the lower frame while the muted slate zigzag route shifts slightly behind it between278,282,287 and294. Fewer is exact and readable at upper right, underlined282 and clear without underline287/294. The arrow's native material grain and cream inset line remain coherent. The actual result contrasts a direct route with a detour in one composition; it does not show the zigzag physically straightening. This is distinct from S04's seven desks, S08's five-note fan and S09's peripheral shared-record network through its large front arrow and horizontal silhouette.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "B10 dissolve and S11 marked hold comparison",
+      "frames": [
+        {
+          "frame": 295,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000295.png",
+          "sha256": "b105b8bc1bdb49983a5105e9b4883d98fd05542088aab493dc2c141d80815a52",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 296,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000296.png",
+          "sha256": "5ea5cef1bbb472f722c0afd0f3786f3ca3ea047076e5b27590c500737f22d9c6",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 297,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000297.png",
+          "sha256": "0b0fb65d53db90af241e75cd10dd2cc33b3c27d89e49dd1b5f124feb186dcff4",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 298,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000298.png",
+          "sha256": "a5b90d97252059be51dfe180fda0e06bdc57f51f5e956fa90c7abf48f1f2a861",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 299,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000299.png",
+          "sha256": "119477410e01309854bbed394efc4ab239dac2411ad178fdade6bdd299b7e782",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 300,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000300.png",
+          "sha256": "559f7a24f8aad2934ebb7207740ec281b24bbefd315adb0a19771db140325d01",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 301,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000301.png",
+          "sha256": "9dd02391709f0301370866c71831ed259e33fb4030af1c28f1a813211514b07f",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 309,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000309.png",
+          "sha256": "09ef6fa904e901b883d54003877d0079c4c60624d70601063ac1170dfa96da45",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "Fewer fades as a complete word295 and is absent296–300. The arrow/zigzag field progressively dissolves into a large cream-and-brass stamp over a cream card296–300. At301 the stamp/card composition is established and the complete ownership word appears at upper left. No blank transition field or isolated paint loss is visible. At309 the settled stamp is raised above a clear gold circle/check mark on the card; exact ownership and its advancing underline remain readable. Compared with S07's horizontal parcel-to-gate action, this is vertical pressure followed by a visible new mark; compared with S06/S08/S09, the card is a wide receiving surface rather than a folder or bound document. The full298–321 contact sequence is independently reviewed by acceptance_audit.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "B11 rightward wipe",
+      "frames": [
+        {
+          "frame": 318,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000318.png",
+          "sha256": "9ad8ec8aa6aff72574439332b786f539bfc180945d4f4c74f00395c8c1e0aece",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 319,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000319.png",
+          "sha256": "e8d7f250a9dd15c47da01a356f4e93835987191f9229a7bc3b4156f255be1d7b",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 320,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000320.png",
+          "sha256": "2bc49d38aa6048471b361d58e7aa571619b6cb51ce689b7ccb9d274874e56215",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 321,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000321.png",
+          "sha256": "c883366f7d10ada28b5c5b3eebcdcb2ff9c18776e289f3e9585316bb2db6f7d4",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 322,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000322.png",
+          "sha256": "eadc9eca3c5c86c6ab626a5b8b8c56682491733b029e12d3fb7439fa09fe9c94",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 323,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000323.png",
+          "sha256": "96cd594ad7bcc29c67baa318928e85eaa6f9f64466eb4019043a4c8e48ee4ef2",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 324,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000324.png",
+          "sha256": "85a2495501845da2303665b894fb972e120ddc8954bae5ffda24f53e0cd51854",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 325,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000325.png",
+          "sha256": "e558aee77d3b7d1eaaa4ca3e363332fd78a9ca1dc2f508673c192ca0ca15036b",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "At318 the settled stamp/check card and ownership are readable; ownership fades intact319 and is absent320–324. A rightward wipe begins across the quiet left field320–321, then reveals a brass gear/note and diagonal belt322–323 while removing the stamp/card. At324 a right-side card strip remains within the moving edge; at325 the cream arch and incoming belt composition are established and the complete moving word appears. Three translucent temporal shoulders are visible at the moving wipe edge, with no unexplained blank or bright flash. The gold check remains stable until removed by the wipe.",
+      "scope": "native_sampled_frames"
+    },
+    {
+      "reviewer": "acceptance_verifier",
+      "label": "S12 parcel enters arch",
+      "frames": [
+        {
+          "frame": 330,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000330.png",
+          "sha256": "b4c5bcbf11db397893650828093a7f5607de081372948ac1a39adc0136279bee",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "frame": 336,
+          "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/frames/frame_000336.png",
+          "sha256": "4e292aef3e1cf3322252cca5ee0f2f593c21a324065131d6c0e12398e8378626",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "observation": "Compared with325, the brass note/parcel travels diagonally toward the cream arch at330 and is held inside its opening at336. The330 fast travel has conspicuous separated translucent note positions;336 is clean and settled. Moving remains complete, with the underline advancing330 and complete336. The cream arch, foreground gear and slate belt remain visually distinct. The gear does not visibly rotate in these selected poses. Compared with S03's oblique building/intake and S05's box-shaped workshop/ramp, this uses a tall front arch and a visible parcel inside its opening; it also changes the stopped S07 line into a destination/open passage. These samples substantiate distinct action poses and composition, not normal-speed smoothness.",
+      "scope": "native_sampled_frames"
+    }
+  ],
+  "extraction_index_sha256": "cd8ab4c8b64ca9750e33301ab89c09ceb69ebd3e0314c660dd4a5bd6de831c95",
+  "completed_utc": "2026-12-06T21:40:11.688935+00:00",
+  "decision_scope": "Manual distinctness/action-state and transition/copy observations over explicitly inspected native frames. Passing these observations is not an overall Documentary Grade quality pass.",
+  "overall_quality_pass": null,
+  "contributor_reports": [
+    {
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a-contact-review.json",
+      "sha256": "d117ffc1f161bdb2b7ec68e936e89f3a5266ab7218b6e15dde6b024e4a63ab45"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a-section15-boundary-review.json",
+      "sha256": "38d1f8f39da7020bd8e95ecb22b1758875f496d67f1944a5a74a7ebc5eb913c3"
+    }
+  ],
+  "coverage": {
+    "native_dimensions": [
+      1920,
+      1080
+    ],
+    "extracted_frames": 140,
+    "team_native_unique_frames_observed": 140,
+    "acceptance_verifier_native_frames": [
+      3,
+      7,
+      12,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      34,
+      39,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      56,
+      61,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      94,
+      99,
+      122,
+      127,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      156,
+      161,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      179,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      212,
+      225,
+      237,
+      243,
+      249,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      282,
+      287,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      309,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      330,
+      336
+    ],
+    "acceptance_audit_native_frames": [
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321
+    ],
+    "section15_design_native_frames": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      232,
+      233,
+      234,
+      235
+    ],
+    "all_native_observed_frame_ids": [
+      3,
+      7,
+      12,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      34,
+      39,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      56,
+      61,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      94,
+      99,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      122,
+      127,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      151,
+      152,
+      156,
+      161,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178,
+      179,
+      180,
+      181,
+      182,
+      183,
+      184,
+      185,
+      186,
+      187,
+      188,
+      189,
+      190,
+      191,
+      192,
+      193,
+      194,
+      195,
+      196,
+      197,
+      198,
+      199,
+      200,
+      212,
+      225,
+      232,
+      233,
+      234,
+      235,
+      237,
+      243,
+      249,
+      271,
+      272,
+      273,
+      274,
+      275,
+      276,
+      277,
+      278,
+      282,
+      287,
+      294,
+      295,
+      296,
+      297,
+      298,
+      299,
+      300,
+      301,
+      302,
+      303,
+      304,
+      305,
+      306,
+      307,
+      308,
+      309,
+      310,
+      311,
+      312,
+      313,
+      314,
+      315,
+      316,
+      317,
+      318,
+      319,
+      320,
+      321,
+      322,
+      323,
+      324,
+      325,
+      330,
+      336
+    ],
+    "overlap_between_reviewers_is_not_double_counted": true
+  },
+  "comparative_overview": {
+    "reviewer": "acceptance_verifier",
+    "sheets": [
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/sheets/shots/shot_samples_00001.jpg",
+        "sha256": "74d5e830f80a0bc3357934f6050699da458ac503b494d3187d8cbda549ead3e1",
+        "kind": "shot_samples",
+        "width": 864,
+        "height": 756,
+        "method": "Actually viewed through tools.view_image after all assigned native views. This is a downscaled comparative overview, not native-frame evidence."
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/sheets/shots/shot_samples_00005.jpg",
+        "sha256": "74706d959182974bf722f7c42e1f9e885ea16aeeda4729b0f65773308d32b481",
+        "kind": "shot_samples",
+        "width": 1080,
+        "height": 756,
+        "method": "Actually viewed through tools.view_image after all assigned native views. This is a downscaled comparative overview, not native-frame evidence."
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/sheets/shots/shot_samples_00009.jpg",
+        "sha256": "c92e10595b6f4019f8146763e377e79310bd5efce8a2ed34490e1cf13d94b399",
+        "kind": "shot_samples",
+        "width": 1080,
+        "height": 756,
+        "method": "Actually viewed through tools.view_image after all assigned native views. This is a downscaled comparative overview, not native-frame evidence."
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/evidence/sheets/overview/overview_00001.jpg",
+        "sha256": "6b9a91eb6e45d3fa4e58b585deb813f24dcf6dc0d2cb95e4a7e30645c89381ac",
+        "kind": "global_overview",
+        "width": 1080,
+        "height": 579,
+        "method": "Actually viewed through tools.view_image after all assigned native views. This is a downscaled comparative overview, not native-frame evidence."
+      }
+    ],
+    "observation": "All twelve key compositions and three shot-sample sheets were visually compared. The cream/brass/slate palette is consistent while hero silhouette, axis, position and relationship vary: clock, exploded gears, intake building, seven desks, ramp destination, empty folder, stop gate, note fan-in, shared network, direct route, stamp consequence and open arch. S08/S09 intentionally repeat the bound record for a match cut. Architecture, document, route and gear motifs recur with distinct relationships. All exact headline words remain readable in the approximately200px-wide sample cells; this static small-scale check does not certify temporal readability."
+  },
+  "triage_warnings": {
+    "source": {
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/review/triage.json",
+      "sha256": "ee3ca5aae5f2259ca40bda35a5c0d81295ed928c665953219d9ba44bf9dbc02a"
+    },
+    "text_contrast": {
+      "status": "retained_unresolved",
+      "warnings": [
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S01",
+          "frame": 12,
+          "ratio": 2.670406723157915,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S02",
+          "frame": 38,
+          "ratio": 1.0144381526120532,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S03",
+          "frame": 68,
+          "ratio": 1.984443007463457,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S04",
+          "frame": 101,
+          "ratio": 2.257204800771734,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S05",
+          "frame": 132,
+          "ratio": 1.1386139734259015,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S06",
+          "frame": 160,
+          "ratio": 1.086687388800845,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S07",
+          "frame": 184,
+          "ratio": 1.9434700099300237,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S08",
+          "frame": 216,
+          "ratio": 2.1985771978923854,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S09",
+          "frame": 253,
+          "ratio": 1.0727751787467557,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S10",
+          "frame": 286,
+          "ratio": 2.218901344495436,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S11",
+          "frame": 310,
+          "ratio": 1.0465567206968287,
+          "threshold": 3.0
+        },
+        {
+          "code": "text_contrast",
+          "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+          "id": "type-S12",
+          "frame": 337,
+          "ratio": 1.1269713827646584,
+          "threshold": 3.0
+        }
+      ]
+    },
+    "near_flat_area": {
+      "status": "retained_with_manual_context",
+      "warnings": [
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S01",
+          "fraction": 0.7952034750800183
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S02",
+          "fraction": 0.7677441077441077
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S03",
+          "fraction": 0.7746556205328133
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S04",
+          "fraction": 0.7758597883597884
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S05",
+          "fraction": 0.7000000000000001
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S06",
+          "fraction": 0.8481257014590349
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S07",
+          "fraction": 0.785792972459639
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S08",
+          "fraction": 0.7360360360360362
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S09",
+          "fraction": 0.7749442938873835
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S10",
+          "fraction": 0.7994578636607621
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S11",
+          "fraction": 0.8069393004115226
+        },
+        {
+          "code": "near_flat_area",
+          "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+          "shot_id": "S12",
+          "fraction": 0.8037494284407862
+        }
+      ]
+    }
+  },
+  "known_limitations": [
+    "No continuous normal-speed film playback or audio listening was performed. Editing rhythm, sound-design quality, speech intelligibility and vocal performance remain unverified; numeric signal tests do not replace listening.",
+    "Fast movement has visibly separated three-sample contours (notably34,94,122,330); moving wipe/iris masks show finite temporal shoulders/bands. Camera and Finishing are scored3, below the target4, because the demonstration uses a bounded three-subframe shutter for reproducible native rendering. Normal-speed severity is unverified.",
+    "All12 annotated text-contrast warnings remain unresolved, with local ratios1.014438–2.670407 below the declared large-text threshold3. Native and small-sheet copy is readable in the inspected examples, but this does not invalidate measured warnings. Mask correspondence may merit investigation; no false-positive conclusion is claimed. Typography is scored3.",
+    "All12 near-flat-area warnings are retained (fractions0.700000–0.848126). The inspected frames contain purposeful negative space, distinct heroes and supporting geometry; a scalar near-flat fraction does not establish absent design. No automated visual-quality pass is inferred.",
+    "Tier A uses Blender-rendered static lit plates within a moving2.5D composition. Clock hands and the final supporting gear do not visibly animate independently in the inspected poses; this is not a fully animated volumetric film.",
+    "Some authored descriptive prose is more literal than the actual pictures: S01 clock is fully visible rather than edge-cropped; S03/S05 path/parcel relationships are illustrative; S06 is an empty inset panel; S08 translates a note group rather than individually merging documents; S10 contrasts routes rather than physically straightening the zigzag. Literal results are recorded in shot observations.",
+    "Copy remains unclipped in inspected frames, but workshop145, shared record271 and ownership318 approach about4% left inset. This review does not certify a strict5% safe area or platform overlay fit.",
+    "The bundled Flite synthetic voice and original procedural music/SFX are disclosed demonstrations with limited performance nuance. They were not listened to in this review and are not scored."
+  ]
+}

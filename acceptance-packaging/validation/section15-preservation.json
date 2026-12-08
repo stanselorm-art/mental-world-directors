@@ -1,0 +1,42 @@
+{
+  "schema": "mental-world-restorable-evidence-preservation/1",
+  "status": "verified",
+  "original_validation_commit": "72e88b2777373d5c1731a55003696f3f217a97f5",
+  "original_tree": "7141c0a8819f0c099be2b934c4ab109c6cb1df2b",
+  "original_nonwrapper_tree_entries_unchanged": true,
+  "only_original_paths_removed_from_git": [
+    "examples/documentary-grade-demo/acceptance/tier-a/film.mp4",
+    "examples/documentary-grade-demo/acceptance/tier-b/film.mp4"
+  ],
+  "only_original_paths_modified": [
+    ".gitignore",
+    "examples/documentary-grade-demo/acceptance/README.md",
+    "examples/documentary-grade-demo/acceptance/SECTION14_ACCEPTANCE.md",
+    "examples/documentary-grade-demo/acceptance/SECTION15_ACCEPTANCE.md"
+  ],
+  "all_new_paths_confined_to": "acceptance-packaging/",
+  "immutable_manifests": [
+    {
+      "path": "examples/documentary-grade-demo/acceptance/section14-artifacts.json",
+      "sha256": "67429c25f0cfc4117caf5cd60f69bd41ce7df920743cf3fe6002bab6e104298a",
+      "artifacts_verified": 322
+    },
+    {
+      "path": "examples/documentary-grade-demo/acceptance/section15/section15-artifacts.json",
+      "sha256": "6fd0a8179a96ffa33438a34fdb685a1edeaef5675541ba8760968d41e9f0836b",
+      "artifacts_verified": 87
+    },
+    {
+      "path": "examples/documentary-grade-demo/acceptance/tests-section15/test-artifacts.json",
+      "sha256": "455e06e1d64bc1dd195d71a1e676cc3685c89f26da0a431f5806942289f613bb",
+      "artifacts_verified": 23
+    }
+  ],
+  "section15_integration_sha256": "fbd982d39e0142cfd50c7a67552ee0ff29ca2a380d572ff446b3bff99f6bc6ea",
+  "regression_source_files": 139,
+  "source_records_equal_original_test_snapshot": true,
+  "source_digest": "7abd71fdb10038137461d48d44c6b3544cf55207845cac5cc336736aabf91cf4",
+  "original_branch_head_unchanged": "72e88b2777373d5c1731a55003696f3f217a97f5",
+  "original_worktree_clean": true,
+  "scope": "The exact original 529-test plus2metadata evidence is retained, not rerun. All139 recorded code/reference/test/input source bytes match. Packaging-only restoration has11 separate passing checks. Full-movie manifest entries verify after local restore, and no immutable evidence manifest or integration claim was changed."
+}

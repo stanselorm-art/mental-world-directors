@@ -1,0 +1,7 @@
+{
+  "schema": "documentary-test-publication/1",
+  "tested_local_commit": "dfe07ffca8db5b6626751f00eae64bcdb89ea4c3",
+  "published_commit": "7acb10b3aca911a5450c97e1d873daaa187a6312",
+  "identical_tree": "48b29ecd54f90464ed06cb416d0d80653ffc44be",
+  "scope": "Exact source tree preserved; only commit metadata and parent identifiers differ."
+}

@@ -4,6 +4,8 @@
 
 A flyer expresses one complete thought in one frame. A campaign can contain several concepts, several adaptations of one concept, or both. Declare which outputs are which. Static work has no narration, BPM, shot-count or transition-timeline requirement.
 
+Record the authorized `style_mode` for the brief and outputs. `mental_world` keeps the inanimate default; explicitly selected `documentary` may use authentic rights-cleared person images with truthful context under `style-modes.md`. Changing the mode or replacing a portrait is not, by itself, a new concept. Both modes preserve the three layers and approved branding.
+
 When the user asks for different concepts, each concept must have both a distinct visual proposition and a deliberately different composition. Different filenames, concept IDs or text strings do not establish variety. Preserve the approved brand instead of changing its palette, typography or world to manufacture differences.
 
 ## What counts
@@ -25,7 +27,7 @@ For each output, record:
 - `output_id`, `concept_id`, and `adaptation_of` when applicable.
 - Exact message, audience and intended action.
 - Selected journey moment and one-sentence visual proposition.
-- Inanimate hero, its role, and the meaningful relationship or frozen mechanism.
+- Inanimate hero in `mental_world`, or a permitted source-supported subject in explicit `documentary` mode; its role and meaningful relationship or frozen mechanism. Keep documentary source/rights/context and disclosure records with the concept.
 - Background world, active midground and foreground message.
 - Focal anchor, supporting masses, negative space, depth and headline-to-action reading path.
 - Approved brand anchors carried throughout the set.
@@ -53,6 +55,8 @@ Record which outputs were inspected, which pair was most similar, what was chang
 ## Animated derivatives
 
 Use Mental World Motion Director (`direct-mental-world-motion`) for an animated flyer, film or sequence. Supply the approved brand/world, layered source, exact copy and concept/adaptation record. A poster can provide a style frame; it does not supply a complete shot plan.
+
+Carry the authorized `style_mode` and all person-source, rights, context and reconstruction-label records into that handoff. An adaptation does not create new permission to fabricate a person's appearance or action.
 
 Carry any explicit fresh-elements constraint into the motion brief. Use the director's current contact-before-consequence, native-label handoff and exact final-export review requirements. A strong still cannot establish a successful animation or authorize recycling finished compositions.
 

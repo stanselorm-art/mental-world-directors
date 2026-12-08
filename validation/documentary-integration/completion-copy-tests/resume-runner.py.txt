@@ -1,0 +1,75 @@
+from pathlib import Path
+from datetime import datetime,timezone
+import hashlib,importlib.util,json,subprocess,sys,time
+repo=Path('/workspace/scratch/88533087315f/mental-world-directors-copy-fixes')
+out=repo/'validation/documentary-integration/completion-copy-tests'
+runner_path=Path('/workspace/scratch/8348ad39a651/run_completion_regressions.py')
+spec=importlib.util.spec_from_file_location('matrix_runner',runner_path)
+runner=importlib.util.module_from_spec(spec);sys.modules['matrix_runner']=runner;spec.loader.exec_module(runner)
+expected='6c2555640142c5df46ec0be8c3a8cd26a9cd7d7f'
+summary=json.loads((out/'summary.json').read_text())
+before=json.loads((out/'sources-before.json').read_text())
+assert summary['tested_commit']==expected==runner.git(repo,'rev-parse','HEAD')
+assert not subprocess.run(['git','-C',str(repo),'diff','--quiet','HEAD','--']).returncode
+current=runner.source_inventory(repo)
+assert not runner.source_changes(before,current),'Sources changed since the nine completed groups'
+specs=runner.commands(summary['python'],Path(summary['metadata_validator']))
+completed={r['name']:r for r in summary['results']}
+assert set(completed)=={name for name,_,_ in specs if name!='motion-unittest'}
+for name,kind,command in specs:
+    if name=='motion-unittest':continue
+    row=completed[name]
+    assert row['passed'] and row['command']==command
+    for role in ['stdout','stderr']:
+        assert runner.sha256(out/row[role])==row[role+'_sha256'],name
+    recounted=runner.counts(kind,(out/row['stdout']).read_text(),(out/row['stderr']).read_text())
+    for k in ['unittest_count','custom_check_count','skipped','failures','errors','expected_failures','unexpected_successes','count_evidence_valid']:
+        assert recounted[k]==row[k],(name,k)
+archive=Path('/workspace/scratch/88533087315f/documentary-final/evidence/interrupted-motion-tests-6c255564')
+archive.mkdir(exist_ok=False)
+archived=[]
+for name in ['motion-unittest.stdout.log','motion-unittest.stderr.log']:
+    p=out/name;sha=runner.sha256(p);size=p.stat().st_size;p.rename(archive/name)
+    assert runner.sha256(archive/name)==sha
+    archived.append({'path':str(archive/name),'sha256':sha,'bytes':size})
+assert not (out/'motion-unittest.result.json').exists()
+start=time.monotonic()
+resume={'schema':'documentary-matrix-resumption/1','resumed_at_utc':runner.utc_now(),
+        'reason':'The agent turn was interrupted and process session67474 no longer exists; its unfinished motion log has no unittest summary. Nine successful groups are retained and reverified. Only the incomplete motion group is rerun.',
+        'preserved_initial_summary_sha256':runner.sha256(out/'summary.json'),
+        'retained_successful_groups':sorted(completed),'repeated_incomplete_group':'motion-unittest',
+        'interrupted_logs':archived,'source_inventory_at_resume':current['inventory_sha256'],
+        'sources_unchanged_from_initial_before':True,'maximum_suite_concurrency_across_attempts':2,
+        'status':'running'}
+(out/'resume-initial-summary.json').write_bytes((out/'summary.json').read_bytes())
+runner.write_json(out/'resume-record.json',resume)
+row=runner.run_group(repo,out,next(s for s in specs if s[0]=='motion-unittest'),5400)
+completed[row['name']]=row
+after=runner.source_inventory(repo);runner.write_json(out/'sources-after.json',after)
+changes=runner.source_changes(before,after);head=runner.git(repo,'rev-parse','HEAD')
+dirty=subprocess.run(['git','-C',str(repo),'diff','--quiet','HEAD','--']).returncode!=0
+results=[completed[name] for name,_,_ in specs]
+totals={key:sum((r.get(key) or 0) for r in results) for key in ['unittest_count','custom_check_count','skipped','metadata_checks','failures','errors','expected_failures','unexpected_successes']}
+totals['reported_test_and_check_count']=totals['unittest_count']+totals['custom_check_count']
+totals['non_skipped_test_and_check_count']=totals['reported_test_and_check_count']-totals['skipped']
+passed=len(results)==10 and all(r['passed'] for r in results) and not changes and head==expected and not dirty
+resume.update(status='complete',finished_at_utc=runner.utc_now(),resumed_wall_seconds=round(time.monotonic()-start,3),passed=passed)
+runner.write_json(out/'resume-record.json',resume)
+summary.update(status='complete',passed=passed,results=results,finished_at_utc=runner.utc_now(),
+    totals=totals,source_inventory_after='sources-after.json',source_inventory_after_sha256=runner.sha256(out/'sources-after.json'),
+    source_changes_during_test=changes,head_after=head,tracked_worktree_changed=dirty,
+    resumption='resume-record.json',resumption_sha256=runner.sha256(out/'resume-record.json'),
+    wall_seconds=round((datetime.now(timezone.utc)-datetime.fromisoformat(summary['started_at_utc'])).total_seconds(),3),
+    wall_time_scope='Elapsed clock time from the original run start through completion, including the interruption and resumed motion-suite execution.')
+runner.write_json(out/'summary.json',summary)
+table='\n'.join(f"| {r['name']} | {'PASS' if r['passed'] else 'FAIL'} | {r['unittest_count'] or r['custom_check_count'] or 'metadata'} | {r['skipped']} | {r['seconds']:.3f} |" for r in results)
+(out/'README.md').write_text('# Final completion regression matrix\n\n'
+ +f"Frozen source commit: `{expected}`. Overall result: **{'PASS' if passed else 'FAIL'}**.\n\n"
+ +f"{totals['unittest_count']} unittest cases and {totals['custom_check_count']} custom checks; {totals['skipped']} skipped, plus {totals['metadata_checks']} metadata validations.\n\n"
+ +'| Group | Result | Actual cases/checks | Skipped | Seconds |\n| --- | --- | ---: | ---: | ---: |\n'+table+'\n\n'
+ +'The initial process was interrupted after nine groups completed. Their original successful logs and result records were retained and independently rehashed/recounted. The incomplete motion group was rerun in full; its interrupted logs are preserved outside the repository with exact hashes in resume-record.json. No result or count was invented from partial output.\n\n'
+ +f"Before/resume/after inventories verify the same {before['count']} tracked Python/Node/schema files. Changed sources: {len(changes)}. HEAD unchanged: {head==expected}. Tracked worktree changed: {dirty}. At most two test suites ran concurrently; the resumed motion suite ran alone.\n\n"
+ +'Raw stdout/stderr and result JSON are retained. Counts come from actual process summaries. Metadata validations are separate from the test/check total. Runtime implementation checks do not establish visual, listening or overall Documentary Grade acceptance.\n')
+print(json.dumps({'event':'resumed-matrix-complete','passed':passed,'totals':totals,'source_count':before['count'],'source_changes':len(changes),'output':str(out)},indent=2),flush=True)
+raise SystemExit(0 if passed else 1)
+

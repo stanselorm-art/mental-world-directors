@@ -1,0 +1,16 @@
+{
+  "status": "valid",
+  "stage": "final",
+  "scope": "Supplied literal observations, complete selected native-frame coverage and unchanged final gate",
+  "shot_count": 50,
+  "declared_all_prior_pairs": 1225,
+  "boundary_count": 49,
+  "recorded_review_scopes": [
+    "sampled_frames"
+  ],
+  "errors": [],
+  "visual_quality": "not_certified",
+  "limit": "No rendered-image similarity detector or aesthetic judge is implemented. Declarations and file/hash links cannot prove that the render implements them. Inspect actual images and motion; sampled frames do not establish continuous playback quality.",
+  "movie_sha256": "8337a84ceb82058a6ec6519e28a68e6ab91ba780b4d064be08115aa6dc09e845",
+  "source_inventory_count": 209
+}

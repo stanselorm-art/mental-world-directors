@@ -1,0 +1,221 @@
+{
+  "schema": "documentary-demo-audio-replay/1",
+  "status": "actual_pcm_reconstruction_passed",
+  "sample_count": 2888000,
+  "sample_rate": 48000,
+  "stems": {
+    "voice": {
+      "format_tag": 1,
+      "channels": 2,
+      "sample_rate": 48000,
+      "bits_per_sample": 24,
+      "block_align": 6,
+      "data_offset": 138,
+      "data_bytes": 17328000,
+      "sample_count": 2888000,
+      "duration_seconds": 60.166666666666664,
+      "peak_linear": 0.3412212133407593,
+      "rms_linear": 0.07335750372210288,
+      "pcm_sha256": "17d1888f1937ac11503d862d8b4919f10d58c793f0b7192bc831dfadf3412541",
+      "sha256": "4ac89b5442a1d6dd9fc4c412109aa7c00de567761b361c8c6cd34af33138c0a9",
+      "payload_verified": true,
+      "measurement": "full RIFF/RF64 sample payload"
+    },
+    "music": {
+      "format_tag": 1,
+      "channels": 2,
+      "sample_rate": 48000,
+      "bits_per_sample": 24,
+      "block_align": 6,
+      "data_offset": 138,
+      "data_bytes": 17328000,
+      "sample_count": 2888000,
+      "duration_seconds": 60.166666666666664,
+      "peak_linear": 0.048798203468322754,
+      "rms_linear": 0.004112991196934511,
+      "pcm_sha256": "84d6c2d1489f4eec532159cf37ea024699096fce70fe77e31f6c352b432a2989",
+      "sha256": "1f539a6f9874d1ed9e961f0c48db1fb5ac445277430389ecb99102baf64158ce",
+      "payload_verified": true,
+      "measurement": "full RIFF/RF64 sample payload"
+    },
+    "sfx": {
+      "format_tag": 1,
+      "channels": 2,
+      "sample_rate": 48000,
+      "bits_per_sample": 24,
+      "block_align": 6,
+      "data_offset": 138,
+      "data_bytes": 17328000,
+      "sample_count": 2888000,
+      "duration_seconds": 60.166666666666664,
+      "peak_linear": 0.022557854652404785,
+      "rms_linear": 0.0009682786970942011,
+      "pcm_sha256": "ab7d53e7529ba75cbb2ad9ac5df6063a95100b84eb320b92fd631b6fa30aaa1e",
+      "sha256": "dacdb13759c17a291b0a93fa9563d0bfa0702f065d462d32f6f18f1418bb4a14",
+      "payload_verified": true,
+      "measurement": "full RIFF/RF64 sample payload"
+    },
+    "ambience": {
+      "format_tag": 1,
+      "channels": 2,
+      "sample_rate": 48000,
+      "bits_per_sample": 24,
+      "block_align": 6,
+      "data_offset": 138,
+      "data_bytes": 17328000,
+      "sample_count": 2888000,
+      "duration_seconds": 60.166666666666664,
+      "peak_linear": 0.007647871971130371,
+      "rms_linear": 0.001495028384369128,
+      "pcm_sha256": "b56bcf43cd5e329c480ff83e849775f1831c72350e785adf75bad482c4241254",
+      "sha256": "ba8f898be09aa9a63a77b11052778da5daa65bca2e074083b99955d8b42f8019",
+      "payload_verified": true,
+      "measurement": "full RIFF/RF64 sample payload"
+    }
+  },
+  "premaster": {
+    "format_tag": 3,
+    "channels": 2,
+    "sample_rate": 48000,
+    "bits_per_sample": 32,
+    "block_align": 8,
+    "data_offset": 128,
+    "data_bytes": 23104000,
+    "sample_count": 2888000,
+    "duration_seconds": 60.166666666666664,
+    "peak_linear": 0.34398341178894043,
+    "rms_linear": 0.07350244860208324,
+    "pcm_sha256": "69d3fda938623a84d5c90db82933573e18b2833c158b99919b74de1d991a47c0",
+    "sha256": "c0b26f3554061c9fdf17591338a2957a8f207bc456011380fba43f22d3eb50fc",
+    "payload_verified": true,
+    "measurement": "full RIFF/RF64 sample payload"
+  },
+  "master": {
+    "format_tag": 1,
+    "channels": 2,
+    "sample_rate": 48000,
+    "bits_per_sample": 24,
+    "block_align": 6,
+    "data_offset": 138,
+    "data_bytes": 17328000,
+    "sample_count": 2888000,
+    "duration_seconds": 60.166666666666664,
+    "peak_linear": 0.7303608655929565,
+    "rms_linear": 0.1560636670554377,
+    "pcm_sha256": "fb0976f3d23fe0b8a10c3722066bb935e2e7de0df7468b58d5c5e37edc99bc8d",
+    "sha256": "430ab89657f0912d539b18dd128632c25748b11c6624ae41865bbcba635a651b",
+    "payload_verified": true,
+    "measurement": "full RIFF/RF64 sample payload"
+  },
+  "reconstruction": {
+    "performed": true,
+    "premaster_pcm_bit_exact": true,
+    "master_pcm_bit_exact": true,
+    "premaster_pcm_sha256": "69d3fda938623a84d5c90db82933573e18b2833c158b99919b74de1d991a47c0",
+    "master_pcm_sha256": "fb0976f3d23fe0b8a10c3722066bb935e2e7de0df7468b58d5c5e37edc99bc8d",
+    "sum_filter": "[0:a:0][1:a:0][2:a:0][3:a:0]amix=inputs=4:duration=longest:dropout_transition=0:normalize=0[out]",
+    "master_filter": "loudnorm=I=-14:LRA=11:TP=-1.000:measured_I=-20.54:measured_LRA=1.20:measured_TP=-9.25:measured_thresh=-30.54:offset=0.06:linear=true:dual_mono=false:print_format=json,aresample=48000,apad=whole_len=2888000,atrim=end_sample=2888000,asetpts=N/SR/TB",
+    "meaning": "Four processed stems reproduce the premaster. Applying the recorded two-pass mastering graph reproduces the PCM master. Raw stems do not sum to the normalized master."
+  },
+  "sources": [
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/mix_report.json",
+      "sha256": "5a196c5bdb734d7412f455f1030d40f30fc9fa95f21b5890c2a67b12ffb41ec8",
+      "size_bytes": 33642
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/voice.wav",
+      "sha256": "4ac89b5442a1d6dd9fc4c412109aa7c00de567761b361c8c6cd34af33138c0a9",
+      "size_bytes": 17328138
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/music.wav",
+      "sha256": "1f539a6f9874d1ed9e961f0c48db1fb5ac445277430389ecb99102baf64158ce",
+      "size_bytes": 17328138
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/sfx.wav",
+      "sha256": "dacdb13759c17a291b0a93fa9563d0bfa0702f065d462d32f6f18f1418bb4a14",
+      "size_bytes": 17328138
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/ambience.wav",
+      "sha256": "ba8f898be09aa9a63a77b11052778da5daa65bca2e074083b99955d8b42f8019",
+      "size_bytes": 17328138
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/mix_premaster.wav",
+      "sha256": "c0b26f3554061c9fdf17591338a2957a8f207bc456011380fba43f22d3eb50fc",
+      "size_bytes": 23104128
+    },
+    {
+      "path": "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/mix_master.wav",
+      "sha256": "430ab89657f0912d539b18dd128632c25748b11c6624ae41865bbcba635a651b",
+      "size_bytes": 17328138
+    }
+  ],
+  "commands": [
+    {
+      "argv": [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-nostats",
+        "-n",
+        "-xerror",
+        "-i",
+        "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/voice.wav",
+        "-i",
+        "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/music.wav",
+        "-i",
+        "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/sfx.wav",
+        "-i",
+        "/workspace/scratch/88533087315f/documentary-final/projects/northvale-tier-a-final/pipeline-work/sound/6008966b3fdfec608812/attempt-v_jh0l36/sound/mix/ambience.wav",
+        "-filter_complex",
+        "[0:a:0][1:a:0][2:a:0][3:a:0]amix=inputs=4:duration=longest:dropout_transition=0:normalize=0[out]",
+        "-map",
+        "[out]",
+        "-ar",
+        "48000",
+        "-ac",
+        "2",
+        "-c:a",
+        "pcm_f32le",
+        "-rf64",
+        "auto",
+        "work/reconstructed_premaster.wav"
+      ],
+      "cwd": "output_directory",
+      "log": "logs/000_sum_stems.log",
+      "returncode": 0
+    },
+    {
+      "argv": [
+        "/usr/bin/ffmpeg",
+        "-hide_banner",
+        "-nostdin",
+        "-nostats",
+        "-n",
+        "-xerror",
+        "-i",
+        "work/reconstructed_premaster.wav",
+        "-af",
+        "loudnorm=I=-14:LRA=11:TP=-1.000:measured_I=-20.54:measured_LRA=1.20:measured_TP=-9.25:measured_thresh=-30.54:offset=0.06:linear=true:dual_mono=false:print_format=json,aresample=48000,apad=whole_len=2888000,atrim=end_sample=2888000,asetpts=N/SR/TB",
+        "-ar",
+        "48000",
+        "-ac",
+        "2",
+        "-c:a",
+        "pcm_s24le",
+        "-rf64",
+        "auto",
+        "work/reconstructed_master.wav"
+      ],
+      "cwd": "output_directory",
+      "log": "logs/001_reconstruct_master.log",
+      "returncode": 0
+    }
+  ],
+  "listening_review": "not_performed",
+  "scope": "Four processed stems reproduce the premaster. Applying the recorded two-pass mastering graph reproduces the PCM master. Raw stems do not sum to the normalized master."
+}

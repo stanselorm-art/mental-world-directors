@@ -1,0 +1,35 @@
+{
+  "name": "offline-harness",
+  "tests_run": 4,
+  "passed": 4,
+  "skipped": [],
+  "failures": [],
+  "errors": [],
+  "expected_failures": [],
+  "unexpected_successes": [],
+  "success": true,
+  "seconds": 0.605,
+  "excluded_modules": [],
+  "test_results": [
+    {
+      "id": "test_offline_acceptance.OfflineAcceptanceTests.test_acceptance_does_not_overwrite_existing_evidence",
+      "status": "passed",
+      "seconds": 0.094947
+    },
+    {
+      "id": "test_offline_acceptance.OfflineAcceptanceTests.test_evidence_cannot_make_a_fresh_project_nonempty",
+      "status": "passed",
+      "seconds": 0.089383
+    },
+    {
+      "id": "test_offline_acceptance.OfflineAcceptanceTests.test_forbidden_tier_and_tool_overrides_fail_before_creating_output",
+      "status": "passed",
+      "seconds": 0.316457
+    },
+    {
+      "id": "test_offline_acceptance.OfflineAcceptanceTests.test_kernel_network_denial_is_inherited_and_optional_processes_are_blocked",
+      "status": "passed",
+      "seconds": 0.103961
+    }
+  ]
+}

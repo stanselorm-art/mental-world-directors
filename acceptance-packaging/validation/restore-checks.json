@@ -1,0 +1,93 @@
+{
+  "schema": "mental-world-film-restore-checks/1",
+  "created_utc": "2026-12-06T22:35:41.453070+00:00",
+  "status": "passed",
+  "total": 11,
+  "passed": 11,
+  "checks": [
+    {
+      "id": "real_roundtrip_and_skip_tier_A",
+      "status": "passed",
+      "bytes": 53030352,
+      "sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+      "part_count": 7,
+      "largest_part_bytes": 8388608,
+      "existing_output_unchanged": true
+    },
+    {
+      "id": "real_roundtrip_and_skip_tier_B",
+      "status": "passed",
+      "bytes": 52187371,
+      "sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+      "part_count": 7,
+      "largest_part_bytes": 8388608,
+      "existing_output_unchanged": true
+    },
+    {
+      "id": "missing_part",
+      "status": "passed",
+      "expected_failure": "Missing or nonregular film part: /tmp/tmpiumsiyk1/package/parts/tier-a/film.mp4.part-002",
+      "partial_output_absent": true,
+      "existing_output_preserved": false
+    },
+    {
+      "id": "corrupt_part",
+      "status": "passed",
+      "expected_failure": "Film part size/hash mismatch: /tmp/tmpewcnx8tn/package/parts/tier-a/film.mp4.part-002",
+      "partial_output_absent": true,
+      "existing_output_preserved": false
+    },
+    {
+      "id": "truncated_part",
+      "status": "passed",
+      "expected_failure": "Film part size/hash mismatch: /tmp/tmpudxiwqh9/package/parts/tier-a/film.mp4.part-002",
+      "partial_output_absent": true,
+      "existing_output_preserved": false
+    },
+    {
+      "id": "oversized_part",
+      "status": "passed",
+      "expected_failure": "Film part exceeds its declared size: /tmp/tmpdpdnd5cq/package/parts/tier-a/film.mp4.part-002",
+      "partial_output_absent": true,
+      "existing_output_preserved": false
+    },
+    {
+      "id": "wrong_complete_hash",
+      "status": "passed",
+      "expected_failure": "Restored film size/hash does not match the original encoded movie",
+      "partial_output_absent": true,
+      "existing_output_preserved": false
+    },
+    {
+      "id": "existing_unrelated_output",
+      "status": "passed",
+      "expected_failure": "Refusing to overwrite an existing film with different bytes: /tmp/tmp96s9fl8_/repo/examples/documentary-grade-demo/acceptance/tier-a/film.mp4",
+      "partial_output_absent": false,
+      "existing_output_preserved": true
+    },
+    {
+      "id": "verified_existing_without_parts",
+      "status": "passed",
+      "result": {
+        "status": "verified_existing",
+        "output_unchanged": true
+      }
+    },
+    {
+      "id": "concurrent_unrelated_output",
+      "status": "passed",
+      "concurrent_output_preserved": true,
+      "verified_winner": false
+    },
+    {
+      "id": "concurrent_verified_output",
+      "status": "passed",
+      "concurrent_output_preserved": true,
+      "verified_winner": true
+    }
+  ],
+  "helper_sha256": "ce54779374564a2208afd1b3f562fcbb1d9aa38b0e75aebcbb37e9849c58ab7d",
+  "manifest_sha256": "aff20bfe37a1fb784bc4074ae6b89937c525bf23745ef1184287d90476d4d7a4",
+  "check_script_sha256": "e6da1d2f66f4497c2540fecedd880d11c932e4cc4ea4882b0502032957bd720e",
+  "scope": "Focused byte-restoration and no-overwrite checks. Actual supplied movie parts are round-tripped; error/race cases use small temporary fixtures. No production rendering, full regression rerun or artistic review."
+}

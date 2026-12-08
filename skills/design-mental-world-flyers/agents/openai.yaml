@@ -1,14 +1,13 @@
 interface:
-  display_name: Mental World Flyer Director
-  short_description: Design meaningful flyers through brand worlds
-  default_prompt: Use $design-mental-world-flyers to create a finished flyer with
-    a coherent brand world, an inanimate hero and exact readable typography.
-  icon_small: assets/icon.svg
-  icon_large: assets/icon.svg
+  display_name: "Mental World Flyer Director"
+  short_description: "Design Documentary Grade flyers through brand worlds"
+  default_prompt: "Use $design-mental-world-flyers to create a Documentary Grade flyer with exact branding and readable type, select local Tier A/B production or explicit Tier C planning, and keep mental_world subjects inanimate unless documentary mode is explicitly selected."
+  icon_small: "assets/icon.svg"
+  icon_large: "assets/icon.svg"
 policy:
   products:
-  - chatgpt
-  - codex
-  - api
-  - atlas
+  - "chatgpt"
+  - "codex"
+  - "api"
+  - "atlas"
   allow_implicit_invocation: true

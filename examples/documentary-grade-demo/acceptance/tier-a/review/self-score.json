@@ -1,0 +1,68 @@
+{
+  "schema": "mental-world-demo-review/1",
+  "status": "pending_actual_review",
+  "movie_sha256": "8b8e849d74b9cd855cb2d507f196607f61dce683cbe71c18bd2f9a7a99949b1f",
+  "rubric": [
+    {
+      "category": "Layering/depth",
+      "score": null,
+      "evidence": [],
+      "status": "unverified"
+    },
+    {
+      "category": "Camera",
+      "score": null,
+      "evidence": [],
+      "status": "unverified"
+    },
+    {
+      "category": "Finishing",
+      "score": null,
+      "evidence": [],
+      "status": "unverified"
+    },
+    {
+      "category": "Typography/information design",
+      "score": null,
+      "evidence": [],
+      "status": "unverified"
+    },
+    {
+      "category": "Editing rhythm",
+      "score": null,
+      "evidence": [],
+      "status": "unverified"
+    },
+    {
+      "category": "Sound design",
+      "score": null,
+      "evidence": [],
+      "status": "unverified"
+    },
+    {
+      "category": "Voice",
+      "score": null,
+      "evidence": [],
+      "status": "unverified"
+    },
+    {
+      "category": "Writing",
+      "score": null,
+      "evidence": [],
+      "status": "unverified"
+    },
+    {
+      "category": "Brand fit",
+      "score": null,
+      "evidence": [],
+      "status": "unverified"
+    }
+  ],
+  "visual_review": "not_performed_by_generator",
+  "listening_review": "not_performed_by_generator",
+  "required_next_step": "Inspect the actual native frames, every complete boundary, normal-speed film and sound; record concrete observations, failures/fixes and scores. Scores do not waive existing gates.",
+  "known_limits": [
+    "Bundled synthetic Flite narration has limited human performance nuance.",
+    "Original procedural music/SFX are reproducible demonstration material, not a licensed acoustic recording library."
+  ]
+}

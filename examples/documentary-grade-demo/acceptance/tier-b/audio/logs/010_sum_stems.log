@@ -1,0 +1,34 @@
+Input #0, wav, from 'voice.wav':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Duration: 00:00:14.54, bitrate: 2304 kb/s
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Input #1, wav, from 'music.wav':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Duration: 00:00:14.54, bitrate: 2304 kb/s
+  Stream #1:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Input #2, wav, from 'sfx.wav':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Duration: 00:00:14.54, bitrate: 2304 kb/s
+  Stream #2:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Input #3, wav, from 'ambience.wav':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Duration: 00:00:14.54, bitrate: 2304 kb/s
+  Stream #3:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Stream mapping:
+  Stream #0:0 (pcm_s24le) -> amix
+  Stream #1:0 (pcm_s24le) -> amix
+  Stream #2:0 (pcm_s24le) -> amix
+  Stream #3:0 (pcm_s24le) -> amix
+  amix:default -> Stream #0:0 (pcm_f32le)
+Output #0, wav, to 'mix_premaster.wav':
+  Metadata:
+    ISFT            : Lavf61.7.103
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 48000 Hz, stereo, flt, 3072 kb/s
+      Metadata:
+        encoder         : Lavc61.19.101 pcm_f32le
+[out#0/wav @ 0x55b85427ab80] video:0KiB audio:5453KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.002292%
+size=    5453KiB time=00:00:14.54 bitrate=3072.1kbits/s speed= 718x    

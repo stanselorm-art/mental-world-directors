@@ -1,0 +1,97 @@
+{
+  "blender_version": "4.3.2",
+  "engine": "CYCLES",
+  "device": "CPU",
+  "motif": "workshop_destination",
+  "size": [
+    780,
+    873
+  ],
+  "samples": 48,
+  "denoise": false,
+  "denoise_reason": "Portable CPU route without optional compiled denoiser; final delivery finishing remains in the compositor.",
+  "view_transform": "Standard",
+  "exposure": -1.0,
+  "gamma": 1.0,
+  "lights": [
+    {
+      "name": "key softbox",
+      "type": "AREA",
+      "location": [
+        -4.978431701660156,
+        -5.388510227203369,
+        7.829938888549805
+      ],
+      "target": [
+        0.02156827598810196,
+        -0.3885100483894348,
+        0.8299391269683838
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "fill softbox",
+      "type": "AREA",
+      "location": [
+        5.021568298339844,
+        -2.38850998878479,
+        5.829938888549805
+      ],
+      "target": [
+        0.02156827598810196,
+        -0.3885100483894348,
+        0.8299391269683838
+      ],
+      "parent": "Hero-following light target"
+    },
+    {
+      "name": "rim softbox",
+      "type": "AREA",
+      "location": [
+        1.0215682983398438,
+        4.611489772796631,
+        6.829938888549805
+      ],
+      "target": [
+        0.02156827598810196,
+        -0.3885100483894348,
+        0.8299391269683838
+      ],
+      "parent": "Hero-following light target"
+    }
+  ],
+  "camera_sensor_fit": "VERTICAL",
+  "ortho_scale": 4.097145080566406,
+  "geometry_fit": "Projected primary-hero geometry recentered in camera plane; vertical ortho span includes eight percent margin.",
+  "source_bbox": [
+    1075,
+    145,
+    1855,
+    1018
+  ],
+  "camera_geometry_scope": "fitted_oblique_primary_hero",
+  "actor_scope": "Primary foreground hero only; no replacement of independently animated midground mechanisms, parcel, record or imprint planes.",
+  "volume": null,
+  "geometry_objects": 10,
+  "geometry_names": [
+    "receiving bay upright",
+    "receiving bay upright.001",
+    "receiving bay lintel",
+    "waiting workbench",
+    "workbench support",
+    "workbench support.001",
+    "open approach",
+    "receiving guide",
+    "receiving guide.001",
+    "receiving guide.002"
+  ],
+  "light_target": [
+    0.02156827598810196,
+    -0.3885100483894348,
+    0.8299391269683838
+  ],
+  "motion_blur_enabled": true,
+  "motion_blur_shutter": 0.5,
+  "motion_scope": "Static 3D plate; actual animated temporal blur is applied by the 2.5D compositor. This setting alone does not prove a moving 3D render.",
+  "dependencies": "Blender and standard library only; system Python prepared the texture image."
+}

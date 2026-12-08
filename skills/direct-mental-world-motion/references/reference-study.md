@@ -2,7 +2,7 @@
 
 ## Coverage
 
-The initial build used three MagnatesMedia references through completed provider-assisted moving-image analyses. The reports covered opening passages and selected later sections; they were not an independently verified inventory of every frame/cut. Direct YouTube playback was blocked by a sign-in challenge. Do not describe this as independently watching all complete films.
+The initial build used the three supplied documentary references through completed provider-assisted moving-image analyses. The reports covered opening passages and selected later sections; they were not an independently verified inventory of every frame/cut. Direct YouTube playback was blocked by a sign-in challenge. Do not describe this as independently watching all complete films.
 
 The user subsequently asked to skip the fourth, Louis Vuitton, reference. It is excluded from required coverage and does not need further retrieval in this workflow.
 
@@ -33,7 +33,7 @@ These are design interpretations informed by reports and the user's brief. They 
 5. Change pace with semantic energy; reserve readable holds for conclusions.
 6. Treat transitions as sentence grammar, carrying or breaking an anchor for a reason.
 7. Give each material and transformation an appropriate sonic character under the narration.
-8. Preserve the user's exclusions: no human foreground protagonists and no ordinary B-roll. Some references reportedly use those media; they are not part of the requested new system.
+8. Apply the brief's subject mode from [style-modes.md](style-modes.md): default `mental_world` retains the exclusion of human foreground protagonists; explicitly opted-in `documentary` permits authentic rights-cleared photographs/cutouts of people under the source, conduct and reconstruction-label rules. Some references reportedly include people or footage, but those reports do not select a mode or supply rights. Ordinary B-roll remains excluded in both modes.
 
 ## Evidence rule for future projects
 

@@ -1,0 +1,548 @@
+{
+  "schema": "documentary-native-review/1",
+  "reviewer": "ChatGPT final_matrix and northvale_review_completion",
+  "movie_sha256": "7be7d5fa2d81cab3bc78cde90a152177aa0eceac4aeebd0b46c8d7cbd7afb337",
+  "index_sha256": "1ac285b9fc3972cc028ce5dbd7670891b5a65a95f91fe09613d65dfd465bb50b",
+  "scope": "Partial early review: S01–S17 and B01–B16. Literal observations from 137 native 1920×1080 PNGs in 23 prior genuine journals and 37 continuation journals. Sampled-frame evidence only; continuous playback, rhythm, sound design and voice listening remain unverified. Pass decisions concern readable held copy and distinct sampled compositions, not Documentary Grade certification. A separate preserved correction retracts the erroneous B12 disclosure failure after individual native reopening and pixel corroboration; original records remain available.",
+  "shot_reviews": [
+    {
+      "id": "S01",
+      "decision": "pass",
+      "observation": "A large cream parcel with gold tape and barcodes sits right of the ASTER RELAY card. Frame 2 has parcel-edge blur; frame 4 resolves separate light, middle and dark faces. The card and fiction disclosure are clear through frame 31. Materials are flat and illustrative.",
+      "comparison_observation": "The establishing parcel and warehouse are distinct from the following left-hand parcel and EVERY PARCEL card.",
+      "inspected_frame_ids": [
+        0,
+        2,
+        4,
+        31
+      ],
+      "key_frame": 4
+    },
+    {
+      "id": "S02",
+      "decision": "pass",
+      "observation": "EVERY PARCEL enters over a fading pale parcel at 35 and the remaining ghost at 37 clears by 39. At 39 and 64 the single headline is clear on its cream card with the new parcel on the left. The full fiction disclosure is readable.",
+      "comparison_observation": "The card has moved to the right and the parcel to the left compared with the ASTER RELAY establishing composition.",
+      "inspected_frame_ids": [
+        35,
+        37,
+        39,
+        64
+      ],
+      "key_frame": 39
+    },
+    {
+      "id": "S03",
+      "decision": "pass",
+      "observation": "TOMORROW is muted over the old parcel at 68, bright by 70 while the clock shows entry blur, and clean at 72 and 98. The large clock has clear hands and marks, with small stepped rim edges.",
+      "comparison_observation": "A clock replaces the parcel as the main subject; the prior EVERY PARCEL headline is absent.",
+      "inspected_frame_ids": [
+        68,
+        70,
+        72,
+        98
+      ],
+      "key_frame": 72
+    },
+    {
+      "id": "S04",
+      "decision": "pass",
+      "observation": "THE PROMISE appears above the incoming delivery form at 101. The old clock has gone by 103; the form resolves sharp perforations, check, rules and barcode at 105 and remains clear at 123. Title and disclosure are readable.",
+      "comparison_observation": "The delivery form and upper-left title replace the clock and TOMORROW composition.",
+      "inspected_frame_ids": [
+        101,
+        103,
+        105,
+        123
+      ],
+      "key_frame": 105
+    },
+    {
+      "id": "S05",
+      "decision": "pass",
+      "observation": "The cream counter enters as 0 PROMISE at 127 and reads 1 PROMISE at 129. At 131 and 173 the single numeral and label are clear at upper right beside four parcels on the left. The old form no longer competes with the held card.",
+      "comparison_observation": "The parcel group and numeral panel differ from the prior document-led composition; THE PROMISE has cleared.",
+      "inspected_frame_ids": [
+        127,
+        129,
+        131,
+        173
+      ],
+      "key_frame": 131
+    },
+    {
+      "id": "S06",
+      "decision": "pass",
+      "observation": "THE PROMISE OF / TOMORROW enters on a translucent card at 177 over parcel and ledger/clock worlds, clears by 179, and remains readable at 181. The Northvale N reveal is partial with trails at 181 but complete with the rule and title at 223.",
+      "comparison_observation": "The two-line title and N mark establish a full title composition, distinct from the numerical 1 PROMISE card.",
+      "inspected_frame_ids": [
+        177,
+        179,
+        181,
+        223
+      ],
+      "key_frame": 181
+    },
+    {
+      "id": "S07",
+      "decision": "pass",
+      "observation": "ORIGIN at lower left and 01 at upper right appear over the fading ledger and clock at 227 and 229. The cream chapter card is clean at 231 and 252, with subdued depots and routes. The fiction disclosure is complete.",
+      "comparison_observation": "A sparse chapter card replaces the prior two-line title and N mark; its separated label and number are clear.",
+      "inspected_frame_ids": [
+        227,
+        229,
+        231,
+        252
+      ],
+      "key_frame": 231
+    },
+    {
+      "id": "S08",
+      "decision": "pass",
+      "observation": "The 0 RIDERS counter at 256 settles to 3 RIDERS by 258. At 260 and 284 the cream counter is clean and three bicycles are separated against a subdued depot. Wheel and tube edges are visibly stepped, and materials remain simple.",
+      "comparison_observation": "The rider count and three bicycles differ from the ORIGIN chapter card; no prior chapter glyphs remain.",
+      "inspected_frame_ids": [
+        256,
+        258,
+        260,
+        284
+      ],
+      "key_frame": 260
+    },
+    {
+      "id": "S09",
+      "decision": "pass",
+      "observation": "ONE MARKET enters over two depot layers and receding bicycles at 288 and 290. At 292 and 315 the cream upper-left route card is opaque and clear, with the full gold route, large depot and two parcels below/right. Disclosure is complete.",
+      "comparison_observation": "The route and market composition replaces the rider count; outgoing large bicycle ghosts are absent in the held state.",
+      "inspected_frame_ids": [
+        288,
+        290,
+        292,
+        315
+      ],
+      "key_frame": 292
+    },
+    {
+      "id": "S10",
+      "decision": "pass",
+      "observation": "TRUST appears on a translucent upper-right cream card at 319, where a departing bicycle seat crosses behind it. It is opaque and readable by 321; at 323 and 341 a parcel between two angular arms and a subdued form give a clean held composition.",
+      "comparison_observation": "The arm-to-arm parcel transfer is distinct from the prior market map, and ONE MARKET does not remain in the type area.",
+      "inspected_frame_ids": [
+        319,
+        321,
+        323,
+        341
+      ],
+      "key_frame": 323
+    },
+    {
+      "id": "S11",
+      "decision": "pass",
+      "observation": "SPEED is legible at 345 over the fading transfer scene; at 346 clock and bicycle entry trails are visible. At 347 the title is crisp with only faint outgoing world residue, and at 362 the clean title sits below three bicycles and left of the clock.",
+      "comparison_observation": "The clock and bicycles differ from the transfer and form; TRUST is absent. Frame 348 in the associated boundary confirms the final outgoing-world clearance.",
+      "inspected_frame_ids": [
+        345,
+        346,
+        347,
+        362
+      ],
+      "key_frame": 347
+    },
+    {
+      "id": "S12",
+      "decision": "pass",
+      "observation": "SHARED ROUTE is the actual visible title. At 365 it is readable but outgoing bicycle bars cross the translucent cream card. At 367 the card is opaque and the clock/bikes have gone, with ledger settling blur; 369 and 387 show crisp type beside an open ledger with two gold checks and a route.",
+      "comparison_observation": "The ledger and route replace the speed clock and bicycles; SPEED is absent. Held SHARED ROUTE text is clean. The earlier B12 disclosure allegation is retracted in b12-observation-correction-001.json.",
+      "inspected_frame_ids": [
+        365,
+        367,
+        369,
+        387
+      ],
+      "key_frame": 369
+    },
+    {
+      "id": "S13",
+      "decision": "pass",
+      "observation": "KNOWN / CUSTOMERS is readable on two dark reading surfaces at 391 over overlapping ledger and people. It is bright by 393; at 395 and 414 three stylized people stand distinctly with a depot behind, and the old ledger is gone. Held title and full disclosure are clean. Faces and materials are abstract and flat.",
+      "comparison_observation": "The three people and two-line title differ from SHARED ROUTE and the ledger. Held title and disclosure are clean. Individual reopening and decoded-pixel comparison refute the earlier B12 frame-389 disclosure allegation.",
+      "inspected_frame_ids": [
+        391,
+        393,
+        395,
+        414
+      ],
+      "key_frame": 395
+    },
+    {
+      "id": "S14",
+      "decision": "pass",
+      "observation": "HAND TO HAND is a single line at 418 with an outgoing pale face behind TO. At 420 the title is bright as people fade; 422 and 450 hold clean type on a dark strip above a small transferred parcel at left and a larger subdued parcel/barcode at right.",
+      "comparison_observation": "The transfer scene replaces the three people and depot; KNOWN CUSTOMERS has cleared. Settled frames remove the pale face behind the entering type.",
+      "inspected_frame_ids": [
+        418,
+        420,
+        422,
+        450
+      ],
+      "key_frame": 422
+    },
+    {
+      "id": "S15",
+      "decision": "pass",
+      "observation": "EVENING is legible at 454 while old parcels and arms overlap the new depot and clock. At 456 it is bright with clock trails; at 458 and 475 the clock hands and marks settle beneath the clean upper-left title and the old transfer scene is gone.",
+      "comparison_observation": "A depot and clock replace the transfer and large parcel. HAND TO HAND is absent, and the held fiction disclosure remains complete.",
+      "inspected_frame_ids": [
+        454,
+        456,
+        458,
+        475
+      ],
+      "key_frame": 458
+    },
+    {
+      "id": "S16",
+      "decision": "pass",
+      "observation": "CHECK is readable at 478 and 479 above the outgoing clock crown while a checklist and bicycles enter. At 480 and 494 the old clock/depot have gone, leaving crisp CHECK, a cream checklist with nine gold checks at left and three subdued bicycles lower right.",
+      "comparison_observation": "The checklist and bicycles replace the EVENING clock/depot composition. The heading and fiction disclosure are clean in the held state.",
+      "inspected_frame_ids": [
+        478,
+        479,
+        480,
+        494
+      ],
+      "key_frame": 480
+    },
+    {
+      "id": "S17",
+      "decision": "pass",
+      "observation": "BOOK is legible at 497 and 498 while the outgoing checklist and bicycles ghost across the incoming ledger and shelves. At 499 the old world has gone: BOOK is crisp on a dark panel with a gold underline beside an open ledger and parcel shelves. Frame 512 retains clear type after the underline clears; diagonal page edges are stepped.",
+      "comparison_observation": "The two-page ledger and parcel shelves differ from the previous checklist and bicycles. CHECK is absent; the fiction disclosure is complete in all selected frames.",
+      "inspected_frame_ids": [
+        497,
+        498,
+        499,
+        512
+      ],
+      "key_frame": 499
+    }
+  ],
+  "boundary_reviews": [
+    {
+      "id": "B01",
+      "decision": "pass",
+      "observation": "ASTER RELAY is clear at 31 and its whole card disappears at 32. EVERY PARCEL enters faintly at 34 over a pale outgoing parcel; world ghosts persist at 37 and clear by 38.",
+      "copy_observation": "No ASTER RELAY glyph remains alongside EVERY PARCEL. The incoming title is temporarily low contrast on a translucent card, then clear; the disclosure remains complete.",
+      "inspected_frame_ids": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38
+      ]
+    },
+    {
+      "id": "B02",
+      "decision": "pass",
+      "observation": "EVERY PARCEL is clear at 64 and its card has gone at 65. TOMORROW enters faintly at 66 as a clock overlaps the outgoing parcel through 69; the title brightens at 70 and the clock settles by 71.",
+      "copy_observation": "The outgoing headline clears before TOMORROW. Single incoming copy and the full disclosure remain readable once the entry resolves; no old/new headline collision is visible.",
+      "inspected_frame_ids": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71
+      ]
+    },
+    {
+      "id": "B03",
+      "decision": "pass",
+      "observation": "TOMORROW holds at 98, disappears at 99, and THE PROMISE/form begin at 100. At 101 and 102 the incoming form and old clock overlap; the clock is gone at 103 while the form still has entry blur.",
+      "copy_observation": "Only THE PROMISE enters after the old headline clears. Its headline is readable above the form and the disclosure is intact.",
+      "inspected_frame_ids": [
+        98,
+        99,
+        100,
+        101,
+        102,
+        103
+      ]
+    },
+    {
+      "id": "B04",
+      "decision": "pass",
+      "observation": "THE PROMISE is clear at 123 and gone at 124. A numeral card begins at 125, reading 0 PROMISE by 127 and 1 PROMISE by 129; the card is opaque at 130 as the old form recedes.",
+      "copy_observation": "THE PROMISE does not coexist with the numeral label. Intermediate counter values occur during entry; the held 1 PROMISE reading is clean.",
+      "inspected_frame_ids": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130
+      ]
+    },
+    {
+      "id": "B05",
+      "decision": "pass",
+      "observation": "The 1 PROMISE card holds at 173 and disappears completely at 174. THE PROMISE OF / TOMORROW enters at 175–177 over old parcels and new ledger/clock; it becomes clear at 179 and the old world has gone at 180.",
+      "copy_observation": "The outgoing counter glyphs do not collide with the two-line title. The entry has translucent world overlap, while the final headline and complete disclosure are readable.",
+      "inspected_frame_ids": [
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180
+      ]
+    },
+    {
+      "id": "B06",
+      "decision": "pass",
+      "observation": "The N/title/rule are crisp at 223 and the whole title card disappears at 224. ORIGIN 01 enters faintly at 225, readable at 226–227, and becomes opaque by 230 as the old ledger and clock fade.",
+      "copy_observation": "The old two-line title clears before ORIGIN and 01. The new chapter words and number are separate and clear, with the disclosure complete.",
+      "inspected_frame_ids": [
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230
+      ]
+    },
+    {
+      "id": "B07",
+      "decision": "pass",
+      "observation": "ORIGIN 01 is clean at 252 and the entire chapter card clears at 253. The 0 RIDERS card and bicycles enter at 254–256; the numeral transitions at 257 and reads 3 RIDERS by 258–259.",
+      "copy_observation": "No ORIGIN glyph is retained beneath RIDERS. The cream counter becomes opaque; wheel trails remain outside its type area during entry and the disclosure stays complete.",
+      "inspected_frame_ids": [
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259
+      ]
+    },
+    {
+      "id": "B08",
+      "decision": "pass",
+      "observation": "3 RIDERS holds at 284 and its whole card clears at 285. ONE MARKET starts at 286–287 over old large bikes and the new depot, with partial gold route by 290. Old bicycle ghosts have cleared by 291.",
+      "copy_observation": "The numeral and RIDERS are absent before ONE MARKET. The incoming route-card headline is singly present and readable as opacity resolves; no carried disclosure clipping appears here.",
+      "inspected_frame_ids": [
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291
+      ]
+    },
+    {
+      "id": "B09",
+      "decision": "pass",
+      "observation": "ONE MARKET holds at 315 and the full route card clears at 316. TRUST starts at 317–319 while a bicycle seat crosses behind the translucent card and the new transfer scene arrives; the card is opaque at 321 and old depot ghosts are gone at 322.",
+      "copy_observation": "ONE MARKET clears before TRUST. Entry world geometry briefly reduces the incoming title contrast, but the opaque card leaves clean single copy and a complete disclosure.",
+      "inspected_frame_ids": [
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322
+      ]
+    },
+    {
+      "id": "B10",
+      "decision": "pass",
+      "observation": "TRUST holds at 341 and its card disappears at 342. SPEED/clock appear at 343–345 over the outgoing arms/parcel/form, with clock trails at 346. The old scene is only faint at 347 and gone by 348.",
+      "copy_observation": "TRUST is absent from the incoming SPEED type area. SPEED is clearly readable once settled; world overlap during entry and clock trails remain polish limitations, without a title collision.",
+      "inspected_frame_ids": [
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348
+      ]
+    },
+    {
+      "id": "B11",
+      "decision": "pass",
+      "observation": "SPEED holds at 362 and disappears at 363. SHARED ROUTE begins faintly at 364 and is readable on a translucent card at 365–366 while ledger, bicycles and clock overlap. By 367 the old world is gone and the cream card is opaque, with ledger-line settling blur.",
+      "copy_observation": "SPEED is absent when SHARED ROUTE enters. Outgoing bicycle bars temporarily cross the translucent reading area; the final headline and disclosure are clear.",
+      "inspected_frame_ids": [
+        362,
+        363,
+        364,
+        365,
+        366,
+        367
+      ]
+    },
+    {
+      "id": "B12",
+      "decision": "pass",
+      "observation": "SHARED ROUTE is crisp at 387 and its whole panel clears at 388. KNOWN CUSTOMERS enters faintly at 389 over the ledger. The complete ASTER RELAY / FICTIONAL STORY disclosure is present in the individually reopened native frames across 387–394. The people and ledger overlap through 393 and the ledger is gone at 394. The earlier claim of disclosure clipping at 389 was an erroneous visual observation and is explicitly retracted in b12-observation-correction-001.json.",
+      "copy_observation": "SHARED ROUTE clears before KNOWN CUSTOMERS. The outgoing held headline at 387 and incoming headline at 394 are clean, and no old/new headline collision is observed. The carried disclosure remains complete; no clipping failure is substantiated by the exact images. This pass covers the sampled window, not continuous playback or overall craft.",
+      "inspected_frame_ids": [
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394
+      ]
+    },
+    {
+      "id": "B13",
+      "decision": "pass",
+      "observation": "KNOWN CUSTOMERS and the three people hold at 414. Both title lines and their dark surfaces disappear at 415; HAND TO HAND enters at 416–419 over the old central face while the new transfer scene appears. At 420 people are faint and at 421 they have gone.",
+      "copy_observation": "KNOWN CUSTOMERS clears before HAND TO HAND. The pale old face passes behind TO during entry, reducing contrast; the final single-line headline and complete disclosure are clean.",
+      "inspected_frame_ids": [
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421
+      ]
+    },
+    {
+      "id": "B14",
+      "decision": "pass",
+      "observation": "HAND TO HAND holds at 450 and its entire strip clears at 451. EVENING and a clock begin at 452–454 over outgoing arms/parcels; a barcode crosses the clock during the dissolve. The title is bright at 456 and the outgoing world has cleared by 457.",
+      "copy_observation": "No HAND TO HAND remains beside EVENING. The single incoming title and full disclosure are readable; world overlap and clock-entry trails are visible but do not clip the held copy.",
+      "inspected_frame_ids": [
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457
+      ]
+    },
+    {
+      "id": "B15",
+      "decision": "pass",
+      "observation": "EVENING holds at 475 and clears at 476. CHECK appears dimly at 477 and is readable above the outgoing clock crown at 478–479, while a checklist and bicycles enter. At 480 the old clock/depot are gone and the new composition is clear.",
+      "copy_observation": "EVENING clears before CHECK. CHECK remains singly present, settling to bright uncropped type with the complete fiction disclosure.",
+      "inspected_frame_ids": [
+        475,
+        476,
+        477,
+        478,
+        479,
+        480
+      ]
+    },
+    {
+      "id": "B16",
+      "decision": "pass",
+      "observation": "CHECK holds at 494 and is entirely absent at 495; some checklist and bicycle details also clear during the transition. BOOK enters at 496–498 over the fading checklist and bicycles as a large ledger and shelves appear. At 499 the old world is gone.",
+      "copy_observation": "CHECK does not collide with BOOK. The pale departing sheet crosses behind the entering word and lowers its contrast; the final BOOK panel and disclosure are crisp and complete.",
+      "inspected_frame_ids": [
+        494,
+        495,
+        496,
+        497,
+        498,
+        499
+      ]
+    }
+  ],
+  "evidence_journals": [
+    "early-journal-001.json",
+    "early-journal-002.json",
+    "early-journal-003.json",
+    "early-journal-004.json",
+    "early-journal-005.json",
+    "early-journal-006.json",
+    "early-journal-007.json",
+    "early-journal-008.json",
+    "early-journal-009.json",
+    "early-journal-010.json",
+    "early-journal-011.json",
+    "early-journal-012.json",
+    "early-journal-013.json",
+    "early-journal-014.json",
+    "early-journal-015.json",
+    "early-journal-016.json",
+    "early-journal-017.json",
+    "early-journal-018.json",
+    "early-journal-019.json",
+    "early-journal-020.json",
+    "early-journal-021.json",
+    "early-journal-022.json",
+    "early-journal-023.json",
+    "early-continuation-000.json",
+    "early-continuation-001.json",
+    "early-continuation-002.json",
+    "early-continuation-003.json",
+    "early-continuation-004.json",
+    "early-continuation-005.json",
+    "early-continuation-006.json",
+    "early-continuation-007.json",
+    "early-continuation-008.json",
+    "early-continuation-009.json",
+    "early-continuation-010.json",
+    "early-continuation-011.json",
+    "early-continuation-012.json",
+    "early-continuation-013.json",
+    "early-continuation-014.json",
+    "early-continuation-015.json",
+    "early-continuation-016.json",
+    "early-continuation-017.json",
+    "early-continuation-018.json",
+    "early-continuation-019.json",
+    "early-continuation-020.json",
+    "early-continuation-021.json",
+    "early-continuation-022.json",
+    "early-continuation-023.json",
+    "early-continuation-024.json",
+    "early-continuation-025.json",
+    "early-continuation-026.json",
+    "early-continuation-027.json",
+    "early-continuation-028.json",
+    "early-continuation-029.json",
+    "early-continuation-030.json",
+    "early-continuation-031.json",
+    "early-continuation-032.json",
+    "early-continuation-033.json",
+    "early-continuation-034.json",
+    "early-continuation-035.json",
+    "early-continuation-036.json",
+    "b12-observation-correction-001.json"
+  ],
+  "inspected_unique_frame_count": 137,
+  "observation_amendment": {
+    "path": "/workspace/scratch/88533087315f/documentary-final/evidence/northvale-native-review/b12-observation-correction-001.json",
+    "sha256": "9c321dcc213af10d1f7c7d561167c1065d24342b489403b9a3ca42b3932688ce"
+  }
+}

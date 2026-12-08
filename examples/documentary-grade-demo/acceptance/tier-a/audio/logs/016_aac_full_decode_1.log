@@ -1,0 +1,26 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'work/aac_1.m4a':
+  Metadata:
+    major_brand     : M4A 
+    minor_version   : 512
+    compatible_brands: M4A isomiso2
+    encoder         : Lavf61.7.103
+  Duration: 00:00:14.54, start: 0.000000, bitrate: 267 kb/s
+  Stream #0:0[0x1](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 265 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+Stream mapping:
+  Stream #0:0 -> #0:0 (aac (native) -> pcm_f32le (native))
+Output #0, f32le, to 'work/aac_check_1.f32':
+  Metadata:
+    major_brand     : M4A 
+    minor_version   : 512
+    compatible_brands: M4A isomiso2
+    encoder         : Lavf61.7.103
+  Stream #0:0(und): Audio: pcm_f32le, 48000 Hz, stereo, flt, 3072 kb/s (default)
+      Metadata:
+        handler_name    : SoundHandler
+        vendor_id       : [0][0][0][0]
+        encoder         : Lavc61.19.101 pcm_f32le
+[out#0/f32le @ 0x55e487c78580] video:0KiB audio:5456KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.000000%
+size=    5456KiB time=00:00:14.54 bitrate=3072.0kbits/s speed= 718x    

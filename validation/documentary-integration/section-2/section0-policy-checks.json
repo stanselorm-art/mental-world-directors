@@ -1,0 +1,41 @@
+{
+  "schema": "mental-world-policy-doc-checks/1",
+  "scope": "Documentation-only Section 0 correction; no code changes, new tests, full-suite reruns, staging or commits by this agent.",
+  "checks": [
+    {
+      "name": "motion-metadata",
+      "command": "python3 -B /home/agent/.codex/skills/oai/skill-creator/scripts/quick_validate.py skills/direct-mental-world-motion",
+      "chunk_id": "b10566",
+      "wall_time_seconds": 0.000048533,
+      "exit_code": 0,
+      "original_token_count": 4,
+      "output": "Skill is valid!\n"
+    },
+    {
+      "name": "flyer-metadata",
+      "command": "python3 -B /home/agent/.codex/skills/oai/skill-creator/scripts/quick_validate.py skills/design-mental-world-flyers",
+      "chunk_id": "ce6270",
+      "wall_time_seconds": 0.000025919,
+      "exit_code": 0,
+      "original_token_count": 4,
+      "output": "Skill is valid!\n"
+    },
+    {
+      "name": "still-companion-document-identity",
+      "command": "python3 -B -m unittest discover -s skills/design-mental-world-flyers/tests -p 'test_finish_still.py' -k test_companion_selection_is_explicit_then_environment_then_repository -v",
+      "chunk_id": "4e1818",
+      "wall_time_seconds": 0.205458183,
+      "exit_code": 0,
+      "original_token_count": 71,
+      "output": "test_companion_selection_is_explicit_then_environment_then_repository (test_finish_still.StillFinishingTests.test_companion_selection_is_explicit_then_environment_then_repository) ... ok\n\n----------------------------------------------------------------------\nRan 1 test in 0.067s\n\nOK\n"
+    }
+  ],
+  "preservation_and_policy_scan": {
+    "chunk_id": "c10c87",
+    "wall_time_seconds": 0.000026841,
+    "exit_code": 0,
+    "original_token_count": 38,
+    "output": "{\n  \"unchanged_tested_python_files\": 103,\n  \"changed_python_files\": [],\n  \"legacy_host_image_permission_scan\": \"no matches\",\n  \"diff_check\": \"passed\"\n}\n"
+  },
+  "changed_file_count": 8
+}

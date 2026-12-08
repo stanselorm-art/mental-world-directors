@@ -4,7 +4,10 @@
 
 - Does the foreground communicate the intended thought without explanation?
 - Does the midground show a relevant system/action, and does the background establish the chosen world?
-- Are objects and words inanimate, with no ordinary B-roll or unintended human protagonist?
+- Is `style_mode` recorded and valid? Missing mode resolves to `mental_world`; do not silently opt into documentary treatment.
+- In `mental_world`, are the subjects inanimate objects/words/symbols with no human protagonist or person cutout? In explicitly selected `documentary`, does every real-person image have an authentic source, rights/credit evidence and supported context, with no fabricated real-person photograph or false action?
+- Are illustrative reconstructions clearly labeled in the actual final image, without using that label to excuse a fabricated real-person photograph or false action? Do captions/compositing preserve truthful identity, context and associations? Follow `style-modes.md`.
+- Does the work retain the three-layer method and avoid ordinary B-roll in any animated derivative, regardless of subject mode?
 - Are established brand colors, font roles, logo geometry and clear space preserved?
 - Are invented facts, unsupported claims and superseded source descriptions absent?
 - Are facts, interpretations and new creative choices distinguished?
@@ -34,6 +37,7 @@ These apply only to motion deliverables, directed with Mental World Motion Direc
 ## Flyer checks
 
 - One meaningful moment carries the journey; the flyer does not require playback to be understood.
+- The brief's authorized subject mode and the actual saved image agree. Documentary person/source comparisons and rights/context reviews are recorded; a layout-checker pass does not authenticate an image or establish permission.
 - The latest approved brand reference informs material and composition quality without forcing its props, format or layout onto a new message.
 - Explicit fresh-elements instructions exclude previous generated art and generated-image inputs; new art and retained original identity assets have separate provenance. Authorized matching adaptations are recorded honestly.
 - Visible material edges, support, tension, shadows and perspective make the frozen mechanism coherent. Transparent padding does not stand in for a contact surface.
@@ -47,10 +51,15 @@ These apply only to motion deliverables, directed with Mental World Motion Direc
 - The full image and an intended small-size preview are inspected for clipping, collision, missing glyphs and weak contrast.
 - All native artwork labels as well as global copy are checked. Suspected preview defects are confirmed in the exact saved image before being reported as artwork failures.
 - Output dimensions, aspect ratio and color space match intended use.
+- When `scripts/finish_still.py` is used, the actual compatible local motion companion and source/code/font hashes are recorded; missing shared modules are not silently substituted. Basic flyer production and checks remain standalone. The report has status `rendered_review_required`, not an automatic quality pass.
+- The finishing configuration records all resolved texture/type/grade/grain/halation/vignette parameters. Numeric-grade brand swatches stay within CIELAB D65 ΔE76 ≤ 6; the limited chart does not certify spatial effects or final artwork colours. Inspect actual materials, type edges, light and identity after finishing. See `still-finishing.md`.
+- A YouTube thumbnail is exactly 1280×720, has one object hero or an eligible explicitly authorized documentary person, and contains at most four visible words including embedded labels/wordmarks. The authored inventory must match the actual image; a declaration is not OCR or people detection.
+- Inspect the exact saved 168×94 thumbnail preview at actual size, along with the full-resolution image. Verify every word, the hero silhouette, its meaningful relationship and dominant local contrast. Record preview path/hash, observations and corrections. A preview file or numerical contrast score alone does not establish readability. See `youtube-thumbnail.md`.
 - Any print claim includes actual size/bleed/profile requirements; digital RGB is not called press-certified.
 - Editable source includes real text/layers/assets and the required font licenses.
 - Animated derivatives are handed to Mental World Motion Director for unique-shot planning and review of every rendered transition boundary. No narration, BPM, shot-count formula or transition schedule is required for static-only work.
 - That motion handoff includes current contact-before-consequence, native-label transition and final-export evidence requirements, plus the user's asset-reuse constraints.
+- The same handoff preserves the approved subject mode and person-source/context/reconstruction records; static artwork remains independent of the motion validator or audio timeline.
 
 ## Delivery checks
 

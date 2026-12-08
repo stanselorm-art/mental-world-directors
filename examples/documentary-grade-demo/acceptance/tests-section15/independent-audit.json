@@ -1,0 +1,21 @@
+{
+  "schema": "mental-world-independent-regression-audit/1",
+  "recorded_utc": "2026-12-06T21:50:26.657226+00:00",
+  "reviewer": "/root/section15_design/regression_audit",
+  "method": "Independent read-only review of runner, selected IDs, final per-test outcomes, script check IDs, metadata outcomes and actual artifact/source hashes; no duplicate test execution.",
+  "status": "passed",
+  "tests_and_checks_passed": 529,
+  "metadata_checks_passed": 2,
+  "skips": 0,
+  "failures": 0,
+  "all_18_demo_pipeline_tests_passed_this_run": true,
+  "all_unittest_passed_ids_exactly_match_unique_selected_ids": true,
+  "all_log_hashes_match": true,
+  "all_suites_exit_zero_without_timeout": true,
+  "protected_source_files": 139,
+  "source_digest": "7abd71fdb10038137461d48d44c6b3544cf55207845cac5cc336736aabf91cf4",
+  "source_unchanged": true,
+  "external_validator_and_runner_unchanged": true,
+  "results_sha256": "5ee8c19b72c5234bc629eb53d676a76d0006e12afaacb7d0bc2285a08dd69140",
+  "source_verification_sha256": "f06d8dc7d6ad25edb14cddc583c389a802e9ce51be51643069a65f64beb55c40"
+}

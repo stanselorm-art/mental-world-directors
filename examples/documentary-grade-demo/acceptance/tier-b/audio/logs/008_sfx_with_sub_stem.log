@@ -1,0 +1,22 @@
+[f32le @ 0x560d27260940] Estimating duration from bitrate, this may be inaccurate
+[aist#0:0/pcm_f32le @ 0x560d2725fc80] Guessed Channel Layout: stereo
+Input #0, f32le, from 'work/source_sfx.f32':
+  Duration: 00:00:14.54, bitrate: 3071 kb/s
+  Stream #0:0: Audio: pcm_f32le, 48000 Hz, stereo, flt, 3072 kb/s
+[f32le @ 0x560d27245480] Estimating duration from bitrate, this may be inaccurate
+[aist#1:0/pcm_f32le @ 0x560d27576f80] Guessed Channel Layout: stereo
+Input #1, f32le, from 'work/source_sub.f32':
+  Duration: 00:00:14.54, bitrate: 3071 kb/s
+  Stream #1:0: Audio: pcm_f32le, 48000 Hz, stereo, flt, 3072 kb/s
+Stream mapping:
+  Stream #0:0 (pcm_f32le) -> highpass:default
+  Stream #1:0 (pcm_f32le) -> volume:default
+  amix:default -> Stream #0:0 (pcm_s24le)
+Output #0, wav, to 'sfx.wav':
+  Metadata:
+    ISFT            : Lavf61.7.103
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+      Metadata:
+        encoder         : Lavc61.19.101 pcm_s24le
+[out#0/wav @ 0x560d27234ec0] video:0KiB audio:4090KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.003295%
+size=    4090KiB time=00:00:14.54 bitrate=2304.1kbits/s speed= 837x    

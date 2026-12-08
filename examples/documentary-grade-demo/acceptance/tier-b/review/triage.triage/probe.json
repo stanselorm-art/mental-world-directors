@@ -1,0 +1,33 @@
+{
+  "streams": [
+    {
+      "codec_type": "video",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "sample_aspect_ratio": "1:1",
+      "reported_fps_hint": "24",
+      "side_data_list": [],
+      "header": "Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 28438 kb/s, 24 fps, 24 tbr, 12288 tbn (default)"
+    }
+  ],
+  "format": {
+    "duration_fraction": "727/50"
+  },
+  "measurement": {
+    "tool": "ffmpeg",
+    "tool_path": "/usr/bin/ffmpeg",
+    "command": [
+      "/usr/bin/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-i",
+      "/workspace/scratch/96206dc4d584/acceptance/tier-b/film.mp4"
+    ],
+    "method": "ffmpeg_input_metadata",
+    "precision": "header_metadata_only",
+    "fallback_reason": "ffprobe unavailable",
+    "notice": "Rate hints and container duration are rounded. Exact FPS, frame count, dimensions, SAR and PTS correspondence must be checked during full sequential decode."
+  },
+  "stderr": "Input #0, mov,mp4,m4a,3gp,3g2,mj2, from '/workspace/scratch/96206dc4d584/acceptance/tier-b/film.mp4':\n  Metadata:\n    major_brand     : isom\n    minor_version   : 512\n    compatible_brands: isomiso2avc1mp41\n    encoder         : Lavf61.7.103\n  Duration: 00:00:14.54, start: 0.000000, bitrate: 28710 kb/s\n  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, bt709, progressive), 1920x1080 [SAR 1:1 DAR 16:9], 28438 kb/s, 24 fps, 24 tbr, 12288 tbn (default)\n      Metadata:\n        handler_name    : VideoHandler\n        vendor_id       : [0][0][0][0]\n        encoder         : Lavc61.19.101 libx264\n  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 265 kb/s (default)\n      Metadata:\n        handler_name    : SoundHandler\n        vendor_id       : [0][0][0][0]\nAt least one output file must be specified\n"
+}

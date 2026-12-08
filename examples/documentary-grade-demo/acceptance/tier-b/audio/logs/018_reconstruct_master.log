@@ -1,0 +1,29 @@
+[aist#0:0/pcm_f32le @ 0x56377fe52740] Guessed Channel Layout: stereo
+Input #0, wav, from 'work/reconstructed_premaster.wav':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Duration: 00:00:14.54, bitrate: 3072 kb/s
+  Stream #0:0: Audio: pcm_f32le ([3][0][0][0] / 0x0003), 48000 Hz, stereo, flt, 3072 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_f32le (native) -> pcm_s24le (native))
+Output #0, wav, to 'work/reconstructed_master.wav':
+  Metadata:
+    ISFT            : Lavf61.7.103
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+      Metadata:
+        encoder         : Lavc61.19.101 pcm_s24le
+[Parsed_loudnorm_0 @ 0x7f8a04004440] 
+{
+	"input_i" : "-20.49",
+	"input_tp" : "-10.10",
+	"input_lra" : "1.00",
+	"input_thresh" : "-30.49",
+	"output_i" : "-13.91",
+	"output_tp" : "-3.52",
+	"output_lra" : "1.00",
+	"output_thresh" : "-23.91",
+	"normalization_type" : "linear",
+	"target_offset" : "-0.09"
+}
+[out#0/wav @ 0x56377fe52a00] video:0KiB audio:4090KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.003295%
+size=    4090KiB time=00:00:14.54 bitrate=2304.1kbits/s speed= 287x    

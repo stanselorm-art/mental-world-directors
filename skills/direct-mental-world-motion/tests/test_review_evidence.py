@@ -5,12 +5,14 @@ from fractions import Fraction
 import hashlib
 import importlib.util
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 from PIL import Image, ImageDraw
 
@@ -21,7 +23,7 @@ assert spec.loader is not None
 spec.loader.exec_module(helper)
 
 
-@unittest.skipUnless(shutil.which("ffmpeg") and shutil.which("ffprobe"), "FFmpeg/FFprobe required")
+@unittest.skipUnless(shutil.which("ffmpeg"), "Local FFmpeg required; FFprobe is optional")
 class ReviewEvidenceTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -60,6 +62,28 @@ class ReviewEvidenceTests(unittest.TestCase):
     def run_helper(self, out, *options, manifest=None):
         return subprocess.run([sys.executable, str(SCRIPT), str(self.video), str(manifest or self.manifest),
                                "--out", str(out), "--max-edge", "160", *options], capture_output=True, text=True)
+
+    def test_decoder_releases_its_pipe_on_success_and_failed_frame_audit(self):
+        command = ["ffmpeg", "-hide_banner", "-nostdin", "-i", str(self.video),
+                   "-vf", "showinfo@decoded,showinfo@selected", "-f", "null", "-"]
+        original = subprocess.Popen
+        children = []
+
+        def start(*args, **kwargs):
+            child = original(*args, **kwargs)
+            children.append(child)
+            return child
+
+        with mock.patch.object(helper.subprocess, "Popen", side_effect=start):
+            decoded, selected, _, _ = helper.decode_and_extract(
+                command, self.root / "pipe-success.log", 18, (320, 180))
+            self.assertEqual((len(decoded), len(selected)), (18, 18))
+            with self.assertRaisesRegex(ValueError, "dimensions"):
+                helper.decode_and_extract(command, self.root / "pipe-failure.log", 18, (640, 360))
+        self.assertEqual(len(children), 2)
+        for child in children:
+            self.assertIsNotNone(child.poll())
+            self.assertTrue(child.stderr.closed)
 
     def test_exact_frame_mapping_landscape_short_shots_and_sheets(self):
         before = hashlib.sha256(self.video.read_bytes()).hexdigest()
@@ -115,6 +139,43 @@ class ReviewEvidenceTests(unittest.TestCase):
                 self.assertNotEqual(result.returncode, 0)
                 self.assertFalse(out.exists(), result.stderr)
 
+    def test_full_resolution_preserves_pixels_and_complete_boundary_windows(self):
+        out = self.root / "native-png"
+        result = self.run_helper(out, "--full-resolution")
+        self.assertEqual(result.returncode, 0, result.stderr)
+        index = json.loads((out / "index.json").read_text())
+        self.assertTrue(index["extraction"]["full_resolution"])
+        self.assertEqual((index["extraction"]["width"], index["extraction"]["height"]), (320, 180))
+        records = {row["frame"]: row for row in index["frames"]}
+        for boundary in self.plan["boundaries"]:
+            self.assertTrue(set(range(boundary["start_frame"] - 1, boundary["end_frame"] + 1)) <= records.keys())
+        for shot in index["shots"]:
+            self.assertGreaterEqual(len(shot["states"]), min(3, shot["end_frame_exclusive"] - shot["start_frame"]))
+        for frame, record in records.items():
+            self.assertTrue(record["file"].endswith(".png"))
+            with Image.open(out / record["file"]) as image, Image.open(self.root / "source" / f"frame_{frame:03d}.png") as original:
+                self.assertEqual(image.size, (320, 180))
+                self.assertEqual(image.convert("RGB").tobytes(), original.tobytes())
+        self.assertEqual(index["status"], "extracted_only")
+        self.assertTrue(all(sheet["file"].endswith(".jpg") for sheet in index["sheets"]))
+
+    def test_native_extraction_works_with_no_ffprobe_or_path_tools(self):
+        out = self.root / "native-without-probe"
+        env = {key: value for key, value in os.environ.items() if key not in ("FFPROBE", "FFPROBE_PATH", "FFMPEG", "FFMPEG_PATH")}
+        env["PATH"] = str(self.root / "empty-tool-path")
+        result = subprocess.run(
+            [sys.executable, str(SCRIPT), str(self.video), str(self.manifest),
+             "--out", str(out), "--full-resolution", "--ffmpeg", str(Path(shutil.which("ffmpeg")).resolve())],
+            capture_output=True, text=True, env=env)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        index = json.loads((out / "index.json").read_text())
+        self.assertEqual(index["source"]["measurement"]["tool"], "ffmpeg")
+        self.assertEqual(index["extraction"]["decoded_frames"], 18)
+        for record in index["frames"]:
+            with Image.open(out / record["file"]) as actual, Image.open(self.root / "source" / f"frame_{record['frame']:03d}.png") as expected:
+                self.assertEqual(actual.convert("RGB").tobytes(), expected.tobytes())
+        self.assertEqual(index["status"], "extracted_only")
+
     def test_existing_evidence_is_never_overwritten(self):
         out = self.root / "previous-evidence"
         out.mkdir()
@@ -153,6 +214,16 @@ class ReviewEvidenceTests(unittest.TestCase):
         selected = [{"n": 0, "pts": 0}, {"n": 1, "pts": 1}]
         with self.assertRaisesRegex(ValueError, "does not match requested decoded frame"):
             helper.validate_decode(decoded, selected, [1, 2], 3, Fraction(24), Fraction(1, 24), Fraction(24))
+
+    def test_coarse_time_base_cannot_hide_a_whole_frame_slip(self):
+        decoded = [{"n": i, "pts": pts} for i, pts in enumerate([0, 2, 3])]
+        with self.assertRaisesRegex(ValueError, "constant-FPS timeline"):
+            helper.validate_decode(decoded, [], [], 3, Fraction(30), Fraction(1, 30), Fraction(30))
+
+    def test_relative_pts_allows_rounding_of_both_clock_values(self):
+        # A constant 30 FPS source beginning at 2.4ms, quantized to 1ms ticks.
+        decoded = [{"n": i, "pts": pts} for i, pts in enumerate([2, 36, 69, 102])]
+        helper.validate_decode(decoded, [], [], 4, Fraction(30), Fraction(1, 1000), Fraction(30))
 
     def test_causal_landmarks_and_terminal_one_frame_boundary_fail_closed(self):
         bad_contact = json.loads(json.dumps(self.plan))

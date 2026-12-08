@@ -6,6 +6,8 @@ The uploaded Image Prompt Framework is an eleven-section shot schema. Brand Colo
 
 Use the consciousness mapping as an artistic lens for atmosphere, association and explicit meaning. Do not promise that an image will bypass conscious choice, implant a belief or produce an empirically guaranteed subconscious response. Judge the work through coherence, comprehension, emotional fit and actual audience feedback.
 
+Record `style_mode` in the brief and follow [style-modes.md](style-modes.md). The default `mental_world` preserves inanimate subjects. Explicitly selected `documentary` mode may use authentic, rights-cleared person photographs/cutouts with truthful source context; never fabricate real-person photographs or false actions, and clearly label illustrative reconstructions. Both modes retain the brand system and all three semantic layers. For a still-only job, the motion/audio requirements mentioned in this shared method are not required.
+
 ## The causal chain
 
 Start with the customer's real situation. Select the ordered archetypes as motivations and behavior; the mental world as the environment's laws and atmosphere; the journey as the change the customer undergoes; the aesthetic as a concrete treatment. Translate these into shape, texture, light, spatial relationships, typography, movement and sound. Keep the customer as the hero and the brand as a tool, guide or enabling environment.
@@ -18,7 +20,7 @@ For example, Magician/Ruler/Outlaw can produce transformation under precise cont
 |---|---|---|
 | Background | Collective unconscious; mental world; worldbuilding | What kind of reality is this? What laws, mood, architecture, scale and materials make it recognizable? |
 | Midground | Subconscious; movement inside a subworld | What force is operating? What connects, resists, opens, assembles, transforms or settles? |
-| Foreground | Conscious; explicit message | What single thing must be understood now? Which object, word or number makes it clear? |
+| Foreground | Conscious; explicit message | What single thing must be understood now? Which permitted hero makes it clear: an object, word or number in `mental_world`, or an authentic rights-cleared person/subject in explicitly selected `documentary` mode? |
 
 Layers are semantic roles as well as depth planes. A foreground word need not occupy the geometrically closest point in a 3D scene, but its hierarchy must be strongest. One rendered asset can carry several details; the production still needs separately controllable elements when the direction requires independent movement.
 
@@ -64,6 +66,8 @@ For the actual shot specify focal anchor in normalized coordinates, main visual 
 Separate exact copy from image generation wherever practical. Use a generated object as an image asset and place real type above/within it through controllable layers. Preserve an approved logo as supplied artwork; verify geometry, monochrome reversal rules and clear space. A typeface's catalogue archetype is evidence for selection, not proof that the chosen size is readable.
 
 Texture the hero and environment according to the world. Control scale and roughness so a tiny object does not look like a mountain or polished metal like plastic. Use restrained highlights, physically plausible overlap/shadows and coherent surface response. Keep the message more legible than the supporting atmosphere.
+
+For an authentic documentary person photograph, apply the world through its supporting materials and controlled composite treatment while preserving the person's source appearance, action and context. Do not texture or regenerate a person into fabricated photographic evidence; keep illustrative environments and reconstructions clearly identified.
 
 ## Evidence and production honesty
 

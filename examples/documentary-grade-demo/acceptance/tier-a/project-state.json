@@ -1,0 +1,911 @@
+{
+  "schema": "mental-world-demo-run/1",
+  "tier": "A",
+  "sources": [
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/assets/voice/northline-narration.flac",
+      "sha256": "7bc254375490428ac0c933e4fa81e7e2016fa74735abb4cef48c801525012c6a"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/assets/voice/script.txt",
+      "sha256": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/assets/voice/timing.json",
+      "sha256": "192f1c58342318bdf3ec8a42d006bdaa8a2f54932356dad4ed075b074e03f5a5"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/audio_demo.py",
+      "sha256": "da17eaa910805274fd5a044c55986ae0e84c70d9cd1adf7ca1e9c0ffa9af60e9"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_plates.py",
+      "sha256": "2ff073ebbc93a22383b2cd4bd282531a8ade2043d42e8c5a9a2526891e85fa7e"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/blender_scene.py",
+      "sha256": "e46162684b585dc99c31a4da9e4f76f36ae061776ff93a4d5b5e6602a1b7602b"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/brief.json",
+      "sha256": "892dc3d4b8bdc30fea6252909bf9453bf5d302e6ad47d8a6ebccfa345ca5dc5b"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/demo_art.py",
+      "sha256": "a0bedc96861e2ebce0c94c2a5b559da13f3b279d2001889f042ec9d4c48afc02"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/demo_plan.py",
+      "sha256": "99abdfb4b446d45319d6a906f5120e7e7ccc986633c48d15beb222aa26bb9ace"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/notices/FLITE-DEBIAN-COPYRIGHT.txt",
+      "sha256": "77d13a5e6cbe7277b4721033f9ad15707241c2832baa8c74ec823c9ee5ebf71c"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/notices/FLITE-VOICE-PROVENANCE.md",
+      "sha256": "24852948ab5f9d80e80be6c357f63829361d5704b72db235da49d37530e602cc"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/run_demo.py",
+      "sha256": "ecce4a3e3baa8e4ee833e9a4f61173570d2c1706e2ae01e9013fb5847d424e68"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/script.txt",
+      "sha256": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/align_words.py",
+      "sha256": "189fb74a9256e094939b52557eda1fee7f9c6622be48ab404b2e883f72cd10f6"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/asset_manifest.py",
+      "sha256": "8977266c299194b30181bc616126569c0fa2b38bd7de1baaebe5d6727bb8d9fb"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/choreography_test.py",
+      "sha256": "4e1d4cba18d8efd8847e6b973167ce52832520c79841957c574c96117755b593"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/__init__.py",
+      "sha256": "9ae543a057c7ec94ae4961af1cdceb4607752143af17d724f8be1d4c742ca07f"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/__main__.py",
+      "sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/cli.py",
+      "sha256": "a4fd19f538b929b68813c5d8e98344f206ea3b2998adc8a2528aedac528b7405"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/components.py",
+      "sha256": "3e95d629f744896e3d014e774837cf24edff17048690c9de8c3d1ca2a1eabfab"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/easing.py",
+      "sha256": "e53fb3728bcb898e511d88c5bec24943a0d2e6bcdeb1593ca2575c46c05a2721"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVu-LICENSE.txt",
+      "sha256": "0176ab9956cca76ec646bd86ae18b62a8d10b8a03c9b8669a4c3e7545afb92bb"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVuSans.ttf",
+      "sha256": "d5de6e26f38030920860115764ca92d76451e8de5beed78196f7d641d641c900"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/examples/assets/DejaVuSerif-Bold.ttf",
+      "sha256": "bbe9edba304f763c19316fc5ef15fd14d66af4a38876878940340077e5199047"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/examples/build_example.py",
+      "sha256": "49c4c9f4b59c336a074d3d891f92366fc6deaa7f80fb126531838da70505c0aa"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/finishing.py",
+      "sha256": "f38b17820029397141ab97a76e5ead48ba6c8d23a20d59ee54e5051de3c3a6f3"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+      "sha256": "f10f260b5f282324ae832a57a0b466b6dacbc8d9e1f63f3110574629b7cfa75f"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/textures.py",
+      "sha256": "62148ac202d4f6d95cc0184768457707b97e852a11f8d4250ea61a85e15fb403"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/compositor/typography.py",
+      "sha256": "91e83a2f037791655bfa16cfad4179907207db9cc72665938ee8f309987e496c"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/detect_environment.py",
+      "sha256": "5ca0299e43d31c6aa2e2b661915f5c79704d9fbd7876a8378978bc542d1ea37d"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/extract_review_evidence.py",
+      "sha256": "3351d60e74d61c9641d6b0c57143540f49541b612a83c791d05f2c29716d3f9a"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/media_tools.py",
+      "sha256": "8ec9cf05104e68879ff1a01691a59c9ba1fc8c8d2ad139343e55d83a62b8696a"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/mix_audio.py",
+      "sha256": "8943166616aa23ca87ab663b373bfbf85815415ef9d98f9ca97752e61a8fc384"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/plan_timing.py",
+      "sha256": "eca99c517ab6a29cab93bb312cbdf3a64bb1980ee8a20ef2f053593b1d862612"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/prepare_cutouts.py",
+      "sha256": "006a0ae9f01d9f75f3bb9fcbe05f6f20d254a1d1d6508fde1304ac166914a051"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/quality_metrics.py",
+      "sha256": "171e7f4c526de5bc220d20327cb81284fce5332464ef6f5c51888270e9ce3ade"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/quality_triage.py",
+      "sha256": "a30f7b8f5c580fb101c41143bdae390437bd784701b96c26b0a6d94402bdb4ed"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/render_scene.py",
+      "sha256": "ab6056b3a8191860722053de3dcc988993389406335436f5fedae2b635606096"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/sfx_kit.py",
+      "sha256": "8a681ee927ffa9efb2dc6b2b4b5446cb816ee9044adf2b507dd5c093c3899158"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/timing_test.py",
+      "sha256": "18cede39fc82a804de012d62e816e4c19896f3549c9d3025989108a695458675"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/validate_choreography.py",
+      "sha256": "2176ef1c7ba41dbc8679fd4b7424013de0b4cdc567b3b3620d88d8abf6b53ac4"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/validate_shot_design.py",
+      "sha256": "000850cee201946a3c03b35e1c3d65d4e2d3765775a41f583d0d7699ec080599"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/validate_style_mode.py",
+      "sha256": "7d6a7bf389af08f733de16a632ee8f4925e9ce48a6383452d3963bcc48442c42"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/validate_timeline.py",
+      "sha256": "816b44805b2654f7a63845894a2eb9e90a26392ca79d652cfffb6355d1a1f626"
+    },
+    {
+      "path": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion/scripts/world_lookup.py",
+      "sha256": "fc0ad1bbd76bfc507f98517bd51189605be1737faa1abe40c783e44558a40ec0"
+    }
+  ],
+  "preparation": "complete",
+  "renders": {
+    "master": {
+      "status": "complete",
+      "completed_frames": 349,
+      "total_frames": 349,
+      "checkpoint": "/workspace/scratch/96206dc4d584/acceptance/tier-a/master/checkpoint.json",
+      "movie": "/workspace/scratch/96206dc4d584/acceptance/tier-a/film.mp4",
+      "delivery_role": "master",
+      "last_stop_reason": "requested_range_completed"
+    }
+  },
+  "output_root": "/workspace/scratch/96206dc4d584/acceptance/tier-a",
+  "motion_skill": "/workspace/scratch/96206dc4d584/mental-world-directors/skills/direct-mental-world-motion",
+  "external_inputs": [],
+  "scene": "scene-tier-a.json",
+  "audio_master": "/workspace/scratch/96206dc4d584/acceptance/tier-a/audio/mix_master.wav",
+  "total_frames": 349,
+  "fps": "24",
+  "prepared_artifacts": [
+    {
+      "path": "art-direction.json",
+      "sha256": "aaff1195a9af0f47cf3cf7b6aec04385cb150c6cbcd2a0a611f5fab0c85eaf22"
+    },
+    {
+      "path": "art-metadata.json",
+      "sha256": "c14b014118fca9dcb8c6492a02758be3560ba637c0243537bf9fb41d521c500c"
+    },
+    {
+      "path": "art-provenance.json",
+      "sha256": "c14b014118fca9dcb8c6492a02758be3560ba637c0243537bf9fb41d521c500c"
+    },
+    {
+      "path": "assets/demo-art/DejaVu-LICENSE.txt",
+      "sha256": "0176ab9956cca76ec646bd86ae18b62a8d10b8a03c9b8669a4c3e7545afb92bb"
+    },
+    {
+      "path": "assets/demo-art/DejaVuSans.ttf",
+      "sha256": "d5de6e26f38030920860115764ca92d76451e8de5beed78196f7d641d641c900"
+    },
+    {
+      "path": "assets/demo-art/DejaVuSerif-Bold.ttf",
+      "sha256": "bbe9edba304f763c19316fc5ef15fd14d66af4a38876878940340077e5199047"
+    },
+    {
+      "path": "assets/demo-art/S01-background.png",
+      "sha256": "d6794abb3a0d84b9a6892dda7770e36e915d3f8959efbbf19b5516551fda1c67"
+    },
+    {
+      "path": "assets/demo-art/S01-hero.png",
+      "sha256": "aaeee2ae555449436ee6f3f135f9ff9deb1fc139bd8972e880f7611cc678b8b6"
+    },
+    {
+      "path": "assets/demo-art/S01-midground.png",
+      "sha256": "2563c6cdf0cc5ddb9681aa19faa9ccf9f40b75023bd4271ece35a2d7e90760a7"
+    },
+    {
+      "path": "assets/demo-art/S02-background.png",
+      "sha256": "2297baf445e2d7d9fee3fecbfc3942d4b15ea7ca47893f7b5c8d73e1592a819c"
+    },
+    {
+      "path": "assets/demo-art/S02-hero.png",
+      "sha256": "ca99357148bc46c5cd27b4cb3c25e81f0fa6221210a2534734661317867e18cd"
+    },
+    {
+      "path": "assets/demo-art/S02-midground.png",
+      "sha256": "09c020e1c80660bc15ed6c4f4a5b6edf0fb3bb375bdbfe2eb2bc1f3c290d7673"
+    },
+    {
+      "path": "assets/demo-art/S03-background.png",
+      "sha256": "45d2c58cee0a8f0fbb1169c38da1ee186b145e0e4b85c5062b58e2be69b459b5"
+    },
+    {
+      "path": "assets/demo-art/S03-hero.png",
+      "sha256": "0ed0cc76fa771ef3f2e2376178293ed1f0100e8b51a4b3c912ddd040032815db"
+    },
+    {
+      "path": "assets/demo-art/S03-midground.png",
+      "sha256": "42540ff222863d99e60421d342ad1224b2a3302ac3036e170191e7e5d2edab36"
+    },
+    {
+      "path": "assets/demo-art/S04-background.png",
+      "sha256": "eb047a337071ef8239c4b52c8c0f285ce22be626ea2a4218384bf4fc130556b7"
+    },
+    {
+      "path": "assets/demo-art/S04-hero.png",
+      "sha256": "972fc426aed4045a65f96aeb63117785d1477172092a7c24187972f19fc90eea"
+    },
+    {
+      "path": "assets/demo-art/S04-midground.png",
+      "sha256": "8242379ef145544e713958bd392f44396ffb2792d6733fa469fe59e66a0cc961"
+    },
+    {
+      "path": "assets/demo-art/S05-arrival.png",
+      "sha256": "2750d0e41db679fbd5c93143009d994bdad08c8f9f1dc5bebabb8a8377043f59"
+    },
+    {
+      "path": "assets/demo-art/S05-background.png",
+      "sha256": "f4c5e09807b6a20f0a71a057eabadd64fa40cd9ed7511cc52121f2a6c5d1d82e"
+    },
+    {
+      "path": "assets/demo-art/S05-hero.png",
+      "sha256": "06f9f3363aeae57f3e4c46e28df4607a9ec70b521c5fe90b81d69fee291506c0"
+    },
+    {
+      "path": "assets/demo-art/S05-midground.png",
+      "sha256": "77bff2b63cfc0606e28412cdd31ccf17de902c4106091120970070762a412d42"
+    },
+    {
+      "path": "assets/demo-art/S06-background.png",
+      "sha256": "b0bb61953207bd453a7ffbd81dbdddbdb69212db2ac43ce69710ebf7b26faee6"
+    },
+    {
+      "path": "assets/demo-art/S06-hero.png",
+      "sha256": "ed10e593538d8a1d15d394c559c8b713d6b37852f1b3767d54cef7fa5cd7c940"
+    },
+    {
+      "path": "assets/demo-art/S06-midground.png",
+      "sha256": "23f8fd7fdf0d38bae0ff71a85eef2029b635944226aa5bba0e65e3f01ecfb56a"
+    },
+    {
+      "path": "assets/demo-art/S07-background.png",
+      "sha256": "32f49002d96c98dbc424c6e58c622d74b0d1bb623416c4e1aa74fed8110ce27b"
+    },
+    {
+      "path": "assets/demo-art/S07-hero.png",
+      "sha256": "c35f8209df603b0415230ec9429c4bc00789c03b883bd61a3ab49b1cdc9cc310"
+    },
+    {
+      "path": "assets/demo-art/S07-midground.png",
+      "sha256": "96bca198969d8fcf560b5b2c03b3cea009643d2d8966ae6ae96ac89801867087"
+    },
+    {
+      "path": "assets/demo-art/S07-parcel.png",
+      "sha256": "588231a445799792368f9d1e0bd9d787289a9680d46df68800f4d7f882e59b2a"
+    },
+    {
+      "path": "assets/demo-art/S08-background.png",
+      "sha256": "2a768a97a70f98093c7a752e3e203edf7fe9a2313ff36077b03abaf31dc69669"
+    },
+    {
+      "path": "assets/demo-art/S08-hero.png",
+      "sha256": "55611ae964f8e2dc7fae5266ef7e7ac6ef1b80a77b90b9c888fcc5a2486f04ab"
+    },
+    {
+      "path": "assets/demo-art/S08-midground.png",
+      "sha256": "14fb5d46f6458df3afe86d490bc41298907158b839a980fff841d22094eb99b2"
+    },
+    {
+      "path": "assets/demo-art/S09-background.png",
+      "sha256": "29c32da78a9a8356ff2598ff053d8de2e438a1458aa927b2aef6aca2c6f0cf76"
+    },
+    {
+      "path": "assets/demo-art/S09-hero.png",
+      "sha256": "55611ae964f8e2dc7fae5266ef7e7ac6ef1b80a77b90b9c888fcc5a2486f04ab"
+    },
+    {
+      "path": "assets/demo-art/S09-midground.png",
+      "sha256": "d006a0f129aea08cc37b382e777fcb7f85d74c79187cd0893f0528423d9f3510"
+    },
+    {
+      "path": "assets/demo-art/S10-background.png",
+      "sha256": "3aff7b1a6a79368344bebfc72e3588362a98a5df8cbeb9f91afdbb3cad9a1a3c"
+    },
+    {
+      "path": "assets/demo-art/S10-hero.png",
+      "sha256": "6bb2bc99588e48771db95c4f408b44b483d4ddd7ee2d162ee2f82eb8aff13df0"
+    },
+    {
+      "path": "assets/demo-art/S10-midground.png",
+      "sha256": "6f13a74cb178aec6e8af0521c82c2389c09df0f2c04a90b27f6a9d67a9920eb6"
+    },
+    {
+      "path": "assets/demo-art/S11-background.png",
+      "sha256": "af4d43ff60024697352bcd0596437ae9179b76478652329d29179a33b7053e4d"
+    },
+    {
+      "path": "assets/demo-art/S11-hero.png",
+      "sha256": "24588d9758e128b2ba5354ad15a6688af3ba6ba4689d70704f015a249ef8e192"
+    },
+    {
+      "path": "assets/demo-art/S11-imprint.png",
+      "sha256": "8c6244c462d4d92656a59e56fcb14781bece93aa556039e43bed14bb1a8ac4e7"
+    },
+    {
+      "path": "assets/demo-art/S11-midground.png",
+      "sha256": "50fae766accf974d9249e20dea7d2b6d88fadf9b5a1d62348b9d61a7cc757107"
+    },
+    {
+      "path": "assets/demo-art/S12-background.png",
+      "sha256": "8547eb746be19647b7b26265acb5aca162bc766c227f254b712c57ae69ff1314"
+    },
+    {
+      "path": "assets/demo-art/S12-hero.png",
+      "sha256": "b2de3c4f3ac213e0c7d531cebec37ae2145e2f1c6fa048326cc710c455949a68"
+    },
+    {
+      "path": "assets/demo-art/S12-midground.png",
+      "sha256": "da7d6e053c36fa1c4bfc7a5a96986d3604a96ed472d2d17943b5b4f450b0feac"
+    },
+    {
+      "path": "assets/demo-art/S12-parcel.png",
+      "sha256": "e1e9f4589d4c3ee78a88c1d030576540a7e48c88bdad60cd7ac6b9977b299111"
+    },
+    {
+      "path": "assets/plates-3d/S01-blender.log",
+      "sha256": "74489b0793291a7beffda8c4c732ab31701226ef8d6be8bb1aea11b8998455b0"
+    },
+    {
+      "path": "assets/plates-3d/S01-crop.png",
+      "sha256": "a29c3b519f986101eddf7feca6b0e847f08b389b76e1f95f0c3835f73e87f937"
+    },
+    {
+      "path": "assets/plates-3d/S01-input.json",
+      "sha256": "440d54ccd30fe00f5ff2c580efb9353f8ef049d9249069ad08ff6955aca330ee"
+    },
+    {
+      "path": "assets/plates-3d/S01-render.json",
+      "sha256": "9276da57c1544d53f7098fd1ea6ec1cc7728f361661670277a492939b112c5e0"
+    },
+    {
+      "path": "assets/plates-3d/S01.blend",
+      "sha256": "34e8be1382fcc9485115e2d94adb43fd3d47b4d03f3f96a62f24a3f9f2beeef3"
+    },
+    {
+      "path": "assets/plates-3d/S01.png",
+      "sha256": "4d8e1151c041b5f1438afb029fd121c756dfdaa40a72e3c220e404987b9181f1"
+    },
+    {
+      "path": "assets/plates-3d/S02-blender.log",
+      "sha256": "312267f675b22c71c53f401c3bd0017f57310c95643b1b856e679d29f3e1926e"
+    },
+    {
+      "path": "assets/plates-3d/S02-crop.png",
+      "sha256": "203a3aa1e39265b73cd89a183dbe7e6a1f7f755e0d5bbca7269aa4d72fb2e713"
+    },
+    {
+      "path": "assets/plates-3d/S02-input.json",
+      "sha256": "8b4aba6e0e21740373fc6fd784f7cb0644e7fdb78b706a21d9a49351502fe0b2"
+    },
+    {
+      "path": "assets/plates-3d/S02-render.json",
+      "sha256": "ecbb048ade7c26beda736f04c06a9deea7ea1bdef668715e57b244c7f6e1da79"
+    },
+    {
+      "path": "assets/plates-3d/S02.blend",
+      "sha256": "e02715f1e92662ae7e0543c6ea55bd70a5ae602116b919d547326d7d02dcf293"
+    },
+    {
+      "path": "assets/plates-3d/S02.png",
+      "sha256": "ff0514ce076f32fd60737131ec8daa5cb3fc4591c2b8798fbad308de2d90b5a5"
+    },
+    {
+      "path": "assets/plates-3d/S03-blender.log",
+      "sha256": "fef01297f47b7d989b99091bf4e45c4f81fbc15923f23c06cd71de761fa84ab0"
+    },
+    {
+      "path": "assets/plates-3d/S03-crop.png",
+      "sha256": "1022c982b764ef6fd28d443a410b8c112416697e52c56e7b0eabe35dc95d33c8"
+    },
+    {
+      "path": "assets/plates-3d/S03-input.json",
+      "sha256": "5e342ad7fb36986c1aa9fedff9099d94ba0d08f02192f4c093afdce0b85eb26e"
+    },
+    {
+      "path": "assets/plates-3d/S03-render.json",
+      "sha256": "e872ca9318ea30fe578839180f59820e4001efe834e1fa0d988d2717d218a5ba"
+    },
+    {
+      "path": "assets/plates-3d/S03.blend",
+      "sha256": "fcfca39e6def0fee3fd5c3230477bf42ad9e454b851e736d0e2d09784f545a82"
+    },
+    {
+      "path": "assets/plates-3d/S03.png",
+      "sha256": "edcc5801367e24f135ae12a7264028eb08923a0566f2ec5460134982080e792a"
+    },
+    {
+      "path": "assets/plates-3d/S04-blender.log",
+      "sha256": "59b5bf8299d17663434790e416a587adc72a1cd75974577525130fa4db412e95"
+    },
+    {
+      "path": "assets/plates-3d/S04-crop.png",
+      "sha256": "035d584a710c73be844434a1062ad6fb858e7f998639e16e61374457fab51e88"
+    },
+    {
+      "path": "assets/plates-3d/S04-input.json",
+      "sha256": "1676e6fe123d9aecd8fea7ab2da7c0be9cd408cbcb4ee47fcc5520b1d69e6a48"
+    },
+    {
+      "path": "assets/plates-3d/S04-render.json",
+      "sha256": "404595beda8c865cbb34ad8626e6cfd3e074345fe2a252170fe68f5efbd324de"
+    },
+    {
+      "path": "assets/plates-3d/S04.blend",
+      "sha256": "eefa2e7f7e701102c8e8b4375404e3e424e2d30c65ae5561e53ea84091c2016b"
+    },
+    {
+      "path": "assets/plates-3d/S04.png",
+      "sha256": "9ab9bafc0d6513697cc6f97a234fa0609f26ed8ac465ea6368c58b316baa6f0b"
+    },
+    {
+      "path": "assets/plates-3d/S05-blender.log",
+      "sha256": "400f79ac97bb2e24e39aabd6c15587dec4545255b36a91dbf397195501cdb59d"
+    },
+    {
+      "path": "assets/plates-3d/S05-crop.png",
+      "sha256": "f0093879743b440d95e5753c415358754566b9f10323d6e18e15b74a02001b91"
+    },
+    {
+      "path": "assets/plates-3d/S05-input.json",
+      "sha256": "1eba888e1cc939a082834074aae0bc885cacc3fcb86d2ed16d2b59555ba0afc9"
+    },
+    {
+      "path": "assets/plates-3d/S05-render.json",
+      "sha256": "5487403ff34b54a7a33601b7961692bd2b8cb71d6286feb97d692c64d14472f3"
+    },
+    {
+      "path": "assets/plates-3d/S05.blend",
+      "sha256": "032a1eb0a6bbb97db16e1389b6b6d7c1e1953fa29ffb4ac8baaa14c63fbaff7a"
+    },
+    {
+      "path": "assets/plates-3d/S05.png",
+      "sha256": "82289616735fcc958b6852dc0533bd7bc0dcc522ddeb3937d8fa306ac3eaf83d"
+    },
+    {
+      "path": "assets/plates-3d/S06-blender.log",
+      "sha256": "7560b3fb23f73eca6f3410a5109cb65ff2befc45906ec6f147ee46eb4140d2ff"
+    },
+    {
+      "path": "assets/plates-3d/S06-crop.png",
+      "sha256": "700f9e3ac771268c76ddf0ee1a400ae9034c06f5e4b724829a0beca407f84d61"
+    },
+    {
+      "path": "assets/plates-3d/S06-input.json",
+      "sha256": "241fc421369f9de08c39ae0f3c4500d32ee045380f585f1b1813685d4b6a9c16"
+    },
+    {
+      "path": "assets/plates-3d/S06-render.json",
+      "sha256": "dcdb1f33b26f88ba1c925c4bb1ff037cb64fea841f0fe62577e330096e2672b6"
+    },
+    {
+      "path": "assets/plates-3d/S06.blend",
+      "sha256": "5e9e76ad70ae4b6051a82cabcc56cc5ee0bc2d699936e42ed4569c7fe21134c3"
+    },
+    {
+      "path": "assets/plates-3d/S06.png",
+      "sha256": "09d5ab37feb3ed19ee63c1dbe0caa5b4f29597eafc502d7ceb3f6fee794cb864"
+    },
+    {
+      "path": "assets/plates-3d/S07-blender.log",
+      "sha256": "9f90db4dd17c95a1aeaffac92eacc32d02502ee9205e9e8c200d2a1d46ab3133"
+    },
+    {
+      "path": "assets/plates-3d/S07-crop.png",
+      "sha256": "1859379e74bcabb7700f87741559203905bf59c41fb0dd014e6398f3daa61b6b"
+    },
+    {
+      "path": "assets/plates-3d/S07-input.json",
+      "sha256": "3281adeef21dd7ad5a564ac7e802e94f1ee59331f3b5f2f7f140168dde92a5ed"
+    },
+    {
+      "path": "assets/plates-3d/S07-render.json",
+      "sha256": "dbacfbcfbd1886fa54870c346416091fd21c0646dd548569ec703e55f8b4b114"
+    },
+    {
+      "path": "assets/plates-3d/S07.blend",
+      "sha256": "db95b34ae49cf9d85cfffbd5665985ded1b02d7d79205c7e37a0c54b47161887"
+    },
+    {
+      "path": "assets/plates-3d/S07.png",
+      "sha256": "aadde54da94a826e8d141c08a9b5e4d24846199f8f45b1cf1f2550b756bdbed5"
+    },
+    {
+      "path": "assets/plates-3d/S08-blender.log",
+      "sha256": "cf80f0ca119bcacfb7c78fe820416b57ab5a2f10766528a7add076499d8d4c4b"
+    },
+    {
+      "path": "assets/plates-3d/S08-crop.png",
+      "sha256": "c4e69dbd90085a582d8c36792188d1f771d0e212cba75f933a422d0b82febc76"
+    },
+    {
+      "path": "assets/plates-3d/S08-input.json",
+      "sha256": "f7a6bd3f9169852e14512c5493e3e2e199eb24f6a4a2cfa7716cd7da737e2e75"
+    },
+    {
+      "path": "assets/plates-3d/S08-render.json",
+      "sha256": "f197af4b59c28b260003c302a9e1eab8d2f07b6a3bcff6d3347d0d475eeebaa0"
+    },
+    {
+      "path": "assets/plates-3d/S08.blend",
+      "sha256": "28998e1fd04f060fbcfe6024962c7ed55aff31657d64f253178aaa75df3419e6"
+    },
+    {
+      "path": "assets/plates-3d/S08.png",
+      "sha256": "e91659cda006422604880228fddfc39981501bc20efe67ea2f973841628eec26"
+    },
+    {
+      "path": "assets/plates-3d/S09-blender.log",
+      "sha256": "fae37455a62c41096239cba2442d6e21378d9189d633b5c15c417da2fba2eef4"
+    },
+    {
+      "path": "assets/plates-3d/S09-crop.png",
+      "sha256": "f3d4308134e1e86b9226a15fdf5e776397e27596398072c10fe6a0d1adfe7a1c"
+    },
+    {
+      "path": "assets/plates-3d/S09-input.json",
+      "sha256": "264a82bad6391264e2dbbc344041ce18d4ee29227782049927ec022f8c77cdcd"
+    },
+    {
+      "path": "assets/plates-3d/S09-render.json",
+      "sha256": "7c7dcf41ef775d3565421798d1ca5b81a019c9e3f053dc5a5449436a2e0e6472"
+    },
+    {
+      "path": "assets/plates-3d/S09.blend",
+      "sha256": "5e362687a01f61dd1d35a0861241c6b54dfeb20e7ea2929fc7828ac1e24f9825"
+    },
+    {
+      "path": "assets/plates-3d/S09.png",
+      "sha256": "e91659cda006422604880228fddfc39981501bc20efe67ea2f973841628eec26"
+    },
+    {
+      "path": "assets/plates-3d/S10-blender.log",
+      "sha256": "e4a8847a91702cc245a5da7e0fe262d3592c93b5d327b6ca7776d08799bc59be"
+    },
+    {
+      "path": "assets/plates-3d/S10-crop.png",
+      "sha256": "7dff32f1d35b0cdacb5e0092a08954b2a63806abfd602bf7ea36afc5f765de27"
+    },
+    {
+      "path": "assets/plates-3d/S10-input.json",
+      "sha256": "126e8fb0095fb1d7c29a6eed334a841d79a891c13b27f690055d1ca1006e8a39"
+    },
+    {
+      "path": "assets/plates-3d/S10-render.json",
+      "sha256": "9ee92ac21a6edefb19767ad0084dc9b02742d6a7a9a80cebce3ece42ef71ddd4"
+    },
+    {
+      "path": "assets/plates-3d/S10.blend",
+      "sha256": "8dcaabbb5be317be2233d646849c0c76419aad621d62e067173f882dc6adff71"
+    },
+    {
+      "path": "assets/plates-3d/S10.png",
+      "sha256": "d15038d9e5a3146aff756ac7efe719e782ddb23a52c287ec8d4d74d2c632ac3d"
+    },
+    {
+      "path": "assets/plates-3d/S11-blender.log",
+      "sha256": "ba446c65f082de4ff19042be267d9e33f1bf82afa2430407992a35e79ae0cf58"
+    },
+    {
+      "path": "assets/plates-3d/S11-crop.png",
+      "sha256": "66e972ec393dfbb73477b48d0452896b96095af496bde9477d48edca31d05171"
+    },
+    {
+      "path": "assets/plates-3d/S11-input.json",
+      "sha256": "85af0983e6034e87e5b97d551270ea5de96cc4cd41ce737cb42e46f5efd2246c"
+    },
+    {
+      "path": "assets/plates-3d/S11-render.json",
+      "sha256": "35c888fb5bba7d362e7cde80a7573d4a7b1018bca0d6beef40f3ba303a249ec2"
+    },
+    {
+      "path": "assets/plates-3d/S11.blend",
+      "sha256": "a5852e12013af07aa7db3124173fcf5c2cc875c1bf6fbad91f24410715985969"
+    },
+    {
+      "path": "assets/plates-3d/S11.png",
+      "sha256": "bd557612bc898e0b2ec17f0ead51ccae07f800741e045897031b66093c9b0e15"
+    },
+    {
+      "path": "assets/plates-3d/S12-blender.log",
+      "sha256": "81f5acfc854c01c08af4b2f18ee07d16f0661cadf7b51561bf2f7402417ea6c1"
+    },
+    {
+      "path": "assets/plates-3d/S12-crop.png",
+      "sha256": "5062e9227b3faa1e28e237975aa7892a72e2c5c9163a59a2ad44248935661c46"
+    },
+    {
+      "path": "assets/plates-3d/S12-input.json",
+      "sha256": "0f1d7d31714061a624df5e5382f877328153ebdc457214e28af893ac11d16797"
+    },
+    {
+      "path": "assets/plates-3d/S12-render.json",
+      "sha256": "57cd84050d405cbbb48c77c24108389584713e580637002b17a89467e66cfaea"
+    },
+    {
+      "path": "assets/plates-3d/S12.blend",
+      "sha256": "3722b14f414161ac5740ab04ceed2b2befcfe7c3d061091fd09fc28faecdc3da"
+    },
+    {
+      "path": "assets/plates-3d/S12.png",
+      "sha256": "9014a50c6d8816a482cdde6ab096b160dd7915f167bf7ce3239e6594351d475b"
+    },
+    {
+      "path": "assets/plates-3d/checkpoint.json",
+      "sha256": "bfa98cd1a5167de2f4d25e8a316a3a489d8940798f022bd4d6f1f65017a03aa1"
+    },
+    {
+      "path": "assets/plates-3d/plates.json",
+      "sha256": "b89c60081cdb23e0c8626b90e5c9755553ca6d864e2d3af9a2963f3598ef6370"
+    },
+    {
+      "path": "assets/plates-3d/prepared-paper.png",
+      "sha256": "a45a1d6ab2ac08b65d764566946de4aa4892b14124adfef34fa9e10b6e829340"
+    },
+    {
+      "path": "audio/ambience.wav",
+      "sha256": "46107f1c62d7df2fe7339723f1ce45473eae63e5a0e2771097a1fce5daf622e0"
+    },
+    {
+      "path": "audio/demo-audio.json",
+      "sha256": "5aa2ad98b003cf1774bd71a81ec650c999010092ed79a7b5f1bbd31ba93f84fc"
+    },
+    {
+      "path": "audio/logs/000_ffmpeg_version.log",
+      "sha256": "b241942a091ee91966e5b04017a34f1f2a3bcfb1cf80a195e274db03874459d9"
+    },
+    {
+      "path": "audio/logs/001_decode_voice.log",
+      "sha256": "af810338a38e68d6101ace77098d18f3703d1894101d11b5dfcdc8cbcdcbcb95"
+    },
+    {
+      "path": "audio/logs/002_decode_music.log",
+      "sha256": "8f2fab13351b51cb6a11a63ba24f7b79873f64a42c73715b9aa4fdc974c13889"
+    },
+    {
+      "path": "audio/logs/003_decode_sfx.log",
+      "sha256": "2d10d2a00be2ae9b8c0ac635c99081c9968661f6145c44a115a60c732016b9a7"
+    },
+    {
+      "path": "audio/logs/004_decode_ambience.log",
+      "sha256": "9db31e9737649e344d88803a5374b27d4e976696ddc2bfb79db6adeeaf418820"
+    },
+    {
+      "path": "audio/logs/005_decode_sub.log",
+      "sha256": "7a5fcaf07049547f92a66d04a035ef084fa1fdc571dab68b4cd3ed50e376be22"
+    },
+    {
+      "path": "audio/logs/006_voice_stem.log",
+      "sha256": "8f5f28f17adb5775b4784144918158404f9d21214bd9eadc6b905382302bae6a"
+    },
+    {
+      "path": "audio/logs/007_music_ducked_stem.log",
+      "sha256": "06678b3fe0e0fb653caed08a811ad85efaf43d3fff8e8b520913b2fa3e817f88"
+    },
+    {
+      "path": "audio/logs/008_sfx_with_sub_stem.log",
+      "sha256": "dc25c4bea3e669fed0d12d026770fcaa1a54aa564a31fae434739a6a65ba963f"
+    },
+    {
+      "path": "audio/logs/009_ambience_stem.log",
+      "sha256": "84a763e6953c02626fd3546694bac3aa98ba2d82a20427cd83706398ba9a3b0e"
+    },
+    {
+      "path": "audio/logs/010_sum_stems.log",
+      "sha256": "9d7aa5a6845d1bd0321adf9d503089da12d2d017e4a34301f43f778ba8a3746a"
+    },
+    {
+      "path": "audio/logs/011_loudnorm_first_1.log",
+      "sha256": "34ecf2877b672e8afde2b3f8a749603e83f23052895864a96723a041579b1f26"
+    },
+    {
+      "path": "audio/logs/012_loudnorm_second_1.log",
+      "sha256": "8dd37ffe9a4cc408b64f3e10b84d88fc73b102d86ae21877cd93d5168396e633"
+    },
+    {
+      "path": "audio/logs/013_pcm_ebur128_1.log",
+      "sha256": "cb9cc09b2576372e5da1a65b6cbb33e5d0bb66504025a25ff785a8f70617cd77"
+    },
+    {
+      "path": "audio/logs/014_aac_encode_1.log",
+      "sha256": "bca2b90887b30abd1a1d4122bff23409ee67cbe61ac8f23f8b4205c708953217"
+    },
+    {
+      "path": "audio/logs/015_aac_ebur128_1.log",
+      "sha256": "0ae3ae59aea78a192fbd48462831531a2e6bdfc7e3625afb874870e794796b18"
+    },
+    {
+      "path": "audio/logs/016_aac_full_decode_1.log",
+      "sha256": "5383c7bdfa1aafb31d525ca25881fdccd3a7cb7639e1f777109584c95d4a9dbb"
+    },
+    {
+      "path": "audio/logs/017_sum_stems.log",
+      "sha256": "9fbc28168fd146b39678d36a14de0604b97f67dfb34e1de5142fda57c82504e4"
+    },
+    {
+      "path": "audio/logs/018_reconstruct_master.log",
+      "sha256": "cabe118647c1eebaa4685d21be737f3e943b843c55f243a52a371714d4f0fe3b"
+    },
+    {
+      "path": "audio/mix_aac_320k.m4a",
+      "sha256": "b7d8b3d2015011d0d05aec19b2d259522237a8be062e61a504ac5d97b2c59d1f"
+    },
+    {
+      "path": "audio/mix_master.wav",
+      "sha256": "956aa28ae78d0354715f9cf7b41f65a8e9cf1b1fcad980e9884b00614bee12a9"
+    },
+    {
+      "path": "audio/mix_premaster.wav",
+      "sha256": "16dcfca336466f78e73397744028b760e295a8565f3e16bb6fa3a38ddf250654"
+    },
+    {
+      "path": "audio/mix_report.json",
+      "sha256": "14b1a9cb85627f61f69ddf5c27218535334c737984e4e3226e27417c0f103788"
+    },
+    {
+      "path": "audio/music.wav",
+      "sha256": "f802609fb2a824146fe5bf20559963069e3e2bdbd36477ea7b2bd9d8296598d6"
+    },
+    {
+      "path": "audio/sfx.wav",
+      "sha256": "6bea73fa4f381982822122b5c7a2a7290edfe8a097177fffda41fa61e3c075a4"
+    },
+    {
+      "path": "audio/voice.wav",
+      "sha256": "5f9b239fa7fc00fbb80019f547b827edf10e7c60f054069f20a7310aafd35e5b"
+    },
+    {
+      "path": "audio-cues/ambience.wav",
+      "sha256": "7b46a268bec52a85561458db8d1e99989a31167bd27c8d60c1c4f4a1a56bd5ca"
+    },
+    {
+      "path": "audio-cues/cues.json",
+      "sha256": "5754d6909a032e848b859aefa7ab2bd508e5f0bedc61a2497e7f148f0a51efd2"
+    },
+    {
+      "path": "audio-cues/sfx.wav",
+      "sha256": "ed2ac827f5c8f6e77c92dbcd88ce36174955ae109a1205ed7aebff958707e1ce"
+    },
+    {
+      "path": "audio-cues/sub.wav",
+      "sha256": "11a5dad8f38662b236fa6043d4087626fbaa5708350526a10e1eda1b24005efb"
+    },
+    {
+      "path": "audio-score/music-original.wav",
+      "sha256": "e97d751c497d280f0217c69bd3907207ef4f9ff160c8bc67d51bf4cd15188057"
+    },
+    {
+      "path": "audio-score/score.json",
+      "sha256": "89096106fb0f44035c9647182303508178f35f51f343afcf74bdb68f77bfc2f1"
+    },
+    {
+      "path": "audio-score/sfx-events.json",
+      "sha256": "117e420a6da80b4c875201968cf1ee913d75636b00ed91fc49964f9da2d87e79"
+    },
+    {
+      "path": "audio-source/narration.wav",
+      "sha256": "bdf426ea4203b5fdd5fd1f3f317a2d02f5766ed946ea54c5f5c4d7a644384856"
+    },
+    {
+      "path": "audio-source/source-report.json",
+      "sha256": "9179fcf2c2d3c4baa59cd1dea9a684fcd44bec386ee60934a164c920e78f2eec"
+    },
+    {
+      "path": "audio-source/word-cues.json",
+      "sha256": "6d49df3ac2179381ef4328d7d0a74030f964bb8067f68e50defefc6afe05009b"
+    },
+    {
+      "path": "audio-summary.json",
+      "sha256": "5aa2ad98b003cf1774bd71a81ec650c999010092ed79a7b5f1bbd31ba93f84fc"
+    },
+    {
+      "path": "brief.json",
+      "sha256": "892dc3d4b8bdc30fea6252909bf9453bf5d302e6ad47d8a6ebccfa345ca5dc5b"
+    },
+    {
+      "path": "choreography.json",
+      "sha256": "fb2a0542ae54d78a1cb74ba3b24e5e137879a35dfd62458c2e66affc979ce8c6"
+    },
+    {
+      "path": "demo-plan.json",
+      "sha256": "1905524eebba40e982e9448c7040332ac15bf72722700dc62a8b11916c4fd95a"
+    },
+    {
+      "path": "environment.json",
+      "sha256": "50f1bd577cfdc6c391445781dffdad77bbc2c0ba420100b192d805089fd0e92d"
+    },
+    {
+      "path": "plan-validation.json",
+      "sha256": "94fbb381048c8cfbf6720c5b84f139566227012a8e7c0daba9ae2312f2bf835e"
+    },
+    {
+      "path": "scene-tier-a.json",
+      "sha256": "4bdcbb7ee12813983236168394290ef7d15d0e687ba503f8625f7935a1a2df0b"
+    },
+    {
+      "path": "scene.json",
+      "sha256": "7fb9809c4edff5ddcf3f607ccc466459188c4ae0dad3e5a3c068503c8fc61b07"
+    },
+    {
+      "path": "script.txt",
+      "sha256": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2"
+    },
+    {
+      "path": "sfx-events.json",
+      "sha256": "117e420a6da80b4c875201968cf1ee913d75636b00ed91fc49964f9da2d87e79"
+    },
+    {
+      "path": "shot-ledger.json",
+      "sha256": "aae17e878d82dec633911f3c4b64728f9b24689497c6ba12cf42bdffc690956a"
+    },
+    {
+      "path": "style-frames/frame-000018.png",
+      "sha256": "001e0d293afedc6d2d04e4def22b6ef0f6203f00fe1a1cf86e493cd70f74f5ca"
+    },
+    {
+      "path": "style-frames/frame-000135.png",
+      "sha256": "295d2b222355bb3908ee3e9e23e1b9e3d737115b45a0c5987542db59648df825"
+    },
+    {
+      "path": "style-frames/frame-000260.png",
+      "sha256": "94fbf0cfb5500e98dd175f0325955b4e9b0fdf264c0b6fade07229fc3347da35"
+    },
+    {
+      "path": "style-frames/index.json",
+      "sha256": "d9f3c15e26b4170a69f796a79ebd6663c8b6b9f7873d9173f9b605d3a11b66da"
+    },
+    {
+      "path": "timing-plan.json",
+      "sha256": "90ee5f601857b2a4ce672694d1f8acea37457cde3bc0b9f5eed5a6c61d8f0b32"
+    },
+    {
+      "path": "word-timing.json",
+      "sha256": "6d49df3ac2179381ef4328d7d0a74030f964bb8067f68e50defefc6afe05009b"
+    }
+  ]
+}

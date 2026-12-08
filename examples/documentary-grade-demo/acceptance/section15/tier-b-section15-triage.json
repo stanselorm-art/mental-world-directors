@@ -1,0 +1,1769 @@
+{
+  "schema": "mental-world-quality-triage/1",
+  "status": "triage_only",
+  "quality_pass": null,
+  "scope": "Warnings and measured/declared evidence only; no aesthetic, uniqueness, continuity, listening or delivery acceptance",
+  "source": {
+    "video": "/workspace/scratch/96206dc4d584/acceptance/tier-b/film.mp4",
+    "video_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74",
+    "manifest": "/workspace/scratch/96206dc4d584/acceptance/tier-b/shot-ledger.json",
+    "manifest_sha256": "aae17e878d82dec633911f3c4b64728f9b24689497c6ba12cf42bdffc690956a",
+    "plan_sha256": "92beac75febd5bb2c5ab2b6a9dd8291247b8744693cb2506abe8c0bf84b3ced5",
+    "fps": "24",
+    "total_frames": 349,
+    "width": 1920,
+    "height": 1080,
+    "native_resolution": true,
+    "source_files_unchanged": true,
+    "metadata_measurement": {
+      "tool": "ffprobe",
+      "tool_path": "/usr/bin/ffprobe",
+      "command": [
+        "/usr/bin/ffprobe",
+        "-v",
+        "error",
+        "-select_streams",
+        "v:0",
+        "-show_streams",
+        "-show_format",
+        "-of",
+        "json",
+        "/workspace/scratch/96206dc4d584/acceptance/tier-b/film.mp4"
+      ]
+    }
+  },
+  "annotations": {
+    "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/section15-annotations.json",
+    "sha256": "ada2110d21119cfa1737f980dfc60429a8e452aa39e80f5cd400226b21a0325f",
+    "artifacts": [
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/audio-buses/ambience.wav",
+        "sha256": "7b46a268bec52a85561458db8d1e99989a31167bd27c8d60c1c4f4a1a56bd5ca"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/audio-buses/sfx.wav",
+        "sha256": "ed2ac827f5c8f6e77c92dbcd88ce36174955ae109a1205ed7aebff958707e1ce"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/audio-buses/sub.wav",
+        "sha256": "11a5dad8f38662b236fa6043d4087626fbaa5708350526a10e1eda1b24005efb"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000113.png",
+        "sha256": "397897df12336d294d1b654f5e0cc5b62f107dda4dfd0b799e23cd8e179cd8c8"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000114.png",
+        "sha256": "0f16b81bef16c67c61e1865c10e52b41757836ab9e45cd33a8e23211bc5154a2"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000115.png",
+        "sha256": "de013910f7f6579edb5ebc68f2e327db0121a71b0cde3f649a135cd52ece5e37"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000116.png",
+        "sha256": "3a23143b63b2a685fa099bcf436bd81317c4fddc6d648214c4c4d43d9fec3c73"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000117.png",
+        "sha256": "ab83052c2ba218b7698f1ee14a2e5526446fc1d168d4a0c3bd86bd351ed8518d"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000233.png",
+        "sha256": "7cd329a5fc41bd5edd6eda5b67aacc110138d8b587cba7958b861168a451dfc0"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/evidence/frames/frame_000234.png",
+        "sha256": "7a3dca1ce3c7cab9f7017cd52ac8eee13f9401124b5612664966dec2f76589e3"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S01.png",
+        "sha256": "485a45116e8327e00547a4801047d99cf35255fbf2c16159acefb2c5bad34def"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S02.png",
+        "sha256": "0f662f3118ab7f898e82d633e6169efb1c47bcf42f4e2aa3a3099cd432c9b9ff"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S03.png",
+        "sha256": "7aa51f98b694b216b8babc6a0fb329ebe12cb3a9907caf4fec0841262ce5f573"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S04.png",
+        "sha256": "7b8624d3a1006e6b831d74d1a264655f378e85c1594798d5b92a34323a06a99a"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S05.png",
+        "sha256": "0c4e1dbf3fa3869b0def0f441ab93393a21959afb8af174d9e448cf3c5cd9ea6"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S06.png",
+        "sha256": "9bb876071c1ffa0dfb759d45274dfb8b90bc87b06fb4d226d1323feb8aecbd5e"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S07.png",
+        "sha256": "51ada2458063472129d514336269513d7b7c80a47fe1182bef60a33e3b6410db"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S08.png",
+        "sha256": "685bc8d0277c0b780c6f9e6b1cfd86fada23fd2bfc3705d71c729c9cd823a685"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S09.png",
+        "sha256": "093b32026c4e55ab592b4eadb19142ac11ee262345f1eeb98d4c8688433ff615"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S10.png",
+        "sha256": "ac571bf00d2d550c3e0167f4d03c285de52b42c0aad2a0372db58bf9260a3d18"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S11.png",
+        "sha256": "44504345773e97426828ae2211d98e60983b7c01a08325547913ce4a58a65c85"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/masks/S12.png",
+        "sha256": "d777d5581f92cfd1add467bb79dfccf37631dd65029fa64af959e5c364254bd4"
+      },
+      {
+        "path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/sfx-cues.json",
+        "sha256": "719b5f2e78f5a73f59523c3e4ba95a3b8e6b044bc8492e0af06291f3d275025b"
+      }
+    ]
+  },
+  "thresholds": {
+    "near_black_mean_luma": 0.02,
+    "cut_luma_jump": 0.25,
+    "near_flat_fraction": 0.2,
+    "structural_motion_difference": 0.003,
+    "frozen_run_seconds": 0.5,
+    "visual_gap_seconds": 4,
+    "long_information_gap_seconds": 8,
+    "match_cut_position_jump_width": 0.1
+  },
+  "resource_bounds": {
+    "timeout_seconds": 600.0,
+    "max_pixels": 16777216,
+    "max_frames": 2000000,
+    "memory_strategy": "At most current/previous/anchor native RGB frames plus bounded per-frame metric/mask work; no all-frame image array. Numeric audits stream to JSONL."
+  },
+  "decode": {
+    "decoded_frames": 349,
+    "pts_records": 349,
+    "time_base": "1/12288",
+    "frame_rate": "24",
+    "first_pts": 0,
+    "last_pts": 178176,
+    "every_pts_checked": true,
+    "square_pixel_geometry_checked": true,
+    "observed_color_transfers": [
+      "bt709"
+    ],
+    "pts_tolerance_seconds": "15817/192000000",
+    "transition_frame_images_verified": 7
+  },
+  "color_assumption": {
+    "status": "sdr_srgb_assumption",
+    "observed_transfers": [
+      "bt709"
+    ],
+    "unsupported_transfers": [],
+    "text_contrast_usable": true,
+    "assumption": "Native FFmpeg RGB24 samples are interpreted as SDR sRGB for local contrast. No tone mapping or transfer conversion is silently applied.",
+    "limit": "This is not a calibrated display/HDR contrast measurement. Untagged or supported SDR video still relies on the stated sRGB interpretation."
+  },
+  "pixel_method": {
+    "method": "native-resolution luma; separable 5-tap binomial blur; area-weighted edge-padded tiles",
+    "luminance_domain": "gamma-encoded normalized RGB; Rec. 709 coefficients; unit 0..1",
+    "thresholds": {
+      "smoothed_std": 0.01,
+      "smoothed_mean_gradient": 0.02
+    },
+    "limitations": [
+      "Luma statistics do not identify a material, meaningful visual detail or intentional negative space.",
+      "Fine grain or fine patterned texture may occupy the same high-frequency-only category.",
+      "Color-only structure and gradients can cause false positives or false negatives; inspect the actual frame."
+    ]
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start_frame": 0,
+      "end_frame_exclusive": 27,
+      "frame_count": 27,
+      "nonfade_frames": 27,
+      "identical_pairs": 0,
+      "stationary_pairs": 13,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.2916666666666667,
+      "mean_luminance": 0.2680922288122797,
+      "mean_near_flat_fraction": 0.7383904892546868,
+      "mean_luminance_outside_documented_fades": 0.2680922288122797
+    },
+    {
+      "id": "S02",
+      "start_frame": 27,
+      "end_frame_exclusive": 49,
+      "frame_count": 22,
+      "nonfade_frames": 22,
+      "identical_pairs": 0,
+      "stationary_pairs": 6,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.20833333333333334,
+      "mean_luminance": 0.30422256450576474,
+      "mean_near_flat_fraction": 0.7442929292929292,
+      "mean_luminance_outside_documented_fades": 0.30422256450576474
+    },
+    {
+      "id": "S03",
+      "start_frame": 49,
+      "end_frame_exclusive": 87,
+      "frame_count": 38,
+      "nonfade_frames": 38,
+      "identical_pairs": 0,
+      "stationary_pairs": 20,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.3333333333333333,
+      "mean_luminance": 0.33765727222699715,
+      "mean_near_flat_fraction": 0.7568388564002598,
+      "mean_luminance_outside_documented_fades": 0.33765727222699715
+    },
+    {
+      "id": "S04",
+      "start_frame": 87,
+      "end_frame_exclusive": 115,
+      "frame_count": 28,
+      "nonfade_frames": 28,
+      "identical_pairs": 0,
+      "stationary_pairs": 10,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.16666666666666666,
+      "mean_luminance": 0.28482015840398606,
+      "mean_near_flat_fraction": 0.7696516754850089,
+      "mean_luminance_outside_documented_fades": 0.28482015840398606
+    },
+    {
+      "id": "S05",
+      "start_frame": 115,
+      "end_frame_exclusive": 149,
+      "frame_count": 34,
+      "nonfade_frames": 31,
+      "identical_pairs": 0,
+      "stationary_pairs": 15,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.3333333333333333,
+      "mean_luminance": 0.37214621057562924,
+      "mean_near_flat_fraction": 0.7023166303558459,
+      "mean_luminance_outside_documented_fades": 0.3789769579500469
+    },
+    {
+      "id": "S06",
+      "start_frame": 149,
+      "end_frame_exclusive": 171,
+      "frame_count": 22,
+      "nonfade_frames": 19,
+      "identical_pairs": 0,
+      "stationary_pairs": 7,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.16666666666666666,
+      "mean_luminance": 0.3915724840561545,
+      "mean_near_flat_fraction": 0.8158473625140293,
+      "mean_luminance_outside_documented_fades": 0.41560353073200595
+    },
+    {
+      "id": "S07",
+      "start_frame": 171,
+      "end_frame_exclusive": 197,
+      "frame_count": 26,
+      "nonfade_frames": 26,
+      "identical_pairs": 0,
+      "stationary_pairs": 12,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.20833333333333334,
+      "mean_luminance": 0.28405006107479597,
+      "mean_near_flat_fraction": 0.7763912630579296,
+      "mean_luminance_outside_documented_fades": 0.28405006107479597
+    },
+    {
+      "id": "S08",
+      "start_frame": 197,
+      "end_frame_exclusive": 234,
+      "frame_count": 37,
+      "nonfade_frames": 37,
+      "identical_pairs": 0,
+      "stationary_pairs": 21,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.3333333333333333,
+      "mean_luminance": 0.34835161065292386,
+      "mean_near_flat_fraction": 0.704284284284284,
+      "mean_luminance_outside_documented_fades": 0.34835161065292386
+    },
+    {
+      "id": "S09",
+      "start_frame": 234,
+      "end_frame_exclusive": 275,
+      "frame_count": 41,
+      "nonfade_frames": 41,
+      "identical_pairs": 0,
+      "stationary_pairs": 31,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.4166666666666667,
+      "mean_luminance": 0.38397986096275866,
+      "mean_near_flat_fraction": 0.7476031315868715,
+      "mean_luminance_outside_documented_fades": 0.38397986096275866
+    },
+    {
+      "id": "S10",
+      "start_frame": 275,
+      "end_frame_exclusive": 298,
+      "frame_count": 23,
+      "nonfade_frames": 23,
+      "identical_pairs": 0,
+      "stationary_pairs": 10,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.25,
+      "mean_luminance": 0.26074717003990683,
+      "mean_near_flat_fraction": 0.7659366612989801,
+      "mean_luminance_outside_documented_fades": 0.26074717003990683
+    },
+    {
+      "id": "S11",
+      "start_frame": 298,
+      "end_frame_exclusive": 322,
+      "frame_count": 24,
+      "nonfade_frames": 24,
+      "identical_pairs": 0,
+      "stationary_pairs": 8,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.16666666666666666,
+      "mean_luminance": 0.3529746951484247,
+      "mean_near_flat_fraction": 0.7746913580246915,
+      "mean_luminance_outside_documented_fades": 0.3529746951484247
+    },
+    {
+      "id": "S12",
+      "start_frame": 322,
+      "end_frame_exclusive": 349,
+      "frame_count": 27,
+      "nonfade_frames": 27,
+      "identical_pairs": 0,
+      "stationary_pairs": 10,
+      "frozen_runs": [],
+      "longest_frozen_seconds": 0.25,
+      "mean_luminance": 0.35145105905419094,
+      "mean_near_flat_fraction": 0.7787334247828073,
+      "mean_luminance_outside_documented_fades": 0.35145105905419094
+    }
+  ],
+  "cuts": [
+    {
+      "boundary_id": "B01",
+      "cut_frame": 27,
+      "before_frame": 26,
+      "before_mean_luma": 0.2017304437489872,
+      "after_mean_luma": 0.14943980443011107,
+      "absolute_luma_jump": 0.05229063931887612,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B02",
+      "cut_frame": 49,
+      "before_frame": 48,
+      "before_mean_luma": 0.3161394776392478,
+      "after_mean_luma": 0.31932150569187484,
+      "absolute_luma_jump": 0.0031820280526270173,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B03",
+      "cut_frame": 87,
+      "before_frame": 86,
+      "before_mean_luma": 0.27445657448542204,
+      "after_mean_luma": 0.2444219136747505,
+      "absolute_luma_jump": 0.03003466081067155,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B04",
+      "cut_frame": 115,
+      "before_frame": 114,
+      "before_mean_luma": 0.3082990735814185,
+      "after_mean_luma": 0.3060588240451654,
+      "absolute_luma_jump": 0.002240249536253125,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B05",
+      "cut_frame": 149,
+      "before_frame": 148,
+      "before_mean_luma": 0.2250662216025744,
+      "after_mean_luma": 0.15798621430888163,
+      "absolute_luma_jump": 0.06708000729369276,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B06",
+      "cut_frame": 171,
+      "before_frame": 170,
+      "before_mean_luma": 0.3292603658948397,
+      "after_mean_luma": 0.27719745841550636,
+      "absolute_luma_jump": 0.05206290747933334,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B07",
+      "cut_frame": 197,
+      "before_frame": 196,
+      "before_mean_luma": 0.30056098587665475,
+      "after_mean_luma": 0.3108638230962125,
+      "absolute_luma_jump": 0.01030283721955777,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B08",
+      "cut_frame": 234,
+      "before_frame": 233,
+      "before_mean_luma": 0.35117213103718653,
+      "after_mean_luma": 0.37780836695409237,
+      "absolute_luma_jump": 0.026636235916905837,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B09",
+      "cut_frame": 275,
+      "before_frame": 274,
+      "before_mean_luma": 0.31443252250766324,
+      "after_mean_luma": 0.27504024258055176,
+      "absolute_luma_jump": 0.03939227992711147,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B10",
+      "cut_frame": 298,
+      "before_frame": 297,
+      "before_mean_luma": 0.2847941420836673,
+      "after_mean_luma": 0.30211890679680997,
+      "absolute_luma_jump": 0.01732476471314265,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    },
+    {
+      "boundary_id": "B11",
+      "cut_frame": 322,
+      "before_frame": 321,
+      "before_mean_luma": 0.35898289429773733,
+      "after_mean_luma": 0.35062762024389854,
+      "absolute_luma_jump": 0.00835527405383879,
+      "declared_motivation": null,
+      "motivation_status": "none_declared",
+      "jump_above_threshold": false
+    }
+  ],
+  "annotated_checks": {
+    "text_regions": {
+      "status": "annotated_only",
+      "measurements": [
+        {
+          "id": "type-S01",
+          "frame": 12,
+          "declared_region": [
+            126,
+            697,
+            539,
+            189
+          ],
+          "status": "measured",
+          "ratio": 2.912983723527402,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            126,
+            697,
+            539,
+            189
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 28006,
+          "declared_ink_used": false,
+          "ratio_p05": 3.603123646002329,
+          "ratio_median": 3.8171385271406018,
+          "background_pixels": 10117,
+          "foreground_luminance_range": [
+            0.5453475866383001,
+            0.9937257230235713
+          ],
+          "background_luminance_range": [
+            0.01252344880919593,
+            0.1543772444829796
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S02",
+          "frame": 38,
+          "declared_region": [
+            1031,
+            808,
+            679,
+            167
+          ],
+          "status": "measured",
+          "ratio": 1.09096658234929,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            1031,
+            808,
+            679,
+            167
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 33560,
+          "declared_ink_used": false,
+          "ratio_p05": 1.24946232300826,
+          "ratio_median": 2.218931620341351,
+          "background_pixels": 16287,
+          "foreground_luminance_range": [
+            0.3299260109521578,
+            0.9955586532072197
+          ],
+          "background_luminance_range": [
+            0.016287502138715385,
+            0.2982471572447473
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S03",
+          "frame": 68,
+          "declared_region": [
+            1022,
+            238,
+            728,
+            127
+          ],
+          "status": "measured",
+          "ratio": 2.044951733019657,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            1022,
+            238,
+            728,
+            127
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 31087,
+          "declared_ink_used": false,
+          "ratio_p05": 2.2506975236637783,
+          "ratio_median": 3.997533883089416,
+          "background_pixels": 16449,
+          "foreground_luminance_range": [
+            0.3528891231668782,
+            0.9943544690725629
+          ],
+          "background_luminance_range": [
+            0.009968063433262895,
+            0.1470164462375628
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S04",
+          "frame": 101,
+          "declared_region": [
+            108,
+            219,
+            483,
+            286
+          ],
+          "status": "measured",
+          "ratio": 2.2145885294014893,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            108,
+            219,
+            483,
+            286
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 37899,
+          "declared_ink_used": false,
+          "ratio_p05": 2.7874201087694708,
+          "ratio_median": 2.947424618919129,
+          "background_pixels": 17637,
+          "foreground_luminance_range": [
+            0.5361662375891459,
+            1.0
+          ],
+          "background_luminance_range": [
+            0.021781913472848934,
+            0.2146840394082427
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S05",
+          "frame": 132,
+          "declared_region": [
+            86,
+            274,
+            793,
+            153
+          ],
+          "status": "measured",
+          "ratio": 1.176270442241842,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            86,
+            274,
+            793,
+            153
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 33243,
+          "declared_ink_used": false,
+          "ratio_p05": 2.138572859795273,
+          "ratio_median": 2.330952473936242,
+          "background_pixels": 15504,
+          "foreground_luminance_range": [
+            0.3496445265254737,
+            0.9968212762915801
+          ],
+          "background_luminance_range": [
+            0.019352020041945216,
+            0.28975564816862626
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S06",
+          "frame": 160,
+          "declared_region": [
+            1272,
+            488,
+            503,
+            122
+          ],
+          "status": "measured",
+          "ratio": 1.101799818115734,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            1272,
+            488,
+            503,
+            122
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 18124,
+          "declared_ink_used": false,
+          "ratio_p05": 1.2705179710657253,
+          "ratio_median": 2.250076369942529,
+          "background_pixels": 11112,
+          "foreground_luminance_range": [
+            0.33565598194571117,
+            0.960352439918293
+          ],
+          "background_luminance_range": [
+            0.008339578092773189,
+            0.3000236391445851
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S07",
+          "frame": 184,
+          "declared_region": [
+            179,
+            267,
+            365,
+            145
+          ],
+          "status": "measured",
+          "ratio": 1.7793545990697333,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            179,
+            267,
+            365,
+            145
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 17782,
+          "declared_ink_used": false,
+          "ratio_p05": 2.1146381522844697,
+          "ratio_median": 2.1761943189138138,
+          "background_pixels": 6644,
+          "foreground_luminance_range": [
+            0.5878745773609612,
+            0.9919080495767336
+          ],
+          "background_luminance_range": [
+            0.021781913472848934,
+            0.3084864858833924
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S08",
+          "frame": 216,
+          "declared_region": [
+            107,
+            121,
+            755,
+            161
+          ],
+          "status": "measured",
+          "ratio": 2.2651997392363237,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            107,
+            121,
+            755,
+            161
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 36687,
+          "declared_ink_used": false,
+          "ratio_p05": 2.6727163851104434,
+          "ratio_median": 4.724628650604575,
+          "background_pixels": 17602,
+          "foreground_luminance_range": [
+            0.3204847385346399,
+            0.9974503472483596
+          ],
+          "background_luminance_range": [
+            0.014842996876633043,
+            0.11355499787384883
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S09",
+          "frame": 253,
+          "declared_region": [
+            86,
+            457,
+            581,
+            308
+          ],
+          "status": "measured",
+          "ratio": 1.089241173747151,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            86,
+            457,
+            581,
+            308
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 48757,
+          "declared_ink_used": false,
+          "ratio_p05": 1.40357556379072,
+          "ratio_median": 2.140997024783839,
+          "background_pixels": 22508,
+          "foreground_luminance_range": [
+            0.35068457165210376,
+            1.0
+          ],
+          "background_luminance_range": [
+            0.02925939587241826,
+            0.31785661551306355
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S10",
+          "frame": 286,
+          "declared_region": [
+            1077,
+            207,
+            547,
+            132
+          ],
+          "status": "measured",
+          "ratio": 1.9594976184785922,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            1077,
+            207,
+            547,
+            132
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 21381,
+          "declared_ink_used": false,
+          "ratio_p05": 2.318820598322949,
+          "ratio_median": 2.386075187541873,
+          "background_pixels": 9506,
+          "foreground_luminance_range": [
+            0.5967780162193322,
+            0.9943382103526709
+          ],
+          "background_luminance_range": [
+            0.011102379722257675,
+            0.2800733872396888
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S11",
+          "frame": 310,
+          "declared_region": [
+            88,
+            247,
+            835,
+            151
+          ],
+          "status": "measured",
+          "ratio": 1.0261790964969295,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            88,
+            247,
+            835,
+            151
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 36558,
+          "declared_ink_used": false,
+          "ratio_p05": 1.135021218681499,
+          "ratio_median": 2.0194461767628207,
+          "background_pixels": 19256,
+          "foreground_luminance_range": [
+            0.35020776952027954,
+            0.977870271928178
+          ],
+          "background_luminance_range": [
+            0.019680211021612985,
+            0.33999797490172035
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        },
+        {
+          "id": "type-S12",
+          "frame": 337,
+          "declared_region": [
+            121,
+            345,
+            780,
+            195
+          ],
+          "status": "measured",
+          "ratio": 1.2555154374647297,
+          "threshold": 3.0,
+          "below_threshold": true,
+          "text_size": "large",
+          "method": "decoded glyph-core pixels and derived local background ring",
+          "limitations": [
+            "This is a local pixel warning, not a certificate of WCAG conformance or readability.",
+            "Large type is a caller declaration; delivery size, glyph geometry, time and motion need review.",
+            "Decoded SDR RGB is assumed sRGB for relative-luminance calculation; HDR requires an explicit display transform.",
+            "The surrounding ring estimates local background; it cannot recover pixels hidden beneath an opaque glyph.",
+            "The minimum is conservative across selected pixels in this local region; wide/mistaken masks can pair unrelated colors and cause warnings."
+          ],
+          "region": [
+            121,
+            345,
+            780,
+            195
+          ],
+          "mask_threshold": 0.9,
+          "ring_pixels": 4,
+          "foreground_pixels": 41198,
+          "declared_ink_used": false,
+          "ratio_p05": 1.7919642445267645,
+          "ratio_median": 1.8614689245393508,
+          "background_pixels": 13631,
+          "foreground_luminance_range": [
+            0.48625379268580615,
+            0.9968212762915801
+          ],
+          "background_luminance_range": [
+            0.025164589297351814,
+            0.37711843812025675
+          ],
+          "relative_luminance_domain": "linearized sRGB with 0.04045 breakpoint; ratio = (Llighter + .05) / (Ldarker + .05)"
+        }
+      ],
+      "scope": "Only supplied records are assessed; unannotated content is not searched or certified"
+    },
+    "logo_regions": {
+      "status": "author_declares_none",
+      "measurements": [],
+      "scope": "Only supplied records are assessed; unannotated content is not searched or certified"
+    },
+    "intentional_fades": {
+      "status": "authored_declared",
+      "records": [
+        {
+          "id": "B05",
+          "start_frame": 146,
+          "end_frame": 152,
+          "reason": "The last stretch of route meets the workshop threshold and settles there. leads to The folder opens away from the stack, exposing an empty slot instead of an expected note."
+        }
+      ],
+      "scope": "Only explicit half-open fade intervals suppress near-black warnings"
+    },
+    "match_cut_anchors": {
+      "status": "annotated_only",
+      "expected_boundary_ids": [
+        "B08"
+      ],
+      "missing_boundary_ids": [],
+      "measurements": [
+        {
+          "id": "B08-observed-record-anchor",
+          "boundary_id": "B08",
+          "anchor_description": "Visually identified blue circular seal at the lower right of the ivory folded-corner record; centre estimated from the colour-selected area in the actual final native PNG inside a manually selected feature ROI. Positions are measured independently on frames 233 and 234, not copied from planned handoff coordinates.",
+          "basis": "Annotated positions on pixel-verified final frames; no automatic hero/element detection",
+          "status": "annotated_only",
+          "outgoing": {
+            "frame": 233,
+            "position": [
+              1545.73507,
+              861.774638
+            ],
+            "image": {
+              "path": "evidence/frames/frame_000233.png",
+              "sha256": "7cd329a5fc41bd5edd6eda5b67aacc110138d8b587cba7958b861168a451dfc0",
+              "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+            }
+          },
+          "incoming": {
+            "frame": 234,
+            "position": [
+              1545.739248,
+              861.719587
+            ],
+            "image": {
+              "path": "evidence/frames/frame_000234.png",
+              "sha256": "7a3dca1ce3c7cab9f7017cd52ac8eee13f9401124b5612664966dec2f76589e3",
+              "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+            }
+          },
+          "distance_pixels": 0.05520931338998871,
+          "distance_frame_widths": 2.8754850723952455e-05,
+          "threshold_frame_widths": 0.1,
+          "jump_above_threshold": false
+        }
+      ],
+      "scope": "Only annotated final-frame positions/visibility are assessed. Missing observations are unverified; thresholds never waive the existing exact handoff or visual-review gates."
+    },
+    "passing_motion": {
+      "status": "annotated_only",
+      "expected_boundary_ids": [
+        "B04"
+      ],
+      "missing_boundary_ids": [],
+      "measurements": [
+        {
+          "id": "B04-observed-incoming-jamb",
+          "boundary_id": "B04",
+          "anchor_description": "Centre of the visually identified narrow brightest gold jamb trim at native y=50, measured from actual PNG colour extents. Only the observed interval 113–118 inclusive is declared; no unseen handle motion is asserted.",
+          "basis": "Authored motion/visibility intervals; any supplied sample pixels are verified against the final movie; no automatic element detection",
+          "status": "annotated_only",
+          "element_id": "incoming_jamb_S05",
+          "owner": "S05",
+          "motion_interval": [
+            113,
+            119
+          ],
+          "visible_interval": [
+            113,
+            119
+          ],
+          "boundary_interval": [
+            112,
+            118
+          ],
+          "overlap_interval": [
+            113,
+            118
+          ],
+          "overlap_frames": 5,
+          "samples_in_overlap": [
+            {
+              "frame": 113,
+              "position": [
+                107.5,
+                50
+              ],
+              "image": {
+                "path": "evidence/frames/frame_000113.png",
+                "sha256": "397897df12336d294d1b654f5e0cc5b62f107dda4dfd0b799e23cd8e179cd8c8",
+                "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+              }
+            },
+            {
+              "frame": 114,
+              "position": [
+                461.0,
+                50
+              ],
+              "image": {
+                "path": "evidence/frames/frame_000114.png",
+                "sha256": "0f16b81bef16c67c61e1865c10e52b41757836ab9e45cd33a8e23211bc5154a2",
+                "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+              }
+            },
+            {
+              "frame": 115,
+              "position": [
+                813.0,
+                50
+              ],
+              "image": {
+                "path": "evidence/frames/frame_000115.png",
+                "sha256": "de013910f7f6579edb5ebc68f2e327db0121a71b0cde3f649a135cd52ece5e37",
+                "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+              }
+            },
+            {
+              "frame": 116,
+              "position": [
+                1165.5,
+                50
+              ],
+              "image": {
+                "path": "evidence/frames/frame_000116.png",
+                "sha256": "3a23143b63b2a685fa099bcf436bd81317c4fddc6d648214c4c4d43d9fec3c73",
+                "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+              }
+            },
+            {
+              "frame": 117,
+              "position": [
+                1518.0,
+                50
+              ],
+              "image": {
+                "path": "evidence/frames/frame_000117.png",
+                "sha256": "ab83052c2ba218b7698f1ee14a2e5526446fc1d168d4a0c3bd86bd351ed8518d",
+                "render_sha256": "c7b1706c6367bfae080a95f6e735f4dbf62dccb7b25de5266e1895b59901ca74"
+              }
+            }
+          ],
+          "annotated_displacement_pixels": 1410.5,
+          "visible_motion_observed": true
+        }
+      ],
+      "scope": "Only annotated final-frame positions/visibility are assessed. Missing observations are unverified; thresholds never waive the existing exact handoff or visual-review gates."
+    }
+  },
+  "meaningful_visual_changes": {
+    "status": "authored_declared",
+    "events": [
+      {
+        "id": "result-S01",
+        "shot_id": "S01",
+        "frame": 12,
+        "new_information": "The restrained clock eases toward a halt while its separate diagonal binding remains under tension."
+      },
+      {
+        "id": "result-S02",
+        "shot_id": "S02",
+        "frame": 39,
+        "new_information": "The separated components spread along their shared shaft and settle into an intelligible system."
+      },
+      {
+        "id": "result-S03",
+        "shot_id": "S03",
+        "frame": 61,
+        "new_information": "Order cards advance down the intake strip toward the receiving opening."
+      },
+      {
+        "id": "result-S04",
+        "shot_id": "S04",
+        "frame": 99,
+        "new_information": "The packet travels above the seven desk islands and settles near the last handoff."
+      },
+      {
+        "id": "result-S05",
+        "shot_id": "S05",
+        "frame": 127,
+        "new_information": "The last stretch of route meets the workshop threshold and settles there."
+      },
+      {
+        "id": "result-S06",
+        "shot_id": "S06",
+        "frame": 161,
+        "new_information": "The folder opens away from the stack, exposing an empty slot instead of an expected note."
+      },
+      {
+        "id": "result-S07",
+        "shot_id": "S07",
+        "frame": 179,
+        "new_information": "The parcel reaches the gate, contacts it, and stops; the conveyor's blocked state remains visible."
+      },
+      {
+        "id": "result-S08",
+        "shot_id": "S08",
+        "frame": 225,
+        "new_information": "The old handoff cards converge toward the one stable record."
+      },
+      {
+        "id": "result-S09",
+        "shot_id": "S09",
+        "frame": 249,
+        "new_information": "New shared connections extend from the stable record to the separated stations and settle."
+      },
+      {
+        "id": "result-S10",
+        "shot_id": "S10",
+        "frame": 287,
+        "new_information": "The short direct route advances across the old zigzag and settles as the dominant path."
+      },
+      {
+        "id": "result-S11",
+        "shot_id": "S11",
+        "frame": 309,
+        "new_information": "The stamp presses the record; contact precedes the visible ownership imprint and a settled hold."
+      },
+      {
+        "id": "result-S12",
+        "shot_id": "S12",
+        "frame": 336,
+        "new_information": "The packet moves along the reopened route into the portal, then the clear path holds through the end."
+      }
+    ],
+    "longest_gap": {
+      "start_frame": 179,
+      "end_frame_exclusive": 225,
+      "duration_seconds": 1.9166666666666667
+    },
+    "scope": "Declared new-information landmarks, not automatic semantic interpretation of the film"
+  },
+  "longest_measured_motion_gap": {
+    "start_frame": 262,
+    "end_frame_exclusive": 272,
+    "duration_seconds": 0.4166666666666667
+  },
+  "sfx_density": {
+    "status": "authored_cues_hash_verified",
+    "basis": "SFX-kit cue and bus hashes, not decoded-movie audio-event detection",
+    "events": [
+      {
+        "id": "world-air",
+        "category": "room_tone",
+        "start_sample": 0
+      },
+      {
+        "id": "camera-S01",
+        "category": "paper_rustle",
+        "start_sample": 4000
+      },
+      {
+        "id": "mechanism-S01",
+        "category": "ratchet",
+        "start_sample": 9962
+      },
+      {
+        "id": "type-S01-0",
+        "category": "mechanical_click",
+        "start_sample": 27755
+      },
+      {
+        "id": "camera-S02",
+        "category": "paper_rustle",
+        "start_sample": 58000
+      },
+      {
+        "id": "mechanism-S02",
+        "category": "mechanical_click",
+        "start_sample": 77615
+      },
+      {
+        "id": "type-S02-0",
+        "category": "mechanical_click",
+        "start_sample": 63824
+      },
+      {
+        "id": "camera-S03",
+        "category": "paper_rustle",
+        "start_sample": 102000
+      },
+      {
+        "id": "mechanism-S03",
+        "category": "paper_rustle",
+        "start_sample": 117521
+      },
+      {
+        "id": "type-S03-0",
+        "category": "mechanical_click",
+        "start_sample": 105824
+      },
+      {
+        "id": "camera-S04",
+        "category": "paper_rustle",
+        "start_sample": 178000
+      },
+      {
+        "id": "mechanism-S04",
+        "category": "page_turn",
+        "start_sample": 190600
+      },
+      {
+        "id": "type-S04-0",
+        "category": "mechanical_click",
+        "start_sample": 185806
+      },
+      {
+        "id": "type-S04-1",
+        "category": "mechanical_click",
+        "start_sample": 201849
+      },
+      {
+        "id": "camera-S05",
+        "category": "paper_rustle",
+        "start_sample": 234000
+      },
+      {
+        "id": "mechanism-S05",
+        "category": "paper_rustle",
+        "start_sample": 240847
+      },
+      {
+        "id": "type-S05-0",
+        "category": "mechanical_click",
+        "start_sample": 261769
+      },
+      {
+        "id": "camera-S06",
+        "category": "paper_rustle",
+        "start_sample": 302000
+      },
+      {
+        "id": "mechanism-S06",
+        "category": "mechanical_click",
+        "start_sample": 321824
+      },
+      {
+        "id": "type-S06-0",
+        "category": "mechanical_click",
+        "start_sample": 305783
+      },
+      {
+        "id": "camera-S07",
+        "category": "paper_rustle",
+        "start_sample": 346000
+      },
+      {
+        "id": "mechanism-S07",
+        "category": "impact",
+        "start_sample": 355816
+      },
+      {
+        "id": "type-S07-0",
+        "category": "mechanical_click",
+        "start_sample": 369783
+      },
+      {
+        "id": "camera-S08",
+        "category": "paper_rustle",
+        "start_sample": 398000
+      },
+      {
+        "id": "mechanism-S08",
+        "category": "paper_rustle",
+        "start_sample": 439497
+      },
+      {
+        "id": "type-S08-0",
+        "category": "mechanical_click",
+        "start_sample": 421815
+      },
+      {
+        "id": "camera-S09",
+        "category": "paper_rustle",
+        "start_sample": 488000
+      },
+      {
+        "id": "mechanism-S09",
+        "category": "mechanical_click",
+        "start_sample": 497734
+      },
+      {
+        "id": "type-S09-0",
+        "category": "mechanical_click",
+        "start_sample": 501824
+      },
+      {
+        "id": "type-S09-1",
+        "category": "mechanical_click",
+        "start_sample": 517802
+      },
+      {
+        "id": "camera-S10",
+        "category": "paper_rustle",
+        "start_sample": 554000
+      },
+      {
+        "id": "mechanism-S10",
+        "category": "ratchet",
+        "start_sample": 563856
+      },
+      {
+        "id": "type-S10-0",
+        "category": "mechanical_click",
+        "start_sample": 555800
+      },
+      {
+        "id": "camera-S11",
+        "category": "paper_rustle",
+        "start_sample": 600000
+      },
+      {
+        "id": "mechanism-S11",
+        "category": "impact",
+        "start_sample": 609821
+      },
+      {
+        "id": "type-S11-0",
+        "category": "mechanical_click",
+        "start_sample": 611818
+      },
+      {
+        "id": "camera-S12",
+        "category": "paper_rustle",
+        "start_sample": 648000
+      },
+      {
+        "id": "mechanism-S12",
+        "category": "whoosh",
+        "start_sample": 660435
+      },
+      {
+        "id": "type-S12-0",
+        "category": "mechanical_click",
+        "start_sample": 657815
+      },
+      {
+        "id": "transition-B01",
+        "category": "camera_shutter",
+        "start_sample": 50113
+      },
+      {
+        "id": "transition-B02",
+        "category": "paper_rustle",
+        "start_sample": 87187
+      },
+      {
+        "id": "transition-B03",
+        "category": "whoosh",
+        "start_sample": 155314
+      },
+      {
+        "id": "transition-B04",
+        "category": "whoosh",
+        "start_sample": 206950
+      },
+      {
+        "id": "transition-B05",
+        "category": "room_tone",
+        "start_sample": 298000
+      },
+      {
+        "id": "transition-B06",
+        "category": "whoosh",
+        "start_sample": 323815
+      },
+      {
+        "id": "transition-B07",
+        "category": "paper_rustle",
+        "start_sample": 374883
+      },
+      {
+        "id": "transition-B08",
+        "category": "mechanical_click",
+        "start_sample": 467814
+      },
+      {
+        "id": "transition-B09",
+        "category": "whoosh",
+        "start_sample": 532820
+      },
+      {
+        "id": "transition-B10",
+        "category": "paper_rustle",
+        "start_sample": 590411
+      },
+      {
+        "id": "transition-B11",
+        "category": "whoosh",
+        "start_sample": 624941
+      }
+    ],
+    "discrete_events": 48,
+    "ambience_beds_excluded": 2,
+    "cue_file": "/workspace/scratch/96206dc4d584/acceptance/tier-b/review/sfx-cues.json",
+    "events_per_minute": 198.0515759312321,
+    "movie_duration_seconds": 14.541666666666666
+  },
+  "existing_shot_design_plan_gate": {
+    "status": "valid",
+    "stage": "plan",
+    "scope": "declared_design_and_timeline",
+    "shot_count": 12,
+    "declared_all_prior_pairs": 66,
+    "boundary_count": 11,
+    "recorded_review_scopes": [],
+    "errors": [],
+    "visual_quality": "not_certified",
+    "limit": "No rendered-image similarity detector or aesthetic judge is implemented. Declarations and file/hash links cannot prove that the render implements them. Inspect actual images and motion; sampled frames do not establish continuous playback quality."
+  },
+  "existing_final_gates": "not_run_or_overridden_by_triage",
+  "warnings": [
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S01",
+      "fraction": 0.7383904892546868
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S02",
+      "fraction": 0.7442929292929292
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S03",
+      "fraction": 0.7568388564002598
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S04",
+      "fraction": 0.7696516754850089
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S05",
+      "fraction": 0.7023166303558459
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S06",
+      "fraction": 0.8158473625140293
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S07",
+      "fraction": 0.7763912630579296
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S08",
+      "fraction": 0.704284284284284
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S09",
+      "fraction": 0.7476031315868715
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S10",
+      "fraction": 0.7659366612989801
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S11",
+      "fraction": 0.7746913580246915
+    },
+    {
+      "code": "near_flat_area",
+      "message": "Substantial near-flat area needs contextual visual review; this does not prove missing design",
+      "shot_id": "S12",
+      "fraction": 0.7787334247828073
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S01",
+      "frame": 12,
+      "ratio": 2.912983723527402,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S02",
+      "frame": 38,
+      "ratio": 1.09096658234929,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S03",
+      "frame": 68,
+      "ratio": 2.044951733019657,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S04",
+      "frame": 101,
+      "ratio": 2.2145885294014893,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S05",
+      "frame": 132,
+      "ratio": 1.176270442241842,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S06",
+      "frame": 160,
+      "ratio": 1.101799818115734,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S07",
+      "frame": 184,
+      "ratio": 1.7793545990697333,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S08",
+      "frame": 216,
+      "ratio": 2.2651997392363237,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S09",
+      "frame": 253,
+      "ratio": 1.089241173747151,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S10",
+      "frame": 286,
+      "ratio": 1.9594976184785922,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S11",
+      "frame": 310,
+      "ratio": 1.0261790964969295,
+      "threshold": 3.0
+    },
+    {
+      "code": "text_contrast",
+      "message": "Annotated local text contrast is below its unrounded threshold; inspect the actual copy/background",
+      "id": "type-S12",
+      "frame": 337,
+      "ratio": 1.2555154374647297,
+      "threshold": 3.0
+    }
+  ],
+  "warning_count": 24,
+  "self_score_rubric": "not_assigned_by_automated_triage",
+  "visual_review": "not_performed",
+  "listening_review": "not_performed",
+  "limitations": [
+    "Gamma-domain picture luma is separate from linearized text-contrast luminance.",
+    "Structural motion uses coarse noise-resistant signatures; subtle/local motion can be missed and motion does not prove new information.",
+    "Text checks cover only declared frame regions/masks; logo checks use declared geometry, not automatic content detection.",
+    "Transition positions and visibility are annotations on verified final frames, not tracked hero recognition. Sparse samples cannot establish smoothness or complete motion coverage.",
+    "SFX density is authored event evidence, not an acoustic detector or sound-quality score.",
+    "No warnings is not a quality pass; full-resolution visual/boundary review and existing gates remain required."
+  ],
+  "sidecar": "tier-b-section15-triage.triage",
+  "files": [
+    {
+      "path": "annotations_snapshot.json",
+      "sha256": "ada2110d21119cfa1737f980dfc60429a8e452aa39e80f5cd400226b21a0325f"
+    },
+    {
+      "path": "commands.json",
+      "sha256": "9d96b42a492eca8c7ebdf7eb8b0bd887498e45698527c4dcd1db9bed10138da8"
+    },
+    {
+      "path": "decode_pts.jsonl",
+      "sha256": "923d716e9957b97ae40ed695799450f4519946d0c8670aac1f55d80fda38a7dd"
+    },
+    {
+      "path": "ffmpeg.log",
+      "sha256": "08b0c1a6fe5ddc25a555aea9b4c1dbbe902d07f25d86ae00331bbb5d33a1e377"
+    },
+    {
+      "path": "ffmpeg_version.txt",
+      "sha256": "b241942a091ee91966e5b04017a34f1f2a3bcfb1cf80a195e274db03874459d9"
+    },
+    {
+      "path": "frame_metrics.jsonl",
+      "sha256": "dc23c4f0d721bf29cafbf488124cff07d61bfbd7f9b2b9e33808c401f528a734"
+    },
+    {
+      "path": "manifest_snapshot.json",
+      "sha256": "aae17e878d82dec633911f3c4b64728f9b24689497c6ba12cf42bdffc690956a"
+    },
+    {
+      "path": "probe.json",
+      "sha256": "3757fa8bc3b8473487ae1dd19bce217b792335fcd675caafaebaeb9537cec63b"
+    }
+  ]
+}

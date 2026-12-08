@@ -1,0 +1,23 @@
+{
+  "name": "documentation-proof-copies",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-c",
+    "from pathlib import Path\nimport json,hashlib\nfrom PIL import Image\nbase=Path('/workspace/scratch/8348ad39a651');rev=base/'documentary-revised/reviews';acc=base/'mental-world-directors/examples/documentary-demo/acceptance';rows=[];errors=[]\ndef sha(p):\n with Path(p).open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()\ndef check(dst,src,expected=None):\n got=sha(dst);other=sha(src);okay=got==other and (expected is None or got==expected)\n row={'copy':str(dst),'source':str(src),'sha256':got,'matches':okay};rows.append(row)\n if not okay:errors.append(row)\npairs={n:rev/n for n in ['independent-audio-audit.md','independent-audio-audit.json','independent-final-export-audit.md','independent-final-export-audit.json','source-freeze-and-test-evidence-audit.md','source-freeze-and-test-evidence-audit.json','root-inspection-journal.json']}\npairs.update({n:base/'documentary-revised'/n for n in ['production-freeze.json','source-publication.json']})\nfor brand in ['northvale','voltcrate']:\n pairs[f'{brand}-audio/audio-review.json']=rev/f'{brand}-audio/audio-review.json'\n pairs[f'{brand}/cache-removal.json']=base/'documentary-revised/downloads'/brand/'cache-removal.json'\nfor name,source in pairs.items():check(acc/name,source)\np=acc/'voltcrate/defects/evidence.json';ev=json.loads(p.read_text())\nfor row in ev['records']:\n source=Path(row['source']);check(p.parent/row['preserved_full_frame'],source,row['source_sha256'])\n crop=p.parent/row['crop'];actual=sha(crop)\n with Image.open(source) as original,Image.open(crop) as cropped:\n  raw=original.convert('RGB').crop(row['crop_box_left_top_right_bottom']).tobytes();got=cropped.convert('RGB').tobytes();okay=(actual==row['crop_sha256'] and hashlib.sha256(got).hexdigest()==row['crop_rgb_pixels_sha256'] and got==raw and list(cropped.size)==row['crop_dimensions'])\n record={'copy':str(crop),'source':str(source),'sha256':actual,'exact_unscaled_rgb_crop':okay};rows.append(record)\n if not okay:errors.append(record)\np=acc/'northvale/defects/manifest.json';ev=json.loads(p.read_text());check(p.parent/ev['file'],Path(ev['source_path']),ev['sha256'])\nchanged=json.loads((rev/'repository-evidence-documentation-files.json').read_text())['changed_paths']\nfiles=[{'path':name,'sha256':sha(base/'mental-world-directors'/name),'size_bytes':(base/'mental-world-directors'/name).stat().st_size} for name in changed]\nprint(json.dumps({'scope':'Byte-identical common audit/report aliases and actual preserved defect PNGs; crops compared to exact native RGB rectangles without claiming a new visual inspection.','checks':rows,'errors':errors,'changed_file_snapshot':files,'counts':{'copies_or_crops':len(rows),'publication_files_snapshotted':len(files)}},indent=2))\nraise SystemExit(bool(errors))\n"
+  ],
+  "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+  "seconds": 0.376,
+  "returncode": 0,
+  "stdout": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-proof-copies.stdout.log",
+    "sha256": "a6b7772340fa761e801c9b100b3112041fb756a2ae59b508802fa3d52015e105",
+    "size_bytes": 17068
+  },
+  "stderr": {
+    "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-proof-copies.stderr.log",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "size_bytes": 0
+  },
+  "purpose": "One-time publication integrity audit; no new repository test was written."
+}

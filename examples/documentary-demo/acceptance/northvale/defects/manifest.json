@@ -1,0 +1,25 @@
+{
+  "schema": "documentary-native-defect-copy/1",
+  "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+  "index_sha256": "13a918f1cefdd79eac05c3e87bcca1fe225351ab9e935a1c04500eb4ddc3c836",
+  "frame": 631,
+  "frame_basis": "zero_based_decoded_master_frame",
+  "native_dimensions": [
+    1920,
+    1080
+  ],
+  "file": "native-frame-000631.png",
+  "sha256": "644c41309fb381593b7416a64e72cdc9a5f09814396988beba16774cdbc41fd5",
+  "source_path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/review/997f855710f70db6a9d1/attempt-v2ojgc5i/review.review/frames/frame_000631.png",
+  "copy_operation": "Byte-identical native PNG. No resize, crop or enhancement.",
+  "hold": {
+    "id": "coverage-chart",
+    "text": "1 2018 12 2021",
+    "start_frame": 630,
+    "end_frame": 687
+  },
+  "observation": "Actual native image re-opened. Three vertically separated translucent12 labels appear above and within the growing2021 gold bar. This is inside the coverage-chart read hold 630\u2013687, so the held numeric copy is not clean and stable. The1/2018,2021 and disclosure remain readable.",
+  "decision": "fail",
+  "corrective_action": "Complete bar/value-label motion before the declared reading hold, including shutter samples, or hold the value label fixed during bar growth; rerender and inspect the actual held native frames.",
+  "detailed_record": "chart-read-hold-recheck.json"
+}

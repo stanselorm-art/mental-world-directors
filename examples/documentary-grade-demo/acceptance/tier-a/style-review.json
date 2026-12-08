@@ -1,0 +1,57 @@
+{
+  "schema": "mental-world-acceptance-style-review/1",
+  "tier": "A",
+  "reviewer": "Independent acceptance_verifier agent",
+  "status": "style_gate_pass",
+  "scope": "Three actual native style-frame images, native pixel crops, 384x216 phone previews and all twelve source hero plates; not final-movie acceptance.",
+  "viewing_method": "view_image for each original PNG; frame260 was re-opened separately after a tool output limit dropped the earlier third image. Viewed four unscaled pixel crops and all three reduced previews.",
+  "frames": [
+    {
+      "frame": 18,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/style-frames/frame-000018.png",
+      "sha256": "001e0d293afedc6d2d04e4def22b6ef0f6203f00fe1a1cf86e493cd70f74f5ca",
+      "native_size": [
+        1920,
+        1080
+      ],
+      "observed": "Clock dial, brass rim and diagonal supporting beam separate cleanly from the textured blue world; delay is readable with an intact underline, including the descender. The clock is fully visible in this composition."
+    },
+    {
+      "frame": 135,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/style-frames/frame-000135.png",
+      "sha256": "295d2b222355bb3908ee3e9e23e1b9e3d737115b45a0c5987542db59648df825",
+      "native_size": [
+        1920,
+        1080
+      ],
+      "observed": "The receiving workshop, ramp and incoming packet form a different spatial relationship from the clock. Workshop copy is unobstructed; lit roof/side edges remain distinct and the gold right-hand jamb is visible as scene geometry."
+    },
+    {
+      "frame": 260,
+      "path": "/workspace/scratch/96206dc4d584/acceptance/tier-a/style-frames/frame-000260.png",
+      "sha256": "94fbf0cfb5500e98dd175f0325955b4e9b0fdf264c0b6fade07229fc3347da35",
+      "native_size": [
+        1920,
+        1080
+      ],
+      "observed": "Four surrounding nodes converge toward the shared record, producing a different arrangement and explicit relationship. Both words are readable; the tilted paper, binder rings and printed lines are separated from the blue ground."
+    }
+  ],
+  "checks": {
+    "hero_silhouette_and_copy": "pass in inspected stills and phone previews",
+    "layer_relationships": "pass in inspected compositions; movement remains to inspect",
+    "native_edges_and_materials": "No dark alpha fringe, luminous source blob, unlit hero or broken glyph observed in inspected regions. Grain and brass/paper texture are visible.",
+    "lighting": "All twelve actual hero plates inspected; coherent surface lighting, no visible light-source blobs. Calibrated stop/stamp geometry must still pass animated contact review."
+  },
+  "detail_files": [
+    "/workspace/scratch/96206dc4d584/acceptance/tier-a-style-detail/phone-previews.png",
+    "/workspace/scratch/96206dc4d584/acceptance/tier-a-style-detail/native-detail-crops.png"
+  ],
+  "limitations": [
+    "Static styles do not verify movement, pacing, narration or sound.",
+    "These are prepared style frames, not frames decoded from the final delivery movie.",
+    "The S01 prose calls the clock cropped; the rendered Tier A style shows the complete dial. The delay metaphor and readable hierarchy remain clear.",
+    "The shared-record routes converge immediately beside the document rather than becoming literal physical connections; the directional relationship reads in the inspected still."
+  ],
+  "next_gate": "Inspect a bounded native motion sequence before full master completion. Final shot uniqueness, complete boundary review, contact actions and audio remain required."
+}

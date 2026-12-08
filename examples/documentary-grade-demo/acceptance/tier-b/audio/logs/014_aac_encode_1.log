@@ -1,0 +1,17 @@
+Input #0, wav, from 'work/master_1.wav':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Duration: 00:00:14.54, bitrate: 2304 kb/s
+  Stream #0:0: Audio: pcm_s24le ([1][0][0][0] / 0x0001), 48000 Hz, stereo, s32 (24 bit), 2304 kb/s
+Stream mapping:
+  Stream #0:0 -> #0:0 (pcm_s24le (native) -> aac (native))
+Output #0, ipod, to 'work/aac_1.m4a':
+  Metadata:
+    encoder         : Lavf61.7.103
+  Stream #0:0: Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 320 kb/s
+      Metadata:
+        encoder         : Lavc61.19.101 aac
+[ipod @ 0x55bdbf9cf580] Starting second pass: moving the moov atom to the beginning of the file
+[out#0/ipod @ 0x55bdbf9cf480] video:0KiB audio:472KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: 0.732179%
+size=     475KiB time=00:00:14.54 bitrate= 267.8kbits/s speed=13.8x    
+[aac @ 0x55bdbf893000] Qavg: 60895.199

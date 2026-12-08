@@ -1,0 +1,19 @@
+{
+  "motif": "workshop_destination",
+  "size": [
+    780,
+    873
+  ],
+  "bbox": [
+    1075,
+    145,
+    1855,
+    1018
+  ],
+  "texture": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/prepared-paper.png",
+  "samples": 48,
+  "threads": 2,
+  "output": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S05-crop.png",
+  "blend": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S05.blend",
+  "report": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S05-render.json"
+}

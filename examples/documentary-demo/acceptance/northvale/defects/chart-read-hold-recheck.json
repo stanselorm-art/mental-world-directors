@@ -1,0 +1,63 @@
+{
+  "schema": "documentary-native-review-amendment/1",
+  "reviewer": "/root/look_core",
+  "movie_sha256": "ef093c3e6c49876938499369f2476d5a12de7920c73bd648add5837fd1dac373",
+  "index_path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/review/997f855710f70db6a9d1/attempt-v2ojgc5i/review.review/index.json",
+  "index_sha256": "13a918f1cefdd79eac05c3e87bcca1fe225351ab9e935a1c04500eb4ddc3c836",
+  "manifest_sha256": "85c72f1fdefbcb1ddd800b0a3a0452a11f6c681fc4f33ffc0da79f9387ba943e",
+  "manifest_path": "/workspace/scratch/8348ad39a651/documentary-revised/northvale/pipeline-work/review/997f855710f70db6a9d1/attempt-v2ojgc5i/review.review/manifest_snapshot.json",
+  "hold": {
+    "id": "coverage-chart",
+    "text": "1 2018 12 2021",
+    "start_frame": 630,
+    "end_frame": 687
+  },
+  "frame_basis": "zero_based_decoded_master_frame; existing authoritative native extraction, no new decode",
+  "reinspection": [
+    {
+      "frame": 630,
+      "png_sha256": "f9b260df171a9b2e68bfa2b03c8fce03f2f3c0ac3efe63b26609215c09cf0c9e",
+      "observation": "Actual native image re-opened. One readable 12 appears above2021 near the baseline, with minimal starting bar height. The1/2018 and disclosure are readable. No vertically separated duplicate12 is seen in this frame."
+    },
+    {
+      "frame": 631,
+      "png_sha256": "644c41309fb381593b7416a64e72cdc9a5f09814396988beba16774cdbc41fd5",
+      "observation": "Actual native image re-opened. Three vertically separated translucent12 labels appear above and within the growing2021 gold bar. This is inside the coverage-chart read hold 630\u2013687, so the held numeric copy is not clean and stable. The1/2018,2021 and disclosure remain readable."
+    }
+  ],
+  "correction": "The original observation correctly described the multiple12 traces at 631, but incorrectly treated that animation sample as outside the reading hold. The manifest distinguishes the action settled landmark633 from the earlier read-hold start 630. S22 is changed from pass to fail. The original observation and decision are retained here for audit; the later settled633 state and B22 carried chart inspection remain unchanged.",
+  "previous_shot_review": {
+    "id": "S22",
+    "decision": "pass",
+    "key_frame": 633,
+    "observation": "The left bar chart builds to 1 over 2018 and 12 over 2021, with a small first bar and tall second gold bar. The moving 12 has transient vertically spaced traces at 631 before the settled 633 hold. A parcel-stack print sits right and a dim grid behind; all settled labels and disclosure are clear.",
+    "comparison_observation": "This transforms S21's single district count into a two-year bar comparison. It reuses the parcel stack from S05 as a mounted print and carries the district grid into context, giving the first quantitative two-bar information layout among the prior shots.",
+    "inspected_frame_ids": [
+      629,
+      630,
+      631,
+      633,
+      656,
+      657,
+      658,
+      659
+    ]
+  },
+  "previous_boundary_review": {
+    "id": "B21",
+    "decision": "pass",
+    "observation": "Across 627\u2013630, the 12 DISTRICTS/grid scene changes to the bar-chart panel and parcel stack. Frame 629 layers the grid and parcel prints and places new chart labels above the fading count card; by 630 the new scene is clear with bars at their starting height.",
+    "copy_observation": "Old and new numeric labels occupy separate vertical bands during the brief transition. Fiction disclosure remains readable throughout. The bar chart builds after the entry window and is not treated as already settled at 630.",
+    "inspected_frame_ids": [
+      627,
+      628,
+      629,
+      630
+    ]
+  },
+  "revised_decision": "fail",
+  "limitations": [
+    "No playback or listening was performed.",
+    "The defect is confirmed at631; no claim is made about every unextracted intermediate frame."
+  ]
+}

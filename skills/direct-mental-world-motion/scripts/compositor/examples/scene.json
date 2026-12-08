@@ -1,0 +1,5000 @@
+{
+  "schema": "mental-world-compositor/1",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "total_frames": 540,
+  "seed": 8123,
+  "background": "#192c35",
+  "brand_colors": [
+    "#192c35",
+    "#d6a15f",
+    "#ece2d0"
+  ],
+  "purpose": "Silent offline engine example. Word highlights are authored demonstrations, not narration alignment.",
+  "timing": {
+    "seconds": 18,
+    "bpm": 140,
+    "shot_count": 15
+  },
+  "motion_blur": {
+    "subframes": 3,
+    "shutter": 0.5
+  },
+  "finishing": {
+    "grade": {
+      "saturation": 1
+    },
+    "bloom": {
+      "threshold": 0.84,
+      "radius": 8,
+      "strength": 0.08
+    },
+    "halation": {
+      "radius": 10,
+      "strength": 0.035,
+      "color": "#e6a16a"
+    },
+    "vignette": {
+      "strength": 0.14,
+      "roundness": 1
+    },
+    "grain": {
+      "strength": 0.009,
+      "size": 1,
+      "luminance_weight": 0.65
+    }
+  },
+  "shots": [
+    {
+      "id": "S01",
+      "start_frame": 0,
+      "end_frame": 36,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of hidden delay.",
+        "foreground": "Hidden delay",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": -4,
+            "x": -15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 40,
+            "x": 15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 100,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "line",
+              "points": [
+                50,
+                400,
+                830,
+                400
+              ],
+              "fill": "#78969c",
+              "stroke_width": 3
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 200
+          },
+          "keyframes": [
+            {
+              "frame": 0,
+              "rotation": -1
+            },
+            {
+              "frame": 35,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "ellipse",
+              "box": [
+                235,
+                65,
+                645,
+                475
+              ],
+              "fill": "#00000000",
+              "stroke": "#d6a15f",
+              "stroke_width": 16
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                440,
+                105
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 15
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                575,
+                305
+              ],
+              "fill": "#d6a15f",
+              "stroke_width": 20
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                423,
+                253,
+                457,
+                287
+              ],
+              "fill": "#ece2d0"
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 300
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 0,
+              "rotation": 1
+            },
+            {
+              "frame": 35,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Hidden delay",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Hidden",
+              "start_frame": 3,
+              "end_frame": 11
+            },
+            {
+              "text": "delay",
+              "start_frame": 11,
+              "end_frame": 19
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 400,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S02",
+      "start_frame": 36,
+      "end_frame": 72,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of seven desks.",
+        "foreground": "Seven desks",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 32,
+            "x": 15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 76,
+            "x": -15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 101,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                70,
+                330,
+                145,
+                400
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                175,
+                230,
+                250,
+                300
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                280,
+                330,
+                355,
+                400
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                385,
+                230,
+                460,
+                300
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                490,
+                330,
+                565,
+                400
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                595,
+                230,
+                670,
+                300
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                700,
+                330,
+                775,
+                400
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 201
+          },
+          "keyframes": [
+            {
+              "frame": 36,
+              "rotation": -1
+            },
+            {
+              "frame": 71,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  300,
+                  65
+                ],
+                [
+                  560,
+                  65
+                ],
+                [
+                  610,
+                  115
+                ],
+                [
+                  610,
+                  335
+                ],
+                [
+                  300,
+                  335
+                ]
+              ],
+              "fill": "#ece2d0"
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  560,
+                  65
+                ],
+                [
+                  560,
+                  115
+                ],
+                [
+                  610,
+                  115
+                ]
+              ],
+              "fill": "#d6a15f"
+            },
+            {
+              "shape": "line",
+              "points": [
+                340,
+                160,
+                555,
+                160
+              ],
+              "fill": "#192c35",
+              "stroke_width": 9
+            },
+            {
+              "shape": "line",
+              "points": [
+                340,
+                210,
+                535,
+                210
+              ],
+              "fill": "#192c35",
+              "stroke_width": 9
+            },
+            {
+              "shape": "line",
+              "points": [
+                340,
+                260,
+                495,
+                260
+              ],
+              "fill": "#192c35",
+              "stroke_width": 9
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 301
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 36,
+              "rotation": 1
+            },
+            {
+              "frame": 71,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Seven desks",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Seven",
+              "start_frame": 39,
+              "end_frame": 47
+            },
+            {
+              "text": "desks",
+              "start_frame": 47,
+              "end_frame": 55
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 401,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S03",
+      "start_frame": 72,
+      "end_frame": 108,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of crossed paths.",
+        "foreground": "Crossed paths",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 68,
+            "x": -15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 112,
+            "x": 15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 102,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "line",
+              "points": [
+                30,
+                100,
+                250,
+                100,
+                620,
+                440,
+                850,
+                440
+              ],
+              "fill": "#78969c",
+              "stroke_width": 18
+            },
+            {
+              "shape": "line",
+              "points": [
+                30,
+                440,
+                250,
+                440,
+                620,
+                100,
+                850,
+                100
+              ],
+              "fill": "#78969c",
+              "stroke_width": 18
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 202
+          },
+          "keyframes": [
+            {
+              "frame": 72,
+              "rotation": -1
+            },
+            {
+              "frame": 107,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "ellipse",
+              "box": [
+                315,
+                145,
+                565,
+                395
+              ],
+              "fill": "#00000000",
+              "stroke": "#d6a15f",
+              "stroke_width": 42
+            },
+            {
+              "shape": "line",
+              "points": [
+                280,
+                270,
+                600,
+                270
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 17
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                110,
+                440,
+                430
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 17
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                410,
+                240,
+                470,
+                300
+              ],
+              "fill": "#d6a15f"
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 302
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 72,
+              "rotation": 1
+            },
+            {
+              "frame": 107,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Crossed paths",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Crossed",
+              "start_frame": 75,
+              "end_frame": 83
+            },
+            {
+              "text": "paths",
+              "start_frame": 83,
+              "end_frame": 91
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 402,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "start_frame": 108,
+      "end_frame": 144,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of missing note.",
+        "foreground": "Missing note",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 104,
+            "x": 15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 148,
+            "x": -15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 103,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                150,
+                90,
+                680,
+                470
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                180,
+                60,
+                710,
+                440
+              ],
+              "fill": "#ece2d0",
+              "radius": 6
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 203
+          },
+          "keyframes": [
+            {
+              "frame": 108,
+              "rotation": -1
+            },
+            {
+              "frame": 143,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                245,
+                40,
+                650,
+                460
+              ],
+              "fill": "#d6a15f",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                280,
+                80,
+                615,
+                425
+              ],
+              "fill": "#192c35",
+              "radius": 6
+            },
+            {
+              "shape": "line",
+              "points": [
+                315,
+                140,
+                570,
+                140
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 9
+            },
+            {
+              "shape": "line",
+              "points": [
+                315,
+                200,
+                530,
+                200
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 9
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  515,
+                  40
+                ],
+                [
+                  650,
+                  40
+                ],
+                [
+                  650,
+                  175
+                ]
+              ],
+              "fill": "#192c35"
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 303
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 108,
+              "rotation": 1
+            },
+            {
+              "frame": 143,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Missing note",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Missing",
+              "start_frame": 111,
+              "end_frame": 119
+            },
+            {
+              "text": "note",
+              "start_frame": 119,
+              "end_frame": 127
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 403,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "start_frame": 144,
+      "end_frame": 180,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of work stopped.",
+        "foreground": "Work stopped",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 140,
+            "x": -15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 184,
+            "x": 15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 104,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                50,
+                350,
+                830,
+                410
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                69,
+                364,
+                101,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                134,
+                364,
+                166,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                199,
+                364,
+                231,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                264,
+                364,
+                296,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                329,
+                364,
+                361,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                394,
+                364,
+                426,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                459,
+                364,
+                491,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                524,
+                364,
+                556,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                589,
+                364,
+                621,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                654,
+                364,
+                686,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                719,
+                364,
+                751,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                784,
+                364,
+                816,
+                396
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 6
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 204
+          },
+          "keyframes": [
+            {
+              "frame": 144,
+              "rotation": -1
+            },
+            {
+              "frame": 179,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  220,
+                  160
+                ],
+                [
+                  380,
+                  100
+                ],
+                [
+                  525,
+                  160
+                ],
+                [
+                  365,
+                  220
+                ]
+              ],
+              "fill": "#ece2d0"
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  220,
+                  160
+                ],
+                [
+                  365,
+                  220
+                ],
+                [
+                  365,
+                  370
+                ],
+                [
+                  220,
+                  310
+                ]
+              ],
+              "fill": "#d6a15f"
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  365,
+                  220
+                ],
+                [
+                  525,
+                  160
+                ],
+                [
+                  525,
+                  310
+                ],
+                [
+                  365,
+                  370
+                ]
+              ],
+              "fill": "#78969c"
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                640,
+                80,
+                675,
+                425
+              ],
+              "fill": "#d6a15f",
+              "radius": 6
+            },
+            {
+              "shape": "line",
+              "points": [
+                610,
+                125,
+                705,
+                220
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 15
+            },
+            {
+              "shape": "line",
+              "points": [
+                610,
+                220,
+                705,
+                125
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 15
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 304
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 144,
+              "rotation": 1
+            },
+            {
+              "frame": 179,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Work stopped",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Work",
+              "start_frame": 147,
+              "end_frame": 155
+            },
+            {
+              "text": "stopped",
+              "start_frame": 155,
+              "end_frame": 163
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 404,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "start_frame": 180,
+      "end_frame": 216,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of look closer.",
+        "foreground": "Look closer",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 176,
+            "x": 15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 220,
+            "x": -15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 105,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "line",
+              "points": [
+                95,
+                120,
+                680,
+                120
+              ],
+              "fill": "#78969c",
+              "stroke_width": 7
+            },
+            {
+              "shape": "line",
+              "points": [
+                95,
+                205,
+                680,
+                205
+              ],
+              "fill": "#78969c",
+              "stroke_width": 7
+            },
+            {
+              "shape": "line",
+              "points": [
+                95,
+                290,
+                680,
+                290
+              ],
+              "fill": "#78969c",
+              "stroke_width": 7
+            },
+            {
+              "shape": "line",
+              "points": [
+                95,
+                375,
+                680,
+                375
+              ],
+              "fill": "#78969c",
+              "stroke_width": 7
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 205
+          },
+          "keyframes": [
+            {
+              "frame": 180,
+              "rotation": -1
+            },
+            {
+              "frame": 215,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "ellipse",
+              "box": [
+                240,
+                80,
+                530,
+                370
+              ],
+              "fill": "#00000000",
+              "stroke": "#ece2d0",
+              "stroke_width": 30
+            },
+            {
+              "shape": "line",
+              "points": [
+                490,
+                335,
+                680,
+                490
+              ],
+              "fill": "#d6a15f",
+              "stroke_width": 65
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                357,
+                197,
+                413,
+                253
+              ],
+              "fill": "#d6a15f"
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 305
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 180,
+              "rotation": 1
+            },
+            {
+              "frame": 215,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Look closer",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Look",
+              "start_frame": 183,
+              "end_frame": 191
+            },
+            {
+              "text": "closer",
+              "start_frame": 191,
+              "end_frame": 199
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 405,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S07",
+      "start_frame": 216,
+      "end_frame": 252,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of shared record.",
+        "foreground": "Shared record",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 212,
+            "x": -15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 256,
+            "x": 15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 106,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                125,
+                100,
+                755,
+                450
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 206
+          },
+          "keyframes": [
+            {
+              "frame": 216,
+              "rotation": -1
+            },
+            {
+              "frame": 251,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  140,
+                  60
+                ],
+                [
+                  420,
+                  110
+                ],
+                [
+                  420,
+                  450
+                ],
+                [
+                  140,
+                  400
+                ]
+              ],
+              "fill": "#ece2d0"
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  460,
+                  110
+                ],
+                [
+                  740,
+                  60
+                ],
+                [
+                  740,
+                  400
+                ],
+                [
+                  460,
+                  450
+                ]
+              ],
+              "fill": "#d6a15f"
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                105,
+                440,
+                450
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 12
+            },
+            {
+              "shape": "line",
+              "points": [
+                200,
+                180,
+                360,
+                205
+              ],
+              "fill": "#192c35",
+              "stroke_width": 9
+            },
+            {
+              "shape": "line",
+              "points": [
+                200,
+                240,
+                360,
+                265
+              ],
+              "fill": "#192c35",
+              "stroke_width": 9
+            },
+            {
+              "shape": "line",
+              "points": [
+                520,
+                205,
+                680,
+                180
+              ],
+              "fill": "#192c35",
+              "stroke_width": 9
+            },
+            {
+              "shape": "line",
+              "points": [
+                520,
+                265,
+                680,
+                240
+              ],
+              "fill": "#192c35",
+              "stroke_width": 9
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 306
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 216,
+              "rotation": 1
+            },
+            {
+              "frame": 251,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Shared record",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Shared",
+              "start_frame": 219,
+              "end_frame": 227
+            },
+            {
+              "text": "record",
+              "start_frame": 227,
+              "end_frame": 235
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 406,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        },
+        {
+          "id": "incoming_rule",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            100,
+            1200
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                0,
+                0,
+                100,
+                1200
+              ],
+              "fill": "#d6a15f",
+              "radius": 6
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 905
+          },
+          "keyframes": [
+            {
+              "frame": 212,
+              "x": -100
+            },
+            {
+              "frame": 219,
+              "x": 1950
+            },
+            {
+              "frame": 228,
+              "x": 1830
+            }
+          ],
+          "x": -100.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        }
+      ]
+    },
+    {
+      "id": "S08",
+      "start_frame": 252,
+      "end_frame": 288,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of one source.",
+        "foreground": "One source",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 248,
+            "x": 15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 292,
+            "x": -15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 107,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                440,
+                60
+              ],
+              "fill": "#78969c",
+              "stroke_width": 12
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                730,
+                230
+              ],
+              "fill": "#78969c",
+              "stroke_width": 12
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                610,
+                450
+              ],
+              "fill": "#78969c",
+              "stroke_width": 12
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                270,
+                450
+              ],
+              "fill": "#78969c",
+              "stroke_width": 12
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                150,
+                230
+              ],
+              "fill": "#78969c",
+              "stroke_width": 12
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 207
+          },
+          "keyframes": [
+            {
+              "frame": 252,
+              "rotation": -1
+            },
+            {
+              "frame": 287,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "ellipse",
+              "box": [
+                397,
+                17,
+                483,
+                103
+              ],
+              "fill": "#ece2d0"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                687,
+                187,
+                773,
+                273
+              ],
+              "fill": "#ece2d0"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                567,
+                407,
+                653,
+                493
+              ],
+              "fill": "#ece2d0"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                227,
+                407,
+                313,
+                493
+              ],
+              "fill": "#ece2d0"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                107,
+                187,
+                193,
+                273
+              ],
+              "fill": "#ece2d0"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                330,
+                160,
+                550,
+                380
+              ],
+              "fill": "#d6a15f"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                370,
+                200,
+                510,
+                340
+              ],
+              "fill": "#00000000",
+              "stroke": "#192c35",
+              "stroke_width": 8
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 307
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 252,
+              "rotation": 1
+            },
+            {
+              "frame": 287,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "One source",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "One",
+              "start_frame": 255,
+              "end_frame": 263
+            },
+            {
+              "text": "source",
+              "start_frame": 263,
+              "end_frame": 271
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 407,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S09",
+      "start_frame": 288,
+      "end_frame": 324,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of clear ownership.",
+        "foreground": "Clear ownership",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 284,
+            "x": -15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 328,
+            "x": 15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 108,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                160,
+                375,
+                720,
+                440
+              ],
+              "fill": "#ece2d0",
+              "radius": 6
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 208
+          },
+          "keyframes": [
+            {
+              "frame": 288,
+              "rotation": -1
+            },
+            {
+              "frame": 323,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                265,
+                290,
+                625,
+                365
+              ],
+              "fill": "#d6a15f",
+              "radius": 6
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  320,
+                  290
+                ],
+                [
+                  370,
+                  180
+                ],
+                [
+                  525,
+                  180
+                ],
+                [
+                  575,
+                  290
+                ]
+              ],
+              "fill": "#ece2d0"
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                380,
+                100,
+                515,
+                190
+              ],
+              "fill": "#d6a15f",
+              "radius": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                380,
+                32,
+                516,
+                168
+              ],
+              "fill": "#d6a15f"
+            },
+            {
+              "shape": "line",
+              "points": [
+                310,
+                405,
+                590,
+                405
+              ],
+              "fill": "#d6a15f",
+              "stroke_width": 14
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 308
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 288,
+              "rotation": 1
+            },
+            {
+              "frame": 323,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Clear ownership",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Clear",
+              "start_frame": 291,
+              "end_frame": 299
+            },
+            {
+              "text": "ownership",
+              "start_frame": 299,
+              "end_frame": 307
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 408,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S10",
+      "start_frame": 324,
+      "end_frame": 360,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of direct route.",
+        "foreground": "Direct route",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 320,
+            "x": 15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 364,
+            "x": -15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 109,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "line",
+              "points": [
+                85,
+                385,
+                250,
+                90,
+                420,
+                410,
+                600,
+                100,
+                800,
+                385
+              ],
+              "fill": "#78969c",
+              "stroke_width": 9
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 209
+          },
+          "keyframes": [
+            {
+              "frame": 324,
+              "rotation": -1
+            },
+            {
+              "frame": 359,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "line",
+              "points": [
+                90,
+                385,
+                795,
+                385
+              ],
+              "fill": "#d6a15f",
+              "stroke_width": 23
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  750,
+                  340
+                ],
+                [
+                  820,
+                  385
+                ],
+                [
+                  750,
+                  430
+                ]
+              ],
+              "fill": "#d6a15f"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                55,
+                350,
+                125,
+                420
+              ],
+              "fill": "#ece2d0"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                749,
+                344,
+                831,
+                426
+              ],
+              "fill": "#00000000",
+              "stroke": "#ece2d0",
+              "stroke_width": 8
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 309
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 324,
+              "rotation": 1
+            },
+            {
+              "frame": 359,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Direct route",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Direct",
+              "start_frame": 327,
+              "end_frame": 335
+            },
+            {
+              "text": "route",
+              "start_frame": 335,
+              "end_frame": 343
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 409,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S11",
+      "start_frame": 360,
+      "end_frame": 396,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of fewer steps.",
+        "foreground": "Fewer steps",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 356,
+            "x": -15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 400,
+            "x": 15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 110,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                130,
+                400,
+                205,
+                480
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                225,
+                360,
+                300,
+                480
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                320,
+                320,
+                395,
+                480
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                415,
+                280,
+                490,
+                480
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                510,
+                240,
+                585,
+                480
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                605,
+                200,
+                680,
+                480
+              ],
+              "fill": "#78969c",
+              "radius": 6
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 210
+          },
+          "keyframes": [
+            {
+              "frame": 360,
+              "rotation": -1
+            },
+            {
+              "frame": 395,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  210,
+                  390
+                ],
+                [
+                  210,
+                  280
+                ],
+                [
+                  410,
+                  280
+                ],
+                [
+                  410,
+                  150
+                ],
+                [
+                  610,
+                  150
+                ],
+                [
+                  610,
+                  70
+                ],
+                [
+                  700,
+                  70
+                ],
+                [
+                  700,
+                  390
+                ]
+              ],
+              "fill": "#d6a15f"
+            },
+            {
+              "shape": "line",
+              "points": [
+                250,
+                235,
+                350,
+                235,
+                350,
+                100,
+                580,
+                100
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 12
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 310
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 360,
+              "rotation": 1
+            },
+            {
+              "frame": 395,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Fewer steps",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Fewer",
+              "start_frame": 363,
+              "end_frame": 371
+            },
+            {
+              "text": "steps",
+              "start_frame": 371,
+              "end_frame": 379
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 410,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S12",
+      "start_frame": 396,
+      "end_frame": 432,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of better handoffs.",
+        "foreground": "Better handoffs",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 392,
+            "x": 15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 436,
+            "x": -15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 111,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  0,
+                  430
+                ],
+                [
+                  290,
+                  430
+                ],
+                [
+                  250,
+                  530
+                ],
+                [
+                  0,
+                  530
+                ]
+              ],
+              "fill": "#78969c"
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  590,
+                  430
+                ],
+                [
+                  880,
+                  430
+                ],
+                [
+                  880,
+                  530
+                ],
+                [
+                  630,
+                  530
+                ]
+              ],
+              "fill": "#78969c"
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 211
+          },
+          "keyframes": [
+            {
+              "frame": 396,
+              "rotation": -1
+            },
+            {
+              "frame": 431,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "line",
+              "points": [
+                180,
+                350,
+                700,
+                350
+              ],
+              "fill": "#d6a15f",
+              "stroke_width": 35
+            },
+            {
+              "shape": "line",
+              "points": [
+                230,
+                350,
+                230,
+                170,
+                440,
+                310,
+                650,
+                170,
+                650,
+                350
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 12
+            },
+            {
+              "shape": "line",
+              "points": [
+                230,
+                170,
+                440,
+                65,
+                650,
+                170
+              ],
+              "fill": "#d6a15f",
+              "stroke_width": 18
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                380,
+                275,
+                500,
+                335
+              ],
+              "fill": "#ece2d0",
+              "radius": 6
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 311
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 396,
+              "rotation": 1
+            },
+            {
+              "frame": 431,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Better handoffs",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Better",
+              "start_frame": 399,
+              "end_frame": 407
+            },
+            {
+              "text": "handoffs",
+              "start_frame": 407,
+              "end_frame": 415
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 411,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S13",
+      "start_frame": 432,
+      "end_frame": 468,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of moving again.",
+        "foreground": "Moving again",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 428,
+            "x": -15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 472,
+            "x": 15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 112,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "ellipse",
+              "box": [
+                220,
+                50,
+                660,
+                490
+              ],
+              "fill": "#00000000",
+              "stroke": "#78969c",
+              "stroke_width": 3
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 212
+          },
+          "keyframes": [
+            {
+              "frame": 432,
+              "rotation": -1
+            },
+            {
+              "frame": 467,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  500.0,
+                  290.0
+                ],
+                [
+                  498.5456264335478,
+                  312.1894526774088
+                ],
+                [
+                  461.3659123753133,
+                  325.1993901339428
+                ],
+                [
+                  455.64761642153496,
+                  342.0449468016522
+                ],
+                [
+                  477.2243186433546,
+                  375.0
+                ],
+                [
+                  464.87006784950995,
+                  393.48944293148253
+                ],
+                [
+                  426.16652224137044,
+                  386.16652224137044
+                ],
+                [
+                  412.791554345186,
+                  397.896054279608
+                ],
+                [
+                  415.0,
+                  437.22431864335454
+                ],
+                [
+                  395.05618350206527,
+                  447.05952052691873
+                ],
+                [
+                  365.1993901339428,
+                  421.3659123753133
+                ],
+                [
+                  347.751562141927,
+                  424.83650114683826
+                ],
+                [
+                  330.0,
+                  460.0
+                ],
+                [
+                  307.8105473225912,
+                  458.5456264335478
+                ],
+                [
+                  294.8006098660572,
+                  421.3659123753133
+                ],
+                [
+                  277.95505319834785,
+                  415.647616421535
+                ],
+                [
+                  245.00000000000006,
+                  437.2243186433546
+                ],
+                [
+                  226.51055706851747,
+                  424.87006784950995
+                ],
+                [
+                  233.83347775862956,
+                  386.16652224137044
+                ],
+                [
+                  222.10394572039203,
+                  372.79155434518606
+                ],
+                [
+                  182.7756813566454,
+                  375.0
+                ],
+                [
+                  172.94047947308127,
+                  355.05618350206527
+                ],
+                [
+                  198.6340876246867,
+                  325.19939013394287
+                ],
+                [
+                  195.16349885316177,
+                  307.7515621419271
+                ],
+                [
+                  160.0,
+                  290.0
+                ],
+                [
+                  161.45437356645223,
+                  267.8105473225912
+                ],
+                [
+                  198.6340876246867,
+                  254.80060986605716
+                ],
+                [
+                  204.35238357846498,
+                  237.9550531983478
+                ],
+                [
+                  182.7756813566454,
+                  205.00000000000006
+                ],
+                [
+                  195.12993215049002,
+                  186.51055706851747
+                ],
+                [
+                  233.8334777586295,
+                  193.83347775862958
+                ],
+                [
+                  247.20844565481394,
+                  182.10394572039203
+                ],
+                [
+                  244.99999999999994,
+                  142.77568135664546
+                ],
+                [
+                  264.9438164979348,
+                  132.94047947308124
+                ],
+                [
+                  294.8006098660572,
+                  158.6340876246867
+                ],
+                [
+                  312.248437858073,
+                  155.16349885316177
+                ],
+                [
+                  329.99999999999994,
+                  120.0
+                ],
+                [
+                  352.1894526774087,
+                  121.4543735664522
+                ],
+                [
+                  365.19939013394276,
+                  158.63408762468669
+                ],
+                [
+                  382.04494680165215,
+                  164.35238357846498
+                ],
+                [
+                  415.0,
+                  142.77568135664544
+                ],
+                [
+                  433.48944293148236,
+                  155.12993215048994
+                ],
+                [
+                  426.16652224137044,
+                  193.8334777586295
+                ],
+                [
+                  437.89605427960794,
+                  207.20844565481394
+                ],
+                [
+                  477.22431864335454,
+                  204.99999999999994
+                ],
+                [
+                  487.05952052691873,
+                  224.9438164979348
+                ],
+                [
+                  461.3659123753133,
+                  254.80060986605707
+                ],
+                [
+                  464.83650114683826,
+                  272.248437858073
+                ]
+              ],
+              "fill": "#d6a15f"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                245.0,
+                205.0,
+                415.0,
+                375.0
+              ],
+              "fill": "#192c35"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                296.0,
+                256.0,
+                364.0,
+                324.0
+              ],
+              "fill": "#00000000",
+              "stroke": "#ece2d0",
+              "stroke_width": 7
+            },
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  705.0,
+                  225.0
+                ],
+                [
+                  703.7072757624894,
+                  241.42561882922425
+                ],
+                [
+                  679.8887473687929,
+                  250.95742752749558
+                ],
+                [
+                  674.8445480318229,
+                  263.1352019781219
+                ],
+                [
+                  684.9467844093695,
+                  286.71745149070966
+                ],
+                [
+                  674.2462120245875,
+                  299.24621202458746
+                ],
+                [
+                  649.3739611925678,
+                  292.9574275274956
+                ],
+                [
+                  638.1352019781219,
+                  299.8445480318229
+                ],
+                [
+                  632.4467844093695,
+                  324.8609342109911
+                ],
+                [
+                  616.4256188292243,
+                  328.7072757624895
+                ],
+                [
+                  600.0,
+                  309.0
+                ],
+                [
+                  586.8595049366206,
+                  307.96582060999157
+                ],
+                [
+                  567.5532155906305,
+                  324.8609342109911
+                ],
+                [
+                  552.3309975273476,
+                  318.5556850397786
+                ],
+                [
+                  550.6260388074322,
+                  292.9574275274956
+                ],
+                [
+                  540.60303038033,
+                  284.39696961967
+                ],
+                [
+                  515.0532155906305,
+                  286.71745149070966
+                ],
+                [
+                  506.4443149602214,
+                  272.66900247265244
+                ],
+                [
+                  520.1112526312071,
+                  250.95742752749558
+                ],
+                [
+                  517.0341793900084,
+                  238.1404950633794
+                ],
+                [
+                  495.0,
+                  225.0
+                ],
+                [
+                  496.2927242375105,
+                  208.57438117077578
+                ],
+                [
+                  520.1112526312071,
+                  199.04257247250445
+                ],
+                [
+                  525.1554519681771,
+                  186.86479802187807
+                ],
+                [
+                  515.0532155906305,
+                  163.28254850929034
+                ],
+                [
+                  525.7537879754125,
+                  150.75378797541254
+                ],
+                [
+                  550.6260388074322,
+                  157.04257247250442
+                ],
+                [
+                  561.8647980218781,
+                  150.1554519681771
+                ],
+                [
+                  567.5532155906305,
+                  125.13906578900888
+                ],
+                [
+                  583.5743811707757,
+                  121.29272423751054
+                ],
+                [
+                  600.0,
+                  141.0
+                ],
+                [
+                  613.1404950633794,
+                  142.03417939000843
+                ],
+                [
+                  632.4467844093695,
+                  125.13906578900887
+                ],
+                [
+                  647.6690024726524,
+                  131.44431496022136
+                ],
+                [
+                  649.3739611925678,
+                  157.0425724725044
+                ],
+                [
+                  659.39696961967,
+                  165.60303038032998
+                ],
+                [
+                  684.9467844093695,
+                  163.28254850929028
+                ],
+                [
+                  693.5556850397786,
+                  177.33099752734756
+                ],
+                [
+                  679.8887473687929,
+                  199.0425724725044
+                ],
+                [
+                  682.9658206099916,
+                  211.8595049366206
+                ]
+              ],
+              "fill": "#d6a15f"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                547.5,
+                172.5,
+                652.5,
+                277.5
+              ],
+              "fill": "#192c35"
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                579.0,
+                204.0,
+                621.0,
+                246.0
+              ],
+              "fill": "#00000000",
+              "stroke": "#ece2d0",
+              "stroke_width": 7
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 312
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 432,
+              "rotation": 1
+            },
+            {
+              "frame": 467,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Moving again",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Moving",
+              "start_frame": 435,
+              "end_frame": 443
+            },
+            {
+              "text": "again",
+              "start_frame": 443,
+              "end_frame": 451
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 412,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        },
+        {
+          "id": "incoming_rule",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            100,
+            1200
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                0,
+                0,
+                100,
+                1200
+              ],
+              "fill": "#d6a15f",
+              "radius": 6
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 911
+          },
+          "keyframes": [
+            {
+              "frame": 428,
+              "x": -100
+            },
+            {
+              "frame": 435,
+              "x": 1950
+            },
+            {
+              "frame": 444,
+              "x": 1830
+            }
+          ],
+          "x": -100.0,
+          "y": 540.0,
+          "z": 0,
+          "scale": 1.0
+        }
+      ]
+    },
+    {
+      "id": "S14",
+      "start_frame": 468,
+      "end_frame": 504,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of lasting value.",
+        "foreground": "Lasting value",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 464,
+            "x": 15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 508,
+            "x": -15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 113,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "line",
+              "points": [
+                100,
+                460,
+                780,
+                460
+              ],
+              "fill": "#78969c",
+              "stroke_width": 4
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 213
+          },
+          "keyframes": [
+            {
+              "frame": 468,
+              "rotation": -1
+            },
+            {
+              "frame": 503,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "polygon",
+              "points": [
+                [
+                  365,
+                  450
+                ],
+                [
+                  440,
+                  290
+                ],
+                [
+                  515,
+                  450
+                ]
+              ],
+              "fill": "#d6a15f"
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                300,
+                440,
+                95
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 12
+            },
+            {
+              "shape": "line",
+              "points": [
+                160,
+                200,
+                720,
+                145
+              ],
+              "fill": "#d6a15f",
+              "stroke_width": 18
+            },
+            {
+              "shape": "line",
+              "points": [
+                215,
+                195,
+                160,
+                340,
+                270,
+                340,
+                215,
+                195
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 9
+            },
+            {
+              "shape": "line",
+              "points": [
+                665,
+                150,
+                610,
+                295,
+                720,
+                295,
+                665,
+                150
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 9
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                410,
+                65,
+                470,
+                125
+              ],
+              "fill": "#d6a15f"
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 313
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 468,
+              "rotation": 1
+            },
+            {
+              "frame": 503,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Lasting value",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Lasting",
+              "start_frame": 471,
+              "end_frame": 479
+            },
+            {
+              "text": "value",
+              "start_frame": 479,
+              "end_frame": 487
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 413,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    },
+    {
+      "id": "S15",
+      "start_frame": 504,
+      "end_frame": 540,
+      "hero_layer": "hero",
+      "meaning": {
+        "background": "Workshop materials represent organizational systems.",
+        "midground": "The mechanism of connected work.",
+        "foreground": "Connected work",
+        "atmosphere": "Drifting print dust joins the material world."
+      },
+      "parallax_ratios": {
+        "background": 0.4,
+        "midground": 1,
+        "foreground": 2
+      },
+      "camera": {
+        "focal_length": 1200,
+        "keyframes": [
+          {
+            "frame": 500,
+            "x": -15,
+            "y": -5,
+            "zoom": 1
+          },
+          {
+            "frame": 544,
+            "x": 15,
+            "y": 5,
+            "zoom": 1.025
+          }
+        ]
+      },
+      "layers": [
+        {
+          "id": "world",
+          "role": "background",
+          "kind": "texture",
+          "texture": "paper",
+          "size": [
+            2050,
+            1200
+          ],
+          "seed": 114,
+          "options": {
+            "color": "#192c35",
+            "strength": 0.035
+          },
+          "x": 960.0,
+          "y": 540.0,
+          "z": 1800,
+          "scale": 2.5
+        },
+        {
+          "id": "mechanism",
+          "role": "midground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                735.0,
+                270.0
+              ],
+              "fill": "#78969c",
+              "stroke_width": 10
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                587.5,
+                456.19546181365433
+              ],
+              "fill": "#78969c",
+              "stroke_width": 10
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                292.50000000000006,
+                456.19546181365433
+              ],
+              "fill": "#78969c",
+              "stroke_width": 10
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                145.0,
+                270.0
+              ],
+              "fill": "#78969c",
+              "stroke_width": 10
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                292.4999999999999,
+                83.80453818634575
+              ],
+              "fill": "#78969c",
+              "stroke_width": 10
+            },
+            {
+              "shape": "line",
+              "points": [
+                440,
+                270,
+                587.5,
+                83.8045381863457
+              ],
+              "fill": "#78969c",
+              "stroke_width": 10
+            }
+          ],
+          "surface_texture": {
+            "kind": "card",
+            "seed": 214
+          },
+          "keyframes": [
+            {
+              "frame": 504,
+              "rotation": -1
+            },
+            {
+              "frame": 539,
+              "rotation": 1
+            }
+          ],
+          "x": 960.0,
+          "y": 655.0,
+          "z": 0,
+          "scale": 1.3
+        },
+        {
+          "id": "hero",
+          "role": "foreground",
+          "kind": "shape",
+          "size": [
+            880,
+            560
+          ],
+          "primitives": [
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                697.0,
+                232.0,
+                773.0,
+                308.0
+              ],
+              "fill": "#ece2d0",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                549.5,
+                418.19546181365433,
+                625.5,
+                494.19546181365433
+              ],
+              "fill": "#ece2d0",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                254.50000000000006,
+                418.19546181365433,
+                330.50000000000006,
+                494.19546181365433
+              ],
+              "fill": "#ece2d0",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                107.0,
+                232.0,
+                183.0,
+                308.0
+              ],
+              "fill": "#ece2d0",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                254.4999999999999,
+                45.80453818634575,
+                330.4999999999999,
+                121.80453818634575
+              ],
+              "fill": "#ece2d0",
+              "radius": 6
+            },
+            {
+              "shape": "rounded_rectangle",
+              "box": [
+                549.5,
+                45.804538186345695,
+                625.5,
+                121.8045381863457
+              ],
+              "fill": "#ece2d0",
+              "radius": 6
+            },
+            {
+              "shape": "ellipse",
+              "box": [
+                315,
+                145,
+                565,
+                395
+              ],
+              "fill": "#00000000",
+              "stroke": "#d6a15f",
+              "stroke_width": 30
+            },
+            {
+              "shape": "line",
+              "points": [
+                370,
+                270,
+                420,
+                320,
+                515,
+                215
+              ],
+              "fill": "#ece2d0",
+              "stroke_width": 18
+            }
+          ],
+          "surface_texture": {
+            "kind": "paper",
+            "seed": 314
+          },
+          "shadow": {
+            "offset": [
+              8,
+              13
+            ],
+            "radius": 10,
+            "opacity": 0.45
+          },
+          "keyframes": [
+            {
+              "frame": 504,
+              "rotation": 1
+            },
+            {
+              "frame": 539,
+              "rotation": -1
+            }
+          ],
+          "x": 960.0,
+          "y": 582.5,
+          "z": -600,
+          "scale": 0.565
+        },
+        {
+          "id": "headline",
+          "role": "foreground",
+          "kind": "text",
+          "size": [
+            1480,
+            170
+          ],
+          "font": "assets/DejaVuSerif-Bold.ttf",
+          "font_size": 92,
+          "text": "Connected work",
+          "color": "#ece2d0",
+          "align": "center",
+          "vertical_align": "middle",
+          "padding": 12,
+          "words": [
+            {
+              "text": "Connected",
+              "start_frame": 507,
+              "end_frame": 515
+            },
+            {
+              "text": "work",
+              "start_frame": 515,
+              "end_frame": 523
+            }
+          ],
+          "highlight": {
+            "style": "underline",
+            "color": "#d6a15f",
+            "width": 5
+          },
+          "x": 960.0,
+          "y": 370.0,
+          "z": -600,
+          "scale": 0.5
+        },
+        {
+          "id": "dust",
+          "role": "atmosphere",
+          "kind": "texture",
+          "texture": "dust",
+          "size": [
+            1000,
+            600
+          ],
+          "seed": 414,
+          "animated": true,
+          "options": {
+            "color": "#ece2d0",
+            "opacity": 0.16,
+            "count": 30
+          },
+          "blend_mode": "screen",
+          "x": 960.0,
+          "y": 540.0,
+          "z": -700,
+          "scale": 0.8750000000000001
+        }
+      ]
+    }
+  ],
+  "transitions": [
+    {
+      "from": "S01",
+      "to": "S02",
+      "type": "dissolve",
+      "start_frame": 32,
+      "cut_frame": 36,
+      "end_frame": 40,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S02",
+      "to": "S03",
+      "type": "wipe",
+      "start_frame": 68,
+      "cut_frame": 72,
+      "end_frame": 76,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S03",
+      "to": "S04",
+      "type": "iris",
+      "start_frame": 104,
+      "cut_frame": 108,
+      "end_frame": 112,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S04",
+      "to": "S05",
+      "type": "fade",
+      "start_frame": 140,
+      "cut_frame": 144,
+      "end_frame": 148,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S05",
+      "to": "S06",
+      "type": "foreground_match_cut",
+      "start_frame": 176,
+      "cut_frame": 180,
+      "end_frame": 184,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S06",
+      "to": "S07",
+      "type": "passing",
+      "start_frame": 212,
+      "cut_frame": 216,
+      "end_frame": 220,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ],
+      "passing_layer": "incoming_rule"
+    },
+    {
+      "from": "S07",
+      "to": "S08",
+      "type": "dissolve",
+      "start_frame": 248,
+      "cut_frame": 252,
+      "end_frame": 256,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S08",
+      "to": "S09",
+      "type": "wipe",
+      "start_frame": 284,
+      "cut_frame": 288,
+      "end_frame": 292,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S09",
+      "to": "S10",
+      "type": "iris",
+      "start_frame": 320,
+      "cut_frame": 324,
+      "end_frame": 328,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S10",
+      "to": "S11",
+      "type": "fade",
+      "start_frame": 356,
+      "cut_frame": 360,
+      "end_frame": 364,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S11",
+      "to": "S12",
+      "type": "foreground_match_cut",
+      "start_frame": 392,
+      "cut_frame": 396,
+      "end_frame": 400,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S12",
+      "to": "S13",
+      "type": "passing",
+      "start_frame": 428,
+      "cut_frame": 432,
+      "end_frame": 436,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ],
+      "passing_layer": "incoming_rule"
+    },
+    {
+      "from": "S13",
+      "to": "S14",
+      "type": "dissolve",
+      "start_frame": 464,
+      "cut_frame": 468,
+      "end_frame": 472,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    },
+    {
+      "from": "S14",
+      "to": "S15",
+      "type": "wipe",
+      "start_frame": 500,
+      "cut_frame": 504,
+      "end_frame": 508,
+      "direction": "right",
+      "field": "#192c35",
+      "anchor": [
+        0.5,
+        0.58
+      ]
+    }
+  ]
+}

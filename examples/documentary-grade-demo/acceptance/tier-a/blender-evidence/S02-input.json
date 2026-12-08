@@ -1,0 +1,19 @@
+{
+  "motif": "exploded_system",
+  "size": [
+    656,
+    656
+  ],
+  "bbox": [
+    252,
+    372,
+    908,
+    1028
+  ],
+  "texture": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/prepared-paper.png",
+  "samples": 48,
+  "threads": 2,
+  "output": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S02-crop.png",
+  "blend": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S02.blend",
+  "report": "/workspace/scratch/96206dc4d584/acceptance/tier-a/assets/plates-3d/S02-render.json"
+}

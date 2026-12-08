@@ -1,0 +1,240 @@
+{
+  "schema": "documentary-native-defect-evidence/1",
+  "reviewer": "assistant /root/profile_render",
+  "movie_sha256": "394f0bb1768dba80a644bb4401a7a61466e8d36476c8b7fb3f8b36c25c80454a",
+  "movie": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/finish/692e94720d6d679dc53a/attempt-y2bc4bix/film.mp4",
+  "index": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/index.json",
+  "index_sha256": "c6a0cceacf1fb7bfe41ab621da2f70e755901f2fe76048fe8e13f9ae104971ff",
+  "notes": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/voltcrate-native-review-early.json",
+  "notes_sha256": "18a9b196ee7f80dec226bc18d9c98bb73a119e07f7c4fb648a4f5ffb20b9693a",
+  "frame_basis": "Zero-based frame number in the actual final decoded movie at 24 fps.",
+  "source_unchanged": true,
+  "source_geometry": [
+    1920,
+    1080
+  ],
+  "source_mode": "RGB",
+  "records": [
+    {
+      "frame": 103,
+      "timestamp_seconds": 4.291666666666667,
+      "role": "S04 first held weak headline",
+      "indexed": true,
+      "actually_inspected": true,
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000103.png",
+      "source_sha256": "447d17781a808a914d358c2f0be3162cc1037f0f28dcde3f8938f50899f3efdc",
+      "preserved_full_frame": "native-frame-000103.png",
+      "preserved_full_frame_sha256": "447d17781a808a914d358c2f0be3162cc1037f0f28dcde3f8938f50899f3efdc",
+      "crop": "native-crop-000103.png",
+      "crop_sha256": "dc0523bf07bb495742f227cb658a215671407e99996f2f6fa6856cd544773cac",
+      "crop_rgb_pixels_sha256": "0b99d2df9d3b40ef14111d46a56a0aad80b9fae742bffaa3f3ef3dc2f570f71b",
+      "crop_box_left_top_right_bottom": [
+        130,
+        340,
+        780,
+        530
+      ],
+      "crop_dimensions": [
+        650,
+        190
+      ],
+      "operation": "Exact native RGB pixel crop. No resize, interpolation, sharpening, recoloring, annotation or enhancement."
+    },
+    {
+      "frame": 105,
+      "timestamp_seconds": 4.375,
+      "role": "S04 settled comparison",
+      "indexed": true,
+      "actually_inspected": true,
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000105.png",
+      "source_sha256": "34538a3cfc3016415151da0d056dbbffa23e5326956bbe00f54c702a191bfb24",
+      "preserved_full_frame": "native-frame-000105.png",
+      "preserved_full_frame_sha256": "34538a3cfc3016415151da0d056dbbffa23e5326956bbe00f54c702a191bfb24",
+      "crop": "native-crop-000105.png",
+      "crop_sha256": "37ed0680322c9af3f72507e7cbe19c44dba227fb1eaa857564f155cbec777393",
+      "crop_rgb_pixels_sha256": "abbd856126b3c80c1227792cb4d9b6917664e7bbc7657bcc315f37d200887ab8",
+      "crop_box_left_top_right_bottom": [
+        130,
+        340,
+        780,
+        530
+      ],
+      "crop_dimensions": [
+        650,
+        190
+      ],
+      "operation": "Exact native RGB pixel crop. No resize, interpolation, sharpening, recoloring, annotation or enhancement."
+    },
+    {
+      "frame": 630,
+      "timestamp_seconds": 26.25,
+      "role": "S22 first held duplicated 12",
+      "indexed": true,
+      "actually_inspected": true,
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000630.png",
+      "source_sha256": "e61bd45d8c22955fbb2239f5330dd6ebac30e0d93cbfcf505f590b5ae9b8ee09",
+      "preserved_full_frame": "native-frame-000630.png",
+      "preserved_full_frame_sha256": "e61bd45d8c22955fbb2239f5330dd6ebac30e0d93cbfcf505f590b5ae9b8ee09",
+      "crop": "native-crop-000630.png",
+      "crop_sha256": "65c9da31e88a584574a9fc949ba476e5e24b73826cf623d30bb9e4ec332363ce",
+      "crop_rgb_pixels_sha256": "41f05c05d24dc30810f423f75f6fba8639e568f68cb0a6265c42673a1e554635",
+      "crop_box_left_top_right_bottom": [
+        160,
+        240,
+        880,
+        650
+      ],
+      "crop_dimensions": [
+        720,
+        410
+      ],
+      "operation": "Exact native RGB pixel crop. No resize, interpolation, sharpening, recoloring, annotation or enhancement."
+    },
+    {
+      "frame": 631,
+      "timestamp_seconds": 26.291666666666668,
+      "role": "S22 held duplicated 12",
+      "indexed": true,
+      "actually_inspected": true,
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000631.png",
+      "source_sha256": "f08846a68a08da3a83f93318caac22824db6e4df378672b57ccdfed41021f0d8",
+      "preserved_full_frame": "native-frame-000631.png",
+      "preserved_full_frame_sha256": "f08846a68a08da3a83f93318caac22824db6e4df378672b57ccdfed41021f0d8",
+      "crop": "native-crop-000631.png",
+      "crop_sha256": "d0942dc2b98604783403f52a20a4979783d78f1225369597387e0d86753f7488",
+      "crop_rgb_pixels_sha256": "296044a89bb6f51f9b404422774eafbba82014f8145778c67f0f7fe5ea0a7f90",
+      "crop_box_left_top_right_bottom": [
+        160,
+        240,
+        880,
+        650
+      ],
+      "crop_dimensions": [
+        720,
+        410
+      ],
+      "operation": "Exact native RGB pixel crop. No resize, interpolation, sharpening, recoloring, annotation or enhancement."
+    },
+    {
+      "frame": 633,
+      "timestamp_seconds": 26.375,
+      "role": "S22 settled comparison",
+      "indexed": true,
+      "actually_inspected": true,
+      "source": "/workspace/scratch/8348ad39a651/documentary-revised/voltcrate/pipeline-work/review/26dd3f2b85049188b349/attempt-ygrb1odv/review.review/frames/frame_000633.png",
+      "source_sha256": "96d9f2367f16eeee8cc28e283655b7b278f0d869893c7d47ea28a4cd3179c8d2",
+      "preserved_full_frame": "native-frame-000633.png",
+      "preserved_full_frame_sha256": "96d9f2367f16eeee8cc28e283655b7b278f0d869893c7d47ea28a4cd3179c8d2",
+      "crop": "native-crop-000633.png",
+      "crop_sha256": "cc322f90832aeb5bd2596cb8065b50754fc8e0e6f398ee169c7d0164225d38bb",
+      "crop_rgb_pixels_sha256": "b0dc12e218d3a23831ec79d0df77b12974021b51da07760149b8eb6c9477d0d7",
+      "crop_box_left_top_right_bottom": [
+        160,
+        240,
+        880,
+        650
+      ],
+      "crop_dimensions": [
+        720,
+        410
+      ],
+      "operation": "Exact native RGB pixel crop. No resize, interpolation, sharpening, recoloring, annotation or enhancement."
+    }
+  ],
+  "findings": [
+    {
+      "id": "S04-highlight-held-contrast",
+      "decision": "fail",
+      "shot": "S04",
+      "boundary": "B03",
+      "observed_failed_frames": [
+        103
+      ],
+      "hold_id": "S04:information",
+      "hold_range_half_open": [
+        103,
+        124
+      ],
+      "observation": "THE and PROMISE have visibly averaged gray glyphs on olive/acid blocks at the first declared read frame. Both words are present; this is a contrast defect, not a missing final letter. Settled105 is a clean comparison.",
+      "measurement_scope": "Two manually identified native glyph/background samples use the median RGB of each 5x5 patch and the sRGB relative-luminance contrast formula. These corroborate the visible defect; they are not OCR or an exhaustive glyph audit.",
+      "native_pixel_samples": [
+        {
+          "glyph": "THE H stroke",
+          "ink_xy": [
+            232,
+            440
+          ],
+          "background_xy": [
+            230,
+            365
+          ],
+          "ink_median_5x5_rgb": [
+            160,
+            159,
+            143
+          ],
+          "background_median_5x5_rgb": [
+            77,
+            90,
+            8
+          ],
+          "contrast_ratio": 2.822407305354892
+        },
+        {
+          "glyph": "PROMISE P stem",
+          "ink_xy": [
+            360,
+            440
+          ],
+          "background_xy": [
+            360,
+            365
+          ],
+          "ink_median_5x5_rgb": [
+            89,
+            90,
+            76
+          ],
+          "background_median_5x5_rgb": [
+            145,
+            170,
+            3
+          ],
+          "contrast_ratio": 2.6591673130358653
+        }
+      ],
+      "corrective_actions": [
+        "Keep glyph contrast stable throughout highlight handoffs, including every shutter subframe inside the declared information hold.",
+        "Use a contrast-preserving highlight/glyph transition or complete the handoff before the hold; inspect the finished native first-held and adjacent frames rather than relying solely on settled source geometry.",
+        "Add a regression that evaluates actual finished held-copy pixels at this subframe transition and rerender/review affected output before claiming acceptance."
+      ]
+    },
+    {
+      "id": "S22-held-chart-label-ghosting",
+      "decision": "fail",
+      "shot": "S22",
+      "boundary": "B21",
+      "observed_failed_frames": [
+        630,
+        631
+      ],
+      "hold_id": "coverage-chart",
+      "hold_range_half_open": [
+        630,
+        687
+      ],
+      "observation": "The 12 value label is visible at multiple vertical positions at630 and remains ghosted at631 as the 2021 bar grows. These two actual indexed frames fall inside the declared chart hold. Settled633 is clean. Frame632 was not part of this reviewer assignment and no claim is made about its pixels.",
+      "corrective_actions": [
+        "Complete both the chart-bar movement and its value-label movement before the declared information hold, including shutter sampling.",
+        "Alternatively keep the numeric label at a stable, readable position while the bar animates, then preserve that label through the cross-shot hold.",
+        "Add a finished-output regression for the first held frame and adjacent subframes; rerender/review the affected chart sequence before claiming acceptance."
+      ]
+    }
+  ],
+  "passing_protected_evidence": "All B22 indexed frames656\u2013663 were actually inspected. The already settled carried chart, its four labels and the continuously protected fictional-story disclosure remain readable while the right-hand art changes.",
+  "limits": [
+    "This evidence reports actual sampled native frames, not continuous playback or listening.",
+    "Proposed corrective actions were not implemented; no source/project changes or rerender were performed during this review.",
+    "Numerical checks or a passing implementation test matrix do not override these output craft failures."
+  ]
+}

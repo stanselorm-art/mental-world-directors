@@ -1,0 +1,20 @@
+{
+  "schema": "documentary-completion-peer-audit-public-summary/1",
+  "status": "pass",
+  "reviewer": "ChatGPT northvale_review_completion",
+  "original_scope": "Bounded read-only verification of exact copied-evidence entries against copied bytes and original source bytes for all three productions; state/movie/stem identities; current Northvale version 2 amendment bindings/history; Northvale/Voltcrate 382-frame declared selected-image coverage; Tier A explicit twelve-frame spot scope; and 167 frozen runtime source hashes/sizes. No project reconstruction or test rerun.",
+  "full_audit_sha256": "0da2f3cb0b2e7bbc99ecb81a5faf4b0d4ed88ece59f73238fb1a24abeda82f17",
+  "full_audit_size_bytes": 102317,
+  "copied_original_evidence_mappings": 108,
+  "mapping_counts": {
+    "northvale": 48,
+    "voltcrate": 31,
+    "northvale-tier-a": 29
+  },
+  "movies_verified": 3,
+  "stems_verified": 12,
+  "frozen_runtime_files_verified": 167,
+  "bounded_integrity_checks": 1224,
+  "failed_checks": 0,
+  "scope_note": "Abridged publication of the full completed-production audit. Those checks concern the original exact full evidence, not these later JPEG derivatives. Current repository preview and compact-copy verification is recorded separately in publication-checks.json. No new playback, listening, full regression, or artistic certification is implied."
+}

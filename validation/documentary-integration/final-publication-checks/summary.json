@@ -1,0 +1,468 @@
+{
+  "schema": "documentary-final-publication-checks/1",
+  "status": "passed",
+  "review_context_date": "2026-12-07",
+  "scope": "Final documentation/proof publication checks only. No runtime edits, Git mutations, new regression tests, full 765-check matrix run, playback, listening, render or new artistic approval. The existing policy enumerator uses read-only git ls-files internally.",
+  "existing_tests": {
+    "distinct_tests_passed": 12,
+    "policy_tests": 5,
+    "retained_notice_tests": 7,
+    "policy_rerun_after_single_label_fix": true,
+    "full_matrix_rerun": false,
+    "count_note": "The five policy tests were rerun after the label-only documentation fix. These repeats do not add distinct tests or change the previously recorded 765-check matrix."
+  },
+  "documentation_checks": {
+    "markdown_documents": 9,
+    "resolved_local_links": 87,
+    "external_urls_tested": 0,
+    "copy_or_exact_crop_checks": 24,
+    "publication_files_snapshotted": 33,
+    "remaining_errors": []
+  },
+  "manual_review": {
+    "reviewed_files": [
+      "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "examples/documentary-demo/README.md",
+      "CHANGELOG.md",
+      "examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.md",
+      "examples/documentary-demo/acceptance/independent-audio-audit.md",
+      "examples/documentary-demo/acceptance/independent-final-export-audit.md",
+      "examples/documentary-demo/acceptance/northvale/SELF_SCORE.md",
+      "examples/documentary-demo/acceptance/voltcrate/SELF_SCORE.md"
+    ],
+    "accuracy": "No remaining inaccurate success or resumability claim found in the reviewed final documentation. Technical implementation/execution is expressly separated from the unmet Documentary Grade output target. Both invalid final gates and exact retained defects remain explicit.",
+    "rubrics": "The later actual reviewed self-score is clearly distinguished from the unchanged original all-null pipeline rubric. Camera, Editing rhythm, Sound design and Voice remain null. Layering/depth and Typography remain below target.",
+    "reproducibility": "The repository profile copies are explicitly inspection snapshots, with full asset bundles retained externally. Original state is explicitly non-resumable after cache removal; separately labelled portable scene requires fresh output. Cache-removal receipts are linked.",
+    "copy_integrity": "Both independent final export audit files are present byte-identically in acceptance common evidence. Audio report aliases satisfy the frozen audit relative links. Five Voltcrate crop proofs exactly match unscaled native RGB rectangles; six full defect PNG copies preserve original hashes.",
+    "fixed_documentation_issue": {
+      "file": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "previous_label": "complete inventory",
+      "final_label": "detailed audit record",
+      "reason": "The independent export audit JSON records checks and selected mappings; complete per-member inventories are in the external export metadata.",
+      "fixed_by": "/root/profile_render",
+      "scope": "One link-label edit only, then final policy/link/copy rechecks."
+    },
+    "limits": "This audit establishes publication text, links, retained notices and copy integrity. It does not certify new media quality, external download availability, an independent workstation or GitHub publication."
+  },
+  "final_document_hashes": [
+    {
+      "path": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "sha256": "fd12c5c8b9931b698550807c762034096899538bbdf30108116ba8ccfa50f26e"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/independent-audio-audit.md",
+      "sha256": "14df4b96c69e7f14a4f44e8ffe8ac238afe83bd9be5636aff7f8cf16fb4ec190"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/independent-final-export-audit.md",
+      "sha256": "6be7b2aac38cef551d392ee734c2fde6e99c78f8d489d8e9924c8e7cbfaf6cab"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale/SELF_SCORE.md",
+      "sha256": "2f9ac1a58ce8607f3932cf7ab5578bcba2438dea1bb406168da65f7ea7da2939"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.md",
+      "sha256": "ff8cf94afb8fc3dfaa394994345535695aad69ca8297f5c935b4108cd8f16d52"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/SELF_SCORE.md",
+      "sha256": "4cb80997a62c1ca15d0b40f9165376ff5ec5f9b305258ee84f41230791bc6f88"
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "sha256": "5535979e3b904d60bb0c8392d8bde8b44ef24fa67ddff18cffd83a2dcc2f295a"
+    },
+    {
+      "path": "examples/documentary-demo/README.md",
+      "sha256": "16cb8ff76864ade959b5f679211ed1d08e6c0185071ab46236d3e659ff8eb144"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "5c8fa31118a1f631fb108f2c80b4aa8f32842f67866597da2be560f828661747"
+    }
+  ],
+  "changed_file_snapshot": [
+    {
+      "path": "examples/documentary-demo/acceptance/independent-audio-audit.md",
+      "sha256": "14df4b96c69e7f14a4f44e8ffe8ac238afe83bd9be5636aff7f8cf16fb4ec190",
+      "size_bytes": 7806
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/independent-audio-audit.json",
+      "sha256": "2c8bb888fcb46a7feb258045efa8134825677dbd3a6bcb8eb7b5614b207bfa5a",
+      "size_bytes": 42818
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.md",
+      "sha256": "ff8cf94afb8fc3dfaa394994345535695aad69ca8297f5c935b4108cd8f16d52",
+      "size_bytes": 3143
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/source-freeze-and-test-evidence-audit.json",
+      "sha256": "22c344b048f53415db0da1edf50ffa517fe3f1231ba50c79a3f450b5560e7693",
+      "size_bytes": 163109
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/root-inspection-journal.json",
+      "sha256": "4f6e7d3e7223e84af99e79fa2ceeb64e9184db618776b3d6f7af04d1383173db",
+      "size_bytes": 10655
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/production-freeze.json",
+      "sha256": "7fcaf4b271942fe1fbdd2bb1cf2c7946471eb7b1fd874080d53fb277c80c0c0a",
+      "size_bytes": 13389
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/source-publication.json",
+      "sha256": "2828c0917b1057587b13054c3e87dc7420675516207279be2da31f592d76aac5",
+      "size_bytes": 259
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale-audio/audio-review.json",
+      "sha256": "d99e8602e04ba912de17ec4b6c1e30151901eb5bb6aa0b99a929e2af8cf278be",
+      "size_bytes": 14381
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale/cache-removal.json",
+      "sha256": "1ec52b4af256b68d440fbe6335e1f21ad4173c7fd3afc7eb40d0ea4d470d4368",
+      "size_bytes": 410675
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate-audio/audio-review.json",
+      "sha256": "34024d08caefded34cdf8368db4e92306d20f296182711f00720f79d76bc65cb",
+      "size_bytes": 14368
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/cache-removal.json",
+      "sha256": "72c1c97b02053f4d8c0cad7616ec42099363f4ac61038bb8949f8556f85f4340",
+      "size_bytes": 410675
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/README.md",
+      "sha256": "5535979e3b904d60bb0c8392d8bde8b44ef24fa67ddff18cffd83a2dcc2f295a",
+      "size_bytes": 3219
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/evidence.json",
+      "sha256": "02d87d441e3564b4c6a59ff691d073a52fefb8318500156666b496302a39ce87",
+      "size_bytes": 10612
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000103.png",
+      "sha256": "dc0523bf07bb495742f227cb658a215671407e99996f2f6fa6856cd544773cac",
+      "size_bytes": 97185
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000105.png",
+      "sha256": "37ed0680322c9af3f72507e7cbe19c44dba227fb1eaa857564f155cbec777393",
+      "size_bytes": 95751
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000630.png",
+      "sha256": "65c9da31e88a584574a9fc949ba476e5e24b73826cf623d30bb9e4ec332363ce",
+      "size_bytes": 378136
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000631.png",
+      "sha256": "d0942dc2b98604783403f52a20a4979783d78f1225369597387e0d86753f7488",
+      "size_bytes": 371970
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-crop-000633.png",
+      "sha256": "cc322f90832aeb5bd2596cb8065b50754fc8e0e6f398ee169c7d0164225d38bb",
+      "size_bytes": 368319
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000103.png",
+      "sha256": "447d17781a808a914d358c2f0be3162cc1037f0f28dcde3f8938f50899f3efdc",
+      "size_bytes": 1757348
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000105.png",
+      "sha256": "34538a3cfc3016415151da0d056dbbffa23e5326956bbe00f54c702a191bfb24",
+      "size_bytes": 1735581
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000630.png",
+      "sha256": "e61bd45d8c22955fbb2239f5330dd6ebac30e0d93cbfcf505f590b5ae9b8ee09",
+      "size_bytes": 1967949
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000631.png",
+      "sha256": "f08846a68a08da3a83f93318caac22824db6e4df378672b57ccdfed41021f0d8",
+      "size_bytes": 1994382
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/native-frame-000633.png",
+      "sha256": "96d9f2367f16eeee8cc28e283655b7b278f0d869893c7d47ea28a4cd3179c8d2",
+      "size_bytes": 1966033
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/early-coverage-check.json",
+      "sha256": "b218c17627c9e65772bdd5fc245afed6cde796d04af30d0961bddd261beeedc9",
+      "size_bytes": 704
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/voltcrate/defects/viewed-journal.json",
+      "sha256": "28cfeec309daa6f7b78916a39fb8ae050225e3f81a001a5d5f5ee0643b3510ec",
+      "size_bytes": 81079
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale/defects/chart-read-hold-recheck.json",
+      "sha256": "dfa4e6d1720e3325bb8a43bb45065cada848eeddc7ea8a785bdb10064a9865b7",
+      "size_bytes": 3899
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale/defects/native-frame-000631.png",
+      "sha256": "644c41309fb381593b7416a64e72cdc9a5f09814396988beba16774cdbc41fd5",
+      "size_bytes": 1470443
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/northvale/defects/manifest.json",
+      "sha256": "b6fc42f1f4b26b55909f137866b6c16615c7929d1a7c300e4add6abbf8ca80ba",
+      "size_bytes": 1437
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/ACCEPTANCE.md",
+      "sha256": "fd12c5c8b9931b698550807c762034096899538bbdf30108116ba8ccfa50f26e",
+      "size_bytes": 12573
+    },
+    {
+      "path": "examples/documentary-demo/README.md",
+      "sha256": "16cb8ff76864ade959b5f679211ed1d08e6c0185071ab46236d3e659ff8eb144",
+      "size_bytes": 17116
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "5c8fa31118a1f631fb108f2c80b4aa8f32842f67866597da2be560f828661747",
+      "size_bytes": 8072
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/independent-final-export-audit.md",
+      "sha256": "6be7b2aac38cef551d392ee734c2fde6e99c78f8d489d8e9924c8e7cbfaf6cab",
+      "size_bytes": 3069
+    },
+    {
+      "path": "examples/documentary-demo/acceptance/independent-final-export-audit.json",
+      "sha256": "7cc85d68a96f1b2b2ca4cc8fee91e90181b2d64a7792a5829d49d7c6bbc371d9",
+      "size_bytes": 21560
+    }
+  ],
+  "results": [
+    {
+      "name": "test_no_connectors",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_no_connectors.py",
+        "-v"
+      ],
+      "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+      "started_utc": "2026-12-07T13:04:05.872767+00:00",
+      "seconds": 31.826,
+      "returncode": 0,
+      "stdout": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_no_connectors.stdout.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      "stderr": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_no_connectors.stderr.log",
+        "sha256": "19be9b71ec2d42380cde07fad3e43ef66531ba4f227fca83433466004ea850f0",
+        "size_bytes": 1006
+      },
+      "existing_unittest_count": 5,
+      "result_record": {
+        "path": "test_no_connectors.result.json",
+        "sha256": "bf455e1cefc6ffb8cd17195770fa7f933593be5f15223e9c51c871bb48065a4b"
+      }
+    },
+    {
+      "name": "test_vendored_notices",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_vendored_notices.py",
+        "-v"
+      ],
+      "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+      "started_utc": "2026-12-07T13:04:05.894313+00:00",
+      "seconds": 0.658,
+      "returncode": 0,
+      "stdout": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_vendored_notices.stdout.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      "stderr": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_vendored_notices.stderr.log",
+        "sha256": "36d4745252eb0ea2bb3a5ba3277a1b3e024bb7d4e5fa26bef91db8a442d2bd10",
+        "size_bytes": 1379
+      },
+      "existing_unittest_count": 7,
+      "result_record": {
+        "path": "test_vendored_notices.result.json",
+        "sha256": "ef8ccbfceb96fbd74507a152233a71fc176ee4ec2e0caa91d22163bf62e410d1"
+      }
+    },
+    {
+      "name": "documentation-local-links",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-c",
+        "from pathlib import Path\nfrom urllib.parse import urlsplit,unquote\nimport re,json,hashlib\nroot=Path('/workspace/scratch/8348ad39a651/mental-world-directors')\nfiles=sorted((root/'examples/documentary-demo/acceptance').rglob('*.md'))+[root/'examples/documentary-demo/README.md',root/'CHANGELOG.md']\nlinks=[];errors=[];documents=[];external=[];references=[]\ndef sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()\ndef slugs(p):\n used={};out=set()\n for line in p.read_text().splitlines():\n  m=re.match(r'^#{1,6}\\s+(.+?)\\s*#*$',line)\n  if not m:continue\n  s=re.sub(r'[^\\w\\- ]','',m[1].lower()).replace(' ','-')\n  n=used.get(s,0);used[s]=n+1;out.add(s+('-'+str(n) if n else ''))\n return out\nfor p in files:\n body=p.read_text();documents.append({'path':p.relative_to(root).as_posix(),'sha256':sha(p)})\n fence=None\n for lineno,line in enumerate(body.splitlines(),1):\n  f=re.match(r'^\\s*(`{3,}|~{3,})',line)\n  if f:\n   marker=f[1]\n   if fence is None:fence=marker\n   elif marker[0]==fence[0] and len(marker)>=len(fence):fence=None\n   continue\n  if fence:continue\n  if re.match(r'^\\s*\\[[^\\]]+\\]:',line):references.append({'path':str(p),'line':lineno,'text':line})\n  for m in re.finditer(r'!?\\[[^\\]\\n]*\\]\\(([^)\\n]+)\\)',line):\n   target=m[1].strip().strip('<>');u=urlsplit(target)\n   record={'document':p.relative_to(root).as_posix(),'line':lineno,'target':target}\n   if u.scheme or u.netloc:external.append(record);continue\n   dest=(p.parent/unquote(u.path)).resolve() if u.path else p\n   record['resolved']=str(dest);record['exists']=dest.exists()\n   if not dest.exists():errors.append({**record,'problem':'missing local target'})\n   elif u.fragment and dest.suffix.lower()=='.md' and unquote(u.fragment) not in slugs(dest):errors.append({**record,'problem':'missing heading fragment'})\n   if dest.is_file():record['target_sha256']=sha(dest)\n   links.append(record)\nif references:errors.append({'problem':'reference-style definitions require separate manual inspection','definitions':references})\nprint(json.dumps({'scope':'Existing inline Markdown file/image links in final acceptance Markdown plus demo README and CHANGELOG; fenced examples excluded. No reference-style definitions found. External URLs are inventoried but not fetched.','documents':documents,'local_links':links,'external_links':external,'errors':errors,'counts':{'documents':len(documents),'local_links':len(links),'external_links':len(external)}},indent=2))\nraise SystemExit(bool(errors))\n"
+      ],
+      "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+      "seconds": 0.14,
+      "returncode": 0,
+      "stdout": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-local-links.stdout.log",
+        "sha256": "16c2c9ed6af912bbd9afb675c2ada538163a8d66daffc96f8bfd5a85bcd5b820",
+        "size_bytes": 37590
+      },
+      "stderr": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-local-links.stderr.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      "purpose": "One-time publication audit; no new repository test was written.",
+      "result_record": {
+        "path": "documentation-local-links.result.json",
+        "sha256": "685e59299cbc2e7f39c0772f5c92f46263b43e24817c9480ccbd8073c07a4f4c"
+      }
+    },
+    {
+      "name": "documentation-proof-copies",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-c",
+        "from pathlib import Path\nimport json,hashlib\nfrom PIL import Image\nbase=Path('/workspace/scratch/8348ad39a651');rev=base/'documentary-revised/reviews';acc=base/'mental-world-directors/examples/documentary-demo/acceptance';rows=[];errors=[]\ndef sha(p):\n with Path(p).open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()\ndef check(dst,src,expected=None):\n got=sha(dst);other=sha(src);okay=got==other and (expected is None or got==expected)\n row={'copy':str(dst),'source':str(src),'sha256':got,'matches':okay};rows.append(row)\n if not okay:errors.append(row)\npairs={n:rev/n for n in ['independent-audio-audit.md','independent-audio-audit.json','independent-final-export-audit.md','independent-final-export-audit.json','source-freeze-and-test-evidence-audit.md','source-freeze-and-test-evidence-audit.json','root-inspection-journal.json']}\npairs.update({n:base/'documentary-revised'/n for n in ['production-freeze.json','source-publication.json']})\nfor brand in ['northvale','voltcrate']:\n pairs[f'{brand}-audio/audio-review.json']=rev/f'{brand}-audio/audio-review.json'\n pairs[f'{brand}/cache-removal.json']=base/'documentary-revised/downloads'/brand/'cache-removal.json'\nfor name,source in pairs.items():check(acc/name,source)\np=acc/'voltcrate/defects/evidence.json';ev=json.loads(p.read_text())\nfor row in ev['records']:\n source=Path(row['source']);check(p.parent/row['preserved_full_frame'],source,row['source_sha256'])\n crop=p.parent/row['crop'];actual=sha(crop)\n with Image.open(source) as original,Image.open(crop) as cropped:\n  raw=original.convert('RGB').crop(row['crop_box_left_top_right_bottom']).tobytes();got=cropped.convert('RGB').tobytes();okay=(actual==row['crop_sha256'] and hashlib.sha256(got).hexdigest()==row['crop_rgb_pixels_sha256'] and got==raw and list(cropped.size)==row['crop_dimensions'])\n record={'copy':str(crop),'source':str(source),'sha256':actual,'exact_unscaled_rgb_crop':okay};rows.append(record)\n if not okay:errors.append(record)\np=acc/'northvale/defects/manifest.json';ev=json.loads(p.read_text());check(p.parent/ev['file'],Path(ev['source_path']),ev['sha256'])\nchanged=json.loads((rev/'repository-evidence-documentation-files.json').read_text())['changed_paths']\nfiles=[{'path':name,'sha256':sha(base/'mental-world-directors'/name),'size_bytes':(base/'mental-world-directors'/name).stat().st_size} for name in changed]\nprint(json.dumps({'scope':'Byte-identical common audit/report aliases and actual preserved defect PNGs; crops compared to exact native RGB rectangles without claiming a new visual inspection.','checks':rows,'errors':errors,'changed_file_snapshot':files,'counts':{'copies_or_crops':len(rows),'publication_files_snapshotted':len(files)}},indent=2))\nraise SystemExit(bool(errors))\n"
+      ],
+      "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+      "seconds": 0.376,
+      "returncode": 0,
+      "stdout": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-proof-copies.stdout.log",
+        "sha256": "a6b7772340fa761e801c9b100b3112041fb756a2ae59b508802fa3d52015e105",
+        "size_bytes": 17068
+      },
+      "stderr": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-proof-copies.stderr.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      "purpose": "One-time publication integrity audit; no new repository test was written.",
+      "result_record": {
+        "path": "documentation-proof-copies.result.json",
+        "sha256": "dad7a92380c68209ba1f1eb60aef9be2b88f91c6ed00629a68263f4514926fdc"
+      }
+    },
+    {
+      "name": "test_no_connectors-final",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-p",
+        "test_no_connectors.py",
+        "-v"
+      ],
+      "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+      "started_utc": "2026-12-07T13:07:45.084565+00:00",
+      "seconds": 30.329,
+      "returncode": 0,
+      "stdout": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_no_connectors-final.stdout.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      "stderr": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/test_no_connectors-final.stderr.log",
+        "sha256": "3478c4209b790338fdf3f7cef9a56cc264af29b06afcd6b472a5ddc15f7d37d1",
+        "size_bytes": 1006
+      },
+      "reason": "Final check after the audit-requested one-label documentation correction. Earlier exact logs remain preserved.",
+      "existing_unittest_count": 5,
+      "result_record": {
+        "path": "test_no_connectors-final.result.json",
+        "sha256": "71f3ad36f8da71e52b9693cb2df0c750615187896ab16e4369475d5790970cf9"
+      }
+    },
+    {
+      "name": "documentation-local-links-final",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-c",
+        "from pathlib import Path\nfrom urllib.parse import urlsplit,unquote\nimport re,json,hashlib\nroot=Path('/workspace/scratch/8348ad39a651/mental-world-directors')\nfiles=sorted((root/'examples/documentary-demo/acceptance').rglob('*.md'))+[root/'examples/documentary-demo/README.md',root/'CHANGELOG.md']\nlinks=[];errors=[];documents=[];external=[];references=[]\ndef sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()\ndef slugs(p):\n used={};out=set()\n for line in p.read_text().splitlines():\n  m=re.match(r'^#{1,6}\\s+(.+?)\\s*#*$',line)\n  if not m:continue\n  s=re.sub(r'[^\\w\\- ]','',m[1].lower()).replace(' ','-')\n  n=used.get(s,0);used[s]=n+1;out.add(s+('-'+str(n) if n else ''))\n return out\nfor p in files:\n body=p.read_text();documents.append({'path':p.relative_to(root).as_posix(),'sha256':sha(p)})\n fence=None\n for lineno,line in enumerate(body.splitlines(),1):\n  f=re.match(r'^\\s*(`{3,}|~{3,})',line)\n  if f:\n   marker=f[1]\n   if fence is None:fence=marker\n   elif marker[0]==fence[0] and len(marker)>=len(fence):fence=None\n   continue\n  if fence:continue\n  if re.match(r'^\\s*\\[[^\\]]+\\]:',line):references.append({'path':str(p),'line':lineno,'text':line})\n  for m in re.finditer(r'!?\\[[^\\]\\n]*\\]\\(([^)\\n]+)\\)',line):\n   target=m[1].strip().strip('<>');u=urlsplit(target)\n   record={'document':p.relative_to(root).as_posix(),'line':lineno,'target':target}\n   if u.scheme or u.netloc:external.append(record);continue\n   dest=(p.parent/unquote(u.path)).resolve() if u.path else p\n   record['resolved']=str(dest);record['exists']=dest.exists()\n   if not dest.exists():errors.append({**record,'problem':'missing local target'})\n   elif u.fragment and dest.suffix.lower()=='.md' and unquote(u.fragment) not in slugs(dest):errors.append({**record,'problem':'missing heading fragment'})\n   if dest.is_file():record['target_sha256']=sha(dest)\n   links.append(record)\nif references:errors.append({'problem':'reference-style definitions require separate manual inspection','definitions':references})\nprint(json.dumps({'scope':'Existing inline Markdown file/image links in final acceptance Markdown plus demo README and CHANGELOG; fenced examples excluded. No reference-style definitions found. External URLs are inventoried but not fetched.','documents':documents,'local_links':links,'external_links':external,'errors':errors,'counts':{'documents':len(documents),'local_links':len(links),'external_links':len(external)}},indent=2))\nraise SystemExit(bool(errors))\n"
+      ],
+      "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+      "started_utc": "2026-12-07T13:07:45.068852+00:00",
+      "seconds": 0.18,
+      "returncode": 0,
+      "stdout": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-local-links-final.stdout.log",
+        "sha256": "ab158b589c1ddf2e9efa4a1ef0001010ec2bd851ec401705b2cc987ed0bf4565",
+        "size_bytes": 37590
+      },
+      "stderr": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-local-links-final.stderr.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      "reason": "Final check after the audit-requested one-label documentation correction. Earlier exact logs remain preserved.",
+      "result_record": {
+        "path": "documentation-local-links-final.result.json",
+        "sha256": "a67d26fb618a56f1caad12b6e4abb41d3afd6b82b2f83d74003291f8011905a0"
+      }
+    },
+    {
+      "name": "documentation-proof-copies-final",
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "-c",
+        "from pathlib import Path\nimport json,hashlib\nfrom PIL import Image\nbase=Path('/workspace/scratch/8348ad39a651');rev=base/'documentary-revised/reviews';acc=base/'mental-world-directors/examples/documentary-demo/acceptance';rows=[];errors=[]\ndef sha(p):\n with Path(p).open('rb') as f:return hashlib.file_digest(f,'sha256').hexdigest()\ndef check(dst,src,expected=None):\n got=sha(dst);other=sha(src);okay=got==other and (expected is None or got==expected)\n row={'copy':str(dst),'source':str(src),'sha256':got,'matches':okay};rows.append(row)\n if not okay:errors.append(row)\npairs={n:rev/n for n in ['independent-audio-audit.md','independent-audio-audit.json','independent-final-export-audit.md','independent-final-export-audit.json','source-freeze-and-test-evidence-audit.md','source-freeze-and-test-evidence-audit.json','root-inspection-journal.json']}\npairs.update({n:base/'documentary-revised'/n for n in ['production-freeze.json','source-publication.json']})\nfor brand in ['northvale','voltcrate']:\n pairs[f'{brand}-audio/audio-review.json']=rev/f'{brand}-audio/audio-review.json'\n pairs[f'{brand}/cache-removal.json']=base/'documentary-revised/downloads'/brand/'cache-removal.json'\nfor name,source in pairs.items():check(acc/name,source)\np=acc/'voltcrate/defects/evidence.json';ev=json.loads(p.read_text())\nfor row in ev['records']:\n source=Path(row['source']);check(p.parent/row['preserved_full_frame'],source,row['source_sha256'])\n crop=p.parent/row['crop'];actual=sha(crop)\n with Image.open(source) as original,Image.open(crop) as cropped:\n  raw=original.convert('RGB').crop(row['crop_box_left_top_right_bottom']).tobytes();got=cropped.convert('RGB').tobytes();okay=(actual==row['crop_sha256'] and hashlib.sha256(got).hexdigest()==row['crop_rgb_pixels_sha256'] and got==raw and list(cropped.size)==row['crop_dimensions'])\n record={'copy':str(crop),'source':str(source),'sha256':actual,'exact_unscaled_rgb_crop':okay};rows.append(record)\n if not okay:errors.append(record)\np=acc/'northvale/defects/manifest.json';ev=json.loads(p.read_text());check(p.parent/ev['file'],Path(ev['source_path']),ev['sha256'])\nchanged=json.loads((rev/'repository-evidence-documentation-files.json').read_text())['changed_paths']\nfiles=[{'path':name,'sha256':sha(base/'mental-world-directors'/name),'size_bytes':(base/'mental-world-directors'/name).stat().st_size} for name in changed]\nprint(json.dumps({'scope':'Byte-identical common audit/report aliases and actual preserved defect PNGs; crops compared to exact native RGB rectangles without claiming a new visual inspection.','checks':rows,'errors':errors,'changed_file_snapshot':files,'counts':{'copies_or_crops':len(rows),'publication_files_snapshotted':len(files)}},indent=2))\nraise SystemExit(bool(errors))\n"
+      ],
+      "cwd": "/workspace/scratch/8348ad39a651/mental-world-directors",
+      "started_utc": "2026-12-07T13:07:45.090523+00:00",
+      "seconds": 0.374,
+      "returncode": 0,
+      "stdout": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-proof-copies-final.stdout.log",
+        "sha256": "b1185c18fe9dade01129d46cd17faae16eb5f9029621b86c76a30a09766cea56",
+        "size_bytes": 17068
+      },
+      "stderr": {
+        "path": "/workspace/scratch/8348ad39a651/documentary-revised/reviews/final-publication-checks/documentation-proof-copies-final.stderr.log",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "size_bytes": 0
+      },
+      "reason": "Final check after the audit-requested one-label documentation correction. Earlier exact logs remain preserved.",
+      "result_record": {
+        "path": "documentation-proof-copies-final.result.json",
+        "sha256": "8b2be35d18bced3a933ced092ea69aee2acae31ddfbb62f87c2d6c3f5937f305"
+      }
+    }
+  ]
+}

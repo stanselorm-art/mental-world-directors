@@ -1,0 +1,26 @@
+{
+  "schema": "documentary-demo-brief/1",
+  "title": "The Promise of Tomorrow",
+  "subject": "Aster Relay",
+  "factual": false,
+  "disclosure": "Original fictional demonstration; every company, event, number and quotation in the story is invented.",
+  "angle": "A delivery company learns that its headline metric hides failures customers experience.",
+  "audience": "People interested in clear business storytelling and operational accountability",
+  "duration_target_seconds": [
+    60,
+    90
+  ],
+  "aspect": "16:9",
+  "width": 1920,
+  "height": 1080,
+  "fps": 24,
+  "creator_brands": [
+    "northvale",
+    "voltcrate"
+  ],
+  "same_script": true,
+  "user_assets": false,
+  "network_during_production": false,
+  "voice": "Clearly labelled bundled stock local synthetic voice; performance must be reviewed separately",
+  "authorization_basis": "User explicitly requested both fictional-brand demonstration renders and subsequently instructed: continue, finish everything and commit. This is task authorization, not a claim of prior visual approval."
+}

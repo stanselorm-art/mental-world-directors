@@ -1,0 +1,144 @@
+{
+  "schema": "documentary-first-render-evidence/1",
+  "status": "superseded_after_native_readability_review",
+  "files": [
+    {
+      "path": "production-freeze.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/production-freeze.json",
+      "sha256": "45a914234d03b42d82abfaf62fc1348ecc4e29fcc86b106da778f97ac43d3c63",
+      "size_bytes": 12517
+    },
+    {
+      "path": "northvale/offline.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/northvale-offline-01.json",
+      "sha256": "889b52a8f9aa771b8611b04e9a7a39ec02babf0cb62e2bf7dd16e47dca3f254f",
+      "size_bytes": 2206
+    },
+    {
+      "path": "northvale/execution.log",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/northvale-run-01.log",
+      "sha256": "45691af411319cd930a07aff32c050d5244633594191d3f865affe3fbe1cfc67",
+      "size_bytes": 4698
+    },
+    {
+      "path": "northvale/audio-review.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/reviews/northvale-audio/audio-review.json",
+      "sha256": "f21d344eca2d1aaaf9471eb5d024bb21e5d15eebfa447796a0fa84636cba4559",
+      "size_bytes": 14327
+    },
+    {
+      "path": "northvale/export-index.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/superseded-downloads/northvale/export-index.json",
+      "sha256": "e4c45a584543dceece4d50fbf1bd741bbd50acc18ef309ad2e4b956f800feab4",
+      "size_bytes": 114865
+    },
+    {
+      "path": "northvale/cache-removal.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/superseded-downloads/northvale/cache-removal.json",
+      "sha256": "6d4bf52219f9ac393ab6e879d489ded007e8b7b67e47f943817d066c80b167b8",
+      "size_bytes": 410572
+    },
+    {
+      "path": "northvale/frame_000105.png",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/northvale/pipeline-work/review/48efee2d97e9cdc9f325/attempt-a0rvvjxf/review.review/frames/frame_000105.png",
+      "sha256": "0dda7f73a3c33f2889110cd3987383f9861688d6c2ce5ca5557653cd178a881c",
+      "size_bytes": 1290339
+    },
+    {
+      "path": "northvale/frame_000260.png",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/northvale/pipeline-work/review/48efee2d97e9cdc9f325/attempt-a0rvvjxf/review.review/frames/frame_000260.png",
+      "sha256": "35fca6d17af2a1e8155487ecf7632cf4a42ae89891e3d614315d5250ce301dbf",
+      "size_bytes": 1318536
+    },
+    {
+      "path": "northvale/frame_000981.png",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/northvale/pipeline-work/review/48efee2d97e9cdc9f325/attempt-a0rvvjxf/review.review/frames/frame_000981.png",
+      "sha256": "e67dd2bd899e6a6f1e7bce35b17a4b60f819e27c30c958cf3405bcc565b9d60c",
+      "size_bytes": 1110878
+    },
+    {
+      "path": "northvale/frame_001055.png",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/northvale/pipeline-work/review/48efee2d97e9cdc9f325/attempt-a0rvvjxf/review.review/frames/frame_001055.png",
+      "sha256": "ae9032169c7d7b26e0335d98dca06f09eeb0e01588a9db52a2b57ca2591546dd",
+      "size_bytes": 1274232
+    },
+    {
+      "path": "northvale/partial-native-review.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/reviews/northvale-first-review.json",
+      "sha256": "60daefe17d66a9e6345d8ac4a2aa28a0692c685f00e46dcf77e0c42f7d28b494",
+      "size_bytes": 37305
+    },
+    {
+      "path": "voltcrate/offline.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/voltcrate-offline-01.json",
+      "sha256": "c06faa5fb53387eaea4020cb7624129ffae4d413deda8de771a5e063df3f2618",
+      "size_bytes": 2207
+    },
+    {
+      "path": "voltcrate/execution.log",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/voltcrate-run-01.log",
+      "sha256": "70dc0d028946e33bc3bc877a9b3e42142e74ab61caa9ccf3e7f09b33c5fdc7e7",
+      "size_bytes": 6059
+    },
+    {
+      "path": "voltcrate/audio-review.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/reviews/voltcrate-audio/audio-review.json",
+      "sha256": "2bd18ec11ad5e33f256768448180b610aaa8b7ae24fef494ef7463d3b5598b6e",
+      "size_bytes": 14314
+    },
+    {
+      "path": "voltcrate/export-index.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/superseded-downloads/voltcrate/export-index.json",
+      "sha256": "4c4469ddcfba8b3c3cdc5bc30fcd17c01ac31abb5049b678d7e43cfb0a280671",
+      "size_bytes": 114872
+    },
+    {
+      "path": "voltcrate/cache-removal.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/superseded-downloads/voltcrate/cache-removal.json",
+      "sha256": "13cdcf2f1a5eaadf91fa34f3fe4b765266d6070c34fc4d1137f0d7dc990a4337",
+      "size_bytes": 410572
+    },
+    {
+      "path": "voltcrate/frame_000066.png",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/voltcrate/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.review/frames/frame_000066.png",
+      "sha256": "4b323f5c33e6a0d39ff2a462cc98f3829736bc15b6a17afed77cb2462592936b",
+      "size_bytes": 1653039
+    },
+    {
+      "path": "voltcrate/frame_000260.png",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/voltcrate/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.review/frames/frame_000260.png",
+      "sha256": "e813a680ee2d36b59d7cd9352c0a8a76bf461779ed9deb0670f5a59083315419",
+      "size_bytes": 1763704
+    },
+    {
+      "path": "voltcrate/frame_000965.png",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/voltcrate/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.review/frames/frame_000965.png",
+      "sha256": "43659c57e583458a77b5c3eec53f936fe77832d7a9590c566c7212105b0100fc",
+      "size_bytes": 1578399
+    },
+    {
+      "path": "voltcrate/frame_001055.png",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/voltcrate/pipeline-work/review/abcf2ebfc2cfa67f1852/attempt-ilmr5msy/review.review/frames/frame_001055.png",
+      "sha256": "fbbf1513035b3f96edd2704db1d255bed01ddd6de450d73db115e0bb19f652e1",
+      "size_bytes": 1818224
+    },
+    {
+      "path": "brand_comparison.jpg",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/comparison/brand_comparison.jpg",
+      "sha256": "e706a079ad52687c637fafde93b287ababa151b73e16a07151ddf97d00c6af7b",
+      "size_bytes": 1854623
+    },
+    {
+      "path": "brand_comparison.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/comparison/brand_comparison.json",
+      "sha256": "fb957d31cda5be6e1de11f1a9c93fb2ea266a9b037503f816ff3b47522d8b06b",
+      "size_bytes": 5278
+    },
+    {
+      "path": "voltcrate/partial-native-review.json",
+      "source_path": "/workspace/scratch/8348ad39a651/documentary-final/reviews/voltcrate-first-review.json",
+      "sha256": "d536627c9dfcd351db98f34730a205b02adcb16fbdc56eed458c28604f82d73b",
+      "size_bytes": 24937
+    }
+  ]
+}

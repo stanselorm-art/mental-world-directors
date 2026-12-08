@@ -1,0 +1,63 @@
+{
+  "schema": "mental-world-demo-audio/1",
+  "status": "technical_checks_passed_review_required",
+  "sample_rate": 48000,
+  "sample_count": 698000,
+  "bpm": 140,
+  "voice_path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio-source/narration.wav",
+  "master_path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/mix_master.wav",
+  "aac_path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/mix_aac_320k.m4a",
+  "stems": {
+    "voice": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/voice.wav",
+    "music": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/music.wav",
+    "sfx": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/sfx.wav",
+    "ambience": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/ambience.wav"
+  },
+  "mix_report_path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/mix_report.json",
+  "cue_report_path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio-cues/cues.json",
+  "score_report_path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio-score/score.json",
+  "source_inputs": {
+    "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/assets/voice/timing.json": "192f1c58342318bdf3ec8a42d006bdaa8a2f54932356dad4ed075b074e03f5a5",
+    "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/assets/voice/northline-narration.flac": "7bc254375490428ac0c933e4fa81e7e2016fa74735abb4cef48c801525012c6a",
+    "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/assets/voice/script.txt": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2",
+    "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/script.txt": "1980bd0f4a6a1650b5d811ecdb21e174cffe9b7681bfc6df33f8da2b9e525ff2",
+    "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/notices/FLITE-DEBIAN-COPYRIGHT.txt": "77d13a5e6cbe7277b4721033f9ad15707241c2832baa8c74ec823c9ee5ebf71c",
+    "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio-source/source-report.json": "30edb4a20c4fb6acc8b4287947291176e527ec6a65a98b266d37518d0522d339",
+    "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio-source/narration.wav": "bdf426ea4203b5fdd5fd1f3f317a2d02f5766ed946ea54c5f5c4d7a644384856",
+    "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio-source/word-cues.json": "6d49df3ac2179381ef4328d7d0a74030f964bb8067f68e50defefc6afe05009b",
+    "/workspace/scratch/96206dc4d584/mental-world-directors/examples/documentary-grade-demo/audio_demo.py": "da17eaa910805274fd5a044c55986ae0e84c70d9cd1adf7ca1e9c0ffa9af60e9"
+  },
+  "narration_padding_in_stem_samples": 1280,
+  "unpadded_narration_sample_count": 696720,
+  "pcm_loudness": {
+    "integrated_lufs": -13.9,
+    "loudness_range_lu": 1.2,
+    "true_peak_dbtp": -3.5,
+    "meter": "FFmpeg ebur128 peak=true",
+    "report_resolution_db": 0.1,
+    "true_peak_upper_bound_dbtp": -3.45,
+    "log": "logs/013_pcm_ebur128_1.log"
+  },
+  "aac_loudness": {
+    "integrated_lufs": -13.9,
+    "loudness_range_lu": 1.2,
+    "true_peak_dbtp": -3.5,
+    "meter": "FFmpeg ebur128 peak=true",
+    "report_resolution_db": 0.1,
+    "true_peak_upper_bound_dbtp": -3.45,
+    "log": "logs/015_aac_ebur128_1.log"
+  },
+  "reconstruction": {
+    "performed": true,
+    "premaster_pcm_bit_exact": true,
+    "master_pcm_bit_exact": true,
+    "premaster_pcm_sha256": "2e8f461870b04668ad950ca6640e67b007da68e351b5ebb35f037748bd670b8e",
+    "master_pcm_sha256": "6f28cf1bfdc4e7989f80b2a8d85d10da55a575137d7a5cb0a62067539b07c69d",
+    "sum_filter": "[0:a:0][1:a:0][2:a:0][3:a:0]amix=inputs=4:duration=longest:dropout_transition=0:normalize=0[out]",
+    "master_filter": "loudnorm=I=-14:LRA=11:TP=-1.000:measured_I=-20.58:measured_LRA=1.00:measured_TP=-10.06:measured_thresh=-30.58:offset=0.10:linear=true:dual_mono=false:print_format=json,aresample=48000,apad=whole_len=698000,atrim=end_sample=698000,asetpts=N/SR/TB",
+    "meaning": "Four processed stems reproduce the premaster. Applying the recorded two-pass mastering graph reproduces the PCM master. Raw stems do not sum to the normalized master."
+  },
+  "listening_review": "not_performed",
+  "scope": "PCM/AAC test-encode technical evidence; measure the actual later muxed film separately. Synthetic narration performance, intelligibility and sound-to-picture fit still require review.",
+  "report_path": "/workspace/scratch/96206dc4d584/acceptance/tier-b/audio/demo-audio.json"
+}

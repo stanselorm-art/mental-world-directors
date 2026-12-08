@@ -1,0 +1,28 @@
+{
+  "scope": "Historical comparison bytes preserved before updating the canonical comparison. Historical acceptance links now resolve to the historical bytes.",
+  "files": [
+    {
+      "file": "brand_comparison.jpg",
+      "historical_sha256": "9b06595496e10a442e42346e3d56b83a842038024691252c4eaa2d222b43d427",
+      "current_sha256": "f180c310699e384b949a717b7d53a9eb420ae4f2000c04e11deb92e237d45299"
+    },
+    {
+      "file": "brand_comparison.json",
+      "historical_sha256": "7b192ffe6ae627107e635f4188121fca914af58e0a0b0c79f148dd06baa3c3a4",
+      "current_sha256": "21c67e94a2544276eddc3f15c7085678e06482ee83c90257da21411c5634afd6"
+    }
+  ],
+  "repository_preview": {
+    "path": "examples/documentary-demo/brand_comparison.jpg",
+    "sha256": "41de45b784c340dcf268b1f263bc8d671def0a48fb3e1bba212d9d065ae96ed8",
+    "size_bytes": 23631,
+    "width": 512,
+    "height": 1135,
+    "source_sha256": "f180c310699e384b949a717b7d53a9eb420ae4f2000c04e11deb92e237d45299",
+    "source_width": 1920,
+    "source_height": 4256,
+    "jpeg_quality": 15,
+    "scope": "Reduced lossy navigation preview; not native review evidence."
+  },
+  "current_full_comparison_location": "External delivered brand_comparison.jpg; current movie and extraction identities remain unchanged."
+}

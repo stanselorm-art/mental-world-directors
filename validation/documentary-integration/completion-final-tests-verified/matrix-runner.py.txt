@@ -1,0 +1,272 @@
+#!/usr/bin/env python3
+"""Run the ten established regression groups against one immutable commit.
+
+This scratch runner writes new evidence only. It never stages, commits, edits
+sources, or overwrites an existing evidence directory. Use --describe to inspect
+commands without running tests or creating output.
+"""
+from __future__ import annotations
+
+import argparse
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+import hashlib
+import json
+import os
+from pathlib import Path
+import re
+import shutil
+import subprocess
+import sys
+import time
+
+METADATA = Path('/home/agent/.codex/plugins/cache/openai-curated-remote/work-skill-creator/0.1.2/skills/skill-creator/scripts/quick_validate.py')
+SOURCE_SUFFIXES = {'.py', '.js', '.cjs', '.mjs', '.jsx', '.ts', '.tsx', '.mts', '.cts'}
+POLICY = 'All git-tracked Python/Node files, plus files with schema in the filename or in a schemas directory; no generated file exclusion.'
+
+
+def utc_now():
+    return datetime.now(timezone.utc).isoformat(timespec='seconds')
+
+
+def sha256(path):
+    digest = hashlib.sha256()
+    with Path(path).open('rb') as stream:
+        for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+            digest.update(chunk)
+    return digest.hexdigest()
+
+
+def git(repo, *args):
+    return subprocess.check_output(['git', '-C', str(repo), *args], text=True).strip()
+
+
+def source_path(name):
+    path = Path(name)
+    return path.suffix.lower() in SOURCE_SUFFIXES or 'schema' in path.name.lower() or 'schemas' in path.parts
+
+
+def source_inventory(repo):
+    tracked = subprocess.check_output(['git', '-C', str(repo), 'ls-files', '-z']).decode().split('\0')
+    files = []
+    for name in sorted(name for name in tracked if name and source_path(name)):
+        path = repo / name
+        if path.is_symlink() or not path.is_file():
+            raise ValueError('Tracked source is missing or a symlink: ' + name)
+        files.append({'path': name, 'sha256': sha256(path), 'bytes': path.stat().st_size})
+    canonical = json.dumps(files, sort_keys=True, separators=(',', ':')).encode()
+    return {'schema': 'documentary-source-inventory/1', 'selection': POLICY,
+            'count': len(files), 'inventory_sha256': hashlib.sha256(canonical).hexdigest(), 'files': files}
+
+
+def source_changes(before, after):
+    previous = {row['path']: row for row in before['files']}
+    current = {row['path']: row for row in after['files']}
+    return [{'path': name, 'before': previous.get(name), 'after': current.get(name)}
+            for name in sorted(previous.keys() | current.keys()) if previous.get(name) != current.get(name)]
+
+
+def commands(python, metadata):
+    def discover(directory, pattern='test_*.py'):
+        return [python, '-B', '-m', 'unittest', 'discover', '-s', directory, '-p', pattern, '-v']
+    return [
+        ('motion-unittest', 'unittest', discover('skills/direct-mental-world-motion/tests')),
+        ('flyer-unittest', 'unittest', discover('skills/design-mental-world-flyers/tests')),
+        ('motion-brand-engine', 'node-checks', ['node', 'skills/direct-mental-world-motion/scripts/brand_engine_test.cjs']),
+        ('flyer-brand-engine', 'node-checks', ['node', 'skills/design-mental-world-flyers/scripts/brand_engine_test.cjs']),
+        ('motion-timing', 'json-checks', [python, '-B', 'skills/direct-mental-world-motion/scripts/timing_test.py']),
+        ('motion-choreography', 'json-checks', [python, '-B', 'skills/direct-mental-world-motion/scripts/choreography_test.py']),
+        ('repository-unittest', 'unittest', discover('tests')),
+        ('offline-harness', 'unittest', discover('tools', 'test_offline_acceptance.py')),
+        ('motion-metadata', 'metadata', [python, str(metadata), 'skills/direct-mental-world-motion']),
+        ('flyer-metadata', 'metadata', [python, str(metadata), 'skills/design-mental-world-flyers']),
+    ]
+
+
+def counts(kind, stdout, stderr):
+    result = {'kind': kind, 'unittest_count': None, 'custom_check_count': None,
+              'skipped': 0, 'failures': 0, 'errors': 0, 'expected_failures': 0,
+              'unexpected_successes': 0, 'count_evidence_valid': False}
+    if kind == 'unittest':
+        text = stdout + '\n' + stderr
+        matches = re.findall(r'^Ran (\d+) tests? in ([0-9.]+)s\s*$', text, flags=re.M)
+        if len(matches) != 1:
+            result['count_error'] = 'Expected one actual unittest summary; found ' + str(len(matches))
+            return result
+        result.update(unittest_count=int(matches[0][0]), unittest_seconds=float(matches[0][1]))
+        summary = re.findall(r'^(OK|FAILED)(?: \(([^\n]*)\))?\s*$', text, flags=re.M)
+        if len(summary) != 1:
+            result['count_error'] = 'Expected one unittest outcome; found ' + str(len(summary))
+            return result
+        result['outcome'] = summary[0][0]
+        for label, value in re.findall(r'([a-z ]+)=(\d+)', summary[0][1]):
+            result[label.strip().replace(' ', '_')] = int(value)
+        result['skip_details'] = [line for line in text.splitlines() if re.search(r'\.\.\. skipped ', line)]
+        result['count_evidence_valid'] = result['unittest_count'] > 0
+    elif kind == 'node-checks':
+        completed = re.findall(r'^Completed (\d+) checks\.$', stdout, flags=re.M)
+        passed = len(re.findall(r'^PASS ', stdout, flags=re.M))
+        failed = len(re.findall(r'^FAIL ', stdout + '\n' + stderr, flags=re.M))
+        result.update(custom_check_count=int(completed[0]) if len(completed) == 1 else None,
+                      custom_checks_passed=passed, failures=failed)
+        result['count_evidence_valid'] = len(completed) == 1 and int(completed[0]) == passed + failed
+        if not result['count_evidence_valid']:
+            result['count_error'] = 'Node completed-check summary does not match PASS/FAIL lines'
+    elif kind == 'json-checks':
+        try:
+            value = json.loads(stdout)
+            total, passed = value['total'], value['passed']
+            if type(total) is not int or type(passed) is not int or not 0 <= passed <= total:
+                raise ValueError('Invalid total/passed counters')
+            result.update(custom_check_count=total, custom_checks_passed=passed, failures=total-passed,
+                          count_evidence_valid=True)
+        except (ValueError, KeyError, TypeError) as exc:
+            result['count_error'] = str(exc)
+    elif kind == 'metadata':
+        result['count_evidence_valid'] = stdout.strip() == 'Skill is valid!'
+        result['metadata_checks'] = 1 if result['count_evidence_valid'] else 0
+    return result
+
+
+def write_json(path, value):
+    temporary = path.with_suffix(path.suffix + '.tmp')
+    temporary.write_text(json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False) + '\n')
+    temporary.replace(path)
+
+
+def run_group(repo, output, spec, timeout):
+    name, kind, command = spec
+    stdout_path, stderr_path = output / (name + '.stdout.log'), output / (name + '.stderr.log')
+    started_at, started = utc_now(), time.monotonic()
+    environment = {**os.environ, 'PYTHONDONTWRITEBYTECODE': '1', 'PYTHONUNBUFFERED': '1'}
+    error = None
+    print(json.dumps({'event': 'started', 'group': name, 'at': started_at}), flush=True)
+    with stdout_path.open('xb') as out, stderr_path.open('xb') as err:
+        try:
+            process = subprocess.run(command, cwd=repo, env=environment, stdout=out, stderr=err,
+                                     timeout=timeout, check=False, shell=False)
+            returncode = process.returncode
+        except subprocess.TimeoutExpired:
+            returncode, error = 124, f'Test group exceeded {timeout} seconds'
+        except OSError as exc:
+            returncode, error = 127, str(exc)
+    row = {'name': name, 'command': command, 'started_at_utc': started_at, 'finished_at_utc': utc_now(),
+           'returncode': returncode, 'seconds': round(time.monotonic() - started, 3),
+           'stdout': stdout_path.name, 'stderr': stderr_path.name,
+           'stdout_sha256': sha256(stdout_path), 'stderr_sha256': sha256(stderr_path),
+           **counts(kind, stdout_path.read_text(errors='replace'), stderr_path.read_text(errors='replace'))}
+    if error:
+        row['execution_error'] = error
+    row['passed'] = (returncode == 0 and row['count_evidence_valid'] and
+                     (kind != 'unittest' or row.get('outcome') == 'OK') and
+                     row['failures'] == row['errors'] == row['unexpected_successes'] == 0)
+    write_json(output / (name + '.result.json'), row)
+    print(json.dumps({'event': 'finished', 'group': name, 'passed': row['passed'],
+                      'seconds': row['seconds'], 'unittest_count': row['unittest_count'],
+                      'custom_check_count': row['custom_check_count'], 'skipped': row['skipped']}), flush=True)
+    return row
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--repo', type=Path, required=True)
+    parser.add_argument('--expected-commit')
+    parser.add_argument('--out', type=Path)
+    parser.add_argument('--python', default=sys.executable)
+    parser.add_argument('--metadata-validator', type=Path, default=METADATA)
+    parser.add_argument('--group-timeout', type=int, default=5400)
+    parser.add_argument('--describe', action='store_true')
+    args = parser.parse_args(argv)
+    repo = args.repo.resolve(strict=True)
+    specs = commands(args.python, args.metadata_validator)
+    if args.describe:
+        print(json.dumps({'concurrency': 2, 'source_selection': POLICY,
+                          'metadata_validator_exists': args.metadata_validator.is_file(),
+                          'groups': [{'name': name, 'kind': kind, 'command': command} for name, kind, command in specs]}, indent=2))
+        return 0
+    if not args.expected_commit or not args.out:
+        parser.error('--expected-commit and --out are required for execution')
+    if not args.metadata_validator.is_file():
+        raise SystemExit('Existing runtime metadata validator is unavailable; no replacement will be downloaded')
+    expected = git(repo, 'rev-parse', args.expected_commit + '^{commit}')
+    head_before = git(repo, 'rev-parse', 'HEAD')
+    if expected != head_before:
+        raise SystemExit('HEAD does not match the requested frozen commit')
+    if subprocess.run(['git', '-C', str(repo), 'diff', '--quiet', 'HEAD', '--'], check=False).returncode:
+        raise SystemExit('Tracked worktree/index differs from the frozen commit')
+    untracked = subprocess.check_output(['git', '-C', str(repo), 'ls-files', '--others', '--exclude-standard', '-z']).decode().split('\0')
+    pending = [name for name in untracked if name and source_path(name)]
+    if pending:
+        raise SystemExit('Untracked source files must be settled before a frozen test run: ' + ', '.join(pending))
+    output = args.out.resolve()
+    if output.exists():
+        raise SystemExit('Refusing to overwrite existing evidence directory: ' + str(output))
+    before = source_inventory(repo)
+    output.mkdir(parents=True, exist_ok=False)
+    shutil.copyfile(__file__, output / 'matrix-runner.py.txt')
+    write_json(output / 'sources-before.json', before)
+    started_at, started = utc_now(), time.monotonic()
+    summary = {'section': 'completion-tests', 'tested_commit': expected,
+               'tested_git_tree': git(repo, 'rev-parse', 'HEAD^{tree}'), 'started_at_utc': started_at,
+               'status': 'running', 'passed': False, 'concurrency_limit': 2, 'results': [],
+               'runner_sha256': sha256(__file__), 'python': args.python,
+               'python_version': subprocess.check_output([args.python, '--version'], text=True).strip(),
+               'node_version': subprocess.check_output(['node', '--version'], text=True).strip(),
+               'metadata_validator': str(args.metadata_validator), 'metadata_validator_sha256': sha256(args.metadata_validator),
+               'source_inventory_before': 'sources-before.json', 'source_inventory_before_sha256': sha256(output / 'sources-before.json')}
+    write_json(output / 'summary.json', summary)
+    rows = {}
+    with ThreadPoolExecutor(max_workers=2) as executor:
+        futures = {executor.submit(run_group, repo, output, spec, args.group_timeout): spec[0] for spec in specs}
+        for future in as_completed(futures):
+            row = future.result()
+            rows[row['name']] = row
+            summary['results'] = [rows[name] for name, _, _ in specs if name in rows]
+            write_json(output / 'summary.json', summary)
+    after = source_inventory(repo)
+    write_json(output / 'sources-after.json', after)
+    changes = source_changes(before, after)
+    head_after = git(repo, 'rev-parse', 'HEAD')
+    tracked_dirty = subprocess.run(['git', '-C', str(repo), 'diff', '--quiet', 'HEAD', '--'], check=False).returncode != 0
+    results = summary['results']
+    totals = {'unittest_count': sum(row['unittest_count'] or 0 for row in results),
+              'custom_check_count': sum(row['custom_check_count'] or 0 for row in results),
+              'skipped': sum(row['skipped'] for row in results),
+              'metadata_checks': sum(row.get('metadata_checks', 0) for row in results),
+              'failures': sum(row['failures'] for row in results), 'errors': sum(row['errors'] for row in results),
+              'expected_failures': sum(row['expected_failures'] for row in results),
+              'unexpected_successes': sum(row['unexpected_successes'] for row in results)}
+    totals['reported_test_and_check_count'] = totals['unittest_count'] + totals['custom_check_count']
+    totals['non_skipped_test_and_check_count'] = totals['reported_test_and_check_count'] - totals['skipped']
+    passed = (len(results) == len(specs) and all(row['passed'] for row in results) and not changes
+              and head_after == head_before and not tracked_dirty)
+    summary.update(status='complete', passed=passed, finished_at_utc=utc_now(),
+                   wall_seconds=round(time.monotonic() - started, 3), totals=totals,
+                   source_inventory_after='sources-after.json',
+                   source_inventory_after_sha256=sha256(output / 'sources-after.json'),
+                   source_changes_during_test=changes, head_after=head_after,
+                   tracked_worktree_changed=tracked_dirty)
+    write_json(output / 'summary.json', summary)
+    rows_md = '\n'.join(f"| {row['name']} | {'PASS' if row['passed'] else 'FAIL'} | {row['unittest_count'] or row['custom_check_count'] or 'metadata'} | {row['skipped']} | {row['seconds']:.3f} |" for row in results)
+    (output / 'README.md').write_text(
+        '# Completion regression matrix\n\n'
+        f"Frozen source commit: `{expected}`. Overall result: **{'PASS' if passed else 'FAIL'}**.\n\n"
+        f"{totals['unittest_count']} unittest cases and {totals['custom_check_count']} custom checks reported; "
+        f"{totals['skipped']} skipped, plus {totals['metadata_checks']} metadata validations.\n\n"
+        '| Group | Result | Reported cases/checks | Skipped | Seconds |\n'
+        '| --- | --- | ---: | ---: | ---: |\n' + rows_md + '\n\n'
+        f"The before/after SHA256 inventories cover {before['count']} tracked source files. {POLICY} "
+        f"Changed sources: {len(changes)}. HEAD unchanged: {head_after == head_before}. "
+        f"Tracked worktree changed: {tracked_dirty}.\n\n"
+        'Raw stdout/stderr and per-group result JSON are retained. Counts come from actual process output; '
+        'test-case counts and custom assertion groups are labeled separately. Two processes at most ran concurrently. '
+        'Metadata checks are not included in the test/check total. This matrix verifies implementation behavior; '
+        'it does not substitute for final film, listening, or design review.\n')
+    print(json.dumps({'event': 'matrix-complete', 'passed': passed, 'totals': totals,
+                      'wall_seconds': summary['wall_seconds'], 'source_count': before['count'],
+                      'source_changes': len(changes), 'output': str(output)}), flush=True)
+    return 0 if passed else 1
+
+
+if __name__ == '__main__':
+    raise SystemExit(main())
