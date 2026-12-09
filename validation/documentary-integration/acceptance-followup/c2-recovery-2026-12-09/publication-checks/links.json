@@ -1,0 +1,351 @@
+{
+  "schema": "documentary-final-publication-links/1",
+  "checked_at_utc": "2026-12-09T18:28:32.523561+00:00",
+  "status": "valid",
+  "local_links_resolved": 59,
+  "local_link_to_this_receipt": true,
+  "json_files_parsed_before_receipt": 22,
+  "saved_file_ids_unique": 41,
+  "new_archive_ids": [
+    {
+      "brand": "northvale",
+      "file": "northvale-review-packet-final.zip",
+      "size_bytes": 87469729,
+      "sha256": "4f69e2eb30213da51bfcd898c3e59f0c2c392599df49f7909584a215a370ffcb",
+      "library_file_id": "libfile_fde3_f-756c5cff77c48191b0755cf82bf2c7da_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-756c5cff77c48191b0755cf82bf2c7da_fab16917a1e881918218253bdf7fb8cf&account_id=personal",
+      "archive_members": 30,
+      "verification": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/packet-zip-verification.json",
+        "sha256": "3411a655c3d8e41c6b35991dbd94f4cd18a6616d4fb9efd19e5c086b8535adf1",
+        "size_bytes": 14600
+      }
+    },
+    {
+      "brand": "voltcrate",
+      "file": "voltcrate-review-packet-final.zip",
+      "size_bytes": 205895969,
+      "sha256": "eddadc093fb8375c7dc2ab396a66b00b43f8c54b22d8417352008b6666bbfa21",
+      "library_file_id": "libfile_fde3_f-aa0c204c905481918f9788ac08413751_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-aa0c204c905481918f9788ac08413751_fab16917a1e881918218253bdf7fb8cf&account_id=personal",
+      "archive_members": 30,
+      "verification": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/packet-zip-verification.json",
+        "sha256": "d733e085e6fdbbc52580f65f8478ce22b2cf71e664e993c6364ce18854e0a89f",
+        "size_bytes": 15939
+      }
+    },
+    {
+      "brand": "shared",
+      "file": "documentary-c2-recovery-evidence.zip",
+      "size_bytes": 12636266,
+      "sha256": "cf7e22a9a518451afb2ea91cff5930d049831a76cd0caccc4c7bfc60d7d3c3a5",
+      "library_file_id": "libfile_fde3_f-74ed8d2ee2ec8191a61a3e0771cb7c7d_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-74ed8d2ee2ec8191a61a3e0771cb7c7d_fab16917a1e881918218253bdf7fb8cf&account_id=personal",
+      "archive_members": 222,
+      "verification": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/supplement-zip-verification.json",
+        "sha256": "1341ab209a7b8b675fd1ee091da933b74935015e210968ae740d670d809d3afd",
+        "size_bytes": 59756
+      }
+    }
+  ],
+  "local_links": [
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/DOWNLOADS.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/DOWNLOADS.md",
+      "target": "downloads.json",
+      "resolved": "examples/documentary-demo/acceptance-followup/c2-8f2b674/downloads.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "DOWNLOADS.md",
+      "resolved": "examples/documentary-demo/acceptance-followup/c2-8f2b674/DOWNLOADS.md"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-render-8f2b674/brand-profile-comparison.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/brand-profile-comparison.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "northvale/brand_board.png",
+      "resolved": "examples/documentary-demo/acceptance-followup/c2-8f2b674/northvale/brand_board.png"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "voltcrate/brand_board.png",
+      "resolved": "examples/documentary-demo/acceptance-followup/c2-8f2b674/voltcrate/brand_board.png"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "brand-board-provenance.json",
+      "resolved": "examples/documentary-demo/acceptance-followup/c2-8f2b674/brand-board-provenance.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-render-8f2b674/northvale/final-design-validation.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/northvale/final-design-validation.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-render-8f2b674/voltcrate/final-design-validation.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/voltcrate/final-design-validation.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/audio-review.original.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/audio-review.original.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/audio-review.original.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/audio-review.original.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-render-8f2b674/../c2-2b601fd/README.md",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-2b601fd/README.md"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-render-8f2b674/test-source-check.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/test-source-check.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-render-8f2b674/delivery-tests.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/delivery-tests.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-render-8f2b674/delivery-tests.log",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/delivery-tests.log"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/root-tests/README.md",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/root-tests/README.md"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "northvale/self-score.partial.json",
+      "resolved": "examples/documentary-demo/acceptance-followup/c2-8f2b674/northvale/self-score.partial.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/acceptance.partial.revalidated.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/acceptance.partial.revalidated.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/self-score.partial.new.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/self-score.partial.new.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/acceptance.partial.new.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/acceptance.partial.new.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-render-8f2b674/acceptance-status.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/acceptance-status.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "DOWNLOADS.md",
+      "resolved": "examples/documentary-demo/acceptance-followup/c2-8f2b674/DOWNLOADS.md"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../validation/documentary-integration/acceptance-followup/c2-render-8f2b674/current-upstream-licenses.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/current-upstream-licenses.json"
+    },
+    {
+      "source": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "target": "../../../../SOURCE_NOTES.md",
+      "resolved": "SOURCE_NOTES.md"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "northvale/packet-zip-verification.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/packet-zip-verification.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "voltcrate/packet-zip-verification.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/packet-zip-verification.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "supplement-zip-verification.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/supplement-zip-verification.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "release-files.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/release-files.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "northvale/native-review.new.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/native-review.new.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "voltcrate/native-review.new.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/native-review.new.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "northvale/final-design-validation.new.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/final-design-validation.new.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "voltcrate/final-design-validation.new.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/final-design-validation.new.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "northvale/audio-review.original.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/audio-review.original.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "voltcrate/audio-review.original.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/audio-review.original.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "northvale/packaging-review.new.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/packaging-review.new.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "voltcrate/packaging-review.original.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/packaging-review.original.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "northvale/acceptance.partial.revalidated.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/acceptance.partial.revalidated.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "voltcrate/acceptance.partial.new.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/acceptance.partial.new.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "northvale/RECOVERY_HANDOFF.md",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/RECOVERY_HANDOFF.md"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "voltcrate/RECOVERY_HANDOFF.md",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/RECOVERY_HANDOFF.md"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "root-tests/README.md",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/root-tests/README.md"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "publication-checks/results.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/publication-checks/results.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "recovery-status.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/recovery-status.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+      "target": "../../../../examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "resolved": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "../../../../examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+      "resolved": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "brand-profile-comparison.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/brand-profile-comparison.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "test-source-check.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/test-source-check.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "delivery-tests.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/delivery-tests.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "delivery-tests.log",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/delivery-tests.log"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "current-upstream-licenses.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/current-upstream-licenses.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "prepared-record-provenance.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/prepared-record-provenance.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "northvale/final-design-validation.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/northvale/final-design-validation.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "voltcrate/final-design-validation.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/voltcrate/final-design-validation.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "acceptance-status.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/acceptance-status.json"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "../c2-recovery-2026-12-09/README.md",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md"
+    },
+    {
+      "source": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+      "target": "../c2-recovery-2026-12-09/root-tests/results.json",
+      "resolved": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/root-tests/results.json"
+    }
+  ],
+  "scope": "Final authored local-link/JSON/saved-identifier check. The self-link to this receipt was checked after writing. No external linked-file download or full-film perception is claimed."
+}

@@ -1,0 +1,377 @@
+{
+  "schema": "documentary-playback-package-zip-verification/1",
+  "verified_at_utc": "2026-12-09T18:21:17.936001+00:00",
+  "status": "verified",
+  "archive": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-delivery/northvale-review-packet-final.zip",
+    "sha256": "4f69e2eb30213da51bfcd898c3e59f0c2c392599df49f7909584a215a370ffcb",
+    "size_bytes": 87469729
+  },
+  "strict_size_limit_bytes": 209715200,
+  "below_size_limit": true,
+  "top_level_folder": "northvale-review-packet",
+  "member_count": 30,
+  "members": [
+    {
+      "path": "northvale-review-packet/README.txt",
+      "sha256": "2a82016a128204032bfec29e71122c4f0bdaf641e0ca56ce821bbadc271733c9",
+      "size_bytes": 1077,
+      "compressed_size_bytes": 615,
+      "crc32_hex": "2bec0c9c",
+      "crc32": 736890012,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "README.txt"
+    },
+    {
+      "path": "northvale-review-packet/RECOVERY.json",
+      "sha256": "be2b6c1c57ca3dde9064d2ea4cdef54f56a0b341f056e80b4e5e92ed8ace03e7",
+      "size_bytes": 10038,
+      "compressed_size_bytes": 3173,
+      "crc32_hex": "e3726549",
+      "crc32": 3815925065,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "RECOVERY.json"
+    },
+    {
+      "path": "northvale-review-packet/RECOVERY_ADDITIONS.json",
+      "sha256": "f45e37b1e2ab2df4f404d65cd6bdc422df636500e0d8c609db0c5abfa0933dc6",
+      "size_bytes": 5911,
+      "compressed_size_bytes": 2217,
+      "crc32_hex": "db091acc",
+      "crc32": 3674806988,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "RECOVERY_ADDITIONS.json"
+    },
+    {
+      "path": "northvale-review-packet/RECOVERY_HANDOFF.md",
+      "sha256": "164325d1e2acb0fae58f4a4c635fdebbc0d4729f6cb68b66e9c521efb7bfdeaf",
+      "size_bytes": 10970,
+      "compressed_size_bytes": 4493,
+      "crc32_hex": "d40cee52",
+      "crc32": 3557617234,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "RECOVERY_HANDOFF.md"
+    },
+    {
+      "path": "northvale-review-packet/evidence/audio-review.json",
+      "sha256": "460ec7ebdb4e1829ccbde76fa4de5b3e567f3acd77e4a4653845ef505f424aef",
+      "size_bytes": 31686,
+      "compressed_size_bytes": 4648,
+      "crc32_hex": "c52ebb40",
+      "crc32": 3308174144,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/audio-review.json"
+    },
+    {
+      "path": "northvale-review-packet/evidence/final-design-validation.json",
+      "sha256": "81034cbcc91a79d3ae370498b08aa10fec2e9b450cb0e9fe482be0fdbf0f8da1",
+      "size_bytes": 723,
+      "compressed_size_bytes": 442,
+      "crc32_hex": "c0cbfaff",
+      "crc32": 3234593535,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/final-design-validation.json"
+    },
+    {
+      "path": "northvale-review-packet/evidence/new-native/final-design-validation.json",
+      "sha256": "739cfcf3c9ab2a6466cf25272808c196653aae3e88bc8bddf9095e49a1daa63d",
+      "size_bytes": 777,
+      "compressed_size_bytes": 464,
+      "crc32_hex": "9c87eb6c",
+      "crc32": 2626153324,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/new-native/final-design-validation.json"
+    },
+    {
+      "path": "northvale-review-packet/evidence/new-native/native-review.json",
+      "sha256": "053dcd1e54d24f135d34a6aac66460b66655b147ea4a57f7d2c5e8a969c34200",
+      "size_bytes": 107779,
+      "compressed_size_bytes": 25957,
+      "crc32_hex": "e533c0c4",
+      "crc32": 3845374148,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/new-native/native-review.json"
+    },
+    {
+      "path": "northvale-review-packet/evidence/new-native/recovery-manifest.json",
+      "sha256": "238921f147ebeb9d738e7d805f69d749e5fa4bebabbd6c716b71a5b1fdd03fdd",
+      "size_bytes": 408408,
+      "compressed_size_bytes": 59181,
+      "crc32_hex": "eec9d586",
+      "crc32": 4006204806,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/new-native/recovery-manifest.json"
+    },
+    {
+      "path": "northvale-review-packet/evidence/new-native/reviewed-shot-ledger.json",
+      "sha256": "c05ac107f0113a98347ca62ab59e6ae031bde4f18664e0c2cc469a061db0423f",
+      "size_bytes": 2014867,
+      "compressed_size_bytes": 180132,
+      "crc32_hex": "7e970a07",
+      "crc32": 2123827719,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/new-native/reviewed-shot-ledger.json"
+    },
+    {
+      "path": "northvale-review-packet/evidence/new-packaging/packaging-review.json",
+      "sha256": "a83f00836a01c2b6d38f349285de82b3bd1063e423e369c6335b8130b36bda3d",
+      "size_bytes": 10595,
+      "compressed_size_bytes": 3632,
+      "crc32_hex": "cc4f05f6",
+      "crc32": 3427730934,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/new-packaging/packaging-review.json"
+    },
+    {
+      "path": "northvale-review-packet/evidence/new-partial/acceptance.partial.revalidated.json",
+      "sha256": "5451396b2ae9925758eecfd2b4d58ca9d2357c14c912072a46ba0c85de8d6cd3",
+      "size_bytes": 2929,
+      "compressed_size_bytes": 1174,
+      "crc32_hex": "20866b41",
+      "crc32": 545680193,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/new-partial/acceptance.partial.revalidated.json"
+    },
+    {
+      "path": "northvale-review-packet/evidence/new-partial/execution.json",
+      "sha256": "7b386b7c8844096d044c0e7bdac4449791e156aa84ab9176343975de390daf7e",
+      "size_bytes": 1035,
+      "compressed_size_bytes": 462,
+      "crc32_hex": "348eb9a0",
+      "crc32": 881768864,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/new-partial/execution.json"
+    },
+    {
+      "path": "northvale-review-packet/evidence/new-partial/revalidate_preserved_partial.py",
+      "sha256": "fecbf9e8f50d00db72068f8fa2aa4c85348ea1bc9b38779d55165356e650afe0",
+      "size_bytes": 6979,
+      "compressed_size_bytes": 2695,
+      "crc32_hex": "94814b9e",
+      "crc32": 2491501470,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/new-partial/revalidate_preserved_partial.py"
+    },
+    {
+      "path": "northvale-review-packet/evidence/new-partial/validation-provenance.json",
+      "sha256": "5224e0f53d03e1ccb125265c4afa4f59f2463a98c891304c8500f35b868a7510",
+      "size_bytes": 6035,
+      "compressed_size_bytes": 2129,
+      "crc32_hex": "ae630119",
+      "crc32": 2925723929,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/new-partial/validation-provenance.json"
+    },
+    {
+      "path": "northvale-review-packet/evidence/new-partial/validation.log",
+      "sha256": "3e4ba99a5dc6e0cba05ff7525fac732b123eeaa96aa0801f2b4bf933a81a2117",
+      "size_bytes": 1153,
+      "compressed_size_bytes": 540,
+      "crc32_hex": "d0853e7c",
+      "crc32": 3498393212,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/new-partial/validation.log"
+    },
+    {
+      "path": "northvale-review-packet/evidence/recovery/original-packet-inventory.json",
+      "sha256": "5d31bac03f6505944f65f4d16766d0f05407b8941fe5cbb49a3eb36b970c9a66",
+      "size_bytes": 3243,
+      "compressed_size_bytes": 1361,
+      "crc32_hex": "104d2617",
+      "crc32": 273491479,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "evidence/recovery/original-packet-inventory.json"
+    },
+    {
+      "path": "northvale-review-packet/film.mp4",
+      "sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "size_bytes": 83737006,
+      "compressed_size_bytes": 83734482,
+      "crc32_hex": "73c6db53",
+      "crc32": 1942412115,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "film.mp4"
+    },
+    {
+      "path": "northvale-review-packet/packet.json",
+      "sha256": "f2627a92268f91b9a8320976eee84d0525dc739a016f55a32e6c33f1e05a65e4",
+      "size_bytes": 2112,
+      "compressed_size_bytes": 942,
+      "crc32_hex": "3e877b2a",
+      "crc32": 1049066282,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "packet.json"
+    },
+    {
+      "path": "northvale-review-packet/review-decisions.unverified.json",
+      "sha256": "9e0c5d67900a19a1d174b64d538ec9569a4b3b62d179a9acfa93c6887fe55c8e",
+      "size_bytes": 4849,
+      "compressed_size_bytes": 790,
+      "crc32_hex": "13290a0a",
+      "crc32": 321456650,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "review-decisions.unverified.json"
+    },
+    {
+      "path": "northvale-review-packet/review.html",
+      "sha256": "2dd93c9b1867587f83bf9077a2ca4645986c4fa9b7128f92c82084a17558f0b3",
+      "size_bytes": 20187,
+      "compressed_size_bytes": 5794,
+      "crc32_hex": "e1eaab8e",
+      "crc32": 3790252942,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "review.html"
+    },
+    {
+      "path": "northvale-review-packet/self-score.partial.json",
+      "sha256": "dde8ac8289a2ae79eee8f612d62b63997eada9806daaa383a6313a183bfe2813",
+      "size_bytes": 7940,
+      "compressed_size_bytes": 1702,
+      "crc32_hex": "0757337c",
+      "crc32": 123155324,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "self-score.partial.json"
+    },
+    {
+      "path": "northvale-review-packet/sources/brand_board.png",
+      "sha256": "e57d9c1dd5d07816d54a65060aeb501cec36390eb86d810558746522c481ea18",
+      "size_bytes": 3287973,
+      "compressed_size_bytes": 3247510,
+      "crc32_hex": "dff98526",
+      "crc32": 3757671718,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "sources/brand_board.png"
+    },
+    {
+      "path": "northvale-review-packet/sources/encode.json",
+      "sha256": "818728a5526f9691a0a72a7d9076f72fc8b171847d1772be11ba3adb6cca4fca",
+      "size_bytes": 7848,
+      "compressed_size_bytes": 2253,
+      "crc32_hex": "41b1f801",
+      "crc32": 1102182401,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "sources/encode.json"
+    },
+    {
+      "path": "northvale-review-packet/sources/look_profile.json",
+      "sha256": "b429481c31cd38211a22115d55f6f9efc974da7633cc265e11ff873281cdf6bb",
+      "size_bytes": 160701,
+      "compressed_size_bytes": 8900,
+      "crc32_hex": "dc6fd31a",
+      "crc32": 3698316058,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "sources/look_profile.json"
+    },
+    {
+      "path": "northvale-review-packet/sources/loudness.json",
+      "sha256": "41e21801a5329bbb936bc870c2d346ecf8ae995e28d4da7e3cc329d956dee5fe",
+      "size_bytes": 312,
+      "compressed_size_bytes": 210,
+      "crc32_hex": "7f58f1bf",
+      "crc32": 2136535487,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "sources/loudness.json"
+    },
+    {
+      "path": "northvale-review-packet/sources/native-index.json",
+      "sha256": "c74797857d9c23f3cd3b863f95c490cf3e83c7b2d9da9af0fc5793af009a2458",
+      "size_bytes": 832721,
+      "compressed_size_bytes": 72930,
+      "crc32_hex": "f2d74f96",
+      "crc32": 4074196886,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "sources/native-index.json"
+    },
+    {
+      "path": "northvale-review-packet/sources/research.md",
+      "sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9",
+      "size_bytes": 2706,
+      "compressed_size_bytes": 1228,
+      "crc32_hex": "6ef21836",
+      "crc32": 1861359670,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "sources/research.md"
+    },
+    {
+      "path": "northvale-review-packet/sources/script.txt",
+      "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c",
+      "size_bytes": 1071,
+      "compressed_size_bytes": 576,
+      "crc32_hex": "f7b9d72f",
+      "crc32": 4156151599,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "sources/script.txt"
+    },
+    {
+      "path": "northvale-review-packet/sources/shot-ledger.json",
+      "sha256": "9496603bb63a9db981d471f4182833d9c04be9df74467804909aa53682488995",
+      "size_bytes": 1449981,
+      "compressed_size_bytes": 93601,
+      "crc32_hex": "51c06f11",
+      "crc32": 1371565841,
+      "compression_method": 8,
+      "unix_mode_octal": "0o100644",
+      "source_relative_path": "sources/shot-ledger.json"
+    }
+  ],
+  "checks": {
+    "every_source_hash_verified": true,
+    "original_17_files_unchanged": true,
+    "no_symlinks_or_nonregular_files": true,
+    "no_unsafe_paths": true,
+    "no_duplicate_members": true,
+    "single_top_level_folder": true,
+    "testzip_passed": true,
+    "every_zip_member_sha256_size_and_crc_read_back": true,
+    "source_inventory_unchanged_after_zip_readback": true
+  },
+  "original_inventory": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/northvale-package/original-packet-inventory.json",
+    "sha256": "5d31bac03f6505944f65f4d16766d0f05407b8941fe5cbb49a3eb36b970c9a66",
+    "size_bytes": 3243
+  },
+  "copied_source_map": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/northvale-package/additions-source-map.json",
+    "sha256": "569915373b218ab4c7032161aeed9939493e05320db582d81085b564ca73b8aa",
+    "size_bytes": 4622
+  },
+  "sealing_code": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/northvale-package/seal_package.py",
+    "sha256": "9f894165fd9d5488982154687a60460adaf2b70776e9d57876991cf7d56adf51",
+    "size_bytes": 9476
+  },
+  "native_review_unique_frames": 689,
+  "creative_acceptance": "not_accepted",
+  "continuous_playback": "unverified",
+  "listening": "unverified",
+  "scope": "Verified packaging and exact byte preservation only. No upload, source/repository edit, playback, listening or new creative acceptance."
+}

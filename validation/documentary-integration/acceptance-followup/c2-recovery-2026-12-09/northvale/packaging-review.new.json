@@ -1,0 +1,178 @@
+{
+  "schema": "documentary-packaging-native-review/1",
+  "review_kind": "new_reinspection_after_workspace_reset",
+  "reviewer": "acceptance_audit; actual saved images opened through view_image in the restored workspace",
+  "completed_at_utc": "2026-12-09T17:27:22.330942+00:00",
+  "started_at_utc": null,
+  "timestamp_scope": "Review start was not separately clocked; completion timestamp records this new report writing. No original review timestamp is reconstructed.",
+  "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+  "lost_original_review": {
+    "sha256": "f3b2285f482c94c85fd37641a2c07fd1a8898cfc0f433d523c49fa6c2d92b6fd",
+    "bytes_recovered": false,
+    "this_is_a_replacement_inspection": true
+  },
+  "decision": "no_concrete_static_blocker_observed",
+  "report": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/package-report.json",
+    "sha256": "c353ee1312980856f1518ef5ac525320556087c92012552e4631da876c4496b2",
+    "size_bytes": 16175
+  },
+  "profile": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/direction/look_profile.json",
+    "sha256": "b429481c31cd38211a22115d55f6f9efc974da7633cc265e11ff873281cdf6bb",
+    "size_bytes": 160701
+  },
+  "inspected_images": [
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/thumbnail-hidden-cost.png",
+      "sha256": "e7de5ba8d0c62318296c0d3cb20f0dab7aee50ffe9f3defd60d4245f8652af8e",
+      "size_bytes": 1366662,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/flyer.png",
+      "sha256": "e3590100c8b23bfb1ba93f8da6800bd786a6c55b183ff933bf8ccc4053b750e1",
+      "size_bytes": 2173912,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/thumbnail-broken-promise.png",
+      "sha256": "0e9eb6728ce49930adb2169d1bb7ef67b8b48e5c04049a999a9e14a41a155280",
+      "size_bytes": 1375876,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/thumbnail-success-hides.png",
+      "sha256": "6cf167df0ab82a9063d0b717833e84266bfe5e8bcf073742735ba9857aa7f6f1",
+      "size_bytes": 1384585,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/thumbnail-hidden-cost-168x94.png",
+      "sha256": "457356d73e365646a58e7b1249667825628ff13d2c8dfdef1505b2a060d9ae57",
+      "size_bytes": 20857,
+      "dimensions": [
+        168,
+        94
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/thumbnail-broken-promise-168x94.png",
+      "sha256": "4662e282e8b2233127d0b5f08a38874afd2ed1d234d5c17bce2493043a46bc53",
+      "size_bytes": 21127,
+      "dimensions": [
+        168,
+        94
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/thumbnail-success-hides-168x94.png",
+      "sha256": "f3936be852417cf9527df7a2c72a39e1cd3b64d83a9ad9a7ed17ef75d2430b4f",
+      "size_bytes": 19196,
+      "dimensions": [
+        168,
+        94
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/concepts-168x94.png",
+      "sha256": "8e95b2058f78f147dfbe7fb36a8d60e49d5c9b7a123122e335b944d1fde57a6f",
+      "size_bytes": 50885,
+      "dimensions": [
+        504,
+        94
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-delivery/northvale-review-packet/sources/brand_board.png",
+      "sha256": "e57d9c1dd5d07816d54a65060aeb501cec36390eb86d810558746522c481ea18",
+      "size_bytes": 3287973,
+      "dimensions": [
+        1800,
+        3043
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/review/b7d4dda93c50adf8a68f/attempt-52h701zb/review.review/frames/frame_000004.png",
+      "sha256": "d82c6624a03e7454c21e9e5f7ae35b6b5fc5eadcbfef637ab450681e925604f4",
+      "size_bytes": 1616701,
+      "dimensions": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "concept_reviews": [
+    {
+      "id": "hidden-cost",
+      "decision": "pass_within_static_scope",
+      "full_observation": "THE HIDDEN COST appears as three large, complete cream serif lines on the left. The right parcel has three distinct cream planes, gold tape and a raised barcode label. A dim angled receipt with gold strokes protrudes beneath the parcel, making a clear concealment relationship. The forest ground remains visibly textured. No clipped headline or malformed settled parcel edge was observed.",
+      "actual_168x94_observation": "THE, HIDDEN and COST are readable in the actual 168x94 image without enlargement. The box silhouette and the gold ruled sheet beneath it remain distinct; fine barcode detail is too small to read."
+    },
+    {
+      "id": "broken-promise",
+      "decision": "pass_within_static_scope",
+      "full_observation": "A single large parcel sits at left and ONE BROKEN PROMISE remains whole on the right. The gold connector has a conspicuous gap and detached jagged pieces between the box and headline. The top/front/side planes of the parcel remain separate. A gold fragment approaches the first letter of PROMISE but the word remains clearly readable.",
+      "actual_168x94_observation": "All three headline words can be read in the saved small image. The cream parcel, bent gold line and broken interval are recognizable; the smallest fragments are reduced."
+    },
+    {
+      "id": "success-hides",
+      "decision": "pass_within_static_scope",
+      "full_observation": "WHAT SUCCESS fills the top line and HIDES the next, both uncut. A smaller central parcel conceals part of four ascending gold/olive columns. The columns have no numerical labels or asserted quantities. This is a different symbolic relationship from the hidden receipt and broken connector.",
+      "actual_168x94_observation": "WHAT SUCCESS and HIDES remain readable. Four rising bars and the small foreground parcel are discernible, while its barcode is not readable at this scale."
+    }
+  ],
+  "flyer_review": {
+    "decision": "pass_within_static_scope",
+    "observation": "The title reads The Promise of Tomorrow; the subtitle reads A fictional documentary about the price of a promise.; the footer reads ASTER RELAY / FICTIONAL STORY. All lines have visible margin and complete glyphs. One large parcel dominates the lower half over a dark gold-ruled receipt. A horizontal gold divider and complete gold N mark with cream upper/lower rules finish the lower area. The forest texture, cream serif title and muted gold form a consistent hierarchy.",
+    "dimensions": [
+      1080,
+      1350
+    ]
+  },
+  "board_comparison": "The actually reopened board identifies Northvale, Yrsa display/numerals and Lato text, forest/cream/gold palette, parchment/velvet/clean edge/fine grain, and restrained motion/sound metadata. The finished package visibly agrees in palette, serif hierarchy, fine textured ground and N mark. Motion and sound settings are metadata in this static comparison; they were not played or heard.",
+  "opening_hero_review": {
+    "frame_id": 4,
+    "image": {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/review/b7d4dda93c50adf8a68f/attempt-52h701zb/review.review/frames/frame_000004.png",
+      "sha256": "d82c6624a03e7454c21e9e5f7ae35b6b5fc5eadcbfef637ab450681e925604f4",
+      "size_bytes": 1616701,
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "observation": "The actually reopened final frame 4 shows a large foreground cream box above a dim warehouse, with the same gold tape across its top and front, raised barcode label and three-face silhouette as the packaging. This establishes visible motif identity within the first three seconds; the scenes use different placement/context."
+  },
+  "selection": {
+    "concept": "hidden-cost",
+    "reason": "The full and small versions give the parcel and hidden receipt a direct visual relationship while keeping the three-word headline large. This is an editorial recommendation, not an audience or click-through result.",
+    "thumbnail_alias_verified": true,
+    "preview_alias_verified": true
+  },
+  "source_notes": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/northvale/project/original/pipeline-work/deliver/af896b1e03ba36ef0df4/attempt-1j4z34hw/packaging/SOURCE_NOTES.md",
+    "sha256": "db0a450993f62c028869f260ab523e24d869730ffeaed2b6cc23c26e8a5e3039",
+    "size_bytes": 1613
+  },
+  "source_notes_observation": "Read the saved SOURCE_NOTES.md and font records in the copied profile: original procedural hero and mark; Yrsa and Lato declared OFL-1.1 with retained notice paths. The file explicitly distinguishes source declarations from legal/identity authentication. This new review does not claim to have reopened each full font licence file.",
+  "limitations": [
+    "Finite saved-image inspection only; no normal-speed film playback or listening.",
+    "No numerical self-score assigned.",
+    "No audience experiment, external rights authentication, desktop SVG round trip, CMYK/bleed or print-readiness test.",
+    "Original source, generated package report, film and archive members were not edited.",
+    "Two attempted obsolete/guessed image paths were absent and were not counted as viewed; the exact board and comparison image were subsequently opened at the recorded paths."
+  ]
+}

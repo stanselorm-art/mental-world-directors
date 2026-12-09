@@ -1,0 +1,2070 @@
+{
+  "schema": "documentary-native-review/1",
+  "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset / /root; new actual native PNG inspection through view_image after workspace reset",
+  "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+  "review_kind": "new_reinspection_after_workspace_reset",
+  "merged_at_utc": "2026-12-09T18:02:16.145217+00:00",
+  "original_notes_reconstructed": false,
+  "fragments": [
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/voltcrate-brand_pipeline_audit/observations.json",
+      "sha256": "4acb6bd1c77fa671f41428de5f151001e2669c15badaa32c76bc334674ac57cf",
+      "size_bytes": 49308
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/voltcrate-root-observations.json",
+      "sha256": "c300cb0dd37bc0fc244c2a10e2d7876a56809a56e3a8dd0b459d3a0fa62eccd1",
+      "size_bytes": 43257
+    }
+  ],
+  "native_index": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovered/voltcrate/project/original/pipeline-work/review/a851827aacef5247d83d/attempt-bmcaut5r/review.review/index.json",
+    "sha256": "961586253374fbac669503f761a1b1ca33021f19faea2129cd91f9df93d3609e",
+    "size_bytes": 630657
+  },
+  "scope": {
+    "native_selected_stills": true,
+    "continuous_normal_speed_playback": false,
+    "audible_listening": false,
+    "all_1225_visual_pair_comparisons": false,
+    "comparison_basis": "Actual adjacent and explicitly named earlier scenes only. The ledger declaration of all prior pairs is not a claim of exhaustive visual comparison."
+  },
+  "shot_reviews": [
+    {
+      "id": "S01",
+      "observation": "The cream parcel grows/slides over the lime-roof depot between frames 0 and 2, then holds with a slight composition drift through 31. The barcode relief, lime tape, two smaller parcels and roof remain separately legible. ASTER RELAY and the fictional-story label are complete on all four inspected states; no missing glyph or foreground plane intersection is visible.",
+      "comparison_observation": "Opening identity is established before comparison to another shot; the later state retains the same depot and parcel while the hero grows from its entry position.",
+      "inspected_frame_ids": [
+        0,
+        2,
+        4,
+        31
+      ],
+      "key_frame": 4,
+      "decision": "pass",
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S02",
+      "decision": "pass",
+      "observation": "The parcel enters at left over lime route nodes and the magenta river, while EVERY PARCEL occupies the right. The first word's lime emphasis in 35/37/39 resolves to cream type by 64 without losing letters. Barcode and tape remain readable; all essential copy stays within the frame.",
+      "comparison_observation": "Compared with S01's depot, this shot retains the same parcel identity but changes its placement and surrounding visual explanation to the delivery route.",
+      "inspected_frame_ids": [
+        35,
+        37,
+        39,
+        64
+      ],
+      "key_frame": 39,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S03",
+      "decision": "pass",
+      "observation": "TOMORROW sits intact above a fully readable clock face with magenta depth and lime hub/hand; the parcel persists behind-left. The first state carries the tail of the incoming clock transition, while 70/72/97 show the complete settled face and separate parcel edge.",
+      "comparison_observation": "S02's parcel and route become a parcel plus deadline clock, giving the same promise a time object. The circular magenta silhouette and centered headline differ clearly from S02's route composition.",
+      "inspected_frame_ids": [
+        68,
+        70,
+        72,
+        97
+      ],
+      "key_frame": 72,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S04",
+      "decision": "pass",
+      "observation": "THE PROMISE remains complete while the lime highlight moves from THE to PROMISE and then clears. A cream perforated route/delivery sheet with a lime check stands in front of the depot, with a readable barcode and shadow establishing separation.",
+      "comparison_observation": "The prior clock is replaced by a tangible paper promise. Compared with the earlier depot introduction, the foreground sheet and left/right type-object arrangement carry a different focal object and meaning.",
+      "inspected_frame_ids": [
+        101,
+        103,
+        105,
+        123
+      ],
+      "key_frame": 105,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S05",
+      "decision": "pass",
+      "observation": "A torn cream card shows a complete PROMISE label and counts from the entry 0 to 1; by 129/131/173 the 1 is stable. Four differently sized cream parcels occupy the foreground against the right-hand depot; their tapes, labels and relative surfaces remain distinct.",
+      "comparison_observation": "Compared with S04's single sheet, this view presents a group of physical parcels and a single-promise count. The bright torn card carries the statistic, replacing the earlier black headline strip.",
+      "inspected_frame_ids": [
+        127,
+        129,
+        131,
+        173
+      ],
+      "key_frame": 131,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S06",
+      "decision": "pass",
+      "observation": "The center paper title THE PROMISE OF TOMORROW is complete in 177/179/181/223. The logo evolves from an empty dark square at the first state to a complete lime lightning mark by 179; the underline extends. Notebook and clock form deliberate oversize background crops without covering title or identity.",
+      "comparison_observation": "The earlier promise metric now becomes a title composition combining the prior clock with a notebook. The centered branded title panel, logo reveal and background scale distinguish it from the depot-and-parcels scene.",
+      "inspected_frame_ids": [
+        177,
+        179,
+        181,
+        223
+      ],
+      "key_frame": 181,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S07",
+      "decision": "pass",
+      "observation": "A centered torn cream chapter card shows ORIGIN below a lime/black divider and 01 above-right. All characters are within the paper margins in 227/229/231/252. The depot, lime route nodes and magenta river remain recognizable behind the card; no persistent fold residue remains.",
+      "comparison_observation": "S06's logo-and-title card becomes a chapter marker with a distinct numeric hierarchy and geography background. The card style stays consistent while its role, layout and surrounding objects change.",
+      "inspected_frame_ids": [
+        227,
+        229,
+        231,
+        252
+      ],
+      "key_frame": 231,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S08",
+      "decision": "pass",
+      "observation": "The RIDERS card progresses from 0 at entry to a stable 3, with three differently scaled bicycle silhouettes in front of the depot. Their lime frames and cream wheel rings are visible, intentionally overlapping in depth; essential number, label and identity are complete.",
+      "comparison_observation": "S07's origin chapter gives way to the specific three-rider fact. Compared with S05's parcel count, the metric layout is reused but the value, objects and foreground silhouette have changed to a three-bicycle fleet.",
+      "inspected_frame_ids": [
+        256,
+        258,
+        260,
+        284
+      ],
+      "key_frame": 260,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S09",
+      "decision": "pass",
+      "observation": "The lime chart route draws from its low left starting point to a circular upper-right endpoint under ONE MARKET. By 292 and 315 it is settled on the cream torn-paper card, with the depot enlarged behind it and bicycles partly beyond the lower-left picture edge. The title and endpoint remain distinct.",
+      "comparison_observation": "Compared with S08's three-bike row and large RIDERS count, S09 uses an enlarged depot and a route chart on the left. The same bikes become secondary edge objects, giving the market statement a different focus. Compared with the closest prior route/depot shot S07, the chapter divider/01/ORIGIN card is replaced by the drawn route chart, the depot is enlarged, and bicycles now collect at the frame edge.",
+      "inspected_frame_ids": [
+        288,
+        290,
+        292,
+        315
+      ],
+      "key_frame": 292,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S10",
+      "decision": "pass",
+      "observation": "TRUST remains whole on a cream torn-paper card. A cream parcel with lime tape sits above two angular hands and opposing magenta/lime sleeves. A perforated route sheet sits behind, with the parcel barcode and the layered edges distinct in 323 and 341.",
+      "comparison_observation": "S09's market/depot and chart are replaced by a close physical handoff: the foreground parcel, hands and opposing sleeves carry the statement instead of a building and route graph.",
+      "inspected_frame_ids": [
+        319,
+        321,
+        323,
+        341
+      ],
+      "key_frame": 323,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S11",
+      "decision": "pass",
+      "observation": "A large magenta-rimmed clock with distinct hands and ticks dominates the upper right; three lime bicycles overlap in a staggered row below left. SPEED is legible on lime in the early states and cream on a dark card at 361. The clock face stays clear of foreground type.",
+      "comparison_observation": "The clock returns from S03/S06. Unlike S06's centered full-film title with notebook context, S11 removes that title tableau, puts the label at lower left, and pairs the clock with three bicycles to express speed.",
+      "inspected_frame_ids": [
+        345,
+        347,
+        349,
+        361
+      ],
+      "key_frame": 349,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S12",
+      "decision": "pass",
+      "observation": "SHARED ROUTE is readable above a large open notebook. The two curved cream pages have a clear center fold, grey rules and lime checks, with the lime route and magenta river behind. The label's SHARED highlight resolves to black text on cream by 387.",
+      "comparison_observation": "Compared with S11's clock and bicycle row, this frame uses a notebook spread as the hero, a route as context, and an upper-left paper statement. It replaces speed imagery with a shared written procedure.",
+      "inspected_frame_ids": [
+        365,
+        367,
+        369,
+        387
+      ],
+      "key_frame": 369,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S13",
+      "decision": "pass",
+      "observation": "KNOWN CUSTOMERS sits on a dark upper-left card. Three distinct faceted people stand before the depot: two smaller magenta figures flank a larger lime figure holding a cream paper. The hands, feet, held sheet, parcel context and roof edge remain distinguishable in the settled 395/414 images.",
+      "comparison_observation": "S12 used an open notebook and route; S13 makes the human group the focus, puts the written sheet in the central person's hands, and brings the depot back behind them. The title is cream on a dark card instead of black on torn paper.",
+      "inspected_frame_ids": [
+        391,
+        393,
+        395,
+        414
+      ],
+      "key_frame": 395,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S14",
+      "decision": "pass",
+      "observation": "HAND TO HAND is fully readable above a close parcel exchange. The cream parcel has a distinct barcode and lime tape; opposing magenta and lime sleeves support it with angular cream hands. A second parcel sits lower/right behind the sleeve. No figure fragments remain in 422 or 450.",
+      "comparison_observation": "This intentionally returns to S10's handoff motif. Here the label changes from the small TRUST paper card to large HAND TO HAND type on black, the exchange is larger and farther left, and a second parcel replaces the background route sheet. The recurring physical action connects known people with the delivery handoff.",
+      "inspected_frame_ids": [
+        418,
+        420,
+        422,
+        450
+      ],
+      "key_frame": 422,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S15",
+      "decision": "pass",
+      "observation": "EVENING appears as cream condensed text on a dark upper-left card. A magenta clock sits prominently above the lime depot roof; its hands, ticks, face, rim and roof shadow are visible. The building and contextual parcels extend beyond the bottom picture edge, while all title text remains inside.",
+      "comparison_observation": "The clock motif returns from S11 (also S03/S06), but it now sits against the depot roof rather than a bicycle row. EVENING moves the label to the upper-left and the building becomes the context for the nightly routine.",
+      "inspected_frame_ids": [
+        454,
+        456,
+        458,
+        474
+      ],
+      "key_frame": 458,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S16",
+      "decision": "pass",
+      "observation": "A cream checklist with nine lime ticks and a lime header strip is prominent at left. CHECK is fully legible in cream on a black card at its upper-right edge. Three bicycles are layered at lower right, with their lowest wheels beyond the bottom edge. The checked rows remain clear.",
+      "comparison_observation": "S15's clock over the depot is replaced by a specific checked list beside the riders' bicycles. The visual focus shifts from time of day to the recorded inspection; the title moves to upper right.",
+      "inspected_frame_ids": [
+        478,
+        480,
+        482,
+        493
+      ],
+      "key_frame": 482,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S17",
+      "decision": "pass",
+      "observation": "A large open cream notebook fills the right side, with lime check marks near the page tops. Three rows of parcels on shelves remain distinct on the left. BOOK stays whole in a separate label at upper left; the paper and carton edges are readable at native size.",
+      "comparison_observation": "Compared with S12's shared route book, this return uses a larger right-side notebook and explicit parcel shelving on the left. S16's checklist gives way to the open record book; the shelf inventory gives the repeated book a specific comparison context.",
+      "inspected_frame_ids": [
+        497,
+        499,
+        501,
+        511
+      ],
+      "key_frame": 501,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S18",
+      "decision": "pass",
+      "observation": "Nine parcels occupy a three-level shelf, with barcode labels and alternating lime tape. A checked sheet sits behind the shelf at left. DAILY CHECK is fully legible on the cream torn-paper foreground card, separated from the parcels.",
+      "comparison_observation": "The parcels that served as background to S17's book now dominate the right and upper frame; the notebook is replaced by the checked sheet. This brings the record-versus-inventory comparison to the shelf itself rather than repeating the open-book composition.",
+      "inspected_frame_ids": [
+        515,
+        517,
+        519,
+        551
+      ],
+      "key_frame": 519,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S19",
+      "decision": "pass",
+      "observation": "A cream timeline card shows2018 and2021 at left, with a lime bar that fills between its endpoints. A large depot at right sits behind a rising lime route line and magenta graph ribbon. The years, timeline ends and warehouse surfaces remain visible in all four required states.",
+      "comparison_observation": "S18's daily shelf inventory gives way to a dated expansion view. The broad depot and rising lines replace close shelves; the new year card shifts the emphasis from a daily routine to the period2018–2021.",
+      "inspected_frame_ids": [
+        555,
+        557,
+        559,
+        583
+      ],
+      "key_frame": 559,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S20",
+      "decision": "pass",
+      "observation": "Twelve cream-faced, magenta-sided building cutouts spread across three staggered rows at right. The lime-roof depot is smaller at lower left, under a separate REACH card. The building silhouettes and windows stay distinct as the early bent surfaces settle.",
+      "comparison_observation": "S19 presented one large depot with a timeline and graphs. S20 makes the depot a smaller origin beside a visibly larger field of destination buildings, turning the dated expansion into an image of geographic reach.",
+      "inspected_frame_ids": [
+        587,
+        589,
+        591,
+        601
+      ],
+      "key_frame": 591,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S21",
+      "decision": "pass",
+      "observation": "The city group now occupies the left while a cream torn-paper card at upper right displays a large district count above DISTRICTS. The count is0 at605 and12 in the later required states. The twelve building faces, whole number12, and complete unit label are all readable.",
+      "comparison_observation": "S20's same city motif is deliberately retained but shifted and reduced to support a specific twelve-district metric. The REACH label disappears; the quantitative card takes the focal position at upper right, with the depot removed.",
+      "inspected_frame_ids": [
+        605,
+        607,
+        609,
+        625
+      ],
+      "key_frame": 609,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S22",
+      "decision": "pass",
+      "observation": "Four large barcode parcels sit in the right foreground with the magenta city behind. At upper left, a two-bar DISTRICTS chart compares1 in2018 with12 in2021. The two whole values, years, and heading remain visible as the bars grow; the larger right bar agrees with the larger value.",
+      "comparison_observation": "Compared with S05's earlier promise-and-parcel setup, the repeated parcel motif is now a group of four large cartons against a city and an explicit district-growth chart. Relative to S21, a single twelve count becomes a dated1-to12 comparison while parcels become the frontmost objects.",
+      "inspected_frame_ids": [
+        629,
+        631,
+        633,
+        656
+      ],
+      "key_frame": 633,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S23",
+      "decision": "pass",
+      "observation": "The district-growth chart remains upper left while a large magenta-rimmed clock on a black mounting plate takes the right. An open checked notebook fills the lower left behind the clock. Whole2018/2021 labels and1/12 values remain readable; clock hands and tick marks are clear.",
+      "comparison_observation": "Relative to S22, the chart is retained as context but the foreground changes from parcels to a clock and record book. Earlier clock motifs framed tomorrow or evening; here the notebook and chart place the clock within the managers' monitoring setup.",
+      "inspected_frame_ids": [
+        660,
+        662,
+        664,
+        686
+      ],
+      "key_frame": 664,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S24",
+      "decision": "pass",
+      "observation": "The large clock moves to the left. At upper right a cream card displays a completion count, starting0 and settling to100 above COMPLETED, with three parcels stacked below it. The complete digits and unit label are legible and the clock hands remain separate from the metric card.",
+      "comparison_observation": "S23's clock remains but is reblocked left; its notebook and district chart are replaced with parcels and a completion counter. This makes the repeated clock serve the delivery-volume beat rather than repeating the district-monitoring layout.",
+      "inspected_frame_ids": [
+        690,
+        692,
+        694,
+        719
+      ],
+      "key_frame": 694,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S25",
+      "decision": "pass",
+      "observation": "Frames 723, 725, 727 and 736 show the complete black COMPLETED heading on lime above a large black stamp with an oval top, magenta base and lime lower edge. The perforated cream record sheet behind it retains its lime header and check mark. The stamp and sheet have distinct depth and shadow; their intentional lower-frame crop does not cut the heading. The small outgoing clock/parcel remnant visible at 723 clears in the later states.",
+      "comparison_observation": "Compared with the actually inspected S24 clock on the left, completion counter on the upper right and parcel stack, S25 replaces the numeric completion view with a physical stamp and record sheet. The stamp occupies the center below a single lime heading; this is a changed hero object and layout tied to the word completed.",
+      "inspected_frame_ids": [
+        723,
+        725,
+        727,
+        736
+      ],
+      "key_frame": 727,
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S26",
+      "decision": "pass",
+      "observation": "sealed cream envelope on right, open grey ledger beneath, lime REFUNDS, then cream protected text; envelope settles with soft contact shadow.",
+      "comparison_observation": "Compared to S25's stamp/form736–739, book/envelope is a different silhouette and causal object. Sampled shot pass.",
+      "inspected_frame_ids": [
+        740,
+        742,
+        744,
+        758
+      ],
+      "key_frame": 744,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S27",
+      "decision": "pass",
+      "observation": "OTHER PAGE is whole on a torn cream sheet at top left; the larger open book occupies center/right and the envelope recedes at lower left, settling by782.",
+      "comparison_observation": "Compared to S26 envelope over the right page at740/742/744/758, the book becomes the dominant silhouette and the envelope moves behind its left edge. No copy clipping was visible in these inspected states. Sampled shot pass.",
+      "inspected_frame_ids": [
+        762,
+        764,
+        766,
+        782
+      ],
+      "key_frame": 766,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S28",
+      "decision": "pass",
+      "observation": "Weather/bridge scene with magenta clouds and water, red closure cross and diagonal rain, NIGHT at lower left. No copy occlusion in the samples.",
+      "comparison_observation": "Compared to S27 book/page762–782, the layered bridge piers and roadway replace the document scene with a distinct infrastructure silhouette. Sampled shot pass.",
+      "inspected_frame_ids": [
+        786,
+        788,
+        790,
+        799
+      ],
+      "key_frame": 790,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S29",
+      "decision": "pass",
+      "observation": "Centered torn chapter sheet carries complete CRISIS at lower left and02 at upper right; the underline completes and the panel settles with an intact border by823.",
+      "comparison_observation": "Compared to S28 bridge-dominant weather view at786/788/790/799, the chapter panel becomes dominant with the bridge peeking at the right. Text, rule and paper margin remain separate. Sampled shot pass.",
+      "inspected_frame_ids": [
+        803,
+        805,
+        807,
+        823
+      ],
+      "key_frame": 807,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S30",
+      "decision": "pass",
+      "observation": "BRIDGE CLOSED tracking line atop stacked boxes left, shut bridge right; marker moves to right endpoint, layered label/cartons/bridge separation.",
+      "comparison_observation": "Compared to S29 chapter panel803–823, information panel shrinks and shipment stack becomes a second subject. Sampled shot pass.",
+      "inspected_frame_ids": [
+        827,
+        829,
+        831,
+        864
+      ],
+      "key_frame": 831,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S31",
+      "decision": "pass",
+      "observation": "magenta-rimmed cream clock on dark screw-mounted plate dominates right, bridge behind left and GREEN lower left, hands and rim intact.",
+      "comparison_observation": "Compared to S30 parcels/bridge827–864, circular clock foreground changes hierarchy and silhouette. Sampled shot pass.",
+      "inspected_frame_ids": [
+        868,
+        870,
+        872,
+        880
+      ],
+      "key_frame": 872,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S32",
+      "decision": "pass",
+      "observation": "perforated cream form with lines, tick and barcode dominates left, round clock behind right, GREEN top right.",
+      "comparison_observation": "Compared to S31 plate-mounted clock/bridge868–880, sheet now foreground and clock partly occluded, with changed physical assembly. Sampled shot pass.",
+      "inspected_frame_ids": [
+        884,
+        886,
+        888,
+        900
+      ],
+      "key_frame": 888,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S33",
+      "decision": "pass",
+      "observation": "LATE top left, four cartons left/bottom, full large stopwatch right; layered rim, hands, parcel faces and labels visible.",
+      "comparison_observation": "Compared to S32 form/clock884–900, form exits and parcels replace it; stopwatch becomes full subject. Sampled shot pass.",
+      "inspected_frame_ids": [
+        904,
+        906,
+        908,
+        925
+      ],
+      "key_frame": 908,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S34",
+      "decision": "pass",
+      "observation": "cream completed-counter panel at upper right, large magenta-rimmed clock below right, dark stamp-like cylinder and magenta/lime plate left. The counter settles at100 with clear margins.",
+      "comparison_observation": "Compared to S33 cartons/stopwatch904–925, parcels leave and the counter/stamp assembly takes focus; text remains unobscured. Sampled shot pass.",
+      "inspected_frame_ids": [
+        929,
+        931,
+        933,
+        959
+      ],
+      "key_frame": 933,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S35",
+      "decision": "pass",
+      "observation": "lime-clad dispatcher with clipboard centrally in front of two smaller magenta-clad figures on an open lined ledger; DISPATCHER at upper left. Once the entry sheet contracts, all three heads are clear.",
+      "comparison_observation": "Compared to S34 counter/clock929–959, people and document take over the foreground and change the silhouette. Sampled shot pass.",
+      "inspected_frame_ids": [
+        963,
+        965,
+        967,
+        981
+      ],
+      "key_frame": 967,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S36",
+      "decision": "pass",
+      "observation": "cream two-column comparison in upper left, bridge over magenta water lower left, large open ledger right.",
+      "comparison_observation": "Compared to S35 people/ledger963–981, the human trio is removed and the bridge plus numeric comparison becomes the causal subject. All selected text and large figures are legible. Sampled shot pass.",
+      "inspected_frame_ids": [
+        985,
+        987,
+        989,
+        1023
+      ],
+      "key_frame": 989,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S37",
+      "decision": "pass",
+      "observation": "three rows of four cream-front, magenta-sided folded buildings rise from the ledger; TWELVE has clear margins low left.",
+      "comparison_observation": "Compared to S36 open ledger/bridge985–1023, the repeated city blocks fill the upper and middle field and the book is reduced to a support plane. Depth via building flaps and shadows is evident in the samples. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1027,
+        1029,
+        1031,
+        1047
+      ],
+      "key_frame": 1031,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S38",
+      "decision": "pass",
+      "observation": "ONE CROSSING route panel upper left, twelve smaller buildings lower left, closed bridge with red X dominates right over magenta water.",
+      "comparison_observation": "Compared to S37 city on ledger1027–1047, scale and emphasis move from repeated city grid to the single infrastructure bottleneck, with separate figure/diagram regions. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1051,
+        1053,
+        1055,
+        1078
+      ],
+      "key_frame": 1055,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S39",
+      "decision": "pass",
+      "observation": "four cream parcels with lime tape, barcode relief and dimensional side faces dominate center/right; grey envelope partly beneath and HIDDEN at upper left.",
+      "comparison_observation": "Compared to S38 bridge/city1051–1078, the infrastructure diagram is replaced by the shipment stack and concealed envelope; the new hierarchy and occlusion are clear. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1082,
+        1084,
+        1086,
+        1097
+      ],
+      "key_frame": 1086,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S40",
+      "decision": "pass",
+      "observation": "large closed envelope with red check seal left, magenta-rimmed clock lower right, COST OF PROMISE above.",
+      "comparison_observation": "Compared to S39 parcels1082–1097, the concealed envelope is now fully exposed, while clock replaces the parcel stack. Distinct balanced two-object layout, layered rim and paper shadow, readable title. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1101,
+        1103,
+        1105,
+        1135
+      ],
+      "key_frame": 1105,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S41",
+      "decision": "pass",
+      "observation": "large centered REPAIR03 torn chapter sheet, striped lime/cream barrier below/right, warehouse and two cartons behind left.",
+      "comparison_observation": "Compared to S40 envelope/clock1101–1135, a wide physical barrier and warehouse replace round clock and letter. Chapter sheet settles cleanly with whole type and substantial border. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1139,
+        1141,
+        1143,
+        1189
+      ],
+      "key_frame": 1143,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S42",
+      "decision": "pass",
+      "observation": "SECOND ROUTE diagram in upper-left torn panel, lime route nodes across foreground and over open bridge at right, magenta river below.",
+      "comparison_observation": "Compared to S41 REPAIR/warehouse/barrier1139–1189, the obstruction exits and a linked bridge/route becomes the subject. Complete heading and clean separation of caption, route and bridge. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1193,
+        1195,
+        1197,
+        1218
+      ],
+      "key_frame": 1197,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S43",
+      "decision": "pass",
+      "observation": "DELAYS PUBLISHED upper-left cream panel, large clock lower left, lined warning notice with red exclamation at right.",
+      "comparison_observation": "Compared to S42 route/bridge1193–1218, clock and public warning replace infrastructure with a clear two-object silhouette and unobscured heading. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1222,
+        1224,
+        1226,
+        1245
+      ],
+      "key_frame": 1226,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S44",
+      "decision": "pass",
+      "observation": "0 OWED upper-left paper panel, sealed grey envelope tilted behind three lime coin stacks.",
+      "comparison_observation": "Compared to S43 warning sheet/clock1222–1245, three cylinders and envelope replace the round timing/warning objects; strong silhouettes, paper folds and coin relief remain clear. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1249,
+        1251,
+        1253,
+        1269
+      ],
+      "key_frame": 1253,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S45",
+      "decision": "pass",
+      "observation": "large cream warehouse with lime roof and four black front doors, parcel at left wall, magenta river base and route nodes behind, RECOVERY near bottom left.",
+      "comparison_observation": "Compared to S44 envelope/coins1249–1269, warehouse is dominant and no coin stack remains; full word, door faces and roof edges are distinct. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1273,
+        1275,
+        1277,
+        1287
+      ],
+      "key_frame": 1277,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S46",
+      "decision": "pass",
+      "observation": "large magenta-rimmed stopwatch upper right, repeated lime cycle frames left, SLOWER/STEADIER progress panel lower left.",
+      "comparison_observation": "Compared to S45 warehouse1273–1287, bikes/clock replace the block building; compared to the earlier clock/warning S43, clock is upper right and cycles plus a progress scale take the place of the warning notice. Both labels remain fully on paper. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1291,
+        1293,
+        1295,
+        1323
+      ],
+      "key_frame": 1295,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S47",
+      "decision": "pass",
+      "observation": "USEFUL NUMBERS upper-left torn panel, plate-mounted clock lower left, open cream ledger with two lime ticks at right.",
+      "comparison_observation": "Compared to S46 clock/cycles1291–1323, clock shrinks and changes mounting, while checked ledger replaces cycle silhouettes; panel, clock and book have separate areas. Compared to S36 bridge/book, the clock substitutes for the bridge and the numeric comparison is replaced by a single title. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1327,
+        1329,
+        1331,
+        1355
+      ],
+      "key_frame": 1331,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S48",
+      "decision": "pass",
+      "observation": "large red-exclamation notice left, repeated folded city buildings right, REVEAL PROBLEMS in upper-right cream panel.",
+      "comparison_observation": "Compared to S47 checked ledger/clock1327–1355, warning and city replace the individual time/document objects. Compared to S37 city on ledger, city is paired with a prominent warning notice and differently placed title; three regions remain distinct. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1359,
+        1361,
+        1363,
+        1383
+      ],
+      "key_frame": 1363,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S49",
+      "decision": "pass",
+      "observation": "lime-clad clipboard dispatcher with two magenta-clad companions at left, sealed cream envelope with red check at right, EARLY above.",
+      "comparison_observation": "Compared to S48 warning/city1359–1383, human trio and sealed envelope replace building repetition; compared to S35 people centered on ledger, the trio shifts left, the book is absent, and envelope dominates the right. Heading and all three heads are clear after matte contraction. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1387,
+        1389,
+        1391,
+        1403
+      ],
+      "key_frame": 1391,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "S50",
+      "decision": "pass",
+      "observation": "closing cream torn panel dominates the center, with two-line MAKE PROBLEMS VISIBLE at right and lime lightning emblem on a black inset at left. A lime-taped parcel remains behind lower right, with magenta strip and lime route behind upper left.",
+      "comparison_observation": "Compared to S49 people/envelope1387–1403, the human trio and letter exit, and the concluding message plus emblem become the foreground while the parcel anchors the story. Words and underline remain whole and separate in every inspected state; the emblem is absent at1407 during its entrance and complete by1409. Sampled shot pass.",
+      "inspected_frame_ids": [
+        1407,
+        1409,
+        1411
+      ],
+      "key_frame": 1411,
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    }
+  ],
+  "boundary_reviews": [
+    {
+      "id": "B01",
+      "decision": "pass",
+      "observation": "Frames 31–39 show the depot leaving toward the right while the same lime-taped parcel transfers left onto a lime route map over a magenta river strip. Transitional black/torn title surfaces cover their own background regions; the parcel has settled separately from the map by frame 39.",
+      "copy_observation": "ASTER RELAY remains whole through 34; EVERY PARCEL is complete from 35 onward. The small fictional-story identifier remains readable; no partial letter replaces the held copy.",
+      "inspected_frame_ids": [
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B02",
+      "decision": "pass",
+      "observation": "Across all frames 64–72 the clock grows as a folded/partial face in front of the parcel, then resolves into a complete magenta-rimmed circle. The map/river strips leave behind it; the parcel remains recognizable and spatially behind the clock.",
+      "copy_observation": "EVERY PARCEL remains whole until the change at 68, when the entire TOMORROW word is presented. No clipped letter occurs in the inspected boundary; the clock's transient edge is geometric, not missing copy.",
+      "inspected_frame_ids": [
+        64,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B03",
+      "decision": "pass",
+      "observation": "All frames 97–105 show the clock changing into a perforated delivery sheet as the depot expands behind it. Curved/folded intermediate paper at 99–101 becomes a separate flat sheet by 103–105; the lime check and barcode remain intelligible.",
+      "copy_observation": "TOMORROW is held intact through 100; THE PROMISE arrives whole at 101 and changes word emphasis without fragmenting its glyphs.",
+      "inspected_frame_ids": [
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B04",
+      "decision": "pass",
+      "observation": "Frames 123–131 replace the delivery sheet with several lime-taped parcels while the depot shifts right. The outgoing perforated sheet curls/narrows and leaves; the incoming packages settle into separate surfaces. A brief dark paper-edge line is visible below the metric panel at 129/130 and disappears by 131.",
+      "copy_observation": "THE PROMISE stays whole through 126. The incoming PROMISE metric is an intact 0 at 127, then 1 from 128 onward; its label remains complete and the torn edge never intersects the number or label.",
+      "inspected_frame_ids": [
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B05",
+      "decision": "pass",
+      "observation": "Across 173–181 the parcel/depot metric expands into a large torn-paper title panel; the notebook enters upper left and magenta clock occupies the lower right. A blank black logo square at 177 progressively reveals the lime lightning by 178–181; the underline grows beneath the title.",
+      "copy_observation": "The outgoing 1 and PROMISE stay whole through 176. THE PROMISE OF TOMORROW is complete at 177 and remains so during logo/underline drawing. Paper overlaps the background clock intentionally without obscuring the title.",
+      "inspected_frame_ids": [
+        173,
+        174,
+        175,
+        176,
+        177,
+        178,
+        179,
+        180,
+        181
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B06",
+      "decision": "pass",
+      "observation": "Frames 223–231 retain the main title over folded clock/notebook/depot intermediates, then change to the ORIGIN chapter card. Route lines and magenta river settle behind the depot. Thin outlines around incoming paper edges at 227/228 do not cut the type and disappear by 229.",
+      "copy_observation": "THE PROMISE OF TOMORROW and lightning remain whole through 226; ORIGIN and chapter 01 are complete from 227 onward. The divider grows beneath 01 without occluding either text block.",
+      "inspected_frame_ids": [
+        223,
+        224,
+        225,
+        226,
+        227,
+        228,
+        229,
+        230,
+        231
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B07",
+      "decision": "pass",
+      "observation": "All frames 252–260 show the chapter paper enlarging while three bicycle outlines replace the map background in front of the depot. The card then contracts to the upper left, revealing the bicycle row; the transient curve/river fragments clear by the settled end.",
+      "copy_observation": "ORIGIN and 01 remain complete through 255. RIDERS arrives with an intact entry 0 at 256, followed by the intended 3 at 257–260. The number and label remain clear of the paper edge.",
+      "inspected_frame_ids": [
+        252,
+        253,
+        254,
+        255,
+        256,
+        257,
+        258,
+        259,
+        260
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B08",
+      "decision": "pass",
+      "observation": "Frames 284–292 show the three-bike/depot composition rolling and enlarging into the ONE MARKET chart composition. The bicycles move into the lower-left edge while the depot roof brightens and the chart line draws to its endpoint. The endpoint and torn paper settle fully by 291–292; no persistent geometry gap is visible.",
+      "copy_observation": "3 / RIDERS is intact through 287; ONE MARKET is whole from 288 through 292. The route line builds beneath the title without covering it.",
+      "inspected_frame_ids": [
+        284,
+        285,
+        286,
+        287,
+        288,
+        289,
+        290,
+        291,
+        292
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B09",
+      "decision": "pass",
+      "observation": "Across 315–323 the depot and bicycle row fold away as the parcel moves into a handoff between magenta and lime sleeves. Folded bicycle/roof fragments remain in the middle frames and clear by 322. The parcel, hands and paper behind them are separated in the settled composition.",
+      "copy_observation": "ONE MARKET stays intact through 318; TRUST is complete from 319. The changing torn-paper card has a transient edge line to the left of the lime rule, without cutting the text.",
+      "inspected_frame_ids": [
+        315,
+        316,
+        317,
+        318,
+        319,
+        320,
+        321,
+        322,
+        323
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B10",
+      "decision": "pass",
+      "observation": "Across 341–349 the handoff and sheet fold away, the magenta clock expands on the right, and three bicycles enter at lower left. The large dark transition card contracts around the SPEED label. Residual narrow folded strips beside the clock clear by 347.",
+      "copy_observation": "TRUST is whole through 344 and SPEED is whole from 345. At full-frame presentation I initially suspected a missing D at 346; the actual source-pixel 3× crop shows the complete word, and its D box contains 2853 dark pixels versus 2852/2851 in adjacent frames. This was a presentation/perception concern, not missing rendered text.",
+      "inspected_frame_ids": [
+        341,
+        342,
+        343,
+        344,
+        345,
+        346,
+        347,
+        348,
+        349
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B11",
+      "decision": "pass",
+      "observation": "Across 361–369 a cream notebook unfolds over the clock as the bicycle shapes fold downward and a lime route with a magenta river replaces them. The notebook settles into two curved pages with visible center binding and lime checks; the last narrow outgoing fragments clear.",
+      "copy_observation": "SPEED remains complete on its dark patch through 364. SHARED ROUTE appears complete at 365 with SHARED highlighted and a lime vertical rule; the paper edge and later temporary outline remain outside the words.",
+      "inspected_frame_ids": [
+        361,
+        362,
+        363,
+        364,
+        365,
+        366,
+        367,
+        368,
+        369
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B12",
+      "decision": "pass",
+      "observation": "Across 387–395 the notebook folds to the right and three faceted people enter in front of the depot. Narrow outgoing route/notebook fragments shrink away; by 394–395 all three figures and the central held sheet have complete contours.",
+      "copy_observation": "SHARED ROUTE remains complete through 390 and KNOWN CUSTOMERS is whole from 391. The full-frame presentation again made S at 388/390 and K at 392 appear incomplete; newly inspected enlarged source-pixel crops show whole glyphs with margins. The S masks match within pairs 387/388 and 389/390; K masks at 391–393 are identical. Diagnostics retain the concern and resolution.",
+      "inspected_frame_ids": [
+        387,
+        388,
+        389,
+        390,
+        391,
+        392,
+        393,
+        394,
+        395
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B13",
+      "decision": "pass",
+      "observation": "Frames 414–422 change the group portrait into a close parcel handoff. The people and depot fold/tilt beneath the growing sleeves and parcel; their last narrow fragments clear by 419. The settled handoff has a clear top parcel and a smaller secondary parcel behind the lime sleeve.",
+      "copy_observation": "KNOWN CUSTOMERS remains whole through 417 and HAND TO HAND is complete from 418. The dark text block contracts without crossing the cream letter shapes.",
+      "inspected_frame_ids": [
+        414,
+        415,
+        416,
+        417,
+        418,
+        419,
+        420,
+        421,
+        422
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B14",
+      "decision": "pass",
+      "observation": "Frames 450–458 curl the handoff sleeves and parcel away as the magenta clock and warehouse roof replace them. The clock face unfolds fully; the remaining lime sleeve strip clears at 455–456. The settled clock casts a visible shadow on the roof and stays separate from the type.",
+      "copy_observation": "HAND TO HAND is whole through 453 and EVENING is whole from 454. Apparent loss of E strokes at455/456 in full-frame tool presentation was checked in an actual3× source-pixel crop; the complete word is present. The E bright masks are identical across454–457 (2186pixels).",
+      "inspected_frame_ids": [
+        450,
+        451,
+        452,
+        453,
+        454,
+        455,
+        456,
+        457,
+        458
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B15",
+      "decision": "pass",
+      "observation": "Frames474–482 fold the clock/depot into a large checked sheet on the left and a staggered bicycle row at the lower right. The dark label panel widens then contracts toward CHECK at upper right. The clock and depot fragments clear by480; the list and bicycles remain separated.",
+      "copy_observation": "EVENING is complete through477; CHECK is whole from478. Recurrent apparent E stroke loss at476/477 was checked against original pixels: both E masks exactly match the visibly complete474 mask (2138bright pixels), retained in the B15 diagnostic.",
+      "inspected_frame_ids": [
+        474,
+        475,
+        476,
+        477,
+        478,
+        479,
+        480,
+        481,
+        482
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B16",
+      "decision": "pass",
+      "observation": "Across frames493–501 the checked sheet opens into a larger notebook on the right while parcel shelves take over the left. Temporary curved bicycle and page fragments clear by the settled notebook view. The label panel changes position from upper right to upper left without obscuring the notebook.",
+      "copy_observation": "CHECK is whole before the change; BOOK is complete from497. An apparent partial B in the full-frame presentation at500 was resolved by an actual enlarged source-pixel crop and identical B masks at499,500,501 (2926 dark pixels each).",
+      "inspected_frame_ids": [
+        493,
+        494,
+        495,
+        496,
+        497,
+        498,
+        499,
+        500,
+        501
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B17",
+      "decision": "pass",
+      "observation": "Across frames511–519 the open notebook leaves, the shelf enlarges toward the right, and a torn-paper panel passes down the left before settling as the smaller DAILY CHECK card. The checklist remains behind the shelf. Temporary occlusion belongs to the visible paper transfer; settled object edges are separate.",
+      "copy_observation": "BOOK remains whole through514 and DAILY CHECK appears complete at515 onward. A full-frame presentation at517 suggested a missing D stem; its actual enlarged source-pixel crop shows the whole D, and its1204-pixel dark mask matches518 exactly.",
+      "inspected_frame_ids": [
+        511,
+        512,
+        513,
+        514,
+        515,
+        516,
+        517,
+        518,
+        519
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B18",
+      "decision": "pass",
+      "observation": "Across551–559 the shelf sides bend and clear while the depot and graph emerge from the right. The tall torn-paper panel contracts into the timeline card; outgoing shelf strips clear by556. The depot settles behind the graph layers with its roof and four dark front panels distinct.",
+      "copy_observation": "DAILY CHECK stays whole through554. The replacement2018 and2021 labels are whole from555, and the lime timeline fill develops without cutting into either year.",
+      "inspected_frame_ids": [
+        551,
+        552,
+        553,
+        554,
+        555,
+        556,
+        557,
+        558,
+        559
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B19",
+      "decision": "pass",
+      "observation": "Frames583–591 replace the graph and large depot with multiple buildings. The old depot separates into a smaller lower-left origin while the city cutouts unfold at right. The large dark foreground card contracts to a compact REACH label by589; no settled buildings fuse with the label.",
+      "copy_observation": "The outgoing2018/2021 labels remain whole on cream islands while the background panel changes. REACH is whole from587 onward, and the fictional-story header remains visible.",
+      "inspected_frame_ids": [
+        583,
+        584,
+        585,
+        586,
+        587,
+        588,
+        589,
+        590,
+        591
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B20",
+      "decision": "pass",
+      "observation": "Frames601–609 carry a large torn-paper sheet across the composition while the city group shifts left and the depot clears. The sheet contracts into the upper-right metric card. A fine temporary folded-paper outline beneath the unit label clears by609; it does not remove any letters.",
+      "copy_observation": "REACH stays whole through604. The district count and complete DISTRICTS label are visible from605, progressing0 at605,11 at606, and12 at607–609 without a malformed number.",
+      "inspected_frame_ids": [
+        601,
+        602,
+        603,
+        604,
+        605,
+        606,
+        607,
+        608,
+        609
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B21",
+      "decision": "pass",
+      "observation": "Across625–633 the district card stretches left while parcels fold into view in front of the city. The temporary graph and warehouse strips clear as the chart contracts to upper left. The four cartons settle without covering chart values; fine transient paper-edge outlines around the heading clear by633.",
+      "copy_observation": "12 and DISTRICTS remain whole before the change. From629 the chart heading,1,12,2018 and2021 are all complete; the bars grow below their fixed labels and do not overprint the text.",
+      "inspected_frame_ids": [
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B22",
+      "decision": "pass",
+      "observation": "Across656–664 the parcels and city curl away as the notebook opens and the clock expands on the right. Temporary carton slivers remain behind the clock at660 and clear by661. The settled clock plate overlaps the notebook in a deliberate foreground layer with a visible shadow; the chart stays separate above left.",
+      "copy_observation": "DISTRICTS, the two values1/12, and years2018/2021 remain whole throughout this boundary. The object morph does not distort the chart text or the fictional-story header.",
+      "inspected_frame_ids": [
+        656,
+        657,
+        658,
+        659,
+        660,
+        661,
+        662,
+        663,
+        664
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B23",
+      "decision": "pass",
+      "observation": "Across686–694 the clock slides left while the notebook folds away and the parcel stack appears right. The broad paper chart expands across the upper frame then contracts into the upper-right completion card. Transient folded-page edges beneath the card clear without interrupting its copy.",
+      "copy_observation": "The outgoing chart remains complete: an apparent12→2 and2018→018 loss at689 was checked in new actual6xsource-pixel crops, which show full12/2018. Each suspect glyph mask matches688 exactly. The new metric reads0 at690,93 at691 and100 from692, with whole COMPLETED throughout.",
+      "inspected_frame_ids": [
+        686,
+        687,
+        688,
+        689,
+        690,
+        691,
+        692,
+        693,
+        694
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B24",
+      "decision": "pass",
+      "observation": "Every indexed frame 719–727 was opened. The clock-and-parcels arrangement gives way to the stamp and record sheet as a broad black panel and cream surfaces cross the frame. The clock/parcel remnants seen during the handoff clear by the settled stamp frames; the oval stamp top, rectangular base and perforated sheet are distinct at the end.",
+      "copy_observation": "The outgoing 100 and COMPLETED remain legible on cream regions while the transition covers the surrounding image. From frame 723 the new complete COMPLETED heading is on lime above the stamp; its letters remain whole through frame 727. The persistent ASTER RELAY / FICTIONAL STORY line is readable.",
+      "inspected_frame_ids": [
+        719,
+        720,
+        721,
+        722,
+        723,
+        724,
+        725,
+        726,
+        727
+      ],
+      "reviewer": "brand_pipeline_audit; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B25",
+      "decision": "pass",
+      "observation": "COMPLETED stamp/form hands to open ledger and sealed envelope; incoming REFUNDS is whole and has clear margins. Shadow and material thickness remain attached. Sampled boundary pass.",
+      "copy_observation": "COMPLETED stays protected as REFUNDS replaces it whole; neither label is bisected.",
+      "inspected_frame_ids": [
+        736,
+        737,
+        738,
+        739,
+        740,
+        741,
+        742,
+        743,
+        744
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B26",
+      "decision": "pass",
+      "observation": "REFUNDS stays complete in its black matte as torn cream paper and book shift behind; at762 OTHER PAGE replaces it whole. Envelope retreats behind the left book edge; no text is bisected. Sampled boundary pass.",
+      "copy_observation": "REFUNDS stays whole on its black matte; OTHER PAGE is complete from762.",
+      "inspected_frame_ids": [
+        758,
+        759,
+        760,
+        761,
+        762,
+        763,
+        764,
+        765,
+        766
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B27",
+      "decision": "pass",
+      "observation": "OTHER PAGE retains a whole cream-backed line as the book peels away into a rain/bridge scene; whole NIGHT replaces it at786 and its large matte contracts through788. Folded paper edges and bridge depth stay separate. Sampled boundary pass.",
+      "copy_observation": "OTHER PAGE remains complete during the peel; NIGHT appears whole at786 and stays within its contracting matte.",
+      "inspected_frame_ids": [
+        782,
+        783,
+        784,
+        785,
+        786,
+        787,
+        788,
+        789,
+        790
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B28",
+      "decision": "pass",
+      "observation": "Whole NIGHT changes lime/black protection, a torn cream chapter sheet advances; at803 complete 02 / CRISIS replaces NIGHT. Underline grows without touching text; bridge and rain remain behind. Sampled boundary pass.",
+      "copy_observation": "NIGHT stays whole until the complete02 / CRISIS chapter copy appears at803; the underline stays clear of the letters.",
+      "inspected_frame_ids": [
+        799,
+        800,
+        801,
+        802,
+        803,
+        804,
+        805,
+        806,
+        807
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B29",
+      "decision": "pass",
+      "observation": "CRISIS/02 remain whole as the cream panel grows and packages enter. BRIDGE CLOSED then replaces chapter copy; tracking line extends and settles above four dimensional cartons while closure-cross bridge stays at right. No cut or duplicate type. Sampled boundary pass.",
+      "copy_observation": "CRISIS/02 stay whole as the panel grows; BRIDGE CLOSED replaces them without clipping or duplicated letters.",
+      "inspected_frame_ids": [
+        823,
+        824,
+        825,
+        826,
+        827,
+        828,
+        829,
+        830,
+        831
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B30",
+      "decision": "pass",
+      "observation": "BRIDGE CLOSED/line remain on protected cream patches as large clock rotates into right foreground; GREEN appears wholly at868, matte contracts by870. The outgoing small label at867 initially looked like BRIDE in the full-frame display; original-pixel crop(150,175,475,250), nearest-neighbor4x, actually reopened, confirms complete BRIDGE CLOSED. This was a display-reading concern, not a source defect. Crop saved root-crops/v867-bridge-label-nearest4.png. Sampled boundary pass.",
+      "copy_observation": "BRIDGE CLOSED stays on its cream protection patches; GREEN appears whole at868. Reopened4x source crop of867 resolves the apparent missing G as a display-reading concern.",
+      "inspected_frame_ids": [
+        864,
+        865,
+        866,
+        867,
+        868,
+        869,
+        870,
+        871,
+        872
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B31",
+      "decision": "pass",
+      "observation": "GREEN stays whole while its black matte expands; clock plate/bridge fold into a perforated sheet with stopwatch behind. GREEN repositions whole at884 from lower left to upper right. No duplicate or partial label; paper/clock overlaps explicit. Sampled boundary pass.",
+      "copy_observation": "GREEN stays whole on its protected matte and repositions at884 from lower left to upper right with no partial or duplicate label.",
+      "inspected_frame_ids": [
+        880,
+        881,
+        882,
+        883,
+        884,
+        885,
+        886,
+        887,
+        888
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B32",
+      "decision": "pass",
+      "observation": "GREEN remains protected as perforated sheet curls away, exposing stacked cartons and circular stopwatch. Whole LATE replaces GREEN at904; lime card contracts to label width. No copy slicing. Sampled boundary pass.",
+      "copy_observation": "GREEN stays protected while the form curls away; complete LATE replaces it at904 and fits the contracting lime card.",
+      "inspected_frame_ids": [
+        900,
+        901,
+        902,
+        903,
+        904,
+        905,
+        906,
+        907,
+        908
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B33",
+      "decision": "pass",
+      "observation": "Whole LATE remains on a dark protected block while a cream torn panel advances across the upper half and clock/cartons fold below. At929 the incoming counter reads0 COMPLETED,930 reads93 and931–933 read100; all figures and the full COMPLETED label fit the sheet. Full-frame927 made the L foot ambiguous; the actually opened original-pixel crop(120,195,375,390), nearest-neighbor4x, confirms the complete LATE word. Crop saved root-crops/v927-late-label-nearest4.png. Sampled boundary pass.",
+      "copy_observation": "LATE remains whole during the handoff; at929 the counter reads0 COMPLETED,930 reads93 and931–933 read100. Reopened source crop927 confirms the complete L foot.",
+      "inspected_frame_ids": [
+        925,
+        926,
+        927,
+        928,
+        929,
+        930,
+        931,
+        932,
+        933
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B34",
+      "decision": "pass",
+      "observation": "100 COMPLETED remains on the expanding torn cream sheet as three folded figures enter over the open ledger; DISPATCHER replaces it whole at963 and its sheet contracts through965. Outgoing label962 looked short at full-frame display; reopened4x source crop(1180,445,1440,520) confirms complete COMPLETED, saved root-crops/v962-completed-label-nearest4.png. No actual glyph clipping. Sampled boundary pass.",
+      "copy_observation": "100 COMPLETED remains whole on the expanding sheet; DISPATCHER replaces it at963. Source crop962 resolves the apparent missing final D.",
+      "inspected_frame_ids": [
+        959,
+        960,
+        961,
+        962,
+        963,
+        964,
+        965,
+        966,
+        967
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B35",
+      "decision": "pass",
+      "observation": "DISPATCHER remains whole on an expanding cream matte as the people fold away and bridge/book composition arrives. At985 the full DISTRICTS12 / CROSSINGS1 comparison replaces the label, separated by a lime divider; no copy is cut and page layers retain contact shading. Sampled boundary pass.",
+      "copy_observation": "DISPATCHER stays whole; the complete DISTRICTS12 / CROSSINGS1 comparison appears at985 with the divider clear of the text.",
+      "inspected_frame_ids": [
+        981,
+        982,
+        983,
+        984,
+        985,
+        986,
+        987,
+        988,
+        989
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B36",
+      "decision": "pass",
+      "observation": "Comparison labels12/1 stay on separate cream patches over the outgoing dark matte while folded buildings arrive. TWELVE appears whole at1027; the black surround contracts by1029 without clipping the word. Book/bridge curl away behind the city array. Sampled boundary pass.",
+      "copy_observation": "The comparison labels and12/1 stay on protected cream patches; TWELVE is whole from1027 while the dark surround contracts.",
+      "inspected_frame_ids": [
+        1023,
+        1024,
+        1025,
+        1026,
+        1027,
+        1028,
+        1029,
+        1030,
+        1031
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B37",
+      "decision": "pass",
+      "observation": "TWELVE is protected on a black label as a tall torn cream sheet expands; city shrinks to lower left and bridge curls into right. ONE CROSSING appears whole at1051, then the Y-route draws within the panel1052–1054; lime lines and circular marker do not touch the heading. Sampled boundary pass.",
+      "copy_observation": "TWELVE stays protected; ONE CROSSING is whole from1051 and the route drawn1052–1054 does not touch its heading.",
+      "inspected_frame_ids": [
+        1047,
+        1048,
+        1049,
+        1050,
+        1051,
+        1052,
+        1053,
+        1054,
+        1055
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B38",
+      "decision": "pass",
+      "observation": "ONE CROSSING/route remains on separately protected cream shapes as city and bridge fold out; four taped parcels enter, then whole HIDDEN replaces the panel at1082. The dark label surround contracts while the last curled city strip exits at right. No overlapping/doubled copy in inspected frames. Sampled boundary pass.",
+      "copy_observation": "ONE CROSSING and its route remain protected; HIDDEN replaces them whole at1082 with no doubled copy.",
+      "inspected_frame_ids": [
+        1078,
+        1079,
+        1080,
+        1081,
+        1082,
+        1083,
+        1084,
+        1085,
+        1086
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B39",
+      "decision": "pass",
+      "observation": "HIDDEN switches to protected cream-on-black while a wide cream panel enters and parcels curl away into a sealed envelope/clock pair. COST OF PROMISE appears whole at1101, panel contracts to the upper right by1103 without losing its lime rule or letter edges. Sampled boundary pass.",
+      "copy_observation": "HIDDEN remains whole; COST OF PROMISE appears complete at1101, preserving the letter edges and lime rule through contraction.",
+      "inspected_frame_ids": [
+        1097,
+        1098,
+        1099,
+        1100,
+        1101,
+        1102,
+        1103,
+        1104,
+        1105
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B40",
+      "decision": "pass",
+      "observation": "COST OF PROMISE remains on cream as the paper panel enlarges and warehouse/barrier replaces the envelope/clock behind. At1139 complete03 / REPAIR chapter copy appears, and lime-black rule grows through1143 without intersecting either text region. Sampled boundary pass.",
+      "copy_observation": "COST OF PROMISE stays whole on cream; complete03 / REPAIR replaces it at1139, with the underline separate.",
+      "inspected_frame_ids": [
+        1135,
+        1136,
+        1137,
+        1138,
+        1139,
+        1140,
+        1141,
+        1142,
+        1143
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B41",
+      "decision": "pass",
+      "observation": "REPAIR03 remains whole on the enlarging cream chapter sheet while barrier folds away and magenta water/route appears. At1193 SECOND ROUTE arrives wholly above a faint path; lime route draws1194–1196 within the sheet and connects across the dimensional bridge at right. No copy crossing or truncation. The initially truncated1192/1193 return was reopened successfully. Sampled boundary pass.",
+      "copy_observation": "REPAIR03 remains whole until SECOND ROUTE appears at1193; the subsequent route drawing stays within its panel and clear of the heading.",
+      "inspected_frame_ids": [
+        1189,
+        1190,
+        1191,
+        1192,
+        1193,
+        1194,
+        1195,
+        1196,
+        1197
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B42",
+      "decision": "pass",
+      "observation": "SECOND ROUTE and complete path stay on cream while bridge curls away behind a warning sheet and large clock. DELAYS PUBLISHED replaces the diagram whole at1222; panel, clock and paper settle with text separated from the red exclamation mark. Sampled boundary pass.",
+      "copy_observation": "SECOND ROUTE and its path stay on cream; complete DELAYS PUBLISHED replaces them at1222, separated from the red exclamation mark.",
+      "inspected_frame_ids": [
+        1218,
+        1219,
+        1220,
+        1221,
+        1222,
+        1223,
+        1224,
+        1225,
+        1226
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B43",
+      "decision": "pass",
+      "observation": "DELAYS PUBLISHED remains whole while notice/clock curl away and coins/envelope move in; at1249 the cream counter reads0 OWED with generous clearance. Full notice gives way to sealed envelope and three coin stacks without bisecting the caption. Sampled boundary pass.",
+      "copy_observation": "DELAYS PUBLISHED remains whole during the curl; complete0 OWED appears at1249 with generous margins.",
+      "inspected_frame_ids": [
+        1245,
+        1246,
+        1247,
+        1248,
+        1249,
+        1250,
+        1251,
+        1252,
+        1253
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B44",
+      "decision": "pass",
+      "observation": "0 OWED stays on protected cream strips over the outgoing dark matte while coins/envelope curl out and warehouse appears. RECOVERY arrives complete at1273, dark matte contracts through1275. At full display1272 the0 looked open on the right; reopened original-pixel crop(470,220,605,380), nearest-neighbor4x confirms complete closed0, saved root-crops/v1272-zero-nearest4.png. No actual clipping. Sampled boundary pass.",
+      "copy_observation": "0 OWED remains on protected cream strips; RECOVERY is whole at1273. Original-pixel crop1272 confirms the closed0.",
+      "inspected_frame_ids": [
+        1269,
+        1270,
+        1271,
+        1272,
+        1273,
+        1274,
+        1275,
+        1276,
+        1277
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B45",
+      "decision": "pass",
+      "observation": "RECOVERY stays complete on a black patch while a cream panel opens behind it and warehouse curls into clock/cycles. At1291 full SLOWER and STEADIER labels appear below a thin line; lime bar fills to right endpoint1292–1295 without intersecting labels. Sampled boundary pass.",
+      "copy_observation": "RECOVERY remains whole on black; SLOWER and STEADIER are complete at1291 and the growing progress bar does not intersect them.",
+      "inspected_frame_ids": [
+        1287,
+        1288,
+        1289,
+        1290,
+        1291,
+        1292,
+        1293,
+        1294,
+        1295
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B46",
+      "decision": "pass",
+      "observation": "SLOWER/STEADIER and full bar stay protected on the extending paper panel while cycles curl away and open ledger enters. USEFUL NUMBERS replaces them whole at1327; cream panel contracts through1329 above a plate-mounted clock. No text slicing or overlap. Sampled boundary pass.",
+      "copy_observation": "SLOWER/STEADIER and their bar stay protected; USEFUL NUMBERS replaces them whole at1327 and remains clear during contraction.",
+      "inspected_frame_ids": [
+        1323,
+        1324,
+        1325,
+        1326,
+        1327,
+        1328,
+        1329,
+        1330,
+        1331
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B47",
+      "decision": "pass",
+      "observation": "USEFUL NUMBERS stays whole on an expanding cream strip while clock/ledger give way to warning notice and folded city. REVEAL PROBLEMS appears whole at1359 in an upper-right paper panel; contraction through1361 uncovers more of the buildings, keeping copy clear. Sampled boundary pass.",
+      "copy_observation": "USEFUL NUMBERS remains whole on the expanding strip; REVEAL PROBLEMS appears complete at1359 and stays clear as the panel contracts.",
+      "inspected_frame_ids": [
+        1355,
+        1356,
+        1357,
+        1358,
+        1359,
+        1360,
+        1361,
+        1362,
+        1363
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B48",
+      "decision": "pass",
+      "observation": "REVEAL PROBLEMS remains on a protected cream band and lime vertical rule over dark matte while notice/city curl away to people/envelope. EARLY appears at1387, matte contracts by1389. Full-frame1388 made the E look like F; an actually opened source crop(550,205,845,330), nearest-neighbor4x confirms the complete EARLY word, saved root-crops/v1388-early-nearest4.png. Sampled boundary pass.",
+      "copy_observation": "REVEAL PROBLEMS stays protected; EARLY appears at1387. Reopened original-pixel crop1388 confirms the complete E, not an F.",
+      "inspected_frame_ids": [
+        1383,
+        1384,
+        1385,
+        1386,
+        1387,
+        1388,
+        1389,
+        1390,
+        1391
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    },
+    {
+      "id": "B49",
+      "decision": "pass",
+      "observation": "EARLY remains whole on its black protection block at1403–1406 while a large torn cream sheet grows behind it and people/envelope curl away. At1407 complete MAKE PROBLEMS / VISIBLE replaces EARLY on the incoming cream panel. The lime lightning emblem appears in its own black square at1408 and the lime/black underline grows beneath the complete words, settling through1411; the parcel behind right remains separate from the title. The initially truncated1404/1405 return was reopened successfully. Sampled boundary pass.",
+      "copy_observation": "EARLY remains complete through1406; MAKE PROBLEMS / VISIBLE is complete from1407. The emblem and growing underline stay in their own areas, clear of every word.",
+      "inspected_frame_ids": [
+        1403,
+        1404,
+        1405,
+        1406,
+        1407,
+        1408,
+        1409,
+        1410,
+        1411
+      ],
+      "reviewer": "/root; new actual native PNG inspection through view_image after workspace reset"
+    }
+  ],
+  "actually_opened_frame_ids": [
+    0,
+    2,
+    4,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    123,
+    124,
+    125,
+    126,
+    127,
+    128,
+    129,
+    130,
+    131,
+    173,
+    174,
+    175,
+    176,
+    177,
+    178,
+    179,
+    180,
+    181,
+    223,
+    224,
+    225,
+    226,
+    227,
+    228,
+    229,
+    230,
+    231,
+    252,
+    253,
+    254,
+    255,
+    256,
+    257,
+    258,
+    259,
+    260,
+    284,
+    285,
+    286,
+    287,
+    288,
+    289,
+    290,
+    291,
+    292,
+    315,
+    316,
+    317,
+    318,
+    319,
+    320,
+    321,
+    322,
+    323,
+    341,
+    342,
+    343,
+    344,
+    345,
+    346,
+    347,
+    348,
+    349,
+    361,
+    362,
+    363,
+    364,
+    365,
+    366,
+    367,
+    368,
+    369,
+    387,
+    388,
+    389,
+    390,
+    391,
+    392,
+    393,
+    394,
+    395,
+    414,
+    415,
+    416,
+    417,
+    418,
+    419,
+    420,
+    421,
+    422,
+    450,
+    451,
+    452,
+    453,
+    454,
+    455,
+    456,
+    457,
+    458,
+    474,
+    475,
+    476,
+    477,
+    478,
+    479,
+    480,
+    481,
+    482,
+    493,
+    494,
+    495,
+    496,
+    497,
+    498,
+    499,
+    500,
+    501,
+    511,
+    512,
+    513,
+    514,
+    515,
+    516,
+    517,
+    518,
+    519,
+    551,
+    552,
+    553,
+    554,
+    555,
+    556,
+    557,
+    558,
+    559,
+    583,
+    584,
+    585,
+    586,
+    587,
+    588,
+    589,
+    590,
+    591,
+    601,
+    602,
+    603,
+    604,
+    605,
+    606,
+    607,
+    608,
+    609,
+    625,
+    626,
+    627,
+    628,
+    629,
+    630,
+    631,
+    632,
+    633,
+    656,
+    657,
+    658,
+    659,
+    660,
+    661,
+    662,
+    663,
+    664,
+    686,
+    687,
+    688,
+    689,
+    690,
+    691,
+    692,
+    693,
+    694,
+    719,
+    720,
+    721,
+    722,
+    723,
+    724,
+    725,
+    726,
+    727,
+    736,
+    737,
+    738,
+    739,
+    740,
+    741,
+    742,
+    743,
+    744,
+    758,
+    759,
+    760,
+    761,
+    762,
+    763,
+    764,
+    765,
+    766,
+    782,
+    783,
+    784,
+    785,
+    786,
+    787,
+    788,
+    789,
+    790,
+    799,
+    800,
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    823,
+    824,
+    825,
+    826,
+    827,
+    828,
+    829,
+    830,
+    831,
+    864,
+    865,
+    866,
+    867,
+    868,
+    869,
+    870,
+    871,
+    872,
+    880,
+    881,
+    882,
+    883,
+    884,
+    885,
+    886,
+    887,
+    888,
+    900,
+    901,
+    902,
+    903,
+    904,
+    905,
+    906,
+    907,
+    908,
+    925,
+    926,
+    927,
+    928,
+    929,
+    930,
+    931,
+    932,
+    933,
+    959,
+    960,
+    961,
+    962,
+    963,
+    964,
+    965,
+    966,
+    967,
+    981,
+    982,
+    983,
+    984,
+    985,
+    986,
+    987,
+    988,
+    989,
+    1023,
+    1024,
+    1025,
+    1026,
+    1027,
+    1028,
+    1029,
+    1030,
+    1031,
+    1047,
+    1048,
+    1049,
+    1050,
+    1051,
+    1052,
+    1053,
+    1054,
+    1055,
+    1078,
+    1079,
+    1080,
+    1081,
+    1082,
+    1083,
+    1084,
+    1085,
+    1086,
+    1097,
+    1098,
+    1099,
+    1100,
+    1101,
+    1102,
+    1103,
+    1104,
+    1105,
+    1135,
+    1136,
+    1137,
+    1138,
+    1139,
+    1140,
+    1141,
+    1142,
+    1143,
+    1189,
+    1190,
+    1191,
+    1192,
+    1193,
+    1194,
+    1195,
+    1196,
+    1197,
+    1218,
+    1219,
+    1220,
+    1221,
+    1222,
+    1223,
+    1224,
+    1225,
+    1226,
+    1245,
+    1246,
+    1247,
+    1248,
+    1249,
+    1250,
+    1251,
+    1252,
+    1253,
+    1269,
+    1270,
+    1271,
+    1272,
+    1273,
+    1274,
+    1275,
+    1276,
+    1277,
+    1287,
+    1288,
+    1289,
+    1290,
+    1291,
+    1292,
+    1293,
+    1294,
+    1295,
+    1323,
+    1324,
+    1325,
+    1326,
+    1327,
+    1328,
+    1329,
+    1330,
+    1331,
+    1355,
+    1356,
+    1357,
+    1358,
+    1359,
+    1360,
+    1361,
+    1362,
+    1363,
+    1383,
+    1384,
+    1385,
+    1386,
+    1387,
+    1388,
+    1389,
+    1390,
+    1391,
+    1403,
+    1404,
+    1405,
+    1406,
+    1407,
+    1408,
+    1409,
+    1410,
+    1411
+  ],
+  "coverage": {
+    "shots": 50,
+    "boundaries": 49,
+    "unique_native_frames": 444,
+    "continuous_playback": "unverified",
+    "listening": "unverified"
+  }
+}

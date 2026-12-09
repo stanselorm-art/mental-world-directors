@@ -1,0 +1,28 @@
+{
+  "schema": "documentary-final-publication-policy-check/1",
+  "started_at_utc": "2026-12-09T18:27:02.109018+00:00",
+  "completed_at_utc": "2026-12-09T18:27:42.720388+00:00",
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "-B",
+    "-m",
+    "unittest",
+    "discover",
+    "-s",
+    "tests",
+    "-p",
+    "test_no_connectors.py",
+    "-v"
+  ],
+  "working_directory": "/workspace/scratch/c875cf2889e2/mental-world-visual-review",
+  "exit_code": 0,
+  "tests_run": 5,
+  "unittest_seconds": 40.543,
+  "elapsed_seconds": 40.611,
+  "successful": true,
+  "publication_inputs_unchanged": true,
+  "input_count": 28,
+  "inputs_sha256": "d53d7bb36786d3708e461486facbe13d5737955f78f6cc88c3ace1578bf57267",
+  "log_sha256": "90a235d5e542dcaf2e3a8e43ca998abef76ba59e534bdbbf8f65dc3e86dc4ce2",
+  "scope": "Existing five-case publication-policy suite after the final reviewer-declaration clarification. These cases overlap the 44-case root suite; counts are not added. No runtime/test/guard change or creative acceptance is inferred."
+}

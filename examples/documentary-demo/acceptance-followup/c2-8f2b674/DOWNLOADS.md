@@ -1,10 +1,22 @@
 # Current C2 downloads
 
-These are the 38 successfully saved deliverables for source `8f2b674`. Each link names a real retained file; the metadata was checked again after the execution workspace disconnected. Access follows the owning ChatGPT account. Public GitHub readers do not automatically gain access to these files.
+All **41 deliverables** below are saved files: the original 38 production files and three completed recovery/review archives. Links follow the owning account's access; publishing a link on GitHub does not make a private file public.
 
-Northvale and Voltcrate each have an MP4, an editable project, two independent audio ZIPs, the complete native-review PNG set in bounded ZIP parts, an export index, a brand board, three thumbnail concepts, a 4:5 flyer and three separately saved native frames. The shared comparison contains seven matching film moments. ZIP parts are independent archives, not byte-split ZIP fragments; extract all parts into the same destination while preserving their directory layout.
+## Completed playback and evidence packages
 
-The supplemental playback-review ZIPs and full reviewer-note publication were not completed before the workspace disconnected. These links do not claim to provide those unfinished packages. The [render report](README.md) records that limit and the remaining full-film review.
+Each playback ZIP contains its exact finished movie, a local review page, script/source record, brand board, preserved original packet inputs, newly performed native observations, current gate, independent audio evidence and current handoff. The shared evidence ZIP contains the complete reviewer trails, original-pixel diagnostics, full test receipts and recovery code. Every archive was sealed and every member read back for hash/size/CRC verification. **Final creative acceptance remains open:** complete normal-speed viewing and audible listening still need actual review.
+
+| Brand | File | Bytes |
+| --- | --- | ---: |
+| northvale | [northvale-review-packet-final.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-756c5cff77c48191b0755cf82bf2c7da_fab16917a1e881918218253bdf7fb8cf&account_id=personal) | 87,469,729 |
+| voltcrate | [voltcrate-review-packet-final.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-aa0c204c905481918f9788ac08413751_fab16917a1e881918218253bdf7fb8cf&account_id=personal) | 205,895,969 |
+| shared | [documentary-c2-recovery-evidence.zip](https://chatgpt.com/library?file_id=libfile_fde3_f-74ed8d2ee2ec8191a61a3e0771cb7c7d_fab16917a1e881918218253bdf7fb8cf&account_id=personal) | 12,636,266 |
+
+See [the recovery record](../../../../validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md) for exact provenance, tests, loss disclosures and the nine-category rubric. Open `RECOVERY_HANDOFF.md` inside each extracted playback folder to complete the review.
+
+## Original production deliverables
+
+Northvale and Voltcrate each have an MP4, editable project, two audio ZIPs, all selected native PNGs in independent bounded archive parts, an export index, brand board, three thumbnail concepts, a 4:5 flyer and three native gallery frames. The shared comparison shows seven matching moments. Archive parts are independent ZIPs; extract all parts while preserving their directory layout. The portable exports are audit/editing assets and intentionally omit reproducible render/sequence caches; they are not presented as resumable producer directories.
 
 | Brand | File | Bytes |
 | --- | --- | ---: |
@@ -47,4 +59,4 @@ The supplemental playback-review ZIPs and full reviewer-note publication were no
 | voltcrate | [thumbnail-success-hides.png](https://chatgpt.com/library?file_id=libfile_fde3_f-89784708ff3c8191a17f3ea1be571756_fab16917a1e881918218253bdf7fb8cf&account_id=personal) | 1,801,543 |
 | voltcrate | [voltcrate-brand-board.png](https://chatgpt.com/library?file_id=libfile_fde3_f-22f689cd1a348191acb8b51b9675b6ff_fab16917a1e881918218253bdf7fb8cf&account_id=personal) | 4,374,088 |
 
-The [machine-readable catalogue](downloads.json) records the exact file identifiers and sizes. The per-brand export indexes retain exporter hashes and archive membership. No previous film's score or review transfers to these files.
+The [machine-readable catalogue](downloads.json) retains every identifier and size, with SHA-256s and complete verification receipts for the three new archives. Per-brand original export indexes retain original exporter hashes and archive membership. No previous movie's creative approval transfers to these files.
