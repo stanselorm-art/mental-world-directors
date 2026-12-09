@@ -11,10 +11,10 @@ import os
 from pathlib import Path
 import re
 import shutil
-import subprocess
 import tempfile
 
 from asset_manifest import confined_file, file_sha256
+from brand_engine import BrandEngineError, run as run_brand_engine, runtime_provenance
 from compositor.finishing import resolved_settings, numeric_grade
 from look_profile import (CRAFT, FONT_ROLES, NEUTRAL_PALETTE, PALETTE_ROLES,
     ProfileError, color_rgb, contrast_ratio, leaves, read_json, repair_style,
@@ -109,12 +109,9 @@ def _mapped_style(archetypes, worlds):
 def _run_engine(descriptor):
     payload = {key: deepcopy(value) for key, value in descriptor.items() if key in ENGINE_KEYS}
     try:
-        result = subprocess.run(["node", str(ENGINE), "-"], input=_json_bytes(payload), capture_output=True, timeout=30, check=False)
-    except (OSError, subprocess.TimeoutExpired) as exc:
-        raise ProfileError("The unchanged local brand engine needs the already-installed Node runtime") from exc
-    if result.returncode:
-        raise ProfileError("Brand engine rejected the confirmed descriptor: " + result.stderr.decode("utf-8", errors="replace").strip())
-    data = strict_json_loads(result.stdout)
+        data = run_brand_engine(payload)
+    except BrandEngineError as exc:
+        raise ProfileError("Brand engine rejected the confirmed descriptor: " + str(exc)) from exc
     if data.get("status") != "ok":
         raise ProfileError("The exact ordered brand-engine preset is unavailable; confirm a supported descriptor instead of inventing colours")
     return data, payload
@@ -412,7 +409,7 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
         if source.get("confirmed") is not True:
             raise ProfileError("Brand descriptor is unconfirmed. Confirm the ordered archetypes, world and journey, or supply a kit; real-company branding is never inferred from its name")
         engine, engine_input = _run_engine(source)
-        profile["source_resolution"].update(method="confirmed_brand_engine", descriptor_confirmed=True, notice="User-confirmed descriptor evaluated by unchanged local Node brand engine")
+        profile["source_resolution"].update(method="confirmed_brand_engine", descriptor_confirmed=True, notice="User-confirmed descriptor evaluated by the Python port of the unchanged local brand engine; verified source tables and ordered matching rules")
     if source is not None:
         if not isinstance(source.get("name"), str) or not source["name"].strip():
             raise ProfileError("A supplied brand needs an explicit nonempty name")
@@ -424,7 +421,7 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
         if engine is not None:
             palette = _engine_palette(engine)
             profile["palette"].update(palette)
-            _record_origins(origins, "palette", palette, "brand_engine", "scripts/brand_engine_cli.cjs", "Exact unchanged engine result; black/white assigned to base and readable ink roles")
+            _record_origins(origins, "palette", palette, "brand_engine", "scripts/brand_engine.py", "Python evaluation of the unchanged engine data and arithmetic; black/white assigned to base and readable ink roles")
         if brand["archetypes"] or brand["worlds"]:
             mapped = _mapped_style(brand["archetypes"], brand["worlds"])
             for section, values in mapped.items():
@@ -523,6 +520,9 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
             profile["source_resolution"]["engine_input"] = font_engine_input
             profile["source_resolution"]["engine_sha256"] = file_sha256(ENGINE)
             profile["source_resolution"]["engine_core_sha256"] = file_sha256(ENGINE.with_name("brand_engine.cjs"))
+            runtime = runtime_provenance()
+            profile["source_resolution"]["engine_implementation"] = runtime
+            _snapshot(profile, stage, asset_dir, "brand-engine-runtime", runtime)
         _generate_profile_grade(profile, stage, asset_dir, grade_options)
         for override in profile["overrides"]:
             target = profile if not override["pointer"].startswith("/grade_options") else {"grade_options": profile["grade"]["options"]}

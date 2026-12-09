@@ -31,7 +31,7 @@ A profile cannot prove these temporal and perceptual requirements by declaring t
 The builder uses this order:
 
 1. **Supplied brand kit.** Its palette, fonts, original vector logo and explicitly supplied style settings win. Missing values receive a recorded engine-derived choice or neutral default. A second descriptor never silently overrides a supplied kit. Keep the original source snapshot and every original hex even when a readable text-role tint is needed.
-2. **Confirmed description.** Agree on the few decisions that materially change the look: normally ordered archetypes, world and journey. Set `confirmed: true` only after that confirmation. The builder runs the existing `brand_engine_cli.cjs` through the installed local Node runtime. It preserves that engine's exact palette arithmetic, ordered preset semantics, font classifications and source data. An unavailable exact preset stops the build; it does not manufacture a nearby hue.
+2. **Confirmed description.** Agree on the few decisions that materially change the look: normally ordered archetypes, world and journey. Set `confirmed: true` only after that confirmation. The builder runs `scripts/brand_engine.py`, a Python standard-library evaluator of the unchanged `brand_engine_cli.cjs` JSON contract. It reads the original embedded JSON tables from `brand_engine.cjs` and preserves its ordered preset semantics, hue/world/journey arithmetic, font classifications, ranking and aesthetic evidence. An unavailable exact preset stops the build; it does not manufacture a nearby hue.
 3. **Real company without supplied brand files.** A name is not a kit. Obtain public-facing facts from the user or confirm them, and request official marks with rights. The builder refuses an unconfirmed descriptor. It does not recreate a real logo, choose a remembered font or present guessed brand values as official.
 4. **No brand requested.** Build the explicitly labelled **Documentary Grade default**. Its neutral palette and locally licensed OFL fonts are defaults, not facts about a company.
 
@@ -41,7 +41,19 @@ The two included fictional demonstration kits identify Northvale and Voltcrate a
 
 ## 3. Inputs and commands
 
-Run from the repository root. Python needs the existing Pillow and NumPy environment. Node is needed when a confirmed descriptor or a supplied kit's missing palette/font roles require the existing brand engine. No step installs software or fetches fonts or assets.
+Run from the repository root. Profile/grade/board production needs the existing Python, Pillow and NumPy environment. Brand calculation itself uses only the Python standard library; confirmed descriptors and a supplied kit's missing palette/font roles work without Node. The original JavaScript CLI remains available for reference and parity checks when Node is already installed. No step installs software or fetches fonts or assets.
+
+The Python evaluator verifies SHA-256 hashes of the original JavaScript engine and CLI, creative lenses, aesthetic index and `brand_engine_collation.json` before calculation. The latter records the fixed catalogue's actual English locale sort orders from the reference Node engine; Python does not approximate ICU ordering. A changed or missing source stops evaluation until the port, ordering record and parity tests are deliberately updated. Integer RGB/HEX values and all selected records/orders are compared exactly; binary64 colour metadata is compared at an absolute tolerance of `1e-10`, not as serialized floating-point bytes.
+
+Every engine-dependent profile retains the reference `engine_sha256` and `engine_core_sha256`, adds `engine_implementation` with the actual Python implementation/source hashes, and bundles the same record in a hashed `brand-engine-runtime` snapshot. This distinguishes the runtime used from the unchanged source reference. A complete supplied palette and complete supplied fonts still need no engine query; the neutral route remains explicitly labelled.
+
+For a standalone JSON query without Node:
+
+```bash
+python skills/direct-mental-world-motion/scripts/brand_engine.py --input confirmed-brand.json
+```
+
+`tests/test_brand_engine_python.py` checks the real installed Node engine across all 1,728 ordered selections (1,464 exact presets and 264 unavailable orders), 360 custom hue rotations, all 1,951 font confirmations, all 25 supported world subsets and 300 aesthetic focus records, plus complete CLI descriptors and invalid inputs. Its independent Node-free tests remove Node from `PATH`, build real profiles/grade/assets, render a brand board, and preserve the unavailable-preset failure. The Python API covers the JSON CLI contract; browser-only Pantone, nearest-colour and compact-prompt helpers remain in JavaScript.
 
 ```bash
 python skills/direct-mental-world-motion/scripts/build_look_profile.py \

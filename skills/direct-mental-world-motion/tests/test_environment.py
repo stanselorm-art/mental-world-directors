@@ -38,7 +38,8 @@ class EnvironmentTests(unittest.TestCase):
         tools, modules, remotion = capabilities()
         tier, caps, _ = detector.select_tier(tools, modules, remotion)
         self.assertEqual(tier, "B")
-        self.assertFalse(caps["brand_engine_recalculation"])
+        self.assertTrue(caps["brand_engine_recalculation"])
+        self.assertTrue(caps["python_brand_engine"])
         self.assertTrue(caps["pcm_wav_probe"])
 
     def test_node_alone_does_not_promote_tier(self):
@@ -185,7 +186,17 @@ class EnvironmentTests(unittest.TestCase):
         node_call = [call for call in resolve.call_args_list if call.args[0] == "node"][0]
         self.assertEqual(node_call.args[1], "/native/node")
         self.assertNotIn("NODE_PATH", node_call.kwargs["environ"])
-        self.assertTrue(any("recalculation" in item for item in result["warnings"]))
+        self.assertFalse(any("recalculation is unavailable" in item for item in result["warnings"]))
+        self.assertTrue(result["brand_engine"]["available"])
+
+    def test_invalid_python_sources_and_absent_node_do_not_claim_brand_resolution(self):
+        tools, modules, remotion = capabilities()
+        tier, caps, _ = detector.select_tier(
+            tools, modules, remotion,
+            brand_engine={"available": False, "error": "source mismatch"})
+        self.assertEqual(tier, "B")
+        self.assertFalse(caps["python_brand_engine"])
+        self.assertFalse(caps["brand_engine_recalculation"])
 
     def test_invalid_explicit_tool_path_is_reported_as_json_error(self):
         with tempfile.TemporaryDirectory() as directory:

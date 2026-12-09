@@ -278,14 +278,28 @@ def resource_limits(environ: Mapping[str, str], time_limit: float | None = None)
             "note": "Null means unknown or unlimited. CPU limits are not wall-clock limits; no host runtime budget is guessed."}
 
 
-def select_tier(tools: dict, modules: dict, remotion: dict) -> tuple[str, dict, list[str]]:
+def brand_engine_status() -> dict:
+    """Verify the bundled Python resolver and its exact local catalogue bytes."""
+    try:
+        from brand_engine import runtime_provenance
+        sources = runtime_provenance()
+        return {"available": True, "runtime": "python", "source_verification": sources,
+                "error": None}
+    except (ImportError, OSError, ValueError) as exc:
+        return {"available": False, "runtime": "python", "source_verification": None,
+                "error": str(exc)}
+
+
+def select_tier(tools: dict, modules: dict, remotion: dict, *, brand_engine: dict | None = None) -> tuple[str, dict, list[str]]:
     compositor = all(modules[name]["available"] for name in ("pillow", "numpy"))
     blender = tools["blender"]
     modern_blender = bool(blender["available"] and blender["version_tuple"] and tuple(blender["version_tuple"]) >= (4, 2, 0))
+    brand_engine = brand_engine_status() if brand_engine is None else brand_engine
     capabilities = {"python_compositor": compositor, "blender_3d": modern_blender,
                     "remotion_render": remotion["available"], "video_encoding": tools["ffmpeg"]["available"],
                     "ffprobe": tools["ffprobe"]["available"], "pcm_wav_probe": True,
-                    "brand_engine_recalculation": tools["node"]["available"],
+                    "python_brand_engine": brand_engine["available"],
+                    "brand_engine_recalculation": brand_engine["available"] or tools["node"]["available"],
                     "png_styleboard": modules["pillow"]["available"]}
     if tools["ffmpeg"]["available"] and ((modern_blender and compositor) or remotion["available"]):
         tier, reasons = "A", ["FFmpeg and a Studio picture path are present locally."]
@@ -322,10 +336,11 @@ def detect_environment(*, project_dir: Path | str = Path.cwd(), ffmpeg: str | No
     modules = {"pillow": module_status("PIL.Image"), "numpy": module_status("numpy")}
     remotion = inspect_remotion(tools["node"], project, browser, env, system)
     resources = resource_limits(env, time_limit)
-    tier, capabilities, reasons = select_tier(tools, modules, remotion)
+    brand_engine = brand_engine_status()
+    tier, capabilities, reasons = select_tier(tools, modules, remotion, brand_engine=brand_engine)
     warnings = []
     if not capabilities["brand_engine_recalculation"]:
-        warnings.append("Node is unavailable: brand-engine recalculation cannot run here. Use a previously confirmed brand result or run the unchanged engine on a machine with Node; do not invent its output.")
+        warnings.append("Brand-engine recalculation is unavailable: the bundled Python source verification failed and Node is absent. Preserve confirmed identity and report the source error; do not invent its output.")
     if not capabilities["ffprobe"]:
         warnings.append("ffprobe is unavailable. PCM WAV probing uses Python wave; other formats require the FFmpeg fallback, with its method and precision recorded.")
     if tools["blender"]["available"] and not capabilities["blender_3d"]:
@@ -343,6 +358,7 @@ def detect_environment(*, project_dir: Path | str = Path.cwd(), ffmpeg: str | No
             "python": {"version": platform.python_version(), "executable": sys.executable, "implementation": platform.python_implementation()},
             "platform": {"system": system, "machine": platform.machine()},
             "modules": modules, "tools": tools, "remotion": remotion, "resources": resources,
+            "brand_engine": brand_engine,
             "capabilities": capabilities,
             "render_defaults": {"width": width, "height": height, "fps": 30, "max_pass_seconds": 60,
                                 "max_pass_frames": 1800, "frames_per_chunk": chunk, "preview_scale": 0.25,
