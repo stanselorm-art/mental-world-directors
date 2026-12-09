@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Validate a local look profile, or write a complete repaired copy with evidence."""
+# Optional era/style repair follows Paul Dantas (2026), MIT, pinned at
+# c2c32f4f26680fad736008cfea066403c24473c7, skills/documentary-collage-motion/
+# references/02-colors-and-looks.md and scripts/style_grade.py.
+# Full notice: third_party/documentary-collage-motion/LICENSE; SOURCE_NOTES.md.
 from __future__ import annotations
 
 import argparse
@@ -9,7 +13,7 @@ from pathlib import Path
 import tempfile
 
 from asset_manifest import confined_file, file_sha256
-from look_profile import ProfileError, read_json, repair_style, schema_errors, validate_profile
+from look_profile import ProfileError, read_json, repair_style, schema_errors, validate_profile, look_variants
 
 
 def repair_profile(path, output, *, overwrite=False):
@@ -21,7 +25,7 @@ def repair_profile(path, output, *, overwrite=False):
     is explicitly requested with overwrite=True.
     """
     from build_look_profile import (_bundle_record, _finish_origins,
-        _generate_profile_grade, _json_bytes, _publish, _snapshot)
+        _generate_all_profile_grades, _json_bytes, _publish, _snapshot)
     path, output = Path(path).resolve(), Path(output).absolute()
     if output.suffix.lower() != ".json":
         raise ProfileError("Repaired output must be a JSON file")
@@ -37,10 +41,12 @@ def repair_profile(path, output, *, overwrite=False):
     basic = validate_profile(profile, path.parent, check_files=False)
     if basic["errors"]:
         raise ProfileError("Profile has issues beyond automatic style repairs:\n" + "\n".join(basic["errors"]))
-    for field in ("lut", "preview", "report"):
-        source = confined_file(path.parent, original["grade"][field + "_path"], "original grade " + field)
-        if file_sha256(source) != original["grade"][field + "_sha256"]:
-            raise ProfileError("Cannot repair a profile whose grade assets changed; restore or rebuild from the source kit")
+    grade_variants = list(look_variants(original)) if original.get("look_preset") == "era_split" else [("", None, original)]
+    for prefix, _, variant in grade_variants:
+        for field in ("lut", "preview", "report"):
+            source = confined_file(path.parent, variant["grade"][field + "_path"], "original grade " + field)
+            if file_sha256(source) != variant["grade"][field + "_sha256"]:
+                raise ProfileError(f"Cannot repair a profile whose grade assets changed ({prefix or '/'}); restore or rebuild from the source kit")
     output.parent.mkdir(parents=True, exist_ok=True)
     asset_dir = output.stem + ".assets"
     with tempfile.TemporaryDirectory(prefix=".look-repair-", dir=output.parent) as temporary:
@@ -60,11 +66,11 @@ def repair_profile(path, output, *, overwrite=False):
             profile["source_resolution"]["snapshots"].append({"kind": record.get("kind", "retained source"), "path": target.relative_to(stage).as_posix(), "sha256": file_sha256(target)})
         _snapshot(profile, stage, asset_dir, "profile-before-repair", original)
         profile["source_resolution"]["repair"] = {"previous_profile_sha256": file_sha256(path), "changes": len(changes), "reason": "Explicit validator repair: readable role tints and fixed craft amount bounds; original brand colours retained"}
-        _generate_profile_grade(profile, stage, asset_dir, original["grade"]["options"])
+        _generate_all_profile_grades(profile, stage, asset_dir, original["grade"]["options"])
         # Rebuild provenance only for new generated evidence; retain all source
         # decisions and explicit repair explanations for actual style values.
         old_origins = deepcopy(profile["provenance"])
-        profile["provenance"] = {p: r for p, r in old_origins.items() if not p.startswith("/grade/") and not p.startswith("/finishing/grade/")}
+        profile["provenance"] = {p: r for p, r in old_origins.items() if not p.startswith("/grade/") and not p.startswith("/finishing/grade/") and not (p.startswith("/era_split/chapters/") and "/grade/" in p)}
         _finish_origins(profile, profile["provenance"])
         report = validate_profile(profile, stage)
         if not report["passed"]:

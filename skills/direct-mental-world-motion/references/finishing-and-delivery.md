@@ -136,3 +136,32 @@ Report technical verification separately from artistic judgement. The utility
 leaves `quality_pass` unset and playback/listening unverified. Complete the nine
 rubric categories only from actual review; fix or disclose weaknesses. Retain
 all stems, profile, exact captions, ledgers, sources and notices with the project.
+
+## 7. Preserve authored collage cadence
+
+An optional `smooth`, `posterize_10` or `posterize_12` cadence comes from the
+validated look profile. The native compositor samples continuous movement with
+the fixed shutter, applies the complete finishing stack, and then retains the
+finished picture according to the rational update map. The encoder must preserve
+that master-frame map. It must not use a frame-rate conversion to approximate a
+hold or move the audio to a different clock.
+
+Every cut updates, including one that falls between the cadence's usual ticks.
+The configured phase restarts at that cut. Inspect a decoded window on both sides
+of each boundary: a reported mean effective FPS cannot reveal a late cut. Grain
+must be held with the image, and digit values are discrete at updates. For a
+torn-paper execution the snapshot is the actual last delivered finished image,
+not a newly rendered unheld source frame.
+
+Retain exact integer frames/rational FPS in contracts. Round required decimal
+cut metadata downward (`20/30` becomes `0.6666` at four decimal places); do not
+reconstruct the native cut from the decimal string. `audit_motion.py` supplies
+decoded cadence/phase evidence when the collage review tools are available.
+Until the audit and visual review are complete, a valid profile alone establishes
+neither phase correctness nor artistic acceptance.
+
+This cadence adaptation follows the material/clock lessons in
+`99phx/documentary-collage-motion` reference 02 and `style_grade.py`, pinned to
+`c2c32f4f26680fad736008cfea066403c24473c7`. The code and this guidance use the
+project's own rational frame contract; retain the upstream MIT notice in
+`third_party/documentary-collage-motion/LICENSE`.

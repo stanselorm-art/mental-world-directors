@@ -3,6 +3,8 @@
 
 Prompt/cutout concepts adapted from 99phx/documentary-collage-motion,
 skills/documentary-collage-motion/references/06-assets-and-prompts.md,
+with opt-in source pregrading informed by references/02-colors-and-looks.md
+and scripts/style_grade.py in the same upstream skill,
 commit c2c32f4f26680fad736008cfea066403c24473c7, Paul Dantas (2026), MIT.
 Notice: third_party/documentary-collage-motion/LICENSE. Original implementation.
 
@@ -159,8 +161,21 @@ def _profile(value):
         profile = load_profile(runtime["profile_path"])
         if runtime.get("sha256") != profile["_runtime"]["sha256"]:
             raise ValueError("The loaded look profile changed")
+        if value.get("_active_chapter") is not None:
+            from compositor.collage_looks import profile_for_chapter
+            return profile_for_chapter(profile, value["_active_chapter"])
         return profile
     return load_profile(value)
+
+
+def _asset_profile(profile, chapter):
+    if profile.get("look_preset") == "era_split" or profile.get("_active_chapter") is not None:
+        from compositor.collage_looks import profile_for_chapter
+        if chapter is None and profile.get("_active_chapter") is not None: return profile
+        return profile_for_chapter({**profile,"look_preset":"era_split"}, chapter)
+    if chapter is not None and profile.get("_active_chapter") != chapter:
+        raise ValueError("The asset chapter does not match its actual look profile")
+    return profile
 
 
 def _dimensions(size, aspect):
@@ -556,7 +571,8 @@ class ImageSession:
             outputs.add(output); row["out_path"]=str(output.relative_to(self.root))
             request=self._request(row["purpose"],row["prompt"],row["aspect"],row["size"],row.get("cutout_ready",False),profile,output,
                                   asset_id=ident,shot_id=row["shot_id"],template=row.get("template"),subject_kind=row.get("subject_kind","illustrative"),subject_type=row.get("subject_type","object"),
-                                  reuse_approved=row.get("reuse_approved",False),input_images=row.get("input_images"))
+                                  reuse_approved=row.get("reuse_approved",False),input_images=row.get("input_images"),
+                                  look_chapter=row.get("look_chapter"),pregrade_policy=row.get("pregrade_policy","error"),pregrade_reason=row.get("pregrade_reason"))
             row.update(status="planned",request=request,attempts=[],result=None,chosen_provider=self._candidate_order(request,row.get("supplied"),row.get("web"))[0]["id"])
             prepared.append(row)
         contract={"rows":rows,"look_profile_sha256":profile["_runtime"]["sha256"],"project_use":self.project_use,"generation_enabled":self.generation_enabled}
@@ -583,16 +599,25 @@ class ImageSession:
         self._save_plan(plan)
 
     def _request(self,purpose,prompt,aspect,size,cutout_ready,look_profile,out_path,*,asset_id,shot_id=None,template=None,
-                 subject_kind="illustrative",subject_type="object",reuse_approved=False,input_images=None):
+                 subject_kind="illustrative",subject_type="object",reuse_approved=False,input_images=None,
+                 look_chapter=None,pregrade_policy="error",pregrade_reason=None):
         if type(cutout_ready) is not bool or subject_type not in {"object","person","place","event","document","texture","logo"}:
             raise ValueError("Use a boolean cutout flag and a supported subject type")
         if input_images and not reuse_approved: raise ValueError("Generated-image reuse requires explicit user approval")
-        built=build_prompt(purpose,prompt,aspect,size,cutout_ready,look_profile,template=template,subject_kind=subject_kind,subject_type=subject_type)
+        profile=_asset_profile(look_profile,look_chapter)
+        built=build_prompt(purpose,prompt,aspect,size,cutout_ready,profile,template=template,subject_kind=subject_kind,subject_type=subject_type)
         record={"schema":REQUEST_SCHEMA,"asset_id":_id(asset_id),"shot_id":shot_id,"purpose":purpose,"subject_prompt":prompt,
                 "aspect":str(aspect),"size":list(_dimensions(size,aspect)),"cutout_ready":cutout_ready,
                 "subject_kind":subject_kind,"subject_type":subject_type,"template":built["template"],"prompt_used":built["prompt"],
                 "look_profile_sha256":built["look_profile_sha256"],"generation_permitted":built["generation_permitted"],
                 "out_path":str(self._owned(out_path)),"input_images":[_file(p) for p in (input_images or [])],"reuse_approved":bool(reuse_approved)}
+        if profile.get("look_preset"):
+            from compositor.collage_looks import grade_identity
+            if pregrade_policy not in {"error","preserve_existing"}:
+                raise ValueError("Unknown asset pregrade policy")
+            if pregrade_policy=="preserve_existing":_text(pregrade_reason,"explicit existing-treatment reason")
+            record.update(look_preset=profile["look_preset"],look_chapter=profile.get("_active_chapter"),
+                          grade_identity=grade_identity(profile),pregrade_policy=pregrade_policy,pregrade_reason=pregrade_reason)
         record["request_sha256"]=_digest(record);return record
 
     def _candidate_order(self,request,supplied,web):
@@ -642,26 +667,44 @@ class ImageSession:
         original_size=list(im.size)
         source_is_cutout=im.getchannel("A").getextrema()[0] < 255
         edits=["profile pregrade"]
+        preparation=None
+        if profile.get("look_preset"):
+            from compositor.collage_looks import pregrade_asset, stamp_pregrade, grade_identity, PRE_GRADE_MARKER
+            if request.get("grade_identity")!=grade_identity(profile) or request.get("look_chapter")!=profile.get("_active_chapter"):
+                raise ValueError("The image request is bound to a different actual grade/chapter")
+            im,preparation=pregrade_asset(im,profile,preserve_neutral_key=request["cutout_ready"],
+                                         existing=request.get("pregrade_policy","error"),reason=request.get("pregrade_reason"))
         # Fit within the requested plate; preserve the entire subject, with alpha
         # outside it. Never crop a hand/head or fabricate missing source pixels.
         if im.size!=tuple(request["size"]):
             edits.append("fit entire source inside requested plate with transparent padding")
             im=ImageOps.contain(im,tuple(request["size"]),Image.Resampling.LANCZOS)
-            fitted=Image.new("RGBA",tuple(request["size"]),(0,0,0,0));fitted.alpha_composite(im,((fitted.width-im.width)//2,(fitted.height-im.height)//2));im=fitted
+            fitted=Image.new("RGBA",tuple(request["size"]),(0,0,0,0));fitted.alpha_composite(im,((fitted.width-im.width)//2,(fitted.height-im.height)//2))
+            if preparation is not None:fitted.info.update(im.info)
+            im=fitted
         array=np.asarray(im).copy();rgb=array[...,:3]/255.0
         grade=profile["grade"]["parameters"]
-        corrected=rgb*.82+numeric_grade(rgb,grade)*.18
-        if request["cutout_ready"]:
-            neutral=np.max(np.abs(array[...,:3].astype(np.int16)-128),axis=-1)<=1
-            corrected[neutral]=rgb[neutral]
-        array[...,:3]=np.clip(np.rint(corrected*255),0,255).astype(np.uint8)
+        if preparation is None:
+            corrected=rgb*.82+numeric_grade(rgb,grade)*.18
+            if request["cutout_ready"]:
+                neutral=np.max(np.abs(array[...,:3].astype(np.int16)-128),axis=-1)<=1
+                corrected[neutral]=rgb[neutral]
+            array[...,:3]=np.clip(np.rint(corrected*255),0,255).astype(np.uint8)
+        else:
+            im,preparation=stamp_pregrade(im,preparation,operation="fit entire prepared source with transparent padding" if original_size!=list(im.size) else None)
         output=self._owned(request["out_path"])
         if output.suffix.lower()!=".png":raise ValueError("Derived image outputs use lossless .png")
         if output.exists():raise ValueError("Refusing to replace an unrecorded derived image")
         output.parent.mkdir(parents=True,exist_ok=True)
         temporary=output.with_name("."+output.name+".pending")
         try:
-            Image.fromarray(array,"RGBA").save(temporary,format="PNG");os.replace(temporary,output)
+            if preparation is None:
+                Image.fromarray(array,"RGBA").save(temporary,format="PNG")
+            else:
+                from PIL.PngImagePlugin import PngInfo
+                metadata=PngInfo();metadata.add_text(PRE_GRADE_MARKER,im.info[PRE_GRADE_MARKER])
+                im.save(temporary,format="PNG",pnginfo=metadata)
+            os.replace(temporary,output)
         finally:temporary.unlink(missing_ok=True)
         _verify(raw)
         if _file(profile["_runtime"]["profile_path"])["sha256"]!=request["look_profile_sha256"]:raise ValueError("Profile changed while preparing an image")
@@ -672,7 +715,7 @@ class ImageSession:
              "search_query":request["subject_prompt"] if provider["kind"]=="web" else None,
              "acquired_at":result.get("generated_at",_now()),"registered_at":_now(),"seed":result.get("seed"),"cutout_requested":request["cutout_ready"],
              "is_cutout":source_is_cutout,"original":raw,"original_dimensions":original_size,"output":_file(output),
-             "look_profile_sha256":request["look_profile_sha256"],"pregrade":{"blend":.18,"parameters":grade,"neutral_key_background_protected":request["cutout_ready"],"master_grade_still_required":True},
+             "look_profile_sha256":request["look_profile_sha256"],"pregrade":preparation if preparation is not None else {"blend":.18,"parameters":grade,"neutral_key_background_protected":request["cutout_ready"],"master_grade_still_required":True},
              "rights":rights,"edits":edits,"intended_use":"collage in the recorded project","disclosure":disclosure,"on_screen_label_required":request["subject_kind"]=="real" and provider["kind"] in {"host","connector","local_model","procedural"},
              "interpretation":result.get("interpretation"),"attempts":deepcopy(attempts),"substitution_reasons":[a["reason"] for a in attempts if a.get("status") in {"refused","unavailable","paid_confirmation_missing","generation_disallowed"}],
              "gate1":"unreviewed","notice":NOTICE}
@@ -697,10 +740,11 @@ class ImageSession:
 
     def request_image(self,purpose,prompt,aspect,size,cutout_ready,look_profile,out_path,*,asset_id=None,shot_id=None,template=None,
                       subject_kind="illustrative",subject_type="object",supplied=None,web=None,reuse_approved=False,input_images=None,
-                      refused_providers=None):
-        profile=_profile(look_profile)
+                      refused_providers=None,look_chapter=None,pregrade_policy="error",pregrade_reason=None):
+        profile=_asset_profile(_profile(look_profile),look_chapter)
         request=self._request(purpose,prompt,aspect,size,cutout_ready,profile,out_path,asset_id=asset_id or Path(out_path).stem,
-                              shot_id=shot_id,template=template,subject_kind=subject_kind,subject_type=subject_type,reuse_approved=reuse_approved,input_images=input_images)
+                              shot_id=shot_id,template=template,subject_kind=subject_kind,subject_type=subject_type,reuse_approved=reuse_approved,input_images=input_images,
+                              look_chapter=profile.get("_active_chapter"),pregrade_policy=pregrade_policy,pregrade_reason=pregrade_reason)
         stored=self._stored(request["asset_id"],request["request_sha256"])
         if stored:return stored
         attempts=[];refused_providers=refused_providers or {}
@@ -756,7 +800,8 @@ class ImageSession:
             if row["status"]=="awaiting_external_result":continue
             result=self.request_image(row["purpose"],row["prompt"],row["aspect"],row["size"],row.get("cutout_ready",False),profile,self.root/row["out_path"],
                 asset_id=row["id"],shot_id=row["shot_id"],template=row.get("template"),subject_kind=row.get("subject_kind","illustrative"),subject_type=row.get("subject_type","object"),
-                supplied=row.get("supplied"),web=row.get("web"),input_images=row.get("input_images"),reuse_approved=row.get("reuse_approved",False),refused_providers=row.get("refused_providers"))
+                supplied=row.get("supplied"),web=row.get("web"),input_images=row.get("input_images"),reuse_approved=row.get("reuse_approved",False),refused_providers=row.get("refused_providers"),
+                look_chapter=row.get("look_chapter"),pregrade_policy=row.get("pregrade_policy","error"),pregrade_reason=row.get("pregrade_reason"))
             row.update(status=result["status"],result=result,attempts=result.get("attempts",result.get("provenance",{}).get("attempts",[])))
             plan["status"]="in_progress";self._save_plan(plan)
         plan["status"]="complete" if all(r["status"]=="done" for r in plan["images"]) else "awaiting_external_result"
@@ -785,6 +830,7 @@ class ImageSession:
             return self.run_plan(look_profile=profile)
         if pending["provider"]["kind"] in {"host","connector","local_model"} and result.get("prompt_used")!=request["prompt_used"]:
             raise ValueError("Result prompt differs from the actual requested prompt")
+        profile=_asset_profile(profile,request.get("look_chapter"))
         completed=self._finish(request,pending["provider"],result,profile,[*pending["attempts"],{"provider":pending["provider"]["id"],"status":"produced","at":_now(),"route":"explicit_host_handoff"}])
         _json(self.root/"handoffs"/(ident+".result.json"),{**result,"accepted_output":completed["provenance"]["output"]})
         if self.plan_path.exists():

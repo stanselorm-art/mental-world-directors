@@ -5,6 +5,11 @@ An animated counter/route reaches its final value at ``end_frame - 1``.
 SVG routes support M/L/H/V/C/Q/Z, including relative forms; GeoJSON supports
 LineString and MultiLineString. Unsupported geometry fails explicitly.
 """
+# Discrete numeral clock adapts the no-smeared-digit recipe from
+# 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
+# skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md.
+# Copyright (c) 2026 Paul Dantas. MIT; retained notice:
+# third_party/documentary-collage-motion/LICENSE. Numeric drawing is local code.
 from __future__ import annotations
 
 from decimal import Decimal, ROUND_HALF_UP
@@ -188,7 +193,15 @@ def _logo_panel(canvas,spec,box,u,seed):
     return {**evidence,"panel_box":[x,y,w,h],"mark_box":[x+mark_x,y+mark_y,mark.width,mark.height],"opacity":u}
 
 
-def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None):
+def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None,data_frame=None):
+    """Draw a plane with an optional discrete information clock.
+
+    ``data_frame`` is an integer retained update tick for numerals/odometer
+    data. It never changes the separately sampled card or camera transform.
+    Omitting it preserves the existing smooth/legacy raster evaluation.
+    """
+    if data_frame is not None and (type(data_frame) is not int or data_frame < 0):
+        raise ValueError("Component data_frame must be a nonnegative integer update tick")
     if look_profile is not None:
         spec=skin_component(spec,profile_from(look_profile,asset_root))
     frame=finite(frame,"frame");fps=finite(fps,"fps",positive=True)
@@ -245,7 +258,7 @@ def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None):
         # Retain the profile's count curve, but evaluate its displayed value
         # at this output frame's centre. The card/camera still move at every
         # fractional geometry sample; legacy nonprofile scenes stay unchanged.
-        numeral_frame=word_cue_clock(spec,frame)
+        numeral_frame=word_cue_clock(spec,frame) if data_frame is None else data_frame
         numeral_progress=progress(spec,numeral_frame,fps)
         value=start+(end-start)*numeral_progress
         visible=str(spec.get("prefix",""))+number_text(value,spec)+str(spec.get("suffix",""))
@@ -254,6 +267,8 @@ def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None):
         if spec.get("_profile_bound"): draw.line((p,p,w-p,p),fill=accent,width=line_width)
         canvas.info.update(value=value,display_text=visible,numeral_frame=numeral_frame,
                            numeral_progress=numeral_progress)
+        if data_frame is not None:
+            canvas.info["discrete_data_frame"]=data_frame
     elif kind=="map_route":
         title_h=label_h+8 if spec.get("title") else 0
         if title_h: text(spec["title"],(p,p,inner_w,label_h),size=label)

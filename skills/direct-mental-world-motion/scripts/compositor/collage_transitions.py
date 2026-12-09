@@ -16,6 +16,7 @@ from __future__ import annotations
 from copy import deepcopy
 from fractions import Fraction
 import hashlib
+import json
 import math
 
 import numpy as np
@@ -107,10 +108,11 @@ def layer_world(renderer, shot, layer_id, frame):
     return renderer.shot(shot, frame, only_layer=layer_id, transparent=True)
 
 
-def _colour(renderer, role):
-    if renderer.profile is not None:
-        if role not in renderer.profile["palette"]: raise ValueError(f"Unknown palette role {role}")
-        value = renderer.profile["palette"][role]
+def _colour(renderer, role, profile=None):
+    profile = renderer.profile if profile is None else profile
+    if profile is not None:
+        if role not in profile["palette"]: raise ValueError(f"Unknown palette role {role}")
+        value = profile["palette"][role]
     else:
         # Unbranded analytical fixtures use their explicit scene field. No
         # documentary brand fallback palette is introduced here.
@@ -120,8 +122,8 @@ def _colour(renderer, role):
     return np.asarray(result, np.float32)/255
 
 
-def field(renderer, role="paper"):
-    colour = _colour(renderer, role).copy(); colour[:3] *= colour[3]
+def field(renderer, role="paper", *, profile=None):
+    colour = _colour(renderer, role, profile).copy(); colour[:3] *= colour[3]
     result = np.empty((renderer.size[1], renderer.size[0], 4), np.float32)
     result[:] = colour
     return result
@@ -434,7 +436,12 @@ def _z_states(renderer, item, frame):
 
 def _portal_state(renderer, item, frame):
     record = item["_collage"]; params = record["params"]
-    u = progress(frame, item["start_frame"], item["cut_frame"], "ANTICIPATE_EXIT_IN", record["motion"])
+    takeover = item["cut_frame"]-1 if renderer.cadence.enabled else item["cut_frame"]
+    # Posterized delivery reserves a real pre-cut update for complete aperture
+    # coverage. Its retained exposure may not blend back to a smaller hole.
+    sampled_frame = (max(takeover, frame) if renderer.cadence.enabled
+                     and getattr(renderer, "_render_frame_index", frame) >= takeover else frame)
+    u = progress(sampled_frame, item["start_frame"], takeover, "ANTICIPATE_EXIT_IN", record["motion"])
     outer = params["portal_start_scale"]+(params["portal_end_scale"]-params["portal_start_scale"])*u
     inner = 1/outer
     anchor = np.asarray(params["anchor"])*[renderer.width, renderer.height]
@@ -559,10 +566,12 @@ def render_execution(renderer, item, before, after, frame):
         incoming_time = frame
         incoming = world(renderer, after, incoming_time)
         mask, ring, outer, inner = _portal_mask(renderer, item, before, min(frame, cut))
-        if frame >= cut:
+        takeover = cut-1 if renderer.cadence.enabled else cut
+        if frame >= takeover or (renderer.cadence.enabled and getattr(renderer, "_render_frame_index", -1) >= takeover):
             _check_coverage(np.repeat(mask, 4, axis=2), "Portal aperture at takeover")
             _record(renderer, item, effective_scale=outer*inner, outer_scale=outer, inner_scale=inner,
                     target_scale=1., aperture_min_alpha=float(mask.min()),
+                    takeover_frame=takeover, cadence_pre_cut_takeover=renderer.cadence.enabled,
                     incoming_frame=incoming_time, transform_scope="Analytically collapsed exact inverse nested viewport transform; not two resampled planes")
             return incoming
         outgoing = world(renderer, before, frame, exclude=(params["portal_layer"],))
@@ -637,6 +646,24 @@ def render_execution(renderer, item, before, after, frame):
     return result
 
 
+def _tear_material(renderer, item):
+    """New fibres belong to the outgoing delivered sheet, including its era."""
+    source = renderer.delivery_source_frame(item["cut_frame"]-1)
+    profile = renderer.profile
+    if profile is not None and profile.get("look_preset"):
+        from .collage_looks import profile_at_frame
+        profile = profile_at_frame(profile, source, scene=renderer.scene)
+    settings = profile["finishing"] if profile is not None else renderer.scene.get("finishing", {})
+    grade = settings.get("grade", {})
+    metadata = {"source_frame": source, "chapter": profile.get("_active_chapter") if profile else None,
+                "look_preset": profile.get("look_preset") if profile else None,
+                "profile_sha256": profile.get("_runtime", {}).get("sha256") if profile else None,
+                "numeric_grade_parameters": grade,
+                "numeric_grade_sha256": hashlib.sha256(json.dumps(grade, sort_keys=True, separators=(",", ":")).encode()).hexdigest(),
+                "scope": "Outgoing snapshot material selected at its actual retained source frame; new fibre pigment only"}
+    return profile, grade, metadata
+
+
 def _tear_planes(renderer, item, snapshot, frame, *, finishing=True):
     params = item["_collage"]["params"]; cut = item["cut_frame"]
     duration = params["duration_seconds"]*item["_collage"]["fps"]
@@ -655,12 +682,13 @@ def _tear_planes(renderer, item, snapshot, frame, *, finishing=True):
             fringe = np.maximum(0., dilated-selector[..., 0])[..., None]
             # Fibres are a physical extension at the torn edge, coloured from
             # the active paper role; there is no blank replacement snapshot.
-            pigment = field(renderer, "paper")
+            material_profile, grade, _ = _tear_material(renderer, item)
+            pigment = field(renderer, "paper", profile=material_profile)
             if finishing:
                 from .finishing import numeric_grade
                 alpha = pigment[..., 3:4]
                 rgb = np.divide(pigment[..., :3], alpha, out=np.zeros_like(pigment[..., :3]), where=alpha > 0)
-                pigment[..., :3] = numeric_grade(rgb, renderer.scene.get("finishing", {}).get("grade", {}))*alpha
+                pigment[..., :3] = numeric_grade(rgb, grade)*alpha
             fibre = pigment*fringe
             part = composite(fibre, part)
         pieces.append(transform_plate(renderer, part, x=side*params["distance_px"]*amount,
@@ -694,7 +722,8 @@ def finish_execution(renderer, item, image, frame, *, finishing):
             snapshot_source_frame=snapshot_evidence.get("source_frame", item["cut_frame"]-1),
             snapshot_rgb_sha256=digest, exact_first_frame=False, fibre_edges_visible=True,
             finish_scope="Incoming world finished once; already delivered snapshot halves composited afterward",
-            fibre_finishing="New profile-paper pigment receives the numeric brand grade once; snapshot grade/grain is retained without a second full-frame pass",
+            fibre_finishing="New outgoing-sheet paper pigment receives that outgoing profile's numeric grade once; snapshot grade/grain is retained without a second full-frame pass",
+            fibre_material_profile={**_tear_material(renderer, item)[2], "numeric_grade_applied": bool(finishing)},
             snapshot_evidence=snapshot_evidence)
     return result
 

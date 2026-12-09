@@ -11,8 +11,12 @@ Shared full-film finishing is deliberately applied after composition, once.
 # Physical motion uses the same native implementation adapted from
 # 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
 # skills/documentary-collage-motion/references/01-motion-and-easing.md and
+# skills/documentary-collage-motion/references/02-colors-and-looks.md and
 # skills/documentary-collage-motion/references/03-transitions-catalog.md and
+# skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md and
 # skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
+# Final whole-raster hold sequencing also adapts scripts/style_grade.py;
+# original exact-frame native export avoids a second finish or cadence pass.
 # Copyright (c) 2026 Paul Dantas. MIT; retained notice:
 # third_party/documentary-collage-motion/LICENSE. No GSAP/hosted dependency.
 from __future__ import annotations
@@ -148,6 +152,11 @@ def _native_motion_renderer(value,profile):
 def render_motion_plate_frame(renderer,frame):
     from compositor.renderer import unpremultiply,project
     shot=renderer.scene["shots"][0];layer=shot["layers"][0]
+    # This is an isolated ungraded plane: retain every smooth master frame.
+    # The final whole composition applies its own cut-aligned hold after
+    # shared finishing. Numeral raster states still stay discrete across the
+    # exposure; freezing the entire layer here would apply cadence too early.
+    renderer._render_frame_index=frame
     times=renderer.sample_times(frame)
     renderer._frame_source_keys=set()
     renderer._exposure_bin=renderer._effective_shutter/len(times)
@@ -165,6 +174,9 @@ def render_motion_plate_frame(renderer,frame):
                                       "events":renderer.motion_events,"source_metadata":metadata,
                                       "scope":"Same native geometry/raster and real temporal exposure, ungraded RGBA; do not animate or blur this physical layer twice"},
                        profile_motion=renderer.profile["motion"],profile_sound=renderer.profile["sound"])
+    if renderer.cadence.enabled:
+        result.info["cadence"]={"mode":renderer.cadence.mode,"phase_frames":renderer.cadence.phase,
+                                "application":"Deferred until final whole-composition finishing; this isolated RGBA plane remains smoothly sampled"}
     return result
 
 
@@ -179,7 +191,8 @@ def render_plate_frame(value,profile,frame):
         return render_motion_plate_frame(_native_motion_renderer(value,profile),frame)
     if value["kind"]=="component":
         spec=skin_component(value["spec"],profile)
-        return render_component(spec,frame=frame,fps=float(fps),seed=value.get("seed",0),asset_root=profile["_runtime"]["root"])
+        return render_component(spec,frame=frame,fps=float(fps),seed=value.get("seed",0),asset_root=profile["_runtime"]["root"],
+                                data_frame=frame if profile.get("cadence","smooth")!="smooth" else None)
     return render_type(skin_type(value["spec"],profile),frame=frame,fps=float(fps),asset_root=profile["_runtime"]["root"])
 
 
@@ -218,6 +231,7 @@ def _frame_valid(output,frame,row,size):
 def viewer_html(manifest):
     """Seekable transparent local HTML, with untrusted copy safely JSON-escaped."""
     data={key:manifest[key] for key in ("schema","fingerprint","size","fps","start_frame","end_frame","alpha","finishing_scope")}
+    if "cadence" in manifest:data["cadence"]=manifest["cadence"]
     data["frames"]=[{"frame":row["frame"],"file":row["file"],"sha256":row["sha256"]} for _,row in sorted(manifest["frames"].items(),key=lambda item:int(item[0]))]
     literal=json.dumps(data,ensure_ascii=False,separators=(",",":"),allow_nan=False).replace("<","\\u003c").replace("\u2028","\\u2028").replace("\u2029","\\u2029")
     width,height=manifest["size"]
@@ -297,6 +311,10 @@ def export_plate(specification,output,*,resume=False):
                       motion_scope="Complete scene uses the identical local native evaluator, delivery clock, temporal exposure and physical transitions as Tier B.",
                       seed=scene_renderer.scene.get("seed",0),
                       physical_motion_events=scene_renderer.motion_events)
+        if scene_renderer.cadence.enabled:report["cadence"]=scene_renderer.cadence.describe()
+    elif profile.get("cadence","smooth")!="smooth":
+        report["cadence"]={"mode":profile["cadence"],"phase_frames":profile.get("cadence_phase",0),
+                           "application":"Deferred until final whole-composition finishing; isolated RGBA frames remain smooth and ungraded"}
     def checkpoint_now():
         report["completed_frame_count"]=len(records)
         atomic_json(checkpoint,report);atomic_json(manifest_path,report)

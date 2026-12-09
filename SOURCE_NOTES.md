@@ -41,6 +41,27 @@ angular velocity using the actual frame rate. Previously published C2 render
 and inspection records remain historical evidence and are not rewritten to
 claim they were produced by this corrected planner.
 
+Section 4 adapts `references/02-colors-and-looks.md`, the physical-state lessons
+in reference 09 and `scripts/style_grade.py` into optional brand-derived material
+presets and a rational delivery cadence. Source calibration is retained as
+starting intent, with explicit conversions and fixed-craft clamps. The original
+fixed palettes, unchecked RGB warming, OpenCV dependency and frame-loop state
+are not copied. The new grade checks the actual quantized pre-grade followed by
+the numeric and parsed-LUT master routes. Chapter looks retain separate verified
+grade artifacts and bind to real scene boundaries.
+
+Cadence retains the completely finished picture, including grain; authored
+structural updates keep the exact blank breath, portal takeover and three
+halftone states. Their finite exceptions are recorded instead of presenting an
+inaccurate constant effective picture rate. Thumbnail and flyer materials use
+the same profile, with palette-role selection preserving their authored reading
+contrast. CRT-treated packaging adds an editable underprint in the profile's
+background colour beneath actual glyphs; its radius derives from profile
+line width and optics. It preserves the original glyph masks and contrast
+thresholds while the complete shared finish still runs once. These are original
+Python/Pillow/NumPy adaptations, not the source's
+host-specific rendering system. The source manifest identifies their local files.
+
 `scripts/archive_fetcher.py` is excluded: an archive URL or collection label cannot establish individual public-domain rights, and its retrieval assumptions do not meet this project's evidence requirements. `scripts/setup_env.sh` is excluded: no installer, account provisioning, model acquisition or new production dependency is adopted. Source references to hosted video/voice/music services, fixed palettes, fixed BPM, creator imitation, automatic vertical framing and beat-derived shot counts are also excluded. The existing style modes, approved shot formula, three layers, six transition meanings, brand profile and review gates retain precedence.
 
 Only this inspected source revision is used for the collage integration. The historical Documentary Grade source adoptions and their preserved notices remain recorded below; this addition does not replace their licensing or claim a new audit of different upstream revisions.

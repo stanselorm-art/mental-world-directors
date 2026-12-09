@@ -1,0 +1,22 @@
+{
+  "recorded_at": "2026-12-09T21:05:38.991725+00:00",
+  "status": "passed",
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "seconds": 53.98,
+  "command": "python -B -m unittest discover -s skills/design-mental-world-flyers/tests -p test_collage_packaging.py -v",
+  "scope": "Actual two-brand packages, all original glyph masks and once-only shared finishing. Results copied verbatim from observed completed test tool output. This receipt records source hashes after completion; the companion legacy receipt includes before/after source inventory.",
+  "files_at_completion": {
+    "skills/design-mental-world-flyers/scripts/make_thumbnail.py": {
+      "sha256": "9972609e2eb7bbf25e14d43bd0970e7ec97db6ad7c320fe62ac82918d1928d01",
+      "size_bytes": 52895
+    },
+    "skills/design-mental-world-flyers/tests/test_collage_packaging.py": {
+      "sha256": "63af778a47fd84445ff0642038954f30c872efa683a3d52586d697a83c2fe740",
+      "size_bytes": 8761
+    }
+  },
+  "log_sha256": "7e9ec422a2de9e982450cf16980091ed784f3c1cc0aecad1b475f308243fe2ac"
+}

@@ -128,6 +128,59 @@ Run the following stack in order for every final film. Save **all parameters** i
 
 Keep working compositing alpha premultiplied through interpolation and accumulation, and unpremultiply only where the operation requires straight RGB. Scale effect radii with the output dimensions so a quarter-size preview and master share a design, not identical pixel radii. Export the grade chart and decisive full-resolution frames beside the settings. A successfully written `finishing.json` is a record, not proof that the effects were applied correctly.
 
+### Collage material and cadence extension
+
+The six optional collage presets and their measured calibration records are
+defined in [brand-look-system.md](brand-look-system.md). They extend texture,
+finish and cadence only. The fixed strength ranges, exact brand fonts, protected
+colours, three semantic layers and sound identity remain authoritative. In an
+`era_split` film, each approved chapter has its own verified grade and an actual
+motivated cut; this is an explicit chapter change within one brand, not an
+unrecorded second grade over the whole movie.
+
+For externally sourced or generated images, retain the unmodified input and
+apply the active profile's light pre-grade once. Check the *combined* pre-grade
+and master numeric/LUT paths against the original brand colours. Do not excuse
+excess colour drift because the two transforms pass independently. Record the
+specific chapter grade when material changes across eras.
+
+Optional posterized cadence is the last picture operation. Retain the complete
+smoothly sampled and finished image, including grain, for its delivery hold.
+Grain therefore changes at retained picture updates in this mode; it must not
+animate separately on the intervening held frames. Force an updating frame at
+every real cut and restart the selected rational phase there. Counters and
+odometers use discrete values at those updates so temporal sampling cannot
+smear adjacent numerals. The audio, master FPS, duration and shot count remain
+unchanged. Preserve the actual retained-source map with the finishing evidence.
+
+These material/cadence ideas are adapted in original English and code from
+`99phx/documentary-collage-motion`, references 02 and 09 and `style_grade.py`,
+commit `c2c32f4f26680fad736008cfea066403c24473c7`. Preserve the MIT notice at
+`third_party/documentary-collage-motion/LICENSE`. Its example measurements are
+starting values, not authority to exceed this standard.
+
+### Colour hierarchy inside a shot
+
+Give one neutral ground roughly 75–85% of the composition and reserve the
+remaining attention for one or two narrative accents. Count actual colour
+relationships, not every grain sample or photographic pixel as a new accent.
+This is an art-direction check on the composed image; a palette-size declaration
+cannot establish the occupied areas or reading order.
+
+For selective colour, fully desaturate the contextual photograph/background and
+keep full colour on one chosen narrative subject. Do not independently colour
+several competing objects and label the result a single colour pop. Original
+image provenance and any illustrative disclosure remain required after matting,
+desaturation or compositing.
+
+On light material, use the profile's readable ink role. On a dark photographic
+area, choose a recorded near-white tint derived from the brand's light role,
+with a soft profile-driven shadow; avoid clipped pure-white letters. A text-behind-
+subject treatment is an alternative only when the actual covered letters remain
+readable for the complete required interval. Inspect both the full-resolution
+image and its small preview: a nominal contrast calculation on two flat swatches
+does not establish readability over a photograph.
+
 ## 5. Typography and information design
 
 ### Patterns that undermine documentary collage

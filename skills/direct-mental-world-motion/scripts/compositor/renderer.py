@@ -9,8 +9,12 @@ that explicit tolerance rather than claiming a floating-point image sampler.
 # Physical-motion integration adapts recipes from 99phx/documentary-collage-motion
 # c2c32f4f26680fad736008cfea066403c24473c7, files
 # skills/documentary-collage-motion/references/01-motion-and-easing.md and
+# skills/documentary-collage-motion/references/02-colors-and-looks.md and
 # skills/documentary-collage-motion/references/03-transitions-catalog.md and
+# skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md and
 # skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
+# Cadence/finish sequencing also adapts scripts/style_grade.py; the Fraction
+# clock and original native raster evaluation do not use its video IO.
 # Copyright (c) 2026 Paul Dantas. MIT; retained notice:
 # third_party/documentary-collage-motion/LICENSE. Projection/sampling code is
 # implemented locally with NumPy/Pillow; no upstream hosted runtime is used.
@@ -36,6 +40,7 @@ from .components import render_component
 from .transfers import (RegisteredMorph, transfer_geometry, sweep_plane, ownership_mask,
                         reading_surface_geometry, plane_points)
 from .finishing import finish_frame, brand_drift
+from .cadence import Cadence
 from .profile_skin import (bind_scene, legacy_color, profile_assets,
                            profile_keyframes, material_plane, motion_progress, apply_card_edge)
 from .physical_motion import (prepare_scene as prepare_motion_scene, evaluate_motion,
@@ -458,6 +463,7 @@ class Renderer:
         scene = prepare_motion_scene(scene, self.profile)
         scene = prepare_collage_scene(scene, self.profile)
         self.scene, self.fps = scene, validate_scene(scene)
+        self.cadence = Cadence.from_scene(scene, self.profile)
         for shot in scene["shots"]:
             for layer in shot["layers"]:verify_sheet_sources(layer,self.root)
         self.motion_events = list(scene.get("_physical_events",[]))
@@ -489,6 +495,7 @@ class Renderer:
         self._collage_evidence = {}
         self._collage_asset_cache = OrderedDict()
         self._delivered_snapshots = OrderedDict()
+        self._finished_frame_cache = OrderedDict()
         self._render_sample_times = []
         self._collage_input_fingerprint = (fingerprint(self._input_scene, self.root, self.scale, self.subframes)[0]
                                           if any("_collage" in row for row in scene.get("transitions", [])) else None)
@@ -525,6 +532,12 @@ class Renderer:
         elif kind == "image":
             source_path, source_size = source_image_spec(layer,frame)
             image = open_local_image(self.root/source_path, source_size)
+            if layer.get("_profile_look") and layer.get("asset_role") != "brand_logo":
+                from .collage_looks import pregrade_asset
+                image, receipt = pregrade_asset(image, layer["_profile_look"],
+                    preserve_neutral_key=bool(layer.get("cutout_ready", False)),
+                    existing=layer.get("pregrade_policy", "error"), reason=layer.get("pregrade_reason"))
+                image.info["asset_pregrade"] = receipt
             image_metadata = dict(image.info)
             if source_size is not None:
                 size, fit = tuple(source_size), layer.get("fit", "contain")
@@ -536,7 +549,19 @@ class Renderer:
                 else: raise ValueError("Image fit must be contain, cover or stretch")
             image.info.update(image_metadata)
         elif kind == "text": image = render_type(layer, frame=frame, fps=float(self.fps), asset_root=self.root)
-        else: image = render_component(layer, frame=frame, fps=float(self.fps), seed=layer.get("seed", self.scene.get("seed", 0)), asset_root=self.root)
+        else:
+            # A counter/odometer's information raster uses one retained tick,
+            # while its plane and camera still use every temporal sample.
+            # Keep the optional clock separate from the layer definition so
+            # source identity does not acquire transient sampling fields.
+            data_frame = (getattr(self, "_render_frame_index", None) if self.cadence.enabled else None)
+            image = render_component(layer, frame=frame, fps=float(self.fps),
+                                     seed=layer.get("seed", self.scene.get("seed", 0)),
+                                     asset_root=self.root, data_frame=data_frame)
+        if layer.get("_profile_look") and kind in {"image", "shape", "texture"}:
+            from .collage_looks import apply_preset_material
+            image = apply_preset_material(image, layer["_profile_look"], layer=layer, frame=frame,
+                                          seed=layer.get("seed", self.scene.get("seed", 0)))
         metadata = dict(image.info)
         surface = layer.get("surface_texture")
         if surface:
@@ -1234,13 +1259,13 @@ class Renderer:
         return times
 
     def delivery_source_frame(self, output_frame):
-        """Delivery clock hook for hold-last cadence, initially the identity.
+        """Retain a finished smooth source frame on the exact delivery clock.
 
         Posterization may map output frames to an earlier finished source
         frame, resetting at every cut. Both ordinary delivery and snapshot
         capture call this same hook; neither may invent a separate clock.
         """
-        return output_frame
+        return self.cadence.source_frame(output_frame)
 
     def delivered_snapshot(self, output_frame, *, finishing=True):
         """Exact prior delivered raster, independent of rendering order.
@@ -1264,17 +1289,35 @@ class Renderer:
         if type(frame) is not int or not 0 <= frame < self.scene["total_frames"]: raise ValueError("Frame must be a global integer inside the film")
         source = self.delivery_source_frame(frame)
         if type(source) is not int or not 0 <= source <= frame: raise ValueError("Delivery source mapping must retain a valid prior integer frame")
-        result = self._render_smooth_frame(source, finishing=finishing)
-        if source != frame or any("_collage" in item for item in self.scene.get("transitions", [])):
+        key = (source, bool(finishing))
+        reused = self.cadence.enabled and key in self._finished_frame_cache
+        if reused:
+            self._finished_frame_cache.move_to_end(key)
+            retained, evidence = self._finished_frame_cache[key]
+            result, self.frame_evidence = retained.copy(), deepcopy(evidence)
+            self.source_metadata.update(self.frame_evidence["source_metadata"])
+        else:
+            result = self._render_smooth_frame(source, finishing=finishing)
+            if self.cadence.enabled:
+                self._finished_frame_cache[key] = (result.copy(), deepcopy(self.frame_evidence))
+                while len(self._finished_frame_cache) > 2:
+                    self._finished_frame_cache.popitem(last=False)
+        if source != frame or self.cadence.enabled or any("_collage" in item for item in self.scene.get("transitions", [])):
             self.frame_evidence.update(frame=frame, output_frame=frame, source_frame=source)
+        if self.cadence.enabled:
+            self.frame_evidence["cadence"] = {**self.cadence.frame_record(frame),
+                "source_evaluation": "reused_finished_raster" if reused else "evaluated_retained_source",
+                "evaluated_source_frame": None if reused else source,
+                "finishing_applied": bool(finishing),
+                "scope": "Actual retained source sample_times are reported; intervening discarded source frames are not claimed rendered"}
         return result
 
     def _render_smooth_frame(self, frame, *, finishing=True):
         if type(frame) is not int or not 0 <= frame < self.scene["total_frames"]: raise ValueError("Frame must be a global integer inside the film")
         self._frame_source_keys = set()
+        self._render_frame_index = frame
         times, accumulator = self.sample_times(frame), None
         self._render_sample_times = list(times)
-        self._render_frame_index = frame
         self._collage_evidence = {}
         self._exposure_bin = self._effective_shutter/len(times) if len(times) > 1 else 0.
         self._registered_exposure_used = False
@@ -1289,7 +1332,15 @@ class Renderer:
         # RGB of premultiplied result equals composition over black, even when
         # the scene itself is translucent. Dropping straight alpha is incorrect.
         image = Image.fromarray(np.uint8(np.rint(np.clip(accumulator[..., :3]/len(times), 0, 1)*255)), "RGB")
-        result = finish_frame(image, {**self.scene.get("finishing", {}), "delivery_scale": self.scale}, frame=frame, seed=self.scene.get("seed", 0)) if finishing else image
+        active_profile = None
+        if self.profile is not None and self.profile.get("look_preset"):
+            from .collage_looks import profile_at_frame
+            active_profile = profile_at_frame(self.profile, frame, scene=self.scene)
+        if finishing and active_profile is not None:
+            result = finish_frame(image, {**active_profile["finishing"], "delivery_scale": self.scale},
+                                  frame=frame, seed=self.scene.get("seed", 0), profile=active_profile)
+        else:
+            result = finish_frame(image, {**self.scene.get("finishing", {}), "delivery_scale": self.scale}, frame=frame, seed=self.scene.get("seed", 0)) if finishing else image
         for item in self.scene.get("transitions", []):
             if "_collage" in item and item["start_frame"] <= frame < item["end_frame"]:
                 result = finish_execution(self, item, result, frame, finishing=finishing)
@@ -1299,6 +1350,11 @@ class Renderer:
                                    "bin_width_frames": self._effective_shutter/len(times) if self._registered_exposure_used else 0,
                                    "method": "Actual scene samples plus associated-alpha local translation integration within each exposure bin"},
                                "scope": "Last source-plane sample per used layer; source diagnostics are not a screen-space readability or artistic review."}
+        if active_profile is not None:
+            self.frame_evidence["active_look"] = {"look_preset": active_profile["look_preset"],
+                "chapter": active_profile.get("_active_chapter"), "source_frame": frame,
+                "finishing_applied": bool(finishing),
+                "scope": "Frame-active master finish; each layer retains its authored shot/chapter source material"}
         if self.motion_events:
             self.frame_evidence["physical_motion_events"] = [row for row in self.motion_events if row["start_frame"]<=frame<row["end_frame"]]
         if self._collage_evidence:

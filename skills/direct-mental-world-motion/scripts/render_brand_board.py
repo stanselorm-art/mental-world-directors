@@ -7,6 +7,10 @@ native information/title components, a material strip, motion/sound settings and
 thumbnail mock. No service, network, system-font fallback or downloaded asset
 is used. All rendered style is resolved from the same profile as a film.
 """
+# Optional recipe/era proof concepts adapted from Paul Dantas (2026), MIT,
+# c2c32f4f26680fad736008cfea066403c24473c7, skills/documentary-collage-motion/
+# references/02-colors-and-looks.md and scripts/style_grade.py.
+# Full notice: third_party/documentary-collage-motion/LICENSE; SOURCE_NOTES.md.
 from __future__ import annotations
 
 import argparse
@@ -92,13 +96,19 @@ def thumbnail_mock(profile, size=(640,360), seed=17):
     fitted_text(hero,profile,"42",(pw*.15,ph*.71,pw*.7,ph*.2),size=round(width*.07),role="numerals",color="paper_ink")
     hero=hero.rotate(-9 if treatment=="paper_object" else 6,resample=Image.Resampling.BICUBIC,expand=True)
     canvas.alpha_composite(hero,(round(width*.79-hero.width/2),round(height*.53-hero.height/2)))
-    return finish_frame(canvas.convert("RGB"),profile["finishing"],frame=0,seed=seed)
+    return finish_frame(canvas.convert("RGB"),profile["finishing"],frame=0,seed=seed,profile=profile)
 
 
 def board_image(profile, *, seed=0):
     profile=profile_from(profile)
+    source_profile=profile
+    chapters=profile.get("era_split",{}).get("chapters",[]) if profile.get("look_preset")=="era_split" else []
+    if chapters:
+        from compositor.collage_looks import profile_at_frame
+        profile=profile_at_frame(profile,0)
     samples=component_samples(); extra_rows=max(0,(len(samples)+2)//3-3); extra_height=extra_rows*343
-    width,height=1800,2700+extra_height; margin=84; gap=26; usable=width-2*margin
+    look_panel=180+((len(chapters)+1)//2)*430 if source_profile.get("look_preset") or "cadence" in source_profile else 0
+    width,height=1800,2700+extra_height+look_panel; margin=84; gap=26; usable=width-2*margin
     palette=profile["palette"]; skin=profile["component_skin"]
     canvas=Image.new("RGBA",(width,height),palette["base"]); draw=ImageDraw.Draw(canvas)
     regions=[]
@@ -140,7 +150,7 @@ def board_image(profile, *, seed=0):
         spec={"size":[cell_w,cell_h],"font_size":32,"label_size":18,"start_frame":0,"end_frame":61,**item}
         part=render_component(spec,frame=60,fps=30,seed=seed+index,asset_root=profile["_runtime"]["root"],look_profile=profile)
         back=Image.new("RGBA",part.size,palette["base"]);back.alpha_composite(part)
-        finished=finish_frame(back.convert("RGB"),profile["finishing"],frame=60,seed=seed+index)
+        finished=finish_frame(back.convert("RGB"),profile["finishing"],frame=60,seed=seed+index,profile=profile)
         canvas.alpha_composite(finished.convert("RGBA"),(x,y+48))
         cards.append({"component":item["component"],"box":[x,y+48,cell_w,cell_h],"sha256":hashlib.sha256(finished.tobytes()).hexdigest(),"source_metadata":part.info})
     label("04   MATERIAL + PACKAGING",(margin,2188+extra_height,usable,55),29,"display")
@@ -160,6 +170,22 @@ def board_image(profile, *, seed=0):
     label("THUMBNAIL MOCK / THREE WORDS",(width-margin-640,2614+extra_height,640,34),18)
     label("Review the look before production. This board does not certify editorial quality or human approval.",(margin,2635+extra_height,920,44),18)
     metadata={"schema":"documentary-brand-board/1","size":[width,height],"brand":profile["brand"],"profile":profile_evidence(profile),"swatches":swatches,"grade_measurement":drift,"components":cards,"type_regions":regions,"thumbnail_sha256":hashlib.sha256(thumb.tobytes()).hexdigest(),"approval":"pending_human_review","scope":"Components and thumbnail use the real profile finishing stack. Swatch comparison isolates numeric grade. The board is not an approval record."}
+    if look_panel:
+        top=2700+extra_height
+        divider(top)
+        label("05   OPTIONAL LOOK + CADENCE",(margin,top+15,usable,45),29,"display")
+        choice=source_profile.get("look_preset","legacy material")
+        label(f"{choice} / {source_profile.get('cadence','smooth')} / master-frame phase {source_profile.get('cadence_phase',0)}",(margin,top+65,usable,42),24)
+        label("Static proof only. Cadence requires moving-picture review; era changes require real shot/cut binding.",(margin,top+110,usable,45),21)
+        metadata["optional_look"]={"look_preset":source_profile.get("look_preset"),"cadence":source_profile.get("cadence","smooth"),"cadence_phase":source_profile.get("cadence_phase",0),"preset_calibration":source_profile.get("preset_calibration"),"active_component_chapter":profile.get("_active_chapter"),"chapters":[]}
+        for index,chapter in enumerate(chapters):
+            from compositor.collage_looks import profile_for_chapter
+            active=profile_for_chapter(source_profile,chapter["id"])
+            x=margin+(index%2)*(usable//2+gap//2); y=top+180+(index//2)*430
+            proof=thumbnail_mock(active,(640,360),seed+70+index)
+            canvas.alpha_composite(proof.convert("RGBA"),(x,y+45))
+            label(f"{chapter['id']} / frame {chapter['start_frame']} / {chapter['preset']}",(x,y,usable//2-gap,40),21)
+            metadata["optional_look"]["chapters"].append({"id":chapter["id"],"start_frame":chapter["start_frame"],"preset":chapter["preset"],"boundary":chapter["boundary"],"preset_calibration":chapter["preset_calibration"],"lut_sha256":chapter["grade"]["lut_sha256"],"asset_pregrade":chapter["grade"]["asset_pregrade"],"proof_sha256":hashlib.sha256(proof.tobytes()).hexdigest(),"proof_box":[x,y+45,640,360]})
     return canvas.convert("RGB"),metadata
 
 

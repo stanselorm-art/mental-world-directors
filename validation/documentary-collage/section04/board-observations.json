@@ -1,0 +1,28 @@
+{
+  "schema": "documentary-collage-still-inspection/1",
+  "section": 4,
+  "reviewer": "Primary implementation agent",
+  "boards": [
+    {
+      "brand": "northvale",
+      "path": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/retained-brand-boards/northvale/brand_board.png",
+      "sha256": "03c98d99590259484fc833bda1301e61c0af429424339ee4bbbfc39c65a9a499",
+      "viewed": true
+    },
+    {
+      "brand": "voltcrate",
+      "path": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/retained-brand-boards/voltcrate/brand_board.png",
+      "sha256": "e5c734a3c69f99800a4e915d34c214e5cdf4b992b67b4b725c12a3cc86fdf14b",
+      "viewed": true
+    }
+  ],
+  "observations": [
+    "Northvale uses the supplied muted paper-and-ink palette and serif display; Voltcrate uses the supplied dark ground, lime accent and condensed sans display. Neither board replaces these choices with an upstream preset palette.",
+    "Both boards display original and graded palette swatches, exact font-role samples, profile material and packaging samples, and the selected preset/cadence.",
+    "Existing twelve component samples retain their documentary information layouts; the new collage component catalogue belongs to Section 7. These static boards do not establish the animation quality of those mechanisms."
+  ],
+  "scope": "Actual inspection of the two retained PNG boards, viewed as complete images. No playback or listening claim.",
+  "artistic_acceptance": null,
+  "normal_speed_playback": false,
+  "audio_listening": false
+}

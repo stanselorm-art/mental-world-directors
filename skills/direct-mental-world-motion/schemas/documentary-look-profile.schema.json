@@ -442,6 +442,12 @@
               },
               "minItems": 3,
               "maxItems": 3
+            },
+            "soft_contrast": {
+              "type": "number",
+              "minimum": 0.8,
+              "maximum": 1.25,
+              "description": "Optional endpoint-normalized soft contrast; absent on legacy profiles and strength-attenuated toward identity."
             }
           },
           "required": [
@@ -766,6 +772,116 @@
         },
         "delivery_scale": {
           "const": 1
+        },
+        "collage": {
+          "type": "object",
+          "properties": {
+            "pre_blur_px": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "scanlines": {
+              "type": "object",
+              "properties": {
+                "cycles_per_height": {
+                  "type": "number",
+                  "minimum": 1,
+                  "maximum": 2000
+                },
+                "depth": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 0.15
+                }
+              },
+              "required": [
+                "cycles_per_height",
+                "depth"
+              ],
+              "additionalProperties": false
+            },
+            "fringe_center_px": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1.5
+            },
+            "paper_multiply": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.18
+            },
+            "material": {
+              "type": "object",
+              "properties": {
+                "kind": {
+                  "enum": [
+                    "none",
+                    "cyanotype",
+                    "newsprint",
+                    "telemetry"
+                  ]
+                },
+                "strength": {
+                  "type": "number",
+                  "minimum": 0,
+                  "maximum": 1
+                },
+                "background_role": {
+                  "enum": [
+                    "base",
+                    "ink",
+                    "primary_accent",
+                    "secondary_accent",
+                    "warning",
+                    "paper",
+                    "paper_ink",
+                    "accent_ink"
+                  ]
+                },
+                "ink_role": {
+                  "enum": [
+                    "base",
+                    "ink",
+                    "primary_accent",
+                    "secondary_accent",
+                    "warning",
+                    "paper",
+                    "paper_ink",
+                    "accent_ink"
+                  ]
+                },
+                "accent_role": {
+                  "enum": [
+                    "base",
+                    "ink",
+                    "primary_accent",
+                    "secondary_accent",
+                    "warning",
+                    "paper",
+                    "paper_ink",
+                    "accent_ink"
+                  ]
+                }
+              },
+              "required": [
+                "kind",
+                "strength",
+                "background_role",
+                "ink_role",
+                "accent_role"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "pre_blur_px",
+            "scanlines",
+            "fringe_center_px",
+            "paper_multiply",
+            "material"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
@@ -844,6 +960,12 @@
               },
               "minItems": 3,
               "maxItems": 3
+            },
+            "soft_contrast": {
+              "type": "number",
+              "minimum": 0.8,
+              "maximum": 1.25,
+              "description": "Optional endpoint-normalized soft contrast; absent on legacy profiles and strength-attenuated toward identity."
             }
           },
           "required": [
@@ -884,7 +1006,72 @@
           "type": "object"
         },
         "options": {
-          "type": "object"
+          "type": "object",
+          "properties": {
+            "soft_contrast": {
+              "type": "number",
+              "minimum": 0.8,
+              "maximum": 1.25,
+              "description": "Optional endpoint-normalized soft contrast; absent on legacy profiles and strength-attenuated toward identity."
+            }
+          }
+        },
+        "look_preset": {
+          "enum": [
+            "archival_crt",
+            "parchment_scrapbook",
+            "cyanotype_blueprint",
+            "broadsheet_microfilm",
+            "war_room_telemetry"
+          ]
+        },
+        "intent": {
+          "type": "object",
+          "properties": {
+            "lift": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "minimum": -1,
+                "maximum": 1
+              },
+              "minItems": 3,
+              "maxItems": 3
+            },
+            "gain": {
+              "type": "array",
+              "items": {
+                "type": "number",
+                "minimum": 0,
+                "maximum": 10
+              },
+              "minItems": 3,
+              "maxItems": 3
+            }
+          },
+          "required": [
+            "lift",
+            "gain"
+          ],
+          "additionalProperties": false
+        },
+        "asset_pregrade": {
+          "type": "object",
+          "properties": {
+            "blend": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 0.3
+            },
+            "measurement": {
+              "type": "object"
+            }
+          },
+          "required": [
+            "blend",
+            "measurement"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
@@ -1434,6 +1621,1125 @@
         }
       },
       "additionalProperties": true
+    },
+    "look_preset": {
+      "enum": [
+        "archival_crt",
+        "parchment_scrapbook",
+        "era_split",
+        "cyanotype_blueprint",
+        "broadsheet_microfilm",
+        "war_room_telemetry"
+      ]
+    },
+    "cadence": {
+      "enum": [
+        "smooth",
+        "posterize_10",
+        "posterize_12"
+      ]
+    },
+    "cadence_phase": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "User master-frame phase offset; cut anchors always update. Exact FPS-dependent tick mapping belongs to the renderer."
+    },
+    "preset_calibration": {
+      "type": "object",
+      "properties": {
+        "schema": {
+          "const": "documentary-collage-calibration/1"
+        },
+        "preset": {
+          "enum": [
+            "archival_crt",
+            "parchment_scrapbook",
+            "cyanotype_blueprint",
+            "broadsheet_microfilm",
+            "war_room_telemetry"
+          ]
+        },
+        "source": {
+          "type": "object",
+          "properties": {
+            "repo": {
+              "type": "string",
+              "minLength": 1
+            },
+            "commit": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{40}$"
+            },
+            "files": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              },
+              "minItems": 1,
+              "uniqueItems": true
+            },
+            "reference_width": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "reference_height": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "repo",
+            "commit",
+            "files",
+            "reference_width",
+            "reference_height"
+          ],
+          "additionalProperties": false
+        },
+        "values": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {
+                "type": "string",
+                "pattern": "^/"
+              },
+              "requested": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                ]
+              },
+              "applied": {
+                "anyOf": [
+                  {
+                    "type": "number"
+                  },
+                  {
+                    "type": "array",
+                    "items": {
+                      "type": "number"
+                    },
+                    "minItems": 3,
+                    "maxItems": 3
+                  },
+                  {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                ]
+              },
+              "units": {
+                "type": "string",
+                "minLength": 1
+              },
+              "reason": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "path",
+              "requested",
+              "applied",
+              "units",
+              "reason"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "schema",
+        "preset",
+        "source",
+        "values",
+        "scope"
+      ],
+      "additionalProperties": false
+    },
+    "era_split": {
+      "type": "object",
+      "properties": {
+        "chapters": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{0,79}$"
+              },
+              "start_frame": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "preset": {
+                "enum": [
+                  "archival_crt",
+                  "parchment_scrapbook",
+                  "cyanotype_blueprint",
+                  "broadsheet_microfilm",
+                  "war_room_telemetry"
+                ]
+              },
+              "boundary": {
+                "anyOf": [
+                  {
+                    "type": "null"
+                  },
+                  {
+                    "type": "object",
+                    "properties": {
+                      "from": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "to": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "motivation": {
+                        "type": "string",
+                        "minLength": 1
+                      }
+                    },
+                    "required": [
+                      "from",
+                      "to",
+                      "motivation"
+                    ],
+                    "additionalProperties": false
+                  }
+                ]
+              },
+              "textures": {
+                "type": "object",
+                "properties": {
+                  "paper_kind": {
+                    "enum": [
+                      "parchment",
+                      "newsprint",
+                      "kraft",
+                      "glossy"
+                    ]
+                  },
+                  "surface": {
+                    "enum": [
+                      "paper",
+                      "concrete",
+                      "velvet",
+                      "metal",
+                      "glass"
+                    ]
+                  },
+                  "edge": {
+                    "enum": [
+                      "clean",
+                      "torn",
+                      "die_cut"
+                    ]
+                  },
+                  "grain_character": {
+                    "enum": [
+                      "fine",
+                      "coarse"
+                    ]
+                  },
+                  "strength": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 0.15
+                  }
+                },
+                "required": [
+                  "paper_kind",
+                  "surface",
+                  "edge",
+                  "grain_character",
+                  "strength"
+                ],
+                "additionalProperties": false
+              },
+              "finishing": {
+                "type": "object",
+                "properties": {
+                  "grade": {
+                    "type": "object",
+                    "properties": {
+                      "lift": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "gamma": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": 0.01,
+                          "maximum": 10
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "gain": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 10
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "saturation": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 3
+                      },
+                      "shadow_tint": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "highlight_tint": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "soft_contrast": {
+                        "type": "number",
+                        "minimum": 0.8,
+                        "maximum": 1.25,
+                        "description": "Optional endpoint-normalized soft contrast; absent on legacy profiles and strength-attenuated toward identity."
+                      }
+                    },
+                    "required": [
+                      "lift",
+                      "gamma",
+                      "gain",
+                      "saturation",
+                      "shadow_tint",
+                      "highlight_tint"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "bloom": {
+                    "type": "object",
+                    "properties": {
+                      "threshold": {
+                        "type": "number",
+                        "minimum": 0.8,
+                        "maximum": 0.9
+                      },
+                      "radius": {
+                        "type": "number",
+                        "minimum": 3,
+                        "maximum": 12
+                      },
+                      "strength": {
+                        "type": "number",
+                        "minimum": 0.02,
+                        "maximum": 0.1
+                      }
+                    },
+                    "required": [
+                      "threshold",
+                      "radius",
+                      "strength"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "halation": {
+                    "type": "object",
+                    "properties": {
+                      "radius": {
+                        "type": "number",
+                        "minimum": 3,
+                        "maximum": 12
+                      },
+                      "strength": {
+                        "type": "number",
+                        "minimum": 0.02,
+                        "maximum": 0.1
+                      },
+                      "color": {
+                        "type": "string",
+                        "pattern": "^#[0-9A-Fa-f]{6}$"
+                      }
+                    },
+                    "required": [
+                      "radius",
+                      "strength",
+                      "color"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "vignette": {
+                    "type": "object",
+                    "properties": {
+                      "strength": {
+                        "type": "number",
+                        "minimum": 0.1,
+                        "maximum": 0.25
+                      },
+                      "roundness": {
+                        "type": "number",
+                        "minimum": 0.2,
+                        "maximum": 4
+                      }
+                    },
+                    "required": [
+                      "strength",
+                      "roundness"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "grain": {
+                    "type": "object",
+                    "properties": {
+                      "strength": {
+                        "type": "number",
+                        "minimum": 0.005,
+                        "maximum": 0.02
+                      },
+                      "size": {
+                        "type": "number",
+                        "minimum": 0.5,
+                        "maximum": 2.5
+                      },
+                      "luminance_weight": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      }
+                    },
+                    "required": [
+                      "strength",
+                      "size",
+                      "luminance_weight"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "aberration_px": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 1.5
+                  },
+                  "light_leak": {
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "color": {
+                            "type": "string",
+                            "pattern": "^#[0-9A-Fa-f]{6}$"
+                          },
+                          "strength": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "opacity": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "radius": {
+                            "type": "number",
+                            "minimum": 0.001,
+                            "maximum": 4
+                          },
+                          "center": {
+                            "type": "array",
+                            "items": {
+                              "type": "number",
+                              "minimum": -2,
+                              "maximum": 3
+                            },
+                            "minItems": 2,
+                            "maxItems": 2
+                          },
+                          "drift_px_per_frame": {
+                            "type": "number",
+                            "minimum": -100,
+                            "maximum": 100
+                          }
+                        },
+                        "required": [
+                          "color",
+                          "strength",
+                          "opacity",
+                          "center",
+                          "radius",
+                          "drift_px_per_frame"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  },
+                  "dust": {
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "color": {
+                            "type": "string",
+                            "pattern": "^#[0-9A-Fa-f]{6}$"
+                          },
+                          "strength": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "opacity": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "count": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 20000
+                          },
+                          "velocity": {
+                            "type": "array",
+                            "items": {
+                              "type": "number",
+                              "minimum": -100,
+                              "maximum": 100
+                            },
+                            "minItems": 2,
+                            "maxItems": 2
+                          },
+                          "radius": {
+                            "type": "number",
+                            "minimum": 0.01,
+                            "maximum": 100
+                          },
+                          "blur": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          }
+                        },
+                        "required": [
+                          "color",
+                          "strength",
+                          "opacity",
+                          "count",
+                          "velocity",
+                          "radius",
+                          "blur"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  },
+                  "scratches": {
+                    "anyOf": [
+                      {
+                        "type": "null"
+                      },
+                      {
+                        "type": "object",
+                        "properties": {
+                          "color": {
+                            "type": "string",
+                            "pattern": "^#[0-9A-Fa-f]{6}$"
+                          },
+                          "strength": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "opacity": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "count": {
+                            "type": "integer",
+                            "minimum": 0,
+                            "maximum": 20000
+                          },
+                          "velocity": {
+                            "type": "array",
+                            "items": {
+                              "type": "number",
+                              "minimum": -100,
+                              "maximum": 100
+                            },
+                            "minItems": 2,
+                            "maxItems": 2
+                          },
+                          "width": {
+                            "type": "number",
+                            "minimum": 0.1,
+                            "maximum": 50
+                          },
+                          "blur": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 100
+                          }
+                        },
+                        "required": [
+                          "color",
+                          "strength",
+                          "opacity",
+                          "count",
+                          "velocity",
+                          "width",
+                          "blur"
+                        ],
+                        "additionalProperties": false
+                      }
+                    ]
+                  },
+                  "sharpen": {
+                    "type": "object",
+                    "properties": {
+                      "radius": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 100
+                      },
+                      "percent": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 500
+                      },
+                      "threshold": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 255
+                      }
+                    },
+                    "required": [
+                      "radius",
+                      "percent",
+                      "threshold"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "denoise": {
+                    "type": "number",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "delivery_scale": {
+                    "const": 1
+                  },
+                  "collage": {
+                    "type": "object",
+                    "properties": {
+                      "pre_blur_px": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1
+                      },
+                      "scanlines": {
+                        "type": "object",
+                        "properties": {
+                          "cycles_per_height": {
+                            "type": "number",
+                            "minimum": 1,
+                            "maximum": 2000
+                          },
+                          "depth": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 0.15
+                          }
+                        },
+                        "required": [
+                          "cycles_per_height",
+                          "depth"
+                        ],
+                        "additionalProperties": false
+                      },
+                      "fringe_center_px": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 1.5
+                      },
+                      "paper_multiply": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 0.18
+                      },
+                      "material": {
+                        "type": "object",
+                        "properties": {
+                          "kind": {
+                            "enum": [
+                              "none",
+                              "cyanotype",
+                              "newsprint",
+                              "telemetry"
+                            ]
+                          },
+                          "strength": {
+                            "type": "number",
+                            "minimum": 0,
+                            "maximum": 1
+                          },
+                          "background_role": {
+                            "enum": [
+                              "base",
+                              "ink",
+                              "primary_accent",
+                              "secondary_accent",
+                              "warning",
+                              "paper",
+                              "paper_ink",
+                              "accent_ink"
+                            ]
+                          },
+                          "ink_role": {
+                            "enum": [
+                              "base",
+                              "ink",
+                              "primary_accent",
+                              "secondary_accent",
+                              "warning",
+                              "paper",
+                              "paper_ink",
+                              "accent_ink"
+                            ]
+                          },
+                          "accent_role": {
+                            "enum": [
+                              "base",
+                              "ink",
+                              "primary_accent",
+                              "secondary_accent",
+                              "warning",
+                              "paper",
+                              "paper_ink",
+                              "accent_ink"
+                            ]
+                          }
+                        },
+                        "required": [
+                          "kind",
+                          "strength",
+                          "background_role",
+                          "ink_role",
+                          "accent_role"
+                        ],
+                        "additionalProperties": false
+                      }
+                    },
+                    "required": [
+                      "pre_blur_px",
+                      "scanlines",
+                      "fringe_center_px",
+                      "paper_multiply",
+                      "material"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "grade",
+                  "bloom",
+                  "halation",
+                  "vignette",
+                  "grain",
+                  "aberration_px",
+                  "light_leak",
+                  "dust",
+                  "scratches",
+                  "sharpen",
+                  "denoise",
+                  "delivery_scale"
+                ],
+                "additionalProperties": false
+              },
+              "grade": {
+                "type": "object",
+                "properties": {
+                  "parameters": {
+                    "type": "object",
+                    "properties": {
+                      "lift": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "gamma": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": 0.01,
+                          "maximum": 10
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "gain": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 10
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "saturation": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 3
+                      },
+                      "shadow_tint": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "highlight_tint": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "soft_contrast": {
+                        "type": "number",
+                        "minimum": 0.8,
+                        "maximum": 1.25,
+                        "description": "Optional endpoint-normalized soft contrast; absent on legacy profiles and strength-attenuated toward identity."
+                      }
+                    },
+                    "required": [
+                      "lift",
+                      "gamma",
+                      "gain",
+                      "saturation",
+                      "shadow_tint",
+                      "highlight_tint"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "lut_path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "lut_sha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  },
+                  "preview_path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "preview_sha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  },
+                  "report_path": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "report_sha256": {
+                    "type": "string",
+                    "pattern": "^[a-f0-9]{64}$"
+                  },
+                  "measurement": {
+                    "type": "object"
+                  },
+                  "options": {
+                    "type": "object",
+                    "properties": {
+                      "soft_contrast": {
+                        "type": "number",
+                        "minimum": 0.8,
+                        "maximum": 1.25,
+                        "description": "Optional endpoint-normalized soft contrast; absent on legacy profiles and strength-attenuated toward identity."
+                      }
+                    }
+                  },
+                  "look_preset": {
+                    "enum": [
+                      "archival_crt",
+                      "parchment_scrapbook",
+                      "cyanotype_blueprint",
+                      "broadsheet_microfilm",
+                      "war_room_telemetry"
+                    ]
+                  },
+                  "intent": {
+                    "type": "object",
+                    "properties": {
+                      "lift": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": -1,
+                          "maximum": 1
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      },
+                      "gain": {
+                        "type": "array",
+                        "items": {
+                          "type": "number",
+                          "minimum": 0,
+                          "maximum": 10
+                        },
+                        "minItems": 3,
+                        "maxItems": 3
+                      }
+                    },
+                    "required": [
+                      "lift",
+                      "gain"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "asset_pregrade": {
+                    "type": "object",
+                    "properties": {
+                      "blend": {
+                        "type": "number",
+                        "minimum": 0,
+                        "maximum": 0.3
+                      },
+                      "measurement": {
+                        "type": "object"
+                      }
+                    },
+                    "required": [
+                      "blend",
+                      "measurement"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "required": [
+                  "parameters",
+                  "lut_path",
+                  "lut_sha256",
+                  "preview_path",
+                  "preview_sha256",
+                  "report_path",
+                  "report_sha256",
+                  "measurement",
+                  "options"
+                ],
+                "additionalProperties": true
+              },
+              "preset_calibration": {
+                "type": "object",
+                "properties": {
+                  "schema": {
+                    "const": "documentary-collage-calibration/1"
+                  },
+                  "preset": {
+                    "enum": [
+                      "archival_crt",
+                      "parchment_scrapbook",
+                      "cyanotype_blueprint",
+                      "broadsheet_microfilm",
+                      "war_room_telemetry"
+                    ]
+                  },
+                  "source": {
+                    "type": "object",
+                    "properties": {
+                      "repo": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "commit": {
+                        "type": "string",
+                        "pattern": "^[0-9a-f]{40}$"
+                      },
+                      "files": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "minItems": 1,
+                        "uniqueItems": true
+                      },
+                      "reference_width": {
+                        "type": "integer",
+                        "minimum": 1
+                      },
+                      "reference_height": {
+                        "type": "integer",
+                        "minimum": 1
+                      }
+                    },
+                    "required": [
+                      "repo",
+                      "commit",
+                      "files",
+                      "reference_width",
+                      "reference_height"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "values": {
+                    "type": "array",
+                    "minItems": 1,
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "path": {
+                          "type": "string",
+                          "pattern": "^/"
+                        },
+                        "requested": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              },
+                              "minItems": 3,
+                              "maxItems": 3
+                            },
+                            {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          ]
+                        },
+                        "applied": {
+                          "anyOf": [
+                            {
+                              "type": "number"
+                            },
+                            {
+                              "type": "array",
+                              "items": {
+                                "type": "number"
+                              },
+                              "minItems": 3,
+                              "maxItems": 3
+                            },
+                            {
+                              "type": "string",
+                              "minLength": 1
+                            }
+                          ]
+                        },
+                        "units": {
+                          "type": "string",
+                          "minLength": 1
+                        },
+                        "reason": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "required": [
+                        "path",
+                        "requested",
+                        "applied",
+                        "units",
+                        "reason"
+                      ],
+                      "additionalProperties": false
+                    }
+                  },
+                  "scope": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "schema",
+                  "preset",
+                  "source",
+                  "values",
+                  "scope"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "required": [
+              "id",
+              "start_frame",
+              "preset",
+              "boundary",
+              "textures",
+              "finishing",
+              "grade",
+              "preset_calibration"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 2
+        }
+      },
+      "required": [
+        "chapters"
+      ],
+      "additionalProperties": false
     }
   },
   "required": [
@@ -1460,5 +2766,5 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:mental-world:documentary-look-profile:1",
   "title": "Documentary Grade brand look profile",
-  "description": "Local, hashed brand identity and immutable craft contract. Resource paths resolve within the profile directory."
+  "description": "Local, hashed brand identity and immutable craft contract. Resource paths resolve within the profile directory. Optional collage presets/cadence preserve legacy profiles; era chapter assets are independently measured and scene boundaries are validated at binding."
 }

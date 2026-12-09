@@ -1,0 +1,43 @@
+{
+  "schema": "documentary-collage-legacy-replay/1",
+  "passed": true,
+  "comparison": "Actual original pre-Section4 builder and finisher source replayed against current implementations with unchanged local dependencies, same identity inputs and deterministic source pixels. Whole emitted profiles and selected finished rasters match exactly. This is not a whole-film playback claim.",
+  "source": {
+    "skills/direct-mental-world-motion/scripts/build_look_profile.py": {
+      "before_commit": "e9aef4cdfee23d614646b263c7733a9704859abd",
+      "before_sha256": "5ac0ce2a538de2a1167b0c643aa003dc43f361973c954160ad82869549f970e3",
+      "current_sha256": "0fcb1d778ba79e77c80b141a02d0862ef851c7ce2f18956b248db7958b754260",
+      "retained_original_source": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/legacy-replay/before-build_look_profile.py"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/finishing.py": {
+      "before_commit": "e9aef4cdfee23d614646b263c7733a9704859abd",
+      "before_sha256": "f38b17820029397141ab97a76e5ead48ba6c8d23a20d59ee54e5051de3c3a6f3",
+      "current_sha256": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989",
+      "retained_original_source": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/legacy-replay/before-compositor-finishing.py"
+    }
+  },
+  "whole_profile_equal": true,
+  "lut_sha256": "b4de1ebbcb60f8bbd483935b0b97d0969ec58b643450f40086d3d8de8aa3d9dd",
+  "frames": [
+    {
+      "frame": 0,
+      "pixel_sha256": "399a3f71185b13caf8c6aad5d618569dd43b54f6d09acbf25e3d5289cc401af8",
+      "old_current_bytes_equal": true
+    },
+    {
+      "frame": 1,
+      "pixel_sha256": "691434b98da6b7e83f947f64bf81acba3cd94299b9ad0f0333a5411b7e67d10a",
+      "old_current_bytes_equal": true
+    },
+    {
+      "frame": 23,
+      "pixel_sha256": "916c9cacae1d9d82cd493131a52e4d6344d39e6c378799fa0f286a91fff829b2",
+      "old_current_bytes_equal": true
+    },
+    {
+      "frame": 59,
+      "pixel_sha256": "bfdf4ad1fc5a04d4bb6e8e2a93126c4bcbe0b3b4c69114c59344ae3b11cf5c85",
+      "old_current_bytes_equal": true
+    }
+  ]
+}

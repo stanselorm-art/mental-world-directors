@@ -313,3 +313,140 @@ Optional local HTML or 3D plate authors must import these same resolved roles an
 Render `brand_board.png` **before style frames**. It includes original/resolved palette swatches before and after grade, display/text/numeral specimens, each graphic component, a texture strip and thumbnail mock. Inspect font legibility, material meaning, accent contrast, logo accuracy, motion/sound notes and the declared creator/subject relationship. Obtain the user's approval or record their changes before full production. Existing explicit approval of a complete demonstration brief can authorize its fictional demo board; do not treat a generated board as automatically approved for unrelated real-client work.
 
 The board is a still-image identity review. Motion, actual narration, designed sound, chapter pacing, all-boundary continuity and delivery quality still need the representative sequence and final-file review. A passed schema, valid LUT or successful render cannot supply those judgments by itself.
+
+## 9. Collage finishes and delivery cadence
+
+This extension adapts the material and cadence ideas in
+`99phx/documentary-collage-motion`, source commit
+`c2c32f4f26680fad736008cfea066403c24473c7`, principally references 02 and 09
+and `style_grade.py`. The implementation and this English guidance are original
+adaptations; retain `third_party/documentary-collage-motion/LICENSE` (MIT,
+Copyright (c) 2026 Paul Dantas). The upstream measurements describe its examples,
+not a universal recipe or an inspection of another creator's film by this project.
+
+### Select a material, preserve the identity
+
+The optional `look_preset` selects one of the following treatments. It supplies
+material, finishing and planning suggestions. It does not replace the eight
+palette roles, font files, approved BPM, logo, motion personality or sound
+identity. A preset alone does not enable posterized cadence. A profile without
+these new options retains the existing renderer path.
+
+| `look_preset` | Material direction | Brand-controlled application |
+| --- | --- | --- |
+| `archival_crt` | Soft electronic image, sinusoidal scanlines, restrained channel separation and highlight diffusion. | Paper, dark ground, ink and accent remain palette roles. Channel displacement is bounded in delivery pixels. |
+| `parchment_scrapbook` | Fibrous matte paper, quiet print wear and a restrained photographic grade. | Warmth is an intent measured against the supplied palette; the source's brown and amber swatches are not imported. |
+| `era_split` | A deliberate material change at one or more chapter boundaries. | Each chapter resolves and verifies its own preset using the same brand identity. The boundary must exist in the actual scene and have a narrative motivation. |
+| `cyanotype_blueprint` | Negative line drawing over a deep ground. | Ground, drawing and emphasis use declared palette roles. Apply the line treatment to authored artwork, not indiscriminately to text, skin or logos. |
+| `broadsheet_microfilm` | Newsprint structure with translucent marked evidence. | Use invented illustrative publications or an exact licensed source. Highlighter pigment is the brand accent and remains subordinate to readable ink. |
+| `war_room_telemetry` | Dark sculptural ground with fine grid, contour and radar marks. | Thin light and information accents come from the profile. Staggered labels remain physical annotations rather than pill-shaped interface widgets. |
+
+Explicit kit settings are applied after the preset's starting values, then the
+fixed craft constraints are enforced. `preset_calibration` retains the requested
+calibration, applied values and reasons for adjustments. Do not erase that record
+or make an out-of-range upstream amount authoritative merely because it was
+measured elsewhere.
+
+| Source calibration | Resolution under the fixed craft contract |
+| --- | --- |
+| CRT pre-blur about 0.38 px at the source reference size. | Retain a separately recorded optical pre-blur, scaled for the rendered size. Motion blur still comes from real temporal samples. |
+| Scanline period `H / 238`, modulation depth 0.132. | Use a soft sinusoidal multiplier, never alternating hard black rows; optional scanline inspection measures the actual output. |
+| Red/blue offsets from about 0.55 to 1.7 px at 720 px width. | Preserve the spatial progression but cap the final edge displacement at 1.5 master pixels. A 4K delivery does not double that cap. |
+| Highlight threshold 185/255 and contributions around 0.18–0.22. | Use the existing linear-light threshold range 0.8–0.9 and contribution range 0.02–0.10. Record this unit and range change explicitly. |
+| Near-zero CRT vignette or very dark parchment corners. | Keep the established 0.10–0.25 maximum attenuation. Neither the absent nor the extreme upstream vignette bypasses the craft limit. |
+| Source grain standard deviations and paper multiply strengths. | Resolve normalized grain to 0.005–0.02 and preserve material settings separately. Grain is animated on retained picture updates. |
+| Parchment RGB gains, warm lift, desaturation and contrast. | Derive a measured numeric/LUT grade, reducing the intent until all original brand colours and text pairs pass. Never add a second unchecked warm filter. |
+
+New optical settings live in `finishing.collage`: `pre_blur_px`, `scanlines`,
+`fringe_center_px`, `paper_multiply` and a `material` record. Material colour
+selectors name existing palette roles. The ordinary `aberration_px` remains the
+edge displacement; the centre and edge must both obey the master-pixel cap.
+The whole finishing record, including the generated grade, stays in the profile.
+
+### External image coherence
+
+Apply the profile's light asset pre-grade once to an acquired image before its
+scene placement. Retain the original bytes, derived bytes, active grade identity,
+blend amount and hash in the image receipt. Neutral matting backdrops can be
+protected during this step so a later grey-key operation still has its intended
+reference. Matting, cropping and subsequent material changes are separate
+recorded operations.
+
+The grade generator checks both numeric and actual LUT paths. For preset-enabled
+assets it also checks the combined pre-grade followed by master grade: each
+protected colour must still satisfy CIELAB D65 ΔE76 ≤6, and each required reading
+pair must retain at least 4.5:1 contrast. Passing the master alone cannot certify
+an image that has already been warmed once. Spatial paper, glow, grain and
+lighting still need inspection in the final frame.
+
+`compositor.collage_looks.pregrade_asset()` provides the same local treatment for
+already-authorized assets outside acquisition. It returns the actual image and
+a receipt. `profile_at_frame()` selects the active chapter; `profile_for_chapter()`
+provides an explicit authoring choice. Neither helper fetches a resource.
+Do not repeatedly pre-grade an already derived asset. If an image needs different
+era treatments, author and identify the variants rather than silently applying
+another transform when it is loaded.
+
+### Chapter-bound era changes
+
+An `era_split` profile carries at least two `era_split.chapters` records. Each
+record has `id`, `start_frame`, a concrete non-`era_split` `preset`, resolved
+`textures`, `finishing`, `grade`, and `boundary`. The first starts at frame zero
+with `boundary: null`; each later one names the actual adjacent shot IDs in
+`boundary.from` and `boundary.to` and states `boundary.motivation`.
+
+Keep a verified LUT, chart and report for every chapter. Top-level material and
+grade match the first chapter. Scene binding checks chapter starts against the
+real cut and transition, not a free-floating timestamp or a chapter label in a
+document. A material change cannot insert a shot, alter the six meanings, change
+approved timing or replace the brand palette. Cadence is global and restarts at
+each real cut.
+
+### Picture holds after the complete finish
+
+`cadence` is optional: `smooth`, `posterize_10` or `posterize_12`. Missing cadence
+means smooth. `cadence_phase` is a nonnegative integer measured in master frames,
+default zero. The renderer retains the approved master FPS, frame count and
+audio clock; it changes which smoothly evaluated picture is delivered at a frame.
+There is no audio stretching or new time base.
+
+For each retained source frame, evaluate the whole scene with its 3–5 shutter
+samples, grade and finish it, then hold those exact finished pixels. Grain,
+optical effects and delivery adjustments are held with the picture. Adding fresh
+grain after a hold would falsify the cadence and is forbidden. The implementation
+may skip source frames that the delivery never uses; its evidence names the
+source frames actually evaluated and reused, without claiming an unused smooth
+sequence was rendered.
+
+The cadence clock uses rational arithmetic. At the last actual cut `c`, let
+`n = output_frame - c`, `p = cadence_phase`, `r` be the target picture rate, and
+`F` the master FPS. Set `b = floor((n + p) × r / F)`, then retain source frame
+`c + max(0, ceil(b × F / r) - p)`. The cut frame itself always updates. Restart
+the same local calculation at every cut; a global modulo alone can delay a cut.
+
+| At 30 master fps | Retained update frames after a cut at zero |
+| --- | --- |
+| `posterize_10`, phase 0 | 0, 3, 6, 9, 12… |
+| `posterize_10`, phase 1 | 0, 2, 5, 8, 11… |
+| `posterize_12`, phase 0 | 0, 3, 5, 8, 10… |
+| `posterize_12`, phase 1 | 0, 2, 4, 7, 9, 12… |
+
+The short initial hold after a reset is deliberate. Evidence reports the actual
+tick map rather than assuming one global average rate proves phase correctness.
+Authored structural requirements add narrowly defined update events: the
+start of a hard-beat card's exact three-frame blank breath; the portal's final
+outgoing takeover picture; and each of the three halftone print states plus its
+clean release. A heavy drop also preserves its exact contact, three-frame camera
+shake and clean release. Their receipts identify the added frames and reasons. They do not
+add counted shots, and the audit must compare against this complete expected map
+rather than claim the changed-picture rate is exactly 10 or 12 across such events.
+Counters and odometers set their discrete value at the retained tick; all shutter
+samples for that picture use the same digits while plane motion can remain smooth.
+The exact prior delivered picture is also the source of a torn-paper snapshot,
+including its held grain and finishing.
+
+Native timing stays integer-frame or rational. When a decimal timestamp is
+required for HTML/export metadata, round down: frame 20 at 30 fps with four
+decimal places is `0.6666`. Never round it to `0.6667` and then use that number as
+the authoritative cut clock. The motion audit checks real delivered updates,
+cut alignment and declared phase independently of the profile's validity.

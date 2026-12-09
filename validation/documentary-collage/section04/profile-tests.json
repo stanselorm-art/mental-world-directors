@@ -1,0 +1,335 @@
+{
+  "schema": "documentary-collage-profile-tests/1",
+  "started_at_utc": "2026-12-09T20:55:02.751645+00:00",
+  "completed_at_utc": "2026-12-09T20:55:44.298427+00:00",
+  "git_head": "e9aef4cdfee23d614646b263c7733a9704859abd",
+  "scope": "Real local profile build/load, optional recipes and source-calibration, measured per-era numeric/LUT/pregrade chains, strict schema/provenance, repair, actual chapter/scene binding and board pixels; unchanged profile and native render regressions. No playback, listening or artistic acceptance claim.",
+  "patterns": [
+    "test_collage_look_profile.py",
+    "test_look_profile.py",
+    "test_profile_render.py"
+  ],
+  "tests_run": 63,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "passed": true,
+  "tests": [
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_actual_scene_binding_preserves_source_chapter_and_rejects_wrong_timeline",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_all_era_assets_are_independently_measured_and_fingerprinted",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_all_presets_keep_identity_craft_and_have_real_distinct_finished_pixels",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_brand_board_records_both_actual_chapter_proofs_and_defers_approval",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_cadence_alone_preserves_legacy_look_and_can_be_selected_by_cli_api",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_chapter_overrides_and_explicit_global_override_precedence",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_era_chapter_authoring_rejects_unsafe_ids_and_false_boundaries",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_independent_schema_recognizes_new_shapes_and_rejects_boolean_amounts",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_later_era_asset_change_cannot_hide_behind_valid_opening_grade",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_later_report_and_grade_identity_are_bound_even_with_updated_file_hash",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_legacy_build_has_no_new_fields_or_active_material_and_same_grade",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_pinned_calibration_source_requests_and_actual_values_are_rechecked",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_repair_rejects_source_tampering_and_chapter_asset_changes",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_repair_writes_new_assets_for_every_chapter_and_preserves_originals",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_single_preset_repair_regenerates_real_pregrade_evidence_and_clamp_provenance",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_supplied_edge_and_global_styles_win_with_explicit_centre_repair",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_unknown_and_nonfinite_style_inputs_are_rejected_before_publication",
+      "status": "passed"
+    },
+    {
+      "id": "test_collage_look_profile.CollageLookProfileTests.test_user_overrides_are_final_intent_and_recipe_requests_remain_visible",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_actual_unchanged_node_engine_palette_exactness_and_font_evidence",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_company_subject_requires_creator_brand",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_complete_neutral_profile_real_assets_and_provenance",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_complete_palette_font_matching_error_does_not_publish_neutral_substitute",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_complete_palette_matches_missing_fonts_without_changing_palette_or_grade",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_complete_palette_preserves_supplied_font_and_matches_only_missing_roles",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_complete_palette_with_all_fonts_does_not_require_engine",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_complete_palette_without_descriptor_keeps_disclosed_neutral_fonts",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_contrast_repair_preserves_float_hue_and_records_quantization",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_craft_override_and_independent_grade_override_refused",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_effect_shapes_and_snapshot_shape_fail_before_runtime",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_empty_font_licence_and_unavailable_font_fail",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_font_notice_and_font_bytes_are_both_bound",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_grade_asset_tamper_and_numeric_lut_disagreement_fail",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_independent_standard_schema_and_boolean_rejection",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_kit_wins_over_unconfirmed_descriptor_and_retains_originals",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_mid_luminance_accent_uses_real_minimum_when_headroom_is_impossible",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_named_company_and_unconfirmed_descriptor_cannot_invent_identity",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_no_grain_override_is_clamped_and_full_reason_retained",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_original_kit_metadata_cannot_discard_an_approved_colour",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_palette_override_records_source_and_keeps_original_hex",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_per_leaf_provenance_is_required",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_profile_resource_traversal_and_symlink_escape_fail",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_project_bpm_cannot_be_changed_by_brand_defaults",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_real_cli_build_and_validate",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_real_demo_kits_are_distinct_exact_and_licensed",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_repair_writes_new_profile_and_complete_grade_evidence",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_safe_overwrite_refuses_unrecorded_assets",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_source_snapshot_tamper_fails",
+      "status": "passed"
+    },
+    {
+      "id": "test_look_profile.LookProfileTests.test_unknown_missing_and_nonfinite_fields_rejected",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfileIntegrationTests.test_effect_aliases_and_procedural_edges_obey_profile",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfileIntegrationTests.test_exact_local_svg_rasterization_and_unsafe_vector_refusal",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfileIntegrationTests.test_manifest_records_effective_profile_finish_and_fixed_blur",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfileIntegrationTests.test_mutated_font_and_lut_assets_are_rejected_before_resume",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfileIntegrationTests.test_profile_mutation_refuses_stale_resume_without_touching_checkpoint",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfileIntegrationTests.test_scene_relative_profile_controls_style_and_fingerprint_inputs",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfilePixelTests.test_accent_and_font_changes_reach_every_real_component",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfilePixelTests.test_all_four_profile_highlights_have_real_distinct_pixels",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfilePixelTests.test_board_uses_every_component_exact_font_and_graded_swatches",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfilePixelTests.test_low_contrast_graph_marks_keep_brand_accent_with_ink_casing",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfilePixelTests.test_material_family_edge_and_line_weight_change_pixels",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfilePixelTests.test_motion_changes_progress_but_keeps_exact_data_and_endpoints",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfilePixelTests.test_scene_specific_style_values_cannot_override_profile",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.ProfilePixelTests.test_spatial_curves_do_not_move_authored_keyframe_times",
+      "status": "passed"
+    },
+    {
+      "id": "test_profile_render.SourceCacheTests.test_cached_sources_equal_uncached_pixels_at_every_sample_and_hold",
+      "status": "passed"
+    }
+  ],
+  "owned_sources": {
+    "skills/direct-mental-world-motion/scripts/build_look_profile.py": {
+      "before": "0fcb1d778ba79e77c80b141a02d0862ef851c7ce2f18956b248db7958b754260",
+      "after": "0fcb1d778ba79e77c80b141a02d0862ef851c7ce2f18956b248db7958b754260"
+    },
+    "skills/direct-mental-world-motion/scripts/look_profile.py": {
+      "before": "14f711e10609b9d67ef38a55a3f214f723d1b9867c2b48ff0e44d7e6d6626cfc",
+      "after": "14f711e10609b9d67ef38a55a3f214f723d1b9867c2b48ff0e44d7e6d6626cfc"
+    },
+    "skills/direct-mental-world-motion/scripts/validate_look_profile.py": {
+      "before": "6a38714c376a42ea79ea2d526e4ca307be933f4c5b2612d35f8f261ecdf5183d",
+      "after": "6a38714c376a42ea79ea2d526e4ca307be933f4c5b2612d35f8f261ecdf5183d"
+    },
+    "skills/direct-mental-world-motion/scripts/render_brand_board.py": {
+      "before": "405a2e16bbdd613818d709a151b7a45157c606fc14ef260d55d91971012b3952",
+      "after": "405a2e16bbdd613818d709a151b7a45157c606fc14ef260d55d91971012b3952"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py": {
+      "before": "0d5dbc4a56b0ba7f96b22479a047a914d8510ab729745f77ca77b67bcafe14a2",
+      "after": "0d5dbc4a56b0ba7f96b22479a047a914d8510ab729745f77ca77b67bcafe14a2"
+    },
+    "skills/direct-mental-world-motion/schemas/documentary-look-profile.schema.json": {
+      "before": "ca51da01949e423ba252f584ded643cbceff8d42429294bf5918b4d592792a32",
+      "after": "ca51da01949e423ba252f584ded643cbceff8d42429294bf5918b4d592792a32"
+    },
+    "skills/direct-mental-world-motion/tests/test_collage_look_profile.py": {
+      "before": "e4d09fa73fe3cf50f525079a7186aa627659c507f4e522e63d3090cb7966a446",
+      "after": "e4d09fa73fe3cf50f525079a7186aa627659c507f4e522e63d3090cb7966a446"
+    }
+  },
+  "dependencies": {
+    "skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": {
+      "before": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222",
+      "after": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/finishing.py": {
+      "before": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989",
+      "after": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/renderer.py": {
+      "before": "d03641ca0ab8e0a4bbf117cd89ca0de8348dbd9a964a906bb9dac34b1a2be34d",
+      "after": "d03641ca0ab8e0a4bbf117cd89ca0de8348dbd9a964a906bb9dac34b1a2be34d"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/cadence.py": {
+      "before": "c9da0852eb452a021a81351f1a73a41ae3c9636f4e0c6c1e41074038043b8a93",
+      "after": "c9da0852eb452a021a81351f1a73a41ae3c9636f4e0c6c1e41074038043b8a93"
+    },
+    "skills/direct-mental-world-motion/scripts/make_brand_grade.py": {
+      "before": "a11d512ffbd2b64ba5974f354500b49b9d3b96bfa249c085fd64d9cf6d479523",
+      "after": "a11d512ffbd2b64ba5974f354500b49b9d3b96bfa249c085fd64d9cf6d479523"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/components.py": {
+      "before": "6f39c04b024500859e3ff04400d34d522f0841b63c14899dfc74acdd4c2f8193",
+      "after": "6f39c04b024500859e3ff04400d34d522f0841b63c14899dfc74acdd4c2f8193"
+    }
+  },
+  "owned_sources_unchanged": true,
+  "dependencies_unchanged": true,
+  "test_sources": {
+    "skills/direct-mental-world-motion/tests/test_collage_look_profile.py": "e4d09fa73fe3cf50f525079a7186aa627659c507f4e522e63d3090cb7966a446",
+    "skills/direct-mental-world-motion/tests/test_look_profile.py": "b0a22c51fc9a6a0415faefe88316d1adc1559bc706bc84aad1331c1cab373275",
+    "skills/direct-mental-world-motion/tests/test_profile_render.py": "c2627fd1995e9de97cee0a7682760a8b0bfb59d220e9e6e4c2e6e87fa52505b1"
+  },
+  "log_sha256": "7678a80af8660b38990ddec33065a6443c85ddc6651b340981e00c8e78429c1f"
+}

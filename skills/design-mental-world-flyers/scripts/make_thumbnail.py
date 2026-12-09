@@ -5,6 +5,11 @@ All brand decisions come from one validated local look profile. Exact source
 assets and notices are retained; final PNGs use the motion companion's actual
 material, typography and finishing code. Objective checks never approve the
 saved small image on behalf of a viewer.
+
+The optional collage material/finish wiring follows the original adaptations of
+99phx/documentary-collage-motion reference02 and style_grade.py, source commit
+c2c32f4f26680fad736008cfea066403c24473c7. Preserve its MIT notice at
+third_party/documentary-collage-motion/LICENSE (Copyright (c) 2026 Paul Dantas).
 """
 from __future__ import annotations
 
@@ -123,6 +128,7 @@ def shared_modules(motion_skill=None):
     modules = {}
     for key, name in (("profile", "look_profile"), ("skin", "compositor.profile_skin"),
                       ("type", "compositor.typography"), ("finish", "compositor.finishing"),
+                      ("looks", "compositor.collage_looks"),
                       ("renderer", "compositor.renderer"), ("style", "validate_style_mode"),
                       ("metrics", "quality_metrics")):
         module = importlib.import_module(name)
@@ -327,12 +333,21 @@ class Composition:
         self.size, self.profile, self.modules = size, profile, modules
         self.directory, self.identity = directory, identity
         self.nodes, self.type_records, self.asset_records = [], [], []
+        self.filters = []
         palette, thumbnail = profile["palette"], profile["thumbnail"]
         self.background = palette[thumbnail["background_role"]]
         self.ink, self.accent = palette[thumbnail["text_role"]], palette[thumbnail["accent_role"]]
         style = modules["skin"].skin_component({"component": "document_callout", "size": list(size)}, profile)
         style["paper_color"] = self.background
         self.canvas = modules["skin"].material_plane(size, style, SEED)
+        if profile.get("look_preset"):
+            self.canvas = modules["looks"].apply_preset_material(
+                self.canvas, profile,
+                layer={"id": "packaging-background", "kind": "texture", "role": "background",
+                       "material_roles": {"background_role": thumbnail["background_role"],
+                                          "ink_role": thumbnail["text_role"],
+                                          "accent_role": thumbnail["accent_role"]}},
+                frame=0, seed=SEED)
         background = directory / "assets" / (identity + "-background.png")
         save_png(self.canvas, background)
         self.nodes.append(f'<image id="material-background" x="0" y="0" width="{size[0]}" height="{size[1]}" href="{_uri(background, "image/png")}"/>')
@@ -413,8 +428,35 @@ class Composition:
         paragraph = None
         if role == "text":
             spec, plane, paragraph = balance_paragraph(spec, plane, self.modules["type"], self.directory)
-        self.canvas.alpha_composite(plane, (x, y))
         mask = Image.new("L", self.size); mask.paste(plane.getchannel("A"), (x, y))
+        support, filter_attribute = None, ""
+        collage = self.profile["finishing"].get("collage")
+        if self.profile.get("look_preset") and collage is not None:
+            preblur = collage["pre_blur_px"]
+            fringe = self.profile["finishing"]["aberration_px"]
+            if preblur or fringe:
+                # An actual brand-ground underprint separates type from noisy
+                # paper before the unchanged optical finish. It does not make
+                # the letters heavier, exempt them from CRT effects, or change
+                # the original glyph-core mask used for decoded-pixel checks.
+                radius = max(1, math.ceil(skin["line_width"]+3*preblur+fringe))
+                support_mask = mask.filter(ImageFilter.MaxFilter(2*radius+1))
+                backing = Image.new("RGBA", self.size, _rgb(self.background)+(255,))
+                backing.putalpha(support_mask)
+                self.canvas.alpha_composite(backing)
+                support_path = self.directory / "masks" / (self.identity+"-"+identity+"-underprint.png")
+                save_png(support_mask, support_path)
+                support = {"method": "brand_background_glyph_underprint", "radius_px": radius,
+                    "color_role": self.profile["thumbnail"]["background_role"], "color": self.background,
+                    "source_settings": {"pre_blur_px": preblur, "aberration_px": fringe,
+                                        "component_line_width": skin["line_width"]},
+                    "support_mask": record(support_path, self.directory),
+                    "glyph_mask_changed": False, "stage": "editable prefinish before shared finish once",
+                    "reason": "Separate actual glyphs from textured ground while retaining the complete optical treatment"}
+                filter_id = self.identity+"-"+identity+"-underprint"
+                self.filters.append(f'<filter id="{escape(filter_id)}" filterUnits="userSpaceOnUse" x="0" y="0" width="{self.size[0]}" height="{self.size[1]}" color-interpolation-filters="sRGB"><feMorphology in="SourceAlpha" operator="dilate" radius="{radius}" result="glyph-support"/><feFlood flood-color="{_svg_color(self.background)}" result="brand-ground"/><feComposite in="brand-ground" in2="glyph-support" operator="in" result="underprint"/><feMerge><feMergeNode in="underprint"/><feMergeNode in="SourceGraphic"/></feMerge></filter>')
+                filter_attribute = f' filter="url(#{escape(filter_id)})"'
+        self.canvas.alpha_composite(plane, (x, y))
         mask_path = self.directory / "masks" / (self.identity + "-" + identity + ".png")
         save_png(mask, mask_path)
         exact_font, _ = self.modules["type"].load_font(spec, self.directory)
@@ -428,12 +470,14 @@ class Composition:
             for index, word in enumerate(words):
                 content = word["text"]
                 spans.append(f'<tspan x="{x+word["box"][0]:.6f}" y="{y+top+ascent:.6f}">{escape(content)}</tspan>')
-        self.nodes.append(f'<text id="{escape(identity)}" font-family="{escape(font["family"])}" font-size="{pixels}" letter-spacing="{skin["tracking"]}" fill="{_svg_color(self.ink)}" xml:space="preserve">{" ".join(spans)}</text>')
+        self.nodes.append(f'<text id="{escape(identity)}" font-family="{escape(font["family"])}" font-size="{pixels}" letter-spacing="{skin["tracking"]}" fill="{_svg_color(self.ink)}" xml:space="preserve"{filter_attribute}>{" ".join(spans)}</text>')
         item = {"id": identity, "text": spec["text"], "font_role": role, "font_sha256": font["sha256"],
                 "position": [x, y], "spec": spec, "mask": record(mask_path, self.directory),
                 "words": deepcopy(plane.info["words"]), "line_count": plane.info["line_count"]}
         if paragraph is not None:
             item["paragraph_layout"] = paragraph
+        if support is not None:
+            item["optical_underprint"] = support
         self.type_records.append(item)
         return item
 
@@ -455,7 +499,9 @@ class Composition:
     def save(self, stem):
         prefinish = self.directory / (stem + "-prefinish.png")
         save_png(self.canvas.convert("RGB"), prefinish)
-        finished = self.modules["finish"].finish_frame(self.canvas.convert("RGB"), self.profile["finishing"], frame=0, seed=SEED)
+        finished = self.modules["finish"].finish_frame(
+            self.canvas.convert("RGB"), self.profile["finishing"], frame=0, seed=SEED,
+            profile=self.profile)
         final = self.directory / (stem + ".png")
         save_png(finished, final)
         faces, font_records, seen = [], [], set()
@@ -473,7 +519,11 @@ class Composition:
         metadata = {"source_stage": "editable pre-finish composition", "final_png": final.name,
                     "profile_sha256": self.profile["_runtime"]["sha256"], "finishing": self.profile["finishing"],
                     "note": "Exact text, shapes and original image/vector assets remain editable. Regenerate the final PNG after edits; the deterministic spatial finish is applied once outside this SVG."}
-        source.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.size[0]}" height="{self.size[1]}" viewBox="0 0 {self.size[0]} {self.size[1]}">\n<metadata>{escape(json.dumps(metadata, ensure_ascii=False))}</metadata>\n<defs><style>{escape("".join(faces))}</style></defs>\n' + "\n".join(self.nodes) + "\n</svg>\n", encoding="utf-8")
+        if self.profile.get("look_preset"):
+            metadata["collage_look"] = {"preset": self.profile["look_preset"],
+                "chapter": self.profile.get("era_split", {}).get("chapters", [{}])[0].get("id"),
+                "frame": 0, "cadence_scope": "Single still; no temporal holds or audio are generated"}
+        source.write_text(f'<svg xmlns="http://www.w3.org/2000/svg" width="{self.size[0]}" height="{self.size[1]}" viewBox="0 0 {self.size[0]} {self.size[1]}">\n<metadata>{escape(json.dumps(metadata, ensure_ascii=False))}</metadata>\n<defs><style>{escape("".join(faces))}</style>{"".join(self.filters)}</defs>\n' + "\n".join(self.nodes) + "\n</svg>\n", encoding="utf-8")
         return finished, final, source, font_records, prefinish
 
 

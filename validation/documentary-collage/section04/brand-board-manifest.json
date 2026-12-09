@@ -1,0 +1,34 @@
+{
+  "schema": "documentary-collage-brand-board-evidence/1",
+  "records": [
+    {
+      "brand": "northvale",
+      "preset": "broadsheet_microfilm",
+      "original_kit": "/workspace/scratch/c875cf2889e2/mental-world-visual-review/examples/documentary-demo/brands/northvale/brand_kit.json",
+      "original_kit_sha256": "67dcda5c25e5c296b43c4db7c2bc31484176b41181b3b088a6c15a5b97889f98",
+      "profile": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/retained-brand-boards/northvale/direction/look_profile.json",
+      "profile_sha256": "ae89c710a415ed2ef9d507e4723e99ca5f3a5fee65f2c222d584755789a36583",
+      "board": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/retained-brand-boards/northvale/brand_board.png",
+      "board_sha256": "03c98d99590259484fc833bda1301e61c0af429424339ee4bbbfc39c65a9a499",
+      "metadata": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/retained-brand-boards/northvale/brand_board.json",
+      "validation": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/retained-brand-boards/northvale/profile-validation.json",
+      "validation_passed": true,
+      "status": "rendered_pending_actual_visual_review"
+    },
+    {
+      "brand": "voltcrate",
+      "preset": "archival_crt",
+      "original_kit": "/workspace/scratch/c875cf2889e2/mental-world-visual-review/examples/documentary-demo/brands/voltcrate/brand_kit.json",
+      "original_kit_sha256": "451f4895d3195a6326f9d035fa4fbf141ef9a09ff735e13aeec5eb8a71656589",
+      "profile": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/retained-brand-boards/voltcrate/direction/look_profile.json",
+      "profile_sha256": "85defc39054e1b9ab7ed0e09a49b9a49a425c9735014f221cbfc2cabd596f41f",
+      "board": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/retained-brand-boards/voltcrate/brand_board.png",
+      "board_sha256": "e5c734a3c69f99800a4e915d34c214e5cdf4b992b67b4b725c12a3cc86fdf14b",
+      "metadata": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/retained-brand-boards/voltcrate/brand_board.json",
+      "validation": "/workspace/scratch/c875cf2889e2/collage-section4-profile-tests/retained-brand-boards/voltcrate/profile-validation.json",
+      "validation_passed": true,
+      "status": "rendered_pending_actual_visual_review"
+    }
+  ],
+  "scope": "Actual profile-driven static brand boards. No visual approval, full-film playback, listening or artistic score is inferred."
+}

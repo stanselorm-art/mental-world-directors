@@ -1,0 +1,9 @@
+test_native_packages_keep_measured_glyph_contrast_under_real_preset_finish (test_collage_packaging.CollagePackagingTests.test_native_packages_keep_measured_glyph_contrast_under_real_preset_finish) ... ok
+test_newsprint_material_respects_the_thumbnail_dark_role (test_collage_packaging.CollagePackagingTests.test_newsprint_material_respects_the_thumbnail_dark_role) ... ok
+test_saved_outputs_use_the_actual_shared_optical_finish_once (test_collage_packaging.CollagePackagingTests.test_saved_outputs_use_the_actual_shared_optical_finish_once) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 53.980s
+
+OK
+

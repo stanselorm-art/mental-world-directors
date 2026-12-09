@@ -1,0 +1,43 @@
+{
+  "recorded_at": "2026-12-09T21:05:50.119014+00:00",
+  "status": "passed",
+  "tests_run": 11,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "seconds": 95.79702208299932,
+  "scope": "Existing no-preset packaging regression on both supplied brands; independent three-test collage package result recorded alongside.",
+  "test_modules": [
+    "test_documentary_packaging"
+  ],
+  "files_before": {
+    "skills/design-mental-world-flyers/scripts/make_thumbnail.py": {
+      "sha256": "9972609e2eb7bbf25e14d43bd0970e7ec97db6ad7c320fe62ac82918d1928d01",
+      "size_bytes": 52895
+    },
+    "skills/design-mental-world-flyers/tests/test_collage_packaging.py": {
+      "sha256": "63af778a47fd84445ff0642038954f30c872efa683a3d52586d697a83c2fe740",
+      "size_bytes": 8761
+    },
+    "skills/design-mental-world-flyers/tests/test_documentary_packaging.py": {
+      "sha256": "180a48737a091f656abdfb139691d5fdd655474141b958132eda9d92fdcda4a5",
+      "size_bytes": 15484
+    }
+  },
+  "files_after": {
+    "skills/design-mental-world-flyers/scripts/make_thumbnail.py": {
+      "sha256": "9972609e2eb7bbf25e14d43bd0970e7ec97db6ad7c320fe62ac82918d1928d01",
+      "size_bytes": 52895
+    },
+    "skills/design-mental-world-flyers/tests/test_collage_packaging.py": {
+      "sha256": "63af778a47fd84445ff0642038954f30c872efa683a3d52586d697a83c2fe740",
+      "size_bytes": 8761
+    },
+    "skills/design-mental-world-flyers/tests/test_documentary_packaging.py": {
+      "sha256": "180a48737a091f656abdfb139691d5fdd655474141b958132eda9d92fdcda4a5",
+      "size_bytes": 15484
+    }
+  },
+  "source_unchanged": true,
+  "log_sha256": "ef3820614b5fca8026c3ca335c9583a69b9d05a06e5f0656b99d67a1d5078d87"
+}
