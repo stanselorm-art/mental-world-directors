@@ -6,6 +6,12 @@ The generated local HTML viewer seeks the supplied global frame through a
 completion Promise; it contains no remote dependencies, timers or second theme.
 Shared full-film finishing is deliberately applied after composition, once.
 """
+# Physical motion uses the same native implementation adapted from
+# 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
+# skills/documentary-collage-motion/references/01-motion-and-easing.md and
+# skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
+# Copyright (c) 2026 Paul Dantas. MIT; retained notice:
+# third_party/documentary-collage-motion/LICENSE. No GSAP/hosted dependency.
 from __future__ import annotations
 
 import argparse
@@ -23,6 +29,7 @@ from compositor.cli import atomic_frame,atomic_json,digest,frame_name
 from compositor.components import render_component
 from compositor.profile_skin import profile_evidence,profile_from,skin_component,skin_type
 from compositor.typography import plane_size,render_type
+from compositor.physical_motion import MOTION_FIELDS
 from look_profile import read_json
 
 SCHEMA="documentary-native-plate/1"
@@ -31,13 +38,20 @@ SCHEMA="documentary-native-plate/1"
 def validate_spec(value):
     if not isinstance(value,dict) or value.get("schema")!=SCHEMA:
         raise ValueError(f"Plate schema must be {SCHEMA}")
-    allowed={"schema","look_profile","kind","spec","fps","start_frame","end_frame","seed"}
+    allowed={"schema","look_profile","kind","spec","fps","start_frame","end_frame","seed","canvas_size"}
     if set(value)-allowed: raise ValueError("Unknown plate fields: "+", ".join(sorted(set(value)-allowed)))
-    if value.get("kind") not in {"component","text"} or not isinstance(value.get("spec"),dict):
-        raise ValueError("Plate kind must be component/text with a native spec object")
+    if value.get("kind") not in {"component","text","image","shape","texture"} or not isinstance(value.get("spec"),dict):
+        raise ValueError("Plate kind must be component/text/image/shape/texture with a native spec object")
     if not isinstance(value.get("look_profile"),str) or not value["look_profile"] or "://" in value["look_profile"]:
         raise ValueError("Plate requires a local look_profile.json path")
     size=plane_size(value["spec"])
+    if value["kind"]=="image" and (not isinstance(value["spec"].get("path"),str) or not value["spec"]["path"].strip() or "://" in value["spec"]["path"]):
+        raise ValueError("An image plate needs a local source path")
+    if "canvas_size" in value:
+        canvas=value["canvas_size"]
+        if not isinstance(canvas,(list,tuple)) or len(canvas)!=2 or any(type(v)is not int or v<=0 for v in canvas) or canvas[0]*canvas[1]>64_000_000:
+            raise ValueError("Plate canvas_size must be two positive integers below 64 million pixels")
+        size=tuple(canvas)
     try: fps=Fraction(str(value.get("fps",30)))
     except (ValueError,ZeroDivisionError) as exc: raise ValueError("FPS must be a positive rational number") from exc
     if fps<=0: raise ValueError("FPS must be positive")
@@ -49,11 +63,68 @@ def validate_spec(value):
     return fps,size
 
 
+def uses_native_motion(value):
+    return "canvas_size" in value or value["kind"] not in {"component","text"} or any(key in value["spec"] for key in MOTION_FIELDS)
+
+
+def native_motion_scene(value,profile):
+    """A real transparent native plane, not an independent HTML animator.
+
+    Old component/text specifications retain their exact source-only route.
+    Opt-in motion plates include the same finite exposure/geometry as Tier B;
+    consumers must not apply that layer's physical motion or blur a second time.
+    All local asset paths remain relative to the profile directory, as fonts
+    and logo assets are in the existing native-plate contract.
+    """
+    fps,size=validate_spec(value)
+    layer={"id":"plate","role":"midground","x":size[0]/2,"y":size[1]/2,
+           **value["spec"],"kind":value["kind"]}
+    # Roles preserve the normal schema, but empty helper planes are invisible
+    # and excluded when drawing the exported isolated layer.
+    inert=[{"id":"empty-"+role,"role":role,"kind":"shape","size":[1,1],"opacity":0,"fill":[0,0,0,0]}
+           for role in ("background","midground","foreground","atmosphere") if role!=layer["role"]]
+    return {"schema":"mental-world-compositor/1","width":size[0],"height":size[1],"fps":str(fps),
+            "total_frames":value["end_frame"],"seed":value.get("seed",0),"look_profile":profile,
+            "motion_blur":{"subframes":3,"shutter":.5},
+            "shots":[{"id":"plate-shot","start_frame":0,"end_frame":value["end_frame"],
+                      "layers":[layer,*inert]}],"transitions":[]}
+
+
+def _native_motion_renderer(value,profile):
+    from compositor.renderer import Renderer
+    return Renderer(native_motion_scene(value,profile),profile["_runtime"]["root"])
+
+
+def render_motion_plate_frame(renderer,frame):
+    from compositor.renderer import unpremultiply,project
+    shot=renderer.scene["shots"][0];layer=shot["layers"][0]
+    times=renderer.sample_times(frame)
+    renderer._frame_source_keys=set()
+    renderer._exposure_bin=renderer._effective_shutter/len(times)
+    try:
+        samples=[renderer.shot(shot,time,only_layer=layer["id"],transparent=True) for time in times]
+    finally:
+        renderer._exposure_bin=0.
+    result=unpremultiply(sum(samples)/len(samples))
+    metadata={key:renderer.source_metadata[key] for key in sorted(renderer._frame_source_keys)}
+    renderer._frame_source_keys=None
+    result.info.update(native_motion={"global_frame":frame,"sample_times":times,
+                                      "exposure_guard":renderer._exposure_guard,
+                                      "resolved_motion":layer.get("_physical_motion"),
+                                      "transform":project(layer,shot.get("camera",{}),frame,renderer.width,renderer.height),
+                                      "events":renderer.motion_events,"source_metadata":metadata,
+                                      "scope":"Same native geometry/raster and real temporal exposure, ungraded RGBA; do not animate or blur this physical layer twice"},
+                       profile_motion=renderer.profile["motion"],profile_sound=renderer.profile["sound"])
+    return result
+
+
 def render_plate_frame(value,profile,frame):
     """Return the same ungraded RGBA source a native scene uses at this frame."""
     fps,_=validate_spec(value)
     if type(frame)is not int or not value["start_frame"]<=frame<value["end_frame"]:
         raise ValueError("Requested plate frame is outside its exported global interval")
+    if uses_native_motion(value):
+        return render_motion_plate_frame(_native_motion_renderer(value,profile),frame)
     if value["kind"]=="component":
         spec=skin_component(value["spec"],profile)
         return render_component(spec,frame=frame,fps=float(fps),seed=value.get("seed",0),asset_root=profile["_runtime"]["root"])
@@ -67,7 +138,11 @@ def _inputs(specification_path,value,profile):
     inputs={"specification":{"path":str(specification_path),"sha256":digest(specification_path),"value":value},
             "profile":profile_evidence(profile),"pillow":PIL.__version__,"numpy":np.__version__,
             "code":{str(path.relative_to(directory.parent)):digest(path) for path in files}}
-    if profile["_runtime"].get("logo_path"):
+    if uses_native_motion(value):
+        from compositor.renderer import scene_assets
+        paths=scene_assets(native_motion_scene(value,profile),profile["_runtime"]["root"])
+        inputs["motion_assets"]={str(path):digest(path) for path in paths}
+    if profile["_runtime"].get("logo_path") or any(Path(path).suffix.lower()==".svg" for path in inputs.get("motion_assets",{})):
         from media_tools import resolve_tool
         executable=Path(resolve_tool("ffmpeg",required=True))
         inputs["svg_rasterizer"]={"path":str(executable),"sha256":digest(executable)}
@@ -132,13 +207,14 @@ def export_plate(specification,output,*,resume=False):
     specification=Path(specification).resolve();value=read_json(specification)
     fps,size=validate_spec(value);profile_path=(specification.parent/value["look_profile"]).resolve()
     profile=profile_from(profile_path)
+    motion_renderer=_native_motion_renderer(value,profile) if uses_native_motion(value) else None
     fingerprint,inputs=_inputs(specification,value,profile)
     output=Path(output).absolute()
     if output.is_symlink() or (output/"frames").is_symlink(): raise ValueError("Plate output/frames cannot be symlinks")
     checkpoint=output/"plate_checkpoint.json";manifest_path=output/"plate_manifest.json";viewer=output/"index.html"
     for path in (checkpoint,manifest_path,viewer):
         if path.is_symlink(): raise ValueError("Plate metadata/viewer cannot follow symlinks")
-    sources={Path(path).resolve() for path in inputs["profile"]["assets"]}|{specification}
+    sources={Path(path).resolve() for path in [*inputs["profile"]["assets"],*inputs.get("motion_assets",{})]}|{specification}
     if any(path.resolve() in sources for path in (checkpoint,manifest_path,viewer)):
         raise ValueError("Plate output cannot replace an input")
     records={}
@@ -158,6 +234,9 @@ def export_plate(specification,output,*,resume=False):
             "alpha":"straight RGBA PNG; native composition converts to associated alpha before interpolation",
             "finishing_scope":"Native source plane only. Apply the shared profile grade and complete finishing once after final composition.",
             "profile_motion":profile["motion"],"profile_sound":profile["sound"],"status":"incomplete"}
+    if motion_renderer is not None:
+        report["motion_scope"]="Native physical geometry and three real temporal samples are already in each RGBA frame. Composite at the authored placement; do not repeat layer motion/blur. Shared master finishing still happens once."
+        report["physical_motion_events"]=motion_renderer.motion_events
     def checkpoint_now():
         report["completed_frame_count"]=len(records)
         atomic_json(checkpoint,report);atomic_json(manifest_path,report)
@@ -165,7 +244,7 @@ def export_plate(specification,output,*,resume=False):
     try:
         for frame in range(value["start_frame"],value["end_frame"]):
             if str(frame) in records: continue
-            image=render_plate_frame(value,profile,frame)
+            image=render_motion_plate_frame(motion_renderer,frame) if motion_renderer is not None else render_plate_frame(value,profile,frame)
             if image.mode!="RGBA" or image.size!=size: raise ValueError("Native plate returned inconsistent RGBA dimensions")
             row=atomic_frame(output/frame_name(frame),image)
             records[str(frame)]={**row,"frame":frame,"file":frame_name(frame),"source_metadata":dict(image.info)}

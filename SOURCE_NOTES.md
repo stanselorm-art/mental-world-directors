@@ -8,6 +8,21 @@ The [source manifest](third_party/documentary-collage-motion/source_manifest.jso
 
 Section 1 adapts the planning and cutout prompt principles in `references/06-assets-and-prompts.md` into the image-provider interface, complete resumable image plans, explicit host-tool handoffs, per-image rights records and original English sourcing/capture guidance. Built-in still-image creation and rights-checked web sourcing are authoring capabilities supplied by the host; the Python renderer does not pretend to call those tools itself. Provider failures preserve the planned shots and record licensed or procedural substitutions. Original source bytes remain separate from local derivatives.
 
+Section 2 adapts `references/01-motion-and-easing.md`,
+`references/09-v2-physical-craft-and-seams.md`, the source skill and directing
+rules into seven deterministic physical entrances, six named easing curves,
+registered paper joints, projective image-plane motion, real mask/path/sheet
+changes and a source-bound motion/layout review. The implementation uses this
+repository's native frame clock, exposure sampling, profile binding and local
+RGBA-to-HTML export. It does not copy a JavaScript animation runtime. Brand
+archetypes weight mechanisms; the active look profile supplies their personality.
+The source's four-plane speed example is resolved into compliant camera
+parallax plus a separately authored foreground crossing. New FFmpeg/NumPy
+diagnostics inspect every frame in each shot's final 40 percent, distinguish
+fine grain from structural movement, and preserve the difference between a
+machine warning and an actual artistic verdict. The source manifest maps each
+adapted upstream file to its local implementation and original English guide.
+
 `scripts/archive_fetcher.py` is excluded: an archive URL or collection label cannot establish individual public-domain rights, and its retrieval assumptions do not meet this project's evidence requirements. `scripts/setup_env.sh` is excluded: no installer, account provisioning, model acquisition or new production dependency is adopted. Source references to hosted video/voice/music services, fixed palettes, fixed BPM, creator imitation, automatic vertical framing and beat-derived shot counts are also excluded. The existing style modes, approved shot formula, three layers, six transition meanings, brand profile and review gates retain precedence.
 
 Only this inspected source revision is used for the collage integration. The historical Documentary Grade source adoptions and their preserved notices remain recorded below; this addition does not replace their licensing or claim a new audit of different upstream revisions.

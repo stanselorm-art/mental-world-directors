@@ -6,6 +6,13 @@ This avoids RGBA's hidden unpremultiply/re-premultiply and four slow float
 warps. One-channel quantization is bounded by 1/255; analytical tests retain
 that explicit tolerance rather than claiming a floating-point image sampler.
 """
+# Physical-motion integration adapts recipes from 99phx/documentary-collage-motion
+# c2c32f4f26680fad736008cfea066403c24473c7, files
+# skills/documentary-collage-motion/references/01-motion-and-easing.md and
+# skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
+# Copyright (c) 2026 Paul Dantas. MIT; retained notice:
+# third_party/documentary-collage-motion/LICENSE. Projection/sampling code is
+# implemented locally with NumPy/Pillow; no upstream hosted runtime is used.
 from __future__ import annotations
 from collections import OrderedDict
 from fractions import Fraction
@@ -29,12 +36,17 @@ from .transfers import (RegisteredMorph, transfer_geometry, sweep_plane, ownersh
 from .finishing import finish_frame, brand_drift
 from .profile_skin import (bind_scene, legacy_color, profile_assets,
                            profile_keyframes, material_plane, motion_progress, apply_card_edge)
+from .physical_motion import (prepare_scene as prepare_motion_scene, evaluate_motion,
+                              shake_offset, raster_phase, source_image_spec,
+                              apply_raster_motion, motion_assets, prepare_layer, verify_sheet_sources,
+                              raster_motion_points)
 
 SCHEMA = "mental-world-compositor/1"
 TRANSITIONS = frozenset({"fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"})
 ROLES = frozenset({"background", "midground", "foreground", "atmosphere"})
 ANIMATED_COMPONENTS = frozenset({"counter", "map_route", "timeline_bar", "data_chart", "chapter_card", "title_sting", "end_card"})
-LAYER_DEFAULTS = {"x": 0, "y": 0, "scale": 1, "scale_x": 1, "scale_y": 1, "rotation": 0, "opacity": 1}
+LAYER_DEFAULTS = {"x": 0, "y": 0, "scale": 1, "scale_x": 1, "scale_y": 1, "rotation": 0, "opacity": 1,
+                  "rotation_x": 0, "rotation_y": 0}
 # A shared native-pixel craft limit, independent of brand identity. The
 # configured shutter remains the upper bound; slow exposures stay unchanged.
 REGISTERED_EXPOSURE_LIMIT_PX = 4.
@@ -92,6 +104,18 @@ def composite(destination, source, mode="normal"):
 
 def project(layer, camera, frame, width, height):
     transform, view = profile_keyframes(layer, frame, LAYER_DEFAULTS), profile_keyframes(camera, frame, CAMERA_DEFAULTS)
+    if any(key in layer for key in ("_physical_motion", "idle_motion", "puppet", "pivot")):
+        physical = evaluate_motion(layer, frame, width, height)
+        for name in ("x", "y", "rotation", "rotation_x", "rotation_y"):
+            transform[name] += physical[name]
+        transform["scale"] *= physical["scale"]
+        transform["opacity"] *= physical["opacity"]
+        for name in ("pivot", "perspective"):
+            if name in physical: transform[name] = physical[name]
+    if "perspective" in layer: transform["perspective"] = float(layer["perspective"])
+    if camera.get("_physical_shakes"):
+        shake_x, shake_y = shake_offset(camera, frame)
+        view["x"] -= shake_x; view["y"] -= shake_y
     focal = float(camera.get("focal_length", 1200))
     denominator = focal+float(layer.get("z", 0))-view["z"]
     if focal <= 0 or denominator <= 0 or view["zoom"] <= 0:
@@ -104,6 +128,55 @@ def project(layer, camera, frame, width, height):
             "depth_factor": depth, "focus_blur": abs(float(layer.get("z", 0))-view["focus_z"])/focal*view["focus_blur"]}
 
 
+def plane_matrix(transform, source_size, delivery_scale=1):
+    """Forward source-pixel homography, including the actual articulated pivot.
+
+    X/Y/Z rotations are composed in that order. Positive local Z approaches
+    the lens. The same matrix supplies raster inverse sampling and native-pixel
+    exposure probes; an edge cannot cross the lens or a singular plane.
+    """
+    w, h = source_size
+    pivot = transform.get("pivot", [.5, .5])
+    sx, sy = transform["scale"]*transform["scale_x"], transform["scale"]*transform["scale_y"]
+    ax, ay, az = (math.radians(transform.get(name, 0)) for name in ("rotation_x", "rotation_y", "rotation"))
+    cx, cy, cz, snx, sny, snz = math.cos(ax), math.cos(ay), math.cos(az), math.sin(ax), math.sin(ay), math.sin(az)
+    rx = np.array([[1.,0,0],[0,cx,-snx],[0,snx,cx]])
+    ry = np.array([[cy,0,sny],[0,1.,0],[-sny,0,cy]])
+    rz = np.array([[cz,-snz,0],[snz,cz,0],[0,0,1.]])
+    rotation = rz@ry@rx@np.diag([sx,sy,1.])
+    focal = float(transform.get("perspective", 1050.))
+    if not math.isfinite(focal) or focal <= 0: raise ValueError("Plane perspective must be positive")
+    x,y = transform["x"],transform["y"]
+    matrix = np.array([[focal*rotation[0,0]-x*rotation[2,0],focal*rotation[0,1]-x*rotation[2,1],x*focal],
+                       [focal*rotation[1,0]-y*rotation[2,0],focal*rotation[1,1]-y*rotation[2,1],y*focal],
+                       [-rotation[2,0],-rotation[2,1],focal]],np.float64)
+    matrix = matrix@np.array([[1.,0.,-w*pivot[0]],[0.,1.,-h*pivot[1]],[0.,0.,1.]])
+    support = matrix@np.array([[0.,w,w,0.],[0.,0.,h,h],[1.,1.,1.,1.]])
+    if not np.all(np.isfinite(support)) or np.min(support[2]) <= 1e-6 or abs(np.linalg.det(matrix)) < 1e-8:
+        raise ValueError("Projective plane crosses the lens or is singular")
+    matrix[:2] *= delivery_scale
+    return matrix/matrix[2,2]
+
+
+def projected_points(points, transform, source_size, delivery_scale=1):
+    """Actual projected controls; ordinary old affine planes keep old math."""
+    if not transform.get("rotation_x",0) and not transform.get("rotation_y",0) and "pivot" not in transform:
+        return plane_points(points,transform,source_size)*delivery_scale
+    points=np.asarray(points,np.float64)
+    projected=plane_matrix(transform,source_size,delivery_scale)@np.column_stack((points,np.ones(len(points)))).T
+    if np.any(projected[2]<=0):raise ValueError("Projected point crosses the lens")
+    return (projected[:2]/projected[2]).T
+
+
+def centered_affine_pose(transform, source_size):
+    """Represent an articulated affine plane by its centre for registration."""
+    if "pivot" not in transform:return transform
+    centre=projected_points([[source_size[0]/2,source_size[1]/2]],transform,source_size)[0]
+    out={**transform,"x":float(centre[0]),"y":float(centre[1])}
+    out.pop("pivot",None)
+    return out
+
+
 def warp_plane(source, transform, size, delivery_scale=1):
     """Warp associated channels once into a clipped ROI with subpixel centers."""
     image = source if isinstance(source, Image.Image) and source.mode == "RGBa" else associated_image(source)
@@ -111,6 +184,19 @@ def warp_plane(source, transform, size, delivery_scale=1):
     sx, sy = transform["scale"]*transform["scale_x"]*delivery_scale, transform["scale"]*transform["scale_y"]*delivery_scale
     if abs(sx) < 1e-8 or abs(sy) < 1e-8 or transform["opacity"] <= 0:
         return None
+    if transform.get("rotation_x",0) or transform.get("rotation_y",0) or "pivot" in transform:
+        matrix=plane_matrix(transform,image.size,delivery_scale)
+        support=matrix@np.array([[0.,w,w,0.],[0.,0.,h,h],[1.,1.,1.,1.]])
+        corners=support[:2]/support[2]
+        left,top=max(0,math.floor(corners[0].min())-2),max(0,math.floor(corners[1].min())-2)
+        right,bottom=min(size[0],math.ceil(corners[0].max())+2),min(size[1],math.ceil(corners[1].max())+2)
+        if left>=right or top>=bottom:return None
+        inverse=np.linalg.inv(matrix)@np.array([[1.,0.,left],[0.,1.,top],[0.,0.,1.]])
+        inverse/=inverse[2,2]
+        warped=image.transform((right-left,bottom-top),Image.Transform.PERSPECTIVE,tuple(inverse.ravel()[:8]),Image.Resampling.BICUBIC)
+        array=np.asarray(warped,dtype=np.float32)/255
+        array[...,:3]=np.minimum(array[...,:3],array[...,3:4]);array*=max(0,min(1,transform["opacity"]))
+        return array,left,top
     angle = math.radians(transform["rotation"]); c, s = math.cos(angle), math.sin(angle)
     matrix = np.array([[c*sx, -s*sy, transform["x"]*delivery_scale], [s*sx, c*sy, transform["y"]*delivery_scale], [0, 0, 1]], dtype=np.float64)
     matrix[:2, 2] -= matrix[:2, :2]@np.array([w/2, h/2])
@@ -243,6 +329,10 @@ def validate_scene(scene):
         if focal <= 0: raise ValueError("Focal length must be positive")
         for layer in layers:
             motion(layer, LAYER_DEFAULTS, "layer"); z = finite(layer.get("z", 0), "z")
+            if "perspective" in layer and finite(layer["perspective"],"perspective") <= 0:
+                raise ValueError("Plane perspective must be positive")
+            prepare_layer(layer,fps=fps,width=scene["width"],height=scene["height"],
+                          shot_start=shot["start_frame"],shot_end=shot["end_frame"],seed=scene.get("seed",0))
             if any(focal+z-d <= 0 for d in depths): raise ValueError("Layer crosses camera projection plane")
             if layer.get("kind", "shape") not in {"shape", "image", "texture", "text", "component"}: raise ValueError("Unknown layer kind")
             if layer.get("blend_mode", "normal") not in {"normal", "multiply", "screen", "add"}: raise ValueError("Unsupported blend mode")
@@ -307,10 +397,28 @@ def validate_scene(scene):
                 if layer.get("blend_mode", "normal") != "normal":
                     raise ValueError("Registered object transfers currently require normal alpha compositing")
                 used[side].add(name)
+        # Section 2 introduces true plane perspective. The registered morph
+        # algorithm still interpolates an affine common-material plane; until
+        # that algorithm is extended, never silently flatten a tilted anchor
+        # or protected reading surface. Settled tosses remain valid anchors.
+        if transfers:
+            for shot, names in ((before,used[0]|set(protected)),(after,used[1]|set(protected))):
+                for layer in shot["layers"]:
+                    if layer["id"] not in names: continue
+                    candidate=prepare_layer(layer,fps=fps,width=scene["width"],height=scene["height"],
+                                            shot_start=shot["start_frame"],shot_end=shot["end_frame"],seed=scene.get("seed",0))
+                    times={start,end,*[r["frame"] for r in layer.get("keyframes",[]) if start<=r["frame"]<=end]}
+                    physical=candidate.get("_physical_motion",{})
+                    if physical:
+                        times.update(value for value in (physical["start_frame"],physical["settle_frame"]) if start<=value<=end)
+                    for time in times:
+                        transform=project(candidate,shot.get("camera",{}),time,scene["width"],scene["height"])
+                        if abs(transform["rotation_x"])+abs(transform["rotation_y"])>1e-9:
+                            raise ValueError("Nonzero X/Y tilt inside a registered transfer needs projective transfer geometry; settle the physical toss before this window")
     return fps
 
 
-def source_clock(layer, frame, fps):
+def _base_source_clock(layer, frame, fps):
     """Classify raster animation separately from continuously sampled geometry.
 
     Exact word/highlight intervals and animated data remain live. Static copy,
@@ -339,11 +447,22 @@ def source_clock(layer, frame, fps):
     return dynamic, "/".join(phases) or "static"
 
 
+def source_clock(layer, frame, fps):
+    dynamic,phase=_base_source_clock(layer,frame,fps)
+    physical=raster_phase(layer,frame)
+    if physical is None:return dynamic,phase
+    return dynamic or physical[0],phase+"/"+physical[1]
+
+
 class Renderer:
     def __init__(self, scene, asset_root, *, scale=1, subframes=None):
         self.root = Path(asset_root).resolve()
         scene, self.profile = bind_scene(scene, self.root)
+        scene = prepare_motion_scene(scene, self.profile)
         self.scene, self.fps = scene, validate_scene(scene)
+        for shot in scene["shots"]:
+            for layer in shot["layers"]:verify_sheet_sources(layer,self.root)
+        self.motion_events = list(scene.get("_physical_events",[]))
         self.scale = finite(scale, "Delivery scale")
         if not 0 < self.scale <= 1: raise ValueError("Delivery scale must be in (0,1]")
         self.width, self.height = scene["width"], scene["height"]
@@ -400,10 +519,11 @@ class Renderer:
             else:
                 image = texture(layer.get("texture", "paper"), tuple(layer.get("size", [self.width, self.height])), seed=layer.get("seed", self.scene.get("seed", 0)), frame=frame if dynamic else 0, options=layer.get("options"))
         elif kind == "image":
-            image = open_local_image(self.root/layer["path"], layer.get("size"))
+            source_path, source_size = source_image_spec(layer,frame)
+            image = open_local_image(self.root/source_path, source_size)
             image_metadata = dict(image.info)
-            if "size" in layer:
-                size, fit = tuple(layer["size"]), layer.get("fit", "contain")
+            if source_size is not None:
+                size, fit = tuple(source_size), layer.get("fit", "contain")
                 if fit == "cover": image = ImageOps.fit(image, size, method=Image.Resampling.LANCZOS)
                 elif fit == "stretch": image = image.resize(size, Image.Resampling.LANCZOS)
                 elif fit == "contain":
@@ -434,6 +554,9 @@ class Renderer:
         effects = dict(layer.get("effects", {}))
         if layer.get("shadow"): effects["shadow"] = layer["shadow"]
         if effects: image = apply_layer_effects(image, effects)
+        image.info.update(metadata)
+        image = apply_raster_motion(image,layer,frame)
+        metadata.update(image.info)
         # Layer IDs are scoped to a shot. A content key prevents a repeated ID
         # such as "headline" from overwriting another shot's source evidence.
         metadata["raster_phase"] = "animated" if dynamic else source_phase
@@ -484,6 +607,7 @@ class Renderer:
         # Image dimensions are authored for a transfer; source() preserves that
         # extent while applying exact fit/material/shadow processing.
         sizes = [tuple(layer["size"]) for layer in (left, right)]
+        a,b=centered_affine_pose(a,sizes[0]),centered_affine_pose(b,sizes[1])
         common = max(size[0] for size in sizes), max(size[1] for size in sizes)
         transform = transfer_geometry(a, b, *sizes, common, u, spatial)
         depth = (1-u)*float(left.get("z", 0)) + u*float(right.get("z", 0))
@@ -542,8 +666,10 @@ class Renderer:
     @staticmethod
     def painted_surface_pose(transform, size, box):
         x0, y0, x1, y1 = box
-        centre = plane_points([[(x0+x1)/2, (y0+y1)/2]], transform, size)[0]
-        return {**transform, "x": float(centre[0]), "y": float(centre[1])}
+        centre = projected_points([[(x0+x1)/2, (y0+y1)/2]], transform, size)[0]
+        out = {**transform, "x": float(centre[0]), "y": float(centre[1])}
+        out.pop("pivot",None)
+        return out
 
     @staticmethod
     def painted_surface(source, transform):
@@ -899,7 +1025,7 @@ class Renderer:
                 "native_motion_limit_px": REGISTERED_EXPOSURE_LIMIT_PX, "applied": False,
                 "requested_motion_bound_px": 0., "effective_motion_bound_px": 0.,
                 "registered_windows": [], "probe_times": [],
-                "method": "Actual projected ordinary-plane corners, painted protected-surface union corners, all registered envelope knots and material/depth seams; maximum coordinate-range diagonal across shutter endpoints, eight subintervals and real sample times",
+                "method": "Actual projected ordinary-plane corners, internal physical hand/nib controls, painted protected-surface union corners, all registered envelope knots and material/depth seams; maximum coordinate-range diagonal across shutter endpoints, eight subintervals and real sample times",
                 "scope": "Sampled geometric controls of selected scene branches in native pixels; conservative full-plane extents. No optical-flow, time-varying raster-content or unsampled-temporal guarantee"}
         models, surfaces = [], []
         for index, item in enumerate(self.scene.get("transitions", [])):
@@ -968,7 +1094,11 @@ class Renderer:
                             finally:
                                 self._frame_source_keys = evidence_keys
                     observe(("projected_layer", shot["id"], layer["id"]),
-                            plane_points(corners(sizes[key]), transform, sizes[key]))
+                            projected_points(corners(sizes[key]), transform, sizes[key]))
+                    internal=raster_motion_points(layer,actual_time)
+                    if internal is not None:
+                        observe(("physical_raster",shot["id"],layer["id"]),
+                                projected_points(internal,transform,sizes[key]))
             for item, name, before, after, pair_surfaces, footprints, common in surfaces:
                 for time in times:
                     # At either exact handle the surface equals the original
@@ -1058,6 +1188,8 @@ class Renderer:
                                    "bin_width_frames": self._effective_shutter/len(times) if self._registered_exposure_used else 0,
                                    "method": "Actual scene samples plus associated-alpha local translation integration within each exposure bin"},
                                "scope": "Last source-plane sample per used layer; source diagnostics are not a screen-space readability or artistic review."}
+        if self.motion_events:
+            self.frame_evidence["physical_motion_events"] = [row for row in self.motion_events if row["start_frame"]<=frame<row["end_frame"]]
         self._frame_source_keys = None
         return result
 
@@ -1076,6 +1208,7 @@ def scene_assets(scene, root):
     for shot in scene.get("shots", []):
         for layer in shot.get("layers", []):
             if layer.get("kind") == "image": add(layer.get("path"))
+            for value in motion_assets(layer): add(value)
             if "font" in layer: add(layer["font"])
             if "fontpath" in layer: add(layer["fontpath"])
             if "label_font" in layer: add(layer["label_font"])

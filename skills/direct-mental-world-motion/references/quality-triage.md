@@ -21,6 +21,59 @@ Use a new report path and a new evidence directory. Preserve the report with the
 
 Omitting `--annotations` permits picture measurements but leaves annotation-dependent categories unverified. Supply only annotations that describe the current movie. A clean report cannot be obtained legitimately by calling every dark region a fade, omitting visible labels from the inventory, or declaring unmotivated resets intentional. Record a real reason and inspect the resulting frames. Changing the movie, plan, annotations or masks requires fresh hashes and another scan.
 
+### Bind authored collage layouts to the actual film
+
+Pass the exact compositor scene and its completed native render receipt to inspect source geometry and copy automatically:
+
+```bash
+python scripts/quality_triage.py output/film.mp4 direction/Shot_Design.json \
+  --scene direction/scene.json \
+  --render-manifest render/checkpoint.json \
+  --encode-report finish/encode.json \
+  --output verification/collage-triage.json
+```
+
+The pipeline supplies these inputs itself in its `review` stage. For a standalone `compositor render --encode` output whose render receipt already contains its own complete `encode` record, omit `--encode-report`. A pipeline finish report is required when encoding was a separate stage. Its `picture_checkpoint_sha256` must match the exact checkpoint file supplied here. Both `--scene` and `--render-manifest` are required if any source-layout option is used.
+
+This binding verifies the scene's complete value against the receipt's immutable input payload, its fingerprint, the recorded scene path, complete native master frame inventory, exact dimensions/FPS/count/shot intervals, every retained local asset hash, and the encode record's actual movie path and SHA-256. An identical copy at a different recorded path is not silently treated as the same job. Source files are checked again before report publication. This is an auditable renderer/encoder provenance chain; it does not independently reproduce all cached frames or prove that every source element remained visible in the encoded film.
+
+Source-layout inspection uses the normal brand binding and physical-motion resolver. It counts actual authored text fields and examines rectangle, rounded-rectangle and vertical-stripe geometry; it does not ask authors to mark their own work as a banned card. Projected placement uses the renderer's camera and real corner/pivot projection at up to 64 recorded samples per shot: start, quarter, middle, tail start, last frame, and authored keyframe/physical event neighborhoods. All source text is counted even when a plane is invisible at those samples, with that visibility uncertainty recorded. Baked-image text and UI remain unrecognized. Missing source inputs leave `scene_evidence` and `annotated_checks.collage_layout` **unverified**, while the decoded pixel checks still run.
+
+The following six collage warnings are candidates for inspection, never artistic pass/fail decisions:
+
+| Warning code | Automatic evidence | Scope and limitation |
+|---|---|---|
+| `boxed_ui_side_border` | Opaque rectangular panel with a contrasting narrow vertical rectangle/line along a side; the actual paper-panel implementation of `document_callout`, `quote_card` and `lower_third` is also identified. | Bound source geometry/component code convention. Unrecognized baked-image panels need native review. |
+| `pill_or_kicker_badge` | Rounded rectangle with radius ≥45% of its height and width ≥1.5× height; or a short, small label immediately above a horizontally overlapping headline at least 1.8× its font size; explicit pill/badge/kicker roles are retained too. | Source-layout heuristic, not OCR. A geometric resemblance needs contextual review. |
+| `multi_sentence_text_wall` | Two or more punctuation-separated fragments of at least three words, or at least 40 words in one actual source text field. | Reading-burden heuristic. Short fragments, abbreviations and layout across several fields require judgment. |
+| `source_footer_strip` | Actual source/citation/footnote field or role, or source-labelled/URL text whose sampled plane begins in the bottom 22% of the native frame. | Flags source text embedded as a strip; it does not assess whether a citation is true or detect rasterized footnotes. |
+| `flat_untextured_background` | More than 20% mean near-flat native image area in the shot, using the existing texture metric. | A pixel texture proxy; it cannot identify a background semantically. Intentional negative space may trigger it. Fine noise is not proof of convincing material. |
+| `static_hold_over_four_seconds` | A decoded structural hold longer than four seconds, using the grain-resistant pair/anchor measure. | A narrative hold can be justified after review; its measured warning and exact bounds remain visible even with a reason. |
+
+When bound source inputs are present, the sidecar also retains `collage_scene_evidence.json` and `collage_layout_findings.json`. The latter records inspected layers, exact source copy/counts, projected sample bounds, uninspected raster/invisible cases and per-layer source-motion diagnostics. These reports contain the scene's supplied copy; handle them with the same care as the project itself.
+
+### Last 40% motion and deliberate holds
+
+For each half-open shot `[start, end)`, the measured tail begins at `start + floor(3 × (end − start) / 5)` and continues through `end − 1`. Every decoded tail frame contributes to `shots[].tail_motion` and the streamed frame journal. `last_40_percent_static` warns when every tail pair stays at or below the structural threshold **and** every comparison with the first tail frame stays at or below that threshold. Keeping a fixed tail anchor prevents slowly accumulating motion from disappearing merely because each individual step is small. Tail signatures use the same BOX reduction to at most 96×54 and 1 px blur as the existing motion metric. Changing fine grain does not satisfy residual motion. Exact identical-pixel counts remain separate from structural stillness; a one-frame tail is unverified because it has no pair to compare.
+
+Where source evidence is available, the report also evaluates real projected corners and opacity, including camera movement, physical entrances/residuals, articulated pivots and perspective. It records every tail frame when the explicit budget permits, otherwise a labelled spread of samples: at most 2,048 poses per layer and 100,000 poses for the report. These are source diagnostics, not pixel tracking. They do not measure interior component animation, occlusion or visible narrative change, and **never suppress a decoded stillness warning**. Declared source motion alongside an encoded static tail is a useful discrepancy to inspect.
+
+A deliberate whole-shot hold may be recorded in the film/plan-bound annotation file:
+
+```json
+{
+  "id": "hold-after-disclosure",
+  "shot_id": "S01",
+  "start_frame": 144,
+  "end_frame": 240,
+  "reason": "Let the disclosed total remain still while the narrator finishes its consequence."
+}
+```
+
+Place this record in `dramatic_holds` alongside the annotation file's real movie/plan hashes, FPS and total frame count. Bounds must be integer half-open frames inside that exact shot, and the reason must be nonblank and specific. A record covering the complete tail suppresses **only** `last_40_percent_static`; the measured tail, reason and `authored_exception_requires_review` status remain in the report. Partial overlap cannot waive the full-tail finding. Existing frozen-run, four-second hold, information-gap, design, continuity and final-review requirements remain active.
+
+A layer's `physical_motion.residual.kind: "dramatic_hold"` and `residual.reason` are retained separately as layer-only source evidence. Their inclusive source end is reported as a half-open end plus one. A hero's hold never excuses another layer or a motionless whole shot automatically. Inspect the actual movie before deciding whether the pause is earned. Neither this declaration nor a changing grain field counts as a creative review.
+
 ### Optional native review in the same run
 
 Add `--review-evidence` to run the existing full-resolution extractor on the same final movie and shot-design ledger after the warning scan. From the motion-skill directory:
@@ -71,6 +124,7 @@ These are warning thresholds, not automatic pass/fail standards for beauty. Pres
 | Cut luminance jump | Absolute mean-luma difference between decoded frames immediately before/at each declared cut **greater than 0.25**. | A motivated-cut record explains a change; it does not establish that the transition works. One pair does not describe the entire boundary window. |
 | Near-flat area | Estimate the fraction of near-flat tiles; warn above **0.20** of the frame. Default tiles are 32 px, smoothed standard-deviation threshold **0.01** and gradient threshold **0.02**. | Raw/smoothed statistics are texture proxies. Negative space can be purposeful; random noise is not proof of material detail. |
 | Frozen/low-motion interval | Exact consecutive-frame equality is recorded separately. Grain-resistant differences use BOX reduction to at most 96 × 54, a 1 px blur, normalized mean absolute difference **≤0.003** and an accumulated anchor check. Flag runs of at least **0.5 s**. | Small, slow or localized movement may be missed; numerical change does not prove meaningful animation. A documented dramatic hold still needs review. |
+| Last 40% of every shot | Every tail pair and its fixed first-tail-frame anchor must both remain **≤0.003** to warn `last_40_percent_static`; exact equality is reported separately. | Grain alone cannot satisfy the rule. Small/local motion may remain below this coarse threshold. Only a specific whole-shot hold annotation covering the complete tail suppresses this one warning. |
 | Text contrast | Sample decoded local foreground/background; warn below **4.5:1 body** or **3:1 declared large** using the unrounded minimum selected-pixel ratio. | Explicit masks are stronger evidence than a supplied ink color. Missing/unusable annotation is unverified; `ink_rgb` without a foreground mask is a declared-color heuristic, not a recovered glyph color. |
 | Logo clear space | Expand the declared logo rectangle by required margins; flag positive-area obstacle intersections or required space outside the frame. | This is geometry from an authored inventory, not logo/obstacle detection. Touching edges with zero intersection area are allowed by this calculation. |
 | Discrete SFX density | Report the declared discrete-event count and events/minute. Zero discrete events produces a warning; there is no universal preferred count/minute. | Sustained ambience is excluded unless explicitly declared a discrete, purposeful event. The helper does not identify sounds in the actual waveform or verify the mix. |
@@ -85,6 +139,7 @@ Use schema `mental-world-quality-annotations/1`. The top level binds `video_sha2
 | Optional field | Exact record contents |
 |---|---|
 | `intentional_fades` | `{id, start_frame, end_frame, reason}` for a genuine bounded fade. |
+| `dramatic_holds` | `{id, shot_id, start_frame, end_frame, reason}` for a specific whole-shot pause; bounds must lie inside that actual shot. Only complete tail coverage may suppress the new last-40% warning. |
 | `motivated_cuts` | `{boundary_id, reason}` naming an existing boundary and its specific brightness-change motivation. |
 | `text_regions` | `{id, frame, region, text_size}` with `text_size: "body"` or `"large"`; optional `foreground_mask: {path, sha256}`, `background_mask: {path, sha256}` or `ink_rgb: "#RRGGBB"`. |
 | `logo_regions` | `{id, frame, box, clearspace, obstacles, obstacles_complete: true}`. Clear space is one pixel margin or `[left, top, right, bottom]`; each obstacle is `{id, box}`. |
@@ -118,7 +173,7 @@ The completed report uses schema `mental-world-quality-triage/1`, `status: "tria
 
 The complete decoded PTS journal is checked against the exact FPS grid. Relative-time tolerance is `min(source_clock_tick + 0.000001 seconds, 0.5 / fps)`, retaining a quantization allowance while rejecting coarse-clock timing errors larger than half a frame. Exact frame count and increasing PTS are separate requirements; this does not claim that sampled stills prove normal-speed continuity.
 
-Python callers can import `quality_triage` from `scripts/quality_triage.py` and call `quality_triage(video, manifest, output, annotations=None, ffmpeg=None, ffprobe=None, timeout=600, max_pixels=16777216, review_evidence=False)`, supplying the options as keyword arguments. Set `review_evidence=True` to request the integrated native extraction. It returns the same report after publication and raises an error on failed integrity/processing. The default leaves extraction separate. This API has the same evidence scope as the CLI.
+Python callers can import `quality_triage` from `scripts/quality_triage.py` and call `quality_triage(video, manifest, output, annotations=None, ffmpeg=None, ffprobe=None, timeout=600, max_pixels=16777216, review_evidence=False, scene=None, render_manifest=None, encode_report=None)`, supplying the options as keyword arguments. Set `review_evidence=True` to request the integrated native extraction. Set the bound scene/receipt inputs to enable automatic source-layout checks. It returns the same report after publication and raises an error on failed integrity/processing. The defaults preserve standalone picture scanning without requiring compositor sources. This API has the same evidence scope as the CLI.
 
 ## Complete offline diagnostic example
 
@@ -316,7 +371,7 @@ python scripts/extract_review_evidence.py \
 
 Inspect the actual report, rather than copying expected numbers into it. The fixture should expose its dark first interval, bright cut, mostly flat picture, long hold, faint text, crowded surrogate mark, absent discrete SFX and long declared information gap. Re-run without `--annotations`, using a different report name, to see annotation-dependent categories remain unverified. The measurements and lossless native extraction validate their own narrow pipeline; the fixture intentionally fails important craft expectations and provides no aesthetic or audio-performance approval.
 
-The executed example produced 120 decoded frames and 12 warnings: first-shot luma **0.010461**, cut delta **0.856996**, local body-text contrast **1.019286:1**, a **160 px²** clear-space intrusion and a **10 s** information/structural gap. Its SFX inventory reported **0 discrete events/minute**. The unannotated run produced seven picture warnings while text, logo, fade intent, meaningful events and SFX remained unverified. Even the faint moving marker was classified as low-motion: its small low-contrast movement illustrates a detector limit, not proof that its pixels were frozen. Read the exact-equality pair count separately. These are observed fixture values, not values to insert into a future report or evidence of acceptable production quality.
+The earlier executed example, before the additional collage warnings, produced 120 decoded frames and 12 warnings: first-shot luma **0.010461**, cut delta **0.856996**, local body-text contrast **1.019286:1**, a **160 px²** clear-space intrusion and a **10 s** information/structural gap. Its SFX inventory reported **0 discrete events/minute**. That historical unannotated run produced seven picture warnings while text, logo, fade intent, meaningful events and SFX remained unverified. Current runs additionally report static-tail, long-hold and flat-area collage warnings; read their real counts from the new report. Even the faint moving marker was classified as low-motion: its small low-contrast movement illustrates a detector limit, not proof that its pixels were frozen. Read the exact-equality pair count separately. These are observed historical fixture values, not values to insert into a future report or evidence of acceptable production quality.
 
 ## Act on findings without inventing acceptance
 

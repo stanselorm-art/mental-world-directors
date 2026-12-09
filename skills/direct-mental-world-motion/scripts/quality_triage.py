@@ -5,6 +5,12 @@ Every native-size RGB frame is decoded sequentially. Exact timing/geometry and
 source integrity are required; semantic claims remain authored declarations.
 Missing annotations are unverified, not evidence that no such content exists.
 The existing shot-design gate is recorded independently and never weakened.
+
+Collage review concepts adapt rules/AGENTS.md and
+skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md
+from 99phx/documentary-collage-motion at
+c2c32f4f26680fad736008cfea066403c24473c7, Copyright (c) 2026 Paul Dantas, MIT.
+Retained notice: third_party/documentary-collage-motion/LICENSE.
 """
 from __future__ import annotations
 
@@ -29,6 +35,8 @@ import numpy as np
 from PIL import Image
 
 from asset_manifest import confined_file
+from collage_triage import (TailMotion, inspect_layout, load_scene_evidence,
+                            motion_findings, public_scene_evidence)
 from extract_review_evidence import (CONFIG_RE, FRAME_RE, SAR_RE, SIZE_RE, digest,
                                      extract as extract_review_frames, load_plan,
                                      probe_movie, request_frames)
@@ -41,7 +49,7 @@ ANNOTATIONS_SCHEMA = "mental-world-quality-annotations/1"
 THRESHOLDS = {"near_black_mean_luma": .02, "cut_luma_jump": .25, "near_flat_fraction": .20,
               "structural_motion_difference": .003, "frozen_run_seconds": .5,
               "visual_gap_seconds": 4, "long_information_gap_seconds": 8,
-              "match_cut_position_jump_width": .10}
+              "match_cut_position_jump_width": .10, "last_shot_fraction": .40}
 MAX_JSON_BYTES = 64 * 1024 * 1024
 MAX_FRAMES = 2_000_000
 
@@ -198,7 +206,7 @@ def _annotations(path, movie_hash, canonical_hash, fps, plan, size):
         raise ValueError(f"Annotation schema must be {ANNOTATIONS_SCHEMA}")
     allowed = {"schema", "video_sha256", "plan_sha256", "fps", "total_frames", "intentional_fades", "motivated_cuts",
                "text_regions", "logo_regions", "meaningful_visual_events", "sfx_events", "sfx_cues",
-               "match_cut_anchors", "passing_motion"}
+               "match_cut_anchors", "passing_motion", "dramatic_holds"}
     _fields(data, allowed, "Annotations")
     if _hash(data.get("video_sha256"), "video_sha256") != movie_hash or _hash(data.get("plan_sha256"), "plan_sha256") != canonical_hash:
         raise ValueError("Annotations are stale: movie SHA or canonical plan digest does not match")
@@ -210,6 +218,14 @@ def _annotations(path, movie_hash, canonical_hash, fps, plan, size):
         raise ValueError("Annotation FPS/count differs from the exact movie plan")
     shots = {shot["id"]: shot for shot in plan["shots"]}
     boundaries = {item["id"]: item for item in plan["boundaries"]}
+    for hold in _records(data, "dramatic_holds") or []:
+        _fields(hold, {"id", "shot_id", "start_frame", "end_frame", "reason"}, "dramatic hold")
+        shot = shots.get(hold.get("shot_id"))
+        start, end = hold.get("start_frame"), hold.get("end_frame")
+        if (shot is None or type(start) is not int or type(end) is not int or
+                not shot["start_frame"] <= start < end <= shot["end_frame"]):
+            raise ValueError("Dramatic hold must use a nonempty half-open interval inside its actual shot")
+        _text(hold.get("reason"), "Specific dramatic-hold reason")
     _transition_annotations(data, root=path.parent, result=result, movie_hash=movie_hash, plan=plan, size=size)
     for fade in _records(data, "intentional_fades") or []:
         _fields(fade, {"id", "start_frame", "end_frame", "reason"}, "intentional fade")
@@ -406,6 +422,7 @@ def _analyse(runner, plan, fps, size, annotation, timeout, stage):
                   "frame_count": 0, "luma_sum": 0., "nonfade_luma_sum": 0., "nonfade_frames": 0,
                   "flat_sum": 0., "identical_pairs": 0, "stationary_pairs": 0,
                   "frozen_runs": [], "longest_frozen_seconds": 0.} for shot in plan["shots"]]
+    tails = [TailMotion(shot, fps, THRESHOLDS["structural_motion_difference"]) for shot in plan["shots"]]
     boundaries = {item["cut_frame"]: item for item in plan["boundaries"]}
     cuts, text_results, logo_results = [], [], []
     audit = _DecodeAudit(fps, total, size)
@@ -466,6 +483,7 @@ def _analyse(runner, plan, fps, size, annotation, timeout, stage):
                             raise ValueError(f"Transition sample does not match decoded final-movie frame {count}: {sample_path.name}")
                 if count == plan["shots"][shot_index]["end_frame"]:
                     end_run(summaries[shot_index], run_start, count)
+                    summaries[shot_index]["tail_motion"] = tails[shot_index].result()
                     shot_index += 1; run_start = count
                 summary = summaries[shot_index]
                 metric = frame_metrics(rgb)
@@ -482,12 +500,13 @@ def _analyse(runner, plan, fps, size, annotation, timeout, stage):
                     summary["nonfade_frames"] += 1; summary["nonfade_luma_sum"] += luma
                 difference = anchor_difference = None
                 stationary = False
+                identical = previous is not None and np.array_equal(previous, rgb)
                 if previous is not None:
                     difference = motion_difference(previous, rgb)
                     anchor_difference = motion_difference(anchor, rgb) if difference <= threshold else difference
                     stationary = difference <= threshold and anchor_difference <= threshold
                     if count > summary["start_frame"]:
-                        summary["identical_pairs"] += int(np.array_equal(previous, rgb))
+                        summary["identical_pairs"] += int(identical)
                         summary["stationary_pairs"] += int(stationary)
                     if not stationary:
                         end_global(global_run_start, count); global_run_start = count
@@ -495,6 +514,7 @@ def _analyse(runner, plan, fps, size, annotation, timeout, stage):
                         run_start, anchor = count, rgb
                 else:
                     anchor = rgb
+                tail_sample = tails[shot_index].observe(count, rgb, identical)
                 if count in boundaries:
                     boundary = boundaries[count]
                     cuts.append({"boundary_id": boundary["id"], "cut_frame": count, "before_frame": count - 1,
@@ -515,7 +535,8 @@ def _analyse(runner, plan, fps, size, annotation, timeout, stage):
                     logo_results.append({"id": item["id"], "frame": count, "basis": "Declared geometry; no pixel logo/obstacle detector", **measured})
                 journal.write(json.dumps({"frame": count, "shot_id": summary["id"], "mean_luminance": luma,
                     "near_flat_fraction": flat, "documented_fade_frame": faded, "motion_difference": difference,
-                    "anchor_difference": anchor_difference, "structurally_stationary": stationary}, separators=(",", ":"), allow_nan=False) + "\n")
+                    "anchor_difference": anchor_difference, "structurally_stationary": stationary,
+                    "tail_motion": tail_sample}, separators=(",", ":"), allow_nan=False) + "\n")
                 previous, last_luma, count = rgb, luma, count + 1
         return_code = process.wait(timeout=10)
         stderr_thread.join(timeout=10)
@@ -532,10 +553,11 @@ def _analyse(runner, plan, fps, size, annotation, timeout, stage):
             process.kill(); process.wait(timeout=10)
         process.stdout.close(); process.stderr.close()
         stderr_thread.join(timeout=10)
-    for summary in summaries:
+    for summary, tail in zip(summaries, tails):
         summary["mean_luminance"] = summary.pop("luma_sum") / summary["frame_count"]
         summary["mean_near_flat_fraction"] = summary.pop("flat_sum") / summary["frame_count"]
         summary["mean_luminance_outside_documented_fades"] = summary.pop("nonfade_luma_sum") / summary["nonfade_frames"] if summary["nonfade_frames"] else None
+        summary["tail_motion"] = tail.result()
     return {"decode": decoded, "shots": summaries, "cuts": cuts, "text_results": text_results,
             "logo_results": logo_results, "longest_measured_motion_gap": longest_motion_gap,
             "pixel_method": metric_description}
@@ -596,7 +618,7 @@ def _transition_findings(data, plan, width):
     return scopes, warnings
 
 
-def _findings(result, annotation, plan, fps, design_gate, size):
+def _findings(result, annotation, plan, fps, design_gate, size, layout=None):
     data, warnings = annotation["data"], []
     def warn(code, message, **details): warnings.append({"code": code, "message": message, **details})
     if result["color_assumption"]["status"] == "unsupported_transfer":
@@ -657,6 +679,15 @@ def _findings(result, annotation, plan, fps, design_gate, size):
     transition_scopes, transition_warnings = _transition_findings(data, plan, size[0])
     scopes.update(transition_scopes)
     warnings.extend(transition_warnings)
+    warnings.extend(motion_findings(result["shots"], data.get("dramatic_holds", []), fps=fps,
+                                   flat_threshold=THRESHOLDS["near_flat_fraction"],
+                                   long_hold_seconds=THRESHOLDS["visual_gap_seconds"]))
+    scopes["dramatic_holds"] = {"status": "authored_declared" if "dramatic_holds" in data else "unverified",
+                                "records": data.get("dramatic_holds"),
+                                "scope": "Whole-shot intent on exact bounded intervals. A complete tail interval may suppress only its new static-tail warning; existing motion/review gates remain unchanged."}
+    if layout is not None:
+        scopes["collage_layout"] = {key: value for key, value in layout.items() if key != "warnings"}
+        warnings.extend(layout["warnings"])
     return warnings, meaningful, sfx, scopes
 
 
@@ -749,7 +780,8 @@ def _checked_review_index(directory, identity, extracted, video, manifest, plan,
 
 
 def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ffprobe=None,
-                   timeout=600, max_pixels=16777216, review_evidence=False):
+                   timeout=600, max_pixels=16777216, review_evidence=False,
+                   scene=None, render_manifest=None, encode_report=None):
     """Return a warning-only report and publish it plus its auditable sidecar."""
     if isinstance(timeout, bool) or not isinstance(timeout, (int, float)) or not math.isfinite(timeout) or not 0 < timeout <= 86400:
         raise ValueError("timeout must be positive, finite and at most 86400 seconds")
@@ -783,7 +815,11 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
     if size[0] * size[1] > max_pixels:
         raise ValueError("Native frame exceeds the declared pixel-memory bound; no downscaled substitute was silently analysed")
     annotation = _annotations(annotations, video_hash, canonical_hash, fps, plan, size)
-    protected = {video, manifest, *(Path(path) for path in annotation["artifacts"])}
+    scene_evidence = load_scene_evidence(scene, render_manifest, encode_report, video=video,
+                                        movie_hash=video_hash, plan=plan, size=size, fps=fps)
+    layout = inspect_layout(scene_evidence)
+    protected = {video, manifest, *(Path(path) for path in annotation["artifacts"]),
+                 *(Path(path) for path in scene_evidence["files"])}
     if annotation["path"]: protected.add(annotation["path"])
     if output.resolve() in protected or any(sidecar.resolve() == path or sidecar.resolve() in path.parents for path in protected):
         raise ValueError("Output report/sidecar must not alias or contain source evidence")
@@ -800,6 +836,9 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
         _write(stage / "probe.json", probe)
         _write(stage / "commands.json", {"decode": command, "probe": probe_command})
         if annotation["path"]: _write(stage / "annotations_snapshot.json", annotation["data"])
+        if scene_evidence["scene"] is not None:
+            _write(stage / "collage_scene_evidence.json", public_scene_evidence(scene_evidence))
+            _write(stage / "collage_layout_findings.json", layout)
         version = subprocess.run(tool_command(binary, ["-version"]), capture_output=True, text=True, shell=False, timeout=15, check=True)
         (stage / "ffmpeg_version.txt").write_text(version.stdout + version.stderr, encoding="utf-8")
         design_gate = validate_design(plan, stage="plan", base_dir=manifest.parent)
@@ -810,7 +849,7 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
                                        "status": "unverified", "ratio": None, "threshold": None, "below_threshold": None,
                                        "reason": "Known HDR/unsupported source transfer; no display-accurate SDR contrast claim is made"}
                                       for item in result["text_results"]]
-        warnings, meaningful, sfx, scopes = _findings(result, annotation, plan, fps, design_gate, size)
+        warnings, meaningful, sfx, scopes = _findings(result, annotation, plan, fps, design_gate, size, layout)
         review_record = None
         if review_dir is not None:
             # Use the final directory from the beginning: the extractor records
@@ -832,6 +871,8 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
             raise ValueError("Annotations changed during triage")
         for path, expected in annotation["artifacts"].items():
             if digest(Path(path)) != expected: raise ValueError("Annotation mask/cue/audio/frame evidence changed during triage")
+        for path, expected in scene_evidence["files"].items():
+            if digest(Path(path)) != expected: raise ValueError("Bound scene/render/encode/asset evidence changed during triage")
         report = {"schema": SCHEMA, "status": "triage_only", "quality_pass": None,
             "scope": "Warnings and measured/declared evidence only; no aesthetic, uniqueness, continuity, listening or delivery acceptance",
             "source": {"video": str(video), "video_sha256": video_hash, "manifest": str(manifest),
@@ -841,15 +882,17 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
             "annotations": {"path": None if annotation["path"] is None else str(annotation["path"]), "sha256": annotation["sha256"],
                             "artifacts": [{"path": path, "sha256": sha} for path, sha in sorted(annotation["artifacts"].items())]},
             "thresholds": THRESHOLDS, "resource_bounds": {"timeout_seconds": timeout, "max_pixels": max_pixels, "max_frames": MAX_FRAMES,
-                "memory_strategy": "At most current/previous/anchor native RGB frames plus bounded per-frame metric/mask work; no all-frame image array. Numeric audits stream to JSONL."},
+                "memory_strategy": "At most current/previous/anchor native RGB frames plus bounded per-frame metric/mask work and two 96×54 current-tail signatures; finished shots retain only numbers. Numeric audits stream to JSONL."},
             "decode": result["decode"], "color_assumption": result["color_assumption"], "pixel_method": result["pixel_method"], "shots": result["shots"], "cuts": result["cuts"],
             "annotated_checks": scopes, "meaningful_visual_changes": meaningful,
+            "scene_evidence": public_scene_evidence(scene_evidence),
             "longest_measured_motion_gap": result["longest_measured_motion_gap"], "sfx_density": sfx,
             "existing_shot_design_plan_gate": design_gate, "existing_final_gates": "not_run_or_overridden_by_triage",
             "warnings": warnings, "warning_count": len(warnings), "self_score_rubric": "not_assigned_by_automated_triage",
             "visual_review": "not_performed", "listening_review": "not_performed",
             "limitations": ["Gamma-domain picture luma is separate from linearized text-contrast luminance.",
                 "Structural motion uses coarse noise-resistant signatures; subtle/local motion can be missed and motion does not prove new information.",
+                "Collage layout warnings inspect bound source geometry/copy automatically; they do not recognize UI or baked-in text in decoded images. Missing source inventory is unverified.",
                 "Text checks cover only declared frame regions/masks; logo checks use declared geometry, not automatic content detection.",
                 "Transition positions and visibility are annotations on verified final frames, not tracked hero recognition. Sparse samples cannot establish smoothness or complete motion coverage.",
                 "SFX density is authored event evidence, not an acoustic detector or sound-quality score.",
@@ -909,6 +952,9 @@ def main(argv=None):
     parser.add_argument("manifest", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--annotations", type=Path)
+    parser.add_argument("--scene", type=Path, help="Exact compositor scene, bound by --render-manifest; enables automatic source-layout warnings")
+    parser.add_argument("--render-manifest", type=Path, help="Completed native compositor checkpoint/render receipt binding the scene and encoded movie")
+    parser.add_argument("--encode-report", type=Path, help="Pipeline finish encode.json binding this exact picture checkpoint and final movie; omit only when render receipt contains its own encode record")
     parser.add_argument("--ffmpeg")
     parser.add_argument("--ffprobe")
     parser.add_argument("--timeout", type=float, default=600)

@@ -63,6 +63,13 @@ Keep the key light attached/tracked to the moving hero, or inspect a lighting st
 
 ## 3. Camera grammar and named moves
 
+For documentary collage, use [physical-motion-library.md](physical-motion-library.md)
+for the seven physical entrances, named easing curves, exact contact events,
+projective plane motion, joint pivots and sustained motion after settlement.
+The native compositor and its frame-indexed local HTML export share that
+evaluation. The current look profile selects the motion personality; the preset
+never supplies a company's colours, fonts or sound identity.
+
 Use one primary camera intention per shot. Default to an eased parallax push or lateral drift. A static shot needs a recorded dramatic-hold reason and a bounded frame interval, such as allowing a consequential figure to land. Do not label an accidentally frozen shot a hold after the fact.
 
 For translational parallax, normalize midground screen velocity to **1.0**; use foreground **1.6–2.5×** and background **0.3–0.6×** its speed. A useful starting triplet is background **0.45**, midground **1.0**, foreground **2.0**. Record the chosen ratios per shot and derive depth/transform values from them. Measure camera-induced displacement separately from object animation. On a zero-velocity hold the ratio is undefined, so compare the active move interval instead of dividing by zero. Perspective changes and deliberately separate object actions need an explicit explanation when their combined on-screen speeds differ from the recorded camera ratios.
@@ -122,6 +129,31 @@ Run the following stack in order for every final film. Save **all parameters** i
 Keep working compositing alpha premultiplied through interpolation and accumulation, and unpremultiply only where the operation requires straight RGB. Scale effect radii with the output dimensions so a quarter-size preview and master share a design, not identical pixel radii. Export the grade chart and decisive full-resolution frames beside the settings. A successfully written `finishing.json` is a record, not proof that the effects were applied correctly.
 
 ## 5. Typography and information design
+
+### Patterns that undermine documentary collage
+
+Reject boxed interface cards with a coloured side stripe, pill or kicker badges,
+multi-sentence text walls and source-footer strips. A document, Polaroid or
+physical ribbon must behave as a meaningful object in the scene, not as a
+generic interface panel. Keep factual attribution in the source/credits record
+and compose necessary on-screen evidence as readable native type. A required
+fictional/reconstruction disclosure remains required; this rule does not permit
+removing it.
+
+Flat untextured backgrounds and unexplained static holds longer than roughly
+four seconds also need correction. Grain alone does not satisfy movement. The
+last 40% of each shot must contain meaningful camera or object movement unless
+the source records a deliberate dramatic hold and its reason. Preserve the
+existing reading budget while adding residual motion.
+
+`quality_triage.py` produces corresponding warnings from bound source geometry
+and text plus measured final-video evidence. Its ability to identify a pattern
+depends on the available source chain; it does not claim OCR or human visual
+recognition from a filename. Missing inspection remains unverified. Open the
+flagged frames, correct the actual construction and review the resulting movie.
+
+Plain opacity fade is not a default entrance. The existing `fade` transition
+still carries its pause, closure or reset meaning.
 
 Load the exact licensed font files; record path/hash, size, weight, tracking and line spacing. Never silently substitute a system font or trust a generated raster to spell information-critical text. Keep native text/logos separable from scene art and apply the existing all-copy transition checks to both global titles and labels attached to objects.
 

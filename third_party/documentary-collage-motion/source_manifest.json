@@ -20,8 +20,15 @@
       "path": "rules/AGENTS.md",
       "sha256": "e4bcd39bd8e4e32922faae856a50794a2fde6dc80ee28e87bd53f7043b2d4b88",
       "bytes": 5170,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/documentary-grade.md",
+        "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/references/quality-triage.md",
+        "skills/direct-mental-world-motion/scripts/collage_triage.py",
+        "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
+        "skills/direct-mental-world-motion/scripts/quality_triage.py"
+      ]
     },
     {
       "path": "agents/collage-qa-reviewer.md",
@@ -34,15 +41,28 @@
       "path": "skills/documentary-collage-motion/SKILL.md",
       "sha256": "0c0d4603ccf9906b074a48230139eb89cdb9bc86d3d3e8df699b0a05c42791da",
       "bytes": 8942,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/SKILL.md",
+        "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/references/01-motion-and-easing.md",
       "sha256": "6d79b4a987f26b40fc4adb13b80a7e214a4e74fe62fd117e6398cad7501fdc36",
       "bytes": 9025,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/scripts/compositor/easing.py",
+        "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
+        "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/references/02-colors-and-looks.md",
@@ -101,8 +121,16 @@
       "path": "skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md",
       "sha256": "50d65850e924af033b80f5f5af8a3e90c98fc7a74d4ee820cb95ec29563ece0c",
       "bytes": 7573,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/documentary-grade.md",
+        "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/references/quality-triage.md",
+        "skills/direct-mental-world-motion/scripts/collage_triage.py",
+        "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/quality_triage.py"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/scripts/archive_fetcher.py",

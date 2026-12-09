@@ -1,11 +1,27 @@
 """Continuous global-frame interpolation, independent of render order."""
 import math
 
+# Adapted named curves from 99phx/documentary-collage-motion at
+# c2c32f4f26680fad736008cfea066403c24473c7, file
+# skills/documentary-collage-motion/references/01-motion-and-easing.md.
+# Copyright (c) 2026 Paul Dantas. MIT; retained in
+# third_party/documentary-collage-motion/LICENSE.
+NAMED_CURVES = {
+    "EXPO_OUT_SNAP": (.12, .88, .16, 1.),
+    "WHIP_BELL_INOUT": (.76, 0., .24, 1.),
+    "ANTICIPATE_EXIT_IN": (.70, 0., .90, .20),
+    "BACK_OVERSHOOT_POP": (.18, 1.28, .32, 1.),
+    "SMOOTH_PAN_SINE": (.42, 0., .18, 1.),
+    "NEVER_DEAD_DRIFT": "linear",
+}
+
 
 def ease(name, value):
     if isinstance(value, bool) or not math.isfinite(float(value)):
         raise ValueError("Easing input must be finite")
     t = max(0.0, min(1.0, float(value)))
+    if isinstance(name, str) and name in NAMED_CURVES:
+        name = NAMED_CURVES[name]
     if name in (None, "linear"):
         return t
     if name in ("cubic", "ease_in_out_cubic"):

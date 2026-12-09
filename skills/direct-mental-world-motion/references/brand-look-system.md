@@ -196,6 +196,37 @@ The initial material does not prescribe a hue. Base, ink, paper and highlights s
 
 These choices only initialize missing brand-layer values. Numeric counters, chart values, route completion and opacity are bounded and do not inherit spatial overshoot. The camera and graphic movement vary within existing cue intervals; a brand's speed value cannot shorten the required reading hold or move the approved cut.
 
+### Collage entrance preferences
+
+The physical-motion resolver reads the **primary archetype from this profile**
+and starts all seven entrance weights at 1. The following entries replace those
+initial weights. They are selection preferences, not brand percentages or
+additional facts supplied by the original colour engine.
+
+| Primary archetype | Preferred physical entrances and weights |
+| --- | --- |
+| Ruler, Hero | `heavy_drop: 5`, `mask_reveal: 4`, `stamp_pop: 0.5`, `perspective_toss: 0.5`. |
+| Jester, Outlaw | `stamp_pop: 5`, `perspective_toss: 4`, `heavy_drop: 2`. |
+| Sage, Caregiver | `hand_follow_path: 6`, `mask_reveal: 3`, `rise_snap: 2`. |
+| Magician, Creator | `perspective_toss: 4`, `hand_follow_path: 3`, `mask_reveal: 3`. |
+| Explorer, Everyman, Lover, Innocent | `rise_snap: 4`, `mask_reveal: 3`, `stopmotion_bg_swap: 2`. |
+| No primary archetype | The disclosed equal initial weights remain. |
+
+Selection uses the recorded seed and layer identity, so it cannot change with
+render order. A handwriting path or four-sheet swap requires its actual source
+assets and explicit authoring; automatic selection does not invent them.
+`motion.overshoot: 0` removes spatial rebound, including the drop rebound and
+stamp pop's extra spring. Speed, residual amount and sound treatment remain
+profile-derived while authored word, contact, settlement and cut frames stay
+fixed. A Ruler profile therefore keeps a weighty precise landing; a Jester
+profile can retain its permitted spring without shortening the reading budget.
+
+See [physical-motion-library.md](physical-motion-library.md) for the seven
+mechanisms, named curves, parallax conflict resolution, joint pivots and actual
+frame checks. Legacy scenes without physical-motion records retain their
+existing behaviour. A new motion preset does not create a new counted shot or a
+seventh transition meaning.
+
 ### Amount ranges
 
 Required effects remain present. Optional world effects remain explicit `null` when unused.

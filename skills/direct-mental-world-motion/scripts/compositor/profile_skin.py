@@ -5,6 +5,12 @@ in a separate data file; a Documentary Grade scene uses only its validated
 ``look_profile.json``. Authored content, data scales, cue times and cut meanings
 are preserved. Changing a look cannot change what an information graphic says.
 """
+# Physical-motion binding adapts the action/personality concepts from
+# 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
+# skills/documentary-collage-motion/references/01-motion-and-easing.md and
+# skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
+# Copyright (c) 2026 Paul Dantas. MIT; retained notice:
+# third_party/documentary-collage-motion/LICENSE.
 from __future__ import annotations
 
 from copy import deepcopy
@@ -76,6 +82,20 @@ def profile_evidence(profile):
         "style_authority": "look_profile.json; scene styling is replaced by palette and font roles",
         "motion_scope": "Brand progress curves within fixed global cue intervals; exact cue and cut frames retained",
     }
+
+
+def skin_physical_motion(layer, profile):
+    """Bind physical action to the same profile without changing its timing.
+
+    The preset's physical curve is evaluated separately from ordinary brand
+    keyframes. Its speed, overshoot, palette roles, material edge and sound
+    identity still come from this single profile. No company-name styling.
+    """
+    from .physical_motion import MOTION_FIELDS, profile_motion_context
+    if not any(name in layer for name in MOTION_FIELDS):return layer
+    out=deepcopy(layer)
+    out["_physical_profile"]=profile_motion_context(profile)
+    return out
 
 
 def _font_path(profile, role):
@@ -319,6 +339,7 @@ def bind_scene(scene, asset_root):
             layer["_profile_motion"] = deepcopy(profile["motion"])
             layer["easing"] = profile["motion"]["easing"]
             for row in layer.get("keyframes", []): row["easing"] = profile["motion"]["easing"]
+            layer = skin_physical_motion(layer,profile)
             shot["layers"][index] = layer
     for transition in out.get("transitions", []):
         transition["field"] = palette["base"]

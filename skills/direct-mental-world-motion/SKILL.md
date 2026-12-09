@@ -17,6 +17,8 @@ Build and validate the single `direction/look_profile.json` under [references/br
 
 Use [references/documentary-components.md](references/documentary-components.md) for the twelve working native graphics, their truthful content schemas, timed reading holds, sound pairings and local RGBA plate route. Read the complete film recipe before assembling individual cards; a reused component is a tool, not evidence that a shot is distinct or a completed movie meets Documentary Grade.
 
+For physical documentary collage, use [references/physical-motion-library.md](references/physical-motion-library.md). Choose entrances, projective planes, joint pivots and residual motion from the active look profile, preserve exact narration and contact frames, and inspect the final 40% of every shot. Avoid interface cards, pills, text walls, footer strips and unexplained frozen holds. Keep a deliberate hold's reason with the source; a triage warning or automatic measurement never supplies artistic acceptance.
+
 ## 1. Establish the brief and usable local tier
 
 Read `references/production-tiers.md`; run `scripts/detect_environment.py` for the actual project. Select the highest verified usable local tier: A for supported local 3D/code rendering, B for the Python/Pillow/NumPy/FFmpeg compositor, C for a clearly labeled plan-only package when rendering is unavailable. Preserve checkpoints and report the tier actually used. A capability listing is not a rendered film; complete a finished-film request with actual media whenever the verified tools permit it.
