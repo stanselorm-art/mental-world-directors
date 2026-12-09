@@ -209,6 +209,36 @@ class DocumentaryDemoIntegrationTests(unittest.TestCase):
                     self.assertLessEqual(right, 1904)
                     self.assertLessEqual(bottom, 1064)
 
+    def test_held_notice_and_ledger_stay_clear_of_reading_cards(self):
+        """Detect the actual notice/card and ledger/card collisions in C1.
+
+        Bounds come from the opaque artwork and the real camera projection,
+        not authored layer rectangles or a repeated list of accepted poses.
+        Check the held gap and quarter-frame entry/held/end margins for both
+        brand profiles. A held-only margin check missed the first repair's
+        clipped ledger entry.
+        """
+        for brand, case in self.brands.items():
+            renderer = Renderer(case["scene"], case["root"])
+            for index in (42, 46, 47):
+                shot = renderer.scene["shots"][index]
+                layers = {layer["id"]: layer for layer in shot["layers"]}
+                held_start = case["records"][index]["action_end_frame"]
+                for frame in np.arange(shot["start_frame"], shot["end_frame"], .25):
+                    subject = self.painted_bounds(renderer, shot, layers["hero"], frame)
+                    card = self.painted_bounds(renderer, shot, layers["information"], frame)
+                    horizontal_gap = max(card[0] - subject[2], subject[0] - card[2])
+                    vertical_gap = max(card[1] - subject[3], subject[1] - card[3])
+                    with self.subTest(brand=brand, shot=shot["id"], frame=frame):
+                        if frame >= held_start:
+                            self.assertGreaterEqual(max(horizontal_gap, vertical_gap), 24,
+                                                    "Focal prop and reading card need a visible background gap")
+                        left, top, right, bottom = subject
+                        self.assertGreaterEqual(left, 16)
+                        self.assertGreaterEqual(top, 16)
+                        self.assertLessEqual(right, 1904)
+                        self.assertLessEqual(bottom, 1064)
+
     def test_full_plan_gates_carry_real_copy_and_all_prior_comparisons(self):
         for name, case in self.brands.items():
             with self.subTest(brand=name):

@@ -287,3 +287,16 @@ inventoried fonts, original fictional marks, synthetic voice, CC0 effects and
 their complete notices retain their existing provenance and reuse boundaries.
 Each new film needs its own source hashes, complete decode and actual review
 records; an earlier film's review does not transfer to changed output bytes.
+
+Native inspection of the first C candidate found omitted motion paths in its
+transfer-only exposure measurement: ordinary parcel entry and the synthetic
+reading surface could leave several separated translucent edges. The local
+guard now measures selected ordinary planes and the same painted reading
+surface geometry used by rendering, alongside the existing registered controls.
+This remains a sampled geometric bound, with real distinct temporal samples;
+it is not optical flow or an automatic playback judgement. The additional
+notice/card and ledger/card clearance repairs use common story geometry for
+both looks. They introduce no brand-specific colour, typeface, texture or sound
+setting and no new third-party code or assets. The failed candidate and partial
+review remain historical evidence; later delivery records must identify the
+new source and actual output bytes separately.
