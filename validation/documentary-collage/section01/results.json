@@ -1,0 +1,55 @@
+{
+  "schema": "documentary-collage-section-tests/1",
+  "section": 1,
+  "base_commit": "3869e1a6e915032d1913f8d20fb3145b7e7a6d0a",
+  "status": "passed",
+  "tests_run": 69,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "suites": [
+    {
+      "suite": "images",
+      "tests": 34,
+      "seconds": 42.458,
+      "status": "passed",
+      "log": "images-tests.log",
+      "log_sha256": "c22a98dc51b57c5e74ff0cbdcabea2a93f52b23c6f037fc9f1299eb095a7b077"
+    },
+    {
+      "suite": "environment",
+      "tests": 23,
+      "seconds": 0.214,
+      "status": "passed",
+      "log": "environment-tests.log",
+      "log_sha256": "b4834f77ed905d31b054fad9b4444f3f2349da522b767b331ebb9f81665c3171"
+    },
+    {
+      "suite": "notices",
+      "tests": 7,
+      "seconds": 0.751,
+      "status": "passed",
+      "log": "notices-tests.log",
+      "log_sha256": "4455fd47b88f6a1b01f633d0878733e5784fd7c588252cd267e491f92f1618d7"
+    },
+    {
+      "suite": "policy",
+      "tests": 5,
+      "seconds": 48.217,
+      "status": "passed",
+      "log": "policy-tests.log",
+      "log_sha256": "69882a0cebb87cfe11d94ab35c1e8372f2ed09f6ce87f24bebed39df6d90c547"
+    }
+  ],
+  "tested_files": {
+    "skills/direct-mental-world-motion/scripts/image_provider.py": "9e71154a41da6846d2392cb394812297c8f37d91808bb24fd7c83abcddd155bc",
+    "skills/direct-mental-world-motion/scripts/detect_environment.py": "0a02d8838a762edb2e2b595d82150c8c25cc36b2656d6963025f58c264430749",
+    "skills/direct-mental-world-motion/tests/test_image_provider.py": "aceb089eb7881dc238990dd14a292d5b2203d05aed380b66427a6917f9e252d2",
+    "skills/direct-mental-world-motion/tests/test_environment.py": "d53dc7ea339f70ae08f209bd6b429aab5788cb3edef035b5b82886fbea77fc66",
+    "tests/test_no_connectors.py": "badc54150be7e88a9947e60c5fa5720c0429658cd7911b65002d05d17607ccd3",
+    "tests/test_vendored_notices.py": "fabcb4f542d42f348e3472654adc213dc4cdb9debf7b0c36da3c4f40af250ffe",
+    "third_party/documentary-collage-motion/LICENSE": "0bcf897d43559212d099059b3a2fa536644ae4b6c0d3ed0c2974312f54566292",
+    "third_party/documentary-collage-motion/source_manifest.json": "8bb5ee941bd7d2f97e2b71b1f4c9b8501528ec894198799bc0cf51c3219359c8"
+  },
+  "scope": "Working still-image provider, complete/resumable image plans, rights/provenance/fallbacks, environment preflight and retained notices. No film rendered or visually accepted in this test stage."
+}

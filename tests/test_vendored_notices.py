@@ -25,6 +25,9 @@ SOUND_INVENTORY_SHA = "d3b7c056c4d274a1d2c1cb76075c153e603b1322fa2e066f0f0e56369
 CC0_NOTICE_SHA = "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
 LEGACY_NOTICE_SHA = "0176ab9956cca76ec646bd86ae18b62a8d10b8a03c9b8669a4c3e7545afb92bb"
 VOICE_NOTICE_SHA = "77d13a5e6cbe7277b4721033f9ad15707241c2832baa8c74ec823c9ee5ebf71c"
+COLLAGE_ROOT = Path("third_party/documentary-collage-motion")
+COLLAGE_NOTICE_SHA = "0bcf897d43559212d099059b3a2fa536644ae4b6c0d3ed0c2974312f54566292"
+COLLAGE_SOURCE_COMMIT = "c2c32f4f26680fad736008cfea066403c24473c7"
 LEGACY_FONTS = {
     "DejaVuSans.ttf": "d5de6e26f38030920860115764ca92d76451e8de5beed78196f7d641d641c900",
     "DejaVuSerif-Bold.ttf": "bbe9edba304f763c19316fc5ef15fd14d66af4a38876878940340077e5199047",
@@ -119,6 +122,7 @@ def audit_notices(root):
     errors = []
     notes = (root / "SOURCE_NOTES.md").read_text(encoding="utf-8")
     expected = {Path("third_party/licenses") / name for name in ADOPTION_NOTICES}
+    expected.update({COLLAGE_ROOT / "LICENSE", COLLAGE_ROOT / "source_manifest.json"})
     actual = {p.relative_to(root) for p in (root / "third_party").rglob("*") if p.is_file()}
     if actual != expected:
         errors.append("Unlisted or missing third-party notice files: " + str(sorted(str(p) for p in actual ^ expected)))
@@ -135,6 +139,23 @@ def audit_notices(root):
     for reference in ("assets/fonts/catalog.json", "assets/sfx/cc0/inventory.json", (LEGACY_ROOT / "DejaVu-LICENSE.txt").as_posix()):
         if reference not in notes:
             errors.append("Inventory is absent from SOURCE_NOTES.md: " + reference)
+    _bound(root, COLLAGE_ROOT / "LICENSE", COLLAGE_NOTICE_SHA, errors)
+    manifest_path = root / COLLAGE_ROOT / "source_manifest.json"
+    if manifest_path.is_file():
+        manifest = _read(manifest_path)
+        if manifest.get("commit") != COLLAGE_SOURCE_COMMIT or manifest.get("license") != "MIT":
+            errors.append("Collage source revision or licence is not the inspected one")
+        records = manifest.get("files", [])
+        paths = {record.get("path") for record in records}
+        if len(records) != 20 or len(paths) != 20:
+            errors.append("Collage source review must retain all twenty distinct inspected files")
+        for record in records:
+            if record.get("path") == "LICENSE" and record.get("sha256") != COLLAGE_NOTICE_SHA:
+                errors.append("Collage source licence hash differs from its retained notice")
+            if Path(record.get("path", "")).name in {"archive_fetcher.py", "setup_env.sh"} and record.get("disposition") != "excluded":
+                errors.append("Excluded upstream downloader or installer must remain excluded")
+    if COLLAGE_SOURCE_COMMIT not in notes or (COLLAGE_ROOT / "LICENSE").as_posix() not in notes:
+        errors.append("Collage source commit and retained notice must be in SOURCE_NOTES.md")
     return errors
 
 

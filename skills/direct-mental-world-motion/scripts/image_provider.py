@@ -1,0 +1,830 @@
+#!/usr/bin/env python3
+"""Local image planning, honest provider handoffs, rights checks and fallbacks.
+
+Prompt/cutout concepts adapted from 99phx/documentary-collage-motion,
+skills/documentary-collage-motion/references/06-assets-and-prompts.md,
+commit c2c32f4f26680fad736008cfea066403c24473c7, Paul Dantas (2026), MIT.
+Notice: third_party/documentary-collage-motion/LICENSE. Original implementation.
+
+No remote generation client is embedded here. The host observes capabilities,
+performs tool calls, and supplies real local result files through an injected
+callable or an exact request/result handoff. Missing results remain pending.
+"""
+from __future__ import annotations
+
+import argparse
+from copy import deepcopy
+from datetime import date, datetime, timezone
+from fractions import Fraction
+import hashlib
+import ipaddress
+import json
+import math
+import os
+from pathlib import Path
+import re
+import shutil
+import tempfile
+from urllib.parse import urlparse
+from urllib.request import Request, build_opener, HTTPRedirectHandler
+
+from asset_manifest import load_manifest, require_asset, file_sha256, confined_file
+
+CAPABILITY_SCHEMA = "documentary-image-capabilities/1"
+PLAN_SCHEMA = "documentary-image-plan/1"
+PROVENANCE_SCHEMA = "documentary-image-provenance/1"
+REQUEST_SCHEMA = "documentary-image-request/1"
+RESULT_SCHEMA = "documentary-image-result/1"
+PROVIDER_KINDS = ("host", "web", "connector", "local_model", "procedural")
+TEMPLATES = {
+    "cutout_character": "A clearly fictional full-body illustrative figure, photographic paper texture, crisp studio rim lighting, centred with generous margins; no frame, no border.",
+    "cutout_object": "One isolated unbranded prop in three-quarter view, believable material texture, soft directional light, generous clean margins, crisp silhouette; no floor.",
+    "cutout_hand": "A top-down illustrative hand performing the specified action, natural proportions and material detail, generous margins, softly lit subject.",
+    "diorama_plate": "An illustrative architectural world in one-point perspective, atmospheric haze and fine film texture, an empty open foreground reserved for a composited hero, no watermark.",
+    "paper_surface": "A blank physical paper surface with fine fibres and subtle stains, an entirely clear centre, soft flat even lighting, no watermark.",
+    "flatlay_desk": "A top-down tactile work surface, thematic unbranded props strictly along the outer edges, the central 65 percent clear for compositing, diagonal window lighting, no watermark.",
+    "crumple_sprite": "A crumpled paper ball with tactile folds, crisp silhouette and internal crease shadows; no cast shadow on the backdrop.",
+}
+PURPOSE_TEMPLATE = {"cutout_person": "cutout_character", "cutout_character": "cutout_character",
+                    "cutout_object": "cutout_object", "cutout_hand": "cutout_hand",
+                    "background_plate": "diorama_plate", "diorama_plate": "diorama_plate",
+                    "texture": "paper_surface", "document_prop": "paper_surface",
+                    "paper_surface": "paper_surface", "flatlay_desk": "flatlay_desk",
+                    "crumple_sprite": "crumple_sprite", "thumbnail_hero": "cutout_object"}
+NOTICE = ("Provider and permission records bind declarations and actual local bytes. "
+          "They do not authenticate ownership or certify visual quality. Gate 1 inspection remains required.")
+
+
+class ProviderRefused(RuntimeError):
+    """An actual adapter refusal, including an observed rate limit."""
+
+
+class ProviderUnavailable(ProviderRefused):
+    """An observed provider capability became unavailable."""
+
+
+def _now():
+    return datetime.now(timezone.utc).isoformat()
+
+
+def _text(value, name):
+    if not isinstance(value, str) or not value.strip() or any(ord(c) < 32 and c not in "\n\t" for c in value):
+        raise ValueError(name + " must be nonempty text")
+    return value.strip()
+
+
+def _id(value):
+    value = _text(value, "image/provider id")
+    if re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", value) is None or value in {".", ".."}:
+        raise ValueError("Image/provider ids must be portable names")
+    return value
+
+
+def _canonical(value):
+    return json.dumps(value, sort_keys=True, separators=(",", ":"), ensure_ascii=False, allow_nan=False).encode("utf-8")
+
+
+def _digest(value):
+    return hashlib.sha256(_canonical(value)).hexdigest()
+
+
+def _guard(path):
+    path = Path(path).absolute()
+    if any(p.is_symlink() for p in (path, *path.parents)):
+        raise ValueError("Image paths must not follow symbolic links")
+    return path
+
+
+def _atomic(path, data):
+    path = _guard(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile("wb", dir=path.parent, delete=False) as stream:
+            temporary = Path(stream.name)
+            stream.write(data)
+            stream.flush()
+            os.fsync(stream.fileno())
+        _guard(path)
+        os.replace(temporary, path)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
+
+
+def _json(path, value):
+    _atomic(path, (json.dumps(value, indent=2, ensure_ascii=False, allow_nan=False) + "\n").encode())
+
+
+def _load(path):
+    return json.loads(Path(path).read_text(encoding="utf-8"))
+
+
+def _file(path):
+    path = _guard(path)
+    if not path.is_file():
+        raise ValueError("Expected an existing local file: " + str(path))
+    return {"path": str(path), "sha256": file_sha256(path), "size_bytes": path.stat().st_size}
+
+
+def _verify(record):
+    actual = _file(record["path"])
+    if actual["sha256"] != record.get("sha256") or ("size_bytes" in record and actual["size_bytes"] != record["size_bytes"]):
+        raise ValueError("Recorded image/evidence bytes changed: " + record["path"])
+    return Path(actual["path"])
+
+
+def _preserve(source, directory, prefix):
+    before = _file(source)
+    suffix = Path(source).suffix.lower() or ".bin"
+    target = _guard(Path(directory) / (_id(prefix) + "-" + before["sha256"][:16] + suffix))
+    target.parent.mkdir(parents=True, exist_ok=True)
+    if target.exists():
+        if file_sha256(target) != before["sha256"]:
+            raise ValueError("An immutable source copy was altered")
+    else:
+        with Path(source).open("rb") as src, target.open("xb") as dst:
+            shutil.copyfileobj(src, dst, 1024 * 1024)
+    if _file(source) != before or file_sha256(target) != before["sha256"]:
+        raise ValueError("Source changed during preservation")
+    return _file(target)
+
+
+def _profile(value):
+    from look_profile import load_profile
+    if isinstance(value, dict):
+        runtime = value.get("_runtime", {})
+        if not runtime.get("profile_path"):
+            raise ValueError("Pass a look-profile path or a dictionary returned by load_profile")
+        profile = load_profile(runtime["profile_path"])
+        if runtime.get("sha256") != profile["_runtime"]["sha256"]:
+            raise ValueError("The loaded look profile changed")
+        return profile
+    return load_profile(value)
+
+
+def _dimensions(size, aspect):
+    if isinstance(size, int) and not isinstance(size, bool):
+        ratio = Fraction(str(aspect).replace(":", "/"))
+        size = (size, round(size / ratio)) if ratio >= 1 else (round(size * ratio), size)
+    if not isinstance(size, (list, tuple)) or len(size) != 2 or any(type(n) is not int or not 16 <= n <= 8192 for n in size):
+        raise ValueError("Image dimensions must be two integers from16 through8192 pixels")
+    ratio = Fraction(str(aspect).replace(":", "/"))
+    if ratio <= 0 or abs(size[0] / size[1] - float(ratio)) > 2 / min(size):
+        raise ValueError("Pixel dimensions disagree with the requested aspect")
+    return tuple(size)
+
+
+def _url(value, name):
+    value = _text(value, name)
+    p = urlparse(value)
+    if p.scheme not in {"http", "https"} or not p.hostname or p.username or p.password or any(c.isspace() for c in value) or any(c in value for c in '<>"'):
+        raise ValueError(name + " must be a public HTTP(S) URL without embedded credentials")
+    if p.hostname.lower() in {"localhost", "localhost.localdomain"} or p.hostname.lower().endswith(".localhost"):
+        raise ValueError("Local network image URLs are not source evidence")
+    try:
+        address = ipaddress.ip_address(p.hostname)
+    except ValueError:
+        address = None
+    if address is not None and not address.is_global:
+        raise ValueError("Non-public network image URLs are not permitted")
+    return value
+
+
+def _license(value):
+    text = _text(value, "licence name").lower().strip().replace("_", "-")
+    clean = re.sub(r"[\s-]+", " ", text)
+    if clean in {"public domain", "public domain mark", "public domain mark 1.0", "pdm 1.0", "no known restrictions"} or "/publicdomain/mark/" in text:
+        return {"name": "Public domain", "attribution_required": False, "share_alike": False, "nc": False, "nd": False}
+    if clean in {"cc0", "cc0 1.0", "cc0 1.0 universal"} or "/publicdomain/zero/" in text:
+        return {"name": "CC0-1.0", "attribution_required": False, "share_alike": False, "nc": False, "nd": False}
+    for custom in ("unsplash", "pexels", "pixabay"):
+        if clean in {custom, custom + " licence", custom + " license", custom + " content license", custom + " content licence"}:
+            return {"name": custom.title() + " License", "attribution_required": False, "share_alike": False, "nc": False, "nd": False}
+    match = re.fullmatch(r"cc\s+by(?P<mod>(?:\s+(?:nc|nd|sa))*)(?:\s+(?P<version>[1-4]\.0))?", clean)
+    if not match and "creativecommons.org/licenses/" in text:
+        match = re.fullmatch(r"cc\s+by(?P<mod>(?:\s+(?:nc|nd|sa))*)(?:\s+(?P<version>[1-4]\.0))?",
+                             "cc " + re.sub(r"[-/]", " ", text.split("/licenses/", 1)[1]).strip())
+    if match:
+        mods = match.group("mod").split()
+        if len(mods) != len(set(mods)) or ("nd" in mods and "sa" in mods):
+            raise ValueError("Ambiguous Creative Commons terms")
+        return {"name": "CC-BY" + "".join("-" + m.upper() for m in mods) + ("-" + match.group("version") if match.group("version") else ""),
+                "attribution_required": True, "share_alike": "sa" in mods, "nc": "nc" in mods, "nd": "nd" in mods}
+    raise ValueError("Reuse licence is missing, unsupported or not cleared: " + value)
+
+
+def _rights(metadata, *, project_use, edits):
+    if not isinstance(metadata, dict):
+        raise ValueError("Web reuse requires source and licence metadata")
+    for key in ("source_page_url", "direct_file_url", "license_url"):
+        _url(metadata.get(key), key)
+    author = _text(metadata.get("author"), "source author")
+    retrieved = _text(metadata.get("retrieved_at"), "retrieval date")
+    try:
+        date.fromisoformat(retrieved[:10])
+    except ValueError as exc:
+        raise ValueError("Retrieval date must start with YYYY-MM-DD") from exc
+    if project_use not in {"commercial", "noncommercial"}:
+        raise ValueError("Project use must be commercial or noncommercial")
+    if metadata.get("user_owned"):
+        _text(metadata.get("owner_declaration"), "the user's ownership/use declaration")
+        license_record = {"name": "User-owned", "attribution_required": False, "share_alike": False, "nc": False, "nd": False}
+    else:
+        license_record = _license(metadata.get("license_name"))
+    if license_record["nc"] and project_use == "commercial":
+        raise ValueError("Non-commercial terms do not permit this commercial/brand project")
+    if license_record["nd"] and edits:
+        raise ValueError("No-derivatives terms do not permit cutout, grade, crop or collage")
+    if metadata.get("all_rights_reserved") or (metadata.get("editorial_only") and project_use == "commercial"):
+        raise ValueError("The image restrictions exclude this use")
+    if metadata.get("identifiable_private_person"):
+        raise ValueError("Identifiable private individuals cannot be sourced through the web-image route")
+    if metadata.get("identifiable_public_figure") and metadata.get("usage_context", "advertising" if project_use == "commercial" else "documentary") == "advertising":
+        release = metadata.get("release_evidence")
+        if not isinstance(release, dict):
+            raise ValueError("Advertising use of an identifiable public figure needs a recorded release")
+        _verify(release)
+    if metadata.get("contains_logo") and not (metadata.get("usage_context") == "factual_commentary" and not edits):
+        raise ValueError("Other-company marks require unchanged factual-commentary use")
+    source_host = urlparse(metadata["source_page_url"]).hostname.lower()
+    if source_host == "archive.org" or source_host.endswith(".archive.org"):
+        field = metadata.get("archive_license_field")
+        if not field or _license(field)["name"] != license_record["name"]:
+            raise ValueError("An archive item needs an explicit matching reuse licence field")
+    evidence = metadata.get("rights_evidence")
+    if not isinstance(evidence, dict):
+        raise ValueError("A locally saved licence/permission page and its hash are required")
+    _verify(evidence)
+    if metadata.get("user_owned") and not metadata.get("owner_declaration"):
+        raise ValueError("User-site ownership needs the user's explicit declaration")
+    return {**deepcopy(metadata), "author": author, "license": license_record, "edits": list(edits),
+            "project_use": project_use, "notice": NOTICE}
+
+
+def register_web_image(path, *, source_page_url=None, direct_file_url=None, author=None,
+                       license_name=None, license_url=None, retrieved_at=None,
+                       rights_evidence=None, edits=None, project_use="commercial",
+                       metadata=None, provenance_path=None, **declarations):
+    """Validate an already downloaded image and hash its saved permission evidence.
+
+    This checks recorded terms; it does not infer rights from the hosting site.
+    A registration with edits=[] represents an unchanged source. request_image
+    rechecks permission for its actual pregrade/resize before deriving a plate.
+    """
+    from PIL import Image
+    info = deepcopy(metadata or {})
+    for key, value in {"source_page_url": source_page_url, "direct_file_url": direct_file_url,
+                       "author": author, "license_name": license_name, "license_url": license_url,
+                       "retrieved_at": retrieved_at, "rights_evidence": rights_evidence}.items():
+        if value is not None:
+            info[key] = value
+    info.update(declarations)
+    edits = [] if edits is None else edits
+    if not isinstance(edits, list) or any(not isinstance(x, str) or not x.strip() for x in edits):
+        raise ValueError("Edits must be a list of actual named operations")
+    rights = _rights(info, project_use=project_use, edits=edits)
+    record = _file(path)
+    with Image.open(path) as im:
+        im.verify()
+    result = {"provider": "web", "source": record, "rights": rights, "registered_at": _now()}
+    if provenance_path:
+        _json(provenance_path, result)
+    return result
+
+
+class _PublicRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        _url(newurl, "redirect URL")
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+def fetch_web_image(metadata, out_path, *, project_use="commercial", edits=None,
+                    byte_budget=64 * 1024 * 1024, timeout=30):
+    """Optional explicitly invoked urllib fetch after local rights verification.
+
+    The per-file byte budget bounds memory/disk, not the number of planned images.
+    All source discovery and licence-page inspection happen in the host first.
+    """
+    from PIL import Image
+    edits = ["grade", "resize", "collage"] if edits is None else edits
+    _rights(metadata, project_use=project_use, edits=edits)
+    if type(byte_budget) is not int or byte_budget <= 0 or not 0 < timeout <= 60:
+        raise ValueError("Supply a positive byte budget and a timeout up to60 seconds")
+    output = _guard(out_path)
+    if output.exists():
+        raise ValueError("Fetch output already exists")
+    output.parent.mkdir(parents=True, exist_ok=True)
+    temporary = None
+    try:
+        with tempfile.NamedTemporaryFile("wb", dir=output.parent, delete=False) as stream:
+            temporary = Path(stream.name)
+            request = Request(_url(metadata["direct_file_url"], "direct image URL"), headers={"User-Agent": "DocumentaryLocalImageFetch/1"})
+            with build_opener(_PublicRedirect()).open(request, timeout=timeout) as response:
+                _url(response.url, "final image URL")
+                total = 0
+                while block := response.read(min(1024 * 1024, byte_budget + 1 - total)):
+                    total += len(block)
+                    if total > byte_budget:
+                        raise ValueError("Image exceeds the declared per-file byte budget")
+                    stream.write(block)
+            stream.flush(); os.fsync(stream.fileno())
+        with Image.open(temporary) as im:
+            im.verify()
+        os.replace(temporary, output)
+        return register_web_image(output, metadata=metadata, edits=edits, project_use=project_use)
+    finally:
+        if temporary is not None:
+            temporary.unlink(missing_ok=True)
+
+
+def detect_providers(capabilities=None, adapters=None):
+    """Report only capabilities explicitly observed by the current host/session.
+
+    Manifest: {schema:documentary-image-capabilities/1, providers:[{id, kind,
+    name, available, observed_in_session, evidence, mode:callback|handoff,
+    already_installed, enabled, paid}]}. Connector/local availability also
+    requires already_installed and enabled. No discovery invokes a service.
+    """
+    if isinstance(capabilities, (str, Path)):
+        capabilities = _load(capabilities)
+    capabilities = capabilities or {"schema": CAPABILITY_SCHEMA, "providers": []}
+    if not isinstance(capabilities, dict) or capabilities.get("schema") != CAPABILITY_SCHEMA or not isinstance(capabilities.get("providers"), list):
+        raise ValueError("Use an explicit documentary-image-capabilities/1 manifest")
+    adapters = adapters or {}
+    result, ids = [], set()
+    for supplied in capabilities["providers"]:
+        row = deepcopy(supplied)
+        ident = _id(row.get("id"))
+        if ident in ids or ident == "procedural" or row.get("kind") not in PROVIDER_KINDS[:-1]:
+            raise ValueError("Providers need unique ids and a supported external/local kind")
+        ids.add(ident)
+        _text(row.get("name"), "provider name")
+        declared = row.get("available") is True and row.get("observed_in_session") is True and bool(row.get("evidence"))
+        if row.get("kind") in {"connector", "local_model"}:
+            declared = declared and row.get("already_installed") is True and row.get("enabled") is True
+        if row.get("mode") not in {"callback", "handoff"}:
+            raise ValueError("Provider mode must be callback or handoff")
+        row["available"] = bool(declared and (row["mode"] == "handoff" or callable(adapters.get(ident))))
+        row["paid"] = row.get("paid") is True
+        row["confirm_before_paid_calls"] = row["paid"]
+        row["availability_scope"] = "Explicit session declaration and adapter presence, not a successful remote request"
+        result.append(row)
+    result.append({"id": "procedural", "kind": "procedural", "name": "Local Pillow/NumPy", "mode": "builtin", "available": True, "paid": False, "confirm_before_paid_calls": False})
+    return {"schema": CAPABILITY_SCHEMA, "providers": result, "observed_at": _now()}
+
+
+def provider_order(*, subject_kind="illustrative", generation_enabled=True):
+    if subject_kind not in {"real", "illustrative", "fictional"}:
+        raise ValueError("Subject kind must be real, illustrative or fictional")
+    order = ["user", "web", "host", "connector", "local_model", "procedural"] if subject_kind == "real" else ["user", "host", "web", "connector", "local_model", "procedural"]
+    return order if generation_enabled else [x for x in order if x not in {"host", "connector", "local_model"}]
+
+
+def build_prompt(purpose, prompt, aspect, size, cutout_ready, look_profile, *, template=None,
+                 subject_kind="illustrative", subject_type="object"):
+    profile = _profile(look_profile)
+    _dimensions(size, aspect)
+    template = template or PURPOSE_TEMPLATE.get(purpose)
+    if template not in TEMPLATES:
+        raise ValueError("Choose one of the seven image templates")
+    if subject_type == "logo":
+        raise ValueError("Logos must come from supplied vector files through the brand profile, never image generation")
+    if subject_kind not in {"real", "illustrative", "fictional"}:
+        raise ValueError("Unknown subject kind")
+    subject = _text(prompt, "image subject prompt")
+    palette = "; ".join(role + "=" + value for role, value in profile["palette"].items())
+    texture = profile["textures"]
+    material = "; ".join(str(k) + "=" + str(v) for k, v in texture.items())
+    grade = profile["grade"]["parameters"]
+    result = TEMPLATES[template] + " Subject/action: " + subject + ". "
+    result += "Brand palette roles: " + palette + ". Brand material: " + material + ". "
+    result += "Lighting colour coherence: highlight tint " + json.dumps(grade["highlight_tint"]) + ", shadow tint " + json.dumps(grade["shadow_tint"]) + ". "
+    if cutout_ready:
+        result += "Completely flat uniform neutral grey #808080 background; no cast shadow, no backdrop shadow, no floor; preserve generous margins. "
+    if subject_type == "document":
+        result += "Illustrative reconstruction of a blank invented document; never imitate a genuine filing or publication. "
+    result += "No text, no letters, no numbers, no logos, no trademarks, no watermark. All readable type will be composited separately. "
+    result += "Aspect " + str(aspect) + "; pixels " + "x".join(map(str, _dimensions(size, aspect))) + "."
+    return {"template": template, "prompt": result, "look_profile_sha256": profile["_runtime"]["sha256"],
+            "generation_permitted": not (subject_kind == "real" and subject_type in {"person", "event", "document"})}
+
+
+def _procedural(request, profile, target):
+    """Build useful original cutout/plate material, not an alleged photograph."""
+    import numpy as np
+    from PIL import Image, ImageDraw, ImageFilter
+    from look_profile import color_rgb
+    w, h = request["size"]
+    seed = int(_digest({k: request[k] for k in ("asset_id", "template", "subject_prompt")})[:16], 16)
+    rng = np.random.default_rng(seed)
+    colors = {key: tuple(round(c * 255) for c in color_rgb(value)) for key, value in profile["palette"].items()}
+    paper, ink, accent, base = (colors[k] for k in ("paper", "paper_ink", "primary_accent", "base"))
+    template = request["template"]
+    yy, xx = np.mgrid[0:h, 0:w]
+    fine = rng.normal(0, 1.8 + profile["textures"]["strength"] * 30, (h, w))
+    fibre = np.sin(xx * .15 + np.sin(yy * .019) * 2) + np.sin(yy * .73) * .7
+    rgb = np.clip(np.asarray(paper)[None, None, :] + (fine + fibre)[..., None], 0, 255).astype(np.uint8)
+    plate = Image.fromarray(rgb, "RGB").convert("RGBA")
+    if template in {"cutout_object", "cutout_character", "cutout_hand", "crumple_sprite"}:
+        plate = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    draw = ImageDraw.Draw(plate)
+    def box(coords): return tuple(round(v * (w if i % 2 == 0 else h)) for i, v in enumerate(coords))
+    def poly(points, fill): draw.polygon([(round(x*w), round(y*h)) for x,y in points], fill=fill)
+    def line(points, fill, width=.009): draw.line([(round(x*w),round(y*h)) for x,y in points], fill=fill, width=max(1,round(min(w,h)*width)), joint="curve")
+    description = template
+    if template == "cutout_object":
+        subject = request["subject_prompt"].lower()
+        if any(term in subject for term in ("coin", "clock", "wheel", "dial", "token")):
+            draw.ellipse(box((.17,.17,.83,.83)), fill=accent, outline=ink, width=max(1,w//100))
+            draw.ellipse(box((.24,.24,.76,.76)), fill=paper, outline=ink, width=max(1,w//140))
+            for angle in range(0,360,30):
+                a=math.radians(angle); line([(.5+.23*math.cos(a),.5+.23*math.sin(a)),(.5+.27*math.cos(a),.5+.27*math.sin(a))],ink,.006)
+            line([(.5,.33),(.5,.5),(.65,.57)],ink,.012)
+            description="unlettered circular instrument / token"
+        elif "stamp" in subject:
+            draw.rounded_rectangle(box((.38,.17,.62,.57)), radius=max(2,w//20), fill=accent, outline=ink, width=max(1,w//120))
+            draw.rounded_rectangle(box((.19,.52,.81,.76)), radius=max(2,w//45), fill=base, outline=ink, width=max(1,w//120))
+            draw.rectangle(box((.24,.75,.76,.80)),fill=paper)
+            description="unlettered physical stamp"
+        else:
+            poly([(.18,.32),(.59,.18),(.84,.35),(.45,.51)],paper)
+            poly([(.18,.32),(.45,.51),(.45,.82),(.18,.63)],accent)
+            poly([(.45,.51),(.84,.35),(.84,.65),(.45,.82)],base)
+            line([(.18,.32),(.59,.18),(.84,.35),(.84,.65),(.45,.82),(.18,.63),(.18,.32)],ink,.009)
+            line([(.40,.25),(.66,.43),(.66,.74)],paper,.035)
+            description="folded parcel / physical symbolic prop"
+    elif template == "cutout_character":
+        draw.ellipse(box((.40,.09,.60,.28)),fill=paper,outline=ink,width=max(1,w//160))
+        poly([(.34,.29),(.66,.29),(.74,.60),(.61,.65),(.59,.90),(.48,.90),(.48,.65),(.41,.90),(.30,.90),(.34,.61),(.26,.60)],base)
+        poly([(.34,.30),(.47,.50),(.46,.69),(.31,.62)],accent)
+        line([(.48,.30),(.51,.48),(.55,.30)],paper,.02)
+        draw.rounded_rectangle(box((.60,.46,.79,.63)),radius=max(1,w//50),fill=paper,outline=ink,width=max(1,w//160))
+        description="clearly illustrative fictional paper figure"
+    elif template == "cutout_hand":
+        poly([(.18,.76),(.30,.45),(.43,.40),(.48,.23),(.55,.20),(.60,.25),(.56,.45),(.68,.31),(.75,.33),(.77,.39),(.64,.55),(.78,.49),(.83,.54),(.80,.61),(.64,.69),(.49,.80)],paper)
+        line([(.18,.76),(.30,.45),(.43,.40),(.48,.23),(.55,.20),(.60,.25),(.56,.45)],ink,.01)
+        poly([(.14,.72),(.45,.82),(.39,.94),(.10,.86)],base)
+        line([(.53,.51),(.80,.16)],accent,.024)
+        description="illustrative articulated hand with an unlettered pen"
+    elif template == "diorama_plate":
+        draw.rectangle(box((0,0,1,.58)),fill=base)
+        poly([(0,.1),(.42,.35),(.42,.68),(0,.88)],accent)
+        poly([(1,.1),(.58,.35),(.58,.68),(1,.88)],ink)
+        for k in range(6):
+            y=.66+k*k*.009
+            line([(0,y),(1,y)],accent,.004)
+        for x in (0,.17,.33,.67,.83,1): line([(.5,.54),(x,1)],ink,.004)
+        for side in [0,1]:
+            for n in range(4):
+                x=.04+n*.087 if side==0 else .71+n*.087
+                top=.16+n*.047 if side==0 else .30-n*.047
+                draw.rectangle(box((x,top,x+.05,.60)),fill=paper)
+        haze=Image.new("RGBA",(w,h),paper+(0,)); hd=ImageDraw.Draw(haze)
+        hd.ellipse(box((.30,.23,.70,.73)),fill=paper+(75,))
+        plate=Image.alpha_composite(plate,haze.filter(ImageFilter.GaussianBlur(min(w,h)*.06)))
+        description="invented one-point architectural diorama with an open foreground"
+    elif template == "flatlay_desk":
+        grain=np.sin(xx*.045+np.sin(yy*.008)*5)*5 + fine
+        surface=np.clip(np.asarray(base)[None,None,:]+grain[...,None],0,255).astype(np.uint8)
+        plate=Image.fromarray(surface,"RGB").convert("RGBA"); draw=ImageDraw.Draw(plate)
+        for n in range(1,7): draw.line((0,n*h//7,w,n*h//7),fill=paper+(75,),width=max(1,h//300))
+        draw.rounded_rectangle(box((.025,.08,.145,.40)),radius=max(1,w//100),fill=paper,outline=accent,width=max(1,w//140))
+        for x,y in [(.88,.13),(.92,.24),(.88,.86),(.10,.87)]:
+            draw.ellipse(box((x-.04,y-.04,x+.04,y+.04)),fill=accent,outline=ink,width=max(1,w//180))
+        description="invented desk with props confined to the outer margins"
+    elif template == "crumple_sprite":
+        angles=np.linspace(0,2*math.pi,19,endpoint=False)
+        radii=rng.uniform(.26,.36,len(angles))
+        outline=[(.5+float(r)*math.cos(float(a)),.5+float(r)*math.sin(float(a))) for r,a in zip(radii,angles)]
+        poly(outline,paper)
+        for n in range(0,len(outline),2):
+            centre=(.5+float(rng.uniform(-.08,.08)),.5+float(rng.uniform(-.08,.08)))
+            poly([outline[n],outline[(n+1)%len(outline)],centre],tuple(max(0,c-18-n%4*7) for c in paper))
+            line([outline[n],centre,outline[(n+4)%len(outline)]],ink,.003)
+        description="original crumpled paper sprite with folded facets"
+    else:
+        draw.ellipse(box((.78,.76,.94,.92)),outline=tuple(max(0,c-15) for c in paper),width=max(1,w//160))
+        description="blank fibre paper / invented document surface for real compositor type"
+    target.parent.mkdir(parents=True,exist_ok=True)
+    plate.save(target,format="PNG")
+    return {"path":str(target),"provider_name":"Local Pillow/NumPy","seed":seed,"interpretation":description,
+            "disclosure":"Original procedural illustration; not a photograph, genuine archival document or depiction of a real event.","generated_at":_now()}
+
+
+class ImageSession:
+    """One writer per project; atomically journal every request and actual result."""
+    def __init__(self, project_dir, capabilities=None, adapters=None, *, project_use="commercial", generation_enabled=True):
+        if project_use not in {"commercial", "noncommercial"} or type(generation_enabled) is not bool:
+            raise ValueError("Supply explicit project use and generation-enabled boolean")
+        self.root=_guard(project_dir); self.root.mkdir(parents=True,exist_ok=True)
+        self.adapters=dict(adapters or {})
+        self.capabilities=detect_providers(capabilities,self.adapters)
+        self.project_use=project_use; self.generation_enabled=generation_enabled
+        self.plan_path=self.root/"image_plan.json"; self.provenance_path=self.root/"provenance.json"
+
+    def _owned(self,path):
+        path=_guard(path if Path(path).is_absolute() else self.root/path).resolve()
+        try: path.relative_to(self.root.resolve())
+        except ValueError as exc: raise ValueError("Image outputs must stay inside their project") from exc
+        return path
+
+    def _save_plan(self,plan):
+        plan["updated_at"]=_now()
+        plan["state_sha256"]=_digest({k:v for k,v in plan.items() if k!="state_sha256"})
+        _json(self.plan_path,plan)
+
+    def _plan(self):
+        plan=_load(self.plan_path)
+        if plan.get("schema")!=PLAN_SCHEMA or plan.get("state_sha256")!=_digest({k:v for k,v in plan.items() if k!="state_sha256"}):
+            raise ValueError("Image plan integrity check failed")
+        if plan["project_use"]!=self.project_use or plan["generation_enabled"]!=self.generation_enabled:
+            raise ValueError("Resume with the same declared project use and generation setting")
+        return plan
+
+    def create_plan(self,rows,*,look_profile):
+        if not isinstance(rows,list) or not rows:
+            raise ValueError("Plan every required image as a nonempty row list")
+        profile=_profile(look_profile); prepared=[]; ids=set(); outputs=set()
+        for original in rows:
+            if not isinstance(original,dict): raise ValueError("Each image-plan row must be an object")
+            row=deepcopy(original); ident=_id(row.get("id"))
+            if ident in ids: raise ValueError("Image-plan ids must be unique")
+            ids.add(ident); _text(row.get("shot_id"),"shot id")
+            output=self._owned(row.get("out_path", "images/"+ident+".png"))
+            if output in outputs: raise ValueError("Image rows cannot share an output file")
+            outputs.add(output); row["out_path"]=str(output.relative_to(self.root))
+            request=self._request(row["purpose"],row["prompt"],row["aspect"],row["size"],row.get("cutout_ready",False),profile,output,
+                                  asset_id=ident,shot_id=row["shot_id"],template=row.get("template"),subject_kind=row.get("subject_kind","illustrative"),subject_type=row.get("subject_type","object"),
+                                  reuse_approved=row.get("reuse_approved",False),input_images=row.get("input_images"))
+            row.update(status="planned",request=request,attempts=[],result=None,chosen_provider=self._candidate_order(request,row.get("supplied"),row.get("web"))[0]["id"])
+            prepared.append(row)
+        contract={"rows":rows,"look_profile_sha256":profile["_runtime"]["sha256"],"project_use":self.project_use,"generation_enabled":self.generation_enabled}
+        fingerprint=_digest(contract)
+        if self.plan_path.exists():
+            plan=self._plan()
+            if plan["contract_sha256"]!=fingerprint: raise ValueError("Plan inputs changed; create a new project/plan instead of overwriting history")
+            for row in plan["images"]:
+                if row["status"]=="done": self._check_result(row["result"])
+            return plan
+        plan={"schema":PLAN_SCHEMA,"contract_sha256":fingerprint,"created_at":_now(),"project_use":self.project_use,
+              "generation_enabled":self.generation_enabled,"look_profile":_file(profile["_runtime"]["profile_path"]),
+              "capabilities":self.capabilities,"total_images":len(prepared),"count_notice":"Show this complete image list and total to the user before production.",
+              "images":prepared,"paid_confirmations":{},"status":"planned","notice":NOTICE}
+        self._save_plan(plan);return plan
+
+    def confirm_paid_images(self,provider_id,*,expected_image_count,actor,confirmation):
+        plan=self._plan();provider=next((p for p in self.capabilities["providers"] if p["id"]==provider_id and p["paid"]),None)
+        if provider is None or type(expected_image_count) is not int or expected_image_count!=plan["total_images"]:
+            raise ValueError("Confirm the named paid provider and the complete project's planned image count")
+        plan["paid_confirmations"][provider_id]={"expected_image_count":expected_image_count,"actor":_text(actor,"confirming actor"),
+            "confirmation":_text(confirmation,"actual user confirmation"),"recorded_at":_now(),"contract_sha256":plan["contract_sha256"],
+            "scope":"Caller-recorded user confirmation; the library cannot authenticate the speaker."}
+        self._save_plan(plan)
+
+    def _request(self,purpose,prompt,aspect,size,cutout_ready,look_profile,out_path,*,asset_id,shot_id=None,template=None,
+                 subject_kind="illustrative",subject_type="object",reuse_approved=False,input_images=None):
+        if type(cutout_ready) is not bool or subject_type not in {"object","person","place","event","document","texture","logo"}:
+            raise ValueError("Use a boolean cutout flag and a supported subject type")
+        if input_images and not reuse_approved: raise ValueError("Generated-image reuse requires explicit user approval")
+        built=build_prompt(purpose,prompt,aspect,size,cutout_ready,look_profile,template=template,subject_kind=subject_kind,subject_type=subject_type)
+        record={"schema":REQUEST_SCHEMA,"asset_id":_id(asset_id),"shot_id":shot_id,"purpose":purpose,"subject_prompt":prompt,
+                "aspect":str(aspect),"size":list(_dimensions(size,aspect)),"cutout_ready":cutout_ready,
+                "subject_kind":subject_kind,"subject_type":subject_type,"template":built["template"],"prompt_used":built["prompt"],
+                "look_profile_sha256":built["look_profile_sha256"],"generation_permitted":built["generation_permitted"],
+                "out_path":str(self._owned(out_path)),"input_images":[_file(p) for p in (input_images or [])],"reuse_approved":bool(reuse_approved)}
+        record["request_sha256"]=_digest(record);return record
+
+    def _candidate_order(self,request,supplied,web):
+        rows=[]
+        for kind in provider_order(subject_kind=request["subject_kind"],generation_enabled=self.generation_enabled):
+            if kind=="user" and supplied: rows.append({"id":"user","kind":"user","available":True,"mode":"provided","paid":False})
+            elif kind=="web" and web: rows.append({"id":"provided_web","kind":"web","available":True,"mode":"provided","paid":False})
+            elif kind not in {"host","connector","local_model"} or request["generation_permitted"]:
+                rows.extend(p for p in self.capabilities["providers"] if p["kind"]==kind and p["available"])
+        return rows
+
+    def _check_result(self,result):
+        for key in ("output","original"):
+            _verify(result["provenance"][key])
+        rights=result["provenance"].get("rights",{})
+        if rights.get("rights_evidence"): _verify(rights["rights_evidence"])
+        if rights.get("release_evidence"): _verify(rights["release_evidence"])
+        return result
+
+    def _stored(self,ident,request_sha):
+        if not self.provenance_path.exists():return None
+        data=_load(self.provenance_path)
+        if data.get("schema")!=PROVENANCE_SCHEMA:raise ValueError("Unknown provenance schema")
+        for row in data["images"]:
+            if row["asset_id"]==ident:
+                if row["request_sha256"]!=request_sha:raise ValueError("An image id already belongs to a different request")
+                return self._check_result({"status":"done","path":row["output"]["path"],"provider":row["provider"],"prompt_used":row["prompt_used"],"provenance":row})
+        return None
+
+    def _finish(self,request,provider,result,profile,attempts):
+        import numpy as np
+        from PIL import Image, ImageOps
+        from compositor.finishing import numeric_grade
+        for record in request["input_images"]:
+            _verify(record)
+        source=_guard(result["path"])
+        rights=deepcopy(result.get("rights",{}));intended_edits=["profile pregrade", "resize", "collage"]
+        if provider["kind"]=="web":
+            registered=register_web_image(source,metadata=rights,project_use=self.project_use,edits=intended_edits)
+            rights=registered["rights"]
+        raw=_preserve(source,self.root/"originals",request["asset_id"])
+        for key in ("rights_evidence","release_evidence"):
+            if rights.get(key):
+                evidence=_verify(rights[key]);rights[key]=_preserve(evidence,self.root/"rights",request["asset_id"]+"-"+key)
+        with Image.open(source) as opened:
+            im=ImageOps.exif_transpose(opened).convert("RGBA")
+        original_size=list(im.size)
+        source_is_cutout=im.getchannel("A").getextrema()[0] < 255
+        edits=["profile pregrade"]
+        # Fit within the requested plate; preserve the entire subject, with alpha
+        # outside it. Never crop a hand/head or fabricate missing source pixels.
+        if im.size!=tuple(request["size"]):
+            edits.append("fit entire source inside requested plate with transparent padding")
+            im=ImageOps.contain(im,tuple(request["size"]),Image.Resampling.LANCZOS)
+            fitted=Image.new("RGBA",tuple(request["size"]),(0,0,0,0));fitted.alpha_composite(im,((fitted.width-im.width)//2,(fitted.height-im.height)//2));im=fitted
+        array=np.asarray(im).copy();rgb=array[...,:3]/255.0
+        grade=profile["grade"]["parameters"]
+        corrected=rgb*.82+numeric_grade(rgb,grade)*.18
+        if request["cutout_ready"]:
+            neutral=np.max(np.abs(array[...,:3].astype(np.int16)-128),axis=-1)<=1
+            corrected[neutral]=rgb[neutral]
+        array[...,:3]=np.clip(np.rint(corrected*255),0,255).astype(np.uint8)
+        output=self._owned(request["out_path"])
+        if output.suffix.lower()!=".png":raise ValueError("Derived image outputs use lossless .png")
+        if output.exists():raise ValueError("Refusing to replace an unrecorded derived image")
+        output.parent.mkdir(parents=True,exist_ok=True)
+        temporary=output.with_name("."+output.name+".pending")
+        try:
+            Image.fromarray(array,"RGBA").save(temporary,format="PNG");os.replace(temporary,output)
+        finally:temporary.unlink(missing_ok=True)
+        _verify(raw)
+        if _file(profile["_runtime"]["profile_path"])["sha256"]!=request["look_profile_sha256"]:raise ValueError("Profile changed while preparing an image")
+        disclosure=result.get("disclosure") or ("Illustrative reconstruction; invented image, not genuine archival evidence." if provider["kind"] in {"host","connector","local_model","procedural"} else "Adapted source image; consult its provenance and licence.")
+        row={"asset_id":request["asset_id"],"shot_id":request["shot_id"],"request_sha256":request["request_sha256"],
+             "provider":provider["id"],"provider_kind":provider["kind"],"provider_name":result.get("provider_name",provider.get("name",provider["id"])),
+             "prompt_used":request["prompt_used"] if provider["kind"] in {"host","connector","local_model","procedural"} else None,
+             "search_query":request["subject_prompt"] if provider["kind"]=="web" else None,
+             "acquired_at":result.get("generated_at",_now()),"registered_at":_now(),"seed":result.get("seed"),"cutout_requested":request["cutout_ready"],
+             "is_cutout":source_is_cutout,"original":raw,"original_dimensions":original_size,"output":_file(output),
+             "look_profile_sha256":request["look_profile_sha256"],"pregrade":{"blend":.18,"parameters":grade,"neutral_key_background_protected":request["cutout_ready"],"master_grade_still_required":True},
+             "rights":rights,"edits":edits,"intended_use":"collage in the recorded project","disclosure":disclosure,"on_screen_label_required":request["subject_kind"]=="real" and provider["kind"] in {"host","connector","local_model","procedural"},
+             "interpretation":result.get("interpretation"),"attempts":deepcopy(attempts),"substitution_reasons":[a["reason"] for a in attempts if a.get("status") in {"refused","unavailable","paid_confirmation_missing","generation_disallowed"}],
+             "gate1":"unreviewed","notice":NOTICE}
+        data=_load(self.provenance_path) if self.provenance_path.exists() else {"schema":PROVENANCE_SCHEMA,"images":[],"notice":NOTICE}
+        if any(r["asset_id"]==row["asset_id"] for r in data["images"]):raise ValueError("Provenance id already exists")
+        data["images"].append(row);_json(self.provenance_path,data);self._credits(data)
+        return {"status":"done","path":str(output),"provider":provider["id"],"prompt_used":row["prompt_used"],"provenance":row}
+
+    def _credits(self,data):
+        lines=["# Image credits and source disclosures","",NOTICE,""]
+        for row in data["images"]:
+            rights=row.get("rights",{});lic=rights.get("license",{})
+            lines.extend(["## "+row["asset_id"],"", "Provider: "+row["provider_name"]+". "+row["disclosure"],""])
+            if isinstance(lic,dict) and lic:
+                lines.extend(["Author: "+rights["author"]+". Licence: "+lic["name"]+".","", "Source: "+rights["source_page_url"],"", "Licence: "+rights["license_url"],"", "Edits: "+", ".join(row["edits"])+".",""])
+                if lic["attribution_required"]:lines.extend(["Include this author, source and licence in the film's credits card or accompanying description.",""])
+                if lic["share_alike"]:lines.extend(["Share-alike applies to this adapted image: distribute its adaptation under the recorded compatible licence, retain attribution and identify changes. This record does not resolve rights in unrelated film elements.",""])
+            elif isinstance(lic,str):
+                lines.extend(["Permission: "+lic+". "+str(rights.get("attribution", "")), ""])
+            if row["on_screen_label_required"]:lines.extend(["On-screen disclosure required: Illustrative reconstruction.",""])
+        _atomic(self.root/"CREDITS.md",("\n".join(lines)+"\n").encode())
+
+    def request_image(self,purpose,prompt,aspect,size,cutout_ready,look_profile,out_path,*,asset_id=None,shot_id=None,template=None,
+                      subject_kind="illustrative",subject_type="object",supplied=None,web=None,reuse_approved=False,input_images=None,
+                      refused_providers=None):
+        profile=_profile(look_profile)
+        request=self._request(purpose,prompt,aspect,size,cutout_ready,profile,out_path,asset_id=asset_id or Path(out_path).stem,
+                              shot_id=shot_id,template=template,subject_kind=subject_kind,subject_type=subject_type,reuse_approved=reuse_approved,input_images=input_images)
+        stored=self._stored(request["asset_id"],request["request_sha256"])
+        if stored:return stored
+        attempts=[];refused_providers=refused_providers or {}
+        if not request["generation_permitted"]:attempts.append({"provider":"generation","status":"generation_disallowed","reason":"Real people, events and genuine documents require cleared sources; illustrative fallback remains explicitly labelled."})
+        for provider in self._candidate_order(request,supplied,web):
+            ident,kind=provider["id"],provider["kind"]
+            if ident in refused_providers:
+                attempts.append({"provider":ident,"status":"refused","reason":_text(refused_providers[ident],"observed refusal")});continue
+            if provider["paid"]:
+                plan=self._plan() if self.plan_path.exists() else None
+                confirmation=plan.get("paid_confirmations",{}).get(ident) if plan else None
+                if not confirmation or confirmation["contract_sha256"]!=plan["contract_sha256"]:
+                    attempts.append({"provider":ident,"status":"paid_confirmation_missing","reason":"No paid call made: present the complete image plan count and obtain the user's explicit confirmation first."});continue
+            if provider["mode"]=="handoff":
+                pending={"schema":REQUEST_SCHEMA,"provider":provider,"request":request,"attempts":attempts,"created_at":_now(),
+                         "instructions":"Use the already available host tool or licensed source search. Return an actual local result and exact request_sha256; no result means no completed image."}
+                _json(self.root/"handoffs"/(request["asset_id"]+".request.json"),pending)
+                return {"status":"awaiting_external_result","provider":ident,"path":None,"prompt_used":request["prompt_used"],"request":request,"attempts":attempts}
+            try:
+                if kind=="user":
+                    loaded=load_manifest(supplied["manifest"]);record,path=require_asset(loaded,supplied["asset_id"])
+                    if record["kind"] not in {"photo","cutout","texture"}:raise ValueError("Use exact logo/font routes separately from image preparation")
+                    rights=deepcopy(record["rights"])
+                    if self.project_use=="commercial" and not rights["allows_commercial"]:
+                        raise ValueError("Supplied image does not permit this commercial project")
+                    if rights.get("evidence_path"):rights["rights_evidence"]=_file(confined_file(loaded["root"],rights["evidence_path"]))
+                    result={"path":str(path),"rights":rights,"provider_name":"User-supplied cleared asset","disclosure":"User-supplied image; edits and exact original bytes retained."}
+                elif kind=="web" and provider["mode"]=="provided":
+                    result={"path":web["path"],"rights":web["metadata"],"provider_name":"Licensed web source"}
+                elif kind=="procedural":
+                    target=self.root/"procedural"/(request["asset_id"]+"-"+request["request_sha256"][:12]+".png")
+                    result=_procedural(request,profile,target)
+                else:
+                    result=self.adapters[ident](deepcopy(request))
+                    if not isinstance(result,dict):raise ValueError("An image adapter must return a result object")
+                    if result.get("status")=="refused":raise ProviderRefused(_text(result.get("reason"),"refusal reason"))
+                    if kind in {"host","connector","local_model"} and result.get("prompt_used")!=request["prompt_used"]:
+                        raise ValueError("Generated results must record the exact executed prompt")
+                attempts.append({"provider":ident,"status":"produced","at":_now()})
+                return self._finish(request,provider,result,profile,attempts)
+            except ProviderRefused as exc:
+                attempts.append({"provider":ident,"status":"refused","reason":_text(str(exc),"refusal reason"),"at":_now()})
+        raise RuntimeError("No image produced; the procedural fallback must remain available")
+
+    def run_plan(self,*,look_profile):
+        plan=self._plan();profile=_profile(look_profile)
+        if profile["_runtime"]["sha256"]!=plan["look_profile"]["sha256"]:raise ValueError("The plan's look profile changed")
+        _verify(plan["look_profile"])
+        for index,row in enumerate(plan["images"]):
+            if row["status"]=="done":self._check_result(row["result"]);continue
+            for record in row["request"]["input_images"]:
+                _verify(record)
+            if row["status"]=="awaiting_external_result":continue
+            result=self.request_image(row["purpose"],row["prompt"],row["aspect"],row["size"],row.get("cutout_ready",False),profile,self.root/row["out_path"],
+                asset_id=row["id"],shot_id=row["shot_id"],template=row.get("template"),subject_kind=row.get("subject_kind","illustrative"),subject_type=row.get("subject_type","object"),
+                supplied=row.get("supplied"),web=row.get("web"),input_images=row.get("input_images"),reuse_approved=row.get("reuse_approved",False),refused_providers=row.get("refused_providers"))
+            row.update(status=result["status"],result=result,attempts=result.get("attempts",result.get("provenance",{}).get("attempts",[])))
+            plan["status"]="in_progress";self._save_plan(plan)
+        plan["status"]="complete" if all(r["status"]=="done" for r in plan["images"]) else "awaiting_external_result"
+        plan["completed_images"]=sum(r["status"]=="done" for r in plan["images"])
+        plan["substitutions"]=[{"id":r["id"],"provider":r["result"]["provider"],"reasons":r["result"]["provenance"]["substitution_reasons"]} for r in plan["images"] if r["status"]=="done" and r["result"]["provenance"]["substitution_reasons"]]
+        self._save_plan(plan);return plan
+
+    def complete_handoff(self,asset_id,result,*,look_profile):
+        ident=_id(asset_id);pending=_load(self.root/"handoffs"/(ident+".request.json"));request=pending["request"]
+        if request.get("request_sha256") != _digest({k:v for k,v in request.items() if k!="request_sha256"}):
+            raise ValueError("Pending request content changed")
+        if self.plan_path.exists():
+            original=next(r for r in self._plan()["images"] if r["id"]==ident)
+            if original["request"]["request_sha256"]!=request["request_sha256"]:
+                raise ValueError("Handoff does not belong to the recorded image plan")
+        if isinstance(result,(str,Path)):result=_load(result)
+        if result.get("schema")!=RESULT_SCHEMA or result.get("request_sha256")!=request["request_sha256"]:
+            raise ValueError("Result must bind the exact pending request")
+        profile=_profile(look_profile)
+        if profile["_runtime"]["sha256"]!=request["look_profile_sha256"]:raise ValueError("Pending request uses a different profile")
+        if result.get("status")=="refused":
+            if not self.plan_path.exists():raise ValueError("Record refusal in an image plan before resuming fallbacks")
+            plan=self._plan();row=next(r for r in plan["images"] if r["id"]==ident)
+            row.setdefault("refused_providers",{})[pending["provider"]["id"]]=_text(result.get("reason"),"actual refusal")
+            row["status"]="planned";row["result"]=None;self._save_plan(plan)
+            return self.run_plan(look_profile=profile)
+        if pending["provider"]["kind"] in {"host","connector","local_model"} and result.get("prompt_used")!=request["prompt_used"]:
+            raise ValueError("Result prompt differs from the actual requested prompt")
+        completed=self._finish(request,pending["provider"],result,profile,[*pending["attempts"],{"provider":pending["provider"]["id"],"status":"produced","at":_now(),"route":"explicit_host_handoff"}])
+        _json(self.root/"handoffs"/(ident+".result.json"),{**result,"accepted_output":completed["provenance"]["output"]})
+        if self.plan_path.exists():
+            plan=self._plan();row=next(r for r in plan["images"] if r["id"]==ident)
+            row.update(status="done",result=completed,attempts=completed["provenance"]["attempts"])
+            plan["status"]="complete" if all(r["status"]=="done" for r in plan["images"]) else "in_progress"
+            plan["completed_images"]=sum(r["status"]=="done" for r in plan["images"]);self._save_plan(plan)
+        return completed
+
+
+def request_image(purpose,prompt,aspect,size,cutout_ready,look_profile,out_path,*,session=None,**options):
+    """Provider-neutral entry point; absent session capabilities mean local fallback."""
+    if session is None:
+        out_path=Path(out_path).absolute()
+        session=ImageSession(out_path.parent)
+    return session.request_image(purpose,prompt,aspect,size,cutout_ready,look_profile,out_path,**options)
+
+
+def main(argv=None):
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--project",type=Path,required=True)
+    parser.add_argument("--profile",type=Path,required=True)
+    parser.add_argument("--capabilities",type=Path)
+    parser.add_argument("--project-use",choices=("commercial","noncommercial"),default="commercial")
+    parser.add_argument("--disable-generation",action="store_true")
+    sub=parser.add_subparsers(dest="operation",required=True)
+    plan=sub.add_parser("plan");plan.add_argument("rows",type=Path)
+    sub.add_parser("run")
+    complete=sub.add_parser("complete");complete.add_argument("asset_id");complete.add_argument("result",type=Path)
+    args=parser.parse_args(argv)
+    try:
+        session=ImageSession(args.project,args.capabilities,project_use=args.project_use,generation_enabled=not args.disable_generation)
+        if args.operation=="plan":result=session.create_plan(_load(args.rows),look_profile=args.profile)
+        elif args.operation=="complete":result=session.complete_handoff(args.asset_id,args.result,look_profile=args.profile)
+        else:result=session.run_plan(look_profile=args.profile)
+        print(json.dumps({"status":result.get("status"),"total_images":result.get("total_images"),"completed_images":result.get("completed_images"),"project":str(session.root)},indent=2))
+        return 0 if result.get("status") in {"complete","done","planned"} else 75
+    except (ValueError,OSError,KeyError) as exc:
+        print(json.dumps({"status":"error","error":str(exc)}));return 2
+
+
+if __name__=="__main__":
+    raise SystemExit(main())

@@ -21,6 +21,7 @@ SCRIPT_DIR = Path(__file__).resolve().parent
 if str(SCRIPT_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPT_DIR))
 from media_tools import MediaProbeError, resolve_tool, tool_command
+from image_provider import detect_providers
 
 SCHEMA = "mental-world-environment/1"
 PROBE_TIMEOUT_SECONDS = 5
@@ -54,6 +55,24 @@ def module_status(module: str) -> dict:
             pass
     return {"available": False, "version": None,
             "error": probe["error"] or probe["stderr"].strip()[-500:] or "Import probe did not return JSON"}
+
+
+def optional_accelerators() -> dict:
+    """Inspect optional local modules without importing a model or downloading it."""
+    code = ("import importlib.util,json; names=['rembg','onnxruntime','cv2','scipy','skimage']; "
+            "print(json.dumps({name:importlib.util.find_spec(name) is not None for name in names}))")
+    probe = run_probe(sys.executable, ["-c", code])
+    try:
+        found = json.loads(probe["stdout"]) if probe["ok"] else {}
+        if not isinstance(found, dict):
+            found = {}
+    except ValueError:
+        found = {}
+    return {name: {"installed": found.get(name) is True, "required": False,
+                   "runtime_verified": False, "model_verified": False,
+                   "fallback": "Python/Pillow/NumPy/FFmpeg",
+                   "scope": "Module discovery only; no import, model session or network call"}
+            for name in ("rembg", "onnxruntime", "cv2", "scipy", "skimage")}
 
 
 def common_blender_candidates(system: str, environ: Mapping[str, str]) -> list[str]:
@@ -318,9 +337,11 @@ def detect_environment(*, project_dir: Path | str = Path.cwd(), ffmpeg: str | No
                        ffprobe: str | None = None, blender: str | None = None,
                        node: str | None = None, browser: str | None = None,
                        time_limit: float | None = None, orientation: str = "landscape",
+                       image_capabilities: dict | Path | str | None = None,
                        environ: Mapping[str, str] | None = None) -> dict:
     env = dict(os.environ if environ is None else environ)
     project = Path(project_dir).expanduser().resolve()
+    providers = detect_providers(image_capabilities)
     if not project.is_dir():
         raise MediaProbeError("invalid_project_directory", f"Project directory does not exist: {project}")
     if orientation not in {"landscape", "portrait"}:
@@ -359,6 +380,7 @@ def detect_environment(*, project_dir: Path | str = Path.cwd(), ffmpeg: str | No
             "platform": {"system": system, "machine": platform.machine()},
             "modules": modules, "tools": tools, "remotion": remotion, "resources": resources,
             "brand_engine": brand_engine,
+            "image_providers": providers, "optional_accelerators": optional_accelerators(),
             "capabilities": capabilities,
             "render_defaults": {"width": width, "height": height, "fps": 30, "max_pass_seconds": 60,
                                 "max_pass_frames": 1800, "frames_per_chunk": chunk, "preview_scale": 0.25,
@@ -375,14 +397,17 @@ def main(argv: list[str] | None = None) -> int:
         parser.add_argument("--" + name, help="Explicit native executable path; no shell shims or downloads.")
     parser.add_argument("--time-limit-seconds", type=float, help="Known host wall-clock limit; omitted means unknown.")
     parser.add_argument("--orientation", choices=("landscape", "portrait"), default="landscape")
+    parser.add_argument("--image-capabilities", type=Path,
+                        help="Explicit session-observed still-image capabilities JSON; never inferred from PATH.")
     parser.add_argument("--output", type=Path)
     args = parser.parse_args(argv)
     try:
         report = detect_environment(project_dir=args.project_dir, ffmpeg=args.ffmpeg, ffprobe=args.ffprobe,
                                     blender=args.blender, node=args.node, browser=args.browser,
-                                    time_limit=args.time_limit_seconds, orientation=args.orientation)
+                                    time_limit=args.time_limit_seconds, orientation=args.orientation,
+                                    image_capabilities=args.image_capabilities)
         code = 0
-    except (OSError, MediaProbeError) as exc:
+    except (OSError, MediaProbeError, ValueError) as exc:
         report, code = {"schema": SCHEMA, "status": "error", "errors": [str(exc)]}, 2
     payload = json.dumps(report, indent=2, allow_nan=False) + "\n"
     if args.output:

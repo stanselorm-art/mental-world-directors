@@ -1,0 +1,28 @@
+test_absent_remotion_version_is_not_a_matching_installation (test_environment.EnvironmentTests.test_absent_remotion_version_is_not_a_matching_installation) ... ok
+test_blender_requires_42_and_a_2d_compositor (test_environment.EnvironmentTests.test_blender_requires_42_and_a_2d_compositor) ... ok
+test_container_ram_and_cpu_limits_are_not_host_wall_time (test_environment.EnvironmentTests.test_container_ram_and_cpu_limits_are_not_host_wall_time) ... ok
+test_explicit_blender_does_not_search_unrelated_installations (test_environment.EnvironmentTests.test_explicit_blender_does_not_search_unrelated_installations) ... ok
+test_failed_or_unrecognizable_executable_is_not_available (test_environment.EnvironmentTests.test_failed_or_unrecognizable_executable_is_not_available) ... ok
+test_image_capabilities_are_explicit_and_never_guessed_from_a_tool_name (test_environment.EnvironmentTests.test_image_capabilities_are_explicit_and_never_guessed_from_a_tool_name) ... ok
+test_invalid_explicit_tool_path_is_reported_as_json_error (test_environment.EnvironmentTests.test_invalid_explicit_tool_path_is_reported_as_json_error) ... ok
+test_invalid_python_sources_and_absent_node_do_not_claim_brand_resolution (test_environment.EnvironmentTests.test_invalid_python_sources_and_absent_node_do_not_claim_brand_resolution) ... ok
+test_known_wall_limit_argument_precedes_environment (test_environment.EnvironmentTests.test_known_wall_limit_argument_precedes_environment) ... ok
+test_local_remotion_requires_existing_browser_and_matching_versions (test_environment.EnvironmentTests.test_local_remotion_requires_existing_browser_and_matching_versions) ... ok
+test_missing_node_never_runs_remotion_query (test_environment.EnvironmentTests.test_missing_node_never_runs_remotion_query) ... ok
+test_no_ffmpeg_is_plan_only (test_environment.EnvironmentTests.test_no_ffmpeg_is_plan_only) ... ok
+test_node_alone_does_not_promote_tier (test_environment.EnvironmentTests.test_node_alone_does_not_promote_tier) ... ok
+test_optional_accelerators_only_discover_modules_without_importing_them (test_environment.EnvironmentTests.test_optional_accelerators_only_discover_modules_without_importing_them) ... ok
+test_probe_timeout_degrades_capability_instead_of_hanging (test_environment.EnvironmentTests.test_probe_timeout_degrades_capability_instead_of_hanging) ... ok
+test_provider_preflight_imports_with_no_site_packages (test_environment.EnvironmentTests.test_provider_preflight_imports_with_no_site_packages) ... ok
+test_python_ffmpeg_without_node_or_ffprobe_is_tier_b (test_environment.EnvironmentTests.test_python_ffmpeg_without_node_or_ffprobe_is_tier_b) ... ok
+test_remotion_picture_path_can_use_tier_a_without_blender (test_environment.EnvironmentTests.test_remotion_picture_path_can_use_tier_a_without_blender) ... ok
+test_report_defaults_and_node_path_is_not_an_executable_override (test_environment.EnvironmentTests.test_report_defaults_and_node_path_is_not_an_executable_override) ... ok
+test_unknown_limits_remain_null (test_environment.EnvironmentTests.test_unknown_limits_remain_null) ... ok
+test_version_probes_are_bounded_argument_arrays (test_environment.EnvironmentTests.test_version_probes_are_bounded_argument_arrays) ... ok
+test_windows_blender_program_files_glob_preserves_spaces (test_environment.EnvironmentTests.test_windows_blender_program_files_glob_preserves_spaces) ... ok
+test_windows_memory_query_reports_observed_bytes_and_source (test_environment.EnvironmentTests.test_windows_memory_query_reports_observed_bytes_and_source) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 0.214s
+
+OK

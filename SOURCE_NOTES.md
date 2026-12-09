@@ -1,5 +1,17 @@
 # Source notes
 
+## Documentary collage source review — 2026-12-09
+
+The source [99phx/documentary-collage-motion](https://github.com/99phx/documentary-collage-motion/tree/c2c32f4f26680fad736008cfea066403c24473c7) was opened through GitHub and read at commit `c2c32f4f26680fad736008cfea066403c24473c7`, matching the brief's `c2c32f4` pin. Its root licence remains **MIT**, copyright **2026 Paul Dantas**. The exact notice is retained at [third_party/documentary-collage-motion/LICENSE](third_party/documentary-collage-motion/LICENSE). The licence covers the source contribution, not every example image or linked reference film.
+
+The [source manifest](third_party/documentary-collage-motion/source_manifest.json) records the SHA-256 and size of all twenty inspected files: the licence, `rules/AGENTS.md`, `agents/collage-qa-reviewer.md`, the nested `skills/documentary-collage-motion/SKILL.md`, all nine numbered references and all seven scripts. The scripts were inspected as text before adaptation; the upstream installer and downloader were not executed. Source-specific headers identify adaptations. English guidance is newly authored for this repository's contracts, not a pasted translation of the Portuguese material.
+
+Section 1 adapts the planning and cutout prompt principles in `references/06-assets-and-prompts.md` into the image-provider interface, complete resumable image plans, explicit host-tool handoffs, per-image rights records and original English sourcing/capture guidance. Built-in still-image creation and rights-checked web sourcing are authoring capabilities supplied by the host; the Python renderer does not pretend to call those tools itself. Provider failures preserve the planned shots and record licensed or procedural substitutions. Original source bytes remain separate from local derivatives.
+
+`scripts/archive_fetcher.py` is excluded: an archive URL or collection label cannot establish individual public-domain rights, and its retrieval assumptions do not meet this project's evidence requirements. `scripts/setup_env.sh` is excluded: no installer, account provisioning, model acquisition or new production dependency is adopted. Source references to hosted video/voice/music services, fixed palettes, fixed BPM, creator imitation, automatic vertical framing and beat-derived shot counts are also excluded. The existing style modes, approved shot formula, three layers, six transition meanings, brand profile and review gates retain precedence.
+
+Only this inspected source revision is used for the collage integration. The historical Documentary Grade source adoptions and their preserved notices remain recorded below; this addition does not replace their licensing or claim a new audit of different upstream revisions.
+
 ## Package scope
 
 This repository publishes the Mental World Motion Director and Mental World Flyer Director skill packages. It includes their instructions, supporting references, brand catalogues, helper scripts, tests, agent metadata and SVG icons.
