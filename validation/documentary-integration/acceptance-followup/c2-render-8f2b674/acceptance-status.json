@@ -1,0 +1,294 @@
+{
+  "schema": "documentary-c2-published-status/1",
+  "source_commit": "8f2b674251a1e0c35665c2718a56feaa7f31542c",
+  "runtime_commit": "2b601fd7062489da21955ecac2af4722a17fcec7",
+  "scope": "Publication summary of observed execution and actual review. This is not a substitute for original source-bound review records or a new acceptance run.",
+  "publication_constraint": "The execution workspace went offline with exec-server HTTP 502 during final publication. GitHub and the 38 saved deliverables remain available. Complete playback ZIPs, detailed supplemental review records and the last root repository test run are unfinished.",
+  "shared": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 24,
+    "frames": 1444,
+    "picture_duration_seconds": 60.166666666666664,
+    "shots": 50,
+    "boundaries": 49,
+    "script_words": 171,
+    "story": "Fictional Aster Relay",
+    "tier": "B",
+    "continuous_normal_speed_playback": false,
+    "listening": false
+  },
+  "tests": {
+    "retained_exact_source_passes": 173,
+    "retained_source_files_freshly_matched": 88,
+    "fresh_delivery_tests": 36,
+    "delivery_failures": 0,
+    "delivery_errors": 0,
+    "delivery_skips": 0,
+    "post_publication_root_suite": "not_run_workspace_offline",
+    "counts_are_separate_scopes": true
+  },
+  "brands": [
+    {
+      "brand": "northvale",
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "movie_size_bytes": 83737006,
+      "production_stages_complete": 15,
+      "native_gate": {
+        "status": "valid",
+        "scope": "sampled_frames",
+        "selected_native_frames_actually_inspected": 689,
+        "shots": 50,
+        "boundaries": 49,
+        "errors": [],
+        "visual_quality": "not_certified",
+        "published_file": "northvale/final-design-validation.json",
+        "sha256": "81034cbcc91a79d3ae370498b08aa10fec2e9b450cb0e9fe482be0fdbf0f8da1"
+      },
+      "audio": {
+        "integrated_lufs": -14,
+        "true_peak_dbtp": -2.7,
+        "lra_lu": 1.4,
+        "processed_stems": 4,
+        "sample_rate_hz": 48000,
+        "samples_per_stem": 2888000,
+        "premaster_replay": "bit_exact",
+        "master_replay": "bit_exact",
+        "listening": "unreviewed",
+        "original_audio_review_sha256": "460ec7ebdb4e1829ccbde76fa4de5b3e567f3acd77e4a4653845ef505f424aef"
+      },
+      "export": {
+        "verified_artifacts": 2731,
+        "verified_external_sources": 77,
+        "saved_native_archive_parts": 6
+      },
+      "acceptance": {
+        "status": "not_accepted",
+        "observed_validator_exit": 1,
+        "original_partial_decisions_sha256": "dde8ac8289a2ae79eee8f612d62b63997eada9806daaa383a6313a183bfe2813",
+        "normal_speed_visual_coverage_seconds": 0,
+        "audible_coverage_seconds": 0,
+        "categories": [
+          {
+            "category": "Layering/depth",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Camera",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Finishing",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Typography",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Editing rhythm",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Sound design",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Voice",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Writing",
+            "score": 4,
+            "review_status": "reviewed",
+            "inspection_scope": "script_read"
+          },
+          {
+            "category": "Brand fit",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          }
+        ],
+        "unresolved": [
+          "No locally hashed movie selection was recorded by the playback page",
+          "The playback duration was not observed or does not match the exact film",
+          "Whole-film normal-speed visual review remains incomplete or unconfirmed",
+          "Whole-film audible review remains incomplete or unconfirmed",
+          "Layering/depth: unverified",
+          "Camera: unverified",
+          "Finishing: unverified",
+          "Typography: unverified",
+          "Editing rhythm: unverified",
+          "Sound design: unverified",
+          "Voice: unverified",
+          "Brand fit: unverified"
+        ]
+      },
+      "packaging": {
+        "static_inspection": "completed",
+        "thumbnail_concepts": 3,
+        "thumbnail_size": [
+          1280,
+          720
+        ],
+        "original_small_previews": [
+          168,
+          94
+        ],
+        "flyer_size": [
+          1080,
+          1350
+        ],
+        "editorial_thumbnail_recommendation": "hidden-cost",
+        "audience_tested": false,
+        "original_review_sha256": "f3b2285f482c94c85fd37641a2c07fd1a8898cfc0f433d523c49fa6c2d92b6fd"
+      }
+    },
+    {
+      "brand": "voltcrate",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "movie_size_bytes": 201065326,
+      "production_stages_complete": 15,
+      "native_gate": {
+        "status": "valid",
+        "scope": "sampled_frames",
+        "selected_native_frames_actually_inspected": 444,
+        "shots": 50,
+        "boundaries": 49,
+        "errors": [],
+        "visual_quality": "not_certified",
+        "published_file": "voltcrate/final-design-validation.json",
+        "sha256": "44644482ed3ea674c3dc644c7336a744421f4534b04735a89e8b968ea04aeb39"
+      },
+      "audio": {
+        "integrated_lufs": -14,
+        "true_peak_dbtp": -2.8,
+        "lra_lu": 1.4,
+        "processed_stems": 4,
+        "sample_rate_hz": 48000,
+        "samples_per_stem": 2888000,
+        "premaster_replay": "bit_exact",
+        "master_replay": "bit_exact",
+        "listening": "unreviewed",
+        "original_audio_review_sha256": "fd4fda9f3919ccf052abd118a0ec8413f1bc1fea8ca44585eaf0a61c7849b408"
+      },
+      "export": {
+        "verified_artifacts": 2486,
+        "verified_external_sources": 77,
+        "saved_native_archive_parts": 5
+      },
+      "acceptance": {
+        "status": "not_accepted",
+        "observed_validator_exit": 1,
+        "original_partial_decisions_sha256": "448d948d4fa706baa24408196eb77057d770931d3b82a8a785e06a9cef489971",
+        "normal_speed_visual_coverage_seconds": 0,
+        "audible_coverage_seconds": 0,
+        "categories": [
+          {
+            "category": "Layering/depth",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Camera",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Finishing",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Typography",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Editing rhythm",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Sound design",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Voice",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          },
+          {
+            "category": "Writing",
+            "score": 4,
+            "review_status": "reviewed",
+            "inspection_scope": "script_read"
+          },
+          {
+            "category": "Brand fit",
+            "score": null,
+            "review_status": "unverified",
+            "inspection_scope": "unverified"
+          }
+        ],
+        "unresolved": [
+          "No locally hashed movie selection was recorded by the playback page",
+          "The playback duration was not observed or does not match the exact film",
+          "Whole-film normal-speed visual review remains incomplete or unconfirmed",
+          "Whole-film audible review remains incomplete or unconfirmed",
+          "Layering/depth: unverified",
+          "Camera: unverified",
+          "Finishing: unverified",
+          "Typography: unverified",
+          "Editing rhythm: unverified",
+          "Sound design: unverified",
+          "Voice: unverified",
+          "Brand fit: unverified"
+        ]
+      },
+      "packaging": {
+        "static_inspection": "completed",
+        "thumbnail_concepts": 3,
+        "thumbnail_size": [
+          1280,
+          720
+        ],
+        "original_small_previews": [
+          168,
+          94
+        ],
+        "flyer_size": [
+          1080,
+          1350
+        ],
+        "editorial_thumbnail_recommendation": "hidden-cost",
+        "audience_tested": false,
+        "original_review_sha256": "341d4afe25990f736a23cc417a670bc39c72e554992e2e7d25f3cf15a2d4d46d"
+      }
+    }
+  ],
+  "notice": "Native stills, tests, declared comparison counts and loudness measurements do not certify continuous motion, editing, voice, sound suitability or overall Documentary Grade craft."
+}

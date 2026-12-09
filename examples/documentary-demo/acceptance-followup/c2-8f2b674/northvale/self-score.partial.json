@@ -1,0 +1,150 @@
+{
+  "schema": "documentary-self-score/1",
+  "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+  "status": "partially_reviewed_not_accepted",
+  "reviewer": "ChatGPT /root; text-only Writing assessment and native-frame findings considered. No continuous playback or listening performed.",
+  "completed_at": "2026-12-09T13:59:06.814873+00:00",
+  "packet": {
+    "path": "packet.json",
+    "sha256": "f2627a92268f91b9a8320976eee84d0525dc739a016f55a32e6c33f1e05a65e4",
+    "size_bytes": 2112
+  },
+  "review_scope": {
+    "continuous_normal_speed_playback": false,
+    "listening": false,
+    "script_read": true,
+    "native_review_considered": true
+  },
+  "playback_session": {
+    "schema": "documentary-playback-session/1",
+    "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+    "duration_seconds": 60.166666666666664,
+    "normal_speed_visual_ranges": [],
+    "audible_ranges": [],
+    "scope": "Client-side playback telemetry; not proof of human attention."
+  },
+  "categories": [
+    {
+      "category": "Layering/depth",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "",
+      "limitation": "Native stills and technical measurements do not establish the required whole-film playback/listening review.",
+      "corrective_action": "Watch and listen to this exact film at normal speed; record an actual category observation and honest score in review.html."
+    },
+    {
+      "category": "Camera",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "",
+      "limitation": "Native stills and technical measurements do not establish the required whole-film playback/listening review.",
+      "corrective_action": "Watch and listen to this exact film at normal speed; record an actual category observation and honest score in review.html."
+    },
+    {
+      "category": "Finishing",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "",
+      "limitation": "Native stills and technical measurements do not establish the required whole-film playback/listening review.",
+      "corrective_action": "Watch and listen to this exact film at normal speed; record an actual category observation and honest score in review.html."
+    },
+    {
+      "category": "Typography",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "",
+      "limitation": "Native stills and technical measurements do not establish the required whole-film playback/listening review.",
+      "corrective_action": "Watch and listen to this exact film at normal speed; record an actual category observation and honest score in review.html."
+    },
+    {
+      "category": "Editing rhythm",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "",
+      "limitation": "Native stills and technical measurements do not establish the required whole-film playback/listening review.",
+      "corrective_action": "Watch and listen to this exact film at normal speed; record an actual category observation and honest score in review.html."
+    },
+    {
+      "category": "Sound design",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "",
+      "limitation": "Native stills and technical measurements do not establish the required whole-film playback/listening review.",
+      "corrective_action": "Watch and listen to this exact film at normal speed; record an actual category observation and honest score in review.html."
+    },
+    {
+      "category": "Voice",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "",
+      "limitation": "Native stills and technical measurements do not establish the required whole-film playback/listening review.",
+      "corrective_action": "Watch and listen to this exact film at normal speed; record an actual category observation and honest score in review.html."
+    },
+    {
+      "category": "Writing",
+      "score": 4,
+      "review_status": "reviewed",
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "inspection_scope": "script_read",
+      "evidence": [
+        {
+          "path": "film.mp4",
+          "sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+          "size_bytes": 83737006
+        },
+        {
+          "path": "packet.json",
+          "sha256": "f2627a92268f91b9a8320976eee84d0525dc739a016f55a32e6c33f1e05a65e4",
+          "size_bytes": 2112
+        },
+        {
+          "path": "sources/script.txt",
+          "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c",
+          "size_bytes": 1071
+        },
+        {
+          "path": "sources/research.md",
+          "sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9",
+          "size_bytes": 2706
+        }
+      ],
+      "observation": "The opening promise creates a clear risk. The route-book origin contrasts with the completed-delivery dashboard; keeping refunds on another page explains why a green metric misses harm. The bridge closure causes the crisis, the dispatcher compares the two records, and the second route, published delays and repayments answer the identified failure. The concluding lesson follows that causal chain. The source pack explicitly labels all dates, counts, company events and illustrative indices as fiction rather than inventing real citations.",
+      "limitation": "This is a compact schematic fictional case; the written recovery is asserted in the story rather than independently evidenced company history. This text review does not assess narration quality, timing, continuous playback or final artistic acceptance.",
+      "corrective_action": "Retain the explicit fictional framing and causal script. Complete the independent full-film playback and listening assessment for the remaining eight categories."
+    },
+    {
+      "category": "Brand fit",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "",
+      "limitation": "Native stills and technical measurements do not establish the required whole-film playback/listening review.",
+      "corrective_action": "Watch and listen to this exact film at normal speed; record an actual category observation and honest score in review.html."
+    }
+  ],
+  "notice": "Hashes, playback records and declared scores do not independently prove human attention or artistic quality. Only an actual reviewer may record perceptual observations. Execution permission is not review approval.",
+  "assessment_scope": "The timestamp records this partial assessment only. No full-film creative approval or playback/listening event is asserted."
+}
