@@ -1,0 +1,142 @@
+[
+  {
+    "path": "examples/documentary-demo/acceptance-followup/c2-8f2b674/DOWNLOADS.md",
+    "sha256": "fdb210ce2a38cd79657b7db2a6efbc00e2220f1ef39c058b2c48a4bfd8da0c3a",
+    "size_bytes": 10029
+  },
+  {
+    "path": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+    "sha256": "644af08035bba04cb76b6a5a20ebec3e7d4727970ff29c1a4c45eebf80a51531",
+    "size_bytes": 18772
+  },
+  {
+    "path": "examples/documentary-demo/acceptance-followup/c2-8f2b674/downloads.json",
+    "sha256": "10a087ab9035270b43ed9b69338b35a3c58e115155b5f90a451071d99102514a",
+    "size_bytes": 16782
+  },
+  {
+    "path": "tests/repository_guard.py",
+    "sha256": "0fbd933d68021aa4aa62288f9d0edbb546d81ca1bf0165778c885f54bf3fc54b",
+    "size_bytes": 1812
+  },
+  {
+    "path": "tests/test_no_connectors.py",
+    "sha256": "badc54150be7e88a9947e60c5fa5720c0429658cd7911b65002d05d17607ccd3",
+    "size_bytes": 6970
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/README.md",
+    "sha256": "c400d1d393fe3ff92f546f91e510b744277a995acfe6e4c9435fb19dcd84d8a1",
+    "size_bytes": 9157
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/RECOVERY_HANDOFF.md",
+    "sha256": "164325d1e2acb0fae58f4a4c635fdebbc0d4729f6cb68b66e9c521efb7bfdeaf",
+    "size_bytes": 10970
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/acceptance.partial.revalidated.json",
+    "sha256": "5451396b2ae9925758eecfd2b4d58ca9d2357c14c912072a46ba0c85de8d6cd3",
+    "size_bytes": 2929
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/audio-review.original.json",
+    "sha256": "460ec7ebdb4e1829ccbde76fa4de5b3e567f3acd77e4a4653845ef505f424aef",
+    "size_bytes": 31686
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/final-design-validation.new.json",
+    "sha256": "739cfcf3c9ab2a6466cf25272808c196653aae3e88bc8bddf9095e49a1daa63d",
+    "size_bytes": 777
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/native-review.new.json",
+    "sha256": "053dcd1e54d24f135d34a6aac66460b66655b147ea4a57f7d2c5e8a969c34200",
+    "size_bytes": 107779
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/packaging-review.new.json",
+    "sha256": "a83f00836a01c2b6d38f349285de82b3bd1063e423e369c6335b8130b36bda3d",
+    "size_bytes": 10595
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/packet-zip-verification.json",
+    "sha256": "3411a655c3d8e41c6b35991dbd94f4cd18a6616d4fb9efd19e5c086b8535adf1",
+    "size_bytes": 14600
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/partial-validation-provenance.json",
+    "sha256": "5224e0f53d03e1ccb125265c4afa4f59f2463a98c891304c8500f35b868a7510",
+    "size_bytes": 6035
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/publication-amendment.json",
+    "sha256": "37708458f116173083897da0fdcd2ff3250457a38a4467c9b7603beb3b041f3a",
+    "size_bytes": 657
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/recovery-status.json",
+    "sha256": "db55d4f2b7202fc028f48e3472e6a428892803d1d356b108ad0dac0c9cb7faa3",
+    "size_bytes": 10893
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/release-files.json",
+    "sha256": "2f48ef32d601d73cba1dc748afffe353ec1bcbb9cefb8c24edb6376c33de4b34",
+    "size_bytes": 2404
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/supplement-zip-verification.json",
+    "sha256": "1341ab209a7b8b675fd1ee091da933b74935015e210968ae740d670d809d3afd",
+    "size_bytes": 59756
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/RECOVERY_HANDOFF.md",
+    "sha256": "d71306c81ace6d237fe70274ee06391502e4ec09183111bef7950d3b4c42b77d",
+    "size_bytes": 10275
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/acceptance.partial.new.json",
+    "sha256": "00dfea729f19c7923d51b93c06abc5e9cb0a5e6acc6dbf567a111d1571146035",
+    "size_bytes": 2931
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/audio-review.original.json",
+    "sha256": "fd4fda9f3919ccf052abd118a0ec8413f1bc1fea8ca44585eaf0a61c7849b408",
+    "size_bytes": 31673
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/final-design-validation.new.json",
+    "sha256": "927cfe72151cffc5ed63cc978fe3b1097f08fceeea0beea572cf02d8aab166e3",
+    "size_bytes": 777
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/native-review.new.json",
+    "sha256": "ef4216f194a1192ee8b26521bab2d18a7d5e55a8a8af3678297cfd414a623b1d",
+    "size_bytes": 85706
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/packaging-review.original.json",
+    "sha256": "341d4afe25990f736a23cc417a670bc39c72e554992e2e7d25f3cf15a2d4d46d",
+    "size_bytes": 15415
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/packet-zip-verification.json",
+    "sha256": "d733e085e6fdbbc52580f65f8478ce22b2cf71e664e993c6364ce18854e0a89f",
+    "size_bytes": 15939
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/partial-validation-provenance.json",
+    "sha256": "cb7a0ef6c63268e54a45e307dcb27dd3c0acf5b0e7fb1d98a423fc89daf0200f",
+    "size_bytes": 3662
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/self-score.partial.new.json",
+    "sha256": "a078c828a5a02a656c5d8cac4bfb0180d7380406efe67dcf26c8a9a20d16fa7b",
+    "size_bytes": 9340
+  },
+  {
+    "path": "validation/documentary-integration/acceptance-followup/c2-render-8f2b674/README.md",
+    "sha256": "351ceb78975b250806ae6c85434475f10c50ef44368e45176dfc9cc319301bc1",
+    "size_bytes": 3428
+  }
+]

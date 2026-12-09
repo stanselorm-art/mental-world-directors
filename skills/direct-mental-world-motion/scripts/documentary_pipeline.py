@@ -946,7 +946,10 @@ def _review(ctx):
     film, ledger = ctx.artifact("finish", "film"), ctx.artifact("ledger", "ledger")
     output = ctx.output("review.json")
     report = quality_triage(film, ledger, output, annotations=ctx.input("annotations", False),
-                            timeout=ctx.options.get("timeout", 600), review_evidence=True)
+                            timeout=ctx.options.get("timeout", 600), review_evidence=True,
+                            scene=ctx.artifact("ledger", "scene"),
+                            render_manifest=ctx.artifact("render", "checkpoint"),
+                            encode_report=ctx.artifact("finish", "encode_report"))
     rubric = _rubric(ctx, film)
     unresolved = [row["category"] for row in rubric["categories"] if row.get("score") is None or row["score"] < 4]
     artifacts = {"triage": output, "rubric": ctx.write_json("self-score.json", rubric),

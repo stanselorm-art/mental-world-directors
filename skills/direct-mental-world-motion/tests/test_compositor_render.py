@@ -211,8 +211,10 @@ class TransitionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,"incoming-owned"):Renderer(s,".")
 
 
+# Frame 5 includes the ordinary-plane exposure guard: the requested 1-frame
+# shutter spans 9.04583 native pixels and is bounded to 3.78960 pixels.
 GOLDEN_HASHES = {0: "b32f79447c73b96ca2ec2294c5b140bd98564edb2a731958668cd93f965c630a",
-                 5: "2e4c7c120e0a3dc33b303018d658364820e43bace455b445022e2a934b455bd7",
+                 5: "3ac04b49c68a6d65b75a5ea02af8ce51d4ed4d17a50421f8f61b7b512ea4efd3",
                  11: "1de9c315f2477928bd42e129a1ac6a847911cec897ddc05b4f4caeb8a87f1bac"}
 
 if __name__ == "__main__":

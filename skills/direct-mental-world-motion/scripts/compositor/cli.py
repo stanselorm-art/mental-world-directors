@@ -1,4 +1,11 @@
 """Local atomic frame rendering, content-addressed resume and verified delivery."""
+# Cadence/finishing manifests expose actual local evaluation of recipes from
+# 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
+# skills/documentary-collage-motion/references/02-colors-and-looks.md,
+# references/07-production-playbook-and-gotchas.md and scripts/style_grade.py.
+# Copyright (c) 2026 Paul Dantas. MIT; retained notice:
+# third_party/documentary-collage-motion/LICENSE. Manifest IO and exact-clock
+# accounting are original code; no upstream hosted runtime is invoked.
 from __future__ import annotations
 import argparse
 from copy import deepcopy
@@ -15,7 +22,7 @@ import tempfile
 import time
 from PIL import Image
 from .renderer import Renderer, fingerprint
-from .finishing import DEFAULT_FINISHING
+from .finishing import DEFAULT_FINISHING, resolved_settings
 from .profile_skin import profile_evidence
 from .render_parallel import write_rendered_frame, render_frames, ParallelTimeBudgetExpired
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
@@ -77,11 +84,7 @@ def frame_valid(out,frame,record,size):
 
 
 def resolved_finishing(scene,scale):
-    settings=deepcopy(DEFAULT_FINISHING)
-    for k,v in scene.get('finishing',{}).items():
-        if k not in settings:raise ValueError(f'Unknown finishing parameter: {k}')
-        if isinstance(settings[k],dict) and isinstance(v,dict):settings[k].update(v)
-        else:settings[k]=v
+    settings=resolved_settings(scene.get('finishing',{}))
     settings['delivery_scale']=scale
     return settings
 
@@ -232,16 +235,33 @@ def render_project(scene_path,out,*,start=0,end=None,chunk_frames=30,resume=Fals
     for p in (checkpoint,out/'finishing.json',out/'render_manifest.json',out/'preview_manifest.json'):
         if p.is_symlink():raise ValueError('Output metadata cannot be a symlink')
     report={'schema':'mental-world-render/1','fingerprint':key,'inputs':payload,'scene_path':str(scene_path),'fps':str(renderer.fps),'total_frames':total,'actual_size':list(renderer.size),'delivery_role':'preview' if preview else 'master','frames':records,'requested_range':[start,end],'chunk_frames':chunk_frames,'status':'incomplete','stop_reason':'rendering','execution':{'workers':workers,'checkpoint_writer':'parent','frame_tasks':'one real global frame, with unchanged temporal samples and finishing'}}
+    if renderer.cadence.enabled:
+        report['cadence']=renderer.cadence.describe()
+        report['cadence']['planned_update_frames']=renderer.cadence.update_frames()
+        report['execution']['frame_tasks']='One output frame from its exact retained, smoothly supersampled and finished source raster; discarded source frames need not be rendered'
     previous_encode=old.get('encode',old.get('previous_encode'))
     if previous_encode:report['previous_encode']=previous_encode
     def checkpoint_now():
         report['completed_frame_count']=len(records)
         report['source_metadata']={**old.get('source_metadata',{}),**renderer.source_metadata}
         report['source_metadata_scope']='Last collected source-plane diagnostics per layer definition. Each frame also records actual temporal samples and its used source diagnostics; these are not a screen-space review.'
+        if renderer.cadence.enabled:
+            clocks=[row['evidence']['cadence'] for row in records.values()]
+            report['cadence']['completed_output_frames']=len(records)
+            report['cadence']['used_source_frames']=sorted({row['source_frame'] for row in clocks})
+            report['cadence']['evaluated_source_frames']=sorted({row['evaluated_source_frame'] for row in clocks if row['evaluated_source_frame'] is not None})
+            report['cadence']['top_level_source_evaluations']=sum(row['source_evaluation']=='evaluated_retained_source' for row in clocks)
+            report['cadence']['finished_raster_cache_reuses']=sum(row['source_evaluation']=='reused_finished_raster' for row in clocks)
+            report['cadence']['measurement_scope']='Per-output task records; nested tear snapshot evaluations are separately recorded in each execution evidence, not counted as top-level source evaluations'
         atomic_json(checkpoint,report)
         atomic_json(out/('preview_manifest.json' if preview else 'render_manifest.json'),report)
     report['look_profile']=profile_evidence(renderer.profile)
-    atomic_json(out/'finishing.json',{'schema':'mental-world-finishing/1','fingerprint':key,'settings':resolved_finishing(renderer.scene,scale),'motion_blur':{'method':'temporal_supersampling','subframes':renderer.subframes,'shutter_frames':renderer.shutter},'brand_grade_report':renderer.brand_grade_report,'look_profile':report['look_profile']})
+    finish_report={'schema':'mental-world-finishing/1','fingerprint':key,'settings':resolved_finishing(renderer.scene,scale),'motion_blur':{'method':'temporal_supersampling','subframes':renderer.subframes,'shutter_frames':renderer.shutter},'brand_grade_report':renderer.brand_grade_report,'look_profile':report['look_profile']}
+    if renderer.cadence.enabled:finish_report['cadence']=renderer.cadence.describe()
+    if renderer.profile is not None and renderer.profile.get('look_preset')=='era_split':
+        finish_report['era_split']=deepcopy(renderer.profile['era_split'])
+        finish_report['settings_scope']='Initial chapter settings; exact active chapter selected at each retained source frame'
+    atomic_json(out/'finishing.json',finish_report)
     checkpoint_now();deadline=time.monotonic()+time_limit_seconds if time_limit_seconds else None
     try:
         if workers==1:

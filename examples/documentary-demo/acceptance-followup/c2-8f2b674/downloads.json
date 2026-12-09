@@ -1,0 +1,314 @@
+{
+  "schema": "documentary-c2-saved-deliverables/1",
+  "scope": "38 original saved production files plus three completed, member-verified recovery/playback ZIPs. Original saved version identities remain unchanged. Current archive recovery and new selected-frame review are documented separately; no full-film viewing/listening is inferred.",
+  "files": [
+    {
+      "brand": "northvale",
+      "file": "audio-01-of-02.zip",
+      "size_bytes": 117095204,
+      "library_file_id": "libfile_fde3_f-170844d6e1d88191aac5f4d5e14eacb7_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-170844d6e1d88191aac5f4d5e14eacb7_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "audio-01-of-02.zip",
+      "size_bytes": 114202851,
+      "library_file_id": "libfile_fde3_f-e8e9b7b3b24c81919f53c5ca3c64ede7_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-e8e9b7b3b24c81919f53c5ca3c64ede7_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "audio-02-of-02.zip",
+      "size_bytes": 7711437,
+      "library_file_id": "libfile_fde3_f-8956bab0c8f0819196a25e93118fc912_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-8956bab0c8f0819196a25e93118fc912_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "audio-02-of-02.zip",
+      "size_bytes": 7711437,
+      "library_file_id": "libfile_fde3_f-b381e5981b148191ad8970f85c657f14_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-b381e5981b148191ad8970f85c657f14_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "shared",
+      "file": "brand_comparison.jpg",
+      "size_bytes": 2428853,
+      "library_file_id": "libfile_fde3_f-a183143799748191a28c0b5daf549974_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-a183143799748191a28c0b5daf549974_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "editable-project.zip",
+      "size_bytes": 89263787,
+      "library_file_id": "libfile_fde3_f-723f9af97de08191ae5e69ad0593b65e_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-723f9af97de08191ae5e69ad0593b65e_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "editable-project.zip",
+      "size_bytes": 126083990,
+      "library_file_id": "libfile_fde3_f-f324008a0c8c8191b1768adf68c014f2_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-f324008a0c8c8191b1768adf68c014f2_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "export-index.json",
+      "size_bytes": 343070,
+      "library_file_id": "libfile_fde3_f-d5a8a998d27c81919b5fc4bd3efeec20_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-d5a8a998d27c81919b5fc4bd3efeec20_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "export-index.json",
+      "size_bytes": 272758,
+      "library_file_id": "libfile_fde3_f-e89b3972149c81918a227a444363b9cd_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-e89b3972149c81918a227a444363b9cd_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "film.mp4",
+      "size_bytes": 83737006,
+      "library_file_id": "libfile_fde3_f-5cb3e6e78dd88191a73780ec96950386_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-5cb3e6e78dd88191a73780ec96950386_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "film.mp4",
+      "size_bytes": 201065326,
+      "library_file_id": "libfile_fde3_f-ea5f1a41d4548191b0d5862a6c6f4e9c_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-ea5f1a41d4548191b0d5862a6c6f4e9c_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "flyer-4x5.png",
+      "size_bytes": 2774169,
+      "library_file_id": "libfile_fde3_f-0b75c5afd860819180a02989e9f12c0a_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-0b75c5afd860819180a02989e9f12c0a_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "flyer-4x5.png",
+      "size_bytes": 2173912,
+      "library_file_id": "libfile_fde3_f-41568eda51a081918a932f5faa18ca89_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-41568eda51a081918a932f5faa18ca89_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "frame_000204.png",
+      "size_bytes": 1880011,
+      "library_file_id": "libfile_fde3_f-4407c22574d0819180dca38e29609904_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-4407c22574d0819180dca38e29609904_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "frame_000204.png",
+      "size_bytes": 2481818,
+      "library_file_id": "libfile_fde3_f-57039eb0ba6c819192085a24a4ba8b75_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-57039eb0ba6c819192085a24a4ba8b75_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "frame_000638.png",
+      "size_bytes": 2594950,
+      "library_file_id": "libfile_fde3_f-2534650493f48191b3b7d3f7470c13ff_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-2534650493f48191b3b7d3f7470c13ff_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "frame_000638.png",
+      "size_bytes": 2003702,
+      "library_file_id": "libfile_fde3_f-bd7f887ce4c48191b46f98313e71a884_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-bd7f887ce4c48191b46f98313e71a884_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "frame_001427.png",
+      "size_bytes": 1832703,
+      "library_file_id": "libfile_fde3_f-3d89786603f88191ade21d5708b8d79f_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-3d89786603f88191ade21d5708b8d79f_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "frame_001427.png",
+      "size_bytes": 2424801,
+      "library_file_id": "libfile_fde3_f-f26c6502ef4c8191813cca5f0538e659_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-f26c6502ef4c8191813cca5f0538e659_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "native-review-01-of-05.zip",
+      "size_bytes": 203618208,
+      "library_file_id": "libfile_fde3_f-6a01811d5c388191bc154adecbf4a074_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-6a01811d5c388191bc154adecbf4a074_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "native-review-01-of-06.zip",
+      "size_bytes": 204395171,
+      "library_file_id": "libfile_fde3_f-2e0f0e31110081918a3a1e23e7aa8ad8_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-2e0f0e31110081918a3a1e23e7aa8ad8_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "native-review-02-of-05.zip",
+      "size_bytes": 204583751,
+      "library_file_id": "libfile_fde3_f-458cbc13fdf08191afa9048d4eeab7d3_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-458cbc13fdf08191afa9048d4eeab7d3_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "native-review-02-of-06.zip",
+      "size_bytes": 204788593,
+      "library_file_id": "libfile_fde3_f-02c192c292d08191834dd20610a5b2c6_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-02c192c292d08191834dd20610a5b2c6_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "native-review-03-of-05.zip",
+      "size_bytes": 205847495,
+      "library_file_id": "libfile_fde3_f-38ccac8d26b88191b1414f8e3dcb5150_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-38ccac8d26b88191b1414f8e3dcb5150_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "native-review-03-of-06.zip",
+      "size_bytes": 205886327,
+      "library_file_id": "libfile_fde3_f-307f456ba3448191bf27c4fbadc7e59b_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-307f456ba3448191bf27c4fbadc7e59b_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "native-review-04-of-05.zip",
+      "size_bytes": 206038154,
+      "library_file_id": "libfile_fde3_f-9392fbabb4dc81919b70793c5664ad0a_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-9392fbabb4dc81919b70793c5664ad0a_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "native-review-04-of-06.zip",
+      "size_bytes": 205000125,
+      "library_file_id": "libfile_fde3_f-52da15baa35881919b415060c4eba0e3_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-52da15baa35881919b415060c4eba0e3_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "native-review-05-of-05.zip",
+      "size_bytes": 202600025,
+      "library_file_id": "libfile_fde3_f-bde7f2a5728c8191917c80bca42dc831_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-bde7f2a5728c8191917c80bca42dc831_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "native-review-05-of-06.zip",
+      "size_bytes": 204822315,
+      "library_file_id": "libfile_fde3_f-d6d1c02a691c81918bb8dc605f7cbaff_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-d6d1c02a691c81918bb8dc605f7cbaff_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "native-review-06-of-06.zip",
+      "size_bytes": 178309244,
+      "library_file_id": "libfile_fde3_f-bca2dbc408288191962a6d8029084ba7_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-bca2dbc408288191962a6d8029084ba7_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "northvale-brand-board.png",
+      "size_bytes": 3287973,
+      "library_file_id": "libfile_fde3_f-70bb2823eba88191a788c5fb240157a1_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-70bb2823eba88191a788c5fb240157a1_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "thumbnail-broken-promise.png",
+      "size_bytes": 1744118,
+      "library_file_id": "libfile_fde3_f-aac44f576f348191a286f306adddf1b0_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-aac44f576f348191a286f306adddf1b0_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "thumbnail-broken-promise.png",
+      "size_bytes": 1375876,
+      "library_file_id": "libfile_fde3_f-f8ffba5036248191a61f57e989825c85_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-f8ffba5036248191a61f57e989825c85_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "thumbnail-hidden-cost.png",
+      "size_bytes": 1366662,
+      "library_file_id": "libfile_fde3_f-65b3475a4f848191b1ec971e5cf30e6c_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-65b3475a4f848191b1ec971e5cf30e6c_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "thumbnail-hidden-cost.png",
+      "size_bytes": 1720543,
+      "library_file_id": "libfile_fde3_f-932b96ee6b388191b460bdb915b56f56_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-932b96ee6b388191b460bdb915b56f56_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "thumbnail-success-hides.png",
+      "size_bytes": 1384585,
+      "library_file_id": "libfile_fde3_f-4ab997d979d08191bfced1276ab58ede_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-4ab997d979d08191bfced1276ab58ede_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "thumbnail-success-hides.png",
+      "size_bytes": 1801543,
+      "library_file_id": "libfile_fde3_f-89784708ff3c8191a17f3ea1be571756_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-89784708ff3c8191a17f3ea1be571756_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "voltcrate",
+      "file": "voltcrate-brand-board.png",
+      "size_bytes": 4374088,
+      "library_file_id": "libfile_fde3_f-22f689cd1a348191acb8b51b9675b6ff_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-22f689cd1a348191acb8b51b9675b6ff_fab16917a1e881918218253bdf7fb8cf&account_id=personal"
+    },
+    {
+      "brand": "northvale",
+      "file": "northvale-review-packet-final.zip",
+      "size_bytes": 87469729,
+      "sha256": "4f69e2eb30213da51bfcd898c3e59f0c2c392599df49f7909584a215a370ffcb",
+      "library_file_id": "libfile_fde3_f-756c5cff77c48191b0755cf82bf2c7da_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-756c5cff77c48191b0755cf82bf2c7da_fab16917a1e881918218253bdf7fb8cf&account_id=personal",
+      "archive_members": 30,
+      "verification": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/packet-zip-verification.json",
+        "sha256": "3411a655c3d8e41c6b35991dbd94f4cd18a6616d4fb9efd19e5c086b8535adf1",
+        "size_bytes": 14600
+      }
+    },
+    {
+      "brand": "voltcrate",
+      "file": "voltcrate-review-packet-final.zip",
+      "size_bytes": 205895969,
+      "sha256": "eddadc093fb8375c7dc2ab396a66b00b43f8c54b22d8417352008b6666bbfa21",
+      "library_file_id": "libfile_fde3_f-aa0c204c905481918f9788ac08413751_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-aa0c204c905481918f9788ac08413751_fab16917a1e881918218253bdf7fb8cf&account_id=personal",
+      "archive_members": 30,
+      "verification": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/packet-zip-verification.json",
+        "sha256": "d733e085e6fdbbc52580f65f8478ce22b2cf71e664e993c6364ce18854e0a89f",
+        "size_bytes": 15939
+      }
+    },
+    {
+      "brand": "shared",
+      "file": "documentary-c2-recovery-evidence.zip",
+      "size_bytes": 12636266,
+      "sha256": "cf7e22a9a518451afb2ea91cff5930d049831a76cd0caccc4c7bfc60d7d3c3a5",
+      "library_file_id": "libfile_fde3_f-74ed8d2ee2ec8191a61a3e0771cb7c7d_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-74ed8d2ee2ec8191a61a3e0771cb7c7d_fab16917a1e881918218253bdf7fb8cf&account_id=personal",
+      "archive_members": 222,
+      "verification": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/supplement-zip-verification.json",
+        "sha256": "1341ab209a7b8b675fd1ee091da933b74935015e210968ae740d670d809d3afd",
+        "size_bytes": 59756
+      }
+    }
+  ]
+}

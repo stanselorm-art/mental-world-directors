@@ -1,0 +1,10 @@
+{
+  "schema": "documentary-publication-review-amendment/1",
+  "recorded_at_utc": "2026-12-09T18:27:01.903557+00:00",
+  "path": "examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md",
+  "before_sha256": "8dfc783b629512178ece3434267f9e7a5f804b59562a72bd9fe2b9793562adc0",
+  "after_sha256": "644af08035bba04cb76b6a5a20ebec3e7d4727970ff29c1a4c45eebf80a51531",
+  "reason": "Independent documentation review found omitted Voltcrate reviewer-declaration rejection in the exhaustive unresolved-item summary. Added exact distinction without changing any acceptance input, movie or gate.",
+  "reviewer": "acceptance_audit",
+  "runtime_changed": false
+}

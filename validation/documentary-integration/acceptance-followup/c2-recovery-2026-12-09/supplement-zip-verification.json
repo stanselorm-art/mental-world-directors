@@ -1,0 +1,1350 @@
+{
+  "schema": "documentary-c2-recovery-supplement-verification/1",
+  "status": "verified",
+  "verified_at_utc": "2026-12-09T18:22:51.606129+00:00",
+  "archive": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-delivery/documentary-c2-recovery-evidence.zip",
+    "sha256": "cf7e22a9a518451afb2ea91cff5930d049831a76cd0caccc4c7bfc60d7d3c3a5",
+    "size_bytes": 12636266
+  },
+  "member_count": 222,
+  "members": [
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/archive-recovery.json",
+      "sha256": "d9de3baa81f217387622880cd19b446d27303552cfb867f6f976d68921fcd5a8",
+      "size_bytes": 1005233,
+      "crc32_hex": "34822991"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/commit-root-tests-files.json",
+      "sha256": "00e75efb522b554a104e76c657c5bd0f9b3dd8fef847b040eeba5844bf9e2fef",
+      "size_bytes": 891,
+      "crc32_hex": "b59137da"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/core-restored.json",
+      "sha256": "ead310de8061623afa46c5d5e91b56d55bd44db7c8630c423c8d155c4dbd31fc",
+      "size_bytes": 1630,
+      "crc32_hex": "db781b14"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/github-root-tests-commit.json",
+      "sha256": "f5b6d3f6fbebe8c0301bcf2f372c7f2aaf3ec943e073ea1d33fe14cfd273b93d",
+      "size_bytes": 1121,
+      "crc32_hex": "61212b3a"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-archive-binder-verify-01/recovery-manifest.json",
+      "sha256": "8e5107580ed961f02b26e0860f610dc5cfb95612c9ead9e769f321d627d11640",
+      "size_bytes": 407945,
+      "crc32_hex": "e4de89bb"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-merged-observations.json",
+      "sha256": "053dcd1e54d24f135d34a6aac66460b66655b147ea4a57f7d2c5e8a969c34200",
+      "size_bytes": 107779,
+      "crc32_hex": "e533c0c4"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-new-native-bind-01/final-design-validation.json",
+      "sha256": "739cfcf3c9ab2a6466cf25272808c196653aae3e88bc8bddf9095e49a1daa63d",
+      "size_bytes": 777,
+      "crc32_hex": "9c87eb6c"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-new-native-bind-01/recovery-manifest.json",
+      "sha256": "238921f147ebeb9d738e7d805f69d749e5fa4bebabbd6c716b71a5b1fdd03fdd",
+      "size_bytes": 408408,
+      "crc32_hex": "eec9d586"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-new-native-bind-01/reviewed-shot-ledger.json",
+      "sha256": "c05ac107f0113a98347ca62ab59e6ae031bde4f18664e0c2cc469a061db0423f",
+      "size_bytes": 2014867,
+      "crc32_hex": "7e970a07"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-package/additions-source-map.json",
+      "sha256": "569915373b218ab4c7032161aeed9939493e05320db582d81085b564ca73b8aa",
+      "size_bytes": 4622,
+      "crc32_hex": "11e7d426"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-package/assemble_supplements.py",
+      "sha256": "d7d936c8ec5bc234b7327dfa625ef43a058f18cd9aa753b4c012cece08188672",
+      "size_bytes": 6486,
+      "crc32_hex": "147773ba"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-package/northvale-review-packet-final.receipt.json",
+      "sha256": "3411a655c3d8e41c6b35991dbd94f4cd18a6616d4fb9efd19e5c086b8535adf1",
+      "size_bytes": 14600,
+      "crc32_hex": "a40f606e"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-package/original-packet-inventory.json",
+      "sha256": "5d31bac03f6505944f65f4d16766d0f05407b8941fe5cbb49a3eb36b970c9a66",
+      "size_bytes": 3243,
+      "crc32_hex": "104d2617"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-package/revalidate_preserved_partial.py",
+      "sha256": "fecbf9e8f50d00db72068f8fa2aa4c85348ea1bc9b38779d55165356e650afe0",
+      "size_bytes": 6979,
+      "crc32_hex": "94814b9e"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-package/revalidation-01.execution.json",
+      "sha256": "7b386b7c8844096d044c0e7bdac4449791e156aa84ab9176343975de390daf7e",
+      "size_bytes": 1035,
+      "crc32_hex": "348eb9a0"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-package/revalidation-01.log",
+      "sha256": "3e4ba99a5dc6e0cba05ff7525fac732b123eeaa96aa0801f2b4bf933a81a2117",
+      "size_bytes": 1153,
+      "crc32_hex": "d0853e7c"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-package/seal_package.py",
+      "sha256": "9f894165fd9d5488982154687a60460adaf2b70776e9d57876991cf7d56adf51",
+      "size_bytes": 9476,
+      "crc32_hex": "302e5702"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-partial-revalidation-01/acceptance.partial.revalidated.json",
+      "sha256": "5451396b2ae9925758eecfd2b4d58ca9d2357c14c912072a46ba0c85de8d6cd3",
+      "size_bytes": 2929,
+      "crc32_hex": "20866b41"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/northvale-partial-revalidation-01/validation-provenance.json",
+      "sha256": "5224e0f53d03e1ccb125265c4afa4f59f2463a98c891304c8500f35b868a7510",
+      "size_bytes": 6035,
+      "crc32_hex": "ae630119"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/pr-before-recovery-publication.json",
+      "sha256": "390a092beeed7bc743d772d9ca490234430a1d34309179e091f6361318b0257e",
+      "size_bytes": 14730,
+      "crc32_hex": "8b094497"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/publication-review.json",
+      "sha256": "5071a754abcd90082d73c0184326c5c534e032aea2f1343178fc90d86f240933",
+      "size_bytes": 1670,
+      "crc32_hex": "07a76351"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/recovered-original/audit_final_technical.py",
+      "sha256": "0bef97beb072cbbbacd14b985d53a273079dbba23164245ee9e8ea6115f18f35",
+      "size_bytes": 29865,
+      "crc32_hex": "766c11cb"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/recovered-original/final-technical-summary.md",
+      "sha256": "4dc21f3bba457d2bcebe8f7d32313fa87cbef6743528cda1e2b04053cfc68314",
+      "size_bytes": 4921,
+      "crc32_hex": "a4b05508"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/recovered-original/recovery-receipt.json",
+      "sha256": "e06f4f9fcfbf54c530cfc896d67b1879364ea1a7abb03f030ff1aa53560343e0",
+      "size_bytes": 3582,
+      "crc32_hex": "1f3f7764"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/recovery-anchors.json",
+      "sha256": "b5251b5f6a4e75ac5eebb41e17e1d7370f30055e41b90eb7b0155d900d35f445",
+      "size_bytes": 2165,
+      "crc32_hex": "421262d9"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/repo-recovery-copies-part1.json",
+      "sha256": "2cd121cf15cc51221aad23a4106f1dead6e80f6779c76cc4e8065247b2b2788b",
+      "size_bytes": 3822,
+      "crc32_hex": "fda070fc"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/restore_archives.py",
+      "sha256": "376f6d72751adbd6599fb55c892f6c62b9536e4363420a81333647f039127c85",
+      "size_bytes": 6215,
+      "crc32_hex": "59a41f3a"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b01-title-diagnostic/frame_000039_title_2x.png",
+      "sha256": "e95f6f5f2b3a8267b741167f697df9ac3d76c846c3db2b29b1d16111d6e4ac6b",
+      "size_bytes": 57263,
+      "crc32_hex": "e74ad145"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b01-title-diagnostic/frame_000040_title_2x.png",
+      "sha256": "bc23f52b961b87886c636f955a1e325797a1b4096e014a6a73620859ce0cd992",
+      "size_bytes": 57520,
+      "crc32_hex": "164fb4da"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b01-title-diagnostic/pixel-check.json",
+      "sha256": "10a72817a1e2938b07f3607a0bf4b2c4693433120c153c4a1cdf31bf1ab1623a",
+      "size_bytes": 2268,
+      "crc32_hex": "b0e1df35"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-copy-diagnostic/frame_000365_disclosure_2x.png",
+      "sha256": "4340130946374956512217ce1e51d5a58807c62de070a231a856c9c2be57f739",
+      "size_bytes": 30281,
+      "crc32_hex": "67a24e8a"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-copy-diagnostic/frame_000367_title_2x.png",
+      "sha256": "6112597f8350a1a5d6175fe5a58de13b04a48d80d7cc05fd71debc92de2c2150",
+      "size_bytes": 63557,
+      "crc32_hex": "424cb082"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-copy-diagnostic/frame_000368_title_2x.png",
+      "sha256": "85bfd9eb4a79b67dfbc812008b33f5a1e8bf840bf0a850b664292e2808b17126",
+      "size_bytes": 63546,
+      "crc32_hex": "ab718652"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-copy-diagnostic/frame_000369_title_2x.png",
+      "sha256": "6e3a9a032a0fabef7deaae1cdea0f4da5d1db5612ab3f648796d035ee0e5d1b1",
+      "size_bytes": 63501,
+      "crc32_hex": "64037f35"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-copy-diagnostic/frame_000371_disclosure_2x.png",
+      "sha256": "c9c10ae327b16491fec8a317636c3c527f21f901cb3189bebe7147e80fca91c9",
+      "size_bytes": 30374,
+      "crc32_hex": "62131c82"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-copy-diagnostic/frame_000384_disclosure_2x.png",
+      "sha256": "28d3db19efad585c72aa7d5e5b6b6d769ff5372dfcda7bc96b4c90fa759a20c2",
+      "size_bytes": 30274,
+      "crc32_hex": "7e86d1f9"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-copy-diagnostic/pixel-check.json",
+      "sha256": "34d6210079785d171e842e80212594b97bff71b04ef2b23c134d3129ae7ce36e",
+      "size_bytes": 4206,
+      "crc32_hex": "da5fabcf"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-speed-diagnostic/frame_000359_speed_3x.png",
+      "sha256": "67d183cb6b586f5c0cc31f72785fa39baf3eacfe14e971f275e22508e9a47f63",
+      "size_bytes": 36474,
+      "crc32_hex": "b88b7ad9"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-speed-diagnostic/frame_000360_speed_3x.png",
+      "sha256": "bda26fb898986699fefc1a27bc161272a8eab2d7b9d36f898861493ad5fcca01",
+      "size_bytes": 36339,
+      "crc32_hex": "0b626da1"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-speed-diagnostic/frame_000361_speed_3x.png",
+      "sha256": "c1d589f94d72cd17208b472f83c64e42bdd43e7ec67e68cd398ea0d94f446afc",
+      "size_bytes": 36303,
+      "crc32_hex": "a8efb269"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-speed-diagnostic/frame_000362_speed_3x.png",
+      "sha256": "0a6c886c3d902969d0ea02f0990399914d8f10ae0ff29bcb9a2972cef540531c",
+      "size_bytes": 35726,
+      "crc32_hex": "caae12c9"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b11-speed-diagnostic/pixel-check.json",
+      "sha256": "8a6d704c767d95fc7de0f3369da536c2271fa04b726a207d05ed54fad36346a1",
+      "size_bytes": 3049,
+      "crc32_hex": "c3cded8f"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b12-copy-diagnostic/386-disclosure-2x.png",
+      "sha256": "10856130eb3d0b516ba647311c3e807f9d1ee828c4193f95f152c14e1cc7f556",
+      "size_bytes": 30208,
+      "crc32_hex": "c0b4eb9d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b12-copy-diagnostic/387-shared-route-2x.png",
+      "sha256": "d9e32fda75595937e9c52743a92fa10ea9991b90fc1366bf3061a7210c7eda9e",
+      "size_bytes": 64986,
+      "crc32_hex": "207a9e24"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b12-copy-diagnostic/392-known-customers-2x.png",
+      "sha256": "b73b9fb7708486d784fbf299e65653ce108b90e2479446f29b450fc21d3f7c58",
+      "size_bytes": 110304,
+      "crc32_hex": "f54d7ab8"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b12-copy-diagnostic/393-disclosure-2x.png",
+      "sha256": "d967fa001e8be97c125fc5d8ddfcf411a684a62c0b479a2dab3ed651f6fab559",
+      "size_bytes": 27125,
+      "crc32_hex": "5ed4f4a1"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b12-copy-diagnostic/393-known-customers-2x.png",
+      "sha256": "7b97c6c8b821401976cbd6ec4fca775fe37937f50f6622c60d1b15fa9a7a6264",
+      "size_bytes": 111670,
+      "crc32_hex": "f62ba1a7"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b12-copy-diagnostic/395-disclosure-2x.png",
+      "sha256": "66adb062712364e60e1f5ca757356f04738714ac6ab41456b2adbaaef0db4b01",
+      "size_bytes": 27128,
+      "crc32_hex": "0343593c"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b12-copy-diagnostic/396-disclosure-2x.png",
+      "sha256": "840efa091acee3ef5729fbba72bdb01c2f6576d196d2c123fd9591270ef05cbe",
+      "size_bytes": 27368,
+      "crc32_hex": "2e674526"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b12-copy-diagnostic/411-known-customers-2x.png",
+      "sha256": "d3260590dacef57ca01b9e4c57ee72f1938cb7d0c6a0b1f4c9cbaa14bcf0db3a",
+      "size_bytes": 111406,
+      "crc32_hex": "916dd40e"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b12-copy-diagnostic/pixel-check.json",
+      "sha256": "9e67a4c1680dd405ae3284706359ab399fde90450bd3724a9c25835463aaf09b",
+      "size_bytes": 6924,
+      "crc32_hex": "e560cabd"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b13-copy-diagnostic/pixel-check.json",
+      "sha256": "bfddc05c2f97a8af816eafc80395e9b154330b6e0681a531d40f572c14b9976d",
+      "size_bytes": 4931,
+      "crc32_hex": "c245c7af"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b13-copy-diagnostic/sheet1.png",
+      "sha256": "d1c7641d8ef2a0b9b9e3168138dfc77dc23ea05c3f12217f8b5bd6d501656716",
+      "size_bytes": 287859,
+      "crc32_hex": "490ca428"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b13-copy-diagnostic/sheet2.png",
+      "sha256": "2f123f08a6a1916b29e53b36c3b2fe77f4920a20e8c2799f37e33916ff4d0694",
+      "size_bytes": 308546,
+      "crc32_hex": "05d8f5a9"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b13-copy-diagnostic/sheet3.png",
+      "sha256": "f884a38c2c6ed94689adfaa8dac06d47238b172f9b3d6d8f5eb6e6d9f6e7f587",
+      "size_bytes": 149964,
+      "crc32_hex": "a56a642a"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b14-copy-diagnostic/pixel-check.json",
+      "sha256": "8ca961a14faffc313db1c1de611e191a19ab9f75d55ba8e847018a762ed49579",
+      "size_bytes": 5974,
+      "crc32_hex": "b1b27b0b"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b14-copy-diagnostic/sheet1.png",
+      "sha256": "db7c63bc4be10a6616b2221e9667b45f48a4f60b446ba91569139a7c5eb337a8",
+      "size_bytes": 404560,
+      "crc32_hex": "030f808b"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b14-copy-diagnostic/sheet2.png",
+      "sha256": "488312af090ee1f387744fa310faec3736bcee787ca706cbde42019c7f112773",
+      "size_bytes": 150380,
+      "crc32_hex": "12d27da4"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b15-copy-diagnostic/pixel-check.json",
+      "sha256": "5bd8a81d3ffcf8a49cd009923c93ee2badec159c960575ff96b067c1f07f4952",
+      "size_bytes": 4532,
+      "crc32_hex": "3a25890d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b15-copy-diagnostic/sheet1.png",
+      "sha256": "067adf9277ff3be1d7f6bf5e5c2a051cf57c3fdccc0e319d45924d988855038b",
+      "size_bytes": 297409,
+      "crc32_hex": "78818065"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b15-copy-diagnostic/sheet2.png",
+      "sha256": "3ecabfef583907d2b0a78524f640681b24a07d0eb8868db7d8ce39b13698dde4",
+      "size_bytes": 150545,
+      "crc32_hex": "5df6588e"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b16-copy-diagnostic/pixel-check.json",
+      "sha256": "1227b4765e1e5b2873e03a396d070fbfaa45a01c2cb5cc0a36fb233d9811fbc6",
+      "size_bytes": 3981,
+      "crc32_hex": "4a57e916"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b16-copy-diagnostic/sheet1.png",
+      "sha256": "37027271d91b4cbea705c40bda9e39c1c892bd211f937727a704502d6b9a095e",
+      "size_bytes": 217412,
+      "crc32_hex": "571036f4"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b16-copy-diagnostic/sheet2.png",
+      "sha256": "ed63961e0b03b214bdfd5ffeb679a29511fa4cf7967376d99077c22c3b342b1b",
+      "size_bytes": 126214,
+      "crc32_hex": "dc8bb000"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b17-copy-diagnostic/pixel-check.json",
+      "sha256": "a75dddf59aad38697e8b2ed76305085617f21b73bafa2510ef8a5fad3a318937",
+      "size_bytes": 4056,
+      "crc32_hex": "a22cfd3d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b17-copy-diagnostic/sheet-1.png",
+      "sha256": "315b75b9a084f41f23d7e276a35949c80454a6bbc450a0e2c27b7ed7e5c25c3c",
+      "size_bytes": 288663,
+      "crc32_hex": "56b9aa66"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b17-copy-diagnostic/sheet-2.png",
+      "sha256": "84504c2863a3149ac3756551f14cde24b23a7cc84ac5954b307a410978354d23",
+      "size_bytes": 125322,
+      "crc32_hex": "a797eda5"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b18-copy-diagnostic/pixel-check.json",
+      "sha256": "512c9f826e943b3e5c019e4823278d0063cd875283daed13a4e71b7907b66922",
+      "size_bytes": 5989,
+      "crc32_hex": "2bf1ae0b"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b18-copy-diagnostic/sheet-1.png",
+      "sha256": "3f6bd745a90151a596296b53177c72b4d05e042fdf9ac0a55affd5e654384700",
+      "size_bytes": 363245,
+      "crc32_hex": "5f87a4bd"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b18-copy-diagnostic/sheet-2.png",
+      "sha256": "0f3b75d90422e67ab1855cb2800c5a28b9925e134bfc69003525bbf6d1efdbd7",
+      "size_bytes": 125941,
+      "crc32_hex": "5a17b4aa"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b19-copy-diagnostic/pixel-check.json",
+      "sha256": "3482e4c2afb7736b6c1b2c170fe20f83920a9620b1164f8d5916ef6f2a523009",
+      "size_bytes": 3795,
+      "crc32_hex": "8ded3d3f"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b19-copy-diagnostic/sheet-1.png",
+      "sha256": "b69326e429c0096faf7971f06b894044b43b413d0fd3fc044af63eddefe6287c",
+      "size_bytes": 198607,
+      "crc32_hex": "11c7d5c8"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b19-copy-diagnostic/sheet-2.png",
+      "sha256": "8dcd2fb491dd63c779d7298adbfbbe608b8f8a13376741ccfcf09bee11b28193",
+      "size_bytes": 101477,
+      "crc32_hex": "2efb8a34"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b20-pixel-diagnostic/pixel-check.json",
+      "sha256": "0f7933b6aa740f5829c326712191e54aad8177f79b0eba203f988da9c0eb1df6",
+      "size_bytes": 2384,
+      "crc32_hex": "05b78785"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b20-pixel-diagnostic/sheet-1.png",
+      "sha256": "09b07a562a82f6c82afcb1f1d381a92c197efb76ad35cab908c1d29f872288df",
+      "size_bytes": 85998,
+      "crc32_hex": "640103c3"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b20-pixel-diagnostic/sheet-2.png",
+      "sha256": "64b968973eae02a29ca73a34405ec34ba986652fcc390cae85fc9cfa97fd667e",
+      "size_bytes": 91636,
+      "crc32_hex": "1f39762f"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b21-window-diagnostic/pixel-check.json",
+      "sha256": "f9f71949f792086d0b795dfbd2fc1a38499d0cec1226f9db86cd62f414e1056a",
+      "size_bytes": 1245,
+      "crc32_hex": "d28670df"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b21-window-diagnostic/sheet-1.png",
+      "sha256": "dc3292930bc685183afa82340ebe884f0ac3ddf003b2433b7e76968bbc3112b4",
+      "size_bytes": 47450,
+      "crc32_hex": "f5362371"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b24-copy-diagnostic/counter.png",
+      "sha256": "69f266720a3dd23ca55f9c86b6948983f8e296b961e8110d62f3c403ef552ec7",
+      "size_bytes": 116023,
+      "crc32_hex": "a849d76d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b24-copy-diagnostic/pixel-check.json",
+      "sha256": "6e1a5f1344c1bdf04c77c6d196e95f715249b5f2985ef7006e66dccfeaef34f9",
+      "size_bytes": 2808,
+      "crc32_hex": "89fa6cd9"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-b24-copy-diagnostic/title.png",
+      "sha256": "a239c026fe587f03cdb5f0aab3bfd6d4c6989463ce2993646bff06d98693a65b",
+      "size_bytes": 137071,
+      "crc32_hex": "4cd95fd1"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/completion-receipt.json",
+      "sha256": "0984240b0509340181eb26acf1c1986a859722b1de35a5ae2f4cc1bac7d6e076",
+      "size_bytes": 2228,
+      "crc32_hex": "6847fee5"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/b34-mask-diagnostic.json",
+      "sha256": "9c43d6c6ab305919a0975a01485e86ae0eea9bfedb70744d8736d7521ab0f401",
+      "size_bytes": 419,
+      "crc32_hex": "b3994b31"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/b34-receipt.json",
+      "sha256": "3568b1d9baa4832dceeaf16b6a69ad4214752b8334165e83b68f8b0a9da3bd65",
+      "size_bytes": 1092,
+      "crc32_hex": "31d7ed0f"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/b35-mask-diagnostic.json",
+      "sha256": "c96dd2e879c9c21c8505e2db3ec5be4e1484670da41df3dab7085fa38630ff67",
+      "size_bytes": 564,
+      "crc32_hex": "ff5c552c"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/b40-header-mask-diagnostic.json",
+      "sha256": "10811f4287cf0cca8cb7743e03576ba7b7d6c5e8592a7b4384c76b26b57a52b1",
+      "size_bytes": 1264,
+      "crc32_hex": "8fcba276"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/b41-crop-diagnostic.json",
+      "sha256": "c0d5094162593ee815ba2c18b3240562d3f0a1932c67e8a42a880f5bbc1fad41",
+      "size_bytes": 569,
+      "crc32_hex": "e176b7d7"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/b46-crop-diagnostic.json",
+      "sha256": "ec7de88a9af4c84767d5683c2797694cc240c89006a7a462a3b0ce55a2715c52",
+      "size_bytes": 1466,
+      "crc32_hex": "097bd0d3"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/b47-header-diagnostic.json",
+      "sha256": "25cae83245b6f85320d342a5234641db98524a6fc9ef3b0a6af7b6bffc846b5c",
+      "size_bytes": 2246,
+      "crc32_hex": "106965b2"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/b48-crop-diagnostic.json",
+      "sha256": "79eccdc4783d64adc7a27896222bb5384153616c33154353d340ba021caaa95b",
+      "size_bytes": 1696,
+      "crc32_hex": "e7e03b16"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/b49-crop-diagnostic.json",
+      "sha256": "767339c9fba4b3b8472599f802ddc8bfce64e809b8d0b1765558c60a43e88d47",
+      "size_bytes": 7086,
+      "crc32_hex": "95b0aa9a"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-929.png",
+      "sha256": "7f817fe263e0494112c08d5fc0948aeeb55f04be3211a1bcad5c743e9467814c",
+      "size_bytes": 219520,
+      "crc32_hex": "252f0c2f"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-930.png",
+      "sha256": "1f511e9cac5c8ce68cbbe5043b5111b09a3c081bb9c2828567c4a0edadf8cd1e",
+      "size_bytes": 237019,
+      "crc32_hex": "884aecc1"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-931.png",
+      "sha256": "68925355496280183831d3585184830b2191686ded007c72247de960d46f6f32",
+      "size_bytes": 244306,
+      "crc32_hex": "ec811166"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-932.png",
+      "sha256": "258f07d68ce667df624c04961f0e79a2d739098ef43e6180bc470884d0d308ee",
+      "size_bytes": 244220,
+      "crc32_hex": "e8378bbc"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-933.png",
+      "sha256": "e1ac3ec37e5110fd0f3265a3696543708bdcab3b27796ee2eea372e44ea02b8c",
+      "size_bytes": 244509,
+      "crc32_hex": "9495a87d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-934.png",
+      "sha256": "d33b125b87f294b1d624e7cdb26d8582f264d3611dd0b4577c63020ec37ca8f7",
+      "size_bytes": 244605,
+      "crc32_hex": "7a557518"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-935.png",
+      "sha256": "15eac45356a7e5c5d8141ad723a1fb1aab35ea3b669e48ae141dd7dec2913bf3",
+      "size_bytes": 248323,
+      "crc32_hex": "f133f094"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-960.png",
+      "sha256": "30a6e34954bcf54b5f749f67d5147e5b3406850cb607a46a2152824fc484fa8e",
+      "size_bytes": 247113,
+      "crc32_hex": "7151b523"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-961.png",
+      "sha256": "d78a5d2479f5699c3b811fe989c16a093ce4d3597b3b5c88f5f7b7cda74e9efc",
+      "size_bytes": 246544,
+      "crc32_hex": "9b7baaf1"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-965.png",
+      "sha256": "14f151dc535fc33d91106042c94f1796c20b46b1f00141de98bbdc7ac0bf0d00",
+      "size_bytes": 210432,
+      "crc32_hex": "f563ed99"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/copy-968.png",
+      "sha256": "bdcc0255da0377a78da9b86cce070b8df815d4c0dd7c7c30edc2a4bdf75d7b0f",
+      "size_bytes": 211421,
+      "crc32_hex": "9505fa2a"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/early-crop-1401.png",
+      "sha256": "b73479b2e72fbaee2ca5488a0f5824654f7f7d46f9821c03bcc73f1a5c056246",
+      "size_bytes": 38702,
+      "crc32_hex": "33507c07"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/early-crop-1402.png",
+      "sha256": "722adb28f1c4c46598e20d6dc2057033331f563fc53921113efd305e4524f74b",
+      "size_bytes": 38364,
+      "crc32_hex": "2c3dc3d9"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/final-copy-crop-1408.png",
+      "sha256": "e34f8f0fa72a43ff7b07645dc46293f5bb63d4dfa8de702672e1370995cf8add",
+      "size_bytes": 245286,
+      "crc32_hex": "4815e7b8"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/final-copy-crop-1409.png",
+      "sha256": "ae311712743ee144f3926091ac562b89e524657d535a1deeeabb0e0b59bd93a9",
+      "size_bytes": 245739,
+      "crc32_hex": "66b4e79e"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/final-copy-crop-1412.png",
+      "sha256": "53d3d594b7f05510386bfae1f5cb70e0670fdae1cb32d719f1ba9af80a08af3f",
+      "size_bytes": 245628,
+      "crc32_hex": "f6d9a4fb"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/first-letter-mask-1412.png",
+      "sha256": "2566abed3e1fc3ed07ad22f5b09964d604a9881f3a0accfa0e46a32c619cf4cc",
+      "size_bytes": 1152,
+      "crc32_hex": "d822b29b"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-crop-1136.png",
+      "sha256": "e46549ef95379927812051efe78b69a5e6d29dcb37cbc40e1882ecad7dc1bdc5",
+      "size_bytes": 40098,
+      "crc32_hex": "b2a68264"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-crop-1191.png",
+      "sha256": "e63e965dc462a7344cb53e9d15fbf4596009496aba5a229dc25edb2bfab80163",
+      "size_bytes": 39733,
+      "crc32_hex": "ddef2c96"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-crop-1359.png",
+      "sha256": "8726bd5156c05fd2cf7a578eecd3ec6106839c37d86bc5b3df73347c8755b42a",
+      "size_bytes": 43343,
+      "crc32_hex": "e4549401"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-crop-1360.png",
+      "sha256": "5e8ec5fd9e2038f89fade12d771708152e9ce1563f07a1e2f6c9889f7671a0b9",
+      "size_bytes": 43495,
+      "crc32_hex": "582c3e2d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-crop-1363.png",
+      "sha256": "8d0af0c80b1879deff6e6e5deec84c6e42bdeaf943ea6eaf36782e6fe75b05f1",
+      "size_bytes": 43554,
+      "crc32_hex": "f6f388b0"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-crop-1387.png",
+      "sha256": "e93463da18a1c1d7590aefe8920a96b3ccbe74c29628e755953bff9466829613",
+      "size_bytes": 43347,
+      "crc32_hex": "9bb3c21d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-crop-1402.png",
+      "sha256": "c2e561e9d839e7629b9fc49323b40f3384089db478452334b3500c842b867f9d",
+      "size_bytes": 43162,
+      "crc32_hex": "216a4f63"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-crop-1404.png",
+      "sha256": "bc5e8c90e4561978e4763440bb2c7f11022162d8181fef35efcd14cc3e5555ab",
+      "size_bytes": 43393,
+      "crc32_hex": "700ef08a"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-crop-1409.png",
+      "sha256": "e59d39b693a45ce5360df8627a2f36561d24b2c1ec0d6f1589454b9a04307524",
+      "size_bytes": 40393,
+      "crc32_hex": "7ad7b880"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-mask-1133.png",
+      "sha256": "ea54bb4607d049afd78dc1c11c72875e5f0bf539db80ea93db5d256a46ccabe6",
+      "size_bytes": 1199,
+      "crc32_hex": "0b890354"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-mask-1136.png",
+      "sha256": "484a01b16dea591cba49e17e23f42dda1e28ca2a764349e1f8b4b23c68b84c97",
+      "size_bytes": 1216,
+      "crc32_hex": "9ffac069"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/header-mask-1360.png",
+      "sha256": "592b971b451c40d6219ba27ea04438fcc4bde6a4128038f38292e8bbf2b1b88e",
+      "size_bytes": 1751,
+      "crc32_hex": "e2f63f22"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/mask-961.png",
+      "sha256": "f8d4160f98aad09aa22fa8c8a28ec0c4046eeadd8dc5f1a3da2fc25e8a5ef4a4",
+      "size_bytes": 7178,
+      "crc32_hex": "8da10193"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/mask-968.png",
+      "sha256": "dd523ad2802253418b786117d06f7ba346a549cd06174b5fa5f170be69cd8b24",
+      "size_bytes": 6295,
+      "crc32_hex": "0fbde13b"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/mask-983.png",
+      "sha256": "63527bb4f8d43514d2f316504979719c80007d3238a465e289fda61f7bb7733a",
+      "size_bytes": 6338,
+      "crc32_hex": "647ad84f"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/path-crop-1199.png",
+      "sha256": "35d6f8836cffdf098e11703ea13ddcd7f556c6a003deb32363a1b5347fdc8c21",
+      "size_bytes": 66584,
+      "crc32_hex": "9496e5ff"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/problems-crop-1381.png",
+      "sha256": "4b93054bec6643206ca58bd2cbfd0b30d498101fc09542e69450714e68b4a74f",
+      "size_bytes": 62554,
+      "crc32_hex": "74e7b81b"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/receipt.json",
+      "sha256": "5e3fdd8d96adc50833f233effd3183e445a49cfd41af7db1d9ae4e731ea2d822",
+      "size_bytes": 2501,
+      "crc32_hex": "569c1bce"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/steadier-crop-1324.png",
+      "sha256": "6d81b0f902537e4eb0ee615a80679325ae6caaaeb424d1a1de308f24f5536d1e",
+      "size_bytes": 25311,
+      "crc32_hex": "e5a34d21"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/copy-diagnostics/steadier-crop-1325.png",
+      "sha256": "f446675f0c152d83344a647e43bb13e2ee7b8b1dff4bb8f908acce469ce438bf",
+      "size_bytes": 25360,
+      "crc32_hex": "01acc0c7"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/input-check.json",
+      "sha256": "3e7bcea17852c1d74b837f96be78e27c4151c611e9c6f30a921b348ac9be699c",
+      "size_bytes": 318,
+      "crc32_hex": "5b2b0ac4"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/notes.json",
+      "sha256": "97c73249929e3ce270d8714007f2cc40a31935d0c7fcb12f3099a345a618dc2f",
+      "size_bytes": 62138,
+      "crc32_hex": "bbeae254"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/overview-01.jpg",
+      "sha256": "f37e2a788d995e90d737c20281cefa73d92f4240c4a4683f8b89dca47e65ed38",
+      "size_bytes": 323029,
+      "crc32_hex": "02fedc17"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/overview-02.jpg",
+      "sha256": "26f46b3a9ea483230de01de1c79b47d96f2bb277d760c08b24132dbfd7d6bc01",
+      "size_bytes": 332763,
+      "crc32_hex": "d468d852"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/overview-03.jpg",
+      "sha256": "10269571c2eb34771021df7a506213e166974c3eb30cfa2059aa3e1634b5855a",
+      "size_bytes": 310760,
+      "crc32_hex": "78e9fd58"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/overview-04.jpg",
+      "sha256": "77a93f5e3e716f5a8c510fb0a98c5e4f7c91536a80c6790fb606e0f1e2a3e971",
+      "size_bytes": 318512,
+      "crc32_hex": "f71f256d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/overview-05.jpg",
+      "sha256": "8ccd69fb0935071162f1566b3ed70c4bda95903d614cb70fafdd0413918e9bc3",
+      "size_bytes": 311430,
+      "crc32_hex": "3f8f5f53"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-baseline-audit/plan.json",
+      "sha256": "ef170127c41fbba3e6e89e1262e5a25f3aa0fbff0bf1829f72ea65981dae69b0",
+      "size_bytes": 148005,
+      "crc32_hex": "09e8455c"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-first-half-plan.json",
+      "sha256": "24c4cec9e64a0652f361c8d305a81237a582856b0e7c4d8fb207b8d5ddc00a39",
+      "size_bytes": 125678,
+      "crc32_hex": "fea54e60"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-first-half-reinspection.json",
+      "sha256": "fe73745c21eba7ebdfe0126bc96519d9b56a5e02a740d6b57ff59ec8e17d5232",
+      "size_bytes": 59680,
+      "crc32_hex": "d6893057"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/review/northvale-packaging-reinspection.json",
+      "sha256": "a83f00836a01c2b6d38f349285de82b3bd1063e423e369c6335b8130b36bda3d",
+      "size_bytes": 10595,
+      "crc32_hex": "cc4f05f6"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-crops/v1272-zero-nearest4.png",
+      "sha256": "a19453f69f62c263b65b2938b94c22a3007f516cde79cf9e77d6b12df725d352",
+      "size_bytes": 47565,
+      "crc32_hex": "47daf6c4"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-crops/v1388-early-nearest4.png",
+      "sha256": "94b91d21e85896b12a8e30494c83834ba46c955336c241a893d9c634b02211e8",
+      "size_bytes": 44771,
+      "crc32_hex": "b57a0706"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-crops/v867-bridge-label-nearest4.png",
+      "sha256": "a95dfbda681fe131ecc63a95867b102b2538acad810fc9b1bf270a5d4f83bbf4",
+      "size_bytes": 57272,
+      "crc32_hex": "89331d43"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-crops/v927-late-label-nearest4.png",
+      "sha256": "35def9e9c8a391a01e34f264bdd0537517c8385b8e81721667be0e2f62f6ea5a",
+      "size_bytes": 63595,
+      "crc32_hex": "dc4c9211"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-crops/v962-completed-label-nearest4.png",
+      "sha256": "265085bdfea4a0fe600a01e731d71c27934b7073dcef1af0e9eba82162c6e5e1",
+      "size_bytes": 46989,
+      "crc32_hex": "00e4302d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests-after-policy-fix/README.md",
+      "sha256": "30faa44328e9a9488e3e9693819d87c96571b834f1d0c209677f42fe4fa5ff64",
+      "size_bytes": 1360,
+      "crc32_hex": "a6c3026b"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests-after-policy-fix/approved-change.json",
+      "sha256": "42d6e39af336a3337f7ec00894d10d6c8d2cd760acbfb993c8d51ac246f4b792",
+      "size_bytes": 540,
+      "crc32_hex": "f1505108"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests-after-policy-fix/approved-change.patch",
+      "sha256": "3acbe2c547c338aa571a5b82af5f001e32ced9d5b680dfda02932b4a7f3ae9d4",
+      "size_bytes": 1251,
+      "crc32_hex": "f29260ad"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests-after-policy-fix/results.json",
+      "sha256": "e7ef489476d88fa13a30abaf1db8a5827e2eeac22ed7227f40893121a7c40aab",
+      "size_bytes": 15363,
+      "crc32_hex": "b2128379"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests-after-policy-fix/run_root_tests.py",
+      "sha256": "a7e5c26a164b0a1482dbabe470888aeca80c8a52b0979d684f9a3bca396aae8d",
+      "size_bytes": 7006,
+      "crc32_hex": "79d4ebdd"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests-after-policy-fix/sources-after.json",
+      "sha256": "3051d722bcd76dea1f9e046589f145c5944ad283b8069192d46a90984f6c29a7",
+      "size_bytes": 551440,
+      "crc32_hex": "edc6a054"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests-after-policy-fix/sources-before.json",
+      "sha256": "3051d722bcd76dea1f9e046589f145c5944ad283b8069192d46a90984f6c29a7",
+      "size_bytes": 551440,
+      "crc32_hex": "edc6a054"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests-after-policy-fix/unittest.log",
+      "sha256": "1d25b9ccf84d99f60f71dc8bfb2f95e6423ab5d8d9cd9fccc50e52f838a20e0b",
+      "size_bytes": 8344,
+      "crc32_hex": "3e1d3271"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests/results.json",
+      "sha256": "87191e9882c983243043de25cd751ee83bfb8d93c9a84f41e822ea2ffeebe9e2",
+      "size_bytes": 14570,
+      "crc32_hex": "75fbb8d6"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests/run_root_tests.py",
+      "sha256": "a6c75e7c1aaabafd6cf2ece66cde7546bbbc49543f7bb9f852bfb3079236c4c6",
+      "size_bytes": 6596,
+      "crc32_hex": "77912bca"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests/sources-after.json",
+      "sha256": "47faa366e61119103327fe29a1a83a6e8cbf1fc9d6026f05e942c087a069a9bc",
+      "size_bytes": 551367,
+      "crc32_hex": "4fd1678c"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests/sources-before.json",
+      "sha256": "47faa366e61119103327fe29a1a83a6e8cbf1fc9d6026f05e942c087a069a9bc",
+      "size_bytes": 551367,
+      "crc32_hex": "4fd1678c"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/root-tests/unittest.log",
+      "sha256": "9cec2e9817854fbd89bd3876078cab9d506c8838ce2f3a237dbf63df9ad182fc",
+      "size_bytes": 9384,
+      "crc32_hex": "4a323f49"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-archive-binder-verify-01/recovery-manifest.json",
+      "sha256": "5971e1c78391d1c9bbcda000ccf929b0ba8da43921b4a2f8a7c2c5cbc7161919",
+      "size_bytes": 328479,
+      "crc32_hex": "12d1bedf"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-archive-binder-verify-02/recovery-manifest.json",
+      "sha256": "c5d542407b959772d84ca85fb7e6998191dc85acd53be7bd8fe9e4d2e571cf78",
+      "size_bytes": 328587,
+      "crc32_hex": "ae12cc03"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/b10-speed-diagnostic.json",
+      "sha256": "ce744ed3840815757b1f69335912fc862b19759689b3e0d6f61ef1bbaa17dedf",
+      "size_bytes": 1078,
+      "crc32_hex": "f712aec6"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/b12-known-diagnostic.json",
+      "sha256": "da0e51e4fd179ac461e7b866250848bf0b9c142d6ee31387516325b24cb35ed7",
+      "size_bytes": 1335,
+      "crc32_hex": "4fcb00f5"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/b12-shared-diagnostic.json",
+      "sha256": "c798dc488227a2a3bba5338b0574d546ed2bd8728936ed41b18a0609e5dcb576",
+      "size_bytes": 1389,
+      "crc32_hex": "05135fed"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/b14-evening-diagnostic.json",
+      "sha256": "b781cd9387e991886e57d19ec3d4bc437476d323bd1aa32f556a2beb8dd9116c",
+      "size_bytes": 1342,
+      "crc32_hex": "462c2055"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/b15-evening-diagnostic.json",
+      "sha256": "dfa2290e4adc7cf56bd953b9eedd3f2418140ecf8da1b10e1030f9de2abf49c4",
+      "size_bytes": 1675,
+      "crc32_hex": "fd2ebd46"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/b16-book-diagnostic.json",
+      "sha256": "69681ea8dd39f2c78fa970267e251eda67db9bd66c263336c6b4a320fd7f06fd",
+      "size_bytes": 1206,
+      "crc32_hex": "58738d51"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/b17-daily-diagnostic.json",
+      "sha256": "1aa9ba0807cb5909944d0471a435d7f44246b9378fd210fcd87443a253010f41",
+      "size_bytes": 1482,
+      "crc32_hex": "e79d2349"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/b23-values-diagnostic.json",
+      "sha256": "5e1b192ec398edafb6040ec7d7dfd42c94b770586c9fd48cfa1f11f88750aef2",
+      "size_bytes": 2963,
+      "crc32_hex": "c741d47e"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/frame346-speed-source-pixels-3x.png",
+      "sha256": "2cca8d3a5a042b598edb3ca9aa4ef5a028ee699930b4a7331bd283140829cd8c",
+      "size_bytes": 56837,
+      "crc32_hex": "9995e61d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/frame388-shared-source-pixels-4x.png",
+      "sha256": "59a9640dfbbf63fc166c085dd4df168563964f9119b6d2188be8e9bffd596ddd",
+      "size_bytes": 67452,
+      "crc32_hex": "f2b9cbbe"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/frame390-shared-source-pixels-4x.png",
+      "sha256": "8afcc133cd14446ef92bfb271bca43b06f8b64a527db30b57f54e5aada987813",
+      "size_bytes": 67735,
+      "crc32_hex": "defa8367"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/frame392-known-source-pixels-3x.png",
+      "sha256": "e526cd760cf3de83fa51018875623560ede2edf7fa3050f1aee612da977ca2be",
+      "size_bytes": 44526,
+      "crc32_hex": "d0af96b4"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/frame455-evening-source-pixels-3x.png",
+      "sha256": "f4a7c2c677f16c51a3402ff9837ca9e34fd79ec5dc0be7fc994927c1207eda63",
+      "size_bytes": 63276,
+      "crc32_hex": "afad4405"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/frame500-book-source-pixels-3x.png",
+      "sha256": "f9a53d24c187a08fac9a0cb8177864cfc3453d9dcc5e52469754eb8635a756ab",
+      "size_bytes": 60266,
+      "crc32_hex": "9356f0fd"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/frame517-daily-source-pixels-3x.png",
+      "sha256": "74014341ae7bf7e38b804410ccdf886362a8e094c719649ef37eab07b2fa59f3",
+      "size_bytes": 75618,
+      "crc32_hex": "26f39c44"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/frame689-value-source-pixels-6x.png",
+      "sha256": "97be18a2f1c260952aee92f9c87fdbcdfd5f863a1d5c5ef97c73444eef6ea3e5",
+      "size_bytes": 11386,
+      "crc32_hex": "1c264e0a"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/diagnostics/frame689-year-source-pixels-6x.png",
+      "sha256": "fffc7f1103d19bc6ac6bebfe158437bf0c09c8d0941191a1986a7474441badf4",
+      "size_bytes": 17093,
+      "crc32_hex": "f2041df6"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/inspection-manifest.json",
+      "sha256": "2ab7c3b08bd4b2a0434c05c4869d0ba338259c4c67975e560cde0b55cbf7c0c1",
+      "size_bytes": 124758,
+      "crc32_hex": "5b695f77"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/journal.json",
+      "sha256": "4acb6bd1c77fa671f41428de5f151001e2669c15badaa32c76bc334674ac57cf",
+      "size_bytes": 49308,
+      "crc32_hex": "a0f5a6cb"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/navigation.json",
+      "sha256": "8c0ab8de9c4b6f8912959b4106f345fc94c15097c7fa8f7207f8b2806b48ca05",
+      "size_bytes": 638537,
+      "crc32_hex": "d656e490"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-brand_pipeline_audit/observations.json",
+      "sha256": "4acb6bd1c77fa671f41428de5f151001e2669c15badaa32c76bc334674ac57cf",
+      "size_bytes": 49308,
+      "crc32_hex": "a0f5a6cb"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-merged-observations.json",
+      "sha256": "ef4216f194a1192ee8b26521bab2d18a7d5e55a8a8af3678297cfd414a623b1d",
+      "size_bytes": 85706,
+      "crc32_hex": "5bbaa8d9"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-new-native-bind-01/final-design-validation.json",
+      "sha256": "927cfe72151cffc5ed63cc978fe3b1097f08fceeea0beea572cf02d8aab166e3",
+      "size_bytes": 777,
+      "crc32_hex": "7af8f356"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-new-native-bind-01/recovery-manifest.json",
+      "sha256": "f8cca20e0d8d9139c3dad2ec9e63d1fd9b31030afae25727694f2ce266f1e7ff",
+      "size_bytes": 329048,
+      "crc32_hex": "bbc575b5"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-new-native-bind-01/reviewed-shot-ledger.json",
+      "sha256": "dd883093ff24c8d929dc8d149cd0cf27ffa9089744def10d68a8862acf1f612c",
+      "size_bytes": 1889548,
+      "crc32_hex": "d180c0bd"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-new-writing-review/RECOVERY_PACKET_AUDIT.md",
+      "sha256": "18a973f7ca04b411fe4dc7022aa404c0d1f47556312299ee8546b8df9ca46f1b",
+      "size_bytes": 7939,
+      "crc32_hex": "dc087360"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-new-writing-review/provenance.json",
+      "sha256": "b5c482fb91a34e2a2234e58d2ce500912eaf8e5caf9685c4ab8854481e79f822",
+      "size_bytes": 3194,
+      "crc32_hex": "f9179549"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-new-writing-review/self-score.partial.new.json",
+      "sha256": "a078c828a5a02a656c5d8cac4bfb0180d7380406efe67dcf26c8a9a20d16fa7b",
+      "size_bytes": 9340,
+      "crc32_hex": "9cb2bd94"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-new-writing-review/validate_new_partial.py",
+      "sha256": "fddc7fd2d0c24d7ce3d2281e0d134e824d0491f3e319d999c1cd2595452740a9",
+      "size_bytes": 5751,
+      "crc32_hex": "d599a7f0"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-new-writing-review/validation-01.log",
+      "sha256": "68acd01cff6d495b88333bec9f5b12e724cc0e907b034594450c9688bf07a265",
+      "size_bytes": 1211,
+      "crc32_hex": "5168cc8a"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-new-writing-review/validation-01/acceptance.partial.new.json",
+      "sha256": "00dfea729f19c7923d51b93c06abc5e9cb0a5e6acc6dbf567a111d1571146035",
+      "size_bytes": 2931,
+      "crc32_hex": "41923000"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-new-writing-review/validation-01/validation-provenance.json",
+      "sha256": "cb7a0ef6c63268e54a45e307dcb27dd3c0acf5b0e7fb1d98a423fc89daf0200f",
+      "size_bytes": 3662,
+      "crc32_hex": "3616f177"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-package/additions-source-map.json",
+      "sha256": "f51dc678b229100fb9a55c17a831e0f15881b8d093c2931a0f8854d647ad91ae",
+      "size_bytes": 4085,
+      "crc32_hex": "fb902c93"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-package/original-packet-inventory.json",
+      "sha256": "37ef44c25852f2992e88d00f139669ce136f547401efa94accb9756f14519258",
+      "size_bytes": 2938,
+      "crc32_hex": "5d13ff15"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-package/seal-package-final.log",
+      "sha256": "91dfec2880ea137df3c9fcf6ea174c9fcdbd05349c9a5579aa85f270060d89de",
+      "size_bytes": 762,
+      "crc32_hex": "93593a56"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-package/seal-package.log",
+      "sha256": "4f46f129c6d663f99f35adca7f17f72572d5bb94be6272d7183bb0c854b854c9",
+      "size_bytes": 644,
+      "crc32_hex": "1369f81b"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-package/seal_package.py",
+      "sha256": "c853f358a26d402257595661b5ce4ade94e034af7bf5692e45c51c0a1bb4efd6",
+      "size_bytes": 9300,
+      "crc32_hex": "2b22a4c7"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-package/seal_package_final.py",
+      "sha256": "77408d520d6c4fefbbb7e508b2dda516b809fa528ca2ed4961b69eb874f0accd",
+      "size_bytes": 10609,
+      "crc32_hex": "1516b0cb"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-package/voltcrate-review-packet-final.receipt.json",
+      "sha256": "d733e085e6fdbbc52580f65f8478ce22b2cf71e664e993c6364ce18854e0a89f",
+      "size_bytes": 15939,
+      "crc32_hex": "0a928e09"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-package/voltcrate-review-packet.receipt.json",
+      "sha256": "9fb002f1a265fe8d660c06e2a9c12d312bb7574b12d2647711c3c770e2aa63fe",
+      "size_bytes": 14616,
+      "crc32_hex": "0fa5f7af"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-root-observations.json",
+      "sha256": "c300cb0dd37bc0fc244c2a10e2d7876a56809a56e3a8dd0b459d3a0fa62eccd1",
+      "size_bytes": 43257,
+      "crc32_hex": "78ba2fba"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/evidence/voltcrate-root-reinspection-journal.md",
+      "sha256": "da921adad753936246e7b2cd4d663f989a838e53a1998f119a0f016ae7303557",
+      "size_bytes": 19152,
+      "crc32_hex": "438246fd"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/brand_pipeline_audit/voltcrate-packaging-notes.json",
+      "sha256": "341d4afe25990f736a23cc417a670bc39c72e554992e2e7d25f3cf15a2d4d46d",
+      "size_bytes": 15415,
+      "crc32_hex": "25d1693e"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/merge_native_observations.py",
+      "sha256": "31513d6abbe1aa7872268f57d8d6b5b52051b2564d0113496e133d73a6d8c3f5",
+      "size_bytes": 2658,
+      "crc32_hex": "5d1c8ddc"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/publish_recovery_docs.py",
+      "sha256": "2ef188a2bb37af809d2f412baf139db615b0cb606386ddbc8ff769daaae1ce1c",
+      "size_bytes": 28408,
+      "crc32_hex": "3a78999c"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/recover_bind_review.py",
+      "sha256": "3ec149e70ca29cf6de7d076610ce7e707e5cfd62e42610b1a231b5c866711466",
+      "size_bytes": 33323,
+      "crc32_hex": "fd3efc7d"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/recover_playback_packet.py",
+      "sha256": "3756be41ac80062442f363d743e99d7a9539bfc1a4ebf31820f368771f5cc535",
+      "size_bytes": 20321,
+      "crc32_hex": "b35da827"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/recovered-original-handoff/RECOVERY_STATUS.json",
+      "sha256": "0eaef2277af4526c70751defd2a2ce3614d346b04cb051937f28b8a9128e449c",
+      "size_bytes": 2024,
+      "crc32_hex": "694d47aa"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/recovered-original-handoff/REVIEW_SCOPE_AND_HANDOFF.md",
+      "sha256": "ab1c1820063725522496c62c4520192264d432810a73830a8ad804228365d479",
+      "size_bytes": 8822,
+      "crc32_hex": "d44bfd69"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/recovered-original-handoff/northvale/HANDOFF.md",
+      "sha256": "66a47b30f09645249ce64f7bc04fe70ce815e090dacbd933a9288fc39e63c08d",
+      "size_bytes": 5870,
+      "crc32_hex": "57318a00"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/recovered-original-handoff/voltcrate/HANDOFF.md",
+      "sha256": "d42424e15eb381312da2c36306e2196e808323cc603ea5e70c58d320004fa863",
+      "size_bytes": 5883,
+      "crc32_hex": "4b16b43c"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/seal_recovery_supplement.py",
+      "sha256": "67aa75929e2ce41a370a53bf596133a7abe32d2ffd53121e6945978c49dba6fd",
+      "size_bytes": 11793,
+      "crc32_hex": "acebefff"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/helpers/serialize_root_native_notes.py",
+      "sha256": "27c39f513dfd8dd7b5535afabb5e11aa18d80997c95e5f2e22f95d49352b725b",
+      "size_bytes": 9764,
+      "crc32_hex": "2c613abb"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/packet-provenance/northvale/RECOVERY.json",
+      "sha256": "be2b6c1c57ca3dde9064d2ea4cdef54f56a0b341f056e80b4e5e92ed8ace03e7",
+      "size_bytes": 10038,
+      "crc32_hex": "e3726549"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/packet-provenance/northvale/RECOVERY_ADDITIONS.json",
+      "sha256": "f45e37b1e2ab2df4f404d65cd6bdc422df636500e0d8c609db0c5abfa0933dc6",
+      "size_bytes": 5911,
+      "crc32_hex": "db091acc"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/packet-provenance/northvale/RECOVERY_HANDOFF.md",
+      "sha256": "164325d1e2acb0fae58f4a4c635fdebbc0d4729f6cb68b66e9c521efb7bfdeaf",
+      "size_bytes": 10970,
+      "crc32_hex": "d40cee52"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/packet-provenance/northvale/evidence/audio-review.json",
+      "sha256": "460ec7ebdb4e1829ccbde76fa4de5b3e567f3acd77e4a4653845ef505f424aef",
+      "size_bytes": 31686,
+      "crc32_hex": "c52ebb40"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/packet-provenance/voltcrate/RECOVERY.json",
+      "sha256": "de87461a0ffb7e2a0cf2c0cbfd112e46206bb62dc0a69099d3ef0c8925ae6f8b",
+      "size_bytes": 9875,
+      "crc32_hex": "88fcfd29"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/packet-provenance/voltcrate/RECOVERY_ADDITIONS.json",
+      "sha256": "a8618390e3dc0ac55234978fd9e8697952c4c405a8f6769513ec4a335e0ef6b3",
+      "size_bytes": 6345,
+      "crc32_hex": "0af0cc29"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/packet-provenance/voltcrate/RECOVERY_HANDOFF.md",
+      "sha256": "d71306c81ace6d237fe70274ee06391502e4ec09183111bef7950d3b4c42b77d",
+      "size_bytes": 10275,
+      "crc32_hex": "c5373a33"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/packet-provenance/voltcrate/evidence/audio-review.json",
+      "sha256": "fd4fda9f3919ccf052abd118a0ec8413f1bc1fea8ca44585eaf0a61c7849b408",
+      "size_bytes": 31673,
+      "crc32_hex": "8c4bd8c8"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/README.md",
+      "sha256": "0358ce3692dcf1759456645120dddbe9e6008236ab8c44ce7b71a566cd2cfc5a",
+      "size_bytes": 4427,
+      "crc32_hex": "af0a2288"
+    },
+    {
+      "path": "documentary-c2-recovery-evidence/MANIFEST.json",
+      "sha256": "5546568369b5c9493bb003650f1f87b310c049cf7a9df3f1bf3bb6aee918bdb8",
+      "size_bytes": 83196,
+      "crc32_hex": "dc98d473"
+    }
+  ],
+  "testzip_passed": true,
+  "every_member_sha256_size_crc_verified": true,
+  "all_inputs_unchanged_after_readback": true,
+  "private_transfer_receipts_excluded": true,
+  "creative_acceptance": "not_accepted"
+}

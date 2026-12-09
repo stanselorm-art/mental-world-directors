@@ -1,0 +1,68 @@
+{
+  "recorded_at": "2026-12-09T20:57:17.295015+00:00",
+  "status": "passed",
+  "tests_run": 23,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "seconds": 8.013503969999874,
+  "scope": "Technical actual-pixel, saved-LUT, pregrade/provider/renderer regressions; no subjective approval, playback or listening claim. Broader source inventory and legacy gate are recorded separately.",
+  "test_modules": [
+    "test_collage_looks",
+    "test_collage_pregrade"
+  ],
+  "files_before": {
+    "skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": {
+      "sha256": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222",
+      "size_bytes": 28616
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/finishing.py": {
+      "sha256": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989",
+      "size_bytes": 12183
+    },
+    "skills/direct-mental-world-motion/scripts/make_brand_grade.py": {
+      "sha256": "a11d512ffbd2b64ba5974f354500b49b9d3b96bfa249c085fd64d9cf6d479523",
+      "size_bytes": 32700
+    },
+    "skills/direct-mental-world-motion/scripts/image_provider.py": {
+      "sha256": "2bceb3cb2c8bb8299b55e2c507805e3853f7e6a1adcc0d69c76b9c708cf05051",
+      "size_bytes": 58632
+    },
+    "skills/direct-mental-world-motion/tests/test_collage_looks.py": {
+      "sha256": "ea0f60687ab457243c0aa030d80e3f22e2c654929f4abd34850eeeed385e9d53",
+      "size_bytes": 20832
+    },
+    "skills/direct-mental-world-motion/tests/test_collage_pregrade.py": {
+      "sha256": "79141353475e27924e91a35e1ab60e25e3df4e4bdd54a00bdb3e97b52bc36449",
+      "size_bytes": 13389
+    }
+  },
+  "files_after": {
+    "skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": {
+      "sha256": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222",
+      "size_bytes": 28616
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/finishing.py": {
+      "sha256": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989",
+      "size_bytes": 12183
+    },
+    "skills/direct-mental-world-motion/scripts/make_brand_grade.py": {
+      "sha256": "a11d512ffbd2b64ba5974f354500b49b9d3b96bfa249c085fd64d9cf6d479523",
+      "size_bytes": 32700
+    },
+    "skills/direct-mental-world-motion/scripts/image_provider.py": {
+      "sha256": "2bceb3cb2c8bb8299b55e2c507805e3853f7e6a1adcc0d69c76b9c708cf05051",
+      "size_bytes": 58632
+    },
+    "skills/direct-mental-world-motion/tests/test_collage_looks.py": {
+      "sha256": "ea0f60687ab457243c0aa030d80e3f22e2c654929f4abd34850eeeed385e9d53",
+      "size_bytes": 20832
+    },
+    "skills/direct-mental-world-motion/tests/test_collage_pregrade.py": {
+      "sha256": "79141353475e27924e91a35e1ab60e25e3df4e4bdd54a00bdb3e97b52bc36449",
+      "size_bytes": 13389
+    }
+  },
+  "source_unchanged": true,
+  "log_sha256": "0edf3c6141054163afeedce0ea7d9a7de2c83e5fcd1b0d1b9beeb0a47d3e5ff5"
+}

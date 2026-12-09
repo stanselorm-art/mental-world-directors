@@ -1,0 +1,158 @@
+{
+  "schema": "documentary-preserved-partial-revalidation/1",
+  "performed_at_utc": "2026-12-09T18:19:08.630599+00:00",
+  "operation": "Unchanged validate_acceptance function after frozen Git-blob checks",
+  "source_commit": "8f2b674251a1e0c35665c2718a56feaa7f31542c",
+  "verified_contract_sources": [
+    {
+      "path": "examples/documentary-demo/review_acceptance.py",
+      "git_blob": "726120d46702af05dcdbea88957986a8638e7f1d",
+      "sha256": "fe910232b75bcae8276728385dcfd58aebdc699e8e017d4a8f4e8b9ffbbbd2f2",
+      "size_bytes": 30599
+    },
+    {
+      "path": "examples/documentary-demo/export_demo.py",
+      "git_blob": "73e1c596d50b609c97fc286824a6a715093d0827",
+      "sha256": "960f39d748924d5eef83029babe63738477e4e2d8bb144316065685f08f4137a",
+      "size_bytes": 60958
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/documentary_pipeline.py",
+      "git_blob": "00a4d60ac4b0132f0b68d7115e932d56c1117845",
+      "sha256": "9ee074f75df6513d2c5d198ca630f3575fd7d693ff887aa3b1220433d4aa4155",
+      "size_bytes": 60694
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/extract_review_evidence.py",
+      "git_blob": "587a6858a2b5d858519e2b21c38f4e90858576b1",
+      "sha256": "1f6209100b9eb9de4a9ae6818c84d4da21fd94c7afb86d1015d47814850730b0",
+      "size_bytes": 35647
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/media_tools.py",
+      "git_blob": "05c7915341488193396842e172db9c6f053f1e6b",
+      "sha256": "8ec9cf05104e68879ff1a01691a59c9ba1fc8c8d2ad139343e55d83a62b8696a",
+      "size_bytes": 15321
+    }
+  ],
+  "verified_inputs": [
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery/recover_playback_packet.py",
+      "sha256": "3756be41ac80062442f363d743e99d7a9539bfc1a4ebf31820f368771f5cc535",
+      "size_bytes": 20321
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/mental-world-visual-review/tools/run_offline_acceptance.py",
+      "sha256": "9d2afad2a8177445f7f84917057a07604fa8944bd87e93d07e18254224c3c4c2",
+      "size_bytes": 12048
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/northvale-package/original-packet-inventory.json",
+      "sha256": "5d31bac03f6505944f65f4d16766d0f05407b8941fe5cbb49a3eb36b970c9a66",
+      "size_bytes": 3243
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-delivery/northvale-review-packet/packet.json",
+      "sha256": "f2627a92268f91b9a8320976eee84d0525dc739a016f55a32e6c33f1e05a65e4",
+      "size_bytes": 2112
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-delivery/northvale-review-packet/self-score.partial.json",
+      "sha256": "dde8ac8289a2ae79eee8f612d62b63997eada9806daaa383a6313a183bfe2813",
+      "size_bytes": 7940
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-delivery/northvale-review-packet/evidence/audio-review.json",
+      "sha256": "460ec7ebdb4e1829ccbde76fa4de5b3e567f3acd77e4a4653845ef505f424aef",
+      "size_bytes": 31686
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/northvale-new-native-bind-01/final-design-validation.json",
+      "sha256": "739cfcf3c9ab2a6466cf25272808c196653aae3e88bc8bddf9095e49a1daa63d",
+      "size_bytes": 777
+    }
+  ],
+  "wrapper": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/northvale-package/revalidate_preserved_partial.py",
+    "sha256": "fecbf9e8f50d00db72068f8fa2aa4c85348ea1bc9b38779d55165356e650afe0",
+    "size_bytes": 6979
+  },
+  "network_restriction": {
+    "mechanism": "libseccomp native syscall filter",
+    "library": "libseccomp.so.2",
+    "denied_syscalls": [
+      "socket",
+      "socketpair",
+      "connect",
+      "bind",
+      "listen",
+      "accept",
+      "accept4",
+      "sendto",
+      "recvfrom",
+      "sendmsg",
+      "recvmsg",
+      "sendmmsg",
+      "recvmmsg",
+      "getpeername",
+      "getsockname",
+      "setsockopt",
+      "getsockopt",
+      "io_uring_setup",
+      "io_uring_enter",
+      "io_uring_register"
+    ],
+    "unavailable_native_syscalls": [
+      "socketcall"
+    ],
+    "errno": "EPERM",
+    "inherited_by_children": true,
+    "scope": "This process and descendants only; no host configuration is changed."
+  },
+  "network_self_test": {
+    "parent_socket_errno": 1,
+    "child_socket_errno": 1,
+    "external_connection_attempted": false,
+    "optional_executable_probes_denied": 3
+  },
+  "observed_executables": [
+    {
+      "phase": "self_test",
+      "event": "subprocess.Popen",
+      "executable": "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3.12",
+      "allowed": true
+    },
+    {
+      "phase": "self_test",
+      "event": "subprocess.Popen",
+      "executable": "/usr/bin/blender",
+      "allowed": false
+    },
+    {
+      "phase": "self_test",
+      "event": "subprocess.Popen",
+      "executable": "/usr/bin/node",
+      "allowed": false
+    },
+    {
+      "phase": "self_test",
+      "event": "subprocess.Popen",
+      "executable": "/usr/bin/ffprobe",
+      "allowed": false
+    }
+  ],
+  "result": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/northvale-partial-revalidation-01/acceptance.partial.revalidated.json",
+    "sha256": "5451396b2ae9925758eecfd2b4d58ca9d2357c14c912072a46ba0c85de8d6cd3",
+    "size_bytes": 2929
+  },
+  "exit_code": 1,
+  "status": "not_accepted",
+  "preserved_original_decisions": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-delivery/northvale-review-packet/self-score.partial.json",
+    "sha256": "dde8ac8289a2ae79eee8f612d62b63997eada9806daaa383a6313a183bfe2813",
+    "size_bytes": 7940
+  },
+  "starting_packet_files_unchanged": 17,
+  "scope": "New evaluator run of exact recovered original Northvale partial decisions against a fresh recovered-native gate and exact original audio evidence. Original Writing score, reviewer and timestamp remain unchanged. No new creative observation, production, playback or listening."
+}

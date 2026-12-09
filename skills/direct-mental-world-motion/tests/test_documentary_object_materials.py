@@ -13,7 +13,7 @@ import sys
 import unittest
 
 import numpy as np
-from PIL import Image, ImageColor
+from PIL import Image, ImageColor, ImageDraw
 
 
 REPO = Path(__file__).resolve().parents[3]
@@ -36,6 +36,23 @@ def profile(brand="northvale"):
                   for role, key in value["fonts"].items()},
     }
     return value
+
+
+class GeometryStudio(objects.Studio):
+    """Record the actual drawn primitives for attachment/coverage checks."""
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.polygons = []
+        self.strokes = []
+
+    def polygon(self, points, role="paper", **options):
+        self.polygons.append((points, role, options))
+        return super().polygon(points, role, **options)
+
+    def line(self, points, role="paper_ink", **options):
+        self.strokes.append((points, role, options))
+        return super().line(points, role, **options)
 
 
 class DocumentaryObjectMaterialsTests(unittest.TestCase):
@@ -87,6 +104,101 @@ class DocumentaryObjectMaterialsTests(unittest.TestCase):
             pixels = np.asarray(studio.finish())[25:75, 40:120, :3]
             means.append(float(pixels.mean()))
         self.assertGreater(means[0] - means[1], 20)
+
+    def test_rounded_normals_add_vertical_light_roll_without_changing_coverage(self):
+        for brand in ("northvale", "voltcrate"):
+            source = profile(brand)
+            source["textures"]["strength"] = 0
+            images = []
+            for curvature in (.9, (.9, 1.3)):
+                studio = objects.Studio((180, 124), source, 8, cutout=True)
+                studio.ellipse((.15, .1, .85, .9), "secondary_accent", edge=False,
+                               material="metal", curvature=curvature)
+                images.append(np.asarray(studio.finish()))
+            with self.subTest(brand=brand):
+                np.testing.assert_array_equal(images[0][..., 3], images[1][..., 3])
+                # Compare interior bands, away from silhouettes and edge blur.
+                differences = [float(a[28:39, 65:115, :3].mean()
+                                     - a[85:96, 65:115, :3].mean()) for a in images]
+                self.assertGreater(differences[1] - differences[0], 4)
+
+    def test_bridge_cable_ends_touch_the_actual_deck(self):
+        studio = GeometryStudio((300, 207), profile(), 12, cutout=True)
+        studio.route(29, bridge=True)
+        deck = Image.new("L", studio.size)
+        drawing = ImageDraw.Draw(deck)
+        for points, role, options in studio.polygons:
+            # Select the wide structural planes, not the river or pylons.
+            if role == studio.exposed and max(p[0] for p in points) - min(p[0] for p in points) > .6:
+                drawing.polygon([studio.xy(p) for p in points], fill=255)
+        cables = [points for points, role, options in studio.strokes
+                  if role == "secondary_accent"]
+        self.assertEqual(len(cables), 4)
+        for cable in cables:
+            with self.subTest(anchor=cable[-1]):
+                self.assertEqual(deck.getpixel(studio.xy(cable[-1])), 255,
+                                 "A structural cable must terminate on its deck")
+        self.assertEqual(deck.getpixel(studio.xy((.86, .30))), 0,
+                         "The original floating far-right anchor is outside the deck")
+
+    def test_authored_cloth_relief_models_light_without_random_texture_or_alpha_loss(self):
+        for brand in ("northvale", "voltcrate"):
+            source = profile(brand)
+            source["textures"]["strength"] = 0
+            def render(folds=(), seed=8, shadow_opacity=.18):
+                changed = deepcopy(source)
+                changed["component_skin"]["shadow_opacity"] = shadow_opacity
+                studio = objects.Studio((180, 124), changed, seed, cutout=True)
+                studio.polygon([(.1, .1), (.9, .1), (.9, .9), (.1, .9)], "paper",
+                               edge=False, material="cloth", folds=folds)
+                return np.asarray(studio.finish())
+            folds = ((.5, .12, .075, .08),)
+            flat, raised = render(), render(folds)
+            with self.subTest(brand=brand):
+                np.testing.assert_array_equal(flat[..., 3], raised[..., 3])
+                # Across the crease, normals produce a lit ridge and shaded
+                # trough even when every profile texture contribution is zero.
+                flat_row = flat[52:72, 40:140, :3].mean(axis=(0, 2))
+                raised_row = raised[52:72, 40:140, :3].mean(axis=(0, 2))
+                self.assertGreater(float(raised_row.std() - flat_row.std()), 2)
+                np.testing.assert_array_equal(raised, render(folds, seed=93))
+                stronger = render(folds, shadow_opacity=.4)
+                np.testing.assert_array_equal(raised[..., 3], stronger[..., 3])
+                self.assertGreater(float(np.abs(raised[35:90, 40:140, :3].astype(float)
+                                                - stronger[35:90, 40:140, :3]).mean()), .1)
+
+    def test_bicycle_saddle_and_carrier_are_connected_to_the_frame(self):
+        studio = GeometryStudio((300, 207), profile(), 12, cutout=True)
+        studio.bicycle()
+        strokes = Image.new("L", studio.size)
+        drawing = ImageDraw.Draw(strokes)
+        for points, role, options in studio.strokes:
+            drawing.line([studio.xy(p) for p in points], fill=255,
+                         width=max(1, round(options.get("width", 2) * studio.unit)),
+                         joint="curve")
+        # Foremost bike: these are existing authored saddle/rack/frame points.
+        # Flood its painted frame rather than treating proximity as attachment.
+        offset, scale = .02, .87
+        height = .40 + (1 - scale) * .07
+        def point(x, y):
+            return studio.xy((offset + x * scale, height + y * scale))
+        self.assertEqual(strokes.getpixel(point(.32, .09)), 255)
+        ImageDraw.floodfill(strokes, point(.32, .09), 128)
+        self.assertEqual(strokes.getpixel(point(.32, .06)), 128,
+                         "The saddle must join the seat tube")
+        self.assertEqual(strokes.getpixel(point(.11, .17)), 128,
+                         "The carrier must join its stays and frame")
+
+    def test_material_improvements_do_not_depend_on_company_name(self):
+        source = profile("voltcrate")
+        renamed = deepcopy(source)
+        renamed["name"] = "Unrelated company"
+        renamed["brand"]["name"] = "Unrelated company"
+        for kind in ("clock", "people", "bridge", "bicycle"):
+            with self.subTest(kind=kind):
+                a = objects.render_object(kind, source, size=(180, 124), cutout=True)
+                b = objects.render_object(kind, renamed, size=(180, 124), cutout=True)
+                self.assertEqual(a.tobytes(), b.tobytes())
 
     def test_profile_material_and_shadow_parameters_change_real_pixels(self):
         source = profile()

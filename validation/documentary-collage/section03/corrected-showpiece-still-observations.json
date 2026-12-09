@@ -1,0 +1,67 @@
+{
+  "schema": "documentary-collage-mechanical-still-inspection/1",
+  "reviewer": "acceptance_audit",
+  "recorded_at_utc": "2026-12-09T20:22:51.169001+00:00",
+  "scope": "Direct viewing of four overview images displaying six native320x180 synthetic diagnostic frames each. Not a full film, native1080p artistic review, continuous playback or listening. The tool output preceding context recovery was truncated and was not counted; all four images were opened individually afterward.",
+  "records_sha256": "a977866017281a9ab39af1a7c1147377f3cc52082dd3335d2878fc0f57826da8",
+  "historical_diagnostic_directory": "/workspace/scratch/c875cf2889e2/collage-validation/section3-showpieces",
+  "observations": [
+    {
+      "execution": "torn_paper_rip",
+      "viewed_path": "/workspace/scratch/c875cf2889e2/collage-validation/section3-showpieces-v2/torn_paper_rip-overview.png",
+      "viewed_sha256": "ea439a87de819576d70a83eddfdcfb2d97bf7fab38ba63a1dc70f553be5a7888",
+      "displayed_native_frame_ids": [
+        29,
+        30,
+        31,
+        34,
+        40,
+        46
+      ],
+      "literal_observation": "Frames29 and30 visibly match;31 contains the centre jagged split;34 exposes the blue incoming world between real outgoing halves;40 and46 show the cleared incoming composition. The earlier fast EXPO_OUT diagnostic is retained separately."
+    },
+    {
+      "execution": "portal_flythrough",
+      "viewed_path": "/workspace/scratch/c875cf2889e2/collage-validation/section3-showpieces-v2/portal_flythrough-overview.png",
+      "viewed_sha256": "35046c1a956a31984a46f84d4e65f2ce08bae001af27de9149907ad35daeea78",
+      "displayed_native_frame_ids": [
+        22,
+        23,
+        26,
+        29,
+        30,
+        46
+      ],
+      "literal_observation": "The actual circular aperture remains visible at23 and26 while expanding;29 covers the viewport;30 and46 show the same incoming composition identity. These stills establish visible aperture geometry, not motion playback."
+    },
+    {
+      "execution": "silhouette_lens_wipe",
+      "viewed_path": "/workspace/scratch/c875cf2889e2/collage-validation/section3-showpieces-v2/silhouette_lens_wipe-overview.png",
+      "viewed_sha256": "28a6f31f61c3f69caf4b7241a1a906b37dcea18f0bbdcecfadde6e9114ffab76",
+      "displayed_native_frame_ids": [
+        22,
+        25,
+        29,
+        30,
+        37,
+        46
+      ],
+      "literal_observation": "The occluder is outside the viewport at22, enters from the left at25, crosses at29 and completely covers the view at30. It remains visible in the incoming world at37 and46. This is a plain synthetic shape, so no subject-recognition claim is made."
+    },
+    {
+      "execution": "z_rotation_sweep",
+      "viewed_path": "/workspace/scratch/c875cf2889e2/collage-validation/section3-showpieces-v2/z_rotation_sweep-overview.png",
+      "viewed_sha256": "e5d3af431b9e68c5100f515836deb565924f61df63b04ee18e317836423df9ce",
+      "displayed_native_frame_ids": [
+        22,
+        26,
+        29,
+        30,
+        38,
+        46
+      ],
+      "literal_observation": "Actual rectangle/circle pixels visibly rotate and blur at26,29 and30; the incoming blue world has settled by38 and46. No empty image corners are visible in these six selected stills."
+    }
+  ],
+  "new_mechanical_blocker_observed": false
+}

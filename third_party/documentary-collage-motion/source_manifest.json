@@ -1,0 +1,266 @@
+{
+  "schema": "documentary-collage-source-review/1",
+  "repository": "https://github.com/99phx/documentary-collage-motion",
+  "commit": "c2c32f4f26680fad736008cfea066403c24473c7",
+  "review_date": "2026-12-09",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Paul Dantas",
+  "review_scope": "All required source files opened and read before adaptations; original English implementation and guidance.",
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "0bcf897d43559212d099059b3a2fa536644ae4b6c0d3ed0c2974312f54566292",
+      "bytes": 1068,
+      "disposition": "retained_notice",
+      "adapted_files": [
+        "third_party/documentary-collage-motion/LICENSE"
+      ]
+    },
+    {
+      "path": "rules/AGENTS.md",
+      "sha256": "e4bcd39bd8e4e32922faae856a50794a2fde6dc80ee28e87bd53f7043b2d4b88",
+      "bytes": 5170,
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/documentary-grade.md",
+        "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/references/quality-triage.md",
+        "skills/direct-mental-world-motion/scripts/collage_triage.py",
+        "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
+        "skills/direct-mental-world-motion/scripts/quality_triage.py"
+      ]
+    },
+    {
+      "path": "agents/collage-qa-reviewer.md",
+      "sha256": "e67582ef76dde4b5d4e6f39fed89d08db3fea3a70f8189a29278af4b41781b79",
+      "bytes": 3962,
+      "disposition": "reviewed",
+      "adapted_files": []
+    },
+    {
+      "path": "skills/documentary-collage-motion/SKILL.md",
+      "sha256": "0c0d4603ccf9906b074a48230139eb89cdb9bc86d3d3e8df699b0a05c42791da",
+      "bytes": 8942,
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/SKILL.md",
+        "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py"
+      ]
+    },
+    {
+      "path": "skills/documentary-collage-motion/references/01-motion-and-easing.md",
+      "sha256": "6d79b4a987f26b40fc4adb13b80a7e214a4e74fe62fd117e6398cad7501fdc36",
+      "bytes": 9025,
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/documentary-grade.md",
+        "skills/direct-mental-world-motion/references/finishing-and-delivery.md",
+        "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
+        "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
+        "skills/direct-mental-world-motion/scripts/compositor/components.py",
+        "skills/direct-mental-world-motion/scripts/compositor/easing.py",
+        "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
+        "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py"
+      ]
+    },
+    {
+      "path": "skills/documentary-collage-motion/references/02-colors-and-looks.md",
+      "sha256": "fa6caf70081f71b09c10e89f3f77361c810b5c28ab0924e1074abdf4f01d6503",
+      "bytes": 8709,
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/design-mental-world-flyers/scripts/make_thumbnail.py",
+        "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/documentary-grade.md",
+        "skills/direct-mental-world-motion/references/finishing-and-delivery.md",
+        "skills/direct-mental-world-motion/schemas/documentary-look-profile.schema.json",
+        "skills/direct-mental-world-motion/scripts/build_look_profile.py",
+        "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
+        "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_looks.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
+        "skills/direct-mental-world-motion/scripts/compositor/components.py",
+        "skills/direct-mental-world-motion/scripts/compositor/finishing.py",
+        "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+        "skills/direct-mental-world-motion/scripts/image_provider.py",
+        "skills/direct-mental-world-motion/scripts/look_profile.py",
+        "skills/direct-mental-world-motion/scripts/make_brand_grade.py",
+        "skills/direct-mental-world-motion/scripts/render_brand_board.py",
+        "skills/direct-mental-world-motion/scripts/validate_look_profile.py"
+      ]
+    },
+    {
+      "path": "skills/documentary-collage-motion/references/03-transitions-catalog.md",
+      "sha256": "8a39331fddfa58c8a8a43039715092e11ab241044e3879a81f538708a08a3517",
+      "bytes": 9286,
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/shot-uniqueness-and-continuity.md",
+        "skills/direct-mental-world-motion/references/transition-grammar.md",
+        "skills/direct-mental-world-motion/schemas/mental-world-shot-design.schema.json",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/compositor/transfers.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+        "skills/direct-mental-world-motion/scripts/validate_shot_design.py"
+      ]
+    },
+    {
+      "path": "skills/documentary-collage-motion/references/04-cutout-and-rotoscoping.md",
+      "sha256": "14485fe6ef8c538fd80af8e50ba72f8ad17ecdd20dff160f5f345180689dcd0a",
+      "bytes": 7853,
+      "disposition": "reviewed",
+      "adapted_files": []
+    },
+    {
+      "path": "skills/documentary-collage-motion/references/05-typography-and-modules.md",
+      "sha256": "dbc2e22eae300342eb3ca966e6092bcf1cc3fdedc3d04636ec4b5d8db8582b86",
+      "bytes": 7502,
+      "disposition": "reviewed",
+      "adapted_files": []
+    },
+    {
+      "path": "skills/documentary-collage-motion/references/06-assets-and-prompts.md",
+      "sha256": "f87a4dfcd880c0971cd5fad5aedf4e470db83788859958a2e358465fb9e73c8d",
+      "bytes": 7354,
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/scripts/image_provider.py",
+        "skills/direct-mental-world-motion/references/image-sourcing-adapters.md",
+        "skills/direct-mental-world-motion/references/shooting-cutout-photos.md"
+      ]
+    },
+    {
+      "path": "skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md",
+      "sha256": "cf19c7fd702bb0e452a2ab8854235289f60f963215952612234750b6b113ceb9",
+      "bytes": 13467,
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/documentary-grade.md",
+        "skills/direct-mental-world-motion/references/finishing-and-delivery.md",
+        "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
+        "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
+        "skills/direct-mental-world-motion/scripts/compositor/components.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py"
+      ]
+    },
+    {
+      "path": "skills/documentary-collage-motion/references/08-creative-remix-engine.md",
+      "sha256": "7a8f31cb17a69a43ad51c93af8687b8a9b97ba6ed2a374439f327c18f0c782da",
+      "bytes": 11613,
+      "disposition": "reviewed",
+      "adapted_files": []
+    },
+    {
+      "path": "skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md",
+      "sha256": "50d65850e924af033b80f5f5af8a3e90c98fc7a74d4ee820cb95ec29563ece0c",
+      "bytes": 7573,
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/documentary-grade.md",
+        "skills/direct-mental-world-motion/references/finishing-and-delivery.md",
+        "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/references/quality-triage.md",
+        "skills/direct-mental-world-motion/references/shot-uniqueness-and-continuity.md",
+        "skills/direct-mental-world-motion/references/transition-grammar.md",
+        "skills/direct-mental-world-motion/schemas/mental-world-shot-design.schema.json",
+        "skills/direct-mental-world-motion/scripts/collage_triage.py",
+        "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
+        "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
+        "skills/direct-mental-world-motion/scripts/compositor/components.py",
+        "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/compositor/transfers.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+        "skills/direct-mental-world-motion/scripts/quality_triage.py",
+        "skills/direct-mental-world-motion/scripts/validate_shot_design.py"
+      ]
+    },
+    {
+      "path": "skills/documentary-collage-motion/scripts/archive_fetcher.py",
+      "sha256": "b3ad78e7fb852032e287f4eca984fb854dce5a19c794a781504a3a2bf0268d04",
+      "bytes": 10669,
+      "disposition": "excluded",
+      "adapted_files": []
+    },
+    {
+      "path": "skills/documentary-collage-motion/scripts/audit_motion.py",
+      "sha256": "049cdfe9da7627a2e362aa5d6549d6aa85d24b8d6fb7a176636ddd852d66c4a2",
+      "bytes": 9533,
+      "disposition": "reviewed",
+      "adapted_files": []
+    },
+    {
+      "path": "skills/documentary-collage-motion/scripts/roto_studio.py",
+      "sha256": "8d298ed446a5d6c271e879b3b0799e21a45ee52679f899755c85c40e70b2340f",
+      "bytes": 14750,
+      "disposition": "reviewed",
+      "adapted_files": []
+    },
+    {
+      "path": "skills/documentary-collage-motion/scripts/setup_env.sh",
+      "sha256": "8848116fbcfa0c696f25a06719c8136d80732a4dc248833bca59b4bdf90ed318",
+      "bytes": 1190,
+      "disposition": "excluded",
+      "adapted_files": []
+    },
+    {
+      "path": "skills/documentary-collage-motion/scripts/style_grade.py",
+      "sha256": "da0aecbcecf01c776fc7f9f108ebc14e77d73589534cb4a9b5f3b6fc14fcf62f",
+      "bytes": 8839,
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/design-mental-world-flyers/scripts/make_thumbnail.py",
+        "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/documentary-grade.md",
+        "skills/direct-mental-world-motion/references/finishing-and-delivery.md",
+        "skills/direct-mental-world-motion/schemas/documentary-look-profile.schema.json",
+        "skills/direct-mental-world-motion/scripts/build_look_profile.py",
+        "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
+        "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_looks.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
+        "skills/direct-mental-world-motion/scripts/compositor/components.py",
+        "skills/direct-mental-world-motion/scripts/compositor/finishing.py",
+        "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+        "skills/direct-mental-world-motion/scripts/image_provider.py",
+        "skills/direct-mental-world-motion/scripts/look_profile.py",
+        "skills/direct-mental-world-motion/scripts/make_brand_grade.py",
+        "skills/direct-mental-world-motion/scripts/render_brand_board.py",
+        "skills/direct-mental-world-motion/scripts/validate_look_profile.py"
+      ]
+    },
+    {
+      "path": "skills/documentary-collage-motion/scripts/synth_foley.py",
+      "sha256": "2c83f60bf5f35cc322d1fe1bfec872de16bb586569acd35b885a9b23c7f5d665",
+      "bytes": 7780,
+      "disposition": "reviewed",
+      "adapted_files": []
+    },
+    {
+      "path": "skills/documentary-collage-motion/scripts/tactile_studio.py",
+      "sha256": "003921027feb5e9e45d7c7dc4b9957cd38c61c86a35fbb0925b5072ee6aad324",
+      "bytes": 9764,
+      "disposition": "reviewed",
+      "adapted_files": []
+    }
+  ]
+}

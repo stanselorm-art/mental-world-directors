@@ -1,0 +1,10 @@
+test_documentation_fixtures_tests_and_binary_files_have_no_blanket_exception (test_no_connectors.NoConnectorPolicyTests.test_documentation_fixtures_tests_and_binary_files_have_no_blanket_exception) ... ok
+test_each_required_literal_and_endpoint_family_is_detected (test_no_connectors.NoConnectorPolicyTests.test_each_required_literal_and_endpoint_family_is_detected) ... ok
+test_every_publication_file_obeys_the_exact_content_policy (test_no_connectors.NoConnectorPolicyTests.test_every_publication_file_obeys_the_exact_content_policy) ... ok
+test_only_the_root_notes_and_actual_policy_section_are_exempt (test_no_connectors.NoConnectorPolicyTests.test_only_the_root_notes_and_actual_policy_section_are_exempt) ... ok
+test_quoted_headings_and_duplicate_sections_do_not_expand_exemptions (test_no_connectors.NoConnectorPolicyTests.test_quoted_headings_and_duplicate_sections_do_not_expand_exemptions) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 40.543s
+
+OK

@@ -1,0 +1,27 @@
+{
+  "schema": "documentary-c2-brand-board-publication/1",
+  "boards": [
+    {
+      "brand": "northvale",
+      "current_production_artifact": "production/northvale/pipeline-work/brand_look/9f183c7df26ba9ec8859/attempt-guetd4qy/direction/brand_board.png",
+      "sha256": "e57d9c1dd5d07816d54a65060aeb501cec36390eb86d810558746522c481ea18",
+      "size_bytes": 3287973,
+      "published": "examples/documentary-demo/acceptance-followup/c2-8f2b674/northvale/brand_board.png",
+      "git_blob": "c0444e5e985123ef21ed8d640d6c698c7e7dc6fb",
+      "already_in_source_commit_at": "examples/documentary-demo/acceptance-followup/main-7a5a4ff/northvale/brand_board.png",
+      "byte_identical_to_existing_board": true,
+      "scope": "Regenerated current-run brand board, actually inspected separately. The unchanged brand kit and board content produce the same bytes as the earlier board; no final-film score or earlier movie acceptance is reused."
+    },
+    {
+      "brand": "voltcrate",
+      "current_production_artifact": "production/voltcrate/pipeline-work/brand_look/a9fb0ff10358681d768f/attempt-0czxdk92/direction/brand_board.png",
+      "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+      "size_bytes": 4374088,
+      "published": "examples/documentary-demo/acceptance-followup/c2-8f2b674/voltcrate/brand_board.png",
+      "git_blob": "22319be33ebaaf54a6f27c7ac0aaac6c2e00b0ad",
+      "already_in_source_commit_at": "examples/documentary-demo/acceptance-followup/main-7a5a4ff/voltcrate/brand_board.png",
+      "byte_identical_to_existing_board": true,
+      "scope": "Regenerated current-run brand board, actually inspected separately. The unchanged brand kit and board content produce the same bytes as the earlier board; no final-film score or earlier movie acceptance is reused."
+    }
+  ]
+}

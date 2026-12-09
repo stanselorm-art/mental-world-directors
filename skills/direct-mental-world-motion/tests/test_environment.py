@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 import subprocess
 import tempfile
+import sys
 from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
@@ -38,7 +39,8 @@ class EnvironmentTests(unittest.TestCase):
         tools, modules, remotion = capabilities()
         tier, caps, _ = detector.select_tier(tools, modules, remotion)
         self.assertEqual(tier, "B")
-        self.assertFalse(caps["brand_engine_recalculation"])
+        self.assertTrue(caps["brand_engine_recalculation"])
+        self.assertTrue(caps["python_brand_engine"])
         self.assertTrue(caps["pcm_wav_probe"])
 
     def test_node_alone_does_not_promote_tier(self):
@@ -185,7 +187,47 @@ class EnvironmentTests(unittest.TestCase):
         node_call = [call for call in resolve.call_args_list if call.args[0] == "node"][0]
         self.assertEqual(node_call.args[1], "/native/node")
         self.assertNotIn("NODE_PATH", node_call.kwargs["environ"])
-        self.assertTrue(any("recalculation" in item for item in result["warnings"]))
+        self.assertFalse(any("recalculation is unavailable" in item for item in result["warnings"]))
+        self.assertTrue(result["brand_engine"]["available"])
+
+    def test_invalid_python_sources_and_absent_node_do_not_claim_brand_resolution(self):
+        tools, modules, remotion = capabilities()
+        tier, caps, _ = detector.select_tier(
+            tools, modules, remotion,
+            brand_engine={"available": False, "error": "source mismatch"})
+        self.assertEqual(tier, "B")
+        self.assertFalse(caps["python_brand_engine"])
+        self.assertFalse(caps["brand_engine_recalculation"])
+
+    def test_image_capabilities_are_explicit_and_never_guessed_from_a_tool_name(self):
+        self.assertEqual([row["id"] for row in detector.detect_providers()["providers"]], ["procedural"])
+        supplied = {"schema": "documentary-image-capabilities/1", "providers": [
+            {"id": "host-stills", "kind": "host", "name": "Observed built-in image tool",
+             "available": True, "observed_in_session": True, "evidence": "Current session tool declaration",
+             "mode": "handoff", "paid": False}]}
+        report = detector.detect_providers(supplied)
+        self.assertTrue(report["providers"][0]["available"])
+        supplied["providers"][0]["observed_in_session"] = False
+        self.assertFalse(detector.detect_providers(supplied)["providers"][0]["available"])
+
+    def test_optional_accelerators_only_discover_modules_without_importing_them(self):
+        with patch.object(detector, "run_probe", return_value=probe_result(json.dumps({"scipy": True}))) as probe:
+            report = detector.optional_accelerators()
+        self.assertTrue(report["scipy"]["installed"])
+        self.assertFalse(report["rembg"]["installed"])
+        self.assertTrue(all(not row["required"] and not row["runtime_verified"] for row in report.values()))
+        code = probe.call_args.args[1][1]
+        self.assertIn("find_spec", code)
+        self.assertNotIn("import_module", code)
+        self.assertNotIn("new_session", code)
+
+    def test_provider_preflight_imports_with_no_site_packages(self):
+        code = ("import sys; sys.path.insert(0," + repr(str(MODULE.parent)) + "); "
+                "import detect_environment as d; "
+                "assert d.detect_providers()['providers'][-1]['available'] is True; "
+                "assert 'PIL' not in sys.modules and 'numpy' not in sys.modules")
+        process = subprocess.run([sys.executable, "-S", "-c", code], capture_output=True, text=True, timeout=15)
+        self.assertEqual(process.returncode, 0, process.stderr)
 
     def test_invalid_explicit_tool_path_is_reported_as_json_error(self):
         with tempfile.TemporaryDirectory() as directory:

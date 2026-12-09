@@ -1,0 +1,16 @@
+test_actual_subtitles_balance_without_changing_copy_font_or_spacing (test_documentary_packaging.DocumentaryPackagingTests.test_actual_subtitles_balance_without_changing_copy_font_or_spacing) ... ok
+test_all_six_real_previews_pass_independent_pixel_and_glyph_checks (test_documentary_packaging.DocumentaryPackagingTests.test_all_six_real_previews_pass_independent_pixel_and_glyph_checks) ... ok
+test_deliberate_line_breaks_are_preserved_and_impossible_reflow_is_refused (test_documentary_packaging.DocumentaryPackagingTests.test_deliberate_line_breaks_are_preserved_and_impossible_reflow_is_refused) ... ok
+test_exact_editable_flyers_pass_source_fonts_and_real_pixel_contrast (test_documentary_packaging.DocumentaryPackagingTests.test_exact_editable_flyers_pass_source_fonts_and_real_pixel_contrast) ... ok
+test_existing_outputs_and_sources_are_preserved (test_documentary_packaging.DocumentaryPackagingTests.test_existing_outputs_and_sources_are_preserved) ... ok
+test_packaged_sources_reproduce_identical_pixels_after_relocation (test_documentary_packaging.DocumentaryPackagingTests.test_packaged_sources_reproduce_identical_pixels_after_relocation) ... ok
+test_person_requires_bound_authorized_source_and_paths_stay_local (test_documentary_packaging.DocumentaryPackagingTests.test_person_requires_bound_authorized_source_and_paths_stay_local) ... ok
+test_profile_font_logo_notices_and_original_hero_are_byte_identical (test_documentary_packaging.DocumentaryPackagingTests.test_profile_font_logo_notices_and_original_hero_are_byte_identical) ... ok
+test_the_two_profiles_change_actual_pixels_and_exact_font_assets (test_documentary_packaging.DocumentaryPackagingTests.test_the_two_profiles_change_actual_pixels_and_exact_font_assets) ... ok
+test_three_propositions_have_different_geometry_and_recommended_aliases (test_documentary_packaging.DocumentaryPackagingTests.test_three_propositions_have_different_geometry_and_recommended_aliases) ... ok
+test_wrong_hero_hash_repeated_proposition_and_excess_copy_are_refused (test_documentary_packaging.DocumentaryPackagingTests.test_wrong_hero_hash_repeated_proposition_and_excess_copy_are_refused) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 95.796s
+
+OK

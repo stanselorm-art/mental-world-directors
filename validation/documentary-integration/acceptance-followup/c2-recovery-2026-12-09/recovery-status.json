@@ -1,0 +1,225 @@
+{
+  "schema": "documentary-c2-recovery-release/1",
+  "published_at_utc": "2026-12-09T18:23:27.765022+00:00",
+  "production_source_commit": "8f2b674251a1e0c35665c2718a56feaa7f31542c",
+  "runtime_commit": "2b601fd7062489da21955ecac2af4722a17fcec7",
+  "scope": "Task A recovery, complete new selected-native review, preserved audio evidence, root-test closure and portable review delivery. No new render, full playback/listening or final creative acceptance.",
+  "brands": {
+    "northvale": {
+      "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+      "selected_native_frames_actually_inspected": 689,
+      "shot_reviews": 50,
+      "complete_boundary_windows": 49,
+      "native_gate": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/final-design-validation.new.json",
+        "sha256": "739cfcf3c9ab2a6466cf25272808c196653aae3e88bc8bddf9095e49a1daa63d",
+        "size_bytes": 777
+      },
+      "native_observations": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/native-review.new.json",
+        "sha256": "053dcd1e54d24f135d34a6aac66460b66655b147ea4a57f7d2c5e8a969c34200",
+        "size_bytes": 107779
+      },
+      "native_gate_status": "valid",
+      "visual_quality": "not_certified",
+      "source_records_verified": 212,
+      "external_sources_verified": 77,
+      "excluded_render_sequence_cache_files": 1732,
+      "excluded_cache_bytes_restored_or_verified": false,
+      "original_state_unchanged": true,
+      "producer_resume_claimed": false,
+      "index_trust": {
+        "immutable_saved_version": {
+          "file_id": "file_0000000042d481f596f31ca2862d92c6",
+          "library_file_id": "libfile_fde3_f-d5a8a998d27c81919b5fc4bd3efeec20_fab16917a1e881918218253bdf7fb8cf",
+          "current_version_number": 0,
+          "size_bytes": 343070
+        },
+        "sha256_first_computed_after_recovery": true,
+        "historical_index_sha256_claimed": false,
+        "anchors": {
+          "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/recovery-anchors.json",
+          "sha256": "b5251b5f6a4e75ac5eebb41e17e1d7370f30055e41b90eb7b0155d900d35f445",
+          "size_bytes": 2165
+        },
+        "independently_retained_sha256": {
+          "movie": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+          "editable_zip": "da826dff0815a7d70a5f649f9b8054cbf7f9eafd85fe5b4f9347978aed5d962a",
+          "state": "6dda976a0b0344bc688a9e3e8a3926b6222706e6c2045c56579ef4708a454a7b",
+          "native_index": "c74797857d9c23f3cd3b863f95c490cf3e83c7b2d9da9af0fc5793af009a2458",
+          "ledger": "9496603bb63a9db981d471f4182833d9c04be9df74467804909aa53682488995",
+          "packet": "f2627a92268f91b9a8320976eee84d0525dc739a016f55a32e6c33f1e05a65e4"
+        }
+      },
+      "audio_report": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/audio-review.original.json",
+        "sha256": "460ec7ebdb4e1829ccbde76fa4de5b3e567f3acd77e4a4653845ef505f424aef",
+        "size_bytes": 31686
+      },
+      "audio_measurements": {
+        "integrated_lufs": -14.0,
+        "true_peak_dbtp": -2.7,
+        "loudness_range_lu": 1.4
+      },
+      "audio_report_recovered_byte_exact": true,
+      "audio_measurements_rerun_during_recovery": false,
+      "acceptance_status": "not_accepted",
+      "writing_score": 4,
+      "other_eight_categories": "unverified",
+      "continuous_normal_speed_playback": "unverified",
+      "audible_listening": "unverified",
+      "all_1225_visual_pair_comparisons_claimed": false
+    },
+    "voltcrate": {
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "selected_native_frames_actually_inspected": 444,
+      "shot_reviews": 50,
+      "complete_boundary_windows": 49,
+      "native_gate": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/final-design-validation.new.json",
+        "sha256": "927cfe72151cffc5ed63cc978fe3b1097f08fceeea0beea572cf02d8aab166e3",
+        "size_bytes": 777
+      },
+      "native_observations": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/native-review.new.json",
+        "sha256": "ef4216f194a1192ee8b26521bab2d18a7d5e55a8a8af3678297cfd414a623b1d",
+        "size_bytes": 85706
+      },
+      "native_gate_status": "valid",
+      "visual_quality": "not_certified",
+      "source_records_verified": 212,
+      "external_sources_verified": 77,
+      "excluded_render_sequence_cache_files": 1732,
+      "excluded_cache_bytes_restored_or_verified": false,
+      "original_state_unchanged": true,
+      "producer_resume_claimed": false,
+      "index_trust": {
+        "immutable_saved_version": {
+          "file_id": "file_00000000ac0c81f5ab9b1de027f28775",
+          "library_file_id": "libfile_fde3_f-e89b3972149c81918a227a444363b9cd_fab16917a1e881918218253bdf7fb8cf",
+          "current_version_number": 0,
+          "size_bytes": 272758
+        },
+        "sha256_first_computed_after_recovery": true,
+        "historical_index_sha256_claimed": false,
+        "anchors": {
+          "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/recovery-anchors.json",
+          "sha256": "b5251b5f6a4e75ac5eebb41e17e1d7370f30055e41b90eb7b0155d900d35f445",
+          "size_bytes": 2165
+        },
+        "independently_retained_sha256": {
+          "movie": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+          "editable_zip": "9e9d5a82ada622b41c7c631d4a931f85ccb15491f0bf8c82fe0c09f4be2bd8f4",
+          "state": "6b511f394957792eee123d3167cffcfe613549300ab50c798d1193ce1375a714",
+          "native_index": "961586253374fbac669503f761a1b1ca33021f19faea2129cd91f9df93d3609e",
+          "ledger": "a487b472e88a7d3a242b7b367307ce39567fa778ccbb5ab5c10418355d9a05bd",
+          "packet": "d50cd789f154a2f952f51294cc7a6ab0eb7b97b1f974b97c3c11f1915991db3d"
+        }
+      },
+      "audio_report": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/audio-review.original.json",
+        "sha256": "fd4fda9f3919ccf052abd118a0ec8413f1bc1fea8ca44585eaf0a61c7849b408",
+        "size_bytes": 31673
+      },
+      "audio_measurements": {
+        "integrated_lufs": -14.0,
+        "true_peak_dbtp": -2.8,
+        "loudness_range_lu": 1.4
+      },
+      "audio_report_recovered_byte_exact": true,
+      "audio_measurements_rerun_during_recovery": false,
+      "acceptance_status": "not_accepted",
+      "writing_score": 4,
+      "other_eight_categories": "unverified",
+      "continuous_normal_speed_playback": "unverified",
+      "audible_listening": "unverified",
+      "all_1225_visual_pair_comparisons_claimed": false
+    }
+  },
+  "runtime_test_source_records_rechecked_unchanged": 88,
+  "root_tests": {
+    "passed": 44,
+    "failed": 0,
+    "errors": 0,
+    "skipped": 0,
+    "receipt": {
+      "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/root-tests/results.json",
+      "sha256": "e7ef489476d88fa13a30abaf1db8a5827e2eeac22ed7227f40893121a7c40aab",
+      "size_bytes": 15363
+    },
+    "source_identity": "65926a4 plus the explicitly recorded one-word documentation repair; no runtime/test/guard change."
+  },
+  "original_archives_restored_and_verified": 17,
+  "historical_files_not_recovered": [
+    "Original detailed native observations/reviewed ledgers for both brands",
+    "Original Voltcrate partial rubric",
+    "Original Northvale packaging notes",
+    "Original partial-acceptance output JSONs",
+    "Full original technical-audit JSON"
+  ],
+  "replacements_explicitly_new": [
+    "Actual selected-native observations and bound ledgers for both brands",
+    "Voltcrate Writing-only partial rubric",
+    "Current partial-acceptance evaluation outputs"
+  ],
+  "originals_recovered_byte_exact": [
+    "Both movies and exported original members",
+    "Both packet manifests",
+    "Both historical native gates",
+    "Both independent audio reports",
+    "Northvale original partial rubric",
+    "Voltcrate original packaging notes",
+    "Original technical-audit summary/code and historical handoff documents"
+  ],
+  "regenerated_without_historical_standalone_hash": [
+    "review.html",
+    "review-decisions.unverified.json",
+    "README.txt"
+  ],
+  "new_delivery": [
+    {
+      "brand": "northvale",
+      "file": "northvale-review-packet-final.zip",
+      "size_bytes": 87469729,
+      "sha256": "4f69e2eb30213da51bfcd898c3e59f0c2c392599df49f7909584a215a370ffcb",
+      "library_file_id": "libfile_fde3_f-756c5cff77c48191b0755cf82bf2c7da_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-756c5cff77c48191b0755cf82bf2c7da_fab16917a1e881918218253bdf7fb8cf&account_id=personal",
+      "archive_members": 30,
+      "verification": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/northvale/packet-zip-verification.json",
+        "sha256": "3411a655c3d8e41c6b35991dbd94f4cd18a6616d4fb9efd19e5c086b8535adf1",
+        "size_bytes": 14600
+      }
+    },
+    {
+      "brand": "voltcrate",
+      "file": "voltcrate-review-packet-final.zip",
+      "size_bytes": 205895969,
+      "sha256": "eddadc093fb8375c7dc2ab396a66b00b43f8c54b22d8417352008b6666bbfa21",
+      "library_file_id": "libfile_fde3_f-aa0c204c905481918f9788ac08413751_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-aa0c204c905481918f9788ac08413751_fab16917a1e881918218253bdf7fb8cf&account_id=personal",
+      "archive_members": 30,
+      "verification": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/voltcrate/packet-zip-verification.json",
+        "sha256": "d733e085e6fdbbc52580f65f8478ce22b2cf71e664e993c6364ce18854e0a89f",
+        "size_bytes": 15939
+      }
+    },
+    {
+      "brand": "shared",
+      "file": "documentary-c2-recovery-evidence.zip",
+      "size_bytes": 12636266,
+      "sha256": "cf7e22a9a518451afb2ea91cff5930d049831a76cd0caccc4c7bfc60d7d3c3a5",
+      "library_file_id": "libfile_fde3_f-74ed8d2ee2ec8191a61a3e0771cb7c7d_fab16917a1e881918218253bdf7fb8cf",
+      "url": "https://chatgpt.com/library?file_id=libfile_fde3_f-74ed8d2ee2ec8191a61a3e0771cb7c7d_fab16917a1e881918218253bdf7fb8cf&account_id=personal",
+      "archive_members": 222,
+      "verification": {
+        "path": "validation/documentary-integration/acceptance-followup/c2-recovery-2026-12-09/supplement-zip-verification.json",
+        "sha256": "1341ab209a7b8b675fd1ee091da933b74935015e210968ae740d670d809d3afd",
+        "size_bytes": 59756
+      }
+    }
+  ],
+  "main_modified": false,
+  "pr_merged": false
+}

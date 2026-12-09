@@ -1,5 +1,71 @@
 # Source notes
 
+## Documentary collage source review — 2026-12-09
+
+The source [99phx/documentary-collage-motion](https://github.com/99phx/documentary-collage-motion/tree/c2c32f4f26680fad736008cfea066403c24473c7) was opened through GitHub and read at commit `c2c32f4f26680fad736008cfea066403c24473c7`, matching the brief's `c2c32f4` pin. Its root licence remains **MIT**, copyright **2026 Paul Dantas**. The exact notice is retained at [third_party/documentary-collage-motion/LICENSE](third_party/documentary-collage-motion/LICENSE). The licence covers the source contribution, not every example image or linked reference film.
+
+The [source manifest](third_party/documentary-collage-motion/source_manifest.json) records the SHA-256 and size of all twenty inspected files: the licence, `rules/AGENTS.md`, `agents/collage-qa-reviewer.md`, the nested `skills/documentary-collage-motion/SKILL.md`, all nine numbered references and all seven scripts. The scripts were inspected as text before adaptation; the upstream installer and downloader were not executed. Source-specific headers identify adaptations. English guidance is newly authored for this repository's contracts, not a pasted translation of the Portuguese material.
+
+Section 1 adapts the planning and cutout prompt principles in `references/06-assets-and-prompts.md` into the image-provider interface, complete resumable image plans, explicit host-tool handoffs, per-image rights records and original English sourcing/capture guidance. Built-in still-image creation and rights-checked web sourcing are authoring capabilities supplied by the host; the Python renderer does not pretend to call those tools itself. Provider failures preserve the planned shots and record licensed or procedural substitutions. Original source bytes remain separate from local derivatives.
+
+Section 2 adapts `references/01-motion-and-easing.md`,
+`references/09-v2-physical-craft-and-seams.md`, the source skill and directing
+rules into seven deterministic physical entrances, six named easing curves,
+registered paper joints, projective image-plane motion, real mask/path/sheet
+changes and a source-bound motion/layout review. The implementation uses this
+repository's native frame clock, exposure sampling, profile binding and local
+RGBA-to-HTML export. It does not copy a JavaScript animation runtime. Brand
+archetypes weight mechanisms; the active look profile supplies their personality.
+The source's four-plane speed example is resolved into compliant camera
+parallax plus a separately authored foreground crossing. New FFmpeg/NumPy
+diagnostics inspect every frame in each shot's final 40 percent, distinguish
+fine grain from structural movement, and preserve the difference between a
+machine warning and an actual artistic verdict. The source manifest maps each
+adapted upstream file to its local implementation and original English guide.
+
+Section 3 adapts `references/03-transitions-catalog.md` and the seam/physical
+handoff guidance in `references/09-v2-physical-craft-and-seams.md`. The four
+showpieces and thirteen secondary executions remain mapped to the existing six
+transition meanings. Actual delivered-frame snapshots, projected aperture
+geometry, incoming-owned alpha coverage, calculated rotation coverage and
+registered object transfers replace source-specific animation dependencies.
+The source's inconsistent portal scale example is not copied; the effective
+incoming transform is calculated from the real scene. Fixed six-frame montage
+swaps and accelerating 0.38–0.22-second swaps are recorded as distinct
+schedules. The source's example videos are not copied or used as cloning
+targets. New English guidance and source headers identify these adaptations.
+
+The demo ledger's derivative-unit repair is original local code: new boundary
+states convert per-frame measurements to per-second velocity, scale rate and
+angular velocity using the actual frame rate. Previously published C2 render
+and inspection records remain historical evidence and are not rewritten to
+claim they were produced by this corrected planner.
+
+Section 4 adapts `references/02-colors-and-looks.md`, the physical-state lessons
+in reference 09 and `scripts/style_grade.py` into optional brand-derived material
+presets and a rational delivery cadence. Source calibration is retained as
+starting intent, with explicit conversions and fixed-craft clamps. The original
+fixed palettes, unchecked RGB warming, OpenCV dependency and frame-loop state
+are not copied. The new grade checks the actual quantized pre-grade followed by
+the numeric and parsed-LUT master routes. Chapter looks retain separate verified
+grade artifacts and bind to real scene boundaries.
+
+Cadence retains the completely finished picture, including grain; authored
+structural updates keep the exact blank breath, portal takeover and three
+halftone states. Their finite exceptions are recorded instead of presenting an
+inaccurate constant effective picture rate. Thumbnail and flyer materials use
+the same profile, with palette-role selection preserving their authored reading
+contrast. CRT-treated packaging adds an editable underprint in the profile's
+background colour beneath actual glyphs; its radius derives from profile
+line width and optics. It preserves the original glyph masks and contrast
+thresholds while the complete shared finish still runs once. These are original
+Python/Pillow/NumPy adaptations, not the source's
+host-specific rendering system. The source manifest identifies their local files.
+
+`scripts/archive_fetcher.py` is excluded: an archive URL or collection label cannot establish individual public-domain rights, and its retrieval assumptions do not meet this project's evidence requirements. `scripts/setup_env.sh` is excluded: no installer, account provisioning, model acquisition or new production dependency is adopted. Source references to hosted video/voice/music services, fixed palettes, fixed BPM, creator imitation, automatic vertical framing and beat-derived shot counts are also excluded. The existing style modes, approved shot formula, three layers, six transition meanings, brand profile and review gates retain precedence.
+
+Only this inspected source revision is used for the collage integration. The historical Documentary Grade source adoptions and their preserved notices remain recorded below; this addition does not replace their licensing or claim a new audit of different upstream revisions.
+
 ## Package scope
 
 This repository publishes the Mental World Motion Director and Mental World Flyer Director skill packages. It includes their instructions, supporting references, brand catalogues, helper scripts, tests, agent metadata and SVG icons.
@@ -262,3 +328,41 @@ are explicitly procedural approximations rather than sampled performances.
 The demo uses the already inventoried CC0 effects plus original procedural
 fallbacks; each selected event retains the source and notice hashes. No extra
 third-party source package or asset was copied for these additions.
+
+## C visual-defect repairs
+
+The repaired miniature supports, clock relief, clothing folds, contact shadows,
+fifty explicit scene arrangements and story-led camera curve are original
+changes to this project's procedural artwork and direction. Their colours,
+fonts, materials, finishing and movement personality still come from the
+validated look profile. The camera sound map follows the actual changing
+camera intervals and leaves deliberately held intervals without a camera cue.
+
+The registered material-ownership seam, measured exposure guard and continuous
+reading-surface handoff are original local compositor changes. They use the
+existing Pillow/NumPy implementation and actual source alpha; they do not copy
+an upstream morph, optical-flow implementation, reference frame or preset.
+The shared exposure limit is a craft setting, not a new brand palette or style.
+The compositor reference records its scanline-morph, sampling and component
+opacity limits; numerical checks and selected stills do not establish playback
+or listening quality.
+
+No additional third-party repository, asset, font, model, package, account,
+service or API credential is introduced by these repairs. The previously
+inventoried fonts, original fictional marks, synthetic voice, CC0 effects and
+their complete notices retain their existing provenance and reuse boundaries.
+Each new film needs its own source hashes, complete decode and actual review
+records; an earlier film's review does not transfer to changed output bytes.
+
+Native inspection of the first C candidate found omitted motion paths in its
+transfer-only exposure measurement: ordinary parcel entry and the synthetic
+reading surface could leave several separated translucent edges. The local
+guard now measures selected ordinary planes and the same painted reading
+surface geometry used by rendering, alongside the existing registered controls.
+This remains a sampled geometric bound, with real distinct temporal samples;
+it is not optical flow or an automatic playback judgement. The additional
+notice/card and ledger/card clearance repairs use common story geometry for
+both looks. They introduce no brand-specific colour, typeface, texture or sound
+setting and no new third-party code or assets. The failed candidate and partial
+review remain historical evidence; later delivery records must identify the
+new source and actual output bytes separately.

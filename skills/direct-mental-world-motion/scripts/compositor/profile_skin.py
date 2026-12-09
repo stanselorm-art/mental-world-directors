@@ -5,6 +5,14 @@ in a separate data file; a Documentary Grade scene uses only its validated
 ``look_profile.json``. Authored content, data scales, cue times and cut meanings
 are preserved. Changing a look cannot change what an information graphic says.
 """
+# Physical-motion binding adapts the action/personality concepts from
+# 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
+# skills/documentary-collage-motion/references/01-motion-and-easing.md and
+# skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
+# Era/source-look binding also follows references/02-colors-and-looks.md and
+# scripts/style_grade.py in the same pinned skills/documentary-collage-motion/ tree.
+# Copyright (c) 2026 Paul Dantas. MIT; retained notice:
+# third_party/documentary-collage-motion/LICENSE.
 from __future__ import annotations
 
 from copy import deepcopy
@@ -76,6 +84,20 @@ def profile_evidence(profile):
         "style_authority": "look_profile.json; scene styling is replaced by palette and font roles",
         "motion_scope": "Brand progress curves within fixed global cue intervals; exact cue and cut frames retained",
     }
+
+
+def skin_physical_motion(layer, profile):
+    """Bind physical action to the same profile without changing its timing.
+
+    The preset's physical curve is evaluated separately from ordinary brand
+    keyframes. Its speed, overshoot, palette roles, material edge and sound
+    identity still come from this single profile. No company-name styling.
+    """
+    from .physical_motion import MOTION_FIELDS, profile_motion_context
+    if not any(name in layer for name in MOTION_FIELDS):return layer
+    out=deepcopy(layer)
+    out["_physical_profile"]=profile_motion_context(profile)
+    return out
 
 
 def _font_path(profile, role):
@@ -256,11 +278,53 @@ def apply_card_edge(image, spec, seed):
     return image
 
 
+def _validate_era_scene(profile, scene):
+    """Bind authored era boundaries to real adjacent shots and real cuts."""
+    if profile.get("look_preset") != "era_split":
+        return
+    shots = scene.get("shots", [])
+    if not shots:
+        raise ValueError("Era selection requires an actual shot timeline")
+    ordered = sorted(shots, key=lambda shot: shot["start_frame"])
+    total = max(shot["end_frame"] for shot in ordered)
+    if ordered[0]["start_frame"] != 0:
+        raise ValueError("An era timeline must start at master frame zero")
+    if len({shot["id"] for shot in ordered}) != len(ordered):
+        raise ValueError("Era shot IDs must be unique")
+    for chapter in profile["era_split"]["chapters"][1:]:
+        start, boundary = chapter["start_frame"], chapter["boundary"]
+        matches = [index for index, shot in enumerate(ordered) if shot["start_frame"] == start]
+        if len(matches) != 1 or matches[0] == 0 or start >= total:
+            raise ValueError(f"Era {chapter['id']} must begin on one actual incoming shot start within the film")
+        index = matches[0]
+        before, after = ordered[index - 1], ordered[index]
+        if before["end_frame"] != start or boundary["from"] != before["id"] or boundary["to"] != after["id"]:
+            raise ValueError(f"Era {chapter['id']} boundary must name the actual contiguous adjacent shot pair")
+        transitions = [item for item in scene.get("transitions", []) if item.get("from") == before["id"] and item.get("to") == after["id"] and item.get("cut_frame") == start]
+        if len(transitions) != 1:
+            raise ValueError(f"Era {chapter['id']} requires exactly one real transition on its declared cut")
+
+
+def _compact_look(profile):
+    """Bind source treatment permanently to a shot, including outgoing planes."""
+    grade = profile["grade"]
+    return {"look_preset": profile["look_preset"], "palette": deepcopy(profile["palette"]),
+        "textures": deepcopy(profile["textures"]),
+        "finishing": {"collage": deepcopy(profile["finishing"]["collage"])},
+        "grade": {"parameters": deepcopy(grade["parameters"]),
+                  "asset_pregrade": {"blend": grade["asset_pregrade"]["blend"]},
+                  "lut_sha256": grade["lut_sha256"]},
+        "_active_chapter": profile.get("_active_chapter"),
+        "_runtime": {"sha256": profile["_runtime"]["sha256"]}}
+
+
 def bind_scene(scene, asset_root):
     """Return (effective scene, profile). Legacy scenes are returned untouched."""
     if "look_profile" not in scene:
         return scene, None
     profile = profile_from(scene["look_profile"], asset_root)
+    _validate_era_scene(profile, scene)
+    root_profile = profile
     out = deepcopy(scene); palette = profile["palette"]; skin = profile["component_skin"]
     out.update(background=palette["base"], finishing=deepcopy(profile["finishing"]), brand_colors=deepcopy(profile["brand_colors"]))
     # Every production profile retains temporal supersampling. Preview scale
@@ -269,6 +333,11 @@ def bind_scene(scene, asset_root):
     blur["subframes"] = max(3, min(5, blur.get("subframes", 3)))
     blur["shutter"] = .5
     for shot in out["shots"]:
+        if root_profile.get("look_preset") == "era_split":
+            from .collage_looks import profile_at_frame
+            profile = profile_at_frame(root_profile, shot["start_frame"])
+            shot["_profile_chapter"] = profile["_active_chapter"]
+        palette, skin = profile["palette"], profile["component_skin"]
         camera = shot.setdefault("camera", {})
         camera["_profile_motion"] = deepcopy(profile["motion"])
         camera["easing"] = profile["motion"]["easing"]
@@ -319,7 +388,12 @@ def bind_scene(scene, asset_root):
             layer["_profile_motion"] = deepcopy(profile["motion"])
             layer["easing"] = profile["motion"]["easing"]
             for row in layer.get("keyframes", []): row["easing"] = profile["motion"]["easing"]
+            layer = skin_physical_motion(layer,profile)
+            if profile.get("look_preset") and kind in {"image", "shape", "texture"} and layer.get("asset_role") != "brand_logo":
+                layer["_profile_look"] = _compact_look(profile)
             shot["layers"][index] = layer
+    profile = root_profile
+    palette = profile["palette"]
     for transition in out.get("transitions", []):
         transition["field"] = palette["base"]
         transition["_profile_motion"] = deepcopy(profile["motion"])

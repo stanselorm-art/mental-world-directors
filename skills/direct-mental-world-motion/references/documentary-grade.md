@@ -22,7 +22,7 @@ Before rendering, record `style_mode` and its applicable opt-in/subject evidence
 
 Documentary person images must remain authentic to their recorded source and depicted conduct. Do not fabricate photographs of real people or make a composite imply that they performed an unsupported action. Clearly label illustrative reconstructions without treating the label as permission to fabricate a real-person photograph. The shot still needs meaningful background, midground and foreground roles and authored motion-graphics construction; ordinary B-roll remains excluded in both modes.
 
-Produce visuals offline with local tools, original procedural artwork and rights-cleared supplied assets. Do not use, add, request or recommend a hosted AI generation service, API, MCP or connector, even when the host already exposes it. Optional local models for the existing alignment, cutout and voice routes require local files and an honest fallback. Never download a model merely because a package can resolve its name.
+Acquire still images through the complete recorded plan in [image-sourcing-adapters.md](image-sourcing-adapters.md): built-in generation for fictional/illustrative assets, verified licensed images for real subjects, and full procedural fallback. This is the sole generation exception. Do not add services, accounts, credentials or servers; video, voice and music generation services remain excluded. After sourcing, produce the film offline from the local assets. Optional existing models require local files, confirmed permissions and an honest fallback. Never download a model merely because a package can resolve its name.
 
 ### Example anatomy: genre-level guidance
 
@@ -62,6 +62,13 @@ Design one clear hero per shot. Give it the strongest useful light/contrast, a r
 Keep the key light attached/tracked to the moving hero, or inspect a lighting style frame for **every shot** at its moved position. Include the start, greatest excursion and settled state when lighting coverage changes along the move. Do not leave the key aimed at the old origin while the hero moves into darkness. Keep light sources outside the camera frustum throughout camera travel; use off-camera area lights where point lights in a volume would create unwanted glowing blobs. Review the full image for visible emitters, hotspots and lost silhouette. A rig name or an `AREA` light declaration alone does not establish good lighting.
 
 ## 3. Camera grammar and named moves
+
+For documentary collage, use [physical-motion-library.md](physical-motion-library.md)
+for the seven physical entrances, named easing curves, exact contact events,
+projective plane motion, joint pivots and sustained motion after settlement.
+The native compositor and its frame-indexed local HTML export share that
+evaluation. The current look profile selects the motion personality; the preset
+never supplies a company's colours, fonts or sound identity.
 
 Use one primary camera intention per shot. Default to an eased parallax push or lateral drift. A static shot needs a recorded dramatic-hold reason and a bounded frame interval, such as allowing a consequential figure to land. Do not label an accidentally frozen shot a hold after the fact.
 
@@ -121,7 +128,85 @@ Run the following stack in order for every final film. Save **all parameters** i
 
 Keep working compositing alpha premultiplied through interpolation and accumulation, and unpremultiply only where the operation requires straight RGB. Scale effect radii with the output dimensions so a quarter-size preview and master share a design, not identical pixel radii. Export the grade chart and decisive full-resolution frames beside the settings. A successfully written `finishing.json` is a record, not proof that the effects were applied correctly.
 
+### Collage material and cadence extension
+
+The six optional collage presets and their measured calibration records are
+defined in [brand-look-system.md](brand-look-system.md). They extend texture,
+finish and cadence only. The fixed strength ranges, exact brand fonts, protected
+colours, three semantic layers and sound identity remain authoritative. In an
+`era_split` film, each approved chapter has its own verified grade and an actual
+motivated cut; this is an explicit chapter change within one brand, not an
+unrecorded second grade over the whole movie.
+
+For externally sourced or generated images, retain the unmodified input and
+apply the active profile's light pre-grade once. Check the *combined* pre-grade
+and master numeric/LUT paths against the original brand colours. Do not excuse
+excess colour drift because the two transforms pass independently. Record the
+specific chapter grade when material changes across eras.
+
+Optional posterized cadence is the last picture operation. Retain the complete
+smoothly sampled and finished image, including grain, for its delivery hold.
+Grain therefore changes at retained picture updates in this mode; it must not
+animate separately on the intervening held frames. Force an updating frame at
+every real cut and restart the selected rational phase there. Counters and
+odometers use discrete values at those updates so temporal sampling cannot
+smear adjacent numerals. The audio, master FPS, duration and shot count remain
+unchanged. Preserve the actual retained-source map with the finishing evidence.
+
+These material/cadence ideas are adapted in original English and code from
+`99phx/documentary-collage-motion`, references 02 and 09 and `style_grade.py`,
+commit `c2c32f4f26680fad736008cfea066403c24473c7`. Preserve the MIT notice at
+`third_party/documentary-collage-motion/LICENSE`. Its example measurements are
+starting values, not authority to exceed this standard.
+
+### Colour hierarchy inside a shot
+
+Give one neutral ground roughly 75–85% of the composition and reserve the
+remaining attention for one or two narrative accents. Count actual colour
+relationships, not every grain sample or photographic pixel as a new accent.
+This is an art-direction check on the composed image; a palette-size declaration
+cannot establish the occupied areas or reading order.
+
+For selective colour, fully desaturate the contextual photograph/background and
+keep full colour on one chosen narrative subject. Do not independently colour
+several competing objects and label the result a single colour pop. Original
+image provenance and any illustrative disclosure remain required after matting,
+desaturation or compositing.
+
+On light material, use the profile's readable ink role. On a dark photographic
+area, choose a recorded near-white tint derived from the brand's light role,
+with a soft profile-driven shadow; avoid clipped pure-white letters. A text-behind-
+subject treatment is an alternative only when the actual covered letters remain
+readable for the complete required interval. Inspect both the full-resolution
+image and its small preview: a nominal contrast calculation on two flat swatches
+does not establish readability over a photograph.
+
 ## 5. Typography and information design
+
+### Patterns that undermine documentary collage
+
+Reject boxed interface cards with a coloured side stripe, pill or kicker badges,
+multi-sentence text walls and source-footer strips. A document, Polaroid or
+physical ribbon must behave as a meaningful object in the scene, not as a
+generic interface panel. Keep factual attribution in the source/credits record
+and compose necessary on-screen evidence as readable native type. A required
+fictional/reconstruction disclosure remains required; this rule does not permit
+removing it.
+
+Flat untextured backgrounds and unexplained static holds longer than roughly
+four seconds also need correction. Grain alone does not satisfy movement. The
+last 40% of each shot must contain meaningful camera or object movement unless
+the source records a deliberate dramatic hold and its reason. Preserve the
+existing reading budget while adding residual motion.
+
+`quality_triage.py` produces corresponding warnings from bound source geometry
+and text plus measured final-video evidence. Its ability to identify a pattern
+depends on the available source chain; it does not claim OCR or human visual
+recognition from a filename. Missing inspection remains unverified. Open the
+flagged frames, correct the actual construction and review the resulting movie.
+
+Plain opacity fade is not a default entrance. The existing `fade` transition
+still carries its pause, closure or reset meaning.
 
 Load the exact licensed font files; record path/hash, size, weight, tracking and line spacing. Never silently substitute a system font or trust a generated raster to spell information-critical text. Keep native text/logos separable from scene art and apply the existing all-copy transition checks to both global titles and labels attached to objects.
 

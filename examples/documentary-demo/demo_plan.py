@@ -36,6 +36,28 @@ def reading_frames(text):
     return timing.ceil_frames((Fraction(1, 4) + Fraction(3, 10) * len(text.split())) * FPS)
 
 
+def handoff_state(pose, frame, fps):
+    """Sample a real pose and express its derivatives in the ledger's seconds.
+
+    Pose evaluation uses global frames. The centred 0.02-frame sample interval
+    therefore lasts 0.02/fps seconds, including at noninteger rational FPS.
+    Historical rendered evidence is not rewritten when producing a new ledger.
+    """
+    rate = Fraction(str(fps))
+    if rate <= 0:
+        raise ValueError("Handoff frame rate must be positive")
+    half_step = Fraction(1, 100)
+    center = Fraction(str(frame))
+    state = dict(pose(frame))
+    earlier = pose(float(center - half_step))
+    later = pose(float(center + half_step))
+    per_second = float(rate / (2 * half_step))
+    for coordinate, derivative in (("x", "vx"), ("y", "vy"),
+                                   ("scale", "scale_rate"), ("rotation", "omega")):
+        state[derivative] = (later[coordinate] - earlier[coordinate]) * per_second
+    return state
+
+
 def build_demo_plan(audio, *, bpm, ffmpeg=None, ffprobe=None):
     if bpm not in (100, 140):
         raise ValueError("The supplied demo kits declare 100 or 140 BPM; use a newly authored plan for another kit")
@@ -125,7 +147,7 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
         sid, start, end = shot["id"], shot["start_frame"], shot["end_frame"]
         prior = records[:index]
         incoming_motion = scene["transitions"][index-1] if index else None
-        action = ((" ".join(row["meaning"] for row in incoming_motion["anchor_transfers"]) + " ") if incoming_motion else "") + f"The {record['hero']} settles above {record['context']}; {record['component']} exposes {record['headline']}."
+        action = ((" ".join(row["meaning"] for row in incoming_motion["anchor_transfers"]) + " ") if incoming_motion else "") + record["authored_action"]
         design = {"tableau_key": f"{record['hero']}-with-{record['context']}-{record['component']}",
                   "motif_group": record["motif_group"], "subject_roles": record["subject_roles"],
                   "spatial_structure": record["composition"], "focal_hierarchy": "foreground information, physical hero, distant context, small atmospheric plane",
@@ -165,11 +187,13 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
                                 "at_settlement": renderer.transfer(bound_transition, row, *pair, incoming_motion["end_frame"], pixels=False)[0]}
                                for row in bound_transition["anchor_transfers"]]
         events = [{"layer": "midground", "property": "registered object silhouette and pose" if incoming_motion else "hero translation and rotation", "start_frame": 0, "end_frame": action_end,
-                   "from": {"global_frame": start, "registered_objects": incoming_states} if incoming_motion else {"offset_x": -28, "offset_rotation": -2},
-                   "to": {"global_frame": start+action_end, "registered_objects": incoming_states} if incoming_motion else {"offset_x": 0, "offset_rotation": 0},
+                   "from": {"global_frame": start, "registered_objects": incoming_states,
+                            "entry_vectors": record["entry_vectors"]},
+                   "to": {"global_frame": start+action_end, "registered_objects": incoming_states,
+                          "settled_geometry": record["settled_geometry"]},
                    "phase": "entrance", "purpose": action},
                   {"layer": "camera", "property": "global perspective curve", "start_frame": 0, "end_frame": duration,
-                   "from": {"time": start}, "to": {"time": end}, "phase": "ambient", "purpose": "One continuous eased camera curve preserves carried copy and reveals three physical depth ratios."}]
+                   "from": {"time": start}, "to": {"time": end}, "phase": "ambient", "purpose": "One shared, profile-eased camera curve alternates story-led movements and deliberate holds, preserving carried copy and three physical depth ratios."}]
         if record["component"] != "type" and index != 22:
             content = next(item for item in rendered["layers"] if item["id"] == "information")
             reveal = max(1, min(duration, content["end_frame"] - start - 1))
@@ -200,7 +224,7 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
     for index, transition in enumerate(scene["transitions"]):
         cut, typ = transition["cut_frame"], transition["type"]
         protected = [{"id": item["id"], "strategy": "persistent_overlay",
-                      "implementation": "The complete reading plane and its opaque backing are excluded from world masks and composited once above moving objects. Editorial ownership is selected at the output-frame centre; geometry keeps fractional camera samples. Identical carried chart/disclosure planes retain their exact cue clock."}
+                      "implementation": "Copy is excluded from world masks and composited above moving objects. One painted-bounds surface grows and settles; blank material turns over before the cut while complete text rows and graphics retain their original backing without stacked alpha. Editorial ownership is selected at the output-frame centre; geometry keeps fractional camera samples. Identical carried chart/disclosure planes retain their exact cue clock."}
                      for item in ledger["read_holds"] if item["start_frame"] < transition["end_frame"] and item["end_frame"] > transition["start_frame"]]
         rendered_transition = renderer.scene["transitions"][index]
         pair = renderer.scene["shots"][index:index+2]
@@ -210,10 +234,7 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
             return {"x": transform["x"]/scene["width"], "y": transform["y"]/scene["height"],
                     "scale": transform["scale_x"]*size[0]/scene["width"],
                     "rotation": transform["rotation"], "opacity": transform["opacity"]}
-        state, earlier, later = pose(cut), pose(cut-.01), pose(cut+.01)
-        state.update(vx=(later["x"]-earlier["x"])/.02, vy=(later["y"]-earlier["y"])/.02,
-                     scale_rate=(later["scale"]-earlier["scale"])/.02,
-                     omega=(later["rotation"]-earlier["rotation"])/.02)
+        state = handoff_state(pose, cut, plan["fps"])
         ledger["boundaries"].append({"id": f"B{index + 1:02d}", "from": transition["from"], "to": transition["to"],
               "start_frame": transition["start_frame"], "cut_frame": cut, "end_frame": transition["end_frame"], "operation": typ,
               "semantic_cause": records[index]["meaning"] + " Then: " + records[index + 1]["meaning"],

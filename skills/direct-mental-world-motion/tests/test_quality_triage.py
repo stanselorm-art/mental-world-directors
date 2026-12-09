@@ -302,6 +302,9 @@ class QualityTriageTests(unittest.TestCase):
         pts = [json.loads(line) for line in (self.root / "report.triage" / "decode_pts.jsonl").read_text().splitlines()]
         self.assertEqual([row["frame"] for row in metrics], list(range(80)))
         self.assertEqual([row["frame"] for row in pts], list(range(80)))
+        self.assertEqual([row["frame"] for row in metrics if row["tail_motion"] is not None],
+                         [*range(12, 20), *range(56, 80)])
+        self.assertIsNone(metrics[56]["tail_motion"]["anchor_difference"])
         self.assertLess(metrics[19]["mean_luminance"], .02)
         self.assertGreater(metrics[20]["mean_luminance"], .8)
         for record in report["files"]:
@@ -320,6 +323,10 @@ class QualityTriageTests(unittest.TestCase):
         self.assertEqual(second["identical_pairs"], 0)
         self.assertGreaterEqual(second["longest_frozen_seconds"], 5.8)
         self.assertIn("structurally_frozen_run", self.codes())
+        self.assertFalse(second["tail_motion"]["exactly_static"])
+        self.assertTrue(second["tail_motion"]["structurally_static"])
+        self.assertIn("last_40_percent_static", self.codes())
+        self.assertIn("static_hold_over_four_seconds", self.codes())
         self.assertEqual(self.report["meaningful_visual_changes"]["longest_gap"]["duration_seconds"], 6)
         self.assertIn("authored_information_gap", self.codes())
         self.assertGreater(self.report["longest_measured_motion_gap"]["duration_seconds"], 5)
@@ -358,8 +365,9 @@ class QualityTriageTests(unittest.TestCase):
 
     def test_missing_annotations_are_unverified_and_do_not_pass_quality(self):
         report = triage.quality_triage(self.video, self.manifest, self.new_output("unannotated"), ffmpeg=FFMPEG)
-        for name in ("text_regions", "logo_regions", "intentional_fades"):
+        for name in ("text_regions", "logo_regions", "intentional_fades", "dramatic_holds", "collage_layout"):
             self.assertEqual(report["annotated_checks"][name]["status"], "unverified")
+        self.assertEqual(report["scene_evidence"]["status"], "unverified")
         self.assertEqual(report["meaningful_visual_changes"]["status"], "unverified")
         self.assertEqual(report["sfx_density"]["status"], "unverified")
         self.assertIsNone(report["quality_pass"])

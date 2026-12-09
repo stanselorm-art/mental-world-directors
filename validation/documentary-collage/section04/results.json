@@ -1,0 +1,37 @@
+{
+  "schema": "documentary-collage-section-check/1",
+  "section": 4,
+  "commit_scope": "Brand-derived look recipes, measured grade/pregrade, chapter-bound looks, exact final-picture cadence, and actual thumbnail/flyer optical finishing.",
+  "tests": 436,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "groups": {
+    "combined_motion_runtime": 415,
+    "collage_packaging": 3,
+    "legacy_packaging": 11,
+    "retained_notice_inventory": 7
+  },
+  "source_unchanged_during_tests": true,
+  "current_sources_match_tested_inventory": true,
+  "legacy_replay": "Complete old default profile and four chosen finished rasters matched exactly; receipt states the precise implementation scope.",
+  "artistic_acceptance": null,
+  "normal_speed_playback": false,
+  "audio_listening": false,
+  "evidence": {
+    "board-observations.json": "7ed9e5f260748cab8f03b10c6652e54662709633e6c47b8d0dcc50906b1314b0",
+    "brand-board-manifest.json": "1d1706fab04009bcd1d01e5e17ad6e5a981b88522310b31f3fd64e87c9418c6c",
+    "combined-tests.json": "12c6f6e98316451c61638d84027b246d78ae288c4c986837f2619bca0be9d9fc",
+    "combined-tests.log": "61d3e6697d85b8bdfe0fbb9b5341162795929ea225111a14901dd203d5d6c1f2",
+    "grade-material-tests.json": "cc42adae347dbb103b6c2b10775bc9893d5c559f74941992dac0b95058a93ea0",
+    "grade-material-tests.log": "0edf3c6141054163afeedce0ea7d9a7de2c83e5fcd1b0d1b9beeb0a47d3e5ff5",
+    "legacy-replay.json": "b83d70c568b32f300370d54a4092654bf368ba462f6e8fc6bfd4d0026c8da4f8",
+    "packaging-CRAFT_DECISION.md": "06d631c0f022fd154c26a61a8c7973c79d8146d846da5d3c886bdb1b7b0fd53a",
+    "packaging-collage-results.json": "d4c4132f079b5a9d7141b0bb1394a5896634ace730b651c19cc85e0469d06ea7",
+    "packaging-collage-tests.log": "7e9ec422a2de9e982450cf16980091ed784f3c1cc0aecad1b475f308243fe2ac",
+    "packaging-legacy-results.json": "cc55ac1e2c8c7058bed0b1d330fd7d6129ca74b822f9ef8161841fe50ea0bfb4",
+    "packaging-legacy-tests.log": "ef3820614b5fca8026c3ca335c9583a69b9d05a06e5f0656b99d67a1d5078d87",
+    "profile-tests.json": "1c43e371391083f47585c9285028d1d559adf7194de46fbaed0f6468b84d6a02",
+    "profile-tests.log": "7678a80af8660b38990ddec33065a6443c85ddc6651b340981e00c8e78429c1f"
+  }
+}

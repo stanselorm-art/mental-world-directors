@@ -5,6 +5,13 @@ The compositor's existing numeric_grade is the transform's single definition.
 The .cube grid has red changing fastest and uses trilinear interpolation. Both
 numeric and LUT paths are measured against every palette/original brand swatch
 in CIELAB D65 DeltaE76, before any spatial finishing or delivery encoding.
+
+Opt-in collage grade intent and the light source pregrade are adapted from
+99phx/documentary-collage-motion, references/02-colors-and-looks.md and
+scripts/style_grade.py, commit c2c32f4f26680fad736008cfea066403c24473c7.
+Copyright (c) 2026 Paul Dantas, MIT; retained notice:
+third_party/documentary-collage-motion/LICENSE. Colour protection, LUT
+verification and quantized composed-route measurements are local adaptations.
 """
 from __future__ import annotations
 
@@ -57,14 +64,20 @@ def _hex(value):
 def _options(value):
     if value is not None and not isinstance(value, dict):
         raise ValueError("Grade options must be a JSON object")
-    if set(value or {}) - set(_DEFAULT_OPTIONS):
-        raise ValueError("Unknown grade option: " + ", ".join(sorted(set(value) - set(_DEFAULT_OPTIONS))))
+    allowed = set(_DEFAULT_OPTIONS)|{"soft_contrast"}
+    if set(value or {}) - allowed:
+        raise ValueError("Unknown grade option: " + ", ".join(sorted(set(value) - allowed)))
     result = {**_DEFAULT_OPTIONS, **(value or {})}
     for key, (low, high) in _BOUNDS.items():
         number = result[key]
         if isinstance(number, bool) or not isinstance(number, (int, float)) or not math.isfinite(number) or not low <= number <= high:
             raise ValueError(f"{key} must be a finite number from {low} to {high}")
         result[key] = float(number)
+    if "soft_contrast" in result:
+        number = result["soft_contrast"]
+        if isinstance(number, bool) or not isinstance(number, (int, float)) or not math.isfinite(number) or not .8 <= number <= 1.25:
+            raise ValueError("soft_contrast must be a finite number from.8 to1.25")
+        result["soft_contrast"] = float(number)
     if type(result["lut_size"]) is not int or result["lut_size"] not in (17, 33, 65):
         raise ValueError("Production lut_size must be 17, 33 or 65")
     return result
@@ -98,10 +111,13 @@ def _parameters(palette, options, strength):
     weights = np.array([0.2126, 0.7152, 0.0722])
     shadow = (base - base @ weights) * options["shadow_strength"] * strength
     highlight = (paper - paper @ weights) * options["highlight_strength"] * strength
-    return {"lift": [float(0.5 / gain - 0.5)] * 3, "gamma": [float(gamma)] * 3,
+    result = {"lift": [float(0.5 / gain - 0.5)] * 3, "gamma": [float(gamma)] * 3,
             "gain": [float(gain)] * 3,
             "saturation": float(1 + (options["saturation"] - 1) * strength),
             "shadow_tint": shadow.tolist(), "highlight_tint": highlight.tolist()}
+    if "soft_contrast" in options:
+        result["soft_contrast"] = float(1+(options["soft_contrast"]-1)*strength)
+    return result
 
 
 def _rgb(value):
@@ -156,22 +172,39 @@ def _grid_samples(rgb, parameters, size):
     return _sample_grid(rgb, size, lambda indices: numeric_grade(indices / (size - 1), parameters))
 
 
-def derive_grade(palette, options=None, *, brand_colors=None):
+def derive_grade(palette, options=None, *, brand_colors=None, preset=None, pregrade_blend=.18):
     """Resolve a conservative palette-derived grade without writing files.
 
     The requested transform is reduced as a whole until both numeric patches
     and samples of its intended LUT grid meet a conservative 5.75 margin.
     Exported-file validation still runs separately in generate_grade().
     """
+    intent = None
+    if preset is not None:
+        from compositor.collage_looks import preset_bundle
+        bundle = preset_bundle(preset, palette)
+        intent = bundle["grade_intent"]
+        options = {**bundle["grade_options"], **(options or {})}
+        if isinstance(pregrade_blend, bool) or not isinstance(pregrade_blend, (int, float)) or not math.isfinite(pregrade_blend) or not 0 <= pregrade_blend <= .3:
+            raise ValueError("Preset asset pregrade blend must be0–.3")
     resolved = _options(options)
     records, original = _samples(palette, brand_colors)
     strength = resolved["strength"]
     adjustments = []
     for attempt in range(66):
         parameters = _parameters(palette, resolved, strength)
+        if intent is not None:
+            parameters["lift"] = [float(value+target*strength) for value, target in zip(parameters["lift"], intent["lift"])]
+            parameters["gain"] = [float(value*(1+(target-1)*strength)) for value, target in zip(parameters["gain"], intent["gain"])]
         numeric = _measurement(records, original, numeric_grade(original, parameters), "numeric_grade")
         lut = _measurement(records, original, _grid_samples(original, parameters, resolved["lut_size"]), "sampled_LUT_grid_before_export")
-        if max(numeric["maximum_delta_e"], lut["maximum_delta_e"]) <= _DESIGN_LIMIT:
+        maximum = max(numeric["maximum_delta_e"], lut["maximum_delta_e"])
+        if preset is not None:
+            pregraded = np.rint(np.clip(original*(1-pregrade_blend)+numeric_grade(original, parameters)*pregrade_blend, 0, 1)*255)/255
+            combined_numeric = _measurement(records, original, numeric_grade(pregraded, parameters), "quantized_asset_pregrade_then_numeric_master")
+            combined_lut = _measurement(records, original, _grid_samples(pregraded, parameters, resolved["lut_size"]), "quantized_asset_pregrade_then_intended_LUT_master")
+            maximum = max(maximum, combined_numeric["maximum_delta_e"], combined_lut["maximum_delta_e"])
+        if maximum <= _DESIGN_LIMIT:
             break
         strength = strength * 0.8 if attempt < 64 else 0.0
     else:
@@ -180,12 +213,26 @@ def derive_grade(palette, options=None, *, brand_colors=None):
         adjustments.append({"path": "grade.options.strength", "requested": resolved["strength"], "applied": strength,
                             "reason": "Reduced the complete transform to preserve palette and original brand colors in numeric and trilinear LUT paths.",
                             "acceptance_delta_e": DELTA_E_LIMIT, "design_margin_delta_e": _DESIGN_LIMIT})
-    return {"schema": SCHEMA, "options": resolved, "parameters": parameters,
+    result = {"schema": SCHEMA, "options": resolved, "parameters": parameters,
             "requested_strength": resolved["strength"], "applied_strength": strength,
             "adjustments": adjustments, "numeric_drift": numeric, "lut_drift": lut,
             "protected_original_hexes": list(brand_colors or []),
             "color_space": "normalized sRGB", "interpolation": "trilinear",
             "sample_order": "red-fastest; table axes blue, green, red, RGB-channel"}
+    if preset is not None:
+        result.update(look_preset=preset, intent=intent,
+                      asset_pregrade={"blend": float(pregrade_blend), "measurement": {
+                          "passed": combined_numeric["passed"] and combined_lut["passed"],
+                          "maximum_delta_e": max(combined_numeric["maximum_delta_e"], combined_lut["maximum_delta_e"]),
+                          "numeric_drift": combined_numeric, "lut_drift": combined_lut,
+                          "scope": "Intended LUT grid before export; actual file verification is mandatory in generate_grade"}})
+        if strength != resolved["strength"]:
+            result["adjustments"][-1]["reason"] = "Reduced the entire preset transform to protect palette/original colours through both the master-only and actual quantized asset-pregrade→master paths."
+    if "soft_contrast" in resolved and parameters["soft_contrast"] != resolved["soft_contrast"]:
+        result["adjustments"].append({"path": "grade.parameters.soft_contrast", "requested": resolved["soft_contrast"],
+                                      "applied": parameters["soft_contrast"],
+                                      "reason": "The requested endpoint-normalized S-curve is attenuated with the complete measured transform, toward identity slope1."})
+    return result
 
 
 def _cube_grid(parameters, size):
@@ -320,6 +367,28 @@ def verify_grade(palette, parameters, lut_path, expected_sha256=None, *, brand_c
             "scope": "Grade-only color protection and transform agreement. Spatial finishing and actual encoded media need separate review."}
 
 
+def verify_asset_pregrade(palette, parameters, lut_path, expected_sha256=None, *, blend=.18, brand_colors=None):
+    """Remeasure the real 8-bit asset preparation followed by the saved LUT."""
+    if isinstance(blend, bool) or not isinstance(blend, (int, float)) or not math.isfinite(blend) or not 0 <= blend <= .3:
+        raise ValueError("Asset pregrade blend must be0–.3")
+    records, original = _samples(palette, brand_colors)
+    cube = read_cube(lut_path, expected_sha256)
+    first = original*(1-blend)+numeric_grade(original, parameters)*blend
+    quantized = np.rint(np.clip(first, 0, 1)*255)/255
+    numeric = _measurement(records, original, numeric_grade(quantized, parameters), "actual_8bit_asset_pregrade_then_numeric_master")
+    lut = _measurement(records, original, apply_cube(quantized, cube), "actual_8bit_asset_pregrade_then_exported_LUT_master")
+    source = _measurement(records, original, quantized, "actual_8bit_asset_pregrade_only")
+    error = float(np.max(np.abs(cube["table"]-_cube_grid(parameters, cube["size"]))))
+    matched = error <= .000002
+    maximum = max(numeric["maximum_delta_e"], lut["maximum_delta_e"], source["maximum_delta_e"])
+    return {"passed": bool(numeric["passed"] and lut["passed"] and source["passed"] and matched),
+            "threshold": DELTA_E_LIMIT, "maximum_delta_e": maximum,
+            "numeric_drift": numeric, "lut_drift": lut, "pregrade_drift": source,
+            "lut_matches_parameters": matched, "maximum_grid_channel_error": error,
+            "lut_sha256": cube["sha256"], "blend": float(blend),
+            "scope": "Actual quantized8-bit RGBA asset colour preparation, then numeric/actual exported-LUT master. Spatial materials/optics/encoding and preserved cross-era treatments are reviewed separately."}
+
+
 def _preview_font(font_path):
     if font_path is None:
         return ImageFont.load_default(size=20), {"source": "Pillow built-in technical-label font", "brand_specimen": False}
@@ -363,7 +432,7 @@ def _preview(path, palette, measurement, font):
     return {"width": picture.width, "height": picture.height, "patch_boxes": boxes}
 
 
-def generate_grade(palette, output_dir, *, brand_colors=None, font_path=None, options=None, name="brand_grade"):
+def generate_grade(palette, output_dir, *, brand_colors=None, font_path=None, options=None, name="brand_grade", preset=None, pregrade_blend=.18):
     """Write a LUT, before/after chart and JSON evidence with exclusive outputs.
 
     Returned artifact paths are relative to output_dir, so a profile beside
@@ -372,7 +441,7 @@ def generate_grade(palette, output_dir, *, brand_colors=None, font_path=None, op
     """
     if not isinstance(name, str) or re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}", name) is None:
         raise ValueError("Grade output name must be a short local filename stem")
-    derived = derive_grade(palette, options, brand_colors=brand_colors)
+    derived = derive_grade(palette, options, brand_colors=brand_colors, preset=preset, pregrade_blend=pregrade_blend)
     font, font_record = _preview_font(font_path)
     output = _local_path(output_dir, "Grade output directory")
     if output.is_symlink() or (output.exists() and not output.is_dir()):
@@ -389,6 +458,12 @@ def generate_grade(palette, output_dir, *, brand_colors=None, font_path=None, op
         measurement = verify_grade(palette, derived["parameters"], cube_path, cube_hash, brand_colors=brand_colors)
         if not measurement["passed"]:
             raise ValueError("The actual exported grade failed brand-color or transform-agreement verification")
+        if preset is not None:
+            preparation = verify_asset_pregrade(palette, derived["parameters"], cube_path, cube_hash,
+                                                blend=pregrade_blend, brand_colors=brand_colors)
+            if not preparation["passed"]:
+                raise ValueError("The actual pregrade→master colour path failed protected-colour verification")
+            derived["asset_pregrade"] = {"blend": float(pregrade_blend), "measurement": preparation}
         preview_layout = _preview(stage / names["preview_path"], palette, measurement, font)
         record = {**derived, **names, "measurement": measurement,
                   "numeric_drift": measurement["numeric_drift"], "lut_drift": measurement["lut_drift"],
@@ -410,9 +485,10 @@ def generate_grade(palette, output_dir, *, brand_colors=None, font_path=None, op
     return record
 
 
-def build_grade(palette, output_dir, options=None, font_path=None, *, brand_colors=None, name="brand_grade"):
+def build_grade(palette, output_dir, options=None, font_path=None, *, brand_colors=None, name="brand_grade", preset=None, pregrade_blend=.18):
     """Positional convenience alias for generate_grade()."""
-    return generate_grade(palette, output_dir, brand_colors=brand_colors, font_path=font_path, options=options, name=name)
+    return generate_grade(palette, output_dir, brand_colors=brand_colors, font_path=font_path, options=options, name=name,
+                          preset=preset, pregrade_blend=pregrade_blend)
 
 
 def main(argv=None):
@@ -424,9 +500,13 @@ def main(argv=None):
     parser.add_argument("--options", help="Local JSON grade-option overrides")
     parser.add_argument("--font", help="With --palette, an explicit local font for technical chart labels; no substitution on failure")
     parser.add_argument("--name", default="brand_grade")
+    from compositor.collage_looks import PRESETS
+    parser.add_argument("--preset", choices=[value for value in PRESETS if value != "era_split"], help="Opt-in calibrated brand-preserving collage look")
+    parser.add_argument("--chapter", help="Actual chapter ID when grading an era_split profile")
+    parser.add_argument("--pregrade-blend", type=float, default=.18)
     args = parser.parse_args(argv)
     try:
-        originals, options, font_path = None, None, args.font
+        originals, options, font_path, preset = None, None, args.font, args.preset
         selected = _local_path(args.profile or args.palette, "Grade input")
         data = json.loads(selected.read_text(encoding="utf-8"))
         if args.profile:
@@ -434,6 +514,12 @@ def main(argv=None):
                 raise ValueError("--font is only valid with --palette; profile charts use the recorded display font")
             if not isinstance(data, dict) or data.get("schema") != "documentary-look-profile/1":
                 raise ValueError("Expected a documentary-look-profile/1 input")
+            if data.get("look_preset") == "era_split":
+                from compositor.collage_looks import profile_for_chapter
+                data = profile_for_chapter(data, args.chapter)
+            elif args.chapter:
+                raise ValueError("--chapter requires an era_split profile")
+            preset = preset or data.get("look_preset")
             palette, originals = data["palette"], data.get("brand_colors")
             options = data.get("grade", {}).get("options")
             font_record = data.get("fonts", {}).get("display", {})
@@ -446,13 +532,15 @@ def main(argv=None):
                 raise ValueError("Profile display font changed from its recorded SHA-256")
             font_path = font_file
         else:
+            if args.chapter: raise ValueError("--chapter requires a resolved era_split profile")
             palette = data
         if args.options:
             override = json.loads(_local_path(args.options, "Grade options").read_text(encoding="utf-8"))
             if not isinstance(override, dict):
                 raise ValueError("Grade options must be a JSON object")
             options = {**(options or {}), **override}
-        record = generate_grade(palette, args.output_dir, brand_colors=originals, font_path=font_path, options=options, name=args.name)
+        record = generate_grade(palette, args.output_dir, brand_colors=originals, font_path=font_path, options=options, name=args.name,
+                                preset=preset, pregrade_blend=args.pregrade_blend)
         print(json.dumps({"status": "grade_created", "output_dir": str(Path(args.output_dir).absolute()),
                           "lut_path": record["lut_path"], "preview_path": record["preview_path"],
                           "report_path": record["report_path"], "maximum_delta_e": record["measurement"]["maximum_delta_e"],

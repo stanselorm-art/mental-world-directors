@@ -1,0 +1,68 @@
+{
+  "schema": "documentary-collage-section-tests/1",
+  "section": 2,
+  "base_commit": "edd72ca04d4ba0d0e3be2884aa3aaee67d0d17e5",
+  "status": "passed",
+  "tests_run": 186,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "suites": [
+    {
+      "suite": "motion",
+      "tests": 114,
+      "seconds": 25.179,
+      "status": "passed",
+      "log": "motion-tests.log",
+      "log_sha256": "f29338d6c3c798fcd1fa3e191a8b7fef9dfb439e4ce960736c11d002ccc54335"
+    },
+    {
+      "suite": "collage-triage",
+      "tests": 14,
+      "seconds": 5.44,
+      "status": "passed",
+      "log": "collage-triage-tests.log",
+      "log_sha256": "d43dc20ea9c02f3482489671c674944efa1f3718a74c0e823158cf221f6d3ddb"
+    },
+    {
+      "suite": "quality-triage",
+      "tests": 28,
+      "seconds": 14.727,
+      "status": "passed",
+      "log": "quality-triage-tests.log",
+      "log_sha256": "50176feb9708d690b62f59b0e03cd6d632bf8b4973e5d3aed7d4a4e7762628bf"
+    },
+    {
+      "suite": "documentary-pipeline",
+      "tests": 23,
+      "seconds": 7.331,
+      "status": "passed",
+      "log": "documentary-pipeline-tests.log",
+      "log_sha256": "f4d53264050ae69c411dd51c19d5f259fda8226a48b16b5c1d119539b1620dd4"
+    },
+    {
+      "suite": "notices",
+      "tests": 7,
+      "seconds": 2.274,
+      "status": "passed",
+      "log": "notices-tests.log",
+      "log_sha256": "36726cdec33378329aa8d90dcfc655c4e4ef8d7a630e272e3a9c6073a815a2cd"
+    }
+  ],
+  "tested_files": {
+    "skills/direct-mental-world-motion/schemas/documentary-look-profile.schema.json": "3f0d10d7510eb091ec55c945492ab07b79e7e5c2e0472d93ed2be37393baae07",
+    "skills/direct-mental-world-motion/scripts/collage_triage.py": "a055b5395776243f94a7bee01e1d3c92b87f53ec21b5091b61c2e7aef6b6515f",
+    "skills/direct-mental-world-motion/scripts/compositor/easing.py": "c2599197e0a4f5b4459df434943c24050ec32f35656c7f0e752d885e17e35d61",
+    "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py": "3f9566180299bd5ea1d141e45d1d8812680d3aa786f6d42474243d67ae4f9beb",
+    "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py": "3a60170448853fc4cbd2a7f81f3184227d08abe08743e6aba48fd489fe1d347c",
+    "skills/direct-mental-world-motion/scripts/compositor/renderer.py": "980d717b291ac3c26288bfe6238179d836035603f193c7c4b93b718e1ccb687c",
+    "skills/direct-mental-world-motion/scripts/documentary_pipeline.py": "89c3677f5d7b9a4f99051960c44805c151724a6b35a703d3fa75100d76518f69",
+    "skills/direct-mental-world-motion/scripts/export_native_plate.py": "02281ca9179c99c9e90d6bbb329eadafaf6630eec19bc8e3ccfdd6251470de59",
+    "skills/direct-mental-world-motion/scripts/quality_triage.py": "9286686b51c863f7ad7004c456625a3d11f6647b138098341040ed3d506972ec",
+    "skills/direct-mental-world-motion/tests/test_collage_triage.py": "199883fd5dfbae6c2ec0fa62b6ef221b3ba7adf1830fd05d801c4acd158edfcd",
+    "skills/direct-mental-world-motion/tests/test_physical_motion.py": "3aad03e4f7a08d86b747b4e672e399072637e005ece624a136f01118574c0e11",
+    "skills/direct-mental-world-motion/tests/test_quality_triage.py": "341ad60444568ebdd1ec5fbd936ee44dc38dffb118e8ab01929f24382b8b3772",
+    "third_party/documentary-collage-motion/source_manifest.json": "0d819b231d50a4a8c1197eee767b4ef080ceb33ea5e485011a67996044add4ef"
+  },
+  "scope": "Seven physical entrances, six easing names, real projective/mask/path/sheet pixels, native HTML-plate parity, all legacy renderer/transfer/exposure/type suites, six source-bound layout warnings and last-40-percent decoded motion diagnostics. No artistic, playback or listening acceptance is claimed. Tilted registered handoffs remain intentionally rejected pending Section 3; Section 8 consumes emitted sound cue records."
+}

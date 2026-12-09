@@ -1,0 +1,159 @@
+{
+  "schema": "documentary-self-score/1",
+  "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+  "status": "reviewer_decisions_pending_validation",
+  "reviewer": "brand_pipeline_audit; new text-only review after workspace reset",
+  "completed_at": "2026-12-09T18:02:07.071624+00:00",
+  "packet": {
+    "path": "packet.json",
+    "sha256": "d50cd789f154a2f952f51294cc7a6ab0eb7b97b1f974b97c3c11f1915991db3d",
+    "size_bytes": 2113
+  },
+  "review_scope": {
+    "continuous_normal_speed_playback": false,
+    "listening": false,
+    "script_read": true,
+    "native_review_considered": false
+  },
+  "playback_session": {
+    "schema": "documentary-playback-session/1",
+    "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+    "duration_seconds": 60.166666666666664,
+    "normal_speed_visual_ranges": [],
+    "audible_ranges": [],
+    "scope": "Client-side playback telemetry; not proof of human attention.",
+    "movie_selected_and_hashed": false,
+    "browser_media_duration_seconds": null
+  },
+  "categories": [
+    {
+      "category": "Layering/depth",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "No whole-film normal-speed perceptual assessment was performed for this category.",
+      "limitation": "Selected native images and technical records do not establish this whole-film category.",
+      "corrective_action": "Watch the exact complete film at normal speed, consider the native findings and record a literal category decision."
+    },
+    {
+      "category": "Camera",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "No whole-film normal-speed perceptual assessment was performed for this category.",
+      "limitation": "Selected native images and technical records do not establish this whole-film category.",
+      "corrective_action": "Watch the exact complete film at normal speed, consider the native findings and record a literal category decision."
+    },
+    {
+      "category": "Finishing",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "No whole-film normal-speed perceptual assessment was performed for this category.",
+      "limitation": "Selected native images and technical records do not establish this whole-film category.",
+      "corrective_action": "Watch the exact complete film at normal speed, consider the native findings and record a literal category decision."
+    },
+    {
+      "category": "Typography",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "No whole-film normal-speed perceptual assessment was performed for this category.",
+      "limitation": "Selected native images and technical records do not establish this whole-film category.",
+      "corrective_action": "Watch the exact complete film at normal speed, consider the native findings and record a literal category decision."
+    },
+    {
+      "category": "Editing rhythm",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "No whole-film normal-speed perceptual assessment was performed for this category.",
+      "limitation": "Selected native images and technical records do not establish this whole-film category.",
+      "corrective_action": "Watch the exact complete film at normal speed, consider the native findings and record a literal category decision."
+    },
+    {
+      "category": "Sound design",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "No actual listening assessment was performed for this category.",
+      "limitation": "Numerical loudness and audio reconstruction do not establish perceived sound or voice quality.",
+      "corrective_action": "Listen to the exact complete soundtrack and record a literal category decision."
+    },
+    {
+      "category": "Voice",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "No actual listening assessment was performed for this category.",
+      "limitation": "Numerical loudness and audio reconstruction do not establish perceived sound or voice quality.",
+      "corrective_action": "Listen to the exact complete soundtrack and record a literal category decision."
+    },
+    {
+      "category": "Writing",
+      "score": 4,
+      "review_status": "reviewed",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "script_read",
+      "evidence": [
+        {
+          "path": "film.mp4",
+          "sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+          "size_bytes": 201065326
+        },
+        {
+          "path": "packet.json",
+          "sha256": "d50cd789f154a2f952f51294cc7a6ab0eb7b97b1f974b97c3c11f1915991db3d",
+          "size_bytes": 2113
+        },
+        {
+          "path": "sources/script.txt",
+          "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c",
+          "size_bytes": 1071
+        },
+        {
+          "path": "sources/research.md",
+          "sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9",
+          "size_bytes": 2706
+        }
+      ],
+      "observation": "The opening next-day promise creates a concrete question about how success could nearly destroy Aster Relay. Three riders, one market, the shared route sheet and nightly parcel check establish an understandable baseline. Expansion to twelve districts then separates the completion metric from refunds, so the bridge closure exposes an existing measurement flaw rather than arriving as an unrelated event. The dispatcher compares the records, and the second route, published delays and paid refunds answer the original promise. Short sentences and concrete objects keep the causal chain readable. The accompanying source record explicitly labels the company, dates, counts, crisis and recovery as authored fiction and distinguishes illustrative graphic assumptions from external facts.",
+      "limitation": "This is a text-only assessment of an explicitly fictional demonstration. The dispatcher and managers remain schematic roles, and the closing lesson states the conclusion directly; the read supports the target structure without affirmative evidence for exceptional documentary detail or a 5/5. Narration performance and the final film pacing have not been heard or watched continuously.",
+      "corrective_action": "Retain the labelled-fiction causal structure. Complete actual whole-film playback and listening before judging delivery or granting overall acceptance; a factual adaptation needs its own real sources and documented claims."
+    },
+    {
+      "category": "Brand fit",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "No whole-film normal-speed perceptual assessment was performed for this category.",
+      "limitation": "Selected native images and technical records do not establish this whole-film category.",
+      "corrective_action": "Watch the exact complete film at normal speed, consider the native findings and record a literal category decision."
+    }
+  ],
+  "notice": "Hashes, playback records and declared scores do not independently prove human attention or artistic quality. Only an actual reviewer may record perceptual observations. Execution permission is not review approval.",
+  "recovery_review": {
+    "kind": "new_script_review_after_workspace_reset",
+    "historical_lost_rubric_reconstructed": false,
+    "performed_at_utc": "2026-12-09T18:02:07.071624+00:00",
+    "basis": "Fresh complete read of the exact packet script and fictional source record. The original Voltcrate partial rubric was lost; no old timestamp, text or hash is claimed.",
+    "native_scope": "This agent separately inspected S01–S25/B01–B24 in 220 selected native PNGs. That scoped image evidence is not a whole-film perceptual score or full native-findings consideration for this Writing-only rubric.",
+    "playback_and_listening": "Not performed. Empty visual and audible ranges are deliberate; local file hashing is not playback-page observation."
+  }
+}

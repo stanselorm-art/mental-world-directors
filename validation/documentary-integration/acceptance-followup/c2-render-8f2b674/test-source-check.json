@@ -1,0 +1,714 @@
+{
+  "schema": "documentary-c2-production-test-source-check/1",
+  "head": "8f2b674251a1e0c35665c2718a56feaa7f31542c",
+  "referenced_distinct_passing_regressions": 173,
+  "files_verified": 88,
+  "all_match": true,
+  "files": [
+    {
+      "path": "assets/fonts/catalog.json",
+      "sha256": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5",
+      "size_bytes": 3766,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/author_voice_fixture.py",
+      "sha256": "91b37d4d2380d3a3878e30c93addc07aaa44e271601860a3710d486009fb3d66",
+      "size_bytes": 8337,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/bind_review.py",
+      "sha256": "1bb1b47d28e17918c907c57a6fbb53cbd3e3461da921ef778e837e65542141f2",
+      "size_bytes": 12295,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/blender_scene.py",
+      "sha256": "2c1f99f0e0759d6bc14c6b1f380ea54c4cd2afc16f5020ea7d376e3e66332ad5",
+      "size_bytes": 11687,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/demo_art.py",
+      "sha256": "1be8f4043ccbc02788efaf97fa735dc32e776f077de3d594c7b2517b983a1637",
+      "size_bytes": 48530,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/demo_audio.py",
+      "sha256": "36879782e515910a8bf0e10648d09fb0b11da7f46795ab463f7d5b748c980885",
+      "size_bytes": 35811,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/demo_plan.py",
+      "sha256": "ed1095c353839e61252f7d9403d5605f55a91866170d3fd97b1ba2dd8bd63132",
+      "size_bytes": 18711,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/export_demo.py",
+      "sha256": "960f39d748924d5eef83029babe63738477e4e2d8bb144316065685f08f4137a",
+      "size_bytes": 60958,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/procedural_objects.py",
+      "sha256": "8a241790e4dd0b4d9682d65d39710a12dea30bfe5ec1f27a6de5021d2c55718b",
+      "size_bytes": 43401,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/review_acceptance.py",
+      "sha256": "fe910232b75bcae8276728385dcfd58aebdc699e8e017d4a8f4e8b9ffbbbd2f2",
+      "size_bytes": 30599,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/run_demo.py",
+      "sha256": "bc57586d98c262e7b2f8a057e300fb36217d61f7a55fdc8a4995dd9428457028",
+      "size_bytes": 19737,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/run_offline.py",
+      "sha256": "ba430a1177624a7a8134738d240ac76398dc997f4d2f24866ea14f4fc6485481",
+      "size_bytes": 4913,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/tier_a.py",
+      "sha256": "96f6c52c2284e9f6a0e15977f02bbd33b70ca8e44d7525113ece1b7267c4e3fc",
+      "size_bytes": 14212,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "examples/documentary-demo/verify_audio.py",
+      "sha256": "2e09146d53eface50406696b93e3346102fb146551c71cc478fb99cbfcb3f7f2",
+      "size_bytes": 26270,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/references/brand-aesthetics-index.json",
+      "sha256": "c551bab4a4ce231bc99b0647be3241f2b4f3b8d99ac381031f89258a3e515035",
+      "size_bytes": 195671,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/references/brand-creative-lenses.json",
+      "sha256": "e06a5101aa942f78ed612e964faf4a73c69c75e37dee68604dfeeb0b91b92bd3",
+      "size_bytes": 4869,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/references/brand-source-extraction.json",
+      "sha256": "20e42d5533e600764788167acd7a5bbd0f1bf64c06a1b7abc8a354f4a09fc36a",
+      "size_bytes": 43233,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/brand_engine.cjs",
+      "sha256": "40752e336990d00f886157cc2db3380d9db77c956333207e0e43676fa3ddb85e",
+      "size_bytes": 4947609,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/brand_engine_cli.cjs",
+      "sha256": "4eb0c3d11b94e97af1ce7fbd1f744e59cdca2f9732ad0c558b9bd2e062174d67",
+      "size_bytes": 8286,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/brand_engine_test.cjs",
+      "sha256": "2e4876c7f789702492280ecfca610094a4d988fd250d3965c519f4767b1a51f8",
+      "size_bytes": 5287,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/check_flyer.py",
+      "sha256": "b7e4cee17a0541cca70c099c6613cee09234b5d67cf047dc0ff4e0da46266033",
+      "size_bytes": 21728,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/check_thumbnail.py",
+      "sha256": "5dbd9fa5e2edd06e736d549dda8220300d21813d989296daefc06f07e62867c8",
+      "size_bytes": 23709,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/finish_still.py",
+      "sha256": "c365e869115b890124a6c55bbc892bb18559053e7818afda9676340df56b9fe8",
+      "size_bytes": 34231,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/design-mental-world-flyers/scripts/make_thumbnail.py",
+      "sha256": "35f849d9ba9e989b1a602aa398768dd485b88d8e2859e32ed62ff31180a8e145",
+      "size_bytes": 48987,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/references/brand-aesthetics-index.json",
+      "sha256": "c551bab4a4ce231bc99b0647be3241f2b4f3b8d99ac381031f89258a3e515035",
+      "size_bytes": 195671,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/references/brand-creative-lenses.json",
+      "sha256": "e06a5101aa942f78ed612e964faf4a73c69c75e37dee68604dfeeb0b91b92bd3",
+      "size_bytes": 4869,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/references/brand-source-extraction.json",
+      "sha256": "20e42d5533e600764788167acd7a5bbd0f1bf64c06a1b7abc8a354f4a09fc36a",
+      "size_bytes": 43233,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/schemas/documentary-look-profile.schema.json",
+      "sha256": "f04190097cab435c9f2d62f82ef2afa2abe1ff165f9d5cbe24545f8d6de79aa5",
+      "size_bytes": 34510,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/align_words.py",
+      "sha256": "189fb74a9256e094939b52557eda1fee7f9c6622be48ab404b2e883f72cd10f6",
+      "size_bytes": 26134,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/asset_manifest.py",
+      "sha256": "8977266c299194b30181bc616126569c0fa2b38bd7de1baaebe5d6727bb8d9fb",
+      "size_bytes": 11578,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/brand_engine.cjs",
+      "sha256": "40752e336990d00f886157cc2db3380d9db77c956333207e0e43676fa3ddb85e",
+      "size_bytes": 4947609,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/brand_engine_cli.cjs",
+      "sha256": "4eb0c3d11b94e97af1ce7fbd1f744e59cdca2f9732ad0c558b9bd2e062174d67",
+      "size_bytes": 8286,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/brand_engine_test.cjs",
+      "sha256": "2e4876c7f789702492280ecfca610094a4d988fd250d3965c519f4767b1a51f8",
+      "size_bytes": 5287,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/build_look_profile.py",
+      "sha256": "61a3c962bb38ae7141baaa040c159a845ff73c2b17a7914c73c83ca63145b7f6",
+      "size_bytes": 39321,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/cc0_sfx.py",
+      "sha256": "611c2e06b204672ec3677104ed41a6f110312e97fccd1b8607f5f1d6ef6d6adf",
+      "size_bytes": 11402,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/choreography_test.py",
+      "sha256": "4e1d4cba18d8efd8847e6b973167ce52832520c79841957c574c96117755b593",
+      "size_bytes": 12190,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/__init__.py",
+      "sha256": "9ae543a057c7ec94ae4961af1cdceb4607752143af17d724f8be1d4c742ca07f",
+      "size_bytes": 101,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/__main__.py",
+      "sha256": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+      "size_bytes": 47,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/backgrounds.py",
+      "sha256": "b449f12ae39928ad1c58f9b9f6ff55fcada07ed24f5ee6ffecf14d7226863530",
+      "size_bytes": 7112,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+      "sha256": "a37e40415c4bb37cbd81ca6a637db7b162705501fa12f247a9b13d1bd7e6e0ae",
+      "size_bytes": 21060,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/components.py",
+      "sha256": "28b12737fb47c18dea18d1eaccc8eb382fdefde7dcbe4cdc05251fb33d541f0b",
+      "size_bytes": 25761,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/easing.py",
+      "sha256": "e53fb3728bcb898e511d88c5bec24943a0d2e6bcdeb1593ca2575c46c05a2721",
+      "size_bytes": 2320,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/examples/build_example.py",
+      "sha256": "49c4c9f4b59c336a074d3d891f92366fc6deaa7f80fb126531838da70505c0aa",
+      "size_bytes": 8370,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/finishing.py",
+      "sha256": "f38b17820029397141ab97a76e5ead48ba6c8d23a20d59ee54e5051de3c3a6f3",
+      "size_bytes": 10686,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py",
+      "sha256": "8ef91687c4464056a9afa62d8fc68a83ed5381fe3bc59fe0f5a4bc03a8cf6039",
+      "size_bytes": 17143,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/render_parallel.py",
+      "sha256": "2436db0064bbd25786b8ac225216b2a2d7fe9ddb97f40c2d5a769d925c89c327",
+      "size_bytes": 5021,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+      "sha256": "29dee0e44f9a5884a02211a7d46c7795c3506b57d23195109937967bb46e16a8",
+      "size_bytes": 74319,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/textures.py",
+      "sha256": "62148ac202d4f6d95cc0184768457707b97e852a11f8d4250ea61a85e15fb403",
+      "size_bytes": 11827,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/transfers.py",
+      "sha256": "1288aab1dbcdee29499b477b02b857679336351b4031b6335cda585754fd5497",
+      "size_bytes": 15956,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/compositor/typography.py",
+      "sha256": "442d3cdcebfb3abb16f02d8fe9772224efffb302d7e5471c38c5c172b3965e8e",
+      "size_bytes": 15248,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/detect_environment.py",
+      "sha256": "5ca0299e43d31c6aa2e2b661915f5c79704d9fbd7876a8378978bc542d1ea37d",
+      "size_bytes": 21522,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/documentary_pipeline.py",
+      "sha256": "9ee074f75df6513d2c5d198ca630f3575fd7d693ff887aa3b1220433d4aa4155",
+      "size_bytes": 60694,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+      "sha256": "29dd343ee5ac3e48f7788147da4d7ef40af7f5045c02efebad52cff2d6a799ad",
+      "size_bytes": 11693,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/extract_review_evidence.py",
+      "sha256": "1f6209100b9eb9de4a9ae6818c84d4da21fd94c7afb86d1015d47814850730b0",
+      "size_bytes": 35647,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/finish_edit.py",
+      "sha256": "d4178e833907d23b92c1fe463664bde904791621a861227ad3513616c9a9104b",
+      "size_bytes": 18580,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/look_profile.py",
+      "sha256": "9e68c3f1cf9ee267e45183439832ffd20ed6af23553654102656857f9d265f7b",
+      "size_bytes": 23336,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/make_brand_grade.py",
+      "sha256": "b0364ef43ebdd2bf9151eca6066c45dcccdeb5ee97b7dc3f10cfe3468061fb2e",
+      "size_bytes": 25625,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/make_documentary_score.py",
+      "sha256": "92d527e02d67f9608c2001b818f201e71d5dda0ece99d7493a5493011ec962b4",
+      "size_bytes": 11589,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/media_tools.py",
+      "sha256": "8ec9cf05104e68879ff1a01691a59c9ba1fc8c8d2ad139343e55d83a62b8696a",
+      "size_bytes": 15321,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/mix_audio.py",
+      "sha256": "851f87ffe72ed0fcebd6c861403fffb6f18d5cd97b7b661f86c579ed57fc8d64",
+      "size_bytes": 31192,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/plan_timing.py",
+      "sha256": "eca99c517ab6a29cab93bb312cbdf3a64bb1980ee8a20ef2f053593b1d862612",
+      "size_bytes": 32784,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/prepare_cutouts.py",
+      "sha256": "006a0ae9f01d9f75f3bb9fcbe05f6f20d254a1d1d6508fde1304ac166914a051",
+      "size_bytes": 20223,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/quality_metrics.py",
+      "sha256": "171e7f4c526de5bc220d20327cb81284fce5332464ef6f5c51888270e9ce3ade",
+      "size_bytes": 20022,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/quality_triage.py",
+      "sha256": "5472f686ec860e11b71a689779aa03b73152049485983399e6609b09ab70b8d5",
+      "size_bytes": 63555,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/render_brand_board.py",
+      "sha256": "cb89d5a12c3271454fb62effae787ff85bfcb8e71f5c5e0798cd858989f4118b",
+      "size_bytes": 13137,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/render_scene.py",
+      "sha256": "ab6056b3a8191860722053de3dcc988993389406335436f5fedae2b635606096",
+      "size_bytes": 160,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/sfx_kit.py",
+      "sha256": "950a9cede129d591b23c29ed5d37c4d53a4eead797b298695a507efb5edca2c1",
+      "size_bytes": 43066,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/sound_profile.py",
+      "sha256": "106d699ff2f17d23fddf96d50c2df078bbffafd5b602ce72b7d8ccd4615c8f42",
+      "size_bytes": 4391,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/timing_test.py",
+      "sha256": "18cede39fc82a804de012d62e816e4c19896f3549c9d3025989108a695458675",
+      "size_bytes": 13386,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_choreography.py",
+      "sha256": "2176ef1c7ba41dbc8679fd4b7424013de0b4cdc567b3b3620d88d8abf6b53ac4",
+      "size_bytes": 22426,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_look_profile.py",
+      "sha256": "24bef6b2410127c0b5148b1e15f4e61b2794ccc77ee0cd445687d958748e524d",
+      "size_bytes": 6359,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_shot_design.py",
+      "sha256": "000850cee201946a3c03b35e1c3d65d4e2d3765775a41f583d0d7699ec080599",
+      "size_bytes": 18709,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_style_mode.py",
+      "sha256": "7d6a7bf389af08f733de16a632ee8f4925e9ce48a6383452d3963bcc48442c42",
+      "size_bytes": 18119,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/validate_timeline.py",
+      "sha256": "816b44805b2654f7a63845894a2eb9e90a26392ca79d652cfffb6355d1a1f626",
+      "size_bytes": 29806,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/scripts/world_lookup.py",
+      "sha256": "fc0ad1bbd76bfc507f98517bd51189605be1737faa1abe40c783e44558a40ec0",
+      "size_bytes": 6433,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_compositor_render.py",
+      "sha256": "c6228a45e6dbbb585bbb683806b27514c7813dcd2ea71f96f0a0bdaf30c1f46b",
+      "size_bytes": 12497,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_compositor_transfers.py",
+      "sha256": "94624e15e353ffce4ac90888aca5e3b5672ea952d3bc0ff986f25e7f307a1e07",
+      "size_bytes": 42134,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_audio_review.py",
+      "sha256": "f6e7704c6defd76f3c004ad65d560f2534ad325e46662ead229d08602949c28d",
+      "size_bytes": 12330,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_backgrounds.py",
+      "sha256": "fe034653291d6c9d3eb8c98a003b51f095968c2f5da7358fb6fcfdaf7375b6d0",
+      "size_bytes": 7694,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_demo.py",
+      "sha256": "647919dd4c2c4d441507c16987d815e82e82b31f1eb66f03d91ab6cd8a4669ba",
+      "size_bytes": 37197,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_object_materials.py",
+      "sha256": "e6bcc03fc6323581d4f67148c8540b16110ba4f3c900487f7b682fee7e9b0ac5",
+      "size_bytes": 12591,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_readability.py",
+      "sha256": "6187f8a26ad71ca7f4a69998fa12715647809e753a34945f7ffbe7a8dd787a4d",
+      "size_bytes": 30575,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_documentary_temporal_type.py",
+      "sha256": "410d624af98ea9c1f3e224a00f33638b57257897fc67d8bee377c9f31767da9c",
+      "size_bytes": 9803,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_look_profile.py",
+      "sha256": "ef531f192020f9940dea5664a07eb4507ad5d298ef6902f4aa2f2fb8b23c7191",
+      "size_bytes": 23364,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_profile_render.py",
+      "sha256": "c2627fd1995e9de97cee0a7682760a8b0bfb59d220e9e6e4c2e6e87fa52505b1",
+      "size_bytes": 19540,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "skills/direct-mental-world-motion/tests/test_visible_exposure.py",
+      "sha256": "83e25550015ecda2b60cfc70a78923ce74e64b66b4f231023c8639a0301fade9",
+      "size_bytes": 18935,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "tests/test_brand_single_source.py",
+      "sha256": "f08ce4ce63a44e72b17b01179805bcab8a725203eda71c6b79d45d0e5a4de22f",
+      "size_bytes": 14302,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    },
+    {
+      "path": "tools/run_offline_acceptance.py",
+      "sha256": "9d2afad2a8177445f7f84917057a07604fa8944bd87e93d07e18254224c3c4c2",
+      "size_bytes": 12048,
+      "recorded_hash_matches": true,
+      "recorded_size_matches": true,
+      "committed_bytes_match": true
+    }
+  ],
+  "scope": "Fresh identity recheck of previously completed 173 passing selected regressions, not a claim to rerun 173 tests."
+}

@@ -1,0 +1,18 @@
+test_actual_path_without_node_builds_descriptor_missing_fonts_and_controls (test_brand_engine_python.PythonOnlyTests.test_actual_path_without_node_builds_descriptor_missing_fonts_and_controls) ... ok
+test_caches_and_returned_objects_do_not_contaminate_another_brand (test_brand_engine_python.PythonOnlyTests.test_caches_and_returned_objects_do_not_contaminate_another_brand) ... ok
+test_no_network_or_process_is_used_by_evaluator (test_brand_engine_python.PythonOnlyTests.test_no_network_or_process_is_used_by_evaluator) ... ok
+test_provenance_identifies_python_and_every_pinned_reference (test_brand_engine_python.PythonOnlyTests.test_provenance_identifies_python_and_every_pinned_reference) ... ok
+test_source_change_is_rejected_before_any_substitution (test_brand_engine_python.PythonOnlyTests.test_source_change_is_rejected_before_any_substitution) ... ok
+test_standalone_flyer_copy_needs_no_motion_tree_node_or_site_packages (test_brand_engine_python.PythonOnlyTests.test_standalone_flyer_copy_needs_no_motion_tree_node_or_site_packages) ... ok
+test_all_1728_ordered_blends_and_360_explicit_hues (test_brand_engine_python.RealNodeParityTests.test_all_1728_ordered_blends_and_360_explicit_hues) ... ok
+test_all_world_subsets_aesthetic_evidence_and_focus (test_brand_engine_python.RealNodeParityTests.test_all_world_subsets_aesthetic_evidence_and_focus) ... ok
+test_cli_arguments_preserve_reference_numeric_and_list_semantics (test_brand_engine_python.RealNodeParityTests.test_cli_arguments_preserve_reference_numeric_and_list_semantics) ... ok
+test_every_catalogue_font_confirmation_preserves_classification_and_evidence (test_brand_engine_python.RealNodeParityTests.test_every_catalogue_font_confirmation_preserves_classification_and_evidence) ... ok
+test_fixed_catalogue_collation_matches_real_english_node_comparison (test_brand_engine_python.RealNodeParityTests.test_fixed_catalogue_collation_matches_real_english_node_comparison) ... ok
+test_full_cli_results_across_worlds_journeys_aliases_and_font_roles (test_brand_engine_python.RealNodeParityTests.test_full_cli_results_across_worlds_journeys_aliases_and_font_roles) ... ok
+test_invalid_inputs_fail_with_the_reference_messages (test_brand_engine_python.RealNodeParityTests.test_invalid_inputs_fail_with_the_reference_messages) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 19.757s
+
+OK

@@ -1,0 +1,42 @@
+{
+  "schema": "documentary-c2-prepared-records/1",
+  "files": [
+    {
+      "source_label": "evidence/delivery-tests/tests.log",
+      "published": "delivery-tests.log",
+      "sha256": "23761a22eb7efc929e3856cd28b4c41eec6738fd0061bf87f8b3eba3807de8e5",
+      "size_bytes": 6844,
+      "transformation": "none"
+    },
+    {
+      "source_label": "evidence/delivery-tests/results.json",
+      "published": "delivery-tests.json",
+      "sha256": "4a039a0f037fe53efd0f20cdf1b4eb4960955f1bd39c5cf7d98bc033b46af1ee",
+      "size_bytes": 7658,
+      "transformation": "none"
+    },
+    {
+      "source_label": "evidence/test-source-check.json",
+      "published": "test-source-check.json",
+      "sha256": "fe7c2d16c5dc7ec30e4dc665f32739cb7d2c1046afe5a80f6d13bbd62840730a",
+      "size_bytes": 27715,
+      "transformation": "none"
+    },
+    {
+      "source_label": "evidence/brand-profile-comparison.json",
+      "published": "brand-profile-comparison.json",
+      "sha256": "e39580748ba4ac4b7622dfac695182982f74720ef9ef4bfb42f142b73ff625fa",
+      "size_bytes": 36755,
+      "transformation": "none"
+    },
+    {
+      "source_label": "evidence/current-upstream-license-verification.json",
+      "published": "current-upstream-licenses.json",
+      "original_sha256": "7e8dc3faf487540dbf1e73a3b4dff6d83fd94c320b7dedc2e803f7b536a06aec",
+      "original_size_bytes": 11937,
+      "published_sha256": "6c7a10b5f03667e1cb0f7837b8c890670b395c68a43943d8e4fd6fa875d63b3c",
+      "transformation": "Only the original fetch receipt path is replaced by its evidence-relative source label. All licence contents, recorded hashes, sizes and comparisons are unchanged."
+    }
+  ],
+  "scope": "These completed test/configuration/licence records establish their stated scopes only. Final films and acceptance decisions are separate."
+}

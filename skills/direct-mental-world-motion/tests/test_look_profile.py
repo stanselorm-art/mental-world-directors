@@ -92,6 +92,7 @@ class LookProfileTests(unittest.TestCase):
         with self.assertRaisesRegex(ProfileError, "creator/channel"):
             build_profile(descriptor={"subject_company": "Actual Company", "name": "Actual Company", "confirmed": True}, output=self.output)
 
+    @unittest.skipUnless(shutil.which("node"), "Real Node reference is optional; Python-only runtime builds have dedicated coverage")
     def test_actual_unchanged_node_engine_palette_exactness_and_font_evidence(self):
         descriptor = {"name": "Confirmed Fiction", "fictional": True, "confirmed": True, "archetypes": ["Magician", "Ruler", "Outlaw"], "worlds": ["Sci-Fi"], "journey": "Rites of Passage"}
         actual = subprocess.run(["node", str(SCRIPTS / "brand_engine_cli.cjs"), "-"], input=json.dumps(descriptor), text=True, capture_output=True, check=True)

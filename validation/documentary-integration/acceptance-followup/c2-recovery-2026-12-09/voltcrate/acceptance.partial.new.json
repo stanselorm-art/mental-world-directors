@@ -1,0 +1,78 @@
+{
+  "schema": "documentary-acceptance-decision/1",
+  "status": "not_accepted",
+  "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+  "packet": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-delivery/voltcrate-review-packet/packet.json",
+    "sha256": "d50cd789f154a2f952f51294cc7a6ab0eb7b97b1f974b97c3c11f1915991db3d",
+    "size_bytes": 2113
+  },
+  "decisions": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/voltcrate-new-writing-review/self-score.partial.new.json",
+    "sha256": "a078c828a5a02a656c5d8cac4bfb0180d7380406efe67dcf26c8a9a20d16fa7b",
+    "size_bytes": 9340
+  },
+  "technical_evidence": {
+    "design_gate": {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-recovery-evidence/voltcrate-new-native-bind-01/final-design-validation.json",
+      "sha256": "927cfe72151cffc5ed63cc978fe3b1097f08fceeea0beea572cf02d8aab166e3",
+      "size_bytes": 777
+    },
+    "audio_review": {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-delivery/voltcrate-review-packet/evidence/audio-review.json",
+      "sha256": "fd4fda9f3919ccf052abd118a0ec8413f1bc1fea8ca44585eaf0a61c7849b408",
+      "size_bytes": 31673
+    }
+  },
+  "reviewer": "brand_pipeline_audit; new text-only review after workspace reset",
+  "scores": {
+    "Layering/depth": null,
+    "Camera": null,
+    "Finishing": null,
+    "Typography": null,
+    "Editing rhythm": null,
+    "Sound design": null,
+    "Voice": null,
+    "Writing": 4,
+    "Brand fit": null
+  },
+  "normal_speed_visual_coverage": {
+    "complete": false,
+    "covered_seconds": 0,
+    "missing_ranges": [
+      [
+        0.0,
+        60.166666666666664
+      ]
+    ],
+    "tolerance_seconds": 0.08333333333333333
+  },
+  "audible_coverage": {
+    "complete": false,
+    "covered_seconds": 0,
+    "missing_ranges": [
+      [
+        0.0,
+        60.166666666666664
+      ]
+    ],
+    "tolerance_seconds": 0.08333333333333333
+  },
+  "unresolved": [
+    "No locally hashed movie selection was recorded by the playback page",
+    "The playback duration was not observed or does not match the exact film",
+    "Whole-film normal-speed visual review remains incomplete or unconfirmed",
+    "Whole-film audible review remains incomplete or unconfirmed",
+    "Native-frame findings remain unconfirmed",
+    "Layering/depth: unverified",
+    "Camera: unverified",
+    "Finishing: unverified",
+    "Typography: unverified",
+    "Editing rhythm: unverified",
+    "Sound design: unverified",
+    "Voice: unverified",
+    "Brand fit: unverified"
+  ],
+  "scope": "Recorded nine-category review, full playback declarations and bound native/audio gates for this exact film.",
+  "notice": "Hashes, playback records and declared scores do not independently prove human attention or artistic quality. Only an actual reviewer may record perceptual observations. Execution permission is not review approval."
+}

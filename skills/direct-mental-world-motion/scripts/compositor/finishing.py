@@ -3,6 +3,13 @@
 Numeric grade uses normalized sRGB code values. Bloom uses linear light.
 CIELAB D65 DeltaE76 compares quantized 8-bit grade patches; this does not
 certify the visual effect of grain, vignette or other spatial operations.
+
+Opt-in collage finishing order and the soft S-curve are adapted from
+99phx/documentary-collage-motion, references/02-colors-and-looks.md and
+scripts/style_grade.py, commit c2c32f4f26680fad736008cfea066403c24473c7.
+Copyright (c) 2026 Paul Dantas, MIT; retained notice:
+third_party/documentary-collage-motion/LICENSE. Existing no-preset finishing
+is preserved; source values are calibrated to the fixed local craft bounds.
 """
 from __future__ import annotations
 
@@ -33,9 +40,15 @@ def resolved_settings(settings=None):
         raise ValueError("Finishing settings must be an object")
     result = deepcopy(DEFAULT_FINISHING)
     for key, value in (settings or {}).items():
+        if key == "collage":
+            from .collage_looks import resolved_collage_settings
+            result[key] = resolved_collage_settings(value)
+            continue
         if key not in result:
             raise ValueError(f"Unknown finishing setting: {key}")
         if isinstance(result[key], dict):
+            if key == "grade" and isinstance(value, dict) and "soft_contrast" in value:
+                result[key]["soft_contrast"] = number(value["soft_contrast"], "soft contrast", .8, 1.25)
             if not isinstance(value, dict) or set(value)-set(result[key]):
                 raise ValueError(f"Unsupported {key} finishing settings")
             result[key].update(value)
@@ -62,9 +75,14 @@ def numeric_grade(rgb, settings=None):
     shadows = _triple(grade["shadow_tint"], "shadow tint", -1, 1)
     highlights = _triple(grade["highlight_tint"], "highlight tint", -1, 1)
     saturation = number(grade["saturation"], "saturation", 0, 3)
-    if np.all(lift == 0) and np.all(gamma == 1) and np.all(gain == 1) and saturation == 1 and np.all(shadows == 0) and np.all(highlights == 0):
+    soft = number(grade.get("soft_contrast", 1), "soft contrast", .8, 1.25)
+    if np.all(lift == 0) and np.all(gamma == 1) and np.all(gain == 1) and saturation == 1 and np.all(shadows == 0) and np.all(highlights == 0) and soft == 1:
         return np.clip(rgb, 0, 1)
     result = np.maximum(rgb + lift, 0) ** (1/gamma) * gain
+    if soft != 1:
+        bounded = np.clip(result, 0, 1)
+        left, right = bounded**soft, (1-bounded)**soft
+        result = left/(left+right)
     luma = result @ np.array([.2126, .7152, .0722], np.float32)
     result = luma[..., None] + saturation * (result - luma[..., None])
     luma = np.clip(luma, 0, 1)[..., None]
@@ -133,7 +151,7 @@ def _aberration(rgb, amount):
     return result
 
 
-def finish_frame(image_rgb, settings, *, frame, seed):
+def finish_frame(image_rgb, settings, *, frame, seed, profile=None):
     """Apply grade → bloom/halation → vignette → grain → optics → delivery.
 
     Temporal averaging belongs to the renderer and must happen before this
@@ -144,6 +162,13 @@ def finish_frame(image_rgb, settings, *, frame, seed):
     amount = number(cfg["aberration_px"], "aberration_px", 0, 1.5)*scale
     frame = number(frame, "frame", -float("inf"))
     rgb = numeric_grade(np.asarray(image_rgb.convert("RGB"), np.float32)/255, cfg["grade"])
+    collage = cfg.get("collage")
+    if collage is not None:
+        if profile is None or not profile.get("look_preset"):
+            raise ValueError("Collage finishing requires its actual active brand look profile")
+        from .collage_looks import optical_prepass, paper_finish
+        rgb = optical_prepass(rgb, collage, scale=scale, edge_fringe=cfg["aberration_px"])
+        rgb = paper_finish(rgb, collage, profile, seed=seed)
     h, w = rgb.shape[:2]
     bloom, halation = cfg["bloom"], cfg["halation"]
     threshold = number(bloom["threshold"], "highlight threshold", 0, 1)
@@ -186,7 +211,7 @@ def finish_frame(image_rgb, settings, *, frame, seed):
         luma = rgb @ np.array([.2126, .7152, .0722], np.float32)
         envelope = (1-weight)+weight*np.sqrt(np.clip(4*luma*(1-luma), 0, 1))
         rgb = np.clip(rgb+noise[..., None]*gs*envelope[..., None], 0, 1)
-    rgb = _aberration(rgb, amount)
+    if collage is None: rgb = _aberration(rgb, amount)
     image = Image.fromarray(np.uint8(np.rint(np.clip(rgb, 0, 1)*255)), "RGB")
     for kind in ("light_leak", "dust", "scratches"):
         options = cfg[kind]

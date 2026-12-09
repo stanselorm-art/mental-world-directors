@@ -1,0 +1,263 @@
+{
+  "schema": "documentary-packaging-native-review/1",
+  "reviewer": "brand_pipeline_audit; actual PNGs opened through view_image at saved dimensions",
+  "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+  "report": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/package-report.json",
+    "sha256": "fcbec242f5a3dd08cd8abbc1aa62e5ea713a60ca7cbc48dee46ff204157a3855",
+    "bytes": 16533
+  },
+  "profile": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/direction/look_profile.json",
+    "sha256": "f85b16bb0fa4ac449dc6fb3278b5e8321232299b2a4fe3940331fe0a3540f100",
+    "bytes": 164395
+  },
+  "decision": "no_concrete_static_blocker_found",
+  "scope": "Independent supplemental inspection of three saved 1280x720 concept PNGs, all three actual 168x94 previews without zoom, the saved 1080x1350 flyer, current brand board, and final-movie native frame 4. This is not a numeric craft score, normal-speed movie review or listening review.",
+  "inspected_pngs": [
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/thumbnail-hidden-cost.png",
+      "sha256": "5a013ec92d840591a56761cd52c83bbebb09d97cdbcd3093e86c3aa361fb3a2a",
+      "bytes": 1720543,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/thumbnail-hidden-cost-168x94.png",
+      "sha256": "87c045834c1929d614682ac85bac5c125e27680f6a82e410695f1cd455f2a3f0",
+      "bytes": 25727,
+      "dimensions": [
+        168,
+        94
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/thumbnail-broken-promise.png",
+      "sha256": "598ca8ca461635af9e127bef75da6594177d99f70beb15d9b380eb3717187019",
+      "bytes": 1744118,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/thumbnail-broken-promise-168x94.png",
+      "sha256": "bcbf8a1d2e94d1d6368276419db45348b0447fdce730bbb877995b1684b019d4",
+      "bytes": 26870,
+      "dimensions": [
+        168,
+        94
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/thumbnail-success-hides.png",
+      "sha256": "14010aa9e27423e7db26b23fbab8628a2149247153df5be819ac75bd7252e018",
+      "bytes": 1801543,
+      "dimensions": [
+        1280,
+        720
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/thumbnail-success-hides-168x94.png",
+      "sha256": "4d67278291f2f902dcff8597bbdbcdfda939c64998b2f9fdb361b3a4893b1b23",
+      "bytes": 25083,
+      "dimensions": [
+        168,
+        94
+      ]
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/flyer.png",
+      "sha256": "8e8def8d78d21c6d98283218c12f254a35fd554329d4340ef3e03ab2d2f2bbe1",
+      "bytes": 2774169,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    }
+  ],
+  "concept_reviews": [
+    {
+      "id": "hidden-cost",
+      "headline": "THE HIDDEN COST",
+      "decision": "pass_within_static_scope",
+      "full_observation": "All three cream condensed headline words are whole, stacked at left with clear margin. One pale gray parcel dominates the right: top, left and front planes, seams, lime tape across the top and down the face, raised barcode plate, and ground shadow remain distinct. An angled olive receipt plane with five lime lines protrudes beneath the parcel, giving a visible concealment relationship. No obvious cropped glyph, intersecting settled plane or broken parcel edge was identified.",
+      "actual_168x94_observation": "I can read THE, HIDDEN and COST in the saved 168x94 PNG without enlargement. The parcel and lime-lined sheet beneath it remain distinct; the barcode is a small label rather than readable fine detail."
+    },
+    {
+      "id": "broken-promise",
+      "headline": "ONE BROKEN PROMISE",
+      "decision": "pass_within_static_scope",
+      "full_observation": "One parcel is on the left with the complete cream ONE / BROKEN / PROMISE headline on the right. A lime tether bends up from the lower left and breaks near the middle; the jagged end and detached pieces are separated visibly. The shadow grounds the parcel and its face planes and barcode plate remain coherent. No headline obstruction was identified. The broken-connection relationship differs materially from the hidden receipt concept.",
+      "actual_168x94_observation": "I can read ONE, BROKEN and PROMISE in the actual saved preview. The pale parcel, bent lime line and gap with jagged pieces are discernible. Fine fragments are reduced at this size, but the break cue remains visible."
+    },
+    {
+      "id": "success-hides",
+      "headline": "WHAT SUCCESS HIDES",
+      "decision": "pass_within_static_scope",
+      "full_observation": "The complete WHAT SUCCESS headline sits over HIDES. A single centered parcel conceals the lower middle of ascending lime and olive columns on a baseline. This is symbolic growth imagery: no visible axes, measurements or numerical assertion. The parcel is smaller than in the other two concepts, but retains a clear silhouette and relationship to the bars. No missing headline glyph or clipping was identified.",
+      "actual_168x94_observation": "I can read WHAT SUCCESS and HIDES in the actual saved preview. The central pale parcel and ascending green bars are discernible. The parcel is the smallest of the three and its fine barcode details are not readable; the primary concealment relationship remains visible."
+    }
+  ],
+  "flyer_review": {
+    "image": {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/flyer.png",
+      "sha256": "8e8def8d78d21c6d98283218c12f254a35fd554329d4340ef3e03ab2d2f2bbe1",
+      "bytes": 2774169,
+      "dimensions": [
+        1080,
+        1350
+      ]
+    },
+    "decision": "pass_within_static_scope",
+    "exact_copy": {
+      "title": "The Promise of Tomorrow",
+      "subtitle": "A fictional documentary about the price of a promise.",
+      "footer": "ASTER RELAY / FICTIONAL STORY"
+    },
+    "observation": "The title reads The Promise of / Tomorrow, with a large condensed cream hierarchy. The subtitle reads A fictional documentary / about the price of a promise. The footer reads ASTER RELAY / FICTIONAL STORY. All copy is whole and has visible surrounding margin. One large parcel occupies the lower center, with distinct light top and side planes, lime wrapping stripe, seam, raised barcode label, receipt lines beneath and contact shadow. A lime divider separates the footer. The lower-right lightning mark and both diagonal corner-bracket details are whole; no crop was identified.",
+    "creator_mark": {
+      "source_svg_path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/direction/look_profile.assets/logos/logo-05c1bdeb3725.svg",
+      "source_sha256": "05c1bdeb3725ac6015d28890426589c773de7814676a676a4e45a1729c57619b",
+      "observation": "The visible lime bolt and two corner brackets agree with the profile SVG source, which was read, and the corresponding mark visible on the board. This confirms observed asset consistency, not external trademark or rights authentication."
+    }
+  },
+  "branding_review": {
+    "board": {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/brand_look/a9fb0ff10358681d768f/attempt-0czxdk92/direction/brand_board.png",
+      "sha256": "9f101b66d7ec67f34761e40dd3860fb982ed745935864cc745366dd5a0f08e7d",
+      "bytes": 4374088,
+      "dimensions": [
+        1800,
+        3043
+      ]
+    },
+    "observation": "The packaging and film use the current Voltcrate board's dark base, cream condensed display lettering, bright lime tape and graphic lines, and coarse textured ground. The flyer lightning mark agrees with the board. The parcel's light metallic planes and the olive paper relationship surfaces fit the configured metal/newsprint treatment. The package does not use every palette color in every still; it retains the dominant dark/cream/lime hierarchy seen in the opening movie. The board lists Open Sans Condensed for display/numerals and Lato for text, matching the package report.",
+    "profile_values_read": {
+      "base": "#0D0F0E",
+      "ink": "#F4F2DB",
+      "primary_accent": "#DBFF00",
+      "secondary_accent": "#FF2BA6",
+      "display_font": "Open Sans Condensed",
+      "text_font": "Lato",
+      "textures": {
+        "paper_kind": "newsprint",
+        "surface": "metal",
+        "edge": "torn",
+        "grain_character": "coarse",
+        "strength": 0.075
+      },
+      "motion": {
+        "easing": "ease_out_cubic",
+        "overshoot": 0.08,
+        "speed": 1.45,
+        "highlight_style": "box",
+        "transition_seconds": 0.3
+      },
+      "sound": {
+        "genre": "electronic documentary score",
+        "instruments": [
+          "pulse synthesizer",
+          "filtered bass",
+          "electronic percussion"
+        ],
+        "timbre": "digital",
+        "reverb_space": "tight room",
+        "bpm": 140,
+        "voice_gain_db": 0,
+        "music_gain_db": -18,
+        "sfx_gain_db": -7,
+        "ambience_gain_db": -25,
+        "sfx_brightness": 0.85,
+        "sfx_pitch": 1.2,
+        "reverb_delay_ms": 22,
+        "reverb_decay": 0.1,
+        "score_density": 0.65,
+        "sting_notes": [
+          0,
+          12,
+          7,
+          15
+        ],
+        "rhythm_division": 2,
+        "sfx_parameters": {
+          "paper_rustle": {
+            "brightness": 0.8
+          },
+          "mechanical_click": {
+            "frequency": 2400
+          }
+        }
+      }
+    },
+    "scope": "Texture/material/type/color consistency is visually inspected. Motion settings inform frozen relationship geometry; still PNGs do not demonstrate motion timing. Sound values are metadata only here and were not listened to."
+  },
+  "opening_hero_review": {
+    "frame_id": 4,
+    "time_seconds": 0.16666666666666666,
+    "image": {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/review/a851827aacef5247d83d/attempt-bmcaut5r/review.review/frames/frame_000004.png",
+      "sha256": "9cbfb3c170dc91af510a27bb0514b3ec93b536cbfb1d9932d28ccf924ec08b8f",
+      "bytes": 2206773,
+      "dimensions": [
+        1920,
+        1080
+      ]
+    },
+    "decision": "visually_matches_first_three_seconds",
+    "observation": "At frame 4, the large opening parcel has the same pale face planes, lime tape across the top and down the front, raised barcode label, seam and overall silhouette visible in the packaging. It appears in front of the warehouse context and smaller parcels. The packaging isolates this hero on a dark ground and adds its concept relationship; the film rotates/scales it in the warehouse. The actual final-movie hero is therefore visible within the first three seconds and agrees in identity with the package.",
+    "source_correspondence": "Read-only inspection of the opening scene maps S01's hero to props/01-hero-parcel.png. The procedural manifest declares kind parcel, continuous_object_variant 0 and the exact same look-profile SHA256. demo_deliver calls the same prop('parcel', profile, variant=0, cutout=True) generator before packaging. This supports source design identity; the film and package source PNG bytes are not claimed identical.",
+    "opening_source_asset_sha256": "652d69ce4ffe4df18ae1abfb81d5cfe688cc4e0bf401ba400b196515de38d738",
+    "packaging_hero_sha256": "ab9856845ea4b6595d2c68c2f29ce0111511ac6a63569b6d460b6c20cc7b765d"
+  },
+  "selection": {
+    "concept": "hidden-cost",
+    "scope": "Authored brief recommendation; no A/B result, audience experiment, click-through prediction or independent ranking is claimed.",
+    "selected_file_identity": {
+      "thumbnail": {
+        "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/thumbnail.png",
+        "sha256": "5a013ec92d840591a56761cd52c83bbebb09d97cdbcd3093e86c3aa361fb3a2a",
+        "bytes": 1720543,
+        "dimensions": [
+          1280,
+          720
+        ]
+      },
+      "preview": {
+        "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/thumbnail-168x94.png",
+        "sha256": "87c045834c1929d614682ac85bac5c125e27680f6a82e410695f1cd455f2a3f0",
+        "bytes": 25727,
+        "dimensions": [
+          168,
+          94
+        ]
+      }
+    },
+    "observation": "The selected files are hash-identical aliases of the inspected hidden-cost full and preview images. They were verified by byte identity rather than counted as additional visual inspections."
+  },
+  "provenance_review": {
+    "source_notes": {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/voltcrate/pipeline-work/deliver/127b643a2b146a43bcd7/attempt-t9ykezi7/packaging/SOURCE_NOTES.md",
+      "sha256": "78f1e0f2d7ef530ceba5a963645076e08ff48cab80546fb64c2de2507f51db7b",
+      "bytes": 1665
+    },
+    "observation": "The saved SOURCE_NOTES declares the parcel and procedural relationship geometry as original project artwork, retains Apache-2.0 notice for Open Sans Condensed and OFL-1.1 notice for Lato, and describes the SVG source as pre-finish. These source declarations and retained notices were read; this is not independent rights or identity authentication."
+  },
+  "unchanged_generated_review": {
+    "package_report_manual_review": "not_performed",
+    "package_report_quality_pass": null,
+    "observation": "This supplemental review is outside the project. Original source, package report, generated PNGs/SVGs, look profile and checkpoints remain unchanged."
+  },
+  "exclusions": [
+    "No numerical self-score is assigned by this supplemental static review.",
+    "No normal-speed playback, listening or audio performance is inferred from stills.",
+    "No human audience test or blind-reader validation was performed.",
+    "The 504x94 combined comparison strip was not opened; each of its three source previews was opened separately at its actual 168x94 size.",
+    "The pre-finish SVGs were not round-tripped through desktop publishing applications. Print bleed, CMYK conversion and print readiness were not tested.",
+    "No 9:16 derivative is in this review scope.",
+    "Fine barcode detail is not asserted readable at thumbnail preview size."
+  ]
+}

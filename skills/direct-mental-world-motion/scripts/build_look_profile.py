@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
 """Build a complete, licensed, offline brand look and its measured colour grade."""
+# Optional collage recipes adapted from Paul Dantas (2026), MIT, pinned at
+# c2c32f4f26680fad736008cfea066403c24473c7, references/02-colors-and-looks.md
+# and scripts/style_grade.py under skills/documentary-collage-motion/.
+# Full notice: third_party/documentary-collage-motion/LICENSE; SOURCE_NOTES.md.
 from __future__ import annotations
 
 import argparse
@@ -11,21 +15,22 @@ import os
 from pathlib import Path
 import re
 import shutil
-import subprocess
 import tempfile
 
 from asset_manifest import confined_file, file_sha256
+from brand_engine import BrandEngineError, run as run_brand_engine, runtime_provenance
 from compositor.finishing import resolved_settings, numeric_grade
 from look_profile import (CRAFT, FONT_ROLES, NEUTRAL_PALETTE, PALETTE_ROLES,
     ProfileError, color_rgb, contrast_ratio, leaves, read_json, repair_style,
-    rgb_hex, semantic_leaves, strict_json_loads, validate_profile, validate_svg)
+    rgb_hex, semantic_leaves, strict_json_loads, validate_profile, validate_svg,
+    LOOK_PRESETS, CADENCES, look_variants, reconcile_calibration)
 from make_brand_grade import generate_grade
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_CATALOG = REPO_ROOT / "assets/fonts/catalog.json"
 ENGINE = Path(__file__).with_name("brand_engine_cli.cjs")
 STYLE_SECTIONS = ("palette", "textures", "finishing", "motion", "transition_preferences", "component_skin", "sound", "thumbnail")
-KIT_KEYS = {"schema", "name", "fictional", "brand", "archetypes", "worlds", "journey", "palette", "fonts", "textures", "finishing", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "grade_options", "logo", "description", "guidelines", "brand_role", "subject"}
+KIT_KEYS = {"schema", "name", "fictional", "brand", "archetypes", "worlds", "journey", "palette", "fonts", "textures", "finishing", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "grade_options", "logo", "description", "guidelines", "brand_role", "subject", "look_preset", "cadence", "cadence_phase", "era_split"}
 ENGINE_KEYS = {"name", "archetypes", "worlds", "journey", "brightness", "saturation", "neutral_world", "primary_font", "secondary_font", "aesthetics", "approved_aesthetic_override", "hue_mode", "hues", "expression_weights", "expression_weight_units"}
 
 
@@ -109,12 +114,9 @@ def _mapped_style(archetypes, worlds):
 def _run_engine(descriptor):
     payload = {key: deepcopy(value) for key, value in descriptor.items() if key in ENGINE_KEYS}
     try:
-        result = subprocess.run(["node", str(ENGINE), "-"], input=_json_bytes(payload), capture_output=True, timeout=30, check=False)
-    except (OSError, subprocess.TimeoutExpired) as exc:
-        raise ProfileError("The unchanged local brand engine needs the already-installed Node runtime") from exc
-    if result.returncode:
-        raise ProfileError("Brand engine rejected the confirmed descriptor: " + result.stderr.decode("utf-8", errors="replace").strip())
-    data = strict_json_loads(result.stdout)
+        data = run_brand_engine(payload)
+    except BrandEngineError as exc:
+        raise ProfileError("Brand engine rejected the confirmed descriptor: " + str(exc)) from exc
     if data.get("status") != "ok":
         raise ProfileError("The exact ordered brand-engine preset is unavailable; confirm a supported descriptor instead of inventing colours")
     return data, payload
@@ -226,6 +228,114 @@ def _pointer_get(value, pointer):
     return parent, key
 
 
+def _grade_defaults():
+    return {"strength": 1, "contrast": 1.04, "gamma": 1, "saturation": 1,
+            "shadow_strength": .06, "highlight_strength": .04, "lut_size": 33}
+
+
+def _resolve_look_recipes(profile, source, origins, source_kind, source_reference,
+                          *, look_preset=None, cadence=None, cadence_phase=None):
+    """Resolve recipe < supplied kit < chapter intent before user overrides.
+
+    Recipe defaults never replace identity colours or local licensed assets.
+    An absent opt-in leaves both the old structure and grade options unchanged.
+    The returned per-chapter options are build inputs, not runtime profile keys.
+    """
+    source = source or {}
+    choices = {key: source[key] for key in ("look_preset", "cadence", "cadence_phase") if key in source}
+    for key, value in (("look_preset", look_preset), ("cadence", cadence), ("cadence_phase", cadence_phase)):
+        if value is not None:
+            choices[key] = value
+    preset = choices.get("look_preset")
+    if preset is not None and preset not in LOOK_PRESETS:
+        raise ProfileError("look_preset must be a supported, explicit local recipe")
+    if choices or "era_split" in source:
+        profile["cadence"] = choices.get("cadence", "smooth")
+        profile["cadence_phase"] = choices.get("cadence_phase", 0)
+        if profile["cadence"] not in CADENCES or type(profile["cadence_phase"]) is not int or profile["cadence_phase"] < 0:
+            raise ProfileError("Cadence must be smooth/posterize_10/posterize_12 with a nonnegative integer master-frame phase")
+        for key in ("cadence", "cadence_phase"):
+            explicit = key in choices
+            _record_origins(origins, key, profile[key], source_kind if key in source and explicit else "user_answer" if explicit else "default", source_reference if key in source else "explicit local render choice", "Explicit cadence choice; a preset alone stays smooth" if explicit else "Posterization is opt-in; preserve smooth timing and zero phase")
+    options = _grade_defaults()
+    if preset is None:
+        if "era_split" in source or "collage" in source.get("finishing", {}):
+            raise ProfileError("Collage chapters or materials require an explicit look_preset")
+        if "grade_options" in source:
+            _merge(options, source["grade_options"], "/grade_options")
+        return options, {}
+    from compositor.collage_looks import preset_bundle
+    profile["look_preset"] = preset
+    _record_origins(origins, "look_preset", preset, source_kind if look_preset is None else "user_answer", source_reference if look_preset is None else "explicit local render choice", "Explicit style recipe; brand identity and fixed craft remain separate")
+    base_textures, base_finishing = deepcopy(profile["textures"]), deepcopy(profile["finishing"])
+    def physical(name, authored, prefix):
+        if name == "era_split" or name not in LOOK_PRESETS:
+            raise ProfileError("Every era chapter needs one concrete physical preset")
+        bundle = preset_bundle(name, profile["palette"])
+        variant = {"textures": deepcopy(base_textures), "finishing": deepcopy(base_finishing), "grade": {}, "preset_calibration": deepcopy(bundle["preset_calibration"])}
+        variant["textures"].update(deepcopy(bundle["textures"]))
+        variant["finishing"]["collage"] = deepcopy(bundle["finishing"]["collage"])
+        _merge(variant["finishing"], bundle["finishing"], prefix + "/finishing")
+        resolved_options = _grade_defaults()
+        if "soft_contrast" in bundle["grade_options"]:
+            resolved_options["soft_contrast"] = 1
+        _merge(resolved_options, bundle["grade_options"], prefix + "/grade_options")
+        for supplied in (source, authored):
+            for section in ("textures", "finishing"):
+                if section in supplied:
+                    if section == "finishing" and "grade" in supplied[section]:
+                        raise ProfileError("Chapter finishing.grade is generated; supply grade_options")
+                    _merge(variant[section], supplied[section], prefix + "/" + section)
+            if "grade_options" in supplied:
+                _merge(resolved_options, supplied["grade_options"], prefix + "/grade_options")
+        for section in ("textures", "finishing", "preset_calibration"):
+            _record_origins(origins, (prefix + "/" + section).lstrip("/"), variant[section], "derived", "compositor/collage_looks.py at the recorded source commit", "Resolved optional material recipe, constrained by supplied identity and fixed craft")
+        for supplied, reason in ((source, "Exact supplied global brand style overrides recipe defaults"), (authored, "Exact supplied chapter style overrides global recipe defaults")):
+            for section in ("textures", "finishing"):
+                if section in supplied:
+                    _record_origins(origins, (prefix + "/" + section).lstrip("/"), supplied[section], source_kind, source_reference, reason)
+        return variant, resolved_options
+    if preset != "era_split":
+        if "era_split" in source:
+            raise ProfileError("era_split authoring requires the era_split preset")
+        variant, options = physical(preset, {}, "")
+        profile.update(variant)
+        return options, {}
+    era = source.get("era_split")
+    if not isinstance(era, dict) or set(era) != {"chapters"} or not isinstance(era["chapters"], list) or len(era["chapters"]) < 2:
+        raise ProfileError("era_split requires an explicit object with at least two authored chapters")
+    chapters, chapter_options, seen, previous = [], {}, set(), -1
+    allowed = {"id", "start_frame", "preset", "boundary", "textures", "finishing", "grade_options"}
+    for index, authored in enumerate(era["chapters"]):
+        if not isinstance(authored, dict) or set(authored) - allowed or not {"id", "start_frame", "preset", "boundary"} <= set(authored):
+            raise ProfileError("Each era chapter needs id, start_frame, preset, boundary; only textures, finishing and grade_options are optional")
+        identity, start, boundary = authored["id"], authored["start_frame"], authored["boundary"]
+        if not isinstance(identity, str) or not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,79}", identity) or identity in seen:
+            raise ProfileError("Era chapter IDs must be unique portable local identifiers")
+        if type(start) is not int or start < 0 or (index == 0 and start != 0) or start <= previous:
+            raise ProfileError("Era chapter starts must begin at zero and increase strictly in integer master frames")
+        if index == 0:
+            if boundary is not None:
+                raise ProfileError("The first chapter boundary must be null")
+        elif (not isinstance(boundary, dict) or set(boundary) != {"from", "to", "motivation"}
+              or any(not isinstance(v, str) or not v.strip() for v in boundary.values()) or boundary["from"] == boundary["to"]):
+            raise ProfileError("Each later chapter requires distinct from/to shot IDs and a nonblank boundary motivation")
+        prefix = f"/era_split/chapters/{index}"
+        variant, opts = physical(authored["preset"], authored, prefix)
+        chapter = {key: deepcopy(authored[key]) for key in ("id", "start_frame", "preset", "boundary")}
+        chapter.update(variant)
+        chapters.append(chapter)
+        chapter_options[identity] = opts
+        for key in ("id", "start_frame", "preset", "boundary"):
+            _record_origins(origins, prefix.lstrip("/") + "/" + key, chapter[key], source_kind, source_reference, "Authored chapter boundary; actual adjacent shot/cut correspondence is checked when binding a scene")
+        seen.add(identity)
+        previous = start
+    profile["era_split"] = {"chapters": chapters}
+    for key in ("textures", "finishing", "grade", "preset_calibration"):
+        profile[key] = deepcopy(chapters[0][key])
+    return deepcopy(chapter_options[chapters[0]["id"]]), chapter_options
+
+
 def _apply_overrides(profile, grade_options, overrides, origins):
     if overrides is None:
         return
@@ -239,7 +349,7 @@ def _apply_overrides(profile, grade_options, overrides, origins):
             raise ProfileError("Every override needs exactly pointer, value and a nonempty reason")
         pointer = record["pointer"]
         section = pointer.split("/")[1] if isinstance(pointer, str) and pointer.startswith("/") else ""
-        if section not in STYLE_SECTIONS + ("grade_options",) or pointer.startswith("/finishing/grade") or pointer == "/finishing" or pointer.startswith("/sound/bpm"):
+        if section not in STYLE_SECTIONS + ("grade_options", "cadence", "cadence_phase") or pointer.startswith("/finishing/grade") or pointer == "/finishing" or pointer.startswith("/sound/bpm"):
             raise ProfileError("Overrides may change brand styling, never craft, independent grade parameters, resource paths or project BPM; change licensed fonts/logo through the kit")
         try:
             parent, key = _pointer_get(target, pointer)
@@ -253,6 +363,9 @@ def _apply_overrides(profile, grade_options, overrides, origins):
             origins[leaf] = {"kind": "user_answer", "reference": f"override {index + 1}", "reason": record["reason"]}
     for key in STYLE_SECTIONS:
         profile[key] = target[key]
+    for key in ("cadence", "cadence_phase"):
+        if key in target:
+            profile[key] = target[key]
 
 
 def _snapshot(profile, stage, asset_dir, label, data):
@@ -272,8 +385,10 @@ def _finish_origins(profile, origins):
             result[pointer] = origins[pointer]
         elif pointer.startswith("/craft/"):
             result[pointer] = {"kind": "craft", "reference": "references/documentary-grade.md", "reason": "Fixed Documentary Grade requirement; brand overrides cannot lower it"}
-        elif pointer.startswith("/grade/") or pointer.startswith("/finishing/grade/"):
+        elif pointer.startswith("/grade/") or pointer.startswith("/finishing/grade/") or (pointer.startswith("/era_split/chapters/") and ("/grade/" in pointer or "/preset_calibration/" in pointer)):
             result[pointer] = {"kind": "derived", "reference": "scripts/make_brand_grade.py", "reason": "Generated palette-derived numeric/LUT grade and measured local evidence"}
+        elif pointer.startswith("/preset_calibration/"):
+            result[pointer] = {"kind": "derived", "reference": "scripts/compositor/collage_looks.py", "reason": "Pinned source starting value with actual resolved kit/clamp value; era top-level data mirrors the opening chapter"}
         else:
             result[pointer] = {"kind": "default", "reference": "references/brand-look-system.md", "reason": "Explicit neutral Documentary Grade default; no unsupported brand fact is inferred"}
     profile["provenance"] = result
@@ -301,11 +416,23 @@ def _generate_profile_grade(profile, stage, asset_dir, grade_options):
     options = deepcopy(grade_options)
     requested_strength = options.get("strength", 1)
     for attempt in range(9):
-        record = generate_grade(profile["palette"], grade_dir, brand_colors=profile["brand_colors"], font_path=stage / profile["fonts"]["display"]["path"], options=options)
+        extra = {"preset": profile["look_preset"]} if profile.get("look_preset") else {}
+        record = generate_grade(profile["palette"], grade_dir, brand_colors=profile["brand_colors"], font_path=stage / profile["fonts"]["display"]["path"], options=options, **extra)
         enough = True
+        if extra:
+            from make_brand_grade import read_cube, apply_cube
+            import numpy as np
+            cube = read_cube(grade_dir / record["lut_path"], record["lut_sha256"])
         for foreground, background in (("ink", "base"), ("paper_ink", "paper"), ("accent_ink", "primary_accent")):
-            transformed = numeric_grade([color_rgb(profile["palette"][foreground]), color_rgb(profile["palette"][background])], record["parameters"])
+            original = [color_rgb(profile["palette"][foreground]), color_rgb(profile["palette"][background])]
+            transformed = numeric_grade(original, record["parameters"])
             enough &= contrast_ratio(rgb_hex(transformed[0]), rgb_hex(transformed[1])) >= 4.5
+            if extra:
+                raw = np.asarray(original)
+                blend = record["asset_pregrade"]["blend"]
+                pregraded = np.rint(np.clip(raw * (1 - blend) + numeric_grade(raw, record["parameters"]) * blend, 0, 1) * 255) / 255
+                for actual in (apply_cube(raw, cube), numeric_grade(pregraded, record["parameters"]), apply_cube(pregraded, cube)):
+                    enough &= contrast_ratio(rgb_hex(actual[0]), rgb_hex(actual[1])) >= 4.5
         if enough:
             break
         shutil.rmtree(grade_dir)
@@ -319,6 +446,27 @@ def _generate_profile_grade(profile, stage, asset_dir, grade_options):
     profile["grade"] = record
     profile["finishing"]["grade"] = deepcopy(record["parameters"])
     profile["adjustments"].extend(deepcopy(record.get("adjustments", [])))
+
+
+def _generate_all_profile_grades(profile, stage, asset_dir, grade_options, chapter_options=None):
+    """Generate every actual era asset; the opening look owns still packaging."""
+    if profile.get("look_preset") != "era_split":
+        _generate_profile_grade(profile, stage, asset_dir, grade_options)
+    else:
+        for index, chapter in enumerate(profile["era_split"]["chapters"]):
+            options = (chapter_options or {}).get(chapter["id"], chapter.get("grade", {}).get("options"))
+            if options is None:
+                raise ProfileError("Each era chapter requires resolved grade options before generation")
+            local = {**profile, "look_preset": chapter["preset"], "finishing": deepcopy(chapter["finishing"]), "grade": {}, "adjustments": []}
+            _generate_profile_grade(local, stage, Path(asset_dir) / "eras" / chapter["id"], options)
+            chapter["grade"] = local["grade"]
+            chapter["finishing"] = local["finishing"]
+            for record in local["adjustments"]:
+                record["chapter_id"] = chapter["id"]
+                profile["adjustments"].append(record)
+        for key in ("textures", "finishing", "grade", "preset_calibration"):
+            profile[key] = deepcopy(profile["era_split"]["chapters"][0][key])
+    reconcile_calibration(profile)
 
 
 def _publish(profile, stage, output, asset_dir, overwrite):
@@ -365,7 +513,7 @@ def _publish(profile, stage, output, asset_dir, overwrite):
             shutil.rmtree(backup)
 
 
-def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overrides=None, project_bpm=140, overwrite=False):
+def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overrides=None, project_bpm=140, overwrite=False, look_preset=None, cadence=None, cadence_phase=None):
     """Resolve supplied-kit > confirmed-descriptor > explicit-neutral precedence.
 
     Real-company descriptors need confirmed facts and official supplied marks;
@@ -412,7 +560,7 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
         if source.get("confirmed") is not True:
             raise ProfileError("Brand descriptor is unconfirmed. Confirm the ordered archetypes, world and journey, or supply a kit; real-company branding is never inferred from its name")
         engine, engine_input = _run_engine(source)
-        profile["source_resolution"].update(method="confirmed_brand_engine", descriptor_confirmed=True, notice="User-confirmed descriptor evaluated by unchanged local Node brand engine")
+        profile["source_resolution"].update(method="confirmed_brand_engine", descriptor_confirmed=True, notice="User-confirmed descriptor evaluated by the Python port of the unchanged local brand engine; verified source tables and ordered matching rules")
     if source is not None:
         if not isinstance(source.get("name"), str) or not source["name"].strip():
             raise ProfileError("A supplied brand needs an explicit nonempty name")
@@ -424,7 +572,7 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
         if engine is not None:
             palette = _engine_palette(engine)
             profile["palette"].update(palette)
-            _record_origins(origins, "palette", palette, "brand_engine", "scripts/brand_engine_cli.cjs", "Exact unchanged engine result; black/white assigned to base and readable ink roles")
+            _record_origins(origins, "palette", palette, "brand_engine", "scripts/brand_engine.py", "Python evaluation of the unchanged engine data and arithmetic; black/white assigned to base and readable ink roles")
         if brand["archetypes"] or brand["worlds"]:
             mapped = _mapped_style(brand["archetypes"], brand["worlds"])
             for section, values in mapped.items():
@@ -442,7 +590,7 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
                 # sfx_parameters is the intentionally extensible synthesis map.
                 if section == "sound" and "sfx_parameters" in source[section]:
                     profile[section]["sfx_parameters"] = deepcopy(source[section]["sfx_parameters"])
-                values = {k: v for k, v in source[section].items() if not (section == "sound" and k == "sfx_parameters")}
+                values = {k: v for k, v in source[section].items() if not (section == "sound" and k == "sfx_parameters") and not (section == "finishing" and k == "collage")}
                 _merge(profile[section], values, "/" + section)
             else:
                 profile[section] = deepcopy(source[section])
@@ -462,11 +610,26 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
     profile["finishing"]["halation"]["color"] = profile["palette"]["paper"] if not source or "color" not in source.get("finishing", {}).get("halation", {}) else profile["finishing"]["halation"]["color"]
     if "/finishing/halation/color" not in origins:
         origins["/finishing/halation/color"] = {"kind": "derived", "reference": "/palette/paper", "reason": "Halation tint follows the brand's paper/highlight role"}
-    grade_options = {"strength": 1, "contrast": 1.04, "gamma": 1, "saturation": 1, "shadow_strength": .06, "highlight_strength": .04, "lut_size": 33}
+    grade_options, chapter_options = _resolve_look_recipes(profile, source, origins, source_kind, source_reference,
+        look_preset=look_preset, cadence=cadence, cadence_phase=cadence_phase)
     if source and "grade_options" in source:
         _merge(grade_options, source["grade_options"], "/grade_options")
         _record_origins(origins, "grade/options", source["grade_options"], source_kind, source_reference, "Supplied grade intent, constrained by measured colour preservation")
     _apply_overrides(profile, grade_options, overrides, origins)
+    if profile.get("look_preset") == "era_split":
+        for index, chapter in enumerate(profile["era_split"]["chapters"]):
+            for override in profile["overrides"]:
+                pointer = override["pointer"]
+                if pointer.startswith(("/finishing/", "/textures/")) or pointer == "/textures":
+                    parent, key = _pointer_get(chapter, pointer)
+                    parent[key] = deepcopy(override["requested"])
+                    for leaf, _ in leaves(override["requested"], f"/era_split/chapters/{index}" + pointer):
+                        origins[leaf] = {"kind": "user_answer", "reference": "global explicit override", "reason": override["reason"]}
+                elif pointer.startswith("/grade_options/"):
+                    parent, key = _pointer_get({"grade_options": chapter_options[chapter["id"]]}, pointer)
+                    parent[key] = deepcopy(override["requested"])
+        for key in ("textures", "finishing", "grade", "preset_calibration"):
+            profile[key] = deepcopy(profile["era_split"]["chapters"][0][key])
     # Keep any explicitly requested override colour as an approved protected
     # swatch too, while retaining every original kit colour unchanged.
     for override in profile["overrides"]:
@@ -475,6 +638,12 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
             if override["requested"] not in profile["brand_colors"]:
                 profile["brand_colors"].append(override["requested"])
     _resolve_optional_effects(profile, origins)
+    if profile.get("look_preset") == "era_split":
+        for index, chapter in enumerate(profile["era_split"]["chapters"]):
+            local = {**profile, "finishing": chapter["finishing"]}
+            chapter_origins = {}
+            _resolve_optional_effects(local, chapter_origins)
+            origins.update({f"/era_split/chapters/{index}" + pointer: record for pointer, record in chapter_origins.items()})
     repair_style(profile)
     output.parent.mkdir(parents=True, exist_ok=True)
     asset_dir = output.stem + ".assets"
@@ -517,13 +686,19 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
         elif desc is not None:
             _snapshot(profile, stage, asset_dir, "confirmed-descriptor", desc)
         _snapshot(profile, stage, asset_dir, "font-catalog", catalog)
+        explicit_render_choices = {key: value for key, value in (("look_preset", look_preset), ("cadence", cadence), ("cadence_phase", cadence_phase)) if value is not None}
+        if explicit_render_choices:
+            _snapshot(profile, stage, asset_dir, "explicit-render-choices", explicit_render_choices)
         if font_engine is not None:
             engine_kind = "brand-engine-result" if engine is not None else "brand-engine-font-result"
             _snapshot(profile, stage, asset_dir, engine_kind, font_engine)
             profile["source_resolution"]["engine_input"] = font_engine_input
             profile["source_resolution"]["engine_sha256"] = file_sha256(ENGINE)
             profile["source_resolution"]["engine_core_sha256"] = file_sha256(ENGINE.with_name("brand_engine.cjs"))
-        _generate_profile_grade(profile, stage, asset_dir, grade_options)
+            runtime = runtime_provenance()
+            profile["source_resolution"]["engine_implementation"] = runtime
+            _snapshot(profile, stage, asset_dir, "brand-engine-runtime", runtime)
+        _generate_all_profile_grades(profile, stage, asset_dir, grade_options, chapter_options)
         for override in profile["overrides"]:
             target = profile if not override["pointer"].startswith("/grade_options") else {"grade_options": profile["grade"]["options"]}
             parent, key = _pointer_get(target, override["pointer"])
@@ -545,10 +720,13 @@ def main(argv=None):
     parser.add_argument("--output", required=True, help="Destination direction/look_profile.json")
     parser.add_argument("--overrides", help="Local JSON list of pointer/value/reason records")
     parser.add_argument("--bpm", type=float, default=140, help="The approved project BPM; does not alter the shot formula")
+    parser.add_argument("--look-preset", choices=LOOK_PRESETS, help="Optional physical style recipe; era_split requires authored kit chapters")
+    parser.add_argument("--cadence", choices=CADENCES, help="Optional posterization; selecting a look alone stays smooth")
+    parser.add_argument("--cadence-phase", type=int, help="Nonnegative master-frame phase; cuts always update")
     parser.add_argument("--overwrite", action="store_true", help="Replace only an intact, fully recorded prior profile and its owned assets")
     args = parser.parse_args(argv)
     try:
-        profile = build_profile(args.kit, args.descriptor, output=args.output, font_catalog=args.font_catalog, overrides=args.overrides, project_bpm=args.bpm, overwrite=args.overwrite)
+        profile = build_profile(args.kit, args.descriptor, output=args.output, font_catalog=args.font_catalog, overrides=args.overrides, project_bpm=args.bpm, overwrite=args.overwrite, look_preset=args.look_preset, cadence=args.cadence, cadence_phase=args.cadence_phase)
         print(json.dumps({"status": "built", "profile": str(Path(args.output).resolve()), "brand": profile["brand"]["name"], "identity_source": profile["brand"]["identity_source"], "grade_maximum_delta_e": profile["grade"]["measurement"]["maximum_delta_e"], "adjustments": len(profile["adjustments"]), "next_gate": "Render and approve the brand board before style frames"}, indent=2))
         return 0
     except (ValueError, OSError, KeyError, TypeError) as exc:

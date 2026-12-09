@@ -5,6 +5,11 @@ profile directory and bound by SHA-256. Validation remeasures contrast and the
 actual LUT; a saved success flag is not evidence. This module uses only the
 existing Pillow/NumPy runtime and the standard library, with no package fetches.
 """
+# Collage look/cadence concepts adapted from Paul Dantas (2026), MIT,
+# documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7:
+# skills/documentary-collage-motion/references/02-colors-and-looks.md and
+# skills/documentary-collage-motion/scripts/style_grade.py.
+# Full notice: third_party/documentary-collage-motion/LICENSE; SOURCE_NOTES.md.
 from __future__ import annotations
 
 import colorsys
@@ -26,7 +31,10 @@ SCHEMA = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
 CRAFT = deepcopy(SCHEMA["properties"]["craft"]["const"])
 PALETTE_ROLES = tuple(SCHEMA["properties"]["palette"]["properties"])
 FONT_ROLES = ("display", "text", "numerals")
-SEMANTIC_SECTIONS = ("brand", "palette", "brand_colors", "fonts", "textures", "finishing", "grade", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "craft")
+SEMANTIC_SECTIONS = ("brand", "palette", "brand_colors", "fonts", "textures", "finishing", "grade", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "craft",
+                     "look_preset", "cadence", "cadence_phase", "preset_calibration", "era_split")
+LOOK_PRESETS = ("archival_crt", "parchment_scrapbook", "era_split", "cyanotype_blueprint", "broadsheet_microfilm", "war_room_telemetry")
+CADENCES = ("smooth", "posterize_10", "posterize_12")
 CONTRAST_PAIRS = (("ink", "base"), ("paper_ink", "paper"), ("accent_ink", "primary_accent"))
 HEX = re.compile(r"^#[0-9A-Fa-f]{6}$")
 NEUTRAL_PALETTE = {"base": "#171A1D", "ink": "#F3F4F2", "primary_accent": "#B7C9C8", "secondary_accent": "#8B999E", "warning": "#C59E97", "paper": "#EEEDE8", "paper_ink": "#24282A", "accent_ink": "#171A1D"}
@@ -86,6 +94,121 @@ def semantic_leaves(profile):
 
 def _same(a, b):
     return json.dumps(a, sort_keys=True, allow_nan=False) == json.dumps(b, sort_keys=True, allow_nan=False)
+
+
+def look_variants(profile):
+    """Yield each physical preset's resolved data without copying brand identity.
+
+    The top-level era record is an orchestration choice. Its first chapter is
+    intentionally also the ordinary top-level still/packaging look.
+    """
+    if profile.get("look_preset") == "era_split":
+        for index, chapter in enumerate(profile.get("era_split", {}).get("chapters", [])):
+            yield f"/era_split/chapters/{index}", chapter["preset"], chapter
+    elif profile.get("look_preset") is not None:
+        yield "", profile["look_preset"], profile
+
+
+def optional_style_errors(profile):
+    """Validate opted-in orchestration; actual scene correspondence is separate."""
+    errors = []
+    preset = profile.get("look_preset")
+    if preset is None:
+        if "era_split" in profile or "preset_calibration" in profile or "collage" in profile["finishing"]:
+            errors.append("Collage finish/calibration/chapters require an explicit look_preset")
+        return errors
+    if any(key not in profile for key in ("cadence", "cadence_phase", "preset_calibration")):
+        errors.append("An opted-in look_preset requires resolved cadence, cadence_phase and preset_calibration")
+    if preset != "era_split":
+        if "era_split" in profile:
+            errors.append("era_split chapters require look_preset era_split")
+        return errors
+    chapters = profile.get("era_split", {}).get("chapters", [])
+    if len(chapters) < 2:
+        return errors+["era_split requires at least two resolved chapters"]
+    seen, previous = set(), -1
+    for index, chapter in enumerate(chapters):
+        label = f"/era_split/chapters/{index}"
+        identity, start = chapter["id"], chapter["start_frame"]
+        if identity in seen:
+            errors.append(f"{label}: repeated chapter ID")
+        seen.add(identity)
+        if (index == 0 and start != 0) or start <= previous:
+            errors.append(f"{label}: chapters must start at zero and increase strictly")
+        previous = start
+        boundary = chapter["boundary"]
+        if index == 0:
+            if boundary is not None:
+                errors.append(f"{label}: the opening chapter has no preceding boundary")
+        elif boundary is None or boundary["from"] == boundary["to"]:
+            errors.append(f"{label}: a later chapter needs distinct adjacent from/to IDs and motivation")
+    first = chapters[0]
+    for key in ("textures", "finishing", "grade", "preset_calibration"):
+        if not _same(profile.get(key), first[key]):
+            errors.append(f"/{key}: an era profile's top-level look must equal its opening chapter")
+    return errors
+
+
+def calibration_value(profile, variant, pointer):
+    """Read a declared recipe's actual resolved target, retaining JSON types."""
+    value = profile if pointer == "/cadence" else variant
+    for token in pointer.strip("/").split("/"):
+        token = token.replace("~1", "/").replace("~0", "~")
+        value = value[int(token)] if isinstance(value, list) else value[token]
+    return value
+
+
+def reconcile_calibration(profile):
+    """Keep source requests intact while exposing actual kit/clamp results."""
+    for _, _, variant in look_variants(profile):
+        for row in variant["preset_calibration"]["values"]:
+            try:
+                actual = calibration_value(profile, variant, row["path"])
+            except (KeyError, IndexError, TypeError, ValueError):
+                # Grade artifacts are generated later in the build; their
+                # source intent remains unchanged until that exact step.
+                continue
+            if not _same(row["applied"], actual):
+                row["applied"] = deepcopy(actual)
+                suffix = " Resolved supplied styling/user choice or craft repair changed the applied starting value; original source request is retained."
+                if suffix not in row["reason"]:
+                    row["reason"] += suffix
+    if profile.get("look_preset") == "era_split":
+        profile["preset_calibration"] = deepcopy(profile["era_split"]["chapters"][0]["preset_calibration"])
+
+
+def calibration_errors(profile):
+    errors = []
+    from compositor.collage_looks import preset_bundle
+    for prefix, preset, variant in look_variants(profile):
+        calibration = variant["preset_calibration"]
+        expected = preset_bundle(preset, profile["palette"])["preset_calibration"]
+        if calibration["preset"] != preset or not _same(calibration["source"], expected["source"]):
+            errors.append(f"{prefix}/preset_calibration: original pinned source/preset identity changed")
+        rows = calibration["values"]
+        if [row["path"] for row in rows] != [row["path"] for row in expected["values"]]:
+            errors.append(f"{prefix}/preset_calibration: every original calibration path must be retained exactly once")
+            continue
+        for row, source in zip(rows, expected["values"]):
+            if not _same(row["requested"], source["requested"]) or row["units"] != source["units"]:
+                errors.append(f"{prefix}/preset_calibration{row['path']}: source request or units changed")
+            try:
+                actual = calibration_value(profile, variant, row["path"])
+                if not _same(row["applied"], actual):
+                    errors.append(f"{prefix}/preset_calibration{row['path']}: applied value differs from the actual resolved profile")
+            except (KeyError, IndexError, TypeError, ValueError):
+                errors.append(f"{prefix}/preset_calibration{row['path']}: resolved target is missing")
+        if "collage" not in variant["finishing"]:
+            errors.append(f"{prefix}/finishing: preset requires its complete collage material settings")
+        else:
+            if variant["finishing"]["collage"]["fringe_center_px"] > variant["finishing"]["aberration_px"]:
+                errors.append(f"{prefix}/finishing/collage/fringe_center_px: centre fringe exceeds the fixed edge amount")
+        grade = variant["grade"]
+        if grade.get("look_preset") != preset or "asset_pregrade" not in grade:
+            errors.append(f"{prefix}/grade: preset requires matching generated look identity and measured asset_pregrade")
+        if not _same(variant["finishing"]["grade"], grade["parameters"]):
+            errors.append(f"{prefix}/finishing/grade: must exactly equal this chapter's grade.parameters")
+    return errors
 
 
 def schema_errors(value, schema=None, pointer=""):
@@ -245,9 +368,25 @@ def repair_style(profile, *, contrast_target=4.7):
             return result
         return value
     # Grade parameters come only from the generator, never independent clamps.
-    for key in profile["finishing"]:
-        if key != "grade" and key in schema["properties"]:
-            profile["finishing"][key] = clamp(profile["finishing"][key], schema["properties"][key], "/finishing/" + key)
+    variants = list(look_variants(profile)) if profile.get("look_preset") == "era_split" else [("", None, profile)]
+    for prefix, _, variant in variants:
+        finish = variant["finishing"]
+        for key in finish:
+            if key != "grade" and key in schema["properties"]:
+                finish[key] = clamp(finish[key], schema["properties"][key], prefix + "/finishing/" + key)
+        if "collage" in finish:
+            centre, edge = finish["collage"]["fringe_center_px"], finish["aberration_px"]
+            if centre > edge:
+                pointer = prefix + "/finishing/collage/fringe_center_px"
+                finish["collage"]["fringe_center_px"] = edge
+                reason = "Preserve the supplied edge amount; centre fringe cannot exceed its edge fringe"
+                changes.append({"kind": "fringe_relation", "pointer": pointer, "before": centre, "after": edge, "reason": reason})
+                _mark(profile, pointer, reason)
+    if profile.get("look_preset") == "era_split":
+        for key in ("textures", "finishing", "grade", "preset_calibration"):
+            profile[key] = deepcopy(profile["era_split"]["chapters"][0][key])
+    if profile.get("look_preset"):
+        reconcile_calibration(profile)
     profile.setdefault("adjustments", []).extend(changes)
     return changes
 
@@ -280,6 +419,53 @@ def _asset(root, record, field, digest_field, label):
     return path
 
 
+def _validate_collage_grades(profile, root, *, check_files):
+    """Remeasure each chapter, including the actual quantized asset route."""
+    from make_brand_grade import verify_grade, verify_asset_pregrade, read_cube, apply_cube
+    errors, measurements, assets = [], [], []
+    for prefix, preset, variant in look_variants(profile):
+        grade = variant["grade"]
+        row = {"path": prefix or "/", "preset": preset, "contrast": []}
+        try:
+            cube = None
+            if check_files:
+                lut = _asset(root, grade, "lut_path", "lut_sha256", prefix + " grade LUT")
+                assets.append(str(lut))
+                for field in ("preview", "report"):
+                    assets.append(str(_asset(root, grade, field + "_path", field + "_sha256", prefix + " grade " + field)))
+                recorded = read_json(root / grade["report_path"])
+                for field in ("parameters", "look_preset", "intent"):
+                    if not _same(recorded.get(field), grade.get(field)):
+                        errors.append(f"{prefix}/grade/{field}: original measured grade report differs from this chapter")
+                if recorded.get("asset_pregrade", {}).get("blend") != grade["asset_pregrade"]["blend"]:
+                    errors.append(f"{prefix}/grade/asset_pregrade: measured source blend differs from this chapter")
+                row["master"] = verify_grade(profile["palette"], grade["parameters"], lut, grade["lut_sha256"], brand_colors=profile["brand_colors"])
+                row["asset_pregrade"] = verify_asset_pregrade(profile["palette"], grade["parameters"], lut, grade["lut_sha256"], blend=grade["asset_pregrade"]["blend"], brand_colors=profile["brand_colors"])
+                if not row["master"]["passed"] or not row["asset_pregrade"]["passed"]:
+                    errors.append(f"{prefix}/grade: actual master or quantized asset-pregrade/master route violates ΔE76 ≤6 or LUT/parameters agreement")
+                cube = read_cube(lut, grade["lut_sha256"])
+            pairs = list(CONTRAST_PAIRS)
+            thumb = profile["thumbnail"]
+            pair = (thumb["text_role"], thumb["background_role"])
+            if pair not in pairs:
+                pairs.append(pair)
+            for foreground, background in pairs:
+                raw = np.asarray([color_rgb(profile["palette"][foreground]), color_rgb(profile["palette"][background])])
+                parameters, blend = grade["parameters"], grade["asset_pregrade"]["blend"]
+                pregraded = np.rint(np.clip(raw * (1 - blend) + numeric_grade(raw, parameters) * blend, 0, 1) * 255) / 255
+                routes = {"before_grade": raw, "after_numeric_grade": numeric_grade(raw, parameters), "after_asset_pregrade_numeric_master": numeric_grade(pregraded, parameters)}
+                if cube is not None:
+                    routes.update(after_lut=apply_cube(raw, cube), after_asset_pregrade_lut_master=apply_cube(pregraded, cube))
+                ratios = {name: contrast_ratio(rgb_hex(rgb[0]), rgb_hex(rgb[1])) for name, rgb in routes.items()}
+                row["contrast"].append({"foreground": foreground, "background": background, "minimum": 4.5, **ratios})
+                if min(ratios.values()) < 4.5:
+                    errors.append(f"{prefix}/grade: {foreground}/{background} text contrast is below 4.5 in an actual numeric/LUT or quantized pregrade route")
+        except (ValueError, OSError, KeyError, TypeError) as exc:
+            errors.append(f"{prefix}/grade: {exc}")
+        measurements.append(row)
+    return errors, measurements, assets
+
+
 def validate_profile(profile, root, repair=False, *, check_files=True):
     """Return measured validation and a copy; never trust recorded pass flags.
 
@@ -299,6 +485,10 @@ def validate_profile(profile, root, repair=False, *, check_files=True):
     errors.extend(schema_errors(candidate))
     if errors:
         return {"passed": False, "errors": errors, "warnings": warnings, "measurements": measurements, "profile": candidate, "assets": [], "rebuild_required": bool(changed)}
+    optional_errors = optional_style_errors(candidate)
+    errors.extend(optional_errors)
+    if not optional_errors and candidate.get("look_preset"):
+        errors.extend(calibration_errors(candidate))
     for pointer, _ in semantic_leaves(candidate):
         if pointer not in candidate["provenance"]:
             errors.append(f"{pointer}: missing per-value provenance")
@@ -393,6 +583,13 @@ def validate_profile(profile, root, repair=False, *, check_files=True):
                 errors.append(f"/source_resolution/snapshots: {exc}")
     else:
         warnings.append("File, font-rights and actual LUT checks were not requested; this is not a production validation")
+    if candidate.get("look_preset") and not optional_errors:
+        extra_errors, extra_measurements, extra_assets = _validate_collage_grades(candidate, Path(root).resolve(), check_files=check_files)
+        errors.extend(extra_errors)
+        measurements["collage_grades"] = extra_measurements
+        assets.extend(extra_assets)
+        if candidate["look_preset"] == "era_split":
+            measurements["chapter_binding"] = {"status": "requires_scene", "scope": "Profile chapter metadata and grade assets verified; real adjacent shot/cut correspondence is checked by bind_scene before rendering"}
     if changed:
         warnings.append("Candidate repairs changed styling; regenerate grade, chart and evidence before publishing")
     return {"passed": not errors and not changed, "errors": errors, "warnings": warnings, "measurements": measurements, "profile": candidate, "assets": sorted(set(assets)), "rebuild_required": bool(changed)}

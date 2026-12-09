@@ -1,0 +1,1167 @@
+{
+  "schema": "documentary-demo-audio-review/1",
+  "status": "measured_verified_listening_unreviewed",
+  "movie": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-production/northvale/pipeline-work/finish/126f2b575ef0d00cac0f/attempt-rbatq1gy/film.mp4",
+    "sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+    "size_bytes": 83737006
+  },
+  "state_sha256": "6dda976a0b0344bc688a9e3e8a3926b6222706e6c2045c56579ef4708a454a7b",
+  "loudness": {
+    "integrated_lufs": -14.0,
+    "loudness_range_lu": 1.4,
+    "true_peak_dbtp": -2.7,
+    "meter": "FFmpeg ebur128 peak=true",
+    "report_resolution_db": 0.1,
+    "true_peak_upper_bound_dbtp": -2.6500000000000004,
+    "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+    "command": [
+      "/usr/bin/ffmpeg",
+      "-hide_banner",
+      "-nostdin",
+      "-protocol_whitelist",
+      "file,pipe",
+      "-i",
+      "/workspace/scratch/c875cf2889e2/documentary-c2-production/northvale/pipeline-work/finish/126f2b575ef0d00cac0f/attempt-rbatq1gy/film.mp4",
+      "-map",
+      "0:a:0",
+      "-vn",
+      "-sn",
+      "-dn",
+      "-af",
+      "ebur128=peak=true:framelog=verbose",
+      "-f",
+      "null",
+      "-"
+    ],
+    "passed": true
+  },
+  "sample_count": 2888000,
+  "reconstruction": {
+    "performed": true,
+    "premaster_pcm_bit_exact": true,
+    "master_pcm_bit_exact": true,
+    "premaster_pcm_sha256": "f05629e55b4b0b879d73e5072282e6c45f85327fcf84d46ca765d1065c90ee4e",
+    "master_pcm_sha256": "41ed44c744086df485b1546c8b55239bedb87d3b3f37b32043bca3e228140f3e",
+    "sum_filter": "[0:a:0][1:a:0][2:a:0][3:a:0]amix=inputs=4:duration=longest:dropout_transition=0:normalize=0[out]",
+    "master_filter": "loudnorm=I=-14:LRA=11:TP=-1.000:measured_I=-20.54:measured_LRA=1.20:measured_TP=-9.25:measured_thresh=-30.54:offset=0.06:linear=true:dual_mono=false:print_format=json,aresample=48000,apad=whole_len=2888000,atrim=end_sample=2888000,asetpts=N/SR/TB",
+    "meaning": "Four processed stems reproduce the premaster. Applying the recorded two-pass mastering graph reproduces the PCM master. Raw stems do not sum to the normalized master."
+  },
+  "cue_source_kinds": [
+    "procedural_local",
+    "vendored_cc0_asset"
+  ],
+  "event_coverage": {
+    "camera_count": 28,
+    "hero_count": 50,
+    "graphic_count": 49,
+    "transition_count": 49,
+    "word_type_count": 18,
+    "event_ids": {
+      "camera": [
+        "camera-S01",
+        "camera-S02",
+        "camera-S03",
+        "camera-S04",
+        "camera-S05",
+        "camera-S07",
+        "camera-S08",
+        "camera-S09",
+        "camera-S10",
+        "camera-S11",
+        "camera-S19",
+        "camera-S20",
+        "camera-S21",
+        "camera-S22",
+        "camera-S23",
+        "camera-S24",
+        "camera-S35",
+        "camera-S36",
+        "camera-S37",
+        "camera-S38",
+        "camera-S39",
+        "camera-S40",
+        "camera-S41",
+        "camera-S42",
+        "camera-S43",
+        "camera-S44",
+        "camera-S45",
+        "camera-S46"
+      ],
+      "hero": [
+        "hero-S01",
+        "hero-S02",
+        "hero-S03",
+        "hero-S04",
+        "hero-S05",
+        "hero-S06",
+        "hero-S07",
+        "hero-S08",
+        "hero-S09",
+        "hero-S10",
+        "hero-S11",
+        "hero-S12",
+        "hero-S13",
+        "hero-S14",
+        "hero-S15",
+        "hero-S16",
+        "hero-S17",
+        "hero-S18",
+        "hero-S19",
+        "hero-S20",
+        "hero-S21",
+        "hero-S22",
+        "hero-S23",
+        "hero-S24",
+        "hero-S25",
+        "hero-S26",
+        "hero-S27",
+        "hero-S28",
+        "hero-S29",
+        "hero-S30",
+        "hero-S31",
+        "hero-S32",
+        "hero-S33",
+        "hero-S34",
+        "hero-S35",
+        "hero-S36",
+        "hero-S37",
+        "hero-S38",
+        "hero-S39",
+        "hero-S40",
+        "hero-S41",
+        "hero-S42",
+        "hero-S43",
+        "hero-S44",
+        "hero-S45",
+        "hero-S46",
+        "hero-S47",
+        "hero-S48",
+        "hero-S49",
+        "hero-S50"
+      ],
+      "graphic": [
+        "graphic-S01",
+        "graphic-S02",
+        "graphic-S03",
+        "graphic-S04",
+        "graphic-S05",
+        "graphic-S06",
+        "graphic-S07",
+        "graphic-S08",
+        "graphic-S09",
+        "graphic-S10",
+        "graphic-S11",
+        "graphic-S12",
+        "graphic-S13",
+        "graphic-S14",
+        "graphic-S15",
+        "graphic-S16",
+        "graphic-S17",
+        "graphic-S18",
+        "graphic-S19",
+        "graphic-S20",
+        "graphic-S21",
+        "graphic-S22",
+        "graphic-S24",
+        "graphic-S25",
+        "graphic-S26",
+        "graphic-S27",
+        "graphic-S28",
+        "graphic-S29",
+        "graphic-S30",
+        "graphic-S31",
+        "graphic-S32",
+        "graphic-S33",
+        "graphic-S34",
+        "graphic-S35",
+        "graphic-S36",
+        "graphic-S37",
+        "graphic-S38",
+        "graphic-S39",
+        "graphic-S40",
+        "graphic-S41",
+        "graphic-S42",
+        "graphic-S43",
+        "graphic-S44",
+        "graphic-S45",
+        "graphic-S46",
+        "graphic-S47",
+        "graphic-S48",
+        "graphic-S49",
+        "graphic-S50"
+      ],
+      "transition": [
+        "transition-S01-S02",
+        "transition-S02-S03",
+        "transition-S03-S04",
+        "transition-S04-S05",
+        "transition-S05-S06",
+        "transition-S06-S07",
+        "transition-S07-S08",
+        "transition-S08-S09",
+        "transition-S09-S10",
+        "transition-S10-S11",
+        "transition-S11-S12",
+        "transition-S12-S13",
+        "transition-S13-S14",
+        "transition-S14-S15",
+        "transition-S15-S16",
+        "transition-S16-S17",
+        "transition-S17-S18",
+        "transition-S18-S19",
+        "transition-S19-S20",
+        "transition-S20-S21",
+        "transition-S21-S22",
+        "transition-S22-S23",
+        "transition-S23-S24",
+        "transition-S24-S25",
+        "transition-S25-S26",
+        "transition-S26-S27",
+        "transition-S27-S28",
+        "transition-S28-S29",
+        "transition-S29-S30",
+        "transition-S30-S31",
+        "transition-S31-S32",
+        "transition-S32-S33",
+        "transition-S33-S34",
+        "transition-S34-S35",
+        "transition-S35-S36",
+        "transition-S36-S37",
+        "transition-S37-S38",
+        "transition-S38-S39",
+        "transition-S39-S40",
+        "transition-S40-S41",
+        "transition-S41-S42",
+        "transition-S42-S43",
+        "transition-S43-S44",
+        "transition-S44-S45",
+        "transition-S45-S46",
+        "transition-S46-S47",
+        "transition-S47-S48",
+        "transition-S48-S49",
+        "transition-S49-S50"
+      ],
+      "word_type": [
+        "word-S02-3",
+        "word-S02-4",
+        "word-S03-9",
+        "word-S04-10",
+        "word-S04-11",
+        "word-S11-37",
+        "word-S12-41",
+        "word-S12-42",
+        "word-S15-54",
+        "word-S17-59",
+        "word-S25-82",
+        "word-S26-83",
+        "word-S28-90",
+        "word-S32-103",
+        "word-S33-105",
+        "word-S37-119",
+        "word-S39-126",
+        "word-S45-149"
+      ]
+    },
+    "carried_components": [
+      {
+        "shot": "S23",
+        "component": "data_chart",
+        "reason": "The exact information plane carries across the cut without a new reveal; hero and boundary cues remain."
+      }
+    ],
+    "actual_scene_supplied": true,
+    "camera_states": [
+      {
+        "shot": "S01",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 0,
+        "sampled_frame_range": [
+          0.0,
+          34.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 70
+      },
+      {
+        "shot": "S02",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 35,
+        "sampled_frame_range": [
+          35.0,
+          67.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 66
+      },
+      {
+        "shot": "S03",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 68,
+        "sampled_frame_range": [
+          68.0,
+          100.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 66
+      },
+      {
+        "shot": "S04",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 101,
+        "sampled_frame_range": [
+          101.0,
+          126.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 52
+      },
+      {
+        "shot": "S05",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 127,
+        "sampled_frame_range": [
+          127.0,
+          176.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 100
+      },
+      {
+        "shot": "S06",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          177.0,
+          226.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 100
+      },
+      {
+        "shot": "S07",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 227,
+        "sampled_frame_range": [
+          227.0,
+          255.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 58
+      },
+      {
+        "shot": "S08",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 256,
+        "sampled_frame_range": [
+          256.0,
+          287.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 64
+      },
+      {
+        "shot": "S09",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 288,
+        "sampled_frame_range": [
+          288.0,
+          318.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 62
+      },
+      {
+        "shot": "S10",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 319,
+        "sampled_frame_range": [
+          319.0,
+          344.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 52
+      },
+      {
+        "shot": "S11",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 345,
+        "sampled_frame_range": [
+          345.0,
+          364.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 40
+      },
+      {
+        "shot": "S12",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          365.0,
+          390.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 52
+      },
+      {
+        "shot": "S13",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          391.0,
+          417.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 54
+      },
+      {
+        "shot": "S14",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          418.0,
+          453.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 72
+      },
+      {
+        "shot": "S15",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          454.0,
+          477.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 48
+      },
+      {
+        "shot": "S16",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          478.0,
+          496.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 38
+      },
+      {
+        "shot": "S17",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          497.0,
+          514.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 36
+      },
+      {
+        "shot": "S18",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          515.0,
+          554.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 80
+      },
+      {
+        "shot": "S19",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 555,
+        "sampled_frame_range": [
+          555.0,
+          586.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 64
+      },
+      {
+        "shot": "S20",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 587,
+        "sampled_frame_range": [
+          587.0,
+          604.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 36
+      },
+      {
+        "shot": "S21",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 605,
+        "sampled_frame_range": [
+          605.0,
+          628.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 48
+      },
+      {
+        "shot": "S22",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 629,
+        "sampled_frame_range": [
+          629.0,
+          659.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 62
+      },
+      {
+        "shot": "S23",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 660,
+        "sampled_frame_range": [
+          660.0,
+          689.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 60
+      },
+      {
+        "shot": "S24",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 690,
+        "sampled_frame_range": [
+          690.0,
+          722.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 66
+      },
+      {
+        "shot": "S25",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          723.0,
+          739.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 34
+      },
+      {
+        "shot": "S26",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          740.0,
+          761.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 44
+      },
+      {
+        "shot": "S27",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          762.0,
+          785.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 48
+      },
+      {
+        "shot": "S28",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          786.0,
+          802.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 34
+      },
+      {
+        "shot": "S29",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          803.0,
+          826.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 48
+      },
+      {
+        "shot": "S30",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          827.0,
+          867.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 82
+      },
+      {
+        "shot": "S31",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          868.0,
+          883.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 32
+      },
+      {
+        "shot": "S32",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          884.0,
+          903.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 40
+      },
+      {
+        "shot": "S33",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          904.0,
+          928.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 50
+      },
+      {
+        "shot": "S34",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          929.0,
+          962.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 68
+      },
+      {
+        "shot": "S35",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 963,
+        "sampled_frame_range": [
+          963.0,
+          984.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 44
+      },
+      {
+        "shot": "S36",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 985,
+        "sampled_frame_range": [
+          985.0,
+          1026.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 84
+      },
+      {
+        "shot": "S37",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 1027,
+        "sampled_frame_range": [
+          1027.0,
+          1050.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 48
+      },
+      {
+        "shot": "S38",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 1051,
+        "sampled_frame_range": [
+          1051.0,
+          1081.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 62
+      },
+      {
+        "shot": "S39",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 1082,
+        "sampled_frame_range": [
+          1082.0,
+          1100.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 38
+      },
+      {
+        "shot": "S40",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 1101,
+        "sampled_frame_range": [
+          1101.0,
+          1138.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 76
+      },
+      {
+        "shot": "S41",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 1139,
+        "sampled_frame_range": [
+          1139.0,
+          1192.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 108
+      },
+      {
+        "shot": "S42",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 1193,
+        "sampled_frame_range": [
+          1193.0,
+          1221.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 58
+      },
+      {
+        "shot": "S43",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 1222,
+        "sampled_frame_range": [
+          1222.0,
+          1248.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 54
+      },
+      {
+        "shot": "S44",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 1249,
+        "sampled_frame_range": [
+          1249.0,
+          1272.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 48
+      },
+      {
+        "shot": "S45",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 1273,
+        "sampled_frame_range": [
+          1273.0,
+          1290.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 36
+      },
+      {
+        "shot": "S46",
+        "status": "moving",
+        "moving_properties": [
+          "x",
+          "y",
+          "zoom"
+        ],
+        "cue_frame": 1291,
+        "sampled_frame_range": [
+          1291.0,
+          1326.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 72
+      },
+      {
+        "shot": "S47",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          1327.0,
+          1358.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 64
+      },
+      {
+        "shot": "S48",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          1359.0,
+          1386.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 56
+      },
+      {
+        "shot": "S49",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          1387.0,
+          1406.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 40
+      },
+      {
+        "shot": "S50",
+        "status": "held",
+        "moving_properties": [],
+        "cue_frame": null,
+        "sampled_frame_range": [
+          1407.0,
+          1443.5
+        ],
+        "base_sample_spacing_frames": 0.5,
+        "includes_internal_keyframes": true,
+        "sample_count": 74
+      }
+    ],
+    "held_camera_count": 22,
+    "unverified_camera_count": 0,
+    "scope": "Changing supplied camera curves, authored hero settlements, actual information reveals, adjacent boundaries and rendered kinetic headline tokens. Held or unavailable camera curves produce no camera cue. This is event-map coverage, not acoustic or visual detection."
+  },
+  "annotations_path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/annotations.json",
+  "supplementary_triage": {
+    "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/supplementary-triage.json",
+    "warning_count": 86,
+    "native_review_reextracted": false,
+    "text_status": "unverified",
+    "logo_status": "unverified"
+  },
+  "sound_score": null,
+  "voice_score": null,
+  "listening_review": "not_performed",
+  "report_path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/audio-review.json",
+  "scope": "Actual encoded loudness, full PCM counts/hashes/replay and local source evidence. Authored events remain declarations. No listening, narration or artistic pass is assigned.",
+  "artifacts": [
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/annotations.json",
+      "sha256": "8565edc4cc1f1de1bf338ed4c25a60d09232dd9ebc81dcfa46d5b4b6b423ec32",
+      "size_bytes": 19128
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/audio-buses/ambience.wav",
+      "sha256": "55709e106e40cb3466c31fedac1e1a19c08282662bf43e86d59ee1db1c6aa161",
+      "size_bytes": 17328044
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/audio-buses/sfx.wav",
+      "sha256": "e2f4e63af45d45cf7b3812924accc9616faaef240657140b6a7cec1f25a8b0a7",
+      "size_bytes": 17328044
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/audio-buses/sub.wav",
+      "sha256": "7b9dd8d40b401c717c4a07db5635cb012c3a3749401d046a4a04e7f1aa74dbf3",
+      "size_bytes": 17328044
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/binding.json",
+      "sha256": "4abfa0d75f0da22f6b1e6458fa549816767e1fea7fa2ddf11535222876f3b69e",
+      "size_bytes": 24797
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/cue-provenance.json",
+      "sha256": "861e9bfd7cb8e40f357e69a9d92febcc99aebb45efaa0fc812a9be1abdb833ad",
+      "size_bytes": 7308
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/final-movie-loudness.json",
+      "sha256": "9b41940ec25d370edb463254f37526cc6c8fe431460c4cd8b2c59ca6faa00d39",
+      "size_bytes": 729
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/final-movie-loudness.log",
+      "sha256": "a5de1eeefb3b4ed1613a59a32767ff6112507800a57c8b7498c0df0541812a4a",
+      "size_bytes": 1891
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/replay/logs/000_sum_stems.log",
+      "sha256": "403541a6f83f2359dba3ad8b57118f4bf98a20370cc49547268daca548c92c8f",
+      "size_bytes": 2096
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/replay/logs/001_reconstruct_master.log",
+      "sha256": "211a07dd8e9ebf7fd7afb9718bb971b5d75be51a6ce92a2abfb307cc98132d85",
+      "size_bytes": 1159
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/replay/replay.json",
+      "sha256": "63b20fc5b1fba0772b854f71a389d6dd8ccf53ca888432982e990e5f00733662",
+      "size_bytes": 9058
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/sfx-cues.json",
+      "sha256": "0d1667482edf6670cd5356acfd4e0f2a0952e510ebdf5e3ec092c82bfc63c637",
+      "size_bytes": 621837
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/sfx-cues.original.json",
+      "sha256": "14588b8befa9e15cbe768fcec59b2a6a4885204a8dd2d953e35298f23ae94e20",
+      "size_bytes": 620657
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/supplementary-triage.json",
+      "sha256": "bdf9f27765f9a50ece6917011c61f59486739b7a58fb99f06eb8decc8f8a611b",
+      "size_bytes": 116361
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/supplementary-triage.triage/annotations_snapshot.json",
+      "sha256": "8565edc4cc1f1de1bf338ed4c25a60d09232dd9ebc81dcfa46d5b4b6b423ec32",
+      "size_bytes": 19128
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/supplementary-triage.triage/commands.json",
+      "sha256": "a61a298420aa67ea4cf6051f874577f9125144cc7f929b53086414d2e53c4b4b",
+      "size_bytes": 942
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/supplementary-triage.triage/decode_pts.jsonl",
+      "sha256": "0f47e1ce33ddb73f8f7a51491f000afe8b0bb173664c4622d1816c8bc1cef39e",
+      "size_bytes": 83142
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/supplementary-triage.triage/ffmpeg.log",
+      "sha256": "fdf5e57b18f89e05ecbd1163828d9ef7e6c3cfeba54e859e5d35c62da604e122",
+      "size_bytes": 400844
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/supplementary-triage.triage/ffmpeg_version.txt",
+      "sha256": "4d1ef871a0241a5e6ca4da6a39e18b3ec0c05b4b58e127d95b7a388ba2039e3a",
+      "size_bytes": 1872
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/supplementary-triage.triage/frame_metrics.jsonl",
+      "sha256": "df533769d55f7b55d5eb4d56b01332fe2d72394eb23bca1691c15c3250346c56",
+      "size_bytes": 361822
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/supplementary-triage.triage/manifest_snapshot.json",
+      "sha256": "9496603bb63a9db981d471f4182833d9c04be9df74467804909aa53682488995",
+      "size_bytes": 1449981
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/documentary-c2-evidence/northvale-audio-review/supplementary-triage.triage/probe.json",
+      "sha256": "62fd27f062df84dcfb006f8e7a641b1303c5a671da24251150154cfda3a671da",
+      "size_bytes": 2888
+    }
+  ]
+}
