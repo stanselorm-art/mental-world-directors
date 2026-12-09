@@ -9,6 +9,13 @@ sets of internal detail and alpha coverage over the entire object.
 Holes and disconnected small details can change coverage during a morph; this
 is a scanline image morph, not optical flow or a reconstruction of unseen 3D.
 """
+# The new original projective transfer/material geometry supports physical
+# recipes adapted from 99phx/documentary-collage-motion, commit
+# c2c32f4f26680fad736008cfea066403c24473c7, references/03-transitions-catalog.md
+# and references/09-v2-physical-craft-and-seams.md. Recipe copyright (c) 2026
+# Paul Dantas, MIT; retained notice:
+# third_party/documentary-collage-motion/LICENSE. No projection mathematics
+# was copied from that source and no separate hosted animator is required.
 from __future__ import annotations
 
 import numpy as np
@@ -212,12 +219,48 @@ def transfer_geometry(outgoing, incoming, outgoing_size, incoming_size,
         physical["scale_" + axis] = blend(
             outgoing["scale"]*outgoing["scale_"+axis]*outgoing_size[index],
             incoming["scale"]*incoming["scale_"+axis]*incoming_size[index]) / common_size[index]
-    return {"x": blend(outgoing["x"], incoming["x"], spatial_progress),
+    result = {"x": blend(outgoing["x"], incoming["x"], spatial_progress),
             "y": blend(outgoing["y"], incoming["y"], spatial_progress),
             "rotation": blend(outgoing["rotation"], incoming["rotation"], spatial_progress),
             "scale": 1., **physical,
             "opacity": blend(outgoing["opacity"], incoming["opacity"]),
             "focus_blur": blend(outgoing["focus_blur"], incoming["focus_blur"])}
+    # Preserve the real plane, including articulated pivots. Source extents
+    # above are physical dimensions, so normalized pivot coordinates remain
+    # meaningful when different raster sizes share this common source plane.
+    # Keep the old dictionary/math exactly for ordinary affine transfers.
+    if any(outgoing.get(key, 0) or incoming.get(key, 0) for key in ("rotation_x", "rotation_y")) or "pivot" in outgoing or "pivot" in incoming:
+        result.update(rotation_x=blend(outgoing.get("rotation_x", 0), incoming.get("rotation_x", 0), spatial_progress),
+                      rotation_y=blend(outgoing.get("rotation_y", 0), incoming.get("rotation_y", 0), spatial_progress),
+                      perspective=blend(outgoing.get("perspective", 1050), incoming.get("perspective", 1050)),
+                      pivot=[blend(a, b, spatial_progress) for a, b in zip(outgoing.get("pivot", [.5, .5]), incoming.get("pivot", [.5, .5]))])
+    return result
+
+
+def matrix_points(points, matrix):
+    """Project actual controls with a forward homography, without flattening."""
+    values = np.asarray(points, np.float64)
+    homogeneous = np.asarray(matrix, np.float64)@np.column_stack((values, np.ones(len(values)))).T
+    if not np.all(np.isfinite(homogeneous)) or np.any(homogeneous[2] <= 1e-9):
+        raise ValueError("Projective transfer crosses its camera plane")
+    return (homogeneous[:2]/homogeneous[2]).T
+
+
+def homography_from_quad(size, quad):
+    """Unique map from a source rectangle to its four real projected corners."""
+    w, h = size
+    source = ((0., 0.), (w, 0.), (w, h), (0., h))
+    rows, targets = [], []
+    for (x, y), (u, v) in zip(source, np.asarray(quad, np.float64)):
+        rows.extend(([x, y, 1, 0, 0, 0, -u*x, -u*y],
+                     [0, 0, 0, x, y, 1, -v*x, -v*y]))
+        targets.extend((u, v))
+    try: matrix = np.append(np.linalg.solve(np.asarray(rows), np.asarray(targets)), 1).reshape(3, 3)
+    except np.linalg.LinAlgError as exc: raise ValueError("Projective transfer has a singular plane") from exc
+    if not np.all(np.isfinite(matrix)) or abs(np.linalg.det(matrix)) < 1e-10:
+        raise ValueError("Projective transfer has a singular plane")
+    matrix_points(source, matrix)
+    return matrix
 
 
 def plane_points(points, transform, size):
@@ -229,7 +272,8 @@ def plane_points(points, transform, size):
 
 
 def reading_surface_geometry(outgoing, incoming, outgoing_size, incoming_size,
-                             source_size, progress, spatial_progress, incoming_half):
+                             source_size, progress, spatial_progress, incoming_half,
+                             project_matrix=None):
     """One surface grows to the union, then settles around the next copy.
 
     The currently owned copy's full original footprint is always enclosed.
@@ -238,6 +282,35 @@ def reading_surface_geometry(outgoing, incoming, outgoing_size, incoming_size,
     def corners(size):
         w, h = size
         return np.array([[0, 0], [w, 0], [w, h], [0, h]], np.float64)
+    projective = any(pose.get("rotation_x", 0) or pose.get("rotation_y", 0) or "_plane_matrix" in pose
+                     for pose in (outgoing, incoming))
+    if projective:
+        if project_matrix is None: raise ValueError("Projective reading surfaces require the shared plane matrix evaluator")
+        old = matrix_points(corners(outgoing_size), project_matrix(outgoing, outgoing_size))
+        new = matrix_points(corners(incoming_size), project_matrix(incoming, incoming_size))
+        moving = old+(new-old)*spatial_progress
+        points = np.concatenate((old if incoming_half else new, moving))
+        # Both halves meet at the same projective material plane. Enclose the
+        # actual currently owned reading footprint in that plane's coordinates
+        # rather than substituting an affine screen rectangle for tilted type.
+        ratio = .5*progress if incoming_half else .5+.5*progress
+        base = homography_from_quad(source_size, old+(new-old)*ratio)
+        inverse = np.linalg.inv(base)
+        projected = inverse@np.column_stack((points, np.ones(len(points)))).T
+        if np.any(np.abs(projected[2]) < 1e-9): raise ValueError("Reading surface union crosses infinity")
+        local = (projected[:2]/projected[2]).T
+        low, high = local.min(axis=0), local.max(axis=0)
+        extent = high-low
+        if np.any(extent <= 0): raise ValueError("Reading surface union is empty")
+        transform = base@np.array([[extent[0]/source_size[0], 0, low[0]],
+                                   [0, extent[1]/source_size[1], low[1]], [0, 0, 1.]])
+        transform /= transform[2, 2]
+        owned = outgoing if incoming_half else incoming
+        centre = matrix_points([[source_size[0]/2, source_size[1]/2]], transform)[0]
+        return {"x": float(centre[0]), "y": float(centre[1]), "rotation": 0.,
+                "scale": 1., "scale_x": 1., "scale_y": 1.,
+                "opacity": owned["opacity"], "focus_blur": owned["focus_blur"],
+                "_plane_matrix": transform.tolist()}
     old = plane_points(corners(outgoing_size), outgoing, outgoing_size)
     new = plane_points(corners(incoming_size), incoming, incoming_size)
     moving = old+(new-old)*spatial_progress

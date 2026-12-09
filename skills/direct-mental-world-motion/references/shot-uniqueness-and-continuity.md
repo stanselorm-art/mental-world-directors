@@ -7,6 +7,7 @@ Use this contract before allocating shots and again before delivery. It suppleme
 - What qualifies as another shot
 - Continuity belongs to every boundary
 - Manifest and units: shot and boundary records
+- Optional collage execution and seam records
 - Final evidence contract
 - Run the gates
 
@@ -129,6 +130,148 @@ For the first shot, use `compared_through: null`, `closest_prior: null`, `same_m
 ```
 
 `owner` is `from`, `to` or `shared`, using the actual shot ID for the first two. For passing, require `owner` equal to the incoming ID, a concrete `incoming_role`, and `persists_until_frame` strictly after `end_frame` and no later than that shot's end. `protected_copy` must exactly cover the IDs of read holds intersecting this window; use an empty array when there are none.
+
+## Optional collage execution and seam records
+
+The authoring schema is `schemas/mental-world-shot-design.schema.json`. Existing
+`mental-world-shot-design/1` ledgers remain valid without collage fields. A
+boundary can add `execution: {"name":"z_rotation_sweep","parameters":{"degrees":38}}`; explicitly
+supplied execution and seam records are strict. A renderer may resolve defaults
+before writing the ledger, but it must record the values it actually used.
+The six semantic operations, equal handoff states, copy protection and all-prior
+shot comparisons above still apply.
+
+| Execution | Allowed operation |
+| --- | --- |
+| `torn_paper_rip` | `wipe` |
+| `portal_flythrough` | `iris` |
+| `silhouette_lens_wipe` | `passing` |
+| `z_rotation_sweep` | `dissolve`, `foreground_match_cut` |
+| `rack_focus_punch_in` | `foreground_match_cut` |
+| `match_zoom_out` | `foreground_match_cut` |
+| `exponential_zoom_dive` | `foreground_match_cut` |
+| `crumple_toss` | `wipe` |
+| `torn_paper_expand` | `wipe` |
+| `burnt_edge_reveal` | `wipe` |
+| `brush_reveal` | `wipe` |
+| `page_flip` | `wipe` |
+| `match_position_dissolve` | `dissolve` |
+| `anchor_locked_montage` | `foreground_match_cut` |
+| `match_object_transfer` | `foreground_match_cut` |
+| `halftone_print_in` | `dissolve` |
+| `hard_beat_cut` | `foreground_match_cut` |
+
+Literal `operation: "cut"` is accepted only with a named execution whose allowed
+operation is `foreground_match_cut`. The validator normalizes it locally; it
+does not rewrite the manifest or change its hash. `cut` is not a seventh meaning.
+Every collage execution needs a nonempty lead-in and settlement window. New
+execution metadata never excuses a position, scale, velocity, angular velocity,
+opacity or held-copy discontinuity.
+
+### A shared speed-blur vector
+
+Every non-flash collage cut requires a `speed_blur` seam. Continuous wipe, iris,
+passing and dissolve executions use their own physical handoff and do not take
+this cut-only seam. Both vectors use delivered-master pixel coordinates, right
+for positive x and down for positive y. They must be finite, nonzero and have the
+same normalized direction to absolute tolerance `1e-9`; magnitudes may differ.
+There is no implicit outgoing-local versus incoming-local coordinate conversion.
+
+```json
+{
+  "kind": "speed_blur",
+  "coordinate_space": "master_pixels",
+  "outgoing_vector": [160, 80],
+  "incoming_vector": [80, 40],
+  "outgoing_seconds": 0.22,
+  "incoming_seconds": 0.25,
+  "blur_px": 37.333333333333336,
+  "distance_px": 307.2,
+  "outgoing_easing": "ANTICIPATE_EXIT_IN",
+  "incoming_easing": "EXPO_OUT_SNAP"
+}
+```
+
+This 1920-pixel-wide example scales the reference 14-pixel blur from a 720-pixel
+master. Outgoing duration must be 0.20–0.25 seconds and incoming duration
+0.24–0.26 seconds. Each must fit its side of the authored transition window at
+the ledger FPS. Blur and optional distance are strictly positive. The two easing
+names are fixed for this seam; optional resolved `outgoing_unit`/`incoming_unit`
+must equal the normalized authored vectors. Numeric declarations establish a
+consistent plan, not proof of visible blur or continuity in the encoded film.
+
+### A real dry word cut
+
+Only `hard_beat_cut` can declare a dry seam, for example
+`{"kind":"dry","word":"WHY","syllable_frame":120}` at global cut 120.
+The incoming shot must contain exactly one visible `copy` entry starting at local
+frame 0 with that single word, and exactly one matching `word_cues` entry starting
+there. Their local end frames must be positive and within the shot. A missing
+copy/cue, a multiword caption, a cue on another frame or an unsupported exception
+flag fails. In the scene, `parameters.word_layer` names the actual incoming text
+layer. The renderer enforces the three-frame brand-paper breath preceding the
+cut; normal choreography/readability gates still govern the word's hold.
+These records describe authored speech timing; only actual alignment/listening
+evidence establishes whether the recorded syllable really lands there.
+
+### Geometry, sources and observations
+
+Use `compositor.collage_transitions.resolved_execution(compiled_transition)`
+to obtain the public execution and seam records after scene preparation. It
+returns resolved parameters and no private motion state, observations or review
+decisions. Scene inputs may omit supported defaults; ledgers must contain the
+required resolved fields in the authoring schema. New parameter keys are checked
+against that execution's vocabulary rather than silently ignored.
+
+Portal ledgers record `portal_start_scale`, `portal_end_scale`,
+`inner_start_scale`, `inner_end_scale` and `incoming_start_scale`. The incoming
+world is already camera-projected. Its viewport takeover scale must be exactly
+1, and both outer-times-inner products must equal that target; the portal must
+grow. A declared matched-position landmark is within two delivered-master
+pixels. Neither calculation is an image-analysis result. The renderer also
+measures actual projected geometry and mask/plate coverage; inspect the final
+frames for the artistic result.
+
+Secondary executions record `source_layers` as unique `{shot_id, layer_id}`
+pairs for the actual named inputs. Rack-focus and zoom-out records include the
+matched path and projected scale ratio; zoom-out also records the enclosing
+frame and picture bounds. Match-position records include both projected
+landmarks and their distance. The validator checks this arithmetic and which
+linked shots the references identify. Resolving real image identity, aperture
+alpha and projected geometry remains the renderer's responsibility.
+
+A crumple ledger additionally includes the actual root `width` and `height`,
+distinct `container_back_layer`/`occluder_layer`, an `opening_box` above the
+`landing_box`, all five fold states, the toss endpoint and the descending
+`container_entry_frame`. The gate recomputes the declared parabola, verifies that
+it enters the opening and fits the window, and checks the ball scale against the
+master diagonal. The renderer checks real back/front alpha and occlusion.
+Montage records preserve every supplied background ID, cumulative frame ticks
+and intervals; there is no maximum image count. The transition window must fit
+all supplied states. Halftone records identify its three separate coarse,
+registered and fine print phases, followed by the ordinary incoming world.
+These additions do not turn source geometry into artistic acceptance.
+
+Optional `execution.sources` lists concrete
+`{"shot_id","layer_id","path","sha256"}` records. The shot must be one of
+the linked pair, each shot/layer identity unique, and each hash lowercase
+SHA-256. At final validation every declared source path/hash must also occur in
+the independently verified `evidence.sources` inventory. Layer-name declarations
+alone are not proof that a particular source appeared on screen.
+
+A boundary review may add `execution_evidence` with exactly `name`,
+`scope: "renderer_diagnostics"` and `record`. The record is a real file artifact
+with `path`, `sha256` and the current `render_sha256`; the execution name must
+match that boundary. This binds retained renderer measurements to the reviewed
+movie. It does not replace before/handoff/after samples, actual observations,
+the unchanged review decision, continuous playback or listening. The gate
+continues to report `visual_quality: "not_certified"`.
+
+These execution and seam rules adapt the MIT-licensed transition and physical
+craft references in `documentary-collage-motion` at
+`c2c32f4f26680fad736008cfea066403c24473c7`, Copyright (c) 2026 Paul Dantas.
+The full notice is retained in `third_party/documentary-collage-motion/LICENSE`;
+the exact source paths and adaptation scope are recorded in `SOURCE_NOTES.md`.
 
 ## Final evidence contract
 

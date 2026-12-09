@@ -36,6 +36,28 @@ def reading_frames(text):
     return timing.ceil_frames((Fraction(1, 4) + Fraction(3, 10) * len(text.split())) * FPS)
 
 
+def handoff_state(pose, frame, fps):
+    """Sample a real pose and express its derivatives in the ledger's seconds.
+
+    Pose evaluation uses global frames. The centred 0.02-frame sample interval
+    therefore lasts 0.02/fps seconds, including at noninteger rational FPS.
+    Historical rendered evidence is not rewritten when producing a new ledger.
+    """
+    rate = Fraction(str(fps))
+    if rate <= 0:
+        raise ValueError("Handoff frame rate must be positive")
+    half_step = Fraction(1, 100)
+    center = Fraction(str(frame))
+    state = dict(pose(frame))
+    earlier = pose(float(center - half_step))
+    later = pose(float(center + half_step))
+    per_second = float(rate / (2 * half_step))
+    for coordinate, derivative in (("x", "vx"), ("y", "vy"),
+                                   ("scale", "scale_rate"), ("rotation", "omega")):
+        state[derivative] = (later[coordinate] - earlier[coordinate]) * per_second
+    return state
+
+
 def build_demo_plan(audio, *, bpm, ffmpeg=None, ffprobe=None):
     if bpm not in (100, 140):
         raise ValueError("The supplied demo kits declare 100 or 140 BPM; use a newly authored plan for another kit")
@@ -212,10 +234,7 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
             return {"x": transform["x"]/scene["width"], "y": transform["y"]/scene["height"],
                     "scale": transform["scale_x"]*size[0]/scene["width"],
                     "rotation": transform["rotation"], "opacity": transform["opacity"]}
-        state, earlier, later = pose(cut), pose(cut-.01), pose(cut+.01)
-        state.update(vx=(later["x"]-earlier["x"])/.02, vy=(later["y"]-earlier["y"])/.02,
-                     scale_rate=(later["scale"]-earlier["scale"])/.02,
-                     omega=(later["rotation"]-earlier["rotation"])/.02)
+        state = handoff_state(pose, cut, plan["fps"])
         ledger["boundaries"].append({"id": f"B{index + 1:02d}", "from": transition["from"], "to": transition["to"],
               "start_frame": transition["start_frame"], "cut_frame": cut, "end_frame": transition["end_frame"], "operation": typ,
               "semantic_cause": records[index]["meaning"] + " Then: " + records[index + 1]["meaning"],

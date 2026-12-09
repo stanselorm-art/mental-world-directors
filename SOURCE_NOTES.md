@@ -23,6 +23,24 @@ fine grain from structural movement, and preserve the difference between a
 machine warning and an actual artistic verdict. The source manifest maps each
 adapted upstream file to its local implementation and original English guide.
 
+Section 3 adapts `references/03-transitions-catalog.md` and the seam/physical
+handoff guidance in `references/09-v2-physical-craft-and-seams.md`. The four
+showpieces and thirteen secondary executions remain mapped to the existing six
+transition meanings. Actual delivered-frame snapshots, projected aperture
+geometry, incoming-owned alpha coverage, calculated rotation coverage and
+registered object transfers replace source-specific animation dependencies.
+The source's inconsistent portal scale example is not copied; the effective
+incoming transform is calculated from the real scene. Fixed six-frame montage
+swaps and accelerating 0.38–0.22-second swaps are recorded as distinct
+schedules. The source's example videos are not copied or used as cloning
+targets. New English guidance and source headers identify these adaptations.
+
+The demo ledger's derivative-unit repair is original local code: new boundary
+states convert per-frame measurements to per-second velocity, scale rate and
+angular velocity using the actual frame rate. Previously published C2 render
+and inspection records remain historical evidence and are not rewritten to
+claim they were produced by this corrected planner.
+
 `scripts/archive_fetcher.py` is excluded: an archive URL or collection label cannot establish individual public-domain rights, and its retrieval assumptions do not meet this project's evidence requirements. `scripts/setup_env.sh` is excluded: no installer, account provisioning, model acquisition or new production dependency is adopted. Source references to hosted video/voice/music services, fixed palettes, fixed BPM, creator imitation, automatic vertical framing and beat-derived shot counts are also excluded. The existing style modes, approved shot formula, three layers, six transition meanings, brand profile and review gates retain precedence.
 
 Only this inspected source revision is used for the collage integration. The historical Documentary Grade source adoptions and their preserved notices remain recorded below; this addition does not replace their licensing or claim a new audit of different upstream revisions.

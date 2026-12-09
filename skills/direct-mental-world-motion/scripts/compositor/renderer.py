@@ -9,12 +9,14 @@ that explicit tolerance rather than claiming a floating-point image sampler.
 # Physical-motion integration adapts recipes from 99phx/documentary-collage-motion
 # c2c32f4f26680fad736008cfea066403c24473c7, files
 # skills/documentary-collage-motion/references/01-motion-and-easing.md and
+# skills/documentary-collage-motion/references/03-transitions-catalog.md and
 # skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
 # Copyright (c) 2026 Paul Dantas. MIT; retained notice:
 # third_party/documentary-collage-motion/LICENSE. Projection/sampling code is
 # implemented locally with NumPy/Pillow; no upstream hosted runtime is used.
 from __future__ import annotations
 from collections import OrderedDict
+from copy import deepcopy
 from fractions import Fraction
 from functools import lru_cache
 import hashlib
@@ -40,6 +42,10 @@ from .physical_motion import (prepare_scene as prepare_motion_scene, evaluate_mo
                               shake_offset, raster_phase, source_image_spec,
                               apply_raster_motion, motion_assets, prepare_layer, verify_sheet_sources,
                               raster_motion_points)
+from .collage_transitions import (prepare_scene as prepare_collage_scene,
+                                  render_execution, finish_execution,
+                                  exposure_controls as collage_exposure_controls,
+                                  seam_state, _cover_scale, _record as record_collage)
 
 SCHEMA = "mental-world-compositor/1"
 TRANSITIONS = frozenset({"fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"})
@@ -136,6 +142,14 @@ def plane_matrix(transform, source_size, delivery_scale=1):
     exposure probes; an edge cannot cross the lens or a singular plane.
     """
     w, h = source_size
+    if "_plane_matrix" in transform:
+        matrix = np.asarray(transform["_plane_matrix"], np.float64).copy()
+        if matrix.shape != (3, 3) or not np.all(np.isfinite(matrix)) or abs(np.linalg.det(matrix)) < 1e-10:
+            raise ValueError("Explicit material homography must be finite and invertible")
+        support = matrix@np.array([[0., w, w, 0.], [0., 0., h, h], [1., 1., 1., 1.]])
+        if np.any(support[2] <= 1e-9): raise ValueError("Explicit material plane crosses the lens")
+        matrix[:2] *= delivery_scale
+        return matrix/matrix[2, 2]
     pivot = transform.get("pivot", [.5, .5])
     sx, sy = transform["scale"]*transform["scale_x"], transform["scale"]*transform["scale_y"]
     ax, ay, az = (math.radians(transform.get(name, 0)) for name in ("rotation_x", "rotation_y", "rotation"))
@@ -160,7 +174,7 @@ def plane_matrix(transform, source_size, delivery_scale=1):
 
 def projected_points(points, transform, source_size, delivery_scale=1):
     """Actual projected controls; ordinary old affine planes keep old math."""
-    if not transform.get("rotation_x",0) and not transform.get("rotation_y",0) and "pivot" not in transform:
+    if not transform.get("rotation_x",0) and not transform.get("rotation_y",0) and "pivot" not in transform and "_plane_matrix" not in transform:
         return plane_points(points,transform,source_size)*delivery_scale
     points=np.asarray(points,np.float64)
     projected=plane_matrix(transform,source_size,delivery_scale)@np.column_stack((points,np.ones(len(points)))).T
@@ -170,7 +184,7 @@ def projected_points(points, transform, source_size, delivery_scale=1):
 
 def centered_affine_pose(transform, source_size):
     """Represent an articulated affine plane by its centre for registration."""
-    if "pivot" not in transform:return transform
+    if "pivot" not in transform or transform.get("rotation_x", 0) or transform.get("rotation_y", 0):return transform
     centre=projected_points([[source_size[0]/2,source_size[1]/2]],transform,source_size)[0]
     out={**transform,"x":float(centre[0]),"y":float(centre[1])}
     out.pop("pivot",None)
@@ -184,7 +198,7 @@ def warp_plane(source, transform, size, delivery_scale=1):
     sx, sy = transform["scale"]*transform["scale_x"]*delivery_scale, transform["scale"]*transform["scale_y"]*delivery_scale
     if abs(sx) < 1e-8 or abs(sy) < 1e-8 or transform["opacity"] <= 0:
         return None
-    if transform.get("rotation_x",0) or transform.get("rotation_y",0) or "pivot" in transform:
+    if transform.get("rotation_x",0) or transform.get("rotation_y",0) or "pivot" in transform or "_plane_matrix" in transform:
         matrix=plane_matrix(transform,image.size,delivery_scale)
         support=matrix@np.array([[0.,w,w,0.],[0.,0.,h,h],[1.,1.,1.,1.]])
         corners=support[:2]/support[2]
@@ -397,24 +411,6 @@ def validate_scene(scene):
                 if layer.get("blend_mode", "normal") != "normal":
                     raise ValueError("Registered object transfers currently require normal alpha compositing")
                 used[side].add(name)
-        # Section 2 introduces true plane perspective. The registered morph
-        # algorithm still interpolates an affine common-material plane; until
-        # that algorithm is extended, never silently flatten a tilted anchor
-        # or protected reading surface. Settled tosses remain valid anchors.
-        if transfers:
-            for shot, names in ((before,used[0]|set(protected)),(after,used[1]|set(protected))):
-                for layer in shot["layers"]:
-                    if layer["id"] not in names: continue
-                    candidate=prepare_layer(layer,fps=fps,width=scene["width"],height=scene["height"],
-                                            shot_start=shot["start_frame"],shot_end=shot["end_frame"],seed=scene.get("seed",0))
-                    times={start,end,*[r["frame"] for r in layer.get("keyframes",[]) if start<=r["frame"]<=end]}
-                    physical=candidate.get("_physical_motion",{})
-                    if physical:
-                        times.update(value for value in (physical["start_frame"],physical["settle_frame"]) if start<=value<=end)
-                    for time in times:
-                        transform=project(candidate,shot.get("camera",{}),time,scene["width"],scene["height"])
-                        if abs(transform["rotation_x"])+abs(transform["rotation_y"])>1e-9:
-                            raise ValueError("Nonzero X/Y tilt inside a registered transfer needs projective transfer geometry; settle the physical toss before this window")
     return fps
 
 
@@ -457,8 +453,10 @@ def source_clock(layer, frame, fps):
 class Renderer:
     def __init__(self, scene, asset_root, *, scale=1, subframes=None):
         self.root = Path(asset_root).resolve()
+        self._input_scene = deepcopy(scene)
         scene, self.profile = bind_scene(scene, self.root)
         scene = prepare_motion_scene(scene, self.profile)
+        scene = prepare_collage_scene(scene, self.profile)
         self.scene, self.fps = scene, validate_scene(scene)
         for shot in scene["shots"]:
             for layer in shot["layers"]:verify_sheet_sources(layer,self.root)
@@ -488,6 +486,12 @@ class Renderer:
         self._exposure_guard_cache = OrderedDict()
         self._registered_exposure_used = False
         self._protected_surface_used = False
+        self._collage_evidence = {}
+        self._collage_asset_cache = OrderedDict()
+        self._delivered_snapshots = OrderedDict()
+        self._render_sample_times = []
+        self._collage_input_fingerprint = (fingerprint(self._input_scene, self.root, self.scale, self.subframes)[0]
+                                          if any("_collage" in row for row in scene.get("transitions", [])) else None)
         self.xx = np.arange(self.size[0], dtype=np.float32)[None, :]
         self.yy = np.arange(self.size[1], dtype=np.float32)[:, None]
 
@@ -607,7 +611,10 @@ class Renderer:
         # Image dimensions are authored for a transfer; source() preserves that
         # extent while applying exact fit/material/shadow processing.
         sizes = [tuple(layer["size"]) for layer in (left, right)]
-        a,b=centered_affine_pose(a,sizes[0]),centered_affine_pose(b,sizes[1])
+        # A tilted plane must keep its articulated physical pivot. Recentring
+        # perspective changes its local depth and is not an equivalent pose.
+        if not any(pose.get(key, 0) for pose in (a, b) for key in ("rotation_x", "rotation_y")):
+            a,b=centered_affine_pose(a,sizes[0]),centered_affine_pose(b,sizes[1])
         common = max(size[0] for size in sizes), max(size[1] for size in sizes)
         transform = transfer_geometry(a, b, *sizes, common, u, spatial)
         depth = (1-u)*float(left.get("z", 0)) + u*float(right.get("z", 0))
@@ -669,6 +676,12 @@ class Renderer:
         centre = projected_points([[(x0+x1)/2, (y0+y1)/2]], transform, size)[0]
         out = {**transform, "x": float(centre[0]), "y": float(centre[1])}
         out.pop("pivot",None)
+        if transform.get("rotation_x", 0) or transform.get("rotation_y", 0) or "_plane_matrix" in transform:
+            # Cropping changes source coordinates, not the physical plane.
+            # Compose that exact translation with its real homography.
+            matrix = plane_matrix(transform, size)@np.array([[1., 0., x0], [0., 1., y0], [0., 0., 1.]])
+            matrix /= matrix[2, 2]
+            out["_plane_matrix"] = matrix.tolist()
         return out
 
     @staticmethod
@@ -713,7 +726,8 @@ class Renderer:
         painted = [self.painted_surface_pose(pose, size, box)
                    for pose, (size, box) in zip(poses, footprints)]
         sizes = [(box[2]-box[0], box[3]-box[1]) for _, box in footprints]
-        transform = reading_surface_geometry(*painted, *sizes, common, u, spatial, incoming_half)
+        transform = reading_surface_geometry(*painted, *sizes, common, u, spatial, incoming_half,
+                                             project_matrix=plane_matrix)
         return u, incoming_half, poses, transform
 
     @staticmethod
@@ -847,6 +861,36 @@ class Renderer:
                 if old*new < 0: exchanges.append((i, j))
         return exchanges
 
+    def registered_context_pose(self, item, shot, layer, frame, size, transform=None):
+        """Seam only the real context around a registered shared object.
+
+        A screen-space homography composes with each original projective
+        layer. This preserves its actual depth order, articulated pivot and
+        perspective instead of seaming a flattened world over the anchor.
+        """
+        pose = transform if transform is not None else project(layer, shot.get("camera", {}), frame, self.width, self.height)
+        if item.get("_collage", {}).get("name") != "match_object_transfer": return pose, 0.
+        side = "outgoing" if shot["id"] == item["from"] else "incoming"
+        key = "outgoing_layer" if side == "outgoing" else "incoming_layer"
+        if layer["id"] in item.get("protected_layers", []) or layer["id"] in {row[key] for row in item["anchor_transfers"]}:
+            return pose, 0.
+        state = seam_state(item, frame, side)
+        if not any(state.values()): return pose, 0.
+        zoom = _cover_scale(self.width, self.height, 0, state["x"], state["y"])
+        screen = np.array([[zoom, 0, self.width/2*(1-zoom)+state["x"]],
+                           [0, zoom, self.height/2*(1-zoom)+state["y"]], [0, 0, 1.]])
+        matrix = screen@plane_matrix(pose, size)
+        matrix /= matrix[2, 2]
+        current = {**pose, "x": self.width/2+(pose["x"]-self.width/2)*zoom+state["x"],
+                   "y": self.height/2+(pose["y"]-self.height/2)*zoom+state["y"],
+                   "_plane_matrix": matrix.tolist()}
+        # The blur is applied to associated source pixels before the warp;
+        # compensate for local screen magnification, retaining the same
+        # native-pixel radius in an affine plane. Perspective variation is
+        # recorded as local-plane intentional blur, not directional exposure.
+        magnification = max(1e-9, pose["scale"]*math.sqrt(pose["scale_x"]*pose["scale_y"])*zoom)
+        return current, state["blur_px"]/magnification
+
     def registered_transition(self, item, before, after, frame, u):
         protected = item.get("protected_layers", [])
         transfers = item["anchor_transfers"]
@@ -875,15 +919,18 @@ class Renderer:
                 if layer["id"] in overrides:
                     warped = overrides[layer["id"]]
                 else:
-                    cache_key = json.dumps([layer, shot.get("camera", {})], sort_keys=True)
+                    definition = [layer, shot.get("camera", {})]
+                    if item.get("_collage", {}).get("name") == "match_object_transfer": definition.append(shot["id"])
+                    cache_key = json.dumps(definition, sort_keys=True)
                     if cache_key not in shared:
                         transform = project(layer, shot.get("camera", {}), frame, self.width, self.height)
                         if transform["opacity"] <= 0:
                             shared[cache_key] = None
                         else:
                             source = self.source(layer, frame)
-                            if transform["focus_blur"] > 0:
-                                packed = Image.frombytes("RGBA", source.size, source.tobytes()).filter(ImageFilter.GaussianBlur(transform["focus_blur"]))
+                            transform, seam_blur = self.registered_context_pose(item, shot, layer, frame, source.size, transform)
+                            if transform["focus_blur"]+seam_blur > 0:
+                                packed = Image.frombytes("RGBA", source.size, source.tobytes()).filter(ImageFilter.GaussianBlur(transform["focus_blur"]+seam_blur))
                                 source = Image.frombytes("RGBa", source.size, packed.tobytes())
                             shared[cache_key] = warp_plane(source, transform, self.size, self.scale)
                     warped = shared[cache_key]
@@ -923,6 +970,11 @@ class Renderer:
             mask = ownership_mask(self.size, u, item.get("direction", "right"))
             ordered_world = outgoing*(1-mask)+incoming*mask
             world = world*(1-overlap) + ordered_world*overlap
+        if item.get("_collage", {}).get("name") == "match_object_transfer":
+            record_collage(self, item, context_seam={"outgoing": seam_state(item, frame, "outgoing"),
+                "incoming": seam_state(item, frame, "incoming"),
+                "scope": "Real unpaired context planes move and blur in their original depth order; registered anchors and protected copy keep their exact independent geometry",
+                "blur_scope": "Associated source-plane Gaussian blur compensates local magnification; not a directional kernel"})
         return self.protected_transition(item, before, after, frame, world)
 
     def instantaneous(self, frame):
@@ -931,6 +983,8 @@ class Renderer:
             start, cut, end = (item[k] for k in ("start_frame", "cut_frame", "end_frame"))
             if not start <= frame < end: continue
             before, after = shots[index:index+2]; kind = item["type"]
+            if "_collage" in item:
+                return render_execution(self, item, before, after, frame)
             if kind == "foreground_match_cut" and not item.get("anchor_transfers"): return self.shot(before if frame < cut else after, frame)
             u = .5*(frame-start)/(cut-start) if frame < cut else .5+.5*(frame-cut)/(end-cut)
             if "_profile_motion" in item:
@@ -1093,12 +1147,23 @@ class Renderer:
                                 sizes[key] = self.source(layer, frame).size
                             finally:
                                 self._frame_source_keys = evidence_keys
+                    for item in self.scene.get("transitions", []):
+                        if (item.get("_collage", {}).get("name") == "match_object_transfer"
+                                and item["start_frame"] <= actual_time < item["end_frame"]):
+                            transform, _ = self.registered_context_pose(item, shot, layer, actual_time, sizes[key], transform)
+                            break
                     observe(("projected_layer", shot["id"], layer["id"]),
                             projected_points(corners(sizes[key]), transform, sizes[key]))
                     internal=raster_motion_points(layer,actual_time)
                     if internal is not None:
                         observe(("physical_raster",shot["id"],layer["id"]),
                                 projected_points(internal,transform,sizes[key]))
+                for index, item in enumerate(self.scene.get("transitions", [])):
+                    if "_collage" not in item or not item["start_frame"] <= time < item["end_frame"]:
+                        continue
+                    before, after = self.scene["shots"][index:index+2]
+                    for name, controls in collage_exposure_controls(self, item, before, after, time):
+                        observe(("collage_execution", item["from"]+"/"+item["to"], name), controls)
             for item, name, before, after, pair_surfaces, footprints, common in surfaces:
                 for time in times:
                     # At either exact handle the surface equals the original
@@ -1108,7 +1173,7 @@ class Renderer:
                         item, before, after, pair_surfaces, footprints, common, time)
                     if transform["opacity"] <= 0: continue
                     observe(("protected_surface", item["from"]+"/"+item["to"], name),
-                            plane_points(corners(common), transform, common))
+                            projected_points(corners(common), transform, common))
             for item, pair, before, after, morph, order_seam in models:
                 for time in times:
                     t = (time-item["start_frame"])/(item["end_frame"]-item["start_frame"])
@@ -1117,7 +1182,7 @@ class Renderer:
                     if transform["opacity"] <= 0: continue
                     identity = (item["from"]+"/"+item["to"], pair["outgoing_layer"]+"/"+pair["incoming_layer"])
                     observe(("registered_transfer", *identity),
-                            plane_points(morph.motion_points(u), transform, size))
+                            projected_points(morph.motion_points(u), transform, size))
                     # The authored operation may also change a complete depth
                     # order. Include its delivery-space seam conservatively.
                     if order_seam:
@@ -1162,12 +1227,55 @@ class Renderer:
             if item["type"] == "foreground_match_cut" and not item.get("anchor_transfers"):
                 cut = item["cut_frame"]
                 times = [max(cut, t) if frame >= cut else min(cut-1e-6, t) for t in times]
+            if item.get("_collage", {}).get("name") == "portal_flythrough" and frame >= item["cut_frame"]:
+                # The aperture's exact takeover is the incoming viewport,
+                # not an exposure averaging an earlier, smaller aperture.
+                times = [max(item["cut_frame"], t) for t in times]
         return times
+
+    def delivery_source_frame(self, output_frame):
+        """Delivery clock hook for hold-last cadence, initially the identity.
+
+        Posterization may map output frames to an earlier finished source
+        frame, resetting at every cut. Both ordinary delivery and snapshot
+        capture call this same hook; neither may invent a separate clock.
+        """
+        return output_frame
+
+    def delivered_snapshot(self, output_frame, *, finishing=True):
+        """Exact prior delivered raster, independent of rendering order.
+
+        Use an isolated instance so a recursive snapshot never resets current
+        exposure/source evidence. A small cache retains full-frame copies only
+        for active tears. Its input is the original uncompiled scene.
+        """
+        key = (int(output_frame), bool(finishing))
+        if key not in self._delivered_snapshots:
+            isolated = type(self)(self._input_scene, self.root, scale=self.scale, subframes=self.subframes)
+            image = isolated.render(output_frame, finishing=finishing)
+            evidence = deepcopy(isolated.frame_evidence)
+            self._delivered_snapshots[key] = (image.copy(), evidence)
+            while len(self._delivered_snapshots) > 2: self._delivered_snapshots.popitem(last=False)
+        self._delivered_snapshots.move_to_end(key)
+        image, evidence = self._delivered_snapshots[key]
+        return image.copy(), deepcopy(evidence)
 
     def render(self, frame, *, finishing=True):
         if type(frame) is not int or not 0 <= frame < self.scene["total_frames"]: raise ValueError("Frame must be a global integer inside the film")
+        source = self.delivery_source_frame(frame)
+        if type(source) is not int or not 0 <= source <= frame: raise ValueError("Delivery source mapping must retain a valid prior integer frame")
+        result = self._render_smooth_frame(source, finishing=finishing)
+        if source != frame or any("_collage" in item for item in self.scene.get("transitions", [])):
+            self.frame_evidence.update(frame=frame, output_frame=frame, source_frame=source)
+        return result
+
+    def _render_smooth_frame(self, frame, *, finishing=True):
+        if type(frame) is not int or not 0 <= frame < self.scene["total_frames"]: raise ValueError("Frame must be a global integer inside the film")
         self._frame_source_keys = set()
         times, accumulator = self.sample_times(frame), None
+        self._render_sample_times = list(times)
+        self._render_frame_index = frame
+        self._collage_evidence = {}
         self._exposure_bin = self._effective_shutter/len(times) if len(times) > 1 else 0.
         self._registered_exposure_used = False
         self._protected_surface_used = False
@@ -1182,6 +1290,9 @@ class Renderer:
         # the scene itself is translucent. Dropping straight alpha is incorrect.
         image = Image.fromarray(np.uint8(np.rint(np.clip(accumulator[..., :3]/len(times), 0, 1)*255)), "RGB")
         result = finish_frame(image, {**self.scene.get("finishing", {}), "delivery_scale": self.scale}, frame=frame, seed=self.scene.get("seed", 0)) if finishing else image
+        for item in self.scene.get("transitions", []):
+            if "_collage" in item and item["start_frame"] <= frame < item["end_frame"]:
+                result = finish_execution(self, item, result, frame, finishing=finishing)
         self.frame_evidence = {"frame": frame, "sample_times": times, "registered_exposure_guard": self._exposure_guard,
                                "protected_surface_handoff": {"applied": self._protected_surface_used, "method": "One painted-bounds surface grows to the reading-footprint union and settles; blank material turns over before the cut, with exact owned material preserved under whole text rows and graphics; glyph pose and editorial state remain unchanged"}, "source_metadata": {key:self.source_metadata[key] for key in sorted(self._frame_source_keys)},
                                "registered_object_exposure": {"applied": self._registered_exposure_used,
@@ -1190,6 +1301,10 @@ class Renderer:
                                "scope": "Last source-plane sample per used layer; source diagnostics are not a screen-space readability or artistic review."}
         if self.motion_events:
             self.frame_evidence["physical_motion_events"] = [row for row in self.motion_events if row["start_frame"]<=frame<row["end_frame"]]
+        if self._collage_evidence:
+            self.frame_evidence["collage_executions"] = deepcopy(self._collage_evidence)
+            self.frame_evidence["registered_exposure_guard"]["collage_scope"] = (
+                "Execution geometry is included in the sampled native control bound; intentional blur and discrete raster changes are not optical-flow guarantees")
         self._frame_source_keys = None
         return result
 

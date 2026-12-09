@@ -75,8 +75,18 @@
       "path": "skills/documentary-collage-motion/references/03-transitions-catalog.md",
       "sha256": "8a39331fddfa58c8a8a43039715092e11ab241044e3879a81f538708a08a3517",
       "bytes": 9286,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/shot-uniqueness-and-continuity.md",
+        "skills/direct-mental-world-motion/references/transition-grammar.md",
+        "skills/direct-mental-world-motion/schemas/mental-world-shot-design.schema.json",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/compositor/transfers.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+        "skills/direct-mental-world-motion/scripts/validate_shot_design.py"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/references/04-cutout-and-rotoscoping.md",
@@ -126,10 +136,18 @@
         "skills/direct-mental-world-motion/references/documentary-grade.md",
         "skills/direct-mental-world-motion/references/physical-motion-library.md",
         "skills/direct-mental-world-motion/references/quality-triage.md",
+        "skills/direct-mental-world-motion/references/shot-uniqueness-and-continuity.md",
+        "skills/direct-mental-world-motion/references/transition-grammar.md",
+        "skills/direct-mental-world-motion/schemas/mental-world-shot-design.schema.json",
         "skills/direct-mental-world-motion/scripts/collage_triage.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
         "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
         "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
-        "skills/direct-mental-world-motion/scripts/quality_triage.py"
+        "skills/direct-mental-world-motion/scripts/compositor/transfers.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+        "skills/direct-mental-world-motion/scripts/quality_triage.py",
+        "skills/direct-mental-world-motion/scripts/validate_shot_design.py"
       ]
     },
     {

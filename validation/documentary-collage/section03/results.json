@@ -1,0 +1,37 @@
+{
+  "schema": "documentary-collage-section-check/1",
+  "section": 3,
+  "commit_scope": "Seventeen physical executions within the unchanged six meanings; exact delivered snapshots; source-bound ledger; native full-scene plate parity.",
+  "tests": 234,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "source_unchanged_during_tests": true,
+  "schema_checks": 27,
+  "all_executions_runtime_ledger_cases": 18,
+  "runtime_execution_ids": 17,
+  "root_still_review": {
+    "viewed": true,
+    "scope": "Four corrected overview PNGs, each containing six native 320x180 synthetic fixture frames. Finite mechanical inspection only.",
+    "observations": "Torn frame29/30 match before the split; portal expands its real aperture; silhouette starts offscreen and covers the cut; sampled Z-rotation corners remain filled.",
+    "full_film_playback": false,
+    "audio_listening": false,
+    "artistic_acceptance": false
+  },
+  "evidence": {
+    "all-executions-ledger-results.json": "27c56c329fea1163da03a4009023e71eaad244f51fc4c618b9c4ae7b2270b433",
+    "all-executions-ledger-tests.log": "1d723bf7251f63bc8d065de44d5445b2ef50a8c22ddbe466142f24c8eaba13dd",
+    "combined-tests.json": "13ac279bee94fa01188ffda3eca38d8bcd356a40ced4a761c8a907ff77c3c0ca",
+    "combined-tests.log": "f7baf808390e26e6d90c6270b30235bdd86995ba04a55c84add821239de0b947",
+    "corrected-showpiece-still-observations.json": "291019a1a6656f3b1cd4c020f7b9053e19b4834bf6640cc3a3a5dd1be38f4366"
+  },
+  "notice_tests": {
+    "tests": 7,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "seconds": 0.793,
+    "command": "python -m unittest discover -s tests -p test_vendored_notices.py -v"
+  },
+  "total_unique_tests": 241
+}

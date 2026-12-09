@@ -213,7 +213,7 @@ class ProjectivePixelTests(unittest.TestCase):
             self.assertEqual(native.sample_times(frame),preview.sample_times(frame))
             self.assertLessEqual(native._exposure_guard["effective_motion_bound_px"],4)
 
-    def test_unsettled_projective_transfer_refuses_and_settled_transfer_works(self):
+    def test_unsettled_projective_transfer_preserves_tilt_and_settled_transfer_works(self):
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory);Image.new("RGBA",(90,60),"white").save(root/"hero.png")
             layer=base_layer("perspective_toss");layer.update(kind="image",path="hero.png")
@@ -224,7 +224,17 @@ class ProjectivePixelTests(unittest.TestCase):
                       "anchor_transfers":[{"outgoing_layer":"hero","incoming_layer":"hero","mode":"same_object",
                                            "outgoing_object":"object","incoming_object":"object","meaning":"The same supplied paper object persists"}]}
             spec["transitions"]=[boundary]
-            with self.assertRaisesRegex(ValueError,"Nonzero X/Y tilt"):Renderer(spec,root)
+            renderer=Renderer(spec,root)
+            actual_boundary=renderer.scene["transitions"][0]
+            actual_first,actual_second=renderer.scene["shots"]
+            source,transform,_=renderer.transfer(actual_boundary,actual_boundary["anchor_transfers"][0],
+                                                 actual_first,actual_second,5)
+            original=project(actual_first["layers"][0],actual_first.get("camera",{}),5,360,240)
+            controls=[[0,0],[90,0],[90,60],[0,60]]
+            self.assertGreater(abs(transform["rotation_x"])+abs(transform["rotation_y"]),0)
+            np.testing.assert_allclose(projected_points(controls,transform,source.size),
+                                       projected_points(controls,original,source.size),atol=1e-10)
+            self.assertGreater(np.asarray(renderer.render(7,finishing=False)).sum(),0)
             boundary["start_frame"]=20
             actual=Renderer(spec,root).render(30,finishing=False)
             self.assertGreater(np.asarray(actual).sum(),0)
