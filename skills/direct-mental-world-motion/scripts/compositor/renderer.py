@@ -22,9 +22,10 @@ from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageOps
 
 from .easing import ease, keyframes
 from .textures import texture, torn_paper_mask, apply_layer_effects
-from .typography import render_type, word_cue_clock
+from .typography import render_type, word_cue_clock, _padding
 from .components import render_component
-from .transfers import RegisteredMorph, transfer_geometry, sweep_plane
+from .transfers import (RegisteredMorph, transfer_geometry, sweep_plane, ownership_mask,
+                        reading_surface_geometry, plane_points)
 from .finishing import finish_frame, brand_drift
 from .profile_skin import (bind_scene, legacy_color, profile_assets,
                            profile_keyframes, material_plane, motion_progress, apply_card_edge)
@@ -34,6 +35,9 @@ TRANSITIONS = frozenset({"fade", "dissolve", "foreground_match_cut", "wipe", "ir
 ROLES = frozenset({"background", "midground", "foreground", "atmosphere"})
 ANIMATED_COMPONENTS = frozenset({"counter", "map_route", "timeline_bar", "data_chart", "chapter_card", "title_sting", "end_card"})
 LAYER_DEFAULTS = {"x": 0, "y": 0, "scale": 1, "scale_x": 1, "scale_y": 1, "rotation": 0, "opacity": 1}
+# A shared native-pixel craft limit, independent of brand identity. The
+# configured shutter remains the upper bound; slow exposures stay unchanged.
+REGISTERED_EXPOSURE_LIMIT_PX = 4.
 CAMERA_DEFAULTS = {"x": 0, "y": 0, "z": 0, "zoom": 1, "rotation": 0, "focus_z": 0, "focus_blur": 0}
 
 
@@ -274,10 +278,16 @@ def validate_scene(scene):
             raise ValueError("A protected layer must belong to an adjacent shot")
         transfers = item.get("anchor_transfers", [])
         if not isinstance(transfers, list): raise ValueError("anchor_transfers must be an array")
+        if type(item.get("protected_surface_handoff", False)) is not bool:
+            raise ValueError("protected_surface_handoff must be boolean")
+        if item.get("protected_surface_handoff") and not protected:
+            raise ValueError("A protected surface handoff needs protected reading layers")
         if protected and not transfers:
             raise ValueError("Protected transition overlays require registered anchor transfers")
         if transfers and (instantaneous or item["type"] not in {"dissolve", "foreground_match_cut", "wipe"}):
             raise ValueError("Registered transfers need a nonempty dissolve, foreground transfer or wipe window")
+        if transfers and item.get("direction", "right") not in {"left", "right", "up", "down"}:
+            raise ValueError("Invalid registered transfer direction")
         used = [set(), set()]
         for transfer in transfers:
             if not isinstance(transfer, dict) or transfer.get("mode") not in {"same_object", "silhouette_morph"}:
@@ -354,7 +364,11 @@ class Renderer:
         self.transfer_cache = OrderedDict()
         self._frame_source_keys, self.frame_evidence = None, None
         self._exposure_bin = 0.
+        self._effective_shutter = self.shutter
+        self._exposure_guard = None
+        self._exposure_guard_cache = OrderedDict()
         self._registered_exposure_used = False
+        self._protected_surface_used = False
         self.xx = np.arange(self.size[0], dtype=np.float32)[None, :]
         self.yy = np.arange(self.size[1], dtype=np.float32)[:, None]
 
@@ -373,7 +387,15 @@ class Renderer:
             return raster
         if kind == "shape": image = shape_plane(layer)
         elif kind == "texture":
-            if "_profile_material" in layer:
+            if "_component_surface" in layer:
+                spec = layer["_component_surface"]
+                seed = layer.get("seed", self.scene.get("seed", 0))
+                image = (material_plane(tuple(layer["size"]), spec, seed) if spec.get("_profile_bound") else
+                         texture("paper", tuple(layer["size"]), seed=seed,
+                                 options={"color": spec.get("paper_color", legacy_color("component_paper")),
+                                          "strength": spec.get("texture_strength", .035)}))
+                if spec.get("_profile_bound"): apply_card_edge(image, spec, seed)
+            elif "_profile_material" in layer:
                 image = material_plane(tuple(layer.get("size", [self.width, self.height])),layer["_profile_material"],layer.get("seed",self.scene.get("seed",0)))
             else:
                 image = texture(layer.get("texture", "paper"), tuple(layer.get("size", [self.width, self.height])), seed=layer.get("seed", self.scene.get("seed", 0)), frame=frame if dynamic else 0, options=layer.get("options"))
@@ -472,16 +494,176 @@ class Renderer:
             # unnecessary enlarge-and-reduce round trip at ownership changes.
             source, transform = (sources[0], a) if t == 0 else (sources[1], b)
         else:
-            key = json.dumps([left, right], sort_keys=True)
-            if key not in self.transfer_cache:
-                self.transfer_cache[key] = RegisteredMorph(*sources)
-                while len(self.transfer_cache) > 4: self.transfer_cache.popitem(last=False)
-            self.transfer_cache.move_to_end(key)
-            source = self.transfer_cache[key].render(u)
+            source = self.registration(item, transfer, left, right, sources).render(u)
         if transform["focus_blur"] > 0:
             packed = Image.frombytes("RGBA", source.size, source.tobytes()).filter(ImageFilter.GaussianBlur(transform["focus_blur"]))
             source = Image.frombytes("RGBa", source.size, packed.tobytes())
         return source, transform, depth
+
+    def registration(self, item, transfer, left, right, sources):
+        direction = item.get("direction", "right")
+        key = json.dumps([left, right, transfer["mode"], direction], sort_keys=True)
+        if key not in self.transfer_cache:
+            self.transfer_cache[key] = RegisteredMorph(*sources, mode=transfer["mode"], direction=direction)
+            while len(self.transfer_cache) > 4: self.transfer_cache.popitem(last=False)
+        self.transfer_cache.move_to_end(key)
+        return self.transfer_cache[key]
+
+    @staticmethod
+    def reading_surface(shot, name, protected):
+        """Get only a reading plane's real backing, without any of its copy."""
+        if name.endswith("-backing") or "disclosure" in name.lower(): return None
+        layer = next((row for row in shot["layers"] if row["id"] == name), None)
+        if layer is None: return None
+        backing = next((row for row in shot["layers"]
+                        if row["id"] == name+"-backing" and row["id"] in protected), None)
+        if backing is not None:
+            # A declared backing is already a separate authored source. Never
+            # obtain a blank surface by erasing pixels from a rendered card.
+            return backing
+        if layer.get("kind") != "component" or not layer.get("paper", True): return None
+        # Render the component's same base material and edge, then retain its
+        # real mask/effects through source(). No glyph, chart, logo or word cue
+        # is invoked for this internal, static surface source.
+        return {**layer, "id": name+"::blank-surface", "kind": "texture", "animated": False,
+                "_component_surface": layer}
+
+    @staticmethod
+    def painted_surface(source, transform):
+        """Crop transparent source padding without moving any painted pixel."""
+        box = source.split()[-1].getbbox()
+        if box is None: raise ValueError("A protected surface needs painted alpha coverage")
+        # Keep the two source pixels required by bicubic reconstruction.
+        # Cropping at the first opaque pixel would change its edge filter
+        # from transparent neighbours to Pillow's source-boundary clamp.
+        x0, y0, x1, y1 = max(0, box[0]-2), max(0, box[1]-2), min(source.width, box[2]+2), min(source.height, box[3]+2)
+        box = x0, y0, x1, y1
+        centre = plane_points([[(x0+x1)/2, (y0+y1)/2]], transform, source.size)[0]
+        return source.crop(box), {**transform, "x": float(centre[0]), "y": float(centre[1])}
+
+    @staticmethod
+    def reading_content(layer):
+        if layer.get("kind") != "component": return layer
+        # Surface effects belong to the paper, not to each isolated glyph.
+        content = {**layer, "paper": False,
+                   "effects": {key: value for key, value in layer.get("effects", {}).items()
+                               if key in {"blur", "torn_paper"}}}
+        content.pop("shadow", None)
+        return content
+
+    def reading_protection(self, content, source):
+        """Whole text-row blocks plus padded actual graphic coverage.
+
+        The mask preserves semantic regions; it never creates a separate
+        disappearing matte for each letter. Empty card area remains free to
+        turn over its material before the editorial copy changes.
+        """
+        alpha = source.split()[-1]
+        occupied = alpha.point(lambda value: 255 if value else 0)
+        graphic_pad = min(16, max(2, math.ceil(content.get("line_width", 2))))
+        mask = occupied.filter(ImageFilter.MaxFilter(2*graphic_pad+1))
+        key = hashlib.sha256(json.dumps(content, sort_keys=True).encode("utf-8")).hexdigest()
+        metadata = self.source_metadata.get(key, {}).get("metadata", {})
+        regions = metadata.get("text_regions", [{"box": [0, 0, *source.size], "words": metadata.get("words", [])}])
+        top, right, bottom, left = [max(2, math.ceil(value)) for value in
+                                   _padding(content.get("padding", 24 if content.get("kind") == "component" else 8))]
+        draw = ImageDraw.Draw(mask)
+        for region in regions:
+            ox, oy = region["box"][:2]
+            rows = {}
+            for word in region.get("words", []):
+                if not word.get("visible", True): continue
+                x0, y0, x1, y1 = word["box"]
+                rows.setdefault((round(y0), round(y1)), []).append((ox+x0, oy+y0, ox+x1, oy+y1))
+            for boxes in rows.values():
+                draw.rectangle((math.floor(min(b[0] for b in boxes))-left,
+                                math.floor(min(b[1] for b in boxes))-top,
+                                math.ceil(max(b[2] for b in boxes))+right,
+                                math.ceil(max(b[3] for b in boxes))+bottom), fill=255)
+        return Image.merge("RGBa", (mask, mask, mask, mask))
+
+    @staticmethod
+    def protect_material(warped, original, mask):
+        """Replace material under semantic regions without doubling alpha."""
+        if original is None or mask is None: return warped
+        plane, x, y = original; coverage, mx, my = mask
+        x0, y0 = max(x, mx), max(y, my)
+        x1, y1 = min(x+plane.shape[1], mx+coverage.shape[1]), min(y+plane.shape[0], my+coverage.shape[0])
+        if x1 <= x0 or y1 <= y0: return warped
+        owned = plane[y0-y:y1-y, x0-x:x1-x]
+        selector = coverage[y0-my:y1-my, x0-mx:x1-mx, 3:4]*(owned[..., 3:4] > 0)
+        if warped is None: return owned*selector, x0, y0
+        material, sx, sy = warped
+        lowx, lowy = min(x0, sx), min(y0, sy)
+        highx, highy = max(x1, sx+material.shape[1]), max(y1, sy+material.shape[0])
+        combined = np.zeros((highy-lowy, highx-lowx, 4), np.float32)
+        combined[sy-lowy:sy-lowy+material.shape[0], sx-lowx:sx-lowx+material.shape[1]] = material
+        region = combined[y0-lowy:y1-lowy, x0-lowx:x1-lowx]
+        region[:] = region*(1-selector)+owned*selector
+        return combined, lowx, lowy
+
+    def protected_surface_handoff(self, item, before, after, frame, world, shot):
+        """Turn blank material over while preserving complete reading blocks."""
+        if frame <= item["start_frame"]: return world, shot
+        protected = item.get("protected_layers", [])
+        handoff = item["cut_frame"]-.5
+        incoming_half = frame < handoff
+        first, last = ((item["start_frame"], handoff) if incoming_half
+                       else (handoff, item["end_frame"]))
+        t = max(0., min(1., (frame-first)/(last-first)))
+        motion = item.get("_profile_motion")
+        u = motion_progress(t, motion) if motion else ease(item.get("easing", "ease_in_out_cubic"), t)
+        spatial = motion_progress(t, motion, spatial=True) if motion else u
+        replacements, omitted = {}, set()
+        for name in protected:
+            left = next((row for row in before["layers"] if row["id"] == name), None)
+            right = next((row for row in after["layers"] if row["id"] == name), None)
+            if left is None or right is None or left == right: continue
+            a_surface = self.reading_surface(before, name, protected)
+            b_surface = self.reading_surface(after, name, protected)
+            if a_surface is None or b_surface is None: continue
+            owned = left if incoming_half else right
+            if owned.get("kind") == "component" and owned.get("paper", True):
+                opacity = project(owned, shot.get("camera", {}), frame, self.width, self.height)["opacity"]
+                if 0 < opacity < 1:
+                    raise ValueError("protected_surface_handoff requires the currently owned component opacity to be zero or one at each sampled time")
+            a = project(a_surface, before.get("camera", {}), frame, self.width, self.height)
+            b = project(b_surface, after.get("camera", {}), frame, self.width, self.height)
+            sources = [self.source(surface, frame) for surface in (a_surface, b_surface)]
+            painted = [self.painted_surface(source, transform) for source, transform in zip(sources, (a, b))]
+            sizes = [source.size for source, transform in painted]
+            common = max(size[0] for size in sizes), max(size[1] for size in sizes)
+            materials = [source if source.size == common else source.resize(common, Image.Resampling.BICUBIC)
+                         for source, transform in painted]
+            # The blank field reaches its incoming material before the copy
+            # handoff. Only compact, owned semantic regions need to change at
+            # the cut; an entire blank light card never flashes to dark there.
+            source = Image.blend(*materials, u) if incoming_half else materials[1]
+            transform = reading_surface_geometry(painted[0][1], painted[1][1], *sizes,
+                                                 common, u, spatial, incoming_half)
+            if transform["focus_blur"] > 0:
+                packed = Image.frombytes("RGBA", source.size, source.tobytes()).filter(ImageFilter.GaussianBlur(transform["focus_blur"]))
+                source = Image.frombytes("RGBa", source.size, packed.tobytes())
+            warped = warp_plane(source, transform, self.size, self.scale)
+            content = self.reading_content(owned)
+            glyphs = self.source(content, frame)
+            protection = self.reading_protection(content, glyphs)
+            glyph_pose = project(content, shot.get("camera", {}), frame, self.width, self.height)
+            mask = warp_plane(protection, {**glyph_pose, "opacity": 1}, self.size, self.scale)
+            original_source, original_pose = (sources[0], a) if incoming_half else (sources[1], b)
+            if original_pose["focus_blur"] > 0:
+                packed = Image.frombytes("RGBA", original_source.size, original_source.tobytes()).filter(ImageFilter.GaussianBlur(original_pose["focus_blur"]))
+                original_source = Image.frombytes("RGBa", original_source.size, packed.tobytes())
+            original = warp_plane(original_source, original_pose, self.size, self.scale)
+            warped = self.protect_material(warped, original, mask)
+            if warped:
+                plane, x, y = warped; h, w = plane.shape[:2]
+                world[y:y+h, x:x+w] = composite(world[y:y+h, x:x+w], plane)
+            replacements[name] = content
+            if name+"-backing" in protected: omitted.add(name+"-backing")
+            self._protected_surface_used = True
+        return world, {**shot, "layers": [replacements.get(layer["id"], layer)
+                                         for layer in shot["layers"] if layer["id"] not in omitted]}
 
     def protected_transition(self, item, before, after, frame, world):
         """Complete reading planes use one editorial state for every exposure."""
@@ -490,6 +672,8 @@ class Renderer:
         # Only editorial ownership is sampled at the output-frame centre.
         # Physical camera/plane geometry still uses the fractional exposure.
         shot = before if math.floor(frame+.5) < item["cut_frame"] else after
+        if item.get("protected_surface_handoff"):
+            world, shot = self.protected_surface_handoff(item, before, after, frame, world, shot)
         copy = self.shot(shot, frame, only_layers=protected, transparent=True)
         return composite(world, copy)
 
@@ -541,14 +725,11 @@ class Renderer:
         if item["type"] == "foreground_match_cut":
             world = outgoing if frame < item["cut_frame"] else incoming
         elif item["type"] == "wipe":
-            direction = item.get("direction", "right")
-            coordinate, dimension = (self.yy, self.size[1]) if direction in {"up", "down"} else (self.xx, self.size[0])
-            if direction in {"left", "up"}: coordinate = dimension-1-coordinate
-            mask = np.clip(u*(dimension+1)-coordinate, 0, 1)[..., None]
+            mask = ownership_mask(self.size, u, item.get("direction", "right"))
             world = incoming*mask + outgoing*(1-mask)
         else:
             world = outgoing*(1-u) + incoming*u
-        if item["type"] != "dissolve" and len(transfers) > 1:
+        if len(transfers) > 1:
             overlap = np.zeros((self.size[1], self.size[0], 1), dtype=np.float32)
             for i, first in enumerate(transfers):
                 for j, second in enumerate(transfers[i+1:], i+1):
@@ -569,10 +750,14 @@ class Renderer:
                     coverage = ((a[y0-ay:y1-ay, x0-ax:x1-ax, 3:4] > 0)
                                 & (b[y0-by:y1-by, x0-bx:x1-bx, 3:4] > 0))
                     overlap[y0:y1, x0:x1] = np.maximum(overlap[y0:y1, x0:x1], coverage)
-            # Only the common coverage changes foreground ownership; outside
-            # it, the authored wipe/cut remains untouched. Both orders use the
-            # same positions and silhouettes, so this creates no second body.
-            world = world*(1-overlap) + (outgoing*(1-u)+incoming*u)*overlap
+            # A narrow travelling boundary selects one complete alpha order
+            # per pixel. An all-over blend of these two orders would make two
+            # opaque intersecting objects appear mutually translucent. Keep
+            # the actual dissolve/wipe/cut elsewhere, and do not multiply real
+            # alpha coverage a second time at the exchanged overlap.
+            mask = ownership_mask(self.size, u, item.get("direction", "right"))
+            ordered_world = outgoing*(1-mask)+incoming*mask
+            world = world*(1-overlap) + ordered_world*overlap
         return self.protected_transition(item, before, after, frame, world)
 
     def instantaneous(self, frame):
@@ -619,8 +804,107 @@ class Renderer:
             return composite(incoming*mask+outgoing*(1-mask), owner)
         return self.shot(next(s for s in shots if s["start_frame"] <= frame < s["end_frame"]), frame)
 
+    def bounded_exposure(self, frame):
+        """Measure registered motion before choosing distinct real samples.
+
+        Probe every scanline-envelope knot, the source-plane corners and the
+        moving material/depth seams at the exposure endpoints, eight temporal
+        subintervals and every actual sample. This bounds those sampled controls;
+        it does not infer optical flow or bound unrelated animated layers.
+        """
+        key = float(frame)
+        if key in self._exposure_guard_cache:
+            self._exposure_guard_cache.move_to_end(key)
+            return self._exposure_guard_cache[key]
+        info = {"requested_shutter_frames": self.shutter, "effective_shutter_frames": self.shutter,
+                "native_motion_limit_px": REGISTERED_EXPOSURE_LIMIT_PX, "applied": False,
+                "requested_motion_bound_px": 0., "effective_motion_bound_px": 0.,
+                "registered_windows": [], "probe_times": [],
+                "method": "Affine corners, all registered envelope knots, material and depth seams; maximum coordinate-range diagonal across shutter endpoints, eight subintervals and real sample times",
+                "scope": "Registered transfer controls only; no optical-flow or unrelated-layer guarantee"}
+        models = []
+        for index, item in enumerate(self.scene.get("transitions", [])):
+            if (not item.get("anchor_transfers") or item["start_frame"] > frame+self.shutter/2
+                    or item["end_frame"] < frame-self.shutter/2): continue
+            before, after = self.scene["shots"][index:index+2]
+            info["registered_windows"].append({"from": item["from"], "to": item["to"]})
+            order_seam = False
+            pairs = item["anchor_transfers"]
+            for i, a_pair in enumerate(pairs):
+                for b_pair in pairs[i+1:]:
+                    differences = []
+                    for shot, side in ((before, "outgoing_layer"), (after, "incoming_layer")):
+                        depths = [float(next(row for row in shot["layers"] if row["id"] == pair[side]).get("z", 0))
+                                  for pair in (a_pair, b_pair)]
+                        differences.append(depths[0]-depths[1])
+                    order_seam |= differences[0]*differences[1] < 0
+            if item["type"] == "wipe":
+                worlds = []
+                for shot, side in ((before, "outgoing_layer"), (after, "incoming_layer")):
+                    excluded = set(item.get("protected_layers", [])) | {pair[side] for pair in pairs}
+                    worlds.append({"camera": shot.get("camera", {}),
+                                   "layers": [row for row in shot["layers"] if row["id"] not in excluded]})
+                order_seam |= worlds[0] != worlds[1]
+            for pair in item["anchor_transfers"]:
+                left = next(row for row in before["layers"] if row["id"] == pair["outgoing_layer"])
+                right = next(row for row in after["layers"] if row["id"] == pair["incoming_layer"])
+                # Geometry probing is distinct from evidence of a raster
+                # actually composited into this delivered frame.
+                evidence_keys = self._frame_source_keys
+                try:
+                    self._frame_source_keys = None
+                    sources = [self.source(layer, frame) for layer in (left, right)]
+                finally:
+                    self._frame_source_keys = evidence_keys
+                models.append((item, pair, before, after, self.registration(item, pair, left, right, sources), order_seam))
+        if not models or self.subframes <= 1 or self.shutter == 0:
+            return self.shutter, info
+        def measure(width):
+            offsets = sorted(set([i/8-.5 for i in range(9)]+
+                                 [(i+.5)/self.subframes-.5 for i in range(self.subframes)]))
+            times = [frame+offset*width for offset in offsets]
+            maximum = 0.
+            for item, pair, before, after, morph, order_seam in models:
+                probes, seams = [], []
+                for time in times:
+                    t = (time-item["start_frame"])/(item["end_frame"]-item["start_frame"])
+                    u = motion_progress(t, item["_profile_motion"]) if "_profile_motion" in item else ease(item.get("easing", "ease_in_out_cubic"), t)
+                    transform, size, _ = self.transfer(item, pair, before, after, time, pixels=False)
+                    probes.append(plane_points(morph.motion_points(u), transform, size))
+                    # The authored operation may also change a complete depth
+                    # order. Include its delivery-space seam conservatively.
+                    if order_seam:
+                        dimension = self.height if item.get("direction", "right") in {"up", "down"} else self.width
+                        seams.append(u*(dimension+1))
+                ranges = np.ptp(np.stack(probes), axis=0)
+                if not np.all(np.isfinite(ranges)) or not np.all(np.isfinite(seams)):
+                    raise ValueError("Registered exposure motion could not be bounded")
+                maximum = max(maximum, float(np.linalg.norm(ranges, axis=1).max()), float(np.ptp(seams)) if seams else 0.)
+            if not math.isfinite(maximum) or maximum < 0:
+                raise ValueError("Registered exposure motion could not be bounded")
+            return maximum, times
+        width = self.shutter
+        measured, probes = measure(width)
+        info["requested_motion_bound_px"] = measured
+        for _ in range(12):
+            if measured <= REGISTERED_EXPOSURE_LIMIT_PX: break
+            width *= min(.9, .95*REGISTERED_EXPOSURE_LIMIT_PX/measured)
+            times = [frame+((i+.5)/self.subframes-.5)*width for i in range(self.subframes)]
+            if width <= 0 or len(set(times)) != self.subframes:
+                raise ValueError("Motion-bound exposure collapsed to zero or duplicate temporal samples")
+            measured, probes = measure(width)
+        else:
+            raise ValueError("Cannot satisfy registered motion limit with a nonzero exposure")
+        info.update(effective_shutter_frames=width, effective_motion_bound_px=measured,
+                    applied=width < self.shutter, probe_times=probes)
+        self._exposure_guard_cache[key] = (width, info)
+        while len(self._exposure_guard_cache) > 32: self._exposure_guard_cache.popitem(last=False)
+        return width, info
+
     def sample_times(self, frame):
-        times = [float(frame)] if self.subframes == 1 or self.shutter == 0 else [frame+((i+.5)/self.subframes-.5)*self.shutter for i in range(self.subframes)]
+        self._effective_shutter, self._exposure_guard = self.bounded_exposure(frame)
+        width = self._effective_shutter
+        times = [float(frame)] if self.subframes == 1 or width == 0 else [frame+((i+.5)/self.subframes-.5)*width for i in range(self.subframes)]
         for item in self.scene.get("transitions", []):
             if item["type"] == "foreground_match_cut" and not item.get("anchor_transfers"):
                 cut = item["cut_frame"]
@@ -631,8 +915,9 @@ class Renderer:
         if type(frame) is not int or not 0 <= frame < self.scene["total_frames"]: raise ValueError("Frame must be a global integer inside the film")
         self._frame_source_keys = set()
         times, accumulator = self.sample_times(frame), None
-        self._exposure_bin = self.shutter/len(times) if len(times) > 1 else 0.
+        self._exposure_bin = self._effective_shutter/len(times) if len(times) > 1 else 0.
         self._registered_exposure_used = False
+        self._protected_surface_used = False
         try:
             for time in times:
                 array = self.instantaneous(time)
@@ -644,9 +929,10 @@ class Renderer:
         # the scene itself is translucent. Dropping straight alpha is incorrect.
         image = Image.fromarray(np.uint8(np.rint(np.clip(accumulator[..., :3]/len(times), 0, 1)*255)), "RGB")
         result = finish_frame(image, {**self.scene.get("finishing", {}), "delivery_scale": self.scale}, frame=frame, seed=self.scene.get("seed", 0)) if finishing else image
-        self.frame_evidence = {"frame": frame, "sample_times": times, "source_metadata": {key:self.source_metadata[key] for key in sorted(self._frame_source_keys)},
+        self.frame_evidence = {"frame": frame, "sample_times": times, "registered_exposure_guard": self._exposure_guard,
+                               "protected_surface_handoff": {"applied": self._protected_surface_used, "method": "One painted-bounds surface grows to the reading-footprint union and settles; blank material turns over before the cut, with exact owned material preserved under whole text rows and graphics; glyph pose and editorial state remain unchanged"}, "source_metadata": {key:self.source_metadata[key] for key in sorted(self._frame_source_keys)},
                                "registered_object_exposure": {"applied": self._registered_exposure_used,
-                                   "bin_width_frames": self.shutter/len(times) if self._registered_exposure_used else 0,
+                                   "bin_width_frames": self._effective_shutter/len(times) if self._registered_exposure_used else 0,
                                    "method": "Actual scene samples plus associated-alpha local translation integration within each exposure bin"},
                                "scope": "Last source-plane sample per used layer; source diagnostics are not a screen-space readability or artistic review."}
         self._frame_source_keys = None

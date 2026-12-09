@@ -262,3 +262,28 @@ are explicitly procedural approximations rather than sampled performances.
 The demo uses the already inventoried CC0 effects plus original procedural
 fallbacks; each selected event retains the source and notice hashes. No extra
 third-party source package or asset was copied for these additions.
+
+## C visual-defect repairs
+
+The repaired miniature supports, clock relief, clothing folds, contact shadows,
+fifty explicit scene arrangements and story-led camera curve are original
+changes to this project's procedural artwork and direction. Their colours,
+fonts, materials, finishing and movement personality still come from the
+validated look profile. The camera sound map follows the actual changing
+camera intervals and leaves deliberately held intervals without a camera cue.
+
+The registered material-ownership seam, measured exposure guard and continuous
+reading-surface handoff are original local compositor changes. They use the
+existing Pillow/NumPy implementation and actual source alpha; they do not copy
+an upstream morph, optical-flow implementation, reference frame or preset.
+The shared exposure limit is a craft setting, not a new brand palette or style.
+The compositor reference records its scanline-morph, sampling and component
+opacity limits; numerical checks and selected stills do not establish playback
+or listening quality.
+
+No additional third-party repository, asset, font, model, package, account,
+service or API credential is introduced by these repairs. The previously
+inventoried fonts, original fictional marks, synthetic voice, CC0 effects and
+their complete notices retain their existing provenance and reuse boundaries.
+Each new film needs its own source hashes, complete decode and actual review
+records; an earlier film's review does not transfer to changed output bytes.

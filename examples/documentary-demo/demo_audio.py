@@ -29,7 +29,7 @@ if str(SCRIPTS) not in sys.path:
     sys.path.insert(0, str(SCRIPTS))
 
 from look_profile import load_profile
-from compositor.profile_skin import profile_assets
+from compositor.profile_skin import profile_assets, profile_keyframes
 from make_documentary_score import synthesize_score
 from media_tools import resolve_tool, tool_command
 from mix_audio import mix_audio, wav_stats
@@ -254,9 +254,40 @@ def _check_plan(plan, profile, ffmpeg=None, ffprobe=None):
         raise ValueError("Sound plan does not cover the full picture")
     for path in (source_report, voice, Path(prepared["timing_path"]), Path(prepared["script_path"]), *profile_assets(profile)):
         inputs[str(path)] = digest(path)
-    for filename in ("make_documentary_score.py", "sound_profile.py", "sfx_kit.py", "cc0_sfx.py", "mix_audio.py", "plan_timing.py", "media_tools.py"):
+    for filename in ("make_documentary_score.py", "sound_profile.py", "sfx_kit.py", "cc0_sfx.py", "mix_audio.py", "plan_timing.py", "media_tools.py",
+                     "compositor/profile_skin.py", "compositor/easing.py"):
         inputs[str(SCRIPTS / filename)] = digest(SCRIPTS / filename)
     return {**plan, "shots": normalized, "words": words, "fps": str(fps)}, voice, inputs, prepared
+
+
+def camera_activity(shot, profile):
+    """Find actual camera changes on the authored half-frame picture clock.
+
+    Include interior states: a camera can move away and return to its starting
+    pose. The profile controls interpolation just as it does in the renderer.
+    This is curve evidence, not a claim that a movement was perceptually heard
+    or seen. Sound events still use the film's integer-frame cue clock.
+    """
+    first, last = shot["start_frame"], shot["end_frame"]
+    defaults = {"x": 0, "y": 0, "z": 0, "zoom": 1, "rotation": 0,
+                "focus_z": 0, "focus_blur": 0}
+    camera = {**shot.get("camera", {}), "_profile_motion": profile["motion"]}
+    times = sorted({first + step / 2 for step in range(2 * (last - first))}
+                   | {float(row["frame"]) for row in camera.get("keyframes", [])
+                      if first <= row["frame"] < last})
+    poses = [profile_keyframes(camera, time, defaults) for time in times]
+    moving = [key for key in defaults
+              if max(pose[key] for pose in poses) - min(pose[key] for pose in poses) > 1e-9]
+    cue = None
+    if moving:
+        changed = next(index for index in range(1, len(poses))
+                       if any(poses[index][key] != poses[index - 1][key]
+                              for key in moving))
+        cue = math.floor(times[changed - 1])
+    return {"shot": shot["id"], "status": "moving" if moving else "held",
+            "moving_properties": moving, "cue_frame": cue,
+            "sampled_frame_range": [times[0], times[-1]], "base_sample_spacing_frames": .5,
+            "includes_internal_keyframes": True, "sample_count": len(times)}
 
 
 def make_events(plan, profile):
@@ -278,7 +309,7 @@ def make_events(plan, profile):
     if scene and (set(scene_shots) != {shot["id"] for shot in plan["shots"]} or art_records and set(art_records) != set(scene_shots)):
         raise ValueError("Scene/art records must cover every authored shot exactly")
     transitions = {row["to"]: row for row in (scene.get("transitions", []) if scene else plan.get("transitions", []))}
-    carried = []
+    carried, camera_states = [], []
     preference = next((value for value in profile["transition_preferences"] if value in {"dissolve", "wipe"}), "dissolve")
     for index, shot in enumerate(plan["shots"]):
         first, last, identifier = shot["start_frame"], shot["end_frame"], shot["id"]
@@ -291,11 +322,16 @@ def make_events(plan, profile):
         information = next((layer for layer in scene_shots.get(identifier, {}).get("layers", []) if layer.get("id") == "information"), None)
         if scene and information is None:
             raise ValueError("The authored demo scene is missing its information plane")
-        camera_id = f"camera-{identifier}"
-        records.append({"id": camera_id, "visual_id": identifier + ":camera", "visual_type": "camera.parallax_push",
-                        "category": "paper_rustle", "cue_frame": first, "offset_frames": 0, "anchor": "start",
-                        "duration": min(.18, duration / 3), "gain_db": -36, "purpose": "Quiet material movement accompanies the authored eased parallax"})
-        coverage["camera"].append(camera_id)
+        camera = (camera_activity(scene_shots[identifier], profile) if scene else
+                  {"shot": identifier, "status": "unverified", "reason": "No actual camera curve supplied"})
+        camera_states.append(camera)
+        if camera["status"] == "moving":
+            camera_id = f"camera-{identifier}"
+            records.append({"id": camera_id, "visual_id": identifier + ":camera", "visual_type": "camera.parallax_push",
+                            "category": "paper_rustle", "cue_frame": camera["cue_frame"], "offset_frames": 0, "anchor": "start",
+                            "duration": min(.18, duration / 3), "gain_db": -36,
+                            "purpose": "Quiet material movement accompanies a changing, profile-eased camera curve"})
+            coverage["camera"].append(camera_id)
         hero_id = f"hero-{identifier}"
         records.append({"id": hero_id, "visual_id": identifier + ":hero", "visual_type": "camera.document_slide",
                         "category": "paper_rustle", "cue_frame": hero_frame, "offset_frames": 0,
@@ -385,7 +421,10 @@ def make_events(plan, profile):
     return document, {"camera_count": len(coverage["camera"]), "hero_count": len(coverage["hero"]), "graphic_count": len(coverage["graphic"]),
                       "transition_count": len(coverage["transition"]), "word_type_count": len(coverage["word_type"]),
                       "event_ids": coverage, "carried_components": carried, "actual_scene_supplied": scene is not None,
-                      "scope": "All authored shot camera/hero moves, actual information reveals, adjacent boundaries and rendered kinetic headline tokens. This is event-map coverage, not acoustic or visual detection."}
+                      "camera_states": camera_states,
+                      "held_camera_count": sum(row["status"] == "held" for row in camera_states),
+                      "unverified_camera_count": sum(row["status"] == "unverified" for row in camera_states),
+                      "scope": "Changing supplied camera curves, authored hero settlements, actual information reveals, adjacent boundaries and rendered kinetic headline tokens. Held or unavailable camera curves produce no camera cue. This is event-map coverage, not acoustic or visual detection."}
 
 
 def _read_pcm24(path, expected):

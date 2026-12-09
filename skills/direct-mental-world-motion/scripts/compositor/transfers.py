@@ -2,9 +2,10 @@
 
 The director supplies the two actual object layers and their relationship.
 This module does not infer identity, invent a landmark or generate artwork.
-It registers each horizontal silhouette envelope, moves those envelopes to
-one intermediate geometry, and blends the already registered surface detail.
-Thus an opaque body deforms instead of appearing twice at different positions.
+It registers each horizontal silhouette envelope and moves those envelopes to
+one intermediate geometry. A travelling, one-pixel antialiased seam gives each
+part of that geometry one source surface, rather than dissolving two unrelated
+sets of internal detail and alpha coverage over the entire object.
 Holes and disconnected small details can change coverage during a morph; this
 is a scanline image morph, not optical flow or a reconstruction of unseen 3D.
 """
@@ -92,17 +93,81 @@ def _mesh_sample(image, output_left, output_right, source_y, source_left, source
     return image.transform(image.size, Image.Transform.MESH, mesh, Image.Resampling.BICUBIC)
 
 
+def ownership_mask(size, progress, direction="right", *, bounds=None):
+    """Incoming spatial ownership, with at most a one-pixel mixing boundary.
+
+    Bounds can follow each registered silhouette row. The same rule on the
+    delivery raster also changes the compositing order of intersecting planes
+    without dissolving their opaque surfaces. Coverage is carried by the two
+    real sources; this mask never substitutes an opaque silhouette for alpha.
+    """
+    u = float(progress)
+    if not 0 <= u <= 1: raise ValueError("Ownership progress must stay between zero and one")
+    if direction not in {"left", "right", "up", "down"}: raise ValueError("Invalid ownership direction")
+    width, height = size
+    if u == 0: return np.zeros((height, width, 1), np.float32)
+    if u == 1: return np.ones((height, width, 1), np.float32)
+    vertical = direction in {"up", "down"}
+    coordinate = (np.arange(height, dtype=np.float32)[:, None] if vertical
+                  else np.arange(width, dtype=np.float32)[None, :])
+    low, high = bounds if bounds is not None else (0., float((height if vertical else width)-1))
+    if direction in {"left", "up"}: coordinate = low+high-coordinate
+    boundary = low+u*(high-low+2)
+    mask = np.clip(boundary-coordinate, 0, 1)
+    return np.broadcast_to(mask, (height, width))[..., None]
+
+
 class RegisteredMorph:
     """Reusable source registration; all temporal samples remain deterministic."""
-    def __init__(self, outgoing, incoming):
+    def __init__(self, outgoing, incoming, *, mode="silhouette_morph", direction="right"):
         if outgoing.mode != "RGBa" or incoming.mode != "RGBa":
             raise ValueError("A cutout morph requires associated-alpha RGBa sources")
+        if mode not in {"same_object", "silhouette_morph"}: raise ValueError("Unknown registered transfer mode")
+        if direction not in {"left", "right", "up", "down"}: raise ValueError("Invalid ownership direction")
+        self.mode, self.direction = mode, direction
         self.size = max(outgoing.width, incoming.width), max(outgoing.height, incoming.height)
         self.images = tuple(image if image.size == self.size else
                             image.resize(self.size, Image.Resampling.BICUBIC)
                             for image in (outgoing, incoming))
         self.pixels = tuple(np.asarray(image) for image in self.images)
         self.guides = tuple(_guide(pixels) for pixels in self.pixels)
+        self.identical = self.images[0].tobytes() == self.images[1].tobytes()
+        self.control_v = np.unique(np.concatenate([
+            (guide["rows"]-guide["top"])/(guide["bottom"]-guide["top"])
+            for guide in self.guides]))
+        self.control_edges = [(np.interp(self.control_v, (guide["rows"]-guide["top"])/(guide["bottom"]-guide["top"]), guide[side]))
+                              for guide in self.guides for side in ("left", "right")]
+
+    def motion_points(self, progress):
+        """Controls for affine, scanline-deformation and material-seam motion.
+
+        Every source envelope knot is included; a few bounding-box corners
+        alone would miss a shape that changes inside a stationary rectangle.
+        These are geometry probes, not additional rendered temporal states.
+        """
+        u = float(progress)
+        if not 0 <= u <= 1: raise ValueError("Motion progress must stay between zero and one")
+        width, height = self.size
+        groups = [np.array([[0, 0], [width, 0], [width, height], [0, height]], np.float64)]
+        if self.identical: return groups[0]
+        a, b = self.guides
+        top = (1-u)*a["top"]+u*b["top"]; bottom = (1-u)*a["bottom"]+u*b["bottom"]
+        y = top+self.control_v*(bottom-top)
+        al, ar, bl, br = self.control_edges
+        left, right = (1-u)*al+u*bl, (1-u)*ar+u*br
+        if self.mode == "silhouette_morph":
+            groups.extend((np.column_stack((left, y)), np.column_stack((right, y))))
+        if self.direction in {"left", "right"}:
+            x = left+u*(right-left+2)
+            if self.direction == "left": x = left+right-x
+            groups.append(np.column_stack((x, y)))
+        else:
+            edge = top+u*(bottom-top+2)
+            if self.direction == "up": edge = top+bottom-edge
+            v = (edge-top)/(bottom-top)
+            groups.append(np.array([[np.interp(v, self.control_v, left), edge],
+                                    [np.interp(v, self.control_v, right), edge]]))
+        return np.concatenate(groups)
 
     def render(self, progress):
         u = float(progress)
@@ -110,6 +175,7 @@ class RegisteredMorph:
             raise ValueError("Morph progress must stay between zero and one")
         if u == 0: return self.images[0]
         if u == 1: return self.images[1]
+        if self.identical: return self.images[0]
         a, b = self.guides
         top = (1-u)*a["top"] + u*b["top"]
         bottom = (1-u)*a["bottom"] + u*b["bottom"]
@@ -122,9 +188,17 @@ class RegisteredMorph:
             maps.append((y, left, right))
         left = (1-u)*maps[0][1] + u*maps[1][1]
         right = (1-u)*maps[0][2] + u*maps[1][2]
-        warped = [_mesh_sample(image, left, right, *mapping)
-                  for image, mapping in zip(self.images, maps)]
-        packed = np.asarray(Image.blend(*warped, u)).copy()
+        # An unchanged object already has common normalized coordinates. Its
+        # different cast shadow or material recession must not deform its
+        # interior to a different convex hull at every exposure sample.
+        warped = (self.images if self.mode == "same_object" else
+                  [_mesh_sample(image, left, right, *mapping)
+                   for image, mapping in zip(self.images, maps)])
+        bounds = ((top, bottom) if self.direction in {"up", "down"}
+                  else (left[:-1, None], right[:-1, None]))
+        mask = ownership_mask(self.size, u, self.direction, bounds=bounds)
+        seam = Image.fromarray(np.uint8(np.rint(mask[..., 0]*255)), "L")
+        packed = np.asarray(Image.composite(warped[1], warped[0], seam)).copy()
         packed[..., :3] = np.minimum(packed[..., :3], packed[..., 3:4])
         return Image.frombytes("RGBa", self.size, packed.tobytes())
 
@@ -144,6 +218,41 @@ def transfer_geometry(outgoing, incoming, outgoing_size, incoming_size,
             "scale": 1., **physical,
             "opacity": blend(outgoing["opacity"], incoming["opacity"]),
             "focus_blur": blend(outgoing["focus_blur"], incoming["focus_blur"])}
+
+
+def plane_points(points, transform, size):
+    """Project source-plane controls by the same affine map as warp_plane."""
+    values = np.asarray(points, np.float64)-np.array(size, np.float64)/2
+    values *= [transform["scale"]*transform["scale_x"], transform["scale"]*transform["scale_y"]]
+    angle = math.radians(transform["rotation"]); c, s = math.cos(angle), math.sin(angle)
+    return values@np.array([[c, s], [-s, c]])+[transform["x"], transform["y"]]
+
+
+def reading_surface_geometry(outgoing, incoming, outgoing_size, incoming_size,
+                             source_size, progress, spatial_progress, incoming_half):
+    """One surface grows to the union, then settles around the next copy.
+
+    The currently owned copy's full original footprint is always enclosed.
+    Copy itself is never scaled, translated or faded by this construction.
+    """
+    def corners(size):
+        w, h = size
+        return np.array([[0, 0], [w, 0], [w, h], [0, h]], np.float64)
+    old = plane_points(corners(outgoing_size), outgoing, outgoing_size)
+    new = plane_points(corners(incoming_size), incoming, incoming_size)
+    moving = old+(new-old)*spatial_progress
+    owned = outgoing if incoming_half else incoming
+    points = np.concatenate((old if incoming_half else new, moving))
+    rotation = outgoing["rotation"]*(1-progress) if incoming_half else incoming["rotation"]*progress
+    angle = math.radians(rotation); c, s = math.cos(angle), math.sin(angle)
+    # Work in this surface's axes; taking the union encloses rotated copy too.
+    aligned = points@np.array([[c, -s], [s, c]])
+    low, high = aligned.min(axis=0), aligned.max(axis=0)
+    centre = ((low+high)/2)@np.array([[c, s], [-s, c]])
+    return {"x": float(centre[0]), "y": float(centre[1]), "rotation": rotation,
+            "scale": 1., "scale_x": float((high[0]-low[0])/source_size[0]),
+            "scale_y": float((high[1]-low[1])/source_size[1]),
+            "opacity": owned["opacity"], "focus_blur": owned["focus_blur"]}
 
 
 def sweep_plane(warped, dx, dy, size):

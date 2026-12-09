@@ -125,7 +125,7 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
         sid, start, end = shot["id"], shot["start_frame"], shot["end_frame"]
         prior = records[:index]
         incoming_motion = scene["transitions"][index-1] if index else None
-        action = ((" ".join(row["meaning"] for row in incoming_motion["anchor_transfers"]) + " ") if incoming_motion else "") + f"The {record['hero']} settles above {record['context']}; {record['component']} exposes {record['headline']}."
+        action = ((" ".join(row["meaning"] for row in incoming_motion["anchor_transfers"]) + " ") if incoming_motion else "") + record["authored_action"]
         design = {"tableau_key": f"{record['hero']}-with-{record['context']}-{record['component']}",
                   "motif_group": record["motif_group"], "subject_roles": record["subject_roles"],
                   "spatial_structure": record["composition"], "focal_hierarchy": "foreground information, physical hero, distant context, small atmospheric plane",
@@ -165,11 +165,13 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
                                 "at_settlement": renderer.transfer(bound_transition, row, *pair, incoming_motion["end_frame"], pixels=False)[0]}
                                for row in bound_transition["anchor_transfers"]]
         events = [{"layer": "midground", "property": "registered object silhouette and pose" if incoming_motion else "hero translation and rotation", "start_frame": 0, "end_frame": action_end,
-                   "from": {"global_frame": start, "registered_objects": incoming_states} if incoming_motion else {"offset_x": -28, "offset_rotation": -2},
-                   "to": {"global_frame": start+action_end, "registered_objects": incoming_states} if incoming_motion else {"offset_x": 0, "offset_rotation": 0},
+                   "from": {"global_frame": start, "registered_objects": incoming_states,
+                            "entry_vectors": record["entry_vectors"]},
+                   "to": {"global_frame": start+action_end, "registered_objects": incoming_states,
+                          "settled_geometry": record["settled_geometry"]},
                    "phase": "entrance", "purpose": action},
                   {"layer": "camera", "property": "global perspective curve", "start_frame": 0, "end_frame": duration,
-                   "from": {"time": start}, "to": {"time": end}, "phase": "ambient", "purpose": "One continuous eased camera curve preserves carried copy and reveals three physical depth ratios."}]
+                   "from": {"time": start}, "to": {"time": end}, "phase": "ambient", "purpose": "One shared, profile-eased camera curve alternates story-led movements and deliberate holds, preserving carried copy and three physical depth ratios."}]
         if record["component"] != "type" and index != 22:
             content = next(item for item in rendered["layers"] if item["id"] == "information")
             reveal = max(1, min(duration, content["end_frame"] - start - 1))
@@ -200,7 +202,7 @@ def build_manifests(plan, raw, scene, records, *, asset_root):
     for index, transition in enumerate(scene["transitions"]):
         cut, typ = transition["cut_frame"], transition["type"]
         protected = [{"id": item["id"], "strategy": "persistent_overlay",
-                      "implementation": "The complete reading plane and its opaque backing are excluded from world masks and composited once above moving objects. Editorial ownership is selected at the output-frame centre; geometry keeps fractional camera samples. Identical carried chart/disclosure planes retain their exact cue clock."}
+                      "implementation": "Copy is excluded from world masks and composited above moving objects. One painted-bounds surface grows and settles; blank material turns over before the cut while complete text rows and graphics retain their original backing without stacked alpha. Editorial ownership is selected at the output-frame centre; geometry keeps fractional camera samples. Identical carried chart/disclosure planes retain their exact cue clock."}
                      for item in ledger["read_holds"] if item["start_frame"] < transition["end_frame"] and item["end_frame"] > transition["start_frame"]]
         rendered_transition = renderer.scene["transitions"][index]
         pair = renderer.scene["shots"][index:index+2]

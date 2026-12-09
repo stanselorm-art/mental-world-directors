@@ -30,23 +30,23 @@ from compositor.renderer import Renderer
 # in this table. Repeat objects acquire a different relationship and action.
 BLUEPRINTS = [
  ("ASTER RELAY", "parcel", "warehouse", "lower_third", "A single parcel emerges from the small company behind it."),
- ("EVERY PARCEL", "parcel", "route", "type", "A parcel travels toward a promised route, with its dispatch ticket above."),
+ ("EVERY PARCEL", "parcel", "route", "type", "A parcel moves toward a promised route, with its delivery label visible."),
  ("TOMORROW", "clock", "parcel", "type", "The clock becomes larger than the parcel: the deadline is the promise."),
  ("THE PROMISE", "ticket", "market", "type", "A delivery ticket bridges the marketplace and the customer-facing claim."),
  ("ONE PROMISE", "parcel_stack", "warehouse", "counter", "Many parcels surround the single promise that made the service known."),
  ("THE PROMISE OF TOMORROW", "clock", "ledger", "title_sting", "The clock and ledger frame the original film title and exact creator mark."),
  ("ORIGIN", "market", "route", "chapter_card", "The first chapter locates a small market within the route system."),
  ("THREE RIDERS", "bicycle", "market", "counter", "Three bicycle silhouettes connect the market to a measured rider count."),
- ("ONE MARKET", "market", "bicycle", "map_route", "A route threads the market stalls instead of presenting an abstract world map."),
+ ("ONE MARKET", "market", "bicycle", "map_route", "A route diagram pairs the market facade with its rider group."),
  ("TRUST", "handshake", "ticket", "quote_card", "Two parcel-bearing hands meet across the shared ticket."),
  ("SPEED", "clock", "bicycle", "type", "A clock faces a bicycle wheel to question the obvious speed story."),
  ("SHARED ROUTE", "ledger", "route", "document_callout", "A route sheet lies over the network and becomes the system's shared record."),
- ("KNOWN CUSTOMERS", "people", "market", "type", "A customer circle surrounds the small marketplace, emphasising familiarity."),
+ ("KNOWN CUSTOMERS", "people", "market", "type", "A customer group stands before the small marketplace, emphasising familiarity."),
  ("HAND TO HAND", "handshake", "parcel", "type", "A physical transfer places the parcel between two people."),
- ("EVENING", "clock", "warehouse", "type", "A low clock sits over the warehouse shelf to mark the daily reconciliation."),
+ ("EVENING", "clock", "warehouse", "type", "The clock and warehouse frontage mark the daily reconciliation."),
  ("CHECK", "checklist", "bicycle", "type", "A check mark lands on the riders' inventory rather than on a speed dial."),
  ("BOOK", "ledger", "shelf", "type", "The book opens toward the visible stock on the shelf."),
- ("DAILY CHECK", "shelf", "checklist", "newspaper_headline", "A shelf of remaining parcels sits beneath the daily-check headline."),
+ ("DAILY CHECK", "shelf", "checklist", "newspaper_headline", "A shelf of remaining parcels sits above the daily-check headline, with a completed checklist beside it."),
  ("2018 / 2021", "route", "warehouse", "timeline_bar", "A horizontal date scale carries the route from its origin into expansion."),
  ("REACH", "districts", "market", "type", "District tiles fan out from the small original market."),
  ("TWELVE DISTRICTS", "districts", "route", "counter", "Twelve district blocks stand behind their explicit count."),
@@ -72,7 +72,7 @@ BLUEPRINTS = [
  ("REPAIR", "barrier", "warehouse", "chapter_card", "An expansion barrier closes while the repair chapter opens."),
  ("SECOND ROUTE", "route", "bridge", "map_route", "A second path bypasses the fragile crossing."),
  ("DELAYS PUBLISHED", "notice", "clock", "newspaper_headline", "A public notice places the delay where customers can see it."),
- ("REFUNDS PAID", "coins", "envelope", "counter", "A coin stack transfers into the refund envelope and clears the balance."),
+ ("REFUNDS PAID", "coins", "envelope", "counter", "Coins in front of the refund envelope accompany the cleared balance."),
  ("RECOVERY", "warehouse", "route", "type", "The warehouse returns as part of a smaller, more legible network."),
  ("SLOWER / STEADIER", "clock", "bicycle", "timeline_bar", "A slower clock and the returning bicycle move toward a steady end state."),
  ("USEFUL NUMBERS", "ledger", "dashboard", "quote_card", "The open book takes priority over the impressive dial."),
@@ -82,37 +82,118 @@ BLUEPRINTS = [
 ]
 
 
-# The layout is a story decision. Named tableaux replace the former six-shot
-# modulo loop: a route needs lateral room, a count needs an isolated specimen,
-# and a ledger needs a close physical relationship with its opposite page.
-# Values are neutral composition geometry, never company styling. A profile
-# continues to own pigments, materials, fonts, light finish and motion easing.
-# (hero x/y/width, information x/y, context x/y/width, context/hero angle)
-TABLEAUX = {
-    "artifact-right": (1300, 610, 1050, 555, 460, 840, 650, 1630, -7, -3),
-    "artifact-left": (600, 620, 1050, 1360, 460, 1220, 650, 1580, 6, 3),
-    "upper-evidence": (1270, 720, 1030, 555, 330, 490, 730, 1370, -6, 2),
-    "lower-evidence": (1280, 365, 1070, 570, 760, 470, 440, 1260, 7, -3),
-    "central-specimen": (960, 680, 1170, 960, 265, 450, 700, 1480, -8, 0),
-    "lateral-network": (1110, 710, 1470, 585, 325, 1440, 405, 1160, -6, 0),
-    "open-book": (1270, 650, 1110, 555, 400, 460, 790, 1130, 8, -5),
-    "counterpoint": (590, 680, 1050, 1350, 405, 1380, 790, 1070, -9, 4),
-    "overlook": (1000, 465, 1230, 960, 805, 440, 650, 1190, 7, 0),
-    "portrait": (1320, 660, 990, 565, 470, 590, 730, 1560, -5, -2),
-    "crossing": (1320, 650, 1160, 560, 410, 580, 820, 1340, 5, 1),
-    "title-field": (1520, 760, 1220, 960, 560, 380, 340, 1510, -9, -5),
-}
-SHOT_TABLEAUX = [
-    "artifact-right", "artifact-left", "central-specimen", "upper-evidence", "counterpoint",
-    "title-field", "title-field", "artifact-right", "lateral-network", "counterpoint",
-    "lower-evidence", "open-book", "portrait", "artifact-left", "upper-evidence",
-    "counterpoint", "open-book", "lower-evidence", "lateral-network", "overlook",
-    "artifact-left", "artifact-right", "artifact-right", "counterpoint", "central-specimen",
-    "upper-evidence", "open-book", "overlook", "title-field", "crossing",
-    "lower-evidence", "artifact-left", "central-specimen", "counterpoint", "portrait",
-    "upper-evidence", "overlook", "crossing", "artifact-left", "counterpoint",
-    "title-field", "lateral-network", "upper-evidence", "artifact-right", "overlook",
-    "lower-evidence", "open-book", "counterpoint", "central-specimen", "title-field",
+# Each row is a directed relationship, not a choice from a repeating layout
+# cycle. Geometry is editorial content; the active look profile still owns all
+# pigments, fonts, stock, light strength and motion response. The two entry
+# vectors are (screen dx, screen dy, rotation delta, relative scale). They end
+# at the declared poses and then hold: no perpetual independent prop drift.
+# Geometry: hero x/y/width, copy x/y, context x/y/width, context/hero angle.
+def staging(name, geometry, hero_entry, context_entry, action):
+    return dict(name=name, geometry=geometry, hero_entry=hero_entry,
+                context_entry=context_entry, action=action)
+
+
+STAGING = [
+    staging("dispatch-from-the-building", (1130,650,1000,510,330,910,655,1660,0,-2),
+            (-62,38,0,.94), (0,0,0,1), "The parcel advances from the warehouse frontage into the viewer's field; the company remains its visible origin."),
+    staging("parcel-joins-the-route", (560,520,1020,1320,320,1210,670,1710,-4,1),
+            (-70,-30,-2,1), (36,0,0,1), "The parcel moves right and slightly down toward the route while the route shifts left into alignment."),
+    staging("deadline-outweighs-the-parcel", (1100,645,1260,960,265,630,760,1000,6,0),
+            (0,-28,0,.92), (0,26,0,.97), "The deadline grows in front of a smaller, recessed parcel; the circle dominates the promise."),
+    staging("ticket-connects-claim-and-market", (1330,620,1050,560,295,690,680,1320,0,-5),
+            (-56,-32,-6,1), (0,0,0,1), "The ticket rotates into the gap between the claim and its market, bridging the two reading masses."),
+    staging("single-promise-many-obligations", (940,700,1450,510,320,1460,480,1040,-5,0),
+            (0,32,0,.95), (-30,0,0,1), "The parcel stack expands across the lower field beneath one promise; the company withdraws to the upper corner."),
+    staging("time-and-record-title-bracket", (1580,810,1320,960,560,350,310,1440,-12,6),
+            (20,30,3,1), (-20,-20,-3,1), "The clock and open record ease inward from opposite corners to bracket the title and leave its centre clear."),
+    staging("market-at-the-route-origin", (1230,760,1530,960,560,420,340,1350,-12,0),
+            (0,34,0,.97), (30,-10,0,1), "The market takes the lower-right terminus of the route as the origin chapter opens."),
+    staging("riders-depart-the-stalls", (1090,600,1400,510,330,780,580,1220,0,0),
+            (-86,0,0,1), (0,0,0,1), "Three riders move laterally away from the market facade, with the count clear above their departure."),
+    staging("one-market-collects-the-riders", (1100,620,1430,510,300,440,820,1100,-4,2),
+            (0,-22,0,.97), (72,-8,0,1), "The market settles as the destination while the rider group shifts left into a clear position below the route diagram."),
+    staging("receipt-beneath-the-exchange", (960,710,1540,500,280,1080,820,750,9,0),
+            (-20,0,-2,1), (0,-22,0,.97), "The hands span the frame while the receipt aligns beneath their parcel, grounding trust in a recorded exchange."),
+    staging("speed-is-the-wrong-measure", (1320,420,1150,650,790,580,600,1320,0,-4),
+            (0,20,4,1), (-32,0,0,1), "The clock lifts away from the bicycles, separating the apparent speed explanation from the people doing the work."),
+    staging("network-fits-the-record", (1150,670,1400,510,295,620,730,1370,-7,0),
+            (-32,0,3,1), (46,-18,0,.98), "The open record slides right and levels above the network while the route shifts left beneath it, making the route accountable on paper."),
+    staging("customers-front-their-market", (1190,665,1260,555,310,720,760,1260,-2,0),
+            (0,34,0,.96), (0,0,0,1), "The customer group advances in front of its small market, making familiar people the focal mass."),
+    staging("parcel-at-the-transfer-point", (800,710,1650,610,240,1250,790,790,12,-6),
+            (38,-10,4,1), (-36,-22,-3,1), "The large exchange moves left and slightly down into the foreground while the contextual parcel shifts right toward the receiving side."),
+    staging("clock-above-evening-inventory", (1330,465,1000,555,305,890,795,1760,0,0),
+            (0,-26,0,.96), (0,26,0,1), "The clock lowers into place above the rising warehouse frontage, keeping the deadline distinct from the stored goods."),
+    staging("checksheet-faces-the-riders", (660,540,1150,1320,295,1290,795,1320,-2,-4),
+            (36,0,4,1), (-36,0,0,1), "The check sheet settles left and the rider group settles right, keeping the check paired with the people responsible."),
+    staging("book-reconciles-the-shelf", (1260,645,1280,555,290,570,660,1300,0,0),
+            (-30,-18,0,1), (0,0,0,1), "The book advances alongside a level shelf; page rows and parcel rows can be compared across the frame."),
+    staging("inventory-answers-the-check", (1100,475,1430,560,795,430,575,1020,-9,0),
+            (0,28,0,1), (26,0,3,1), "The inventory shelf rises above the headline while the completed check sheet remains at its left edge."),
+    staging("route-expands-from-the-company", (1080,710,1700,570,300,1430,460,1020,4,0),
+            (-48,18,0,.96), (0,0,0,1), "The route extends across the lower field from the warehouse, under the two dates that bound expansion."),
+    staging("districts-overtake-the-original-market", (1190,560,1510,600,795,450,780,860,-5,0),
+            (-36,-26,0,.95), (0,22,0,.96), "The district grid enlarges beside the smaller original market, making the change in reach visible through relative scale."),
+    staging("twelve-at-the-network-terminus", (620,650,1260,1330,320,1220,790,1540,0,0),
+            (-32,0,0,1), (38,-14,0,1), "The twelve district blocks and their count occupy opposite ends of the route, linking the quantity to the network."),
+    staging("orders-under-the-coverage-chart", (1390,720,1150,560,330,850,760,1610,-6,0),
+            (0,32,0,.95), (-26,0,0,1), "Orders stack beneath the fixed coverage chart as district blocks fill the lower backdrop."),
+    staging("reporting-replaces-the-physical-orders", (1330,600,1250,560,330,730,820,1400,8,-3),
+            (-32,-18,3,1), (0,24,0,1), "A reporting dial takes the parcel stack's place while the exact coverage chart stays fixed and the ledger opens below."),
+    staging("one-number-occludes-the-orders", (690,620,1320,1330,320,1280,780,1100,5,0),
+            (26,0,0,.96), (0,28,0,.98), "The single dial enlarges in front of the orders, establishing what the dashboard makes prominent."),
+    staging("stamp-over-the-completion-ticket", (1060,690,1200,960,265,930,750,1530,-8,0),
+            (0,-44,0,1), (0,0,0,1), "The stamp descends across the ticket; the completion claim holds above the aligned record."),
+    staging("refund-beyond-the-book-margin", (1430,620,950,555,290,720,665,1410,0,5),
+            (44,0,5,1), (-18,0,0,1), "The refund envelope eases left into a position beyond the ledger's right margin, keeping it outside the main measure."),
+    staging("other-leaf-becomes-the-evidence", (1040,625,1460,550,300,400,790,890,-8,0),
+            (-46,0,0,1), (-18,18,0,.97), "The open book crosses into the foreground while the refund envelope becomes a separate, smaller reference at the left."),
+    staging("weather-envelops-the-crossing", (1110,435,1660,960,850,1000,760,1710,0,0),
+            (36,30,0,1), (0,0,0,1), "Rain spans the entire crossing; the bridge remains low and the weather becomes the enclosing condition."),
+    staging("crossing-under-the-crisis-title", (1420,770,1370,960,560,570,350,1550,-5,0),
+            (-20,18,0,1), (20,12,0,1), "The crossing and rain bracket the crisis title from opposing corners, preserving the threatened route."),
+    staging("parcels-queue-before-the-closed-span", (1370,590,1250,540,310,410,760,950,0,0),
+            (0,0,0,1), (50,-12,0,1), "The crossing stays fixed while the parcels shift left into a clearly separated queue before its closed end."),
+    staging("dashboard-detached-from-the-bridge", (1370,470,1210,565,785,620,670,1470,-3,0),
+            (0,-20,0,1), (0,24,0,.98), "The calm dashboard moves slightly down as the damaged bridge rises beneath it, keeping the report detached from the physical failure."),
+    staging("ticket-masks-the-late-clock", (750,635,1370,1300,295,1200,620,1310,0,-6),
+            (42,0,5,1), (-30,0,0,1), "The ticket and clock ease apart while the ticket remains in front, showing how the report can mask elapsed time."),
+    staging("late-clock-over-waiting-goods", (1170,570,1430,570,290,550,780,1120,-3,0),
+            (0,-20,0,.94), (0,20,0,1), "The clock grows into the dominant upper mass while waiting parcels settle beneath it."),
+    staging("completion-stamp-survives-the-failure", (590,650,1170,1320,305,1270,720,1410,0,0),
+            (0,-34,0,1), (24,0,0,1), "The stamp returns as an active foreground mark over the unchanged reporting system, despite the delay."),
+    staging("dispatcher-between-the-records", (1010,635,1430,490,245,1040,800,1850,0,0),
+            (0,30,0,.97), (0,0,0,1), "The dispatcher takes the centre above an open ledger, replacing the impersonal dial with responsibility."),
+    staging("two-leaves-one-bottleneck", (1310,655,1280,540,320,500,710,1180,-4,4),
+            (-40,0,-4,1), (34,-16,0,1), "The open book and single bridge face each other beneath the twelve-to-one comparison."),
+    staging("districts-exceed-the-record", (1040,525,1690,960,865,1040,830,1600,0,0),
+            (0,-22,0,.94), (0,16,0,1), "The district grid fills the upper field and outgrows the open record beneath it, exposing the scale mismatch."),
+    staging("many-districts-one-narrow-span", (1450,580,1110,550,285,430,780,950,0,0),
+            (-34,0,0,1), (44,-8,0,1), "The districts shift left and the single crossing right, separating the many destinations from the one span beneath the convergence diagram."),
+    staging("growth-conceals-the-refund", (1130,640,1650,550,300,1260,820,650,-6,0),
+            (-26,24,0,.95), (-20,-8,0,1), "The parcel stack advances across the small refund envelope at its foot, visibly hiding part of the cost."),
+    staging("refund-and-deadline-balance-the-cost", (580,700,1110,1240,320,1400,780,1120,4,-3),
+            (-24,0,3,1), (24,0,0,1), "The refund and deadline ease toward each other into two balanced masses under the cost statement."),
+    staging("barrier-stops-the-building-front", (1220,800,1570,960,560,570,360,1370,-8,0),
+            (0,-38,0,1), (0,0,0,1), "The barrier lowers across the warehouse approach as the repair chapter replaces expansion."),
+    staging("second-path-bypasses-the-old-bridge", (1040,720,1760,545,300,1430,380,1050,-7,0),
+            (-42,14,0,.96), (0,0,0,1), "The route stretches across the lower field below the old bridge, making an independent path visible."),
+    staging("notice-publishes-the-delay", (1270,650,1210,560,300,600,730,1270,0,-3),
+            (-30,-32,3,1), (0,18,0,1), "The notice moves down and right into public view in front of the clock, surfacing delay information that was previously obscured."),
+    staging("coins-settle-the-refund", (1240,760,1180,540,310,1140,670,1330,-4,0),
+            (0,-34,0,1), (0,0,0,1), "The coin stacks descend in front of the refund envelope while the balance resolves to zero owed."),
+    staging("recovery-with-a-smaller-operation", (990,590,1450,960,850,1030,800,1710,0,0),
+            (0,18,0,.97), (0,0,0,1), "A single warehouse settles above a clear route, replacing the crowded district grid with a smaller operation."),
+    staging("riders-return-to-a-steady-clock", (1400,440,1110,570,790,570,560,1390,0,0),
+            (0,0,-3,1), (-50,0,0,1), "The riders return along a level axis beneath a steady clock, with the slower-to-steadier scale held below."),
+    staging("open-record-displaces-the-dial", (1050,620,1460,550,295,1500,820,920,4,-2),
+            (40,-16,2,1), (30,20,0,.96), "The open record eases left and down in front of the reporting dial, keeping useful evidence as the dominant surface."),
+    staging("warning-in-front-of-the-system", (600,620,1170,1320,300,1250,730,1460,-2,4),
+            (30,-22,-4,1), (0,0,0,1), "The warning moves left and down into a clear foreground reading plane beside the district system, exposing the problem."),
+    staging("early-message-reaches-the-customer", (1340,635,1100,960,265,500,690,1000,0,0),
+            (-48,-12,0,1), (20,0,0,1), "The message and customer group ease apart into a clear paired view, shifting the focal event from goods to an early signal."),
+    staging("visible-promise-final-bracket", (1510,790,1100,960,560,390,330,1460,-10,2),
+            (20,20,2,1), (-20,-10,0,1), "The original parcel and route ease inward from opposite corners to frame the final principle and exact brand mark."),
 ]
 
 
@@ -153,19 +234,33 @@ def component_content(index, blueprint, start, end):
     text, hero, context, component, meaning = blueprint
     value={"component":component,"size":[700,390],"font_size":70,"label_size":32,
            "start_frame":start,"end_frame":min(end,start+5),"text":text}
-    if component == "lower_third": value.update(size=[700,240],font_size=77,subtitle="")
+    if component == "lower_third":
+        # The dispatcher sits above an open book. A compact upper-left label
+        # leaves all three paper heads visible instead of masking the helper.
+        value.update(size=[640,200] if index==34 else [700,240],font_size=77,subtitle="")
     elif component == "counter":
         number,label={4:(1,"PROMISE"),7:(3,"RIDERS"),20:(12,"DISTRICTS"),23:(100,"COMPLETED"),33:(100,"COMPLETED"),43:(0,"OWED")}[index]
         value.update({"from":number if index==43 else 0,"to":number,"label":label,"font_size":158,"end_frame":min(end,start+3)})
     elif component == "map_route":
         paths={8:"M 0 80 L 25 55 L 50 75 L 100 10",29:"M 0 50 L 35 50 L 49 50",37:"M 0 10 L 50 50 L 100 50 M 0 90 L 50 50",41:"M 0 50 L 25 50 L 45 10 L 75 10 L 100 50"}
         value.update(path=paths[index],title=text,font_size=56)
+        if index == 29:
+            # The closed-span diagram sits above, rather than on, the queue.
+            value["size"] = [700,300]
+        elif index == 37:
+            # Keep the complete district group beside the river plane, with
+            # a compact convergence diagram above the buildings' roofline.
+            value["size"] = [650,270]
     elif component == "timeline_bar":
         value.update(min=0,max=1,events=[{"value":0,"label":"2018" if index==18 else "SLOWER"},{"value":1,"label":"2021" if index==18 else "STEADIER"}])
     elif component == "comparison_split":
         value.update(left={"label":"DISTRICTS","value":12},right={"label":"CROSSINGS","value":1},font_size=104,label_size=28)
     elif component == "data_chart":
         value.update(title="DISTRICTS",data=[{"label":"2018","value":1},{"label":"2021","value":12}],max=12,font_size=70)
+    elif component == "quote_card" and index == 9:
+        # One short word needs a compact card; a full-height card would hide
+        # the exchanged parcel whose physical contact explains that word.
+        value["size"] = [640,230]
     elif component == "newspaper_headline": value.update(masthead="",date="",font_size=76)
     elif component == "chapter_card": value.update(chapter_number={6:"01",28:"02",40:"03"}[index],chapter_label="",size=[1100,500],font_size=124)
     elif component == "title_sting": value.update(size=[1300,560],font_size=113,require_logo=True,end_frame=min(end,start+8))
@@ -299,8 +394,9 @@ def author_transitions(scene, profile):
                        "start_frame": cut-outgoing, "cut_frame": cut, "end_frame": cut+incoming,
                        "direction": "right", "anchor_transfers": pairs,
                        "protected_layers": ["information-backing", "information", "disclosure-backing", "disclosure"],
+                       "protected_surface_handoff": True,
                        "requested_duration_frames": requested,
-                       "copy_handoff": "Complete protected reading planes switch at the authored cut; the identical chart and disclosure carry continuously."})
+                       "copy_handoff": "Complete protected copy switches at the authored cut. One painted-bounds surface grows and settles; blank material turns over before the cut while complete text rows and graphics retain their owned backing. The identical chart and disclosure carry continuously."})
         # A component card has no separate backing layer, so omit IDs that do
         # not occur on either side; never fabricate a protection declaration.
         names = {layer["id"] for shot in (before, after) for layer in shot["layers"]}
@@ -353,15 +449,33 @@ def build_scene(plan, profile_path, directory):
            "total_frames":plan["total_frames"],"seed":61027,"look_profile":str(Path(profile_path).resolve()),
            "style_mode":"documentary","motion_blur":{"subframes":3,"shutter":.5},"shots":[],"transitions":[]}
     records=[]; generated=[]; variants=continuous_variants()
-    camera_points=[]
-    for step,frame in enumerate(range(0,plan["total_frames"],96)):
-        camera_points.append({"frame":frame,"x":(-18 if step%2 else 18),"y":(-8 if step%2 else 8),"zoom":(1.018 if step%2 else 1)})
-    camera_points.append({"frame":plan["total_frames"],"x":0,"y":0,"zoom":1.008})
+    # A single continuous camera still protects carried copy and the material
+    # field. Its intention follows story changes instead of oscillating on a
+    # repeating 96-frame clock: approach, lateral discovery, evidence hold,
+    # expansion, crisis stillness, then a measured retreat into recovery.
+    camera_intentions = ((0,0,0,1), (5,8,-3,1.009), (6,8,-3,1.009),
+                         (11,-10,3,1.005), (18,-10,3,1.005),
+                         (24,12,-4,1.012), (28,12,-4,1.012),
+                         (34,12,-4,1.012), (40,-8,4,1.004),
+                         (46,0,0,1.007), (49,0,0,1.007))
+    camera_points=[{"frame":plan["shots"][index]["start_frame"],
+                    "x":x,"y":y,"zoom":zoom}
+                   for index,x,y,zoom in camera_intentions]
+    camera_points.append({"frame":plan["total_frames"],"x":0,"y":0,"zoom":1.007})
     global_camera={"focal_length":1200,"keyframes":camera_points}
     def placed(identifier,role,kind,size,x,y,z,**options):
         factor=1200/(1200+z)
         return {"id":identifier,"role":role,"kind":kind,"size":list(size),"z":z,
                 "x":960+(x-960)/factor,"y":540+(y-540)/factor,"scale":1/factor,**options}
+    def settle(layer, vector, start, settled, end):
+        dx,dy,angle,relative_scale=vector
+        factor=1200/(1200+layer["z"])
+        pose={key:layer[key] for key in ("x","y","scale","rotation")}
+        layer["keyframes"]=[{"frame":start, "x":pose["x"]+dx/factor,
+                             "y":pose["y"]+dy/factor,
+                             "rotation":pose["rotation"]+angle,
+                             "scale":pose["scale"]*relative_scale},
+                            {"frame":settled,**pose}, {"frame":end,**pose}]
     def save_prop(kind,index,which,cutout=False,depth=0):
         variant=variants[index,which]
         image=prop(kind,profile,variant=variant,size=(900,620),cutout=cutout)
@@ -388,8 +502,9 @@ def build_scene(plan, profile_path, directory):
     for index,(shot,blueprint) in enumerate(zip(plan["shots"],BLUEPRINTS)):
         start,end=shot["start_frame"],shot["end_frame"]
         text,hero,context,component,meaning=blueprint
-        layout=SHOT_TABLEAUX[index]
-        hx,hy,hero_width,cx,cy,bx,by,context_width,context_angle,hero_angle=TABLEAUX[layout]
+        direction=STAGING[index]
+        layout=direction["name"]
+        hx,hy,hero_width,cx,cy,bx,by,context_width,context_angle,hero_angle=direction["geometry"]
         # Independent silhouettes make actual negative space and occlusion, not
         # a repeated pair of mounted paper rectangles. Oversized distant models
         # supply a causal setting while the lit specimen occupies the midground.
@@ -402,9 +517,8 @@ def build_scene(plan, profile_path, directory):
                        path=hero_path,rotation=hero_angle,
                        effects={"shadow":{"blur":22,"offset":[14,22],"opacity":profile["component_skin"]["shadow_opacity"]}})
         entry=4 if end-start>=23 else 2
-        primary["keyframes"]=[{"frame":start,"x":primary["x"]-28,"rotation":primary["rotation"]-2},
-                              {"frame":start+entry,"x":primary["x"],"rotation":primary["rotation"]},
-                              {"frame":end,"x":primary["x"],"rotation":primary["rotation"]}]
+        settle(primary,direction["hero_entry"],start,start+entry,end)
+        settle(background,direction["context_entry"],start,start+entry,end)
         if component=="type":
             # Keep exact headline glyphs inside the 5% delivery safe area
             # throughout the profile's camera easing and spatial overshoot.
@@ -414,6 +528,11 @@ def build_scene(plan, profile_path, directory):
             spec=component_content(index,blueprint,start,end)
             if component in {"title_sting","chapter_card","end_card"}:
                 cx,cy=960,560
+            else:
+                # Foreground cards share the disclosure's projection and
+                # camera. A neutral 135px top margin separates their material
+                # edges throughout that shared motion, in either brand look.
+                cy=max(cy,135+spec["size"][1]/2)
             content=placed("information","foreground","component",spec.pop("size"),cx,cy,-480,**spec)
         # Actual synthesis word cues animate selected exact headline tokens.
         visible=text.split(); timed=[]
@@ -427,8 +546,9 @@ def build_scene(plan, profile_path, directory):
             timed=[]
         # Small finite atmospheric planes preserve depth without a full-frame
         # raster cost. The profile finishing stack separately supplies grain.
-        atmosphere=placed("air","atmosphere","shape",(150,150),1780,220,-600,shape="ellipse",fill_role="primary_accent",fill=[255,255,255,22],focus_blur=4,opacity=.22)
-        atmosphere["keyframes"]=[{"frame":start,"x":atmosphere["x"]-25,"y":atmosphere["y"]+10},{"frame":end,"x":atmosphere["x"]+25,"y":atmosphere["y"]-10}]
+        atmosphere=placed("air","atmosphere","shape",(250,250),1680,230,-600,
+                          shape="ellipse",fill_role="primary_accent",
+                          fill=[255,255,255,22],focus_blur=45,opacity=.06)
         # Exact fictional-production label stays at a readable delivery size.
         disclosure=placed("disclosure","foreground","text",(700,55),500,100,-480,text="ASTER RELAY  /  FICTIONAL STORY",font_role="text",font_size=27,padding=3,tracking=1)
         camera=deepcopy(global_camera)
@@ -445,6 +565,10 @@ def build_scene(plan, profile_path, directory):
         records.append({"id":shot["id"],"headline":text,"component":component,"hero":hero,"context":context,
                         "composition":f"{layout}: hero at {hx},{hy}, width {hero_width}; information at {cx},{cy}; context at {bx},{by}, width {context_width}",
                         "meaning":meaning,"tableau":layout,"motif_group":hero,"subject_roles":[hero+" foreground proposition",context+" contextual evidence",component+" information mechanism"],
+                        "authored_action":direction["action"],
+                        "entry_vectors":{"hero":direction["hero_entry"],"context":direction["context_entry"]},
+                        "settled_geometry":{"hero":{key:primary[key] for key in ("x","y","z","scale","rotation","size")},
+                                            "context":{key:background[key] for key in ("x","y","z","scale","rotation","size")}},
                         "read_copy":text,"action_end_frame":start+entry,"timed_words":timed,
                         "layers":{"background":context+" locates the causal setting","midground":hero+" carries the physical story action","foreground":text+" exposes the editorial proposition"}})
     scene["transitions"] = author_transitions(scene,profile)

@@ -289,28 +289,31 @@ class DocumentaryReadabilityTests(unittest.TestCase):
     def test_documented_transition_defects_have_no_partial_incoming_pixels(self):
         """Reproduce the actual shared-route/hidden/recovery/end-card cases.
 
-        Removing the incoming reading group must leave transition pixels
-        unchanged. Removing only its entry protection must bring back visible
-        blended or sliced content, proving the control would catch a regression.
-        The fully settled frame must contain that same incoming group.
+        Suppressing incoming semantic pixels must leave the complete finished
+        frame unchanged before ownership. Its actual blank material, geometry,
+        masks and backing still participate in the surface handoff. Removing
+        entry protection must expose blended/sliced content, and the incoming
+        content must demonstrably change pixels once it owns the frame.
         """
+        from PIL import ImageFilter
         for brand, case in self.cases.items():
             for incoming in (11, 38, 44, 49):
                 boundary = case["scene"]["transitions"][incoming - 1]
                 frame = boundary["cut_frame"] - 1
                 actual = Renderer(case["scene"], case["root"])
-                without = deepcopy(case["scene"])
-                without["shots"][incoming]["layers"] = [layer for layer in without["shots"][incoming]["layers"]
-                    if layer["id"] not in {"information", "information-backing"}]
-                # A missing reading plane can orphan a protection ID in either
-                # adjacent boundary. Keep every still-owned protection entry;
-                # remove only names whose layer was actually deleted here.
-                for index, affected in enumerate(without["transitions"]):
-                    adjacent = {layer["id"] for shot in without["shots"][index:index + 2]
-                                for layer in shot["layers"]}
-                    affected["protected_layers"] = [name for name in affected["protected_layers"]
-                                                      if name in adjacent]
-                absent = Renderer(without, case["root"])
+                absent = Renderer(deepcopy(case["scene"]), case["root"])
+                next(layer for layer in absent.scene["shots"][incoming]["layers"]
+                     if layer["id"] == "information")["_test_suppress_semantics"] = True
+                original_source = absent.source
+                def suppress_semantics(layer, time):
+                    # Internal blank-surface textures pass through untouched.
+                    # No layer, backing or authored geometry is removed.
+                    if not layer.get("_test_suppress_semantics") or layer.get("kind") not in {"text", "component"}:
+                        return original_source(layer, time)
+                    if layer.get("kind") == "component" and layer.get("paper", True):
+                        return original_source({**layer, "kind": "texture", "animated": False,
+                                                "_component_surface": layer}, time)
+                    return Image.new("RGBa", tuple(layer["size"]))
                 broken = deepcopy(case["scene"])
                 broken["transitions"][incoming-1]["protected_layers"] = [name for name in broken["transitions"][incoming-1]["protected_layers"]
                     if name not in {"information", "information-backing"}]
@@ -324,10 +327,39 @@ class DocumentaryReadabilityTests(unittest.TestCase):
                 unprotected = Renderer(broken, case["root"])
                 with self.subTest(brand=brand, incoming=case["scene"]["shots"][incoming]["id"]):
                     protected = np.asarray(actual.render(frame))
-                    np.testing.assert_array_equal(protected, np.asarray(absent.render(frame)))
+                    with mock.patch.object(absent, "source", side_effect=suppress_semantics):
+                        np.testing.assert_array_equal(protected, np.asarray(absent.render(frame)))
+                        settled = boundary["cut_frame"]
+                        self.assertGreater(np.count_nonzero(np.any(np.asarray(actual.render(settled)) != np.asarray(absent.render(settled)), axis=2)), 1000)
                     self.assertGreater(np.count_nonzero(np.any(protected != np.asarray(unprotected.render(frame)), axis=2)), 1000)
-                    settled = boundary["cut_frame"]
-                    self.assertGreater(np.count_nonzero(np.any(np.asarray(actual.render(settled)) != np.asarray(absent.render(settled)), axis=2)), 1000)
+                    for delivered, owner in ((frame, incoming-1), (settled, incoming)):
+                        sample = actual.sample_times(delivered)[1]  # actual centre of three samples
+                        shot = actual.scene["shots"][owner]
+                        layer = next(row for row in shot["layers"] if row["id"] == "information")
+                        reference = actual.shot(shot, sample, only_layers=["information", "information-backing"], transparent=True)
+                        content = {**layer, "paper": False} if layer.get("kind") == "component" else layer
+                        semantic = actual.source(content, sample)
+                        authored = actual.source(layer, sample)
+                        # Bicubic overshoot can make a fringe's warped alpha
+                        # reach one. Require a two-source-pixel fully opaque
+                        # neighbourhood, independently of candidate RGB.
+                        coverage = ((np.asarray(semantic)[..., 3] == 255)
+                                    & (np.asarray(authored)[..., 3] == 255))
+                        core = Image.fromarray(np.uint8(coverage)*255).filter(ImageFilter.MinFilter(5))
+                        mask = warp_plane(Image.merge("RGBa", (core, core, core, core)),
+                            project(content, shot["camera"], sample, 1920, 1080), actual.size, actual.scale)
+                        self.assertIsNotNone(mask)
+                        plane, x, y = mask
+                        solid = np.zeros(reference.shape[:2], dtype=bool)
+                        solid[y:y+plane.shape[0], x:x+plane.shape[1]] = plane[..., 3] >= 1-1e-6
+                        solid &= reference[..., 3] >= 1-1e-6
+                        self.assertGreater(np.count_nonzero(solid), 100)
+                        # Expected pixels remain the complete original
+                        # authored card/type/backing. Compare rounded bytes
+                        # to keep the one-level tolerance free of float drift.
+                        observed = np.rint(actual.instantaneous(sample)[solid]*255).astype(np.int16)
+                        expected = np.rint(reference[solid]*255).astype(np.int16)
+                        self.assertLessEqual(int(np.abs(observed-expected).max()), 1)
 
     def test_persistent_disclosure_is_identical_across_the_actual_transition(self):
         for brand, case in self.cases.items():
