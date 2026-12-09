@@ -23,7 +23,7 @@ The [complete download catalogue](DOWNLOADS.md) supplies all 38 saved files, inc
 | Northvale MP4 | `f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c` |
 | Voltcrate MP4 | `a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a` |
 
-Rendering and verification used local tools under an inherited kernel network-denial filter. No user media, hosted generation, new MCP server, API key, paid account or external generation model was introduced. GitHub licence checking and delivery uploads occurred outside those offline render processes.
+Rendering and verification used local tools under an inherited kernel network-denial filter. No user media, hosted generation, new MCP server, credential, paid account or external generation model was introduced. GitHub licence checking and delivery uploads occurred outside those offline render processes.
 
 ## Fixed craft, changing brand
 
