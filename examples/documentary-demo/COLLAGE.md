@@ -20,7 +20,29 @@ The edit keeps the original foreground message and support planes. An
 illustrated person provides context while the foreground title carries
 the idea. The camera never changes the duration of the spoken track.
 
-## Recorded sandbox run
+## Current image plan
+
+Both brands use **101 individual image records**. With mixed inputs, the host
+receives the texture and 99 fictional props. Shot 44 uses a separately
+cleared photograph. The optional sheet layout groups the props in eleven
+sets of nine. Each cutout keeps its own request, crop, derived file,
+provenance and review status. A batch is a way to make nine different
+objects at once. It never reduces the 50-shot edit.
+
+With no inputs the same 101 identities use their registered local recipes.
+Shot 8 separates three bicycles and a reconstructed market background
+from a common miniature with the local `split25d` process. Its foreground
+and background move independently. Check wheel openings, exposed fill,
+edges and the measured ride against the shot 8 timing before approval.
+
+See the [revision and verification record](../../validation/documentary-collage/closeout/README.md)
+for the actual coverage and outstanding checks on these changes.
+
+## Earlier four-film run
+
+This is the historical production record from before generation was
+enabled for all fictional plates. Its hashes and scores apply only to
+those earlier masters.
 
 The [four-film results](collage-results.json) identify the masters, image
 plans, credits and native frame inventories by SHA-256. The reviewer opened
@@ -121,9 +143,11 @@ the following materials.
 
 The photo illustrates a refund. It establishes no fact about the fictional
 company or its location. Its rights and edits are registered per build.
-The variable artwork includes the wrapped parcel, parcel tower, dispatcher
-and repaired parcel. The remaining registered masks, anchored drawings
-and continuous paper field follow the local scene geometry.
+The host may produce each fictional image separately or supply nine
+distinct cutouts on one square neutral-grey sheet. Neither method uses
+a generated substitute for a real photograph.
+
+### Individual handoffs
 
 Run `plan` then `images` with the mixed inputs. Read every pending
 `handoffs/*.request.json`. Use the **exact** recorded prompt in the host,
@@ -141,6 +165,39 @@ host refuses, use `--refusal` with the exact observed reason in place of
 the substitution log. Never classify old drawings as freshly generated.
 Run `images` to verify completion. Continue through the same three gates
 with the mixed inputs. The demo does not contact a paid service.
+
+### Batch handoffs
+
+Use a separate directory when switching to batch mode. A saved plan
+binds the per-cell recipes, source code and profile.
+
+```bash
+python examples/documentary-demo/run_collage.py plan outputs/sheets northvale --inputs inputs --sheets
+python examples/documentary-demo/run_collage.py images outputs/sheets northvale --inputs inputs
+python examples/documentary-demo/run_collage.py accept outputs/sheets northvale --inputs inputs --id s00-backdrop --image inputs/backdrop.png
+python examples/documentary-demo/run_collage.py accept outputs/sheets northvale --inputs inputs --sheet 1 --image inputs/sheet01.png
+```
+
+Generate each source with the matching handoff prompt before running
+its accept command. For each of sheets 1–11, the nine records share a
+prompt. Read the cells from left to right, then top to bottom. Avoid
+dividers and visible lettering. Leave clean grey space around each
+object. Save each original immediately. A retry skips completed cells
+and requires the same original. Inspect each derived edge against both
+light and dark at Gate 1. If a generation is refused, record the actual
+reason using `--id` and `--refusal` for each affected pending cell.
+Run `images` again to review substitutions before animating.
+
+The keyer protects colour detail that has the same brightness as grey.
+For neutral metal and paper that still need repair, identify the original
+by SHA-256 and the crop by its zero-based cell index. Mark only the
+opaque interior of the subject in normalized crop coordinates. Retain
+the polygons in the provenance and inspect the resulting alpha. Store
+additional masks in `inputs/opacity-masks.json` using the same SHA-256,
+cell and polygon structure as [the registered masks](voltcrate-masks.json).
+Each polygon consists of at least three pairs of coordinates in the range
+zero to one, measured from the top left of the extracted cell. A new
+source requires a new review. Never apply the old shapes by shot number.
 
 ## Evidence and review
 

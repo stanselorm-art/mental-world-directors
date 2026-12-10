@@ -22,7 +22,7 @@ from pathlib import Path
 from PIL import Image, ImageChops, ImageColor, ImageDraw, ImageFilter, ImageFont, ImageOps
 import numpy as np
 
-from demo_art import BLUEPRINTS, STAGING
+from demo_art import BLUEPRINTS, recede_material, STAGING
 from collage_props import SEED, render_prop
 from demo_plan import DURATION, build_demo_plan
 from compositor import collage_transitions as transitions
@@ -409,7 +409,13 @@ class _Edit:
         plate = self.backdrop.copy()
         with Image.open(bg["path"]) as opened:
             context = opened.convert("RGBA")
-        context = context.resize((round(bw*k),round(bw*k*context.height/context.width)), Image.Resampling.LANCZOS)
+        # Recess high-contrast generated companion art so it cannot outrank
+        # the foreground subject. The offline drawings are already recessed.
+        if context.width == context.height:
+            context = recede_material(context,self.profile,.65)
+            context = ImageOps.contain(context,(round(bw*k),round(870*k)),Image.Resampling.LANCZOS)
+        else:
+            context = context.resize((round(bw*k),round(bw*k*context.height/context.width)), Image.Resampling.LANCZOS)
         context = context.rotate(angle,Image.Resampling.BILINEAR,expand=True).filter(ImageFilter.GaussianBlur(2*k))
         _at(plate,context,(bx+64)*k,(by+36)*k)
         with Image.open(hero["path"]) as opened:
@@ -423,10 +429,27 @@ class _Edit:
             hy = min(790,hy+60)
         if shot["behind"]:
             hy = 690
-        if shot["number"] == 35 and cut.height > cut.width:
-            # Reserve a clear title line and keep the dispatcher's shoes on screen.
-            hw, hy = 1120, 620
+        if shot["number"] == 3:
+            # Leave the R counters clear even for the tall mechanical watch.
+            hw = min(hw, 880)
+        if shot["number"] == 25 and cut.width == cut.height:
+            # Leave only the lower edge of the type behind the cut-paper handle.
+            hw = min(hw, 940)
+        if shot["number"] == 35:
+            # Different drawings have different transparent margins. Size by the
+            # actual silhouette so the dispatcher's paperwork remains readable.
+            bounds = cut.getchannel("A").point(lambda a: 255 if a > 10 else 0).getbbox()
+            if bounds:
+                cut = cut.crop(bounds)
+            hw, hy = 858, 635
         cut = ImageOps.contain(cut,(round(hw*k), round(hw*k*620/900)),method=Image.Resampling.LANCZOS)
+        # Keep the settled cutout inside the lower timeline and side margins.
+        # The physical entrance remains free to cross the canvas.
+        bounds = cut.getchannel("A").getbbox()
+        if bounds:
+            l,t,r,b = bounds
+            hx = max(60+(cut.width/2-l)/k, min(hx,1860-(r-cut.width/2)/k))
+            hy = max(134+(cut.height/2-t)/k, min(hy,954-(b-cut.height/2)/k))
         # Build the cast shadow once, then move its associated alpha with the object.
         cut = ImageOps.expand(cut,border=round(48*k),fill=(0,0,0,0))
         shadow = Image.new("RGBA",cut.size,self.palette["base"])
@@ -435,6 +458,12 @@ class _Edit:
         shadow.putalpha(alpha.point(lambda v:v*strength))
         sheet = Image.new("RGBA",cut.size)
         sheet.alpha_composite(shadow,(round(12*k),round(18*k)))
+        if shot["number"] in {25,34}:
+            # The rubber stamp has a dark handle on both stocks. Print a narrow
+            # brand-paper keyline, following the actual shape including its tilt.
+            outline = Image.new("RGBA",cut.size,self.palette["paper"])
+            outline.putalpha(cut.getchannel("A").filter(ImageFilter.MaxFilter(1+2*max(1,round(5*k)))))
+            sheet.alpha_composite(outline)
         sheet.alpha_composite(cut)
         label = Image.new("RGBA",self.size)
         if shot["label"]:
@@ -455,6 +484,10 @@ class _Edit:
         plate, cut, (x,y,tilt), label = self.planes(index)
         shot = self.scene["shots"][index]
         start,end = shot["start_frame"],shot["end_frame"]
+        # A dissolve samples both worlds outside their nominal shot boundaries.
+        # Keep at most one headline visible and honour the ledger's read window.
+        if not shot["copy_start"] <= frame < shot["copy_end"]:
+            label = None
         frame = min(end-1,max(start,frame))
         layer = shot["layers"][1]
         move = layer["_physical_motion"]
@@ -462,6 +495,8 @@ class _Edit:
         dx,dy = motion.shake_offset(shot.get("camera",{}),frame)
         drift = motion_progress((frame-start)/(end-start),self.profile["motion"])
         vx,vy = STAGING[index]["context_entry"][:2]
+        if shot["number"] == 8:
+            vx,vy = -76,16  # Reveal the reconstructed street as the bicycles rise.
         ax = max(0,min(plate.width-self.size[0],round((64+vx*.5*(1-drift)-dx)*k)))
         ay = max(0,min(plate.height-self.size[1],round((36+vy*.5*(1-drift)-dy)*k)))
         world = plate.crop((ax,ay,ax+self.size[0],ay+self.size[1]))

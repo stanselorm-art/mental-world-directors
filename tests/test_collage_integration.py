@@ -92,7 +92,7 @@ class CollageIntegrationTests(unittest.TestCase):
     def test_entire_film_planned_in_either_mode_before_production(self):
         sys.path.insert(0,str(ROOT/"examples/documentary-demo"))
         self.addCleanup(sys.path.pop,0)
-        from collage_images import rows, BLUEPRINTS, ARTWORK
+        from collage_images import rows, BLUEPRINTS, sheet_rows
         online = list(rows({"path":"cleared-local-photo.jpg"}))
         offline = list(rows())
         self.assertEqual([r["id"] for r in online],[r["id"] for r in offline])
@@ -102,9 +102,17 @@ class CollageIntegrationTests(unittest.TestCase):
                          Counter({f"S{n+1:02d}":2 for n in range(len(BLUEPRINTS))}))
         self.assertEqual({r["id"] for r in online if r["subject_kind"]=="real"},{"s44-hero"})
         self.assertTrue(all("procedural_recipe" in r for r in online))
-        self.assertEqual({r["id"] for r in online if r["subject_kind"]=="fictional"
-                          and "geometry_constraint" not in r["procedural_recipe"]},
-                         {f"s{n:02d}-hero" for n in ARTWORK})
+        self.assertTrue(all("geometry_constraint" not in r["procedural_recipe"] for r in online+offline))
+        self.assertEqual(sum(r["subject_kind"]=="fictional" for r in online),100)
+        depth = next(r for r in offline if r["id"]=="s08-context")
+        self.assertEqual(depth["purpose"],"diorama_plate")
+        self.assertFalse(depth["cutout_ready"])
+        sheet_rows(online)
+        self.assertEqual([r["id"] for r in online],[r["id"] for r in offline])
+        groups = [r["procedural_recipe"]["sheet"] for r in online if r["purpose"]=="cutout_sheet"]
+        self.assertEqual(groups,[dict(index=i,cell=c) for i in range(1,12) for c in range(9)])
+        self.assertEqual({r["id"] for r in online if r["purpose"]!="cutout_sheet"},
+                         {"s00-backdrop","s44-hero"})
 
 
 if __name__ == "__main__":
