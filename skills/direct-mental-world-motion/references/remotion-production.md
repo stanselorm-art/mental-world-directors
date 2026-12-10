@@ -2,6 +2,9 @@
 
 Use this route only when a compatible Remotion project, Node runtime, renderer binaries and browser executable already exist locally and the project's use is covered without adding a paid service or licence. Run the local capability checks in `production-tiers.md`; otherwise use the local Tier B compositor. External Remotion creation, markup, interactivity or rendering skills are optional aids when already available, not installation requirements. Verify the actual package version and its APIs; do not assume a newer tutorial API exists locally. Use primary documentation when a behavior is uncertain: https://www.remotion.dev/docs/.
 
+For local moving plates, apply the [seek, exposure and media checks](html-plates.md#deterministic-html-motion-and-clip-seeking).
+Verify frame zero, nested trim, backwards seeks, integer cuts and the final media handle before export.
+
 ## Project and source structure
 
 Use a separate new project folder for a requested remake unless preserving the current source is preferable. Keep the original deliverable recoverable. Record the actual dependency versions, lockfile, runtime requirements and asset licenses. A repository link is not an installed dependency. Use the existing local project/runtime; do not invoke scaffolding, package acquisition, automatic browser downloads, model downloads or a network-backed `npx` command during production. Inspect package scripts and imports for network-dependent setup before executing them. Missing dependencies or unsupported licence terms select another available local tier; they do not authorize an installation or service purchase.
