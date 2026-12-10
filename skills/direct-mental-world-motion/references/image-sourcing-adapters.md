@@ -6,7 +6,7 @@ Prompt and neutral-background concepts are adapted in original English from Paul
 
 ## Select an available provider honestly
 
-For illustrative or fictional imagery, prefer supplied assets, the host's built-in image tool, licensed web imagery, an already installed and enabled image provider, an already installed local model, then procedural illustration. For a real subject, put licensed web imagery before generation. The user's own people, places, logos and products should use the user's supplied material whenever available.
+For illustrative or fictional imagery, prefer supplied assets, the host's built-in image tool, licensed web imagery, an already installed and enabled image provider, an already installed local model, then procedural illustration. For real subjects, use supplied or licensed web imagery. When neither is available, provide a visibly illustrative procedural substitute and disclose it on screen. The user's own people, places, logos and products should use the user's supplied material whenever available.
 
 The provider module does not discover a host tool by guessing an executable or contacting a service. The host records its observed capabilities explicitly. `detect_providers()` can run using the standard library alone. Pillow, NumPy, profile validation and image processing load only when an image is actually prepared. Local model packages are optional; no model is downloaded by this route.
 
@@ -30,7 +30,7 @@ A capability manifest has this shape:
 }
 ```
 
-Supported kinds are `host`, `web`, `connector` and `local_model`; the local procedural route is always added. Mode is `callback` or `handoff`. A callback is available only when the caller supplies a callable under the matching provider id. A connector or local model also needs `already_installed: true` and `enabled: true`. These fields record current observations; they do not configure or install anything.
+Supported kinds are `host`, `web`, `connector` and `local_model`; the local procedural route is always added. Mode is `callback` or `handoff`. Declare `paid` as a JSON boolean for each provider. An omitted, numeric or quoted value makes the provider unavailable. A callback is available only when the caller supplies a callable under the matching provider id. A connector or local model also needs `already_installed: true` and `enabled: true`. These fields record current observations; they do not configure or install anything.
 
 Do not label a provider available merely because this document describes it. If it disappears, record the observed failure and continue through the remaining providers. The built-in tool may be available to the agent while being inaccessible to Python; use the handoff below in that situation.
 
@@ -81,7 +81,7 @@ progress = session.run_plan(look_profile="outputs/northvale/look_profile.json")
 
 Create the plan after the shot ledger has been approved. Add one row for every required cutout, plate, document, texture and packaging hero. There is no imposed image-count limit. Larger films commonly need many dozens of distinct assets; the story and uniqueness gate determine the list. A per-file byte budget and pixel bounds protect an individual operation, not the total image supply.
 
-The session writes `image_plan.json` atomically after each result. It records chosen providers, exact requests, attempts, actual output hashes and explained substitutions. Resume with the same rows, profile and project-use settings. Completed images are rehashed and skipped; changed output bytes, changed plan inputs or a different profile fail instead of quietly becoming a new production. Use a new plan for intentional creative changes.
+The session writes `image_plan.json` atomically after each result. It records chosen providers, exact requests, attempts, actual output hashes and explained substitutions. Resume with the same rows, profile and project-use settings. Completed images are rehashed and skipped; changed output bytes, changed plan inputs or a different profile fail instead of quietly becoming a new production. Use a new plan for intentional creative changes. If `provenance.json` or `CREDITS.md` is missing, the session reconstructs the missing file from retained records. It checks completed image hashes before rebuilding lost provenance. A conflict with an existing file stops the resume and preserves the conflicting file for inspection.
 
 Use separate project directories for different brands and generation-enabled/disabled runs. A procedural-only run sets `generation_enabled=False` and supplies no web rows or web capability. Disabling generation by itself still permits properly licensed web images when explicitly provided.
 
@@ -111,7 +111,7 @@ completed = session.complete_handoff(
 )
 ```
 
-A refusal result uses the same schema/hash with `status: refused` and the actual `reason`. Completing that handoff records the refusal and resumes the remaining provider order. A generation refusal or rate limit must not remove an image row or shorten the film. Where appropriate, source a cleared web image; otherwise finish the row procedurally. The plan's final `substitutions` array identifies every such change. A later user-requested upgrade gets a new plan/version; the prior production remains reviewable.
+A refusal result uses the same schema/hash with `status: refused` and the actual `reason`. Completing that handoff records the refusal and resumes the remaining provider order. A generation refusal or rate limit must not remove an image row or shorten the film. Where appropriate, source a cleared web image; otherwise finish the row procedurally. The plan's final `substitutions` array identifies every such change. The plan updates after each handoff, including a web handoff that completes after a host refusal. The pending provider, request and attempt history must match the plan. A later user-requested upgrade gets a new plan/version; the prior production remains reviewable.
 
 For in-process integration, pass `adapters={provider_id: callable}` to `ImageSession`. The callable receives a copy of the exact request and returns an actual local `path`, `prompt_used`, provider name and any seed/date. A web callable instead returns `path` and complete `rights` metadata. Raise `ProviderRefused` with the actual refusal or return `status: refused` with a reason. Programming errors and invalid evidence fail visibly; they are not relabelled as a provider outage.
 
@@ -130,7 +130,7 @@ session.confirm_paid_images(
 )
 ```
 
-This is a recording interface, not proof that the speaker was authenticated. Never manufacture the confirmation. Without it, no paid call is made; the reason is recorded and the procedural fallback can still complete the film. A new plan requires a new matching confirmation. Do not add providers, accounts or paid services as part of production.
+Record only the response the user actually gave. The session cannot authenticate the speaker. Each paid callback or handoff must still match the planned provider declaration, image count and an outstanding row's exact request, including the prompt, asset ID, shot, dimensions and destination. An extra or changed request is outside that approval. If approval is absent, the session records why the paid route was skipped and continues with the available fallback. A new plan requires a new matching confirmation. Do not add providers, accounts or paid services as part of production.
 
 ## Prompt templates and useful procedural counterparts
 
@@ -175,7 +175,7 @@ Recipes are JSON data, with finite numbers and no imports or executable snippets
 
 ## Factual subjects and marks
 
-Classify each row as `real`, `illustrative` or `fictional`, and declare its subject type. Real people, real events and genuine documents do not go to generation through this interface. Use a cleared real source, or a visibly illustrative symbolic fallback. The latter records `on_screen_label_required: true` so factual films disclose the reconstruction. Generated people are fictional; generated paper never pretends to be a genuine court record, patent or newspaper. Invented document mastheads, if needed, are composed as real type separately.
+Classify each row as `real`, `illustrative` or `fictional`, and declare its subject type. Generation is disabled for every real subject, including people, places, events, objects and genuine documents. Use a cleared real source, or a visibly illustrative symbolic fallback. The latter records `on_screen_label_required: true` so factual films disclose the reconstruction. Generated people are fictional; generated paper never pretends to be a genuine court record, patent or newspaper. Invented document mastheads, if needed, are composed as real type separately.
 
 Logos are outside the generation route. Use the user's supplied vector through the existing brand-profile asset validation. Do not make a replacement logo, generate another company's trademark, or silently redraw a supplied mark.
 
@@ -192,7 +192,7 @@ Search and inspect the individual source page and its licence before downloading
 
 Use `metadata` with those fields, or the named arguments. A `rights_evidence` record contains `path`, `sha256` and optionally `size_bytes`; obtain these from the actual saved page. A callback or provided web row uses `web={"path": image_path, "metadata": metadata}`. The provider rechecks permissions for pregrading and collage even if the source was initially registered unmodified.
 
-Missing/unknown terms and all-rights-reserved material fail. Noncommercial restrictions fail in commercial or brand work. No-derivatives material fails when edited. Editorial-only material fails in commercial/brand use. Identifiable private individuals are rejected in the web route; advertising use of an identifiable public figure needs recorded release evidence. The user's own website images require an explicit ownership/use declaration and its local evidence. An unchanged factual-commentary logo has a narrow registration route; the derived image pipeline does not treat it as a reusable generated mark.
+Inspect the image for stock watermarks and reject previews. Declare a visible watermark with `watermarked: true`, `watermarked_stock: true` or `has_watermark: true`. The provider refuses any of these flags before download or registration. This check relies on the caller's inspection of the source. Record exact Creative Commons versions, including CC BY or BY-SA 2.5 when applicable. Missing or unknown terms and all-rights-reserved material fail. Noncommercial restrictions fail in commercial or brand work. No-derivatives material fails when edited. Editorial-only material fails in commercial/brand use. Identifiable private individuals are rejected in the web route; advertising use of an identifiable public figure needs recorded release evidence. The user's own website images require an explicit ownership/use declaration and its local evidence. An unchanged factual-commentary logo has a narrow registration route; the derived image pipeline does not treat it as a reusable generated mark.
 
 The optional `fetch_web_image()` helper uses the standard library's `urllib` only. It runs only after the rights metadata and saved evidence validate, writes into the chosen project's `sourced/` location, verifies the downloaded image and records its bytes. It does not search or retrieve permission evidence for the caller. If download access fails, preserve the source URLs, ask the user to supply that particular file when needed, and continue other rows or procedural substitutes. It never changes the permission decision to make a download succeed.
 
@@ -215,3 +215,11 @@ python scripts/image_provider.py --project outputs/images --profile outputs/look
 ```
 
 For a completely procedural run, omit the capability manifest and web rows and add `--disable-generation` to every invocation. Exit 75 means a real external result is pending; it is not completion. The command summaries report actual total and completed rows.
+
+When an authored diagram, path or mask must register at exact coordinates,
+record the reason in the drawing recipe's `geometry_constraint`. The session
+uses the bound local drawing after checking for a supplied asset. This
+exception does not apply to real subjects or to ordinary illustrations.
+A generated cutout handoff can request `extract_neutral_key: true` to retain
+the original, extract coverage before grading and put the prepared RGBA
+image on the review sheet. Inspect neutral surfaces and fine edges.

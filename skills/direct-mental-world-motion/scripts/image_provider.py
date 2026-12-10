@@ -211,17 +211,23 @@ def _url(value, name):
 def _license(value):
     text = _text(value, "licence name").lower().strip().replace("_", "-")
     clean = re.sub(r"[\s-]+", " ", text)
-    if clean in {"public domain", "public domain mark", "public domain mark 1.0", "pdm 1.0", "no known restrictions"} or "/publicdomain/mark/" in text:
+    # Parse canonical CC links only. A licence-shaped path on another
+    # domain, or a longer URL containing it, is not a CC declaration.
+    cc_url = re.fullmatch(r"https?://(?:www\.)?creativecommons\.org/(publicdomain|licenses)/([a-z-]+)/([1-4]\.0|2\.5)/?", text)
+    if cc_url:
+        family, terms, version = cc_url.groups()
+        if family == "licenses":
+            clean = "cc " + terms.replace("-", " ") + " " + version
+        elif version == "1.0":
+            clean = {"mark": "public domain mark", "zero": "cc0"}.get(terms, "")
+    if clean in {"public domain", "public domain mark", "public domain mark 1.0", "pdm 1.0", "no known restrictions"}:
         return {"name": "Public domain", "attribution_required": False, "share_alike": False, "nc": False, "nd": False}
-    if clean in {"cc0", "cc0 1.0", "cc0 1.0 universal"} or "/publicdomain/zero/" in text:
+    if clean in {"cc0", "cc0 1.0", "cc0 1.0 universal"}:
         return {"name": "CC0-1.0", "attribution_required": False, "share_alike": False, "nc": False, "nd": False}
     for custom in ("unsplash", "pexels", "pixabay"):
         if clean in {custom, custom + " licence", custom + " license", custom + " content license", custom + " content licence"}:
             return {"name": custom.title() + " License", "attribution_required": False, "share_alike": False, "nc": False, "nd": False}
-    match = re.fullmatch(r"cc\s+by(?P<mod>(?:\s+(?:nc|nd|sa))*)(?:\s+(?P<version>[1-4]\.0))?", clean)
-    if not match and "creativecommons.org/licenses/" in text:
-        match = re.fullmatch(r"cc\s+by(?P<mod>(?:\s+(?:nc|nd|sa))*)(?:\s+(?P<version>[1-4]\.0))?",
-                             "cc " + re.sub(r"[-/]", " ", text.split("/licenses/", 1)[1]).strip())
+    match = re.fullmatch(r"cc\s+by(?P<mod>(?:\s+(?:nc|nd|sa))*)(?:\s+(?P<version>[1-4]\.0|2\.5))?", clean)
     if match:
         mods = match.group("mod").split()
         if len(mods) != len(set(mods)) or ("nd" in mods and "sa" in mods):
@@ -244,6 +250,10 @@ def _rights(metadata, *, project_use, edits):
         raise ValueError("Retrieval date must start with YYYY-MM-DD") from exc
     if project_use not in {"commercial", "noncommercial"}:
         raise ValueError("Project use must be commercial or noncommercial")
+    if any(metadata.get(key) for key in ("watermarked", "watermarked_stock", "has_watermark")):
+        raise ValueError("Watermarked images and stock previews are not cleared sources")
+    if type(metadata.get("user_owned", False)) is not bool:
+        raise ValueError("Ownership must be declared as a boolean")
     if metadata.get("user_owned"):
         _text(metadata.get("owner_declaration"), "the user's ownership/use declaration")
         license_record = {"name": "User-owned", "attribution_required": False, "share_alike": False, "nc": False, "nd": False}
@@ -383,7 +393,10 @@ def detect_providers(capabilities=None, adapters=None):
         if row.get("mode") not in {"callback", "handoff"}:
             raise ValueError("Provider mode must be callback or handoff")
         row["available"] = bool(declared and (row["mode"] == "handoff" or callable(adapters.get(ident))))
-        row["paid"] = row.get("paid") is True
+        if type(row.get("paid")) is not bool:
+            row["available"] = False
+            row["unavailable_reason"] = "An explicit boolean paid declaration is required"
+            row["paid"] = None
         row["confirm_before_paid_calls"] = row["paid"]
         row["availability_scope"] = "Explicit session declaration and adapter presence, not a successful remote request"
         result.append(row)
@@ -424,7 +437,7 @@ def build_prompt(purpose, prompt, aspect, size, cutout_ready, look_profile, *, t
     result += "No text, no letters, no numbers, no logos, no trademarks, no watermark. All readable type will be composited separately. "
     result += "Aspect " + str(aspect) + "; pixels " + "x".join(map(str, _dimensions(size, aspect))) + "."
     return {"template": template, "prompt": result, "look_profile_sha256": profile["_runtime"]["sha256"],
-            "generation_permitted": not (subject_kind == "real" and subject_type in {"person", "event", "document"})}
+            "generation_permitted": subject_kind != "real"}
 
 
 def _procedural(request, profile, target):
@@ -576,6 +589,13 @@ class ImageSession:
         return path
 
     def _save_plan(self,plan):
+        done = [row for row in plan["images"] if row["status"] == "done"]
+        plan["completed_images"] = len(done)
+        plan["substitutions"] = [
+            {"id": row["id"], "provider": row["result"]["provider"],
+             "reasons": row["result"]["provenance"]["substitution_reasons"]}
+            for row in done if row["result"]["provenance"]["substitution_reasons"]
+        ]
         plan["updated_at"]=_now()
         plan["state_sha256"]=_digest({k:v for k,v in plan.items() if k!="state_sha256"})
         _json(self.plan_path,plan)
@@ -588,7 +608,43 @@ class ImageSession:
             raise ValueError("Resume with the same declared project use and generation setting")
         if plan.get("procedural_factory") is not None:
             self._verify_factory(plan["procedural_factory"])
+        self._verify_journal(plan)
         return plan
+
+    def _verify_journal(self, plan):
+        """Recover missing sidecars from completed rows, never overwrite edits."""
+        done = [r for r in plan["images"] if r["status"] == "done"]
+        if not done:
+            return
+        expected = {r["id"]: r["result"]["provenance"] for r in done}
+        missing = not _guard(self.provenance_path).exists()
+        if missing:
+            for row in done:
+                self._check_result(row["result"])
+            # Handoffs can finish out of planning order.
+            images = sorted(expected.values(), key=lambda r: r["registered_at"])
+            data = {"schema": PROVENANCE_SCHEMA, "images": images, "notice": NOTICE}
+        else:
+            data = _load(self.provenance_path)
+            if data.get("schema") != PROVENANCE_SCHEMA or not isinstance(data.get("images"), list):
+                raise ValueError("Image provenance has an invalid schema")
+            actual = {r["asset_id"]: r for r in data["images"]}
+            # A result can be journalled just before the process exits, ahead
+            # of its plan checkpoint. _stored verifies it when the row resumes.
+            if (len(actual) != len(data["images"])
+                    or not actual.keys() <= {r["id"] for r in plan["images"]}
+                    or any(actual.get(k) != v for k, v in expected.items())
+                    or any(r["id"] in actual and actual[r["id"]]["request_sha256"] != r["request"]["request_sha256"]
+                           for r in plan["images"])):
+                raise ValueError("Image provenance conflicts with the recorded plan")
+        credits = _guard(self.root / "CREDITS.md")
+        content = self._credit_bytes(data)
+        if credits.exists() and credits.read_bytes() != content:
+            raise ValueError("CREDITS.md conflicts with recorded image provenance")
+        if missing:
+            _json(self.provenance_path, data)
+        if not credits.exists():
+            _atomic(credits, content)
 
     def _verify_factory(self, expected=None):
         current=_factory_contract(self.procedural_factory)
@@ -652,7 +708,8 @@ class ImageSession:
 
     def confirm_paid_images(self,provider_id,*,expected_image_count,actor,confirmation):
         plan=self._plan();provider=next((p for p in self.capabilities["providers"] if p["id"]==provider_id and p["paid"]),None)
-        if provider is None or type(expected_image_count) is not int or expected_image_count!=plan["total_images"]:
+        if (provider is None or not provider["available"] or provider not in plan["capabilities"]["providers"]
+                or type(expected_image_count) is not int or expected_image_count != plan["total_images"]):
             raise ValueError("Confirm the named paid provider and the complete project's planned image count")
         plan["paid_confirmations"][provider_id]={"expected_image_count":expected_image_count,"actor":_text(actor,"confirming actor"),
             "confirmation":_text(confirmation,"actual user confirmation"),"recorded_at":_now(),"contract_sha256":plan["contract_sha256"],
@@ -664,6 +721,8 @@ class ImageSession:
                  look_chapter=None,pregrade_policy="error",pregrade_reason=None,procedural_recipe=None):
         if type(cutout_ready) is not bool or subject_type not in {"object","person","place","event","document","texture","logo"}:
             raise ValueError("Use a boolean cutout flag and a supported subject type")
+        if type(reuse_approved) is not bool:
+            raise ValueError("Generated-image reuse approval must be a boolean")
         if input_images and not reuse_approved: raise ValueError("Generated-image reuse requires explicit user approval")
         profile=_asset_profile(look_profile,look_chapter)
         built=build_prompt(purpose,prompt,aspect,size,cutout_ready,profile,template=template,subject_kind=subject_kind,subject_type=subject_type)
@@ -683,6 +742,8 @@ class ImageSession:
             if not isinstance(procedural_recipe,dict) or not procedural_recipe:
                 raise ValueError("A procedural recipe must be a nonempty JSON object")
             record["procedural_recipe"]=json.loads(_canonical(procedural_recipe))
+            if "geometry_constraint" in procedural_recipe:
+                _text(procedural_recipe["geometry_constraint"], "required authored geometry")
             record["procedural_factory"]=self._verify_factory()
         record["request_sha256"]=_digest(record);return record
 
@@ -690,6 +751,9 @@ class ImageSession:
         rows=[]
         for kind in provider_order(subject_kind=request["subject_kind"],generation_enabled=self.generation_enabled):
             if kind=="user" and supplied: rows.append({"id":"user","kind":"user","available":True,"mode":"provided","paid":False})
+            elif kind != "procedural" and request.get("procedural_recipe", {}).get("geometry_constraint") and request["subject_kind"] != "real":
+                # An exact registered diagram must come from its authored drawing.
+                continue
             elif kind=="web" and web: rows.append({"id":"provided_web","kind":"web","available":True,"mode":"provided","paid":False})
             elif kind not in {"host","connector","local_model"} or request["generation_permitted"]:
                 rows.extend(p for p in self.capabilities["providers"] if p["kind"]==kind and p["available"])
@@ -733,7 +797,17 @@ class ImageSession:
             im=ImageOps.exif_transpose(opened).convert("RGBA")
         original_size=list(im.size)
         source_is_cutout=im.getchannel("A").getextrema()[0] < 255
-        edits=["profile pregrade"]
+        edits=["profile pregrade", "collage"] if provider["kind"]=="web" else ["profile pregrade"]
+        if result.get("extract_neutral_key"):
+            if not request["cutout_ready"] or provider["kind"] not in {"host", "connector", "local_model"}:
+                raise ValueError("Neutral key extraction requires a generated cutout request")
+            from collage_cutouts import matte
+            coverage, report = matte(im, None, method="auto", key_tolerance=.065, key_softness=.04)
+            if coverage.getextrema() != (0, 255):
+                raise ValueError("Neutral key lacks clear foreground and transparent background")
+            im.putalpha(coverage)
+            source_is_cutout = True
+            edits.append("collage cutout using " + report["method_used"] + " before grade")
         preparation=None
         if profile.get("look_preset"):
             from compositor.collage_looks import pregrade_asset, stamp_pregrade, grade_identity, PRE_GRADE_MARKER
@@ -792,7 +866,11 @@ class ImageSession:
         data["images"].append(row);_json(self.provenance_path,data);self._credits(data)
         return {"status":"done","path":str(output),"provider":provider["id"],"prompt_used":row["prompt_used"],"provenance":row}
 
-    def _credits(self,data):
+    def _credits(self, data):
+        _atomic(self.root / "CREDITS.md", self._credit_bytes(data))
+
+    @staticmethod
+    def _credit_bytes(data):
         lines=["# Image credits and source disclosures","",NOTICE,""]
         for row in data["images"]:
             rights=row.get("rights",{});lic=rights.get("license",{})
@@ -804,7 +882,7 @@ class ImageSession:
             elif isinstance(lic,str):
                 lines.extend(["Permission: "+lic+". "+str(rights.get("attribution", "")), ""])
             if row["on_screen_label_required"]:lines.extend(["On-screen disclosure required: Illustrative reconstruction.",""])
-        _atomic(self.root/"CREDITS.md",("\n".join(lines)+"\n").encode())
+        return ("\n".join(lines) + "\n").encode()
 
     def request_image(self,purpose,prompt,aspect,size,cutout_ready,look_profile,out_path,*,asset_id=None,shot_id=None,template=None,
                       subject_kind="illustrative",subject_type="object",supplied=None,web=None,reuse_approved=False,input_images=None,
@@ -815,22 +893,30 @@ class ImageSession:
                               look_chapter=profile.get("_active_chapter"),pregrade_policy=pregrade_policy,pregrade_reason=pregrade_reason,procedural_recipe=procedural_recipe)
         stored=self._stored(request["asset_id"],request["request_sha256"])
         if stored:return stored
-        attempts=[];refused_providers=refused_providers or {}
-        if not request["generation_permitted"]:attempts.append({"provider":"generation","status":"generation_disallowed","reason":"Real people, events and genuine documents require cleared sources; illustrative fallback remains explicitly labelled."})
+        refused_providers = refused_providers or {}
+        attempts = [{"provider": ident, "status": "refused", "reason": _text(reason, "observed refusal")}
+                    for ident, reason in refused_providers.items()]
         for provider in self._candidate_order(request,supplied,web):
             ident,kind=provider["id"],provider["kind"]
             if ident in refused_providers:
-                attempts.append({"provider":ident,"status":"refused","reason":_text(refused_providers[ident],"observed refusal")});continue
+                continue
             if provider["paid"]:
                 plan=self._plan() if self.plan_path.exists() else None
                 confirmation=plan.get("paid_confirmations",{}).get(ident) if plan else None
-                if not confirmation or confirmation["contract_sha256"]!=plan["contract_sha256"]:
+                if confirmation:
+                    planned = next((r for r in plan["images"] if r["id"] == request["asset_id"]), None)
+                    if not planned or planned["request"] != request or planned["status"] != "planned":
+                        raise ValueError("This paid request is outside the approved image plan")
+                if (not confirmation or confirmation["contract_sha256"] != plan["contract_sha256"]
+                        or confirmation["expected_image_count"] != plan["total_images"]
+                        or provider not in plan["capabilities"]["providers"]):
                     attempts.append({"provider":ident,"status":"paid_confirmation_missing","reason":"No paid call made: present the complete image plan count and obtain the user's explicit confirmation first."});continue
             if provider["mode"]=="handoff":
                 pending={"schema":REQUEST_SCHEMA,"provider":provider,"request":request,"attempts":attempts,"created_at":_now(),
                          "instructions":"Use the already available host tool or licensed source search. Return an actual local result and exact request_sha256; no result means no completed image."}
                 _json(self.root/"handoffs"/(request["asset_id"]+".request.json"),pending)
-                return {"status":"awaiting_external_result","provider":ident,"path":None,"prompt_used":request["prompt_used"],"request":request,"attempts":attempts}
+                return {"status":"awaiting_external_result","provider":ident,"path":None,"prompt_used":request["prompt_used"],"request":request,"attempts":attempts,
+                        "handoff_sha256":_digest(pending)}
             try:
                 if kind=="user":
                     loaded=load_manifest(supplied["manifest"]);record,path=require_asset(loaded,supplied["asset_id"])
@@ -843,6 +929,9 @@ class ImageSession:
                 elif kind=="web" and provider["mode"]=="provided":
                     result={"path":web["path"],"rights":web["metadata"],"provider_name":"Licensed web source"}
                 elif kind=="procedural":
+                    if not request["generation_permitted"]:
+                        attempts.append({"provider": "generation", "status": "generation_disallowed",
+                                         "reason": "No cleared factual source was available. Disclose the procedural illustration on screen."})
                     target=self.root/"procedural"/(request["asset_id"]+"-"+request["request_sha256"][:12]+".png")
                     result=self._custom_procedural(request,profile,target) if "procedural_recipe" in request else _procedural(request,profile,target)
                 else:
@@ -873,8 +962,6 @@ class ImageSession:
             row.update(status=result["status"],result=result,attempts=result.get("attempts",result.get("provenance",{}).get("attempts",[])))
             plan["status"]="in_progress";self._save_plan(plan)
         plan["status"]="complete" if all(r["status"]=="done" for r in plan["images"]) else "awaiting_external_result"
-        plan["completed_images"]=sum(r["status"]=="done" for r in plan["images"])
-        plan["substitutions"]=[{"id":r["id"],"provider":r["result"]["provider"],"reasons":r["result"]["provenance"]["substitution_reasons"]} for r in plan["images"] if r["status"]=="done" and r["result"]["provenance"]["substitution_reasons"]]
         self._save_plan(plan);return plan
 
     def complete_handoff(self,asset_id,result,*,look_profile):
@@ -882,8 +969,16 @@ class ImageSession:
         if request.get("request_sha256") != _digest({k:v for k,v in request.items() if k!="request_sha256"}):
             raise ValueError("Pending request content changed")
         if self.plan_path.exists():
-            original=next(r for r in self._plan()["images"] if r["id"]==ident)
-            if original["request"]["request_sha256"]!=request["request_sha256"]:
+            plan = self._plan()
+            original = next((r for r in plan["images"] if r["id"] == ident), None)
+            if (not original or original["status"] != "awaiting_external_result"
+                    or original["request"] != request
+                    or original["result"]["provider"] != pending["provider"]["id"]
+                    or original["attempts"] != pending["attempts"]
+                    or ("handoff_sha256" in original["result"]
+                        and original["result"]["handoff_sha256"] != _digest(pending))
+                    or ("handoff_sha256" not in original["result"]
+                        and pending["provider"] not in plan["capabilities"]["providers"])):
                 raise ValueError("Handoff does not belong to the recorded image plan")
         if isinstance(result,(str,Path)):result=_load(result)
         if result.get("schema")!=RESULT_SCHEMA or result.get("request_sha256")!=request["request_sha256"]:
@@ -905,7 +1000,7 @@ class ImageSession:
             plan=self._plan();row=next(r for r in plan["images"] if r["id"]==ident)
             row.update(status="done",result=completed,attempts=completed["provenance"]["attempts"])
             plan["status"]="complete" if all(r["status"]=="done" for r in plan["images"]) else "in_progress"
-            plan["completed_images"]=sum(r["status"]=="done" for r in plan["images"]);self._save_plan(plan)
+            self._save_plan(plan)
         return completed
 
 
