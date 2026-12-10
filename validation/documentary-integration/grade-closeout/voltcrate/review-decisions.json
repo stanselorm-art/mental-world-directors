@@ -1,0 +1,161 @@
+{
+  "schema": "documentary-self-score/1",
+  "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+  "status": "reviewer_decisions_pending_validation",
+  "reviewer": "ChatGPT Voltcrate C2 supplemental reviewer 2026-12-10",
+  "completed_at": "2026-12-10T20:13:04.981677+00:00",
+  "packet": {
+    "path": "packet.json",
+    "sha256": "d50cd789f154a2f952f51294cc7a6ab0eb7b97b1f974b97c3c11f1915991db3d",
+    "size_bytes": 2113
+  },
+  "review_scope": {
+    "continuous_normal_speed_playback": false,
+    "listening": false,
+    "script_read": true,
+    "native_review_considered": true
+  },
+  "playback_session": {
+    "schema": "documentary-playback-session/1",
+    "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+    "duration_seconds": 60.166666666666664,
+    "normal_speed_visual_ranges": [],
+    "audible_ranges": [],
+    "scope": "Client-side playback telemetry; not proof of human attention.",
+    "movie_selected_and_hashed": false,
+    "browser_media_duration_seconds": null
+  },
+  "categories": [
+    {
+      "category": "Layering/depth",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "Selected stills were inspected. Whole-film viewing is outstanding.",
+      "limitation": "Selected frames cannot establish full playback quality.",
+      "corrective_action": "Check how the packet, form and envelope clear each other in the transfers at B24 and B25."
+    },
+    {
+      "category": "Camera",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "Selected stills were inspected. Whole-film viewing is outstanding.",
+      "limitation": "Selected frames cannot establish full playback quality.",
+      "corrective_action": "Check that the large changes of scale during the chapter transfers stay readable in motion."
+    },
+    {
+      "category": "Finishing",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "Selected stills were inspected. Whole-film viewing is outstanding.",
+      "limitation": "Selected frames cannot establish full playback quality.",
+      "corrective_action": "Check the dark stamp handle at S34 against its textured background and the clock face."
+    },
+    {
+      "category": "Typography",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "Selected stills were inspected. Whole-film viewing is outstanding.",
+      "limitation": "Selected frames cannot establish full playback quality.",
+      "corrective_action": "Check the smaller unit labels and determine whether the completion index can be mistaken for a shipment count."
+    },
+    {
+      "category": "Editing rhythm",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "Selected stills were inspected. Whole-film viewing is outstanding.",
+      "limitation": "Selected frames cannot establish full playback quality.",
+      "corrective_action": "Assess how the district and completion counters land against the words and whether their interim values distract."
+    },
+    {
+      "category": "Sound design",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "No listening judgment recorded.",
+      "limitation": "Meter readings cannot establish listening quality.",
+      "corrective_action": "Listen for speech intelligibility during the storm and transitions and judge the relative stem levels."
+    },
+    {
+      "category": "Voice",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "No listening judgment recorded.",
+      "limitation": "Meter readings cannot establish listening quality.",
+      "corrective_action": "Judge articulation, pacing, emphasis and the credibility of the synthetic performance by listening."
+    },
+    {
+      "category": "Writing",
+      "score": 4,
+      "review_status": "reviewed",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "script_read",
+      "evidence": [
+        {
+          "path": "packet.json",
+          "sha256": "d50cd789f154a2f952f51294cc7a6ab0eb7b97b1f974b97c3c11f1915991db3d",
+          "size_bytes": 2113
+        },
+        {
+          "path": "film.mp4",
+          "sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+          "size_bytes": 201065326
+        },
+        {
+          "path": "sources/script.txt",
+          "sha256": "235df2de318ade624f88f5fbe2b2cf1772dc11ebbb34f1514b315f6cc9dbf42c",
+          "size_bytes": 1071
+        },
+        {
+          "path": "sources/research.md",
+          "sha256": "5f913bf38d458fa53b888ff5d90a87fbe52e35745222636dc8ce77b6fd8e61f9",
+          "size_bytes": 2706
+        },
+        {
+          "path": "sources/native-index.json",
+          "sha256": "961586253374fbac669503f761a1b1ca33021f19faea2129cd91f9df93d3609e",
+          "size_bytes": 630657
+        },
+        {
+          "path": "evidence/new-native/native-review.json",
+          "sha256": "ef4216f194a1192ee8b26521bab2d18a7d5e55a8a8af3678297cfd414a623b1d",
+          "size_bytes": 85706
+        }
+      ],
+      "observation": "The promise of next-day delivery creates an immediate question about the company’s survival. The early check of parcels against a shelf sets up the later failure to compare records. A bridge closure reveals why late orders still counted as successes. Publishing delays and paying refunds answer that problem. The source record explicitly identifies the fictional dates, locations, counts and illustrative index.",
+      "limitation": "The text moves directly from a late-delivery blind spot to a second route. One customer-level consequence or one actual example of the two records disagreeing would make the cost more concrete. Writing only.",
+      "corrective_action": "In a later script revision, follow a single late parcel from a completion mark to a refund claim and maintain the fiction disclosure."
+    },
+    {
+      "category": "Brand fit",
+      "score": null,
+      "review_status": "unverified",
+      "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+      "inspection_scope": "unverified",
+      "evidence": [],
+      "observation": "Selected stills were inspected. Whole-film viewing is outstanding.",
+      "limitation": "Selected frames cannot establish full playback quality.",
+      "corrective_action": "Compare the complete picture and sound with the profile and board, including the title and closing emblem."
+    }
+  ],
+  "notice": "Hashes, playback records and declared scores do not independently prove human attention or artistic quality. Only an actual reviewer may record perceptual observations. Execution permission is not review approval."
+}

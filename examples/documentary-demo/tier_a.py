@@ -16,7 +16,7 @@ import subprocess
 import sys
 import tempfile
 
-from PIL import Image
+from PIL import Image, ImageFilter
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -30,16 +30,77 @@ from media_tools import tool_command
 SCHEMA = "documentary-local-3d-plates/1"
 PLATE_SIZE = (1200, 550)
 MOTIFS = ("dispatch_depot", "bridge_crossing", "reconciliation_desk")
-SHOT_PLATES = {
-    "S01": "dispatch_depot", "S15": "dispatch_depot",
-    "S18": "dispatch_depot", "S45": "dispatch_depot",
-    "S28": "bridge_crossing", "S29": "bridge_crossing",
-    "S30": "bridge_crossing", "S31": "bridge_crossing",
-    "S38": "bridge_crossing", "S42": "bridge_crossing",
-    "S12": "reconciliation_desk", "S17": "reconciliation_desk",
-    "S27": "reconciliation_desk", "S35": "reconciliation_desk",
-    "S36": "reconciliation_desk", "S47": "reconciliation_desk",
+# Neutral camera coordinates in the negative space of each authored tableau.
+# A depot can establish a rider's origin, and the bridge can foreshadow its
+# failure. Never draw another bridge over the actual crossing or a second
+# record over a ledger. A held shot keeps its same position and depth.
+ENVIRONMENTS = {
+    # Shot, physical context, neutral screen centre x/y, projected width.
+    "S02": ("dispatch_depot", 310, 824, 460),
+    "S08": ("dispatch_depot", 1440, 231, 710),
+    "S10": ("reconciliation_desk", 1260, 250, 660),
+    "S11": ("dispatch_depot", 529, 343, 735),
+    "S16": ("dispatch_depot", 1460, 530, 636),
+    "S18": ("dispatch_depot", 1220, 915, 440),
+    "S22": ("reconciliation_desk", 1500, 210, 591),
+    "S25": ("reconciliation_desk", 1580, 205, 410),
+    "S27": ("bridge_crossing", 1150, 177, 455),
+    "S33": ("bridge_crossing", 1600, 173, 440),
+    "S34": ("reconciliation_desk", 385, 220, 450),
+    "S39": ("bridge_crossing", 327, 545, 441),
+    "S40": ("bridge_crossing", 503, 303, 631),
+    "S43": ("bridge_crossing", 1252, 220, 536),
+    "S44": ("reconciliation_desk", 1212, 220, 550),
+    "S46": ("dispatch_depot", 616, 307, 751),
 }
+SHOT_PLATES = {sid: spec[0] for sid, spec in ENVIRONMENTS.items()}
+
+
+def stage_plate(shot_id, profile, relative_path):
+    """Lift screen-space staging onto the plane behind both moving props."""
+    _, cx, cy, width = ENVIRONMENTS[shot_id]
+    focal, depth = 1200, 1800
+    factor = focal / (focal + depth)
+    return {"id": "local-3d-environment", "role": "background", "kind": "image",
+            "size": list(PLATE_SIZE), "path": relative_path, "opacity": 1.,
+            "easing": profile["motion"]["easing"], "z": depth,
+            "x": 960 + (cx - 960) / factor, "y": 540 + (cy - 540) / factor,
+            "scale": width / PLATE_SIZE[0] / factor}
+
+
+def distance_print(plate, profile):
+    """Recede lit faces into the brand atmosphere while preserving occlusion."""
+    # Changing only layer opacity would let a second drawing of the subject
+    # leak through the solid surfaces. Keep transparent edges and shadows.
+    if plate.mode != "RGBA":
+        raise ValueError("Distance treatment requires the original plate alpha")
+    background = Image.new("RGB", plate.size, profile["palette"]["base"])
+    retained = .5 + .5 * profile["component_skin"]["shadow_opacity"]
+    rgb = Image.blend(background, plate.convert("RGB"), retained)
+    rgb.putalpha(plate.getchannel("A"))
+    return rgb
+
+
+def stamp_underprint(shot, profile, asset_root):
+    """Follow the moving rubber stamp with a thin paper edge on dark stock."""
+    index = next(i for i, row in enumerate(shot["layers"]) if row["id"] == "hero")
+    hero = shot["layers"][index]
+    source = guard(asset_root / hero["path"])
+    if not source.resolve().is_relative_to(asset_root):
+        raise ValueError("Stamp source must belong to the demo artwork")
+    target = guard(asset_root / "plates-3d" / (shot["id"] + "-stamp-edge.png"))
+    with Image.open(source) as image:
+        edge = Image.new("RGBA", image.size, profile["palette"]["paper"])
+        edge.putalpha(image.getchannel("A").filter(ImageFilter.MaxFilter(9)))
+        edge.save(target)
+    # Equal depth retains exact parallax. The compositor uses stable depth
+    # order, so the stamp covers the underprint except for its outside edge.
+    layer = deepcopy(hero)
+    layer.pop("effects", None)
+    layer.update(id="stamp-paper-edge", path=target.relative_to(asset_root).as_posix())
+    shot["layers"].insert(index, layer)
+    return {"shot_id": shot["id"], "path": layer["path"], "sha256": digest(target),
+            "source_sha256": digest(source)}
 
 
 def digest(path):
@@ -236,22 +297,32 @@ def add_environment_plates(scene, records, profile_path, asset_root, *, blender,
             validate_plate(directory, row, result["inputs"])
     rows = {row["motif"]: row for row in result["plates"]}
     augmented, directions = deepcopy(scene), deepcopy(records)
-    factor = 1200 / (1200 + 1800)
-    placement = {"x": 960, "y": 540 + (760 - 540) / factor, "z": 1800, "scale": 1 / factor}
-    attached = []
+    if len(result["plates"]) != len(MOTIFS) or set(rows) != set(MOTIFS):
+        raise ValueError("Missing or repeated local 3D motif")
+    prints = {}
+    for motif, row in rows.items():
+        target = guard(directory / (motif + "-distance.png"))
+        with Image.open(directory / row["path"]) as plate:
+            image = distance_print(plate, profile)
+            image.save(target)
+        prints[motif] = {"path": str(target.relative_to(asset_root).as_posix()),
+                         "sha256": digest(target), "source_sha256": row["sha256"]}
+    attached, edges = [], []
     for shot, record in zip(augmented["shots"], directions):
         motif = SHOT_PLATES.get(shot["id"])
         if motif is None:
             continue
-        layer = {"id": "local-3d-environment", "role": "background", "kind": "image",
-                 "size": list(PLATE_SIZE), "path": "plates-3d/" + rows[motif]["path"],
-                 "opacity": min(.4, .24 + profile["textures"]["strength"]),
-                 "easing": profile["motion"]["easing"], **placement}
+        layer = stage_plate(shot["id"], profile, prints[motif]["path"])
         shot["layers"].insert(0, layer)
+        if record.get("hero") == "stamp":
+            edges.append(stamp_underprint(shot, profile, asset_root))
+            record["layers"]["midground"] += " with a brand-paper edge"
         record["layers"]["background"] += "; distant original local 3D " + motif.replace("_", " ")
-        record["composition"] += "; low background 3D context behind unchanged native art"
+        _, cx, cy, width = ENVIRONMENTS[shot["id"]]
+        record["composition"] += f"; distant 3D context at {cx},{cy}, width {width}"
         attached.append({"shot_id": shot["id"], "motif": motif, "layer": deepcopy(layer)})
-    result = {**result, "attached_shots": attached, "native_props_replaced": 0,
+    result = {**result, "distance_plates": prints, "stamp_edges": edges,
+              "attached_shots": attached, "native_props_replaced": 0,
               "copy_and_clock": "All original layers, camera curves, transition windows and copy/reading holds are unchanged."}
     save(directory / "plates.json", result)
     save(asset_root / "scene.json", augmented)

@@ -1,0 +1,36 @@
+{
+  "brand": "northvale",
+  "scope": "Automated offline Chromium replay of the unmodified page. Headless output. No human review, listening or creative scores. Audible ranges record the page volume setting only.",
+  "review_html_sha256": "2dd93c9b1867587f83bf9077a2ca4645986c4fa9b7128f92c82084a17558f0b3",
+  "browser_version": "153.0.8010.0",
+  "start_utc": "2026-12-10T20:15:07.728873+00:00",
+  "elapsed_seconds": 60.549,
+  "media": {
+    "duration": 60.166667,
+    "rate": 1,
+    "clock": 60.166667,
+    "frames": 1444,
+    "dropped": 28
+  },
+  "page_counter": "Normal-speed visual coverage: 100.0%. Audible coverage: 100.0%.",
+  "session": {
+    "schema": "documentary-playback-session/1",
+    "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+    "duration_seconds": 60.166666666666664,
+    "normal_speed_visual_ranges": [
+      [
+        0,
+        60.166666666666664
+      ]
+    ],
+    "audible_ranges": [
+      [
+        0,
+        60.166666666666664
+      ]
+    ],
+    "scope": "Client-side playback telemetry; not proof of human attention.",
+    "movie_selected_and_hashed": true,
+    "browser_media_duration_seconds": 60.166667
+  }
+}
