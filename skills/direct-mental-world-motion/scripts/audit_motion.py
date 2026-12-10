@@ -1,4 +1,7 @@
 #!/usr/bin/env python3
+# Adapted from 99phx/documentary-collage-motion at c2c32f4 (MIT, Paul Dantas)
+# skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md
+# skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md
 """Measure the actual encoded picture without deciding artistic acceptance.
 
 Cut/difference/scanline/progression concepts adapt scripts/audit_motion.py from

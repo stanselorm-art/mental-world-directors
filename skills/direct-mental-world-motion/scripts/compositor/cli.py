@@ -1,3 +1,6 @@
+# Adapted from 99phx/documentary-collage-motion at c2c32f4 (MIT, Paul Dantas)
+# skills/documentary-collage-motion/references/01-motion-and-easing.md
+# skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md
 """Local atomic frame rendering, content-addressed resume and verified delivery."""
 # Cadence/finishing manifests expose actual local evaluation of recipes from
 # 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,

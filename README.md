@@ -182,6 +182,14 @@ Both creator versions use the same original props, script, voice and editorial w
 
 See [SOURCE_NOTES.md](SOURCE_NOTES.md) for pinned upstream revisions, retained licence notices, adoption boundaries, reference-only sources and entries explicitly not used.
 
+### Documentary collage at 30 fps
+
+The [collage edition](examples/documentary-demo/COLLAGE.md) keeps the
+measured script and 50 shots. Each creator can render with registered
+procedural drawings alone or with a mixed image plan. Run the checkerboard
+and preflight checks before encoding. Keep the native review separate
+from contact-sheet screening and audio measurements.
+
 ### Previous two-brand renders at 24 fps
 
 The [C2 production record](examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md) covers the earlier 24 fps films from revision `8f2b674`. Each film has 50 shots and 1,444 native 1920 × 1080 frames over 60.1667 seconds. The two branches of the collage demo have independent render and review records.

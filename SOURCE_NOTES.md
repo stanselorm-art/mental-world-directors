@@ -139,6 +139,19 @@ No network sound search, online speech synthesis or SciPy dependency is introduc
 
 Only this inspected source revision is used for the collage integration. The historical Documentary Grade source adoptions and their preserved notices remain recorded below; this addition does not replace their licensing or claim a new audit of different upstream revisions.
 
+Sections 9–11 use the directing rules and playbook to reconcile the two
+production paths, define local clip timing and arrange a separate reviewer
+inventory. The Aster Relay demo applies the motion, transition, typography
+and physical seam references through the local scene compiler. The exact
+source-to-destination mapping is in the pinned manifest above. The
+demonstration script, procedural artwork, local illustration handoffs,
+FFmpeg verification and evidence packaging are project-specific work.
+The mixed demonstration uses a photograph by Роман Рябенко from
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_pile_of_Ukrainian_currency_coins.jpg)
+under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+It was fitted, graded and collaged as a refund illustration. Each render
+records its own rights evidence and credits.
+
 ## Package scope
 
 This repository publishes the Mental World Motion Director and Mental World Flyer Director skill packages. It includes their instructions, supporting references, brand catalogues, helper scripts, tests, agent metadata and SVG icons.

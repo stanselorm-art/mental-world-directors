@@ -1,3 +1,8 @@
+# Adapted from 99phx/documentary-collage-motion at c2c32f4 (MIT, Paul Dantas)
+# skills/documentary-collage-motion/references/01-motion-and-easing.md
+# skills/documentary-collage-motion/references/02-colors-and-looks.md
+# skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md
+# skills/documentary-collage-motion/scripts/style_grade.py
 """Reusable information planes, authored from exact local fonts and supplied data.
 
 Select ``component``. Animation windows use global, half-open frame numbers.

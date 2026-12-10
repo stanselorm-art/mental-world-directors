@@ -1,3 +1,6 @@
+# Adapted from 99phx/documentary-collage-motion at c2c32f4 (MIT, Paul Dantas)
+# skills/documentary-collage-motion/references/02-colors-and-looks.md
+# skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md
 """Exact delivery-frame holds applied to already finished smooth source frames.
 
 The integer output grid, duration and audio never change. The renderer may

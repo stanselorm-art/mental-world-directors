@@ -58,7 +58,9 @@ def handoff_state(pose, frame, fps):
     return state
 
 
-def build_demo_plan(audio, *, bpm, ffmpeg=None, ffprobe=None):
+def build_demo_plan(audio, *, bpm, fps=FPS, ffmpeg=None, ffprobe=None):
+    if fps not in (24, 30):
+        raise ValueError("This measured demo supports 24 or 30 master frames per second")
     if bpm not in (100, 140):
         raise ValueError("The supplied demo kits declare 100 or 140 BPM; use a newly authored plan for another kit")
     script_bytes = (HERE / "script.txt").read_bytes()
@@ -83,21 +85,21 @@ def build_demo_plan(audio, *, bpm, ffmpeg=None, ffprobe=None):
             raise ValueError("Word cues differ from the actual utterance's saved segment boundaries")
         if normalized(word.get("text", word.get("normalized_text"))) != normalized(token) or not previous <= first < last <= duration:
             raise ValueError(f"Invalid word interval or script match at word {index}")
-        a, b = timing.half_up(first * FPS), timing.half_up(last * FPS)
+        a, b = timing.half_up(first * fps), timing.half_up(last * fps)
         words.append({"index": index, "text": token, "normalized_text": normalized(token),
                       "start": float(first), "end": float(last), "start_frame": a, "end_frame": b,
                       "renderable_interval": b > a, "timing_basis": "synthetic_timing",
                       "first_syllable_stress": original["first_syllable_stress"]})
         previous = last
-    bounds = [0] + [words[index]["start_frame"] for index in CUT_WORDS[1:]] + [timing.ceil_frames(duration * FPS)]
+    bounds = [0] + [words[index]["start_frame"] for index in CUT_WORDS[1:]] + [timing.ceil_frames(duration * fps)]
     segments = []
     for index, first in enumerate(CUT_WORDS):
         last = CUT_WORDS[index + 1] if index + 1 < len(CUT_WORDS) else len(tokens)
-        segments.append({"text": " ".join(tokens[first:last]), "start_seconds": str(Fraction(bounds[index], FPS)),
-                         "end_seconds": str(duration if index == 49 else Fraction(bounds[index + 1], FPS)),
+        segments.append({"text": " ".join(tokens[first:last]), "start_seconds": str(Fraction(bounds[index], fps)),
+                         "end_seconds": str(duration if index == 49 else Fraction(bounds[index + 1], fps)),
                          "importance": 1, "timing_basis": "authored_visual_window"})
-    raw = timing.build_plan(narration, fps_value=str(FPS), segments=segments, bpm_value=bpm)
-    if raw["equation"]["chosen_shots"] != 50 or raw["timing"]["frame_count"] != 1444:
+    raw = timing.build_plan(narration, fps_value=str(fps), segments=segments, bpm_value=bpm)
+    if raw["equation"]["chosen_shots"] != 50 or raw["timing"]["frame_count"] != {24: 1444, 30: 1804}[fps]:
         raise ValueError("The unchanged formula or measured picture budget differs; no override is applied")
     shots = []
     for index, first in enumerate(CUT_WORDS):
@@ -111,7 +113,7 @@ def build_demo_plan(audio, *, bpm, ffmpeg=None, ffprobe=None):
                       "unit": f"proposition-{index + 1:02d}", "headline": headline, "component": component,
                       "window_basis": "authored_visual_window", "timing_scaffold_id": helper["id"],
                       "cut_word": words[first], "meaning": meaning})
-    plan = {"schema": "documentary-demo-plan/1", "fps": str(FPS), "bpm": bpm,
+    plan = {"schema": "documentary-demo-plan/1", "fps": str(fps), "bpm": bpm,
             "width": 1920, "height": 1080, "seed": 61027, "total_frames": bounds[-1],
             "voice_path": str(Path(audio["voice_path"]).resolve()), "narration": narration,
             "formula": deepcopy(raw["equation"]), "shot_count": len(shots),
