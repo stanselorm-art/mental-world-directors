@@ -128,9 +128,29 @@ is OFL 1.1 and no Debian packaging code is included. The existing Lato Bold
 2.015 OFL file and notice are reused. The original catalogue remains separate;
 no new fallback is inserted into default legacy selection.
 
+Section 8 draws on `scripts/synth_foley.py`, `references/05-typography-and-modules.md`
+and `references/09-v2-physical-craft-and-seams.md`. The local sound kit implements
+seeded NumPy synthesis, transient envelopes, event-to-frame mapping and
+sample placement. The demo resolves contacts against the project clock and
+posterized updates. The existing brand sound identity supplies the BPM.
+No network sound search, online speech synthesis or SciPy dependency is introduced.
+
 `scripts/archive_fetcher.py` is excluded: an archive URL or collection label cannot establish individual public-domain rights, and its retrieval assumptions do not meet this project's evidence requirements. `scripts/setup_env.sh` is excluded: no installer, account provisioning, model acquisition or new production dependency is adopted. Source references to hosted video/voice/music services, fixed palettes, fixed BPM, creator imitation, automatic vertical framing and beat-derived shot counts are also excluded. The existing style modes, approved shot formula, three layers, six transition meanings, brand profile and review gates retain precedence.
 
 Only this inspected source revision is used for the collage integration. The historical Documentary Grade source adoptions and their preserved notices remain recorded below; this addition does not replace their licensing or claim a new audit of different upstream revisions.
+
+Sections 9–11 use the directing rules and playbook to reconcile the two
+production paths, define local clip timing and arrange a separate reviewer
+inventory. The Aster Relay demo applies the motion, transition, typography
+and physical seam references through the local scene compiler. The exact
+source-to-destination mapping is in the pinned manifest above. The
+demonstration script, procedural artwork, local illustration handoffs,
+FFmpeg verification and evidence packaging are project-specific work.
+The mixed demonstration uses a photograph by Роман Рябенко from
+[Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A_pile_of_Ukrainian_currency_coins.jpg)
+under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/).
+It was fitted, graded and collaged as a refund illustration. Each render
+records its own rights evidence and credits.
 
 ## Package scope
 

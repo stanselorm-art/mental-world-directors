@@ -34,7 +34,8 @@ from make_documentary_score import synthesize_score
 from media_tools import resolve_tool, tool_command
 from mix_audio import mix_audio, wav_stats
 from plan_timing import equation_values, half_up, measure_audio, parse_fps
-from sfx_kit import DEFAULT_PLACEMENTS, render_events, _wav
+from sfx_kit import PLACEMENTS, collage_events, render_events, sound_identity, _wav
+from compositor.cadence import Cadence
 from sound_profile import colour_layers
 
 
@@ -139,12 +140,15 @@ def _decode(binary, source, rate, codec):
     return result.stdout, command
 
 
-def prepare_voice(outputdir, *, ffmpeg=None, ffprobe=None):
+def prepare_voice(outputdir, *, fps=24, ffmpeg=None, ffprobe=None):
     """Return exact unpadded PCM24 voice, original word cues and measured timing.
 
     outputdir may be new or empty; all files are preserved on a later failure.
     No synthesizer, model, service or network operation is used by this route.
     """
+    fps = parse_fps(fps)
+    if fps not in {24, 30}:
+        raise ValueError("Demo narration uses a 24 or 30 fps delivery clock")
     data, inputs = load_voice_bundle()
     binary = resolve_tool("ffmpeg", ffmpeg, required=True)
     source = DEMO / "assets" / "voice" / "narration.flac"
@@ -177,17 +181,17 @@ def prepare_voice(outputdir, *, ffmpeg=None, ffprobe=None):
     words, conflicts = [], []
     for item in data["words"]:
         word = {**item, "start_seconds": item["start"], "end_seconds": item["end"],
-                "start_frame": half_up(Fraction(str(item["start"])) * 24),
-                "end_frame": half_up(Fraction(str(item["end"])) * 24)}
+                "start_frame": half_up(Fraction(str(item["start"])) * fps),
+                "end_frame": half_up(Fraction(str(item["end"])) * fps)}
         if word["end_frame"] <= word["start_frame"]:
             conflicts.append({"index": word["index"], "text": word["text"], "reason": "No positive full-frame interval; do not invent an extended word timestamp"})
         words.append(word)
     timing = {"schema": "documentary-demo-word-cues/1", "timing_basis": "synthetic_timing", "method": data["timing_method"],
-              "fps": "24", "words": words, "frame_conflicts": conflicts, "script": data["script"],
+              "fps": str(fps), "words": words, "frame_conflicts": conflicts, "script": data["script"],
               "script_sha256": data["script_sha256"], "voice_sha256": narration["sha256"],
               "duration_seconds": narration["duration_seconds"], "source_timing_sha256": BUNDLE_TIMING_SHA256,
               "limitations": data["limits"] + ["First-syllable stress is an engine linguistic flag, not a listening assessment."],
-              "rounding": "Actual source seconds multiplied by 24, half up; subframe conflicts remain explicit"}
+              "rounding": f"Actual source seconds multiplied by {fps}, half up. Subframe conflicts remain explicit"}
     timing_path = root / "word-cues.json"
     _json(timing_path, timing)
     report = {"schema": "documentary-demo-voice-source/1", "status": "decoded_measured", "voice_path": str(voice),
@@ -207,8 +211,8 @@ def _check_plan(plan, profile, ffmpeg=None, ffprobe=None):
     if not isinstance(plan, dict):
         raise ValueError("Demo sound requires an authored plan object")
     frames, fps = plan.get("total_frames"), parse_fps(plan.get("fps", 24))
-    if type(frames) is not int or fps != 24 or frames != math.ceil(VOICE_DURATION * fps):
-        raise ValueError("Demo sound must preserve the exact 1444-frame, 24 fps voice-derived timeline")
+    if type(frames) is not int or fps not in {24, 30} or frames != math.ceil(VOICE_DURATION * fps):
+        raise ValueError("Demo sound must preserve the exact 24 or 30 fps voice-derived timeline")
     voice = _local(plan.get("voice_path", plan.get("narration", {}).get("path")))
     source_report = voice.parent / "source-report.json"
     prepared = json.loads(source_report.read_text(encoding="utf-8"))
@@ -290,9 +294,9 @@ def camera_activity(shot, profile):
             "includes_internal_keyframes": True, "sample_count": len(times)}
 
 
-def make_events(plan, profile):
+def make_events(plan, profile, *, cadence=None):
     """Map authored camera, graphic, boundary and actually timed headline moves."""
-    if "_runtime" not in profile:
+    if not isinstance(profile, dict) or "_runtime" not in profile:
         profile = load_profile(profile)
     fps = parse_fps(plan["fps"])
     records, coverage = [], {"camera": [], "hero": [], "graphic": [], "transition": [], "word_type": []}
@@ -340,9 +344,9 @@ def make_events(plan, profile):
         coverage["hero"].append(hero_id)
         component = shot.get("component")
         visual_type = "type.pop" if component == "type" else "graphic." + str(component)
-        if visual_type not in DEFAULT_PLACEMENTS:
+        if visual_type not in PLACEMENTS:
             raise ValueError(f"No documented local SFX placement for component: {component}")
-        defaults = DEFAULT_PLACEMENTS[visual_type]
+        defaults = PLACEMENTS[visual_type]
         graphic_id = f"graphic-{identifier}"
         reveal_end = information.get("end_frame") if information else None
         is_carried = information is not None and type(reveal_end) is int and reveal_end <= first
@@ -385,9 +389,9 @@ def make_events(plan, profile):
             before = plan["shots"][index - 1]
             transition = transitions.get(identifier, {"type": preference, "cut_frame": first})
             kind = "transition." + transition["type"]
-            if kind not in DEFAULT_PLACEMENTS or transition.get("cut_frame", first) != first:
+            if kind not in PLACEMENTS or transition.get("cut_frame", first) != first:
                 raise ValueError("Transition sound must follow the actual authored adjacent boundary")
-            defaults = DEFAULT_PLACEMENTS[kind]
+            defaults = PLACEMENTS[kind]
             key = f"transition-{before['id']}-{identifier}"
             if scene:
                 a, b = transition.get("start_frame"), transition.get("end_frame")
@@ -400,6 +404,26 @@ def make_events(plan, profile):
                             "cue_frame": first, "offset_frames": 0, "duration": effect_length,
                             "gain_db": defaults["gain_db"] - 3, "purpose": "Motivated adjacent-shot transition at its exact global boundary"})
             coverage["transition"].append(key)
+    motion = plan.get("motion_events", [])
+    if motion:
+        if cadence is None:
+            cadence = Cadence.from_scene(scene or plan, profile)
+        rows = collage_events(motion, fps, plan["total_frames"], cadence)
+        # Replace the single fallback click at a reveal with the actual
+        # sequence of authored steps. Unrelated hero and camera cues survive.
+        actions = {(event.get("shot_id"), event.get("component")) for event in motion}
+        superseded = set()
+        for i, shot in enumerate(plan["shots"]):
+            sid = shot["id"]
+            if (sid, shot["component"]) in actions:
+                superseded.add(f"graphic-{sid}")
+            if i and (sid, "transition") in actions:
+                superseded.add(f"transition-{plan['shots'][i - 1]['id']}-{sid}")
+        records = [row for row in records if row["id"] not in superseded]
+        for name in ("graphic", "transition"):
+            coverage[name] = [key for key in coverage[name] if key not in superseded]
+        coverage["foley"] = [row["id"] for row in rows]
+        records.extend(rows)
     extras = plan.get("sfx_events", [])
     if isinstance(extras, dict):
         if extras.get("schema") != "mental-world-sfx-events/1" or extras.get("total_frames") != plan["total_frames"] or parse_fps(extras.get("fps")) != fps:
@@ -465,7 +489,7 @@ def _ambience(profile, count, cue_ambience, *, seed=73161):
                     "envelope_fade_samples": fade, "listening_review": "not_performed"}
 
 
-def build_sound(plan, profile_path, outputdir, *, ffmpeg=None, ffprobe=None):
+def build_sound(plan, profile_path, outputdir, *, ffmpeg=None, ffprobe=None, cadence=None):
     """Produce original profile score, CC0/procedural cues, four stems and master."""
     profile = load_profile(_local(profile_path))
     plan, voice, inputs, prepared = _check_plan(plan, profile, ffmpeg, ffprobe)
@@ -474,14 +498,18 @@ def build_sound(plan, profile_path, outputdir, *, ffmpeg=None, ffprobe=None):
     if count.denominator != 1 or count < VOICE_SAMPLES:
         raise ValueError("Picture sound must have an exact 48 kHz endpoint covering all unpadded narration")
     count = int(count)
-    document, coverage = make_events(plan, profile)
-    chapter_frames = plan.get("chapter_frames", [227, 803, 1139])
+    document, coverage = make_events(plan, profile, cadence=cadence)
+
+    def from_24(frame):
+        return half_up(frame * fps / 24)
+
+    chapter_frames = plan.get("chapter_frames", [from_24(f) for f in (227, 803, 1139)])
     if not isinstance(chapter_frames, list) or len(chapter_frames) != 3 or chapter_frames != sorted(set(chapter_frames)) or any(type(frame) is not int or not 0 < frame < plan["total_frames"] for frame in chapter_frames):
         raise ValueError("This authored story needs its three ordered chapter starts")
     chapters = plan.get("music_chapters", [{"id": "cold_open", "start_frame": 0, "energy": .48},
                *[{"id": name, "start_frame": frame, "energy": energy} for name, frame, energy in zip(
                    ("origin", "crisis", "consequences"), chapter_frames, (.58, .9, .55))],
-               {"id": "reflection", "start_frame": plan.get("end_card_frame", 1407), "energy": .25}])
+               {"id": "reflection", "start_frame": plan.get("end_card_frame", from_24(1407)), "energy": .25}])
     drops = plan.get("music_drops", [[max(0, frame - 6), frame + 1] for frame in chapter_frames])
     root = _fresh_directory(outputdir)
     score_dir, cue_dir = root / "score", root / "cues"
@@ -489,7 +517,7 @@ def build_sound(plan, profile_path, outputdir, *, ffmpeg=None, ffprobe=None):
     event_path = root / "sfx-events.json"
     _json(event_path, document)
     music, score = synthesize_score(profile, total_frames=plan["total_frames"], fps=plan["fps"], chapters=chapters,
-                                    sting_frame=plan.get("title_frame", 177), drop_frames=drops, seed=73703)
+                                    sting_frame=plan.get("title_frame", from_24(177)), drop_frames=drops, seed=73703)
     music_path = score_dir / "music-original.wav"
     _wav(music_path, music)
     del music
@@ -516,7 +544,7 @@ def build_sound(plan, profile_path, outputdir, *, ffmpeg=None, ffprobe=None):
                       sub=cue_dir / "sub.wav", voice_prepared=False, ffmpeg=ffmpeg, ffprobe=ffprobe, look_profile=profile_path)
     _unchanged(inputs)
     report = {"schema": "documentary-demo-sound/1", "status": "technical_checks_passed_review_required",
-              "profile_sha256": profile["_runtime"]["sha256"], "sound_identity": profile["sound"],
+              "profile_sha256": profile["_runtime"]["sha256"], "sound_identity": sound_identity(profile),
               "sample_rate": RATE, "sample_count": count, "total_frames": plan["total_frames"], "fps": plan["fps"],
               "bpm": profile["sound"]["bpm"], "voice_path": str(voice), "master_path": str(root / "mix/mix_master.wav"),
               "aac_path": str(root / "mix/mix_aac_320k.m4a"),

@@ -134,11 +134,20 @@ Deliver display-ready sRGB PNG plates and document their alpha convention. Keep 
 
 ## 5. Composite supported plates
 
-The existing Python renderer imports a **single local RGBA image** with `kind: "image"` and `path`; it does not currently consume image sequences, animated video or filename patterns. See [compositor.md](compositor.md) for the actual schema and CLI.
+An image layer uses exactly one local source. Set `path` for a still.
+For moving RGBA artwork use `image_sequence` with the generated local
+`manifest` and an integer `start_frame`. Choose an explicit outside policy
+for handles. A directory, filename pattern or movie path alone cannot define
+the source clock. The native reader verifies every PNG against the manifest
+and rechecks the selected bytes on decode. Keep the declared pregrade
+state with the source. Do not grade a prepared asset twice.
 
 For a supported static handoff, export the desired settled graphic state to a PNG, retain the exact state/time and import it as a separate plane. Author its entrance, camera parallax, settlement and exit with compositor transforms. Split a title, highlight, document and shadow into independent plates when they must move independently. A screenshot of the entire composition is not a substitute for the required depth layers.
 
-For counters, progressive routes, word highlights and charts that animate internally, prefer the native Python components in Section 6. Do not replace internal animation with a single frozen snapshot while claiming equivalent motion. A PNG sequence is usable as an animated layer only after an actual sequence adapter has been implemented and tested for exact frames, alpha, hashes, handles and fractional-time sampling. The presence of a sequence directory alone does not establish that support.
+For counters, progressive routes, word highlights and charts that animate internally, prefer the native Python components in Section 6. Do not replace internal animation with a single frozen snapshot while claiming equivalent motion. The sequence adapter reads source pixels on integer master frames while
+plane transforms and the camera keep their subframe sampling. Check alpha,
+nonzero offsets, handle coverage and the last usable frame in the actual
+composite. See [the sequence tests](../tests/test_image_sequence.py).
 
 If a complete local Tier A renderer composes animated plates directly, preserve the same ledger, look-profile hash and all review gates. Report its real capabilities and actual export. The mandatory Python alternative must remain independently runnable without that renderer.
 
@@ -187,3 +196,41 @@ Original-wording adaptation of the local framework concepts inspected at [heygen
 - [Data-chart concept](https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/registry/blocks/data-chart/data-chart.html) and [caption guidance](https://github.com/heygen-com/hyperframes/blob/c328763ae0f2a1eac694273d1e92cd7d3062bbe6/skills/hyperframes/references/captions.md): data/reveal separation and word/group timing.
 
 The upstream framework and local CLI declare Apache-2.0, copyright 2026 HeyGen, Inc. The exact text is retained in [third_party/licenses/HeyGen-hyperframes-LICENSE.txt](../../../third_party/licenses/HeyGen-hyperframes-LICENSE.txt). No upstream executable code, catalogue assets or runtime package is copied by this guide. No root NOTICE file exists at the inspected revision; unrelated test-media notices do not apply because those assets are not used. Adoption scope belongs in [SOURCE_NOTES.md](../../../SOURCE_NOTES.md).
+
+## Deterministic HTML motion and clip seeking
+
+Use the following checks for a local browser plate or a Remotion composition.
+The motion recipe stays portable across both paths.
+
+1. Animate transforms, opacity, clipping and filters only. Fix the layout
+   once. Never animate top or left. Use translate for travel and transform
+   origin for pivots. Test small text at the actual output size.
+2. Pre-hide future elements at frame zero before styles, fonts or media
+   resolve. Set the intended visible opacity explicitly on the end keyframe
+   and on a seek into the settled state. An element hidden by CSS must have
+   a visible state of its own.
+3. Load repeated imagery from one local source and apply it as CSS
+   backgrounds on separate positioned elements. Specify the fit and position
+   for each use. Wait for decoded images and fonts before capturing.
+4. Compute a clip's local time from the selected master frame minus the
+   composition start, then add its source trim. Give nested video about
+   0.05 seconds of media beyond the last needed sample. Clamp only the
+   media lookup. Keep the approved master duration and shot boundaries.
+5. Prepare all seekable video with every frame a keyframe. For example,
+   for an opaque local source use the following local intermediate.
+
+   ```bash
+   ffmpeg -i source.mov -map 0:v:0 -an -c:v libx264 -crf 12 -g 1 -bf 0 -pix_fmt yuv420p seeking.mp4
+   ```
+
+   This example discards alpha. Keep a verified RGBA sequence for a plate
+   that needs transparency. Wait for a seek to finish before reading pixels.
+6. Enable temporal motion blur at the root. Sample all continuous planes
+   and the camera at the same exposure times and clamp at cuts. Do not
+   average unrelated frames across the edit or soften held posterized frames.
+7. Round a cut down once with `floor(seconds * fps)` using exact time
+   values. Use the same integer for all layers. The outgoing range ends
+   immediately before that frame and the incoming range starts on it.
+   Check cut minus one, cut and cut plus one, then seek backwards and
+   compare with the same three sequential renders. Confirm the first
+   frame contains no ghost elements and the last local sample is present.

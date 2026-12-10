@@ -1,3 +1,8 @@
+# Adapted from 99phx/documentary-collage-motion at c2c32f4 (MIT, Paul Dantas)
+# skills/documentary-collage-motion/references/01-motion-and-easing.md
+# skills/documentary-collage-motion/references/02-colors-and-looks.md
+# skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md
+# skills/documentary-collage-motion/scripts/style_grade.py
 """Physical executions of the existing six transition meanings.
 
 Recipes adapted from 99phx/documentary-collage-motion, commit

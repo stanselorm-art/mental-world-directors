@@ -4,13 +4,19 @@ This is an original 60.13-second fictional documentary about Aster Relay, a smal
 
 The demonstration exercises the production pipeline with actual procedural illustrations, twelve available information components, three chapter cards, an exact-logo title sting and end card, word-timed type, physical depth, temporal blur, profile finishing, a chapter-aware score, vendored CC0 effects and procedural foley. Its pictures are simulated paper/cutout collages of original drawings. They are never represented as archival photographs.
 
-## Latest completed renders
+## Documentary collage
 
-The [current C2 report](acceptance-followup/c2-8f2b674/README.md) covers the fresh Northvale and Voltcrate films from frozen source `8f2b674`, with runtime changes through `2b601fd`. Both are **1920×1080, 24 fps, 1,444 frames, 50 shots and 60.1667 seconds**. It provides real film/project/audio/native downloads, both boards, the [current comparison](https://chatgpt.com/library?file_id=libfile_fde3_f-a183143799748191a28c0b5daf549974_fab16917a1e881918218253bdf7fb8cf&account_id=personal), native gallery frames, thumbnails, flyers and honest rubric status.
+Use the [30 fps collage guide](COLLAGE.md) for both creator looks, each
+with licensed and illustrated stills or completely procedural artwork.
+This is a separate CLI. The original 24 fps route below remains available.
+
+## Earlier C2 renders
+
+The [C2 report](acceptance-followup/c2-8f2b674/README.md) records the earlier Northvale and Voltcrate films, each with 1,444 native 1920 × 1080 frames at 24 fps and 50 shots.
 
 The final native design gates are valid for their sampled-frame scope: **689 Northvale and 444 Voltcrate PNGs actually inspected**, all 50 shots and all 49 boundary windows per film. Encoded audio measures **−14.0 LUFS / −2.7 dBTP Northvale** and **−14.0 LUFS / −2.8 dBTP Voltcrate**. The evidence separates 173 retained exact-source test passes, a fresh 88-file identity check and 36 fresh delivery-helper passes.
 
-**Continuous playback, listening and final creative acceptance remain unverified.** Writing has a text-only 4/5; the other eight categories have no invented score. The workspace disconnected during publication, so detailed local review supplements, the playback ZIPs and the final root test run remain unfinished. The report lists what is published and what is blocked; the earlier packets below remain historical.
+**C2 creative acceptance remains unverified.** Writing received a text-only 4/5. The other eight categories await playback and listening evidence. See the C2 record for the recovered package inventory.
 
 ## Prerequisites and local scope
 
@@ -140,7 +146,7 @@ python examples/documentary-demo/export_demo.py export \
   --include-native-review --source-commit "$(git rev-parse HEAD)"
 ```
 
-The comparison requires identical script and unpadded narration bytes, matching picture clocks and two distinct profiles. It performs a fresh full sequential decode of both final movies and selects global frames 20, 204, 240, 638, 810, 1000 and 1427. The last selection explicitly covers the late end card. The [current C2 report](acceptance-followup/c2-8f2b674/README.md) links the [current seven-pair comparison](https://chatgpt.com/library?file_id=libfile_fde3_f-a183143799748191a28c0b5daf549974_fab16917a1e881918218253bdf7fb8cf&account_id=personal) and original native gallery downloads. The new comparison is saved separately; its repository binary copy was not published before the workspace disconnected. The historical [brand comparison at the original canonical path](brand_comparison.jpg) remains the original **1920×4256 JPEG** for the earlier movies, displaying all seven matching pairs. Its cells are reduced for comparison; the historical [Northvale](completion/northvale/frames/) and [Voltcrate](completion/voltcrate/frames/) PNGs retain the actual 1920×1080 pixels. The [unaltered historical extraction sidecar](completion/comparison-extraction-full.json) binds those bytes to those movies and exact frame/PTS identities. Its original export-relative `left/` and `right/` paths map to repository frame paths in the [historical publication inventory](completion/full-resolution-publication.json).
+Use identical script and narration bytes, matched clocks and two different profiles. Decode both movies and compare frames 20, 204, 240, 638, 810, 1000 and 1427. The last sample checks the late end card. The [C2 record](acceptance-followup/c2-8f2b674/README.md) describes the earlier comparison.
 
 The earlier compact packet at commit `6a6f359` used a 512×1135 JPEG at the canonical comparison path. Its exact [small comparison](completion/compact-publication/brand_comparison.jpg) and [wrapper sidecar](completion/compact-publication/brand_comparison.json) are now retained as history. The unchanged [external-evidence inventory](completion/external-evidence.json) and [preview manifest](completion/preview-manifest.json) describe that earlier commit; the latter's canonical comparison entry identifies the archived small image, not the restored full comparison from that historical production. Other reduced previews remain labelled navigation derivatives. Publication of the exact originals does not constitute another render or a new quality review.
 

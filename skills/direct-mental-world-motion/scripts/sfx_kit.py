@@ -6,6 +6,11 @@ equal-length stereo PCM24 sfx/sub/ambience buses; sub is an auxiliary bus that
 the mixer folds into the final SFX stem. No sound is downloaded or inferred from
 an uninspected picture. A peak measurement is not a listening review.
 """
+# Local adaptation of 99phx/documentary-collage-motion at
+# c2c32f4f26680fad736008cfea066403c24473c7, skills/documentary-collage-motion/
+# scripts/synth_foley.py and references/05-typography-and-modules.md,
+# references/09-v2-physical-craft-and-seams.md. Copyright (c) 2026 Paul Dantas.
+# MIT notice retained in third_party/documentary-collage-motion/LICENSE.
 from __future__ import annotations
 
 import argparse
@@ -31,10 +36,30 @@ from media_tools import resolve_tool, tool_command
 SCHEMA = "mental-world-sfx-events/1"
 SAMPLE_RATE = 48000
 MAX_EFFECT_SECONDS = 60
+# The last three supply literal object and fire sounds from the sync map.
+# Parameters follow the same validation and brand overrides as the original kit.
+FOLEY_PARAMETERS = {
+    "paper_rip": {"brightness": .62},
+    "brass_clank": {"frequency": 607, "decay": 6.5},
+    "stamp_slam": {"frequency_start": 185, "frequency_end": 40, "decay": 5},
+    "pen_scratch": {"brightness": .83},
+    "page_flip": {"brightness": .55},
+    "paper_crinkle": {"brightness": .75},
+    "zipper": {"frequency_start": 105, "frequency_end": 285},
+    "marker_slash": {"brightness": .4},
+    "typewriter_click": {"frequency": 2350, "decay": 7},
+    "soft_ui_pop": {"frequency": 485, "decay": 5},
+    "low_thud": {"frequency_start": 140, "frequency_end": 38, "decay": 4},
+    "burn_crackle": {"brightness": .57},
+    "coin": {"frequency": 1380, "decay": 5},
+    "sonar": {"frequency": 915, "decay": 4},
+}
+BASS_EFFECTS = {"impact", "sub_hit", "low_thud", "stamp_slam", "brass_clank"}
 CATEGORIES = (
     "whoosh", "riser", "sub_hit", "impact", "paper_rustle", "page_turn",
     "mechanical_click", "ratchet", "typewriter", "camera_shutter", "glitch", "room_tone",
 )
+SUPPORTED_CATEGORIES = CATEGORIES + tuple(FOLEY_PARAMETERS)
 
 # category, default duration, event gain, frame offset, anchor convention.
 _PLACEMENTS = {
@@ -69,10 +94,24 @@ _PLACEMENTS = {
     "graphic.title_sting": ("impact", .35, -20, 0, "peak"),
     "graphic.end_card": ("sub_hit", .4, -23, 0, "peak"),
 }
-DEFAULT_PLACEMENTS = {name: dict(zip(("category", "duration", "gain_db", "offset_frames", "anchor"), values))
-                      for name, values in _PLACEMENTS.items()}
+_COLLAGE = {
+    "graphic.flash_word": ("soft_ui_pop", .09, -25, 0, "start"),
+    "graphic.typewriter_selection": ("typewriter_click", .045, -26, 0, "start"),
+    "graphic.hand_drawn_callout": ("pen_scratch", .36, -23, 0, "start"),
+    "graphic.vertical_odometer": ("typewriter_click", .045, -27, 0, "start"),
+    "graphic.radar_tags": ("soft_ui_pop", .09, -25, 0, "start"),
+    "graphic.speech_stamp_pop": ("soft_ui_pop", .09, -24, 0, "start"),
+    "graphic.ink_bleed": ("pen_scratch", .32, -26, 0, "start"),
+    "graphic.graphic_metaphor": ("soft_ui_pop", .09, -26, 0, "start"),
+}
+# Keep the original published maps stable for existing clients.
+_PLACEMENT_FIELDS = ("category", "duration", "gain_db", "offset_frames", "anchor")
+DEFAULT_PLACEMENTS = {name: dict(zip(_PLACEMENT_FIELDS, row)) for name, row in _PLACEMENTS.items()}
+COLLAGE_PLACEMENTS = {name: dict(zip(_PLACEMENT_FIELDS, row)) for name, row in _COLLAGE.items()}
+PLACEMENTS = {**DEFAULT_PLACEMENTS, **COLLAGE_PLACEMENTS}
 
 PARAMETERS = {
+    **FOLEY_PARAMETERS,
     "whoosh": {"frequency_start": 300, "frequency_end": 3000, "peak_position": .7, "noise_mix": .8},
     "riser": {"frequency_start": 90, "frequency_end": 1600, "peak_position": .94, "noise_mix": .5},
     "sub_hit": {"frequency_start": 75, "frequency_end": 35, "decay": 7},
@@ -166,6 +205,79 @@ def _parameters(kind, rate, supplied):
     return values
 
 
+def _foley(kind, t, u, rate, rng, v):
+    """Split the gesture into material sound and a protected low-frequency lane."""
+    tau = 2 * np.pi
+    sub = np.zeros_like(t)
+
+    def noise(low, high):
+        # _noise applies smooth FFT band edges in NumPy. A zero low edge
+        # removes only the DC bin for a low-pass noise source.
+        return _noise(rng, len(t), rate, low, max(high, rate / len(t)))
+
+    def oscillator(hz):
+        return np.sin(tau * np.cumsum(hz) / rate)
+
+    def resonance(hz, decay):
+        return np.sin(tau * min(hz, rate * .46) * t) * np.exp(-decay * u)
+
+    if kind in {"low_thud", "stamp_slam"}:
+        # Normalize the exponential to exact endpoints, including short takes.
+        sweep = np.expm1(5 * (1 - u)) / np.expm1(5)
+        pitch = v["frequency_end"] + (v["frequency_start"] - v["frequency_end"]) * sweep
+        sub = oscillator(pitch) * np.exp(-v["decay"] * u)
+        main = .18 * noise(0, 470) * np.exp(-22 * u)
+        if kind == "stamp_slam":
+            main += .55 * noise(900, 6700) * np.exp(-45 * u) + .28 * resonance(760, 24)
+    elif kind in {"coin", "brass_clank"}:
+        # Inharmonic modes decay independently. A coin bounces on the surface.
+        main = .4 * noise(1800, 8700) * np.exp(-42 * u)
+        for index, ratio in enumerate((1, 2.11, 3.59, 5.54)):
+            hz = v["frequency"] * ratio
+            if hz < rate * .49:
+                main += resonance(hz, v["decay"] * (1 + index / 2)) * .64 ** index
+        if kind == "brass_clank":
+            sub = .8 * oscillator(48 + 124 * np.exp(-26 * u)) * np.exp(-13 * u)
+            main += .17 * noise(3000, 8300) * np.exp(-abs(u - .1) * 15)
+        else:
+            lag = len(t) // 4
+            main[lag:] += .4 * main[:-lag]
+    elif kind == "typewriter_click":
+        main = noise(1150, 6700) * np.exp(-v["decay"] * u) + .45 * resonance(v["frequency"], 10)
+    elif kind == "soft_ui_pop":
+        pitch = np.minimum(rate * .46, v["frequency"] * (1 + .65 * np.exp(-6 * u)))
+        main = oscillator(pitch) * np.exp(-v["decay"] * u)
+        main += .02 * noise(450, 1800) * np.exp(-20 * u)
+    elif kind == "sonar":
+        main = resonance(v["frequency"], v["decay"]) * (1 - np.exp(-80 * u))
+        main += .015 * noise(500, 2100) * np.exp(-16 * u)
+    elif kind == "zipper":
+        speed = v["frequency_start"] + u * (v["frequency_end"] - v["frequency_start"])
+        teeth = np.maximum(0, oscillator(speed)) ** 4
+        main = noise(1700, 8200) * (.16 + teeth) * np.sqrt(np.sin(np.pi * u))
+    else:
+        high = 2600 + 6500 * v["brightness"]
+        arc = np.sin(np.pi * u)
+        if kind == "pen_scratch":
+            pressure = .58 + .28 * np.sin(tau * 16 * t) + .14 * noise(0, 51)
+            main = noise(2300, high) * pressure * arc ** .7
+        elif kind == "marker_slash":
+            main = noise(1150, high) * arc ** 1.2
+        elif kind == "page_flip":
+            main = noise(820, high) * np.exp(-18 * (u - .36) ** 2)
+            main += .35 * noise(120, 1600) * np.exp(-200 * (u - .83) ** 2)
+        elif kind == "paper_rip":
+            fibers = .65 + .35 * np.sin(tau * 42 * t + 3 * np.sin(tau * 11 * t))
+            main = (noise(920, high) + .26 * noise(0, 430)) * fibers * np.exp(-1.8 * u)
+        elif kind == "paper_crinkle":
+            main = noise(1250, high) * abs(noise(0, 34)) * arc ** .6
+        else:  # Burning paper has isolated, narrow clicks over air noise.
+            sparks = rng.random(len(t)) < 95 / rate
+            sparks[rng.integers(len(t))] = True
+            main = noise(1000, high) * (.02 + np.convolve(sparks, np.exp(-np.arange(32) / 6), "same"))
+    return main, sub
+
+
 def _components(kind, duration, sample_rate, seed, parameters):
     if type(sample_rate) is not int or not 8000 <= sample_rate <= 192000:
         raise ValueError("sample_rate must be an integer from8000 through192000")
@@ -179,7 +291,9 @@ def _components(kind, duration, sample_rate, seed, parameters):
     u = np.arange(count, dtype=np.float64) / max(count - 1, 1)
     main, sub = np.zeros(count), np.zeros(count)
     phase = rng.uniform(0, 2 * np.pi)
-    if kind in {"whoosh", "riser"}:
+    if kind in FOLEY_PARAMETERS:
+        main, sub = _foley(kind, t, u, sample_rate, rng, values)
+    elif kind in {"whoosh", "riser"}:
         start, end = values["frequency_start"], values["frequency_end"]
         frequency = start * (end / start) ** u
         chirp = np.sin(phase + 2 * np.pi * np.cumsum(frequency) / sample_rate)
@@ -227,8 +341,9 @@ def _components(kind, duration, sample_rate, seed, parameters):
     else:  # A continuous local noise bed, not measured environmental sound.
         noise = _noise(rng, count, sample_rate, 25, 500 + 6000 * values["brightness"])
         main = (1 - values["hum_mix"]) * noise + values["hum_mix"] * np.sin(phase + 2 * np.pi * values["hum_hz"] * t)
-    _fade(main, sample_rate)
-    _fade(sub, sample_rate)
+    fade = .0008 if kind in FOLEY_PARAMETERS else .004
+    _fade(main, sample_rate, fade)
+    _fade(sub, sample_rate, fade)
     maximum = max(float(np.max(np.abs(main + sub))), float(np.max(np.abs(main))), float(np.max(np.abs(sub))))
     if not math.isfinite(maximum) or maximum <= 1e-12:
         raise ValueError("Sound parameters produced no finite audible samples")
@@ -236,7 +351,7 @@ def _components(kind, duration, sample_rate, seed, parameters):
     main = (main * scale).astype(np.float32)
     sub = (sub * scale).astype(np.float32)
     buses = {"ambience" if kind == "room_tone" else "sfx": main} if kind != "sub_hit" else {}
-    if kind in {"impact", "sub_hit"}:
+    if kind in BASS_EFFECTS:
         buses["sub"] = sub
     return buses, values
 
@@ -249,6 +364,125 @@ def generate_sound(kind, duration, *, sample_rate=48000, seed=0, **parameters):
     """
     buses, _ = _components(kind, duration, sample_rate, seed, parameters)
     return np.sum(list(buses.values()), axis=0, dtype=np.float32)
+
+
+def sound_identity(profile):
+    """Copy the approved brand identity and annotate optional listening ideas.
+
+    These are directions to consider while authoring. Synthesis always reads
+    the original validated profile, including its project-wide tempo.
+    """
+    identity = copy.deepcopy(profile["sound"])
+    preset = profile.get("look_preset")
+    suggestions = {
+        "archival_crt": "Inquisitive staccato piano or a sparse minimal synth pulse",
+        "parchment_scrapbook": "Vintage documentary jazz with plucked bass and soft reeds",
+        "era_split": "Carry one brand motif across the change of era",
+    }
+    if preset in suggestions:
+        identity["optional_music_suggestion"] = {"preset": preset, "direction": suggestions[preset]}
+    return identity
+
+
+# Duration in seconds and gain in dB for a single authored gesture.
+_GESTURES = {
+    "whoosh": (.25, -23), "low_thud": (.35, -18), "brass_clank": (.68, -22),
+    "stamp_slam": (.26, -20), "pen_scratch": (.36, -25), "marker_slash": (.26, -24),
+    "paper_rip": (.38, -21), "paper_crinkle": (.48, -25), "burn_crackle": (.24, -26),
+    "zipper": (.45, -24), "typewriter_click": (.045, -27), "soft_ui_pop": (.09, -26),
+    "page_flip": (.18, -23), "coin": (.34, -23), "sonar": (.37, -27),
+    "camera_shutter": (.13, -25), "paper_rustle": (.15, -27),
+}
+_FAMILIES = {
+    "soft_whoosh": "whoosh", "paper_swoosh": "whoosh", "snap": "whoosh",
+    "zoom": "whoosh", "whip": "whoosh", "impact": "low_thud", "thud": "low_thud",
+    "brush_stroke": "marker_slash", "shutter": "camera_shutter", "tear": "paper_rip",
+    "crumple": "paper_crinkle", "burn": "burn_crackle", "pop": "soft_ui_pop",
+    "typing": "typewriter_click", "highlight": "typewriter_click", "odometer": "typewriter_click",
+}
+
+
+def collage_events(events, fps, total_frames, cadence=None):
+    """Convert renderer motion events to explicit render_events rows.
+
+    Use the delivery Cadence object to respect cuts, phase and forced updates.
+    Frame intervals are half-open. The renderer emits one event per character,
+    page, label or contact. A continuous tear instead needs one pulse per
+    retained step. A precomputed whoosh start already includes its lead.
+    """
+    from bisect import bisect_left
+    rate = _fraction(fps, "fps")
+    if not 0 < rate <= 1000 or type(total_frames) is not int or total_frames < 1:
+        raise ValueError("Foley needs a positive project clock")
+    if cadence is None:
+        ticks = range(total_frames)
+    else:
+        if cadence.fps != rate or cadence.total_frames != total_frames:
+            raise ValueError("Foley and picture must share the delivery clock")
+        ticks = cadence.update_frames()
+
+    def visible(frame):
+        if type(frame) is not int or not 0 <= frame < total_frames:
+            raise ValueError("Foley sync frame lies outside the picture")
+        i = bisect_left(ticks, frame)
+        if i == len(ticks):
+            raise ValueError("No visible update remains for this Foley action")
+        return ticks[i]
+
+    seen, result = set(), []
+    for event in events:
+        if not isinstance(event, dict):
+            raise ValueError("Each motion event must be a mapping")
+        key = event.get("id")
+        if not isinstance(key, str) or not key.strip() or key in seen:
+            raise ValueError("Each motion event needs a unique id")
+        seen.add(key)
+        family = event.get("family")
+        if not isinstance(family, str):
+            raise ValueError("Each action must declare its sound family")
+        kind = _FAMILIES.get(family, family)
+        if kind not in _GESTURES:
+            raise ValueError(f"Unmapped collage sound family {family!r}")
+        seconds, gain = _GESTURES[kind]
+        sync = event.get("sync_frame", event.get("start_frame"))
+        if sync is not None and (type(sync) is not int or not 0 <= sync < total_frames):
+            raise ValueError("Invalid Foley action frame")
+        if kind == "whoosh" and "peak_speed_frame" in event:
+            first = max(0, visible(event["peak_speed_frame"]) - 2)
+        elif family in {"zoom", "whip", "snap"}:
+            first = max(0, visible(sync) - 2)
+        else:
+            first = visible(sync)
+        end = event.get("end_frame")
+        if end is not None and (type(end) is not int or not 0 < end <= total_frames
+                                or sync is not None and end <= sync):
+            raise ValueError(f"Invalid action interval for {key!r}")
+        starts = [first]
+        if end and kind in {"paper_crinkle", "paper_rip", "burn_crackle"} and end > sync + 1:
+            starts = ticks[bisect_left(ticks, first):bisect_left(ticks, end)]
+            if not starts:
+                raise ValueError(f"No visible material change for {key!r}")
+        for index, tick in enumerate(starts):
+            duration = seconds
+            if end and kind in {"pen_scratch", "marker_slash", "zipper"}:
+                duration = float(Fraction(max(1, end - tick)) / rate)
+            if len(starts) > 1:
+                stop = starts[index + 1] if index + 1 < len(starts) else end
+                duration = min(seconds, float(Fraction(stop - tick) / rate))
+            suffix = f"-step-{index}" if len(starts) > 1 else ""
+            # A start anchor aligns the first sample of each attack. A peak
+            # anchor can move the attack before a visible contact.
+            row = {"id": f"foley-{key}{suffix}", "visual_id": key, "category": kind,
+                   "cue_frame": tick, "offset_frames": 0, "anchor": "start",
+                   "duration": max(.005, duration), "gain_db": gain,
+                   "purpose": f"{family} at delivered frame {tick} for {event.get('target', key)}"}
+            component = "graphic." + str(event.get("component"))
+            if component in COLLAGE_PLACEMENTS:
+                row["visual_type"] = component
+            result.append(row)
+    if len({r["id"] for r in result}) != len(result):
+        raise ValueError("Expanded Foley IDs collide")
+    return sorted(result, key=lambda r: (r["cue_frame"], r["id"]))
 
 
 def _pan(samples, pan):
@@ -363,7 +597,7 @@ def _asset_samples(path, *, duration=None, source_start=0, ffmpeg=None):
 def _licensed_buses(samples, category):
     if category == "room_tone":
         return {"ambience": samples}
-    if category not in {"impact", "sub_hit"}:
+    if category not in BASS_EFFECTS:
         return {"sfx": samples}
     # Complementary zero-phase frequency split: sfx+sub reconstruct the source.
     frequency = np.fft.rfftfreq(len(samples), 1 / SAMPLE_RATE)
@@ -471,11 +705,11 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None, cc0_i
                 if not isinstance(event.get("visual_id"), str) or not event["visual_id"].strip():
                     raise ValueError("Each sound needs a visual_id (or an explicit world-ambience ID)")
                 visual_type = event.get("visual_type")
-                if visual_type is not None and (not isinstance(visual_type, str) or visual_type not in DEFAULT_PLACEMENTS):
+                if visual_type is not None and (not isinstance(visual_type, str) or visual_type not in PLACEMENTS):
                     raise ValueError(f"Unknown visual_type: {visual_type}")
-                defaults = DEFAULT_PLACEMENTS.get(visual_type, {})
+                defaults = PLACEMENTS.get(visual_type, {})
                 category = event.get("category", defaults.get("category"))
-                if not isinstance(category, str) or category not in CATEGORIES:
+                if not isinstance(category, str) or category not in SUPPORTED_CATEGORIES:
                     raise ValueError("Event category must identify a supported sound family")
                 if ("cue_frame" in event) == ("start_seconds" in event):
                     raise ValueError("Each event needs exactly one cue_frame or start_seconds")
@@ -510,7 +744,7 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None, cc0_i
                         provenance = {"source": "supplied_local_asset", "asset_id": record["id"], "path": str(path), "sha256": record["sha256"],
                                       "manifest_sha256": loaded["sha256"], "rights": record["rights"], "source_declaration": record["source"],
                                       "decode": decode, "ignored_procedural_parameters": parameters,
-                                      "sub_split_hz": 120 if category in {"impact", "sub_hit"} else None}
+                                      "sub_split_hz": 120 if category in BASS_EFFECTS else None}
                     else:
                         selected_cc0_assets.add(record["id"])
                         provenance = {"source": "vendored_cc0_asset", "asset_id": record["id"], "path": str(path), "sha256": record["sha256"],
@@ -519,7 +753,7 @@ def render_events(events, output_dir, *, asset_manifest=None, ffmpeg=None, cc0_i
                                       "category_mapping": {"event_category": category, "inventory_category": record["category"]},
                                       "selection_method": "Declared category-alias order, then upstream default-kit order, then asset ID",
                                       "decode": decode, "ignored_procedural_parameters": parameters,
-                                      "sub_split_hz": 120 if category in {"impact", "sub_hit"} else None}
+                                      "sub_split_hz": 120 if category in BASS_EFFECTS else None}
                 if sound is not None:
                     from sound_profile import colour_layers
                     layers, transform = colour_layers(layers, sound, SAMPLE_RATE)
@@ -637,7 +871,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
     single = commands.add_parser("sound", help="Generate one finite seeded monoPCM24 effect")
-    single.add_argument("kind", choices=CATEGORIES)
+    single.add_argument("kind", choices=SUPPORTED_CATEGORIES)
     single.add_argument("--duration", required=True)
     single.add_argument("--seed", type=int, default=0)
     single.add_argument("--sample-rate", type=int, default=48000)
@@ -650,11 +884,11 @@ def main():
     events_parser.add_argument("--cc0-inventory", help="Opt-in local CC0 inventory; used after validated supplied assets and before synthesis")
     events_parser.add_argument("--look-profile", help="Validated local profile controlling SFX timbre and reflections")
     events_parser.add_argument("--ffmpeg", help="Existing native decoder path; never a shell shim")
-    commands.add_parser("placements", help="Print the27 camera/transition/type/graphic placement defaults")
+    commands.add_parser("placements", help="Print camera/transition/type/graphic placement defaults")
     args = parser.parse_args()
     try:
         if args.command == "placements":
-            print(json.dumps(DEFAULT_PLACEMENTS, indent=2))
+            print(json.dumps(PLACEMENTS, indent=2))
             return 0
         if args.command == "events":
             report = render_events(args.events, args.output_dir, asset_manifest=args.assets, ffmpeg=args.ffmpeg, cc0_inventory=args.cc0_inventory, look_profile=args.look_profile)

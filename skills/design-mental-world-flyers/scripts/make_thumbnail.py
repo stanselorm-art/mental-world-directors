@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# Adapted from 99phx/documentary-collage-motion at c2c32f4 (MIT, Paul Dantas)
+# skills/documentary-collage-motion/references/02-colors-and-looks.md
 """Build three documentary propositions and a matching editable 4:5 flyer.
 
 All brand decisions come from one validated local look profile. Exact source

@@ -28,7 +28,8 @@
         "skills/direct-mental-world-motion/references/quality-triage.md",
         "skills/direct-mental-world-motion/scripts/collage_triage.py",
         "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
-        "skills/direct-mental-world-motion/scripts/quality_triage.py"
+        "skills/direct-mental-world-motion/scripts/quality_triage.py",
+        "skills/direct-mental-world-motion/references/collage-compatibility.md"
       ]
     },
     {
@@ -43,7 +44,8 @@
         "skills/direct-mental-world-motion/references/production-qa.md",
         "skills/direct-mental-world-motion/scripts/collage_gate2.py",
         "skills/direct-mental-world-motion/scripts/collage_review.py",
-        "skills/direct-mental-world-motion/scripts/gate1_sheet.py"
+        "skills/direct-mental-world-motion/scripts/gate1_sheet.py",
+        "examples/documentary-demo/collage_proof.py"
       ]
     },
     {
@@ -55,7 +57,8 @@
         "skills/direct-mental-world-motion/SKILL.md",
         "skills/direct-mental-world-motion/references/brand-look-system.md",
         "skills/direct-mental-world-motion/references/physical-motion-library.md",
-        "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py"
+        "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
+        "skills/direct-mental-world-motion/references/collage-compatibility.md"
       ]
     },
     {
@@ -77,7 +80,8 @@
         "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
         "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py",
         "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
-        "skills/direct-mental-world-motion/scripts/export_native_plate.py"
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+        "examples/documentary-demo/collage_story.py"
       ]
     },
     {
@@ -123,7 +127,8 @@
         "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
         "skills/direct-mental-world-motion/scripts/compositor/transfers.py",
         "skills/direct-mental-world-motion/scripts/export_native_plate.py",
-        "skills/direct-mental-world-motion/scripts/validate_shot_design.py"
+        "skills/direct-mental-world-motion/scripts/validate_shot_design.py",
+        "examples/documentary-demo/collage_story.py"
       ]
     },
     {
@@ -164,7 +169,10 @@
         "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
         "skills/direct-mental-world-motion/scripts/export_native_plate.py",
         "skills/direct-mental-world-motion/scripts/look_profile.py",
-        "skills/direct-mental-world-motion/scripts/render_brand_board.py"
+        "skills/direct-mental-world-motion/scripts/render_brand_board.py",
+        "skills/direct-mental-world-motion/scripts/sfx_kit.py",
+        "skills/direct-mental-world-motion/references/sound-design.md",
+        "examples/documentary-demo/collage_story.py"
       ]
     },
     {
@@ -201,7 +209,11 @@
         "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
         "skills/direct-mental-world-motion/scripts/compositor/components.py",
         "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
-        "skills/direct-mental-world-motion/scripts/export_native_plate.py"
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+        "examples/documentary-demo/collage_proof.py",
+        "skills/direct-mental-world-motion/references/collage-compatibility.md",
+        "skills/direct-mental-world-motion/references/remotion-production.md",
+        "skills/direct-mental-world-motion/references/html-plates.md"
       ]
     },
     {
@@ -256,7 +268,10 @@
         "skills/direct-mental-world-motion/scripts/prepare_cutouts.py",
         "skills/direct-mental-world-motion/scripts/quality_triage.py",
         "skills/direct-mental-world-motion/scripts/tactile_props.py",
-        "skills/direct-mental-world-motion/scripts/validate_shot_design.py"
+        "skills/direct-mental-world-motion/scripts/validate_shot_design.py",
+        "skills/direct-mental-world-motion/scripts/sfx_kit.py",
+        "skills/direct-mental-world-motion/references/sound-design.md",
+        "examples/documentary-demo/collage_story.py"
       ]
     },
     {
@@ -276,7 +291,8 @@
         "skills/direct-mental-world-motion/references/final-export-evidence.md",
         "skills/direct-mental-world-motion/references/production-qa.md",
         "skills/direct-mental-world-motion/scripts/audit_motion.py",
-        "skills/direct-mental-world-motion/scripts/collage_gate3.py"
+        "skills/direct-mental-world-motion/scripts/collage_gate3.py",
+        "examples/documentary-demo/collage_proof.py"
       ]
     },
     {
@@ -330,8 +346,11 @@
       "path": "skills/documentary-collage-motion/scripts/synth_foley.py",
       "sha256": "2c83f60bf5f35cc322d1fe1bfec872de16bb586569acd35b885a9b23c7f5d665",
       "bytes": 7780,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/scripts/sfx_kit.py",
+        "skills/direct-mental-world-motion/references/sound-design.md"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/scripts/tactile_studio.py",

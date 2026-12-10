@@ -108,7 +108,7 @@ class EnvironmentTests(unittest.TestCase):
     def test_local_remotion_requires_existing_browser_and_matching_versions(self):
         packages = {name: {"available": True, "version": "4.0.300", "path": "/local/node_modules/" + name}
                     for name in ("remotion", "@remotion/renderer", "@remotion/cli")}
-        with tempfile.TemporaryDirectory() as directory:
+        with tempfile.TemporaryDirectory(prefix="npx-install-project-") as directory:
             project = Path(directory)
             with patch.object(detector, "run_probe", return_value=probe_result(json.dumps(packages))), patch.object(detector, "browser_candidates", return_value=[]):
                 missing = detector.inspect_remotion(installed("22.0.0"), project, None, {}, "Linux")
@@ -116,8 +116,12 @@ class EnvironmentTests(unittest.TestCase):
             with patch.object(detector, "run_probe", side_effect=[probe_result(json.dumps(packages)), probe_result("Chromium 130.0")]) as probe, patch.object(detector, "browser_candidates", return_value=["/local/chrome"]):
                 ready = detector.inspect_remotion(installed("22.0.0"), project, None, {}, "Linux")
             self.assertTrue(ready["available"])
-            calls = [str(call.args) for call in probe.call_args_list]
-            self.assertTrue(all("npx" not in call and "install" not in call for call in calls))
+            # Check every actual command, without treating a project path as executable code.
+            self.assertEqual([call.args for call in probe.call_args_list], [
+                (installed("22.0.0")["path"], ["-e", detector.REMOTION_QUERY, str(project)]),
+                ("/local/chrome", ["--version"]),
+            ])
+            self.assertNotRegex(detector.REMOTION_QUERY, r"\b(?:npx|install|child_process)\b")
             self.assertIn("require.resolve", probe.call_args_list[0].args[1][1])
             packages["@remotion/renderer"]["version"] = "4.0.200"
             with patch.object(detector, "run_probe", side_effect=[probe_result(json.dumps(packages)), probe_result("Chromium 130.0")]), patch.object(detector, "browser_candidates", return_value=["/local/chrome"]):

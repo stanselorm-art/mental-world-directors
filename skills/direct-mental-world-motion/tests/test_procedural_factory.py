@@ -70,6 +70,26 @@ class ProceduralFactoryTests(unittest.TestCase):
             with Image.open(record["output"]["path"]) as image:self.assertEqual(image.getchannel("A").getextrema(),(0,255))
         self.assertEqual(session.run_plan(look_profile=self.profile)["completed_images"],2)
 
+    def test_authored_geometry_and_generated_key_share_one_plan(self):
+        caps={"schema":CAPABILITY_SCHEMA,"providers":[{"id":"host","kind":"host","name":"Injected test host","available":True,
+              "observed_in_session":True,"evidence":"Explicit test callback","mode":"callback","paid":False}]}
+        def host(request):
+            from PIL import ImageDraw
+            path=self.root/"host.png"
+            im=Image.new("RGB",(80,80),"#808080")
+            ImageDraw.Draw(im).ellipse((10,10,70,70),fill="red")
+            im.save(path)
+            return {"path":str(path),"prompt_used":request["prompt_used"],"extract_neutral_key":True}
+        session=self.session(capabilities=caps,adapters={"host":host})
+        rows=self.rows()
+        rows[0]["procedural_recipe"]["geometry_constraint"]="Registered axis has to match the path."
+        session.create_plan(rows,look_profile=self.profile)
+        plan=session.run_plan(look_profile=self.profile)
+        self.assertEqual([r["result"]["provider"] for r in plan["images"]],["procedural","host"])
+        with Image.open(plan["images"][1]["result"]["path"]) as image:
+            self.assertEqual(image.getchannel("A").getextrema(), (0,255))
+        self.assertEqual(plan["substitutions"],[])
+
     def test_observed_halfway_refusal_finishes_every_planned_recipe(self):
         calls=[]
         def host(request):

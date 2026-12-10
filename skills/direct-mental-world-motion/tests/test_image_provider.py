@@ -182,10 +182,11 @@ class ImageProviderTests(unittest.TestCase):
         session.create_plan(rows, look_profile=self.profile)
         result = session.run_plan(look_profile=self.profile)
         self.assertEqual(result["images"][0]["result"]["provider"], "provided_web")
+        self.assertEqual(result["substitutions"], [])
         self.assertFalse(self.calls)
 
-    def test_real_people_events_and_documents_are_not_generated(self):
-        for kind in ["person", "event", "document"]:
+    def test_real_subjects_are_not_generated(self):
+        for kind in ["person", "event", "document", "place", "object"]:
             session = ImageSession(self.base / kind, manifest(capability()), {"host": self.adapter})
             row = self.rows(1, subject_kind="real", subject_type=kind)[0]
             session.create_plan([row], look_profile=self.profile)
@@ -229,6 +230,110 @@ class ImageProviderTests(unittest.TestCase):
         another.confirm_paid_images("connected", expected_image_count=2, actor="user", confirmation="User explicitly confirmed two planned images with the existing provider.")
         self.assertEqual(another.run_plan(look_profile=self.profile)["completed_images"], 2)
         self.assertEqual(len(self.calls), 2)
+
+    def test_ambiguous_cost_never_enables_an_existing_connector(self):
+        for value in (None, 0, "true", "false"):
+            with self.subTest(value=value):
+                cap = capability("connected", "connector")
+                if value is None:
+                    cap.pop("paid")
+                else:
+                    cap["paid"] = value
+                row = detect_providers(manifest(cap), {"connected": self.adapter})["providers"][0]
+                self.assertFalse(row["available"])
+                self.assertIn("paid", row["unavailable_reason"])
+        self.assertFalse(self.calls)
+
+    def test_paid_confirmation_does_not_cover_an_extra_or_changed_request(self):
+        caps = manifest(capability("connected", "connector", paid=True))
+        session = self.session(caps, {"connected": self.adapter})
+        session.create_plan(self.rows(1), look_profile=self.profile)
+        session.confirm_paid_images("connected", expected_image_count=1, actor="user",
+                                    confirmation="Fixture approval for this one planned image.")
+        for ident in ("image-0", "extra"):
+            with self.subTest(ident=ident), self.assertRaisesRegex(ValueError, "approved image plan"):
+                session.request_image("texture", "different paper", "1:1", [96, 96], False,
+                                      self.profile, "images/" + ident + ".png", asset_id=ident, shot_id="S1")
+        self.assertFalse(self.calls)
+        session.run_plan(look_profile=self.profile)
+        self.assertEqual(self.calls, ["image-0"])
+
+    def test_changing_provider_identity_invalidates_paid_confirmation(self):
+        cap = capability("connected", "connector", paid=True)
+        session = self.session(manifest(cap), {"connected": self.adapter})
+        session.create_plan(self.rows(1), look_profile=self.profile)
+        session.confirm_paid_images("connected", expected_image_count=1, actor="user",
+                                    confirmation="Fixture approval for this one planned image.")
+        cap["name"] = "Different provider under the old id"
+        resumed = self.session(manifest(cap), {"connected": self.adapter})
+        result = resumed.run_plan(look_profile=self.profile)
+        self.assertFalse(self.calls)
+        self.assertEqual(result["images"][0]["result"]["provider"], "procedural")
+
+    def test_refused_handoff_followed_by_web_completion_updates_substitutions(self):
+        session = self.session(manifest(capability(mode="handoff"), capability("web", "web", mode="handoff")))
+        session.create_plan(self.rows(1), look_profile=self.profile)
+        row = session.run_plan(look_profile=self.profile)["images"][0]
+        info = dict(schema=RESULT_SCHEMA, request_sha256=row["request"]["request_sha256"])
+        # The refused host can disappear between handing off and resuming.
+        session = self.session(manifest(capability("web", "web", mode="handoff")))
+        session.complete_handoff(row["id"], dict(info, status="refused", reason="Test rate limit"),
+                                 look_profile=self.profile)
+        session.complete_handoff(row["id"], dict(info, path=str(self.raw), rights=self.web()),
+                                 look_profile=self.profile)
+        plan = json.loads(session.plan_path.read_text())
+        self.assertEqual(plan["status"], "complete")
+        self.assertEqual(plan["substitutions"], [{"id": row["id"], "provider": "web",
+                                                   "reasons": ["Test rate limit"]}])
+
+    def test_handoff_cannot_change_provider_or_skip_web_rights(self):
+        session = self.session(manifest(capability("web", "web", mode="handoff")))
+        session.create_plan(self.rows(1), look_profile=self.profile)
+        row = session.run_plan(look_profile=self.profile)["images"][0]
+        path = session.root / "handoffs/image-0.request.json"
+        pending = json.loads(path.read_text())
+        pending["provider"]["kind"] = "host"
+        path.write_text(json.dumps(pending))
+        result = dict(schema=RESULT_SCHEMA, request_sha256=row["request"]["request_sha256"],
+                      prompt_used=row["request"]["prompt_used"], path=str(self.raw))
+        with self.assertRaisesRegex(ValueError, "Handoff"):
+            session.complete_handoff(row["id"], result, look_profile=self.profile)
+        self.assertFalse(session.provenance_path.exists())
+
+    def test_resume_restores_lost_records_and_rejects_conflicting_records(self):
+        session = self.session(manifest(capability()), {"host": self.adapter})
+        session.create_plan(self.rows(2), look_profile=self.profile)
+        session.run_plan(look_profile=self.profile)
+        credits = session.root / "CREDITS.md"
+        before = {path: path.read_bytes() for path in (credits, session.provenance_path)}
+        for path in before:
+            path.unlink()
+        session.run_plan(look_profile=self.profile)
+        for path, content in before.items():
+            self.assertEqual(path.read_bytes(), content)
+            path.write_bytes(content.replace(b"Observed fixture callback", b"Incorrect attribution"))
+            with self.assertRaisesRegex(ValueError, "conflicts"):
+                session.run_plan(look_profile=self.profile)
+            self.assertIn(b"Incorrect attribution", path.read_bytes())
+            path.write_bytes(content)
+        self.assertEqual(self.calls, ["image-0", "image-1"])
+
+    def test_watermarked_stock_fails_before_download(self):
+        for field in ("watermarked", "watermarked_stock", "has_watermark"):
+            with self.subTest(field=field), patch("image_provider.build_opener") as opened:
+                with self.assertRaisesRegex(ValueError, "Watermarked"):
+                    fetch_web_image(self.web(**{field: True}), self.base / "preview.png")
+                opened.assert_not_called()
+
+    def test_cc_25_keeps_obligations_and_rejects_lookalike_hosts(self):
+        for name in ("CC BY-SA 2.5", "https://creativecommons.org/licenses/by-sa/2.5/"):
+            rights = register_web_image(self.raw, metadata=self.web(name))["rights"]
+            self.assertEqual(rights["license"]["name"], "CC-BY-SA-2.5")
+            self.assertTrue(rights["license"]["share_alike"])
+        for name in ("CC BY-NC 2.5", "CC BY-ND 2.5", "https://fakecreativecommons.org/licenses/by/2.5/",
+                     "https://example.org/publicdomain/zero/1.0/"):
+            with self.subTest(name=name), self.assertRaises(ValueError):
+                register_web_image(self.raw, metadata=self.web(name), edits=["grade"])
 
     def test_handoff_is_pending_until_exact_actual_result_arrives(self):
         session = self.session(manifest(capability(mode="handoff")))

@@ -19,7 +19,7 @@ Use [references/documentary-components.md](references/documentary-components.md)
 
 Use [references/visual-metaphor-matrix.md](references/visual-metaphor-matrix.md) to turn a claim into visible action, plan seven kinds of physical setting and compare a new film with its predecessor. Record missing project history as unverified.
 
-For physical documentary collage, use [references/physical-motion-library.md](references/physical-motion-library.md). Choose entrances, projective planes, joint pivots and residual motion from the active look profile, preserve exact narration and contact frames, and inspect the final 40% of every shot. Avoid interface cards, pills, text walls, footer strips and unexplained frozen holds. Keep a deliberate hold's reason with the source; a triage warning or automatic measurement never supplies artistic acceptance.
+Before choosing physical collage, read [the nine compatibility rules](references/collage-compatibility.md). For physical documentary collage, use [references/physical-motion-library.md](references/physical-motion-library.md). Choose entrances, projective planes, joint pivots and residual motion from the active look profile, preserve exact narration and contact frames, and inspect the final 40% of every shot. Avoid interface cards, pills, text walls, footer strips and unexplained frozen holds. Keep a deliberate hold's reason with the source; a triage warning or automatic measurement never supplies artistic acceptance.
 
 ## 1. Establish the brief and usable local tier
 

@@ -1,0 +1,419 @@
+{
+  "project": "The Promise of Tomorrow",
+  "edition": "30 fps collage",
+  "date": "2026-12-10",
+  "scope": "Four separate sandbox masters. The review covers all reduced sheets. Native images were extracted and checked for integrity. Individual native visual inspection, continuous playback and listening remain unverified.",
+  "overall_acceptance": "open",
+  "films": [
+    {
+      "brand": "northvale",
+      "mode": "mixed",
+      "look_preset": "parchment_scrapbook",
+      "cadence": "posterize_12",
+      "bpm": 100,
+      "frames": 1804,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "shots": 50,
+      "master_sha256": "a8b31ba7be358f1cdfb2a99ccfad97c9456008829925670512fd944095366aa3",
+      "images": {
+        "status": "complete",
+        "planned": 101,
+        "completed": 101,
+        "providers": {
+          "procedural": 96,
+          "host": 4,
+          "web": 1
+        },
+        "generation_enabled": true,
+        "substitutions": [],
+        "plan_sha256": "05c2b69a9aaa2f7dfcda7024f05abb482878cdeda6497d30cd32d5a3ddad04f4",
+        "credits_sha256": "7551f4bfa7794aa0a5cd3a976ff02f0247b50776c9f344bb45f5de310a4cd2da"
+      },
+      "gates": {
+        "checker_pairs": 101,
+        "preflight": 24,
+        "encoded_samples": 24,
+        "shot_triptychs": 50,
+        "showpiece_strips": 10,
+        "native_frames_extracted": 593,
+        "native_inventory_sha256": "792e7cf59ac30223eab771a4209be91ca884a67ded3cc0bb34aedad0cc95e0d4",
+        "full_native_visual_review": "unverified"
+      },
+      "audio": {
+        "integrated_lufs": -14.0,
+        "true_peak_dbtp": -2.72,
+        "range_lu": 1.3,
+        "threshold_lufs": -24.0
+      },
+      "motion": {
+        "decoded_frames": 1804,
+        "dead_shot_candidates": 0,
+        "phase_violations": 0,
+        "ambiguous_hold_frames": 1059,
+        "phase_status": "inconclusive_small_decoded_changes",
+        "observed_material_change_fps": 10.948
+      },
+      "screening": {
+        "reduced_sheets": 23,
+        "verdict": "PASS",
+        "verdict_reason": "All 23 reduced sheets retain the opening promise, bridge trouble, hidden refunds and closing warning. The illustrative parcels, dispatcher and coin print remain distinct against the profile green. I found no critical issue within this screening scope.",
+        "findings": [
+          {
+            "fix": "Reduce transparency within the leaf detail when preparing the cutout.",
+            "frames": [],
+            "id": "R1",
+            "image_ids": [
+              "gate1-checker-0001"
+            ],
+            "observation": "The small leaf ornament on the S01 hero passes a little checker tone through the cutout. The bow and parcel remain intact.",
+            "severity": "MICRO-POLISH"
+          },
+          {
+            "fix": "Stagger the two type fades to keep their letters separate.",
+            "frames": [
+              862
+            ],
+            "id": "R2",
+            "image_ids": [
+              "gate3-progression-0003"
+            ],
+            "observation": "GROWTH and ONE NUMBER briefly run together in the dissolve. Each settles to a legible title.",
+            "severity": "MICRO-POLISH"
+          }
+        ]
+      },
+      "provisional_self_scores": {
+        "Layering/depth": 4,
+        "Camera": 4,
+        "Finishing": 3,
+        "Typography/information design": 3,
+        "Editing rhythm": 4,
+        "Sound design": null,
+        "Voice": null,
+        "Writing": 4,
+        "Brand fit": 4
+      }
+    },
+    {
+      "brand": "northvale",
+      "mode": "procedural",
+      "look_preset": "parchment_scrapbook",
+      "cadence": "posterize_12",
+      "bpm": 100,
+      "frames": 1804,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "shots": 50,
+      "master_sha256": "eced0527ec82fbeb0d6c80ec8b51899fd02e1908669f8597e12ba65ee7c5ee5f",
+      "images": {
+        "status": "complete",
+        "planned": 101,
+        "completed": 101,
+        "providers": {
+          "procedural": 101
+        },
+        "generation_enabled": false,
+        "substitutions": [],
+        "plan_sha256": "8b6a46f25280636b65f3f599fef34644161dedcdedb1cb70973f8257475434c9",
+        "credits_sha256": "72db2873fafcf518cceff8c2615b4c2ade738f7eaf5563c7848913dba54242fc"
+      },
+      "gates": {
+        "checker_pairs": 101,
+        "preflight": 24,
+        "encoded_samples": 24,
+        "shot_triptychs": 50,
+        "showpiece_strips": 10,
+        "native_frames_extracted": 593,
+        "native_inventory_sha256": "c32b7a53dcfd1f15d3c60a26e22d11a5647650e7322a9c7da62931854a667af4",
+        "full_native_visual_review": "unverified"
+      },
+      "audio": {
+        "integrated_lufs": -14.0,
+        "true_peak_dbtp": -2.72,
+        "range_lu": 1.3,
+        "threshold_lufs": -24.0
+      },
+      "motion": {
+        "decoded_frames": 1804,
+        "dead_shot_candidates": 0,
+        "phase_violations": 0,
+        "ambiguous_hold_frames": 1059,
+        "phase_status": "inconclusive_small_decoded_changes",
+        "observed_material_change_fps": 10.715
+      },
+      "screening": {
+        "reduced_sheets": 23,
+        "verdict": "PASS",
+        "verdict_reason": "The cream titles and gold details separate well from the green field. The torn stamp and rotating cost-to-repair handoff are intelligible in the sampled frames. I found no critical defect in the 23 reduced sheets. This opinion covers still samples only.",
+        "findings": [
+          {
+            "fix": "Enlarge the central paper-holding figure on the ledger while preserving the space below DISPATCHER.",
+            "frames": [
+              1217,
+              1230
+            ],
+            "id": "R1",
+            "image_ids": [
+              "gate3-progression-0004"
+            ],
+            "observation": "The dispatcher is one small figure in a group on the open book. The sheet in their hands is hard to distinguish at this scale.",
+            "severity": "MINOR"
+          },
+          {
+            "fix": "Fade GROWTH out before bringing ONE NUMBER to full opacity.",
+            "frames": [
+              862
+            ],
+            "id": "R2",
+            "image_ids": [
+              "gate3-progression-0003"
+            ],
+            "observation": "The outgoing and incoming titles briefly run together as GROWTH dissolves into ONE NUMBER. Both surrounding holds read clearly.",
+            "severity": "MICRO-POLISH"
+          }
+        ]
+      },
+      "provisional_self_scores": {
+        "Layering/depth": 3,
+        "Camera": 4,
+        "Finishing": 4,
+        "Typography/information design": 3,
+        "Editing rhythm": 4,
+        "Sound design": null,
+        "Voice": null,
+        "Writing": 4,
+        "Brand fit": 4
+      }
+    },
+    {
+      "brand": "voltcrate",
+      "mode": "mixed",
+      "look_preset": "war_room_telemetry",
+      "cadence": "posterize_10",
+      "bpm": 140,
+      "frames": 1804,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "shots": 50,
+      "master_sha256": "490be47ee58ea25b53db2f3c2c26bde6b698ef72493d6b44d9bddeb7888b3fe6",
+      "images": {
+        "status": "complete",
+        "planned": 101,
+        "completed": 101,
+        "providers": {
+          "procedural": 96,
+          "host": 4,
+          "web": 1
+        },
+        "generation_enabled": true,
+        "substitutions": [],
+        "plan_sha256": "75a52ce6d6611966acd08b894868f9f7f67c0823269ebbf440c7d23c1b5544ad",
+        "credits_sha256": "1321ae177a2b3cf2690cc8165f7aa5a3830680dfcb3cc267d2e466394d7c5854"
+      },
+      "gates": {
+        "checker_pairs": 101,
+        "preflight": 24,
+        "encoded_samples": 24,
+        "shot_triptychs": 50,
+        "showpiece_strips": 10,
+        "native_frames_extracted": 592,
+        "native_inventory_sha256": "82b90c6fad3a02b1b66594d6d39d9592198e281a83b3d2008658efde6e329a69",
+        "full_native_visual_review": "unverified"
+      },
+      "audio": {
+        "integrated_lufs": -14.01,
+        "true_peak_dbtp": -2.78,
+        "range_lu": 1.3,
+        "threshold_lufs": -24.01
+      },
+      "motion": {
+        "decoded_frames": 1804,
+        "dead_shot_candidates": 0,
+        "phase_violations": 0,
+        "ambiguous_hold_frames": 1163,
+        "phase_status": "inconclusive_small_decoded_changes",
+        "observed_material_change_fps": 10.632
+      },
+      "screening": {
+        "reduced_sheets": 23,
+        "verdict": "PASS",
+        "verdict_reason": "The sampled frames keep the delivery story legible through bold colour changes, the rip and the sweep. A faint stamp and partial transparency in the cutout strap deserve attention, but I saw no loss of the intended visual statement across these 23 reduced sheets.",
+        "findings": [
+          {
+            "fix": "Restore opacity inside the strap while keeping the parcel contours and woven wear.",
+            "frames": [
+              795,
+              805,
+              824
+            ],
+            "id": "R1",
+            "image_ids": [
+              "gate1-checker-0003",
+              "gate3-04-z_rotation_sweep-0001",
+              "gate3-progression-0003"
+            ],
+            "observation": "The S22 package strap is partly transparent on light and dark checkers. I checked both full-size composites too. The strap remains continuous against the dark districts in the film samples.",
+            "severity": "MINOR"
+          },
+          {
+            "fix": "Add a narrow rim highlight in the profile paper colour along the top of the handle.",
+            "frames": [
+              1175,
+              1182
+            ],
+            "id": "R2",
+            "image_ids": [
+              "gate3-overview-0001",
+              "gate3-progression-0004"
+            ],
+            "observation": "The black stamp handle blends into the near-black field. Its bright base and the timepiece still read.",
+            "severity": "MINOR"
+          },
+          {
+            "fix": "Use the profile paper ink for the small tick outlines.",
+            "frames": [
+              609,
+              621
+            ],
+            "id": "R3",
+            "image_ids": [
+              "gate3-progression-0002"
+            ],
+            "observation": "The green ticks almost disappear on the cream checklist even as its large CHECK remains legible.",
+            "severity": "MICRO-POLISH"
+          }
+        ]
+      },
+      "provisional_self_scores": {
+        "Layering/depth": 4,
+        "Camera": 4,
+        "Finishing": 3,
+        "Typography/information design": 3,
+        "Editing rhythm": 4,
+        "Sound design": null,
+        "Voice": null,
+        "Writing": 4,
+        "Brand fit": 4
+      }
+    },
+    {
+      "brand": "voltcrate",
+      "mode": "procedural",
+      "look_preset": "war_room_telemetry",
+      "cadence": "posterize_10",
+      "bpm": 140,
+      "frames": 1804,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 30,
+      "shots": 50,
+      "master_sha256": "37353f267dceda9bac0ee13c48ef42c70dc3e76a33e005daa06e18575dc4c1d7",
+      "images": {
+        "status": "complete",
+        "planned": 101,
+        "completed": 101,
+        "providers": {
+          "procedural": 101
+        },
+        "generation_enabled": false,
+        "substitutions": [],
+        "plan_sha256": "df2e26aea2bed6aedbd923f60f1d39d951a698f1a3097e1011313a993deec682",
+        "credits_sha256": "72db2873fafcf518cceff8c2615b4c2ade738f7eaf5563c7848913dba54242fc"
+      },
+      "gates": {
+        "checker_pairs": 101,
+        "preflight": 24,
+        "encoded_samples": 24,
+        "shot_triptychs": 50,
+        "showpiece_strips": 10,
+        "native_frames_extracted": 592,
+        "native_inventory_sha256": "960e3bd710ba5b08cb44f6ad02013b81125ddd8b5cffc569a5e11d6382615b9b",
+        "full_native_visual_review": "unverified"
+      },
+      "audio": {
+        "integrated_lufs": -14.01,
+        "true_peak_dbtp": -2.78,
+        "range_lu": 1.3,
+        "threshold_lufs": -24.01
+      },
+      "motion": {
+        "decoded_frames": 1804,
+        "dead_shot_candidates": 0,
+        "phase_violations": 0,
+        "ambiguous_hold_frames": 1163,
+        "phase_status": "inconclusive_small_decoded_changes",
+        "observed_material_change_fps": 10.632
+      },
+      "screening": {
+        "reduced_sheets": 23,
+        "verdict": "PASS",
+        "verdict_reason": "I inspected 23 reduced sheets and found no critical failures in the sampled picture. Condensed headings and bright cut-paper edges remain legible through the dark map texture. Some small details lose contrast.",
+        "findings": [
+          {
+            "fix": "Use a narrow highlight from the paper colour along the left rim of the handle.",
+            "frames": [
+              1175,
+              1182
+            ],
+            "id": "R1",
+            "image_ids": [
+              "gate3-overview-0001",
+              "gate3-progression-0004"
+            ],
+            "observation": "The black stamp handle recedes into the dark field. Its two-tone base and adjacent dial remain clear.",
+            "severity": "MINOR"
+          },
+          {
+            "fix": "Increase the central figure and the paper together within the open book.",
+            "frames": [
+              1217,
+              1230
+            ],
+            "id": "R2",
+            "image_ids": [
+              "gate3-progression-0004"
+            ],
+            "observation": "The three figures under DISPATCHER are small enough that the central paper is hard to see.",
+            "severity": "MINOR"
+          },
+          {
+            "fix": "Stroke the tick marks with the profile paper ink.",
+            "frames": [
+              609,
+              621
+            ],
+            "id": "R3",
+            "image_ids": [
+              "gate3-progression-0002"
+            ],
+            "observation": "The green ticks become faint against the cream form although CHECK is clear.",
+            "severity": "MICRO-POLISH"
+          }
+        ]
+      },
+      "provisional_self_scores": {
+        "Layering/depth": 3,
+        "Camera": 4,
+        "Finishing": 3,
+        "Typography/information design": 3,
+        "Editing rhythm": 4,
+        "Sound design": null,
+        "Voice": null,
+        "Writing": 4,
+        "Brand fit": 4
+      }
+    }
+  ]
+}
