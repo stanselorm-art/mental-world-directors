@@ -1,0 +1,74 @@
+{
+  "commands": [
+    "python -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_cutouts.py -v",
+    "python -m unittest discover -s skills/direct-mental-world-motion/tests -p test_cutouts.py -v",
+    "python -m unittest discover -s skills/direct-mental-world-motion/tests -p test_asset_manifest.py -v"
+  ],
+  "limits": [
+    "Prepared fixture gate1 remains unreviewed; test results do not grant artistic acceptance.",
+    "Real optional rembg/ONNX model inference, OpenCV optical flow and Blender execution were not performed. Controlled session adapters and a real process lock were tested.",
+    "NumPy reconstruction approximates hidden background and can require repair; grey keying is not semantic subject recognition.",
+    "The retained checkerboard is a small technical fixture, not a completed production asset review."
+  ],
+  "owned_files": {
+    "skills/direct-mental-world-motion/references/collage-cutout-studio.md": {
+      "bytes": 31181,
+      "sha256": "c48977aedf5a071d21132295ffaa7100b7d4d82eb21577dc1f2b0ec4d5c5d669"
+    },
+    "skills/direct-mental-world-motion/scripts/asset_manifest.py": {
+      "bytes": 11976,
+      "sha256": "871bb421f4da3f32ef2ca3b3863f1c1f74ef6e97b4ca64f51c67d8b4d436e494"
+    },
+    "skills/direct-mental-world-motion/scripts/collage_cutouts.py": {
+      "bytes": 66753,
+      "sha256": "88922ab9afb5e422b7b854b08b389d1cd43b0c7647f37ca2a86e39322b52a455"
+    },
+    "skills/direct-mental-world-motion/scripts/prepare_cutouts.py": {
+      "bytes": 25037,
+      "sha256": "31945ea4541666883e9331153f6b6d6638ae9c81b0eeded355657f8ab0a9ddb4"
+    },
+    "skills/direct-mental-world-motion/tests/test_collage_cutouts.py": {
+      "bytes": 31956,
+      "sha256": "97855cf1e7295bd87fd7de174e5d96f73b71349b71cd0b8ef334baead50201d0"
+    }
+  },
+  "producer_consumer_receipt": {
+    "bytes": 33657,
+    "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/producer-consumer-current/results.json",
+    "sha256": "5a1122051fefa6de1b63ff1389cbc2c01c50ada0a413936786c54babed15a8ba"
+  },
+  "recovery_status": "Fresh rebuilt Section 5 source and evidence; no pre-outage test or fixture identity is reused",
+  "retained_evidence": {
+    "cutout-doc-examples.json": {
+      "bytes": 2106,
+      "sha256": "1f7ea5192c5cbeb2beea6ed10b481cf8f4162f2af41902386368c49ec08ce459"
+    },
+    "cutout-fixture-checkerboard.png": {
+      "bytes": 1506,
+      "sha256": "8b6a945a614d619c304135352c8b734eb4c13bf9ee28d068bdd6773a72a86f84"
+    },
+    "cutout-fixture.json": {
+      "bytes": 3966,
+      "sha256": "3fb51d75717f1b6496451674ee15b267cac7546a4b21aed00cd8f098b4f932a2"
+    },
+    "cutout-tests.json": {
+      "bytes": 19586,
+      "sha256": "226f9d927b7c69534a3273ee20f9d82402e7a04612c7e491be7d504cd90d1e9a"
+    },
+    "cutout-tests.log": {
+      "bytes": 10923,
+      "sha256": "4dbc34e91d3228eeca2aa3b09fa6ca7f7b5ca0d26c02245113c6846dcdf3b39c"
+    }
+  },
+  "schema": "documentary-cutout-section-evidence/1",
+  "test_result": {
+    "changed_during_run": [],
+    "elapsed_seconds": 32.63897506400008,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0,
+    "successful": true,
+    "tests_run": 67
+  },
+  "tested_sources_still_match": true
+}

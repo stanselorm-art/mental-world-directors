@@ -1,0 +1,70 @@
+{
+  "schema": "documentary-guide-examples/1",
+  "started_at_utc": "2026-12-10T07:27:21.183996+00:00",
+  "scope": "Actual execution of the three complete Python examples copied verbatim from the guide. First two create their documented ignored repository outputs; third reads the current producer fixture. Technical generation only, no visual acceptance.",
+  "guide": {
+    "path": "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/references/tactile-props-and-sequences.md",
+    "sha256": "e5c1628eb2baa9582c570e537c0764af063d68faa2cf29229fb644e8ba3ab439"
+  },
+  "examples": [
+    {
+      "number": 1,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/guide-examples/example_1.py"
+      ],
+      "script_sha256": "bc607c074074a46cfff8708fd2be7a944a633d0a719d0f05e23da00e26a4ce3e",
+      "exit_code": 0,
+      "log_sha256": "45f4bb0961159ebffd9b7f3647f3cfac2b4d67bec65577da97ee35745521bd17"
+    },
+    {
+      "number": 2,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/guide-examples/example_2.py"
+      ],
+      "script_sha256": "d9ee84b67969379f2603c2f4964d7686acc55944cbdf1be4b5e62c9993233eb2",
+      "exit_code": 0,
+      "log_sha256": "a24168189791846b3bbf2106e45490bedfa3665a7d2e1bbf4a5c5a07bbb51c62"
+    },
+    {
+      "number": 3,
+      "command": [
+        "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+        "-B",
+        "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/guide-examples/example_3.py",
+        "--profile",
+        "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/moving-fixture/look/look_profile.json",
+        "--foreground",
+        "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/moving-fixture/roto_video/foreground.sequence.json",
+        "--background",
+        "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/moving-fixture/roto_video/background.sequence.json",
+        "--out",
+        "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/guide-examples/sequence-example"
+      ],
+      "script_sha256": "0c6b1db16f35eabbbc70a5b7042b84fc5936d61fdc646a0298cfc66ef06263a5",
+      "exit_code": 0,
+      "log_sha256": "07a7ab8d852306aa1d3ee6d2141295678689cfa647413d0d65df604d612c4fda"
+    }
+  ],
+  "source_files_before": {
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/references/tactile-props-and-sequences.md": "e5c1628eb2baa9582c570e537c0764af063d68faa2cf29229fb644e8ba3ab439",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/tactile_props.py": "abefd0d4ab70506a861c1436556949b3a6eea74381950de65ead38d201ba23e4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/image_sequence.py": "0bf253b454181e84d81556fe53c7cbcd0b1457017b9895f3f79217984c1159e2",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/renderer.py": "99a2e700812c767d5e2c048ae0e50e77bc4e9d584a7134650910b18e63962598",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/export_native_plate.py": "43770a209c349d5da197366c2ba12208a225c344f7e900f4979cbe6f5e86f6c3"
+  },
+  "status": "passed",
+  "source_unchanged": true,
+  "source_files_after": {
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/references/tactile-props-and-sequences.md": "e5c1628eb2baa9582c570e537c0764af063d68faa2cf29229fb644e8ba3ab439",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/tactile_props.py": "abefd0d4ab70506a861c1436556949b3a6eea74381950de65ead38d201ba23e4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/image_sequence.py": "0bf253b454181e84d81556fe53c7cbcd0b1457017b9895f3f79217984c1159e2",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/renderer.py": "99a2e700812c767d5e2c048ae0e50e77bc4e9d584a7134650910b18e63962598",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/export_native_plate.py": "43770a209c349d5da197366c2ba12208a225c344f7e900f4979cbe6f5e86f6c3"
+  },
+  "completed_at_utc": "2026-12-10T07:27:38.281540+00:00",
+  "helper_sha256": "a0eee61919fff3be369b5f73d830c32035b2d584af3d8db14e62df379108f748"
+}

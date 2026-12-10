@@ -1,0 +1,87 @@
+{
+  "schema": "documentary-collage-section-check/1",
+  "section": 5,
+  "base_commit": "427723ac854cd2af00047d8ac463a2e1642e879b",
+  "recovery": "Fresh reconstruction and current execution after scratch loss; no inherited unpublished results.",
+  "tests": 391,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "groups": {
+    "provider-regression.json": {
+      "tests": 50,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "current_source_inventory_matches": true,
+      "inventoried_files": 8
+    },
+    "consumer-tests.json": {
+      "tests": 242,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "current_source_inventory_matches": true,
+      "inventoried_files": 46
+    },
+    "cutout-tests.json": {
+      "tests": 67,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "current_source_inventory_matches": true,
+      "inventoried_files": 15
+    },
+    "tactile-tests.json": {
+      "tests": 20,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "current_source_inventory_matches": true,
+      "inventoried_files": 13
+    },
+    "publication-regression.json": {
+      "tests": 12,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "current_source_inventory_matches": true,
+      "inventoried_files": 5
+    }
+  },
+  "source_bindings_rechecked": 87,
+  "current_sources_match_tested_inventory": true,
+  "observed_unique_test_ids": 371,
+  "duplicate_observed_test_ids": 0,
+  "tactile_ids_note": "Twenty tactile test names are retained in its log; no overlap with the other modules.",
+  "moving_sequence": "Six genuine prepared moving frames consumed at exact source indices and exported as transparent native plates; source alpha exact, reconstruction within one 8-bit code value.",
+  "guide_examples": "Both cutout CLI examples and all three tactile/sequence guide examples executed.",
+  "artistic_acceptance": null,
+  "normal_speed_playback": false,
+  "audio_listening": false,
+  "real_optional_model_inference": false,
+  "opencv_execution": false,
+  "evidence": {
+    "README.md": "dc4bc94f48ca81a10ca525e0458d8dff3961bcb955df025eeed1a27b07b1db11",
+    "consumer-tests.json": "6c804d99826332abf429b46d5fee3344b14edd73001b0ec1dbc3c8da8b58e48e",
+    "consumer-tests.log": "9abe0e6df2aba7b9657854a47cbb5011bf46ec4b7744fd1c608ec45d41b43b9c",
+    "cutout-doc-examples.json": "1f7ea5192c5cbeb2beea6ed10b481cf8f4162f2af41902386368c49ec08ce459",
+    "cutout-fixture-checkerboard.png": "8b6a945a614d619c304135352c8b734eb4c13bf9ee28d068bdd6773a72a86f84",
+    "cutout-fixture.json": "3fb51d75717f1b6496451674ee15b267cac7546a4b21aed00cd8f098b4f932a2",
+    "cutout-summary.json": "f99b171985d751dc28263747a69737c192a2d13f7ba5d59ead431800033fe20e",
+    "cutout-tests.json": "226f9d927b7c69534a3273ee20f9d82402e7a04612c7e491be7d504cd90d1e9a",
+    "cutout-tests.log": "4dbc34e91d3228eeca2aa3b09fa6ca7f7b5ca0d26c02245113c6846dcdf3b39c",
+    "guide-examples.json": "b3daef54e3195938ef8293b1e01e04367b69383e06ee5a3a153e236539f6acf3",
+    "provider-regression.json": "de48c1e712d8ba58acbcc43e4453819978c1fe6868ad50dafab85186a36e5fb7",
+    "provider-regression.log": "0b88f4e029eee171358c9e7bcd3b393fe99bf32d68eddfb564e5abb30db5b7bc",
+    "publication-regression.json": "860c63a933ad30836e004b7b7403f2e99e9e71270c0d4667937514b68e802788",
+    "publication-regression.log": "61a9850b8c1b6baca969d39fee3c6bbbb9985e5aa0261a66b4e9d6529e4812f2",
+    "sequence-producer-consumer.json": "5a1122051fefa6de1b63ff1389cbc2c01c50ada0a413936786c54babed15a8ba",
+    "tactile-northvale-proof.png": "2c173012a3c75e2c4f2d8844405c7ea34089ead1d1265a289103ba25b959d2e1",
+    "tactile-preview-index.json": "c346b0ac5ab721ad40338c4022075085afd59d1e03f11e710c970d3460cbd9ed",
+    "tactile-preview-observations.json": "01a4c25126a6024293eb9e6e881da8b2f1a0519b78dec5418662939f71fc423c",
+    "tactile-tests.json": "c64e66271a5cc6a4dd9fd6c7ed5828ad4b9224245c5a4e86ef0d1866d4b16052",
+    "tactile-tests.log": "40311a2e7ac86d7545915785fd4cacfa727afc8449abe385e55a255a1ed29950",
+    "tactile-voltcrate-proof.png": "500547fe4a8e54601e108571b0c3b6704837451c601cc1666e2938a56b3742df"
+  }
+}

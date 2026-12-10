@@ -24,6 +24,12 @@ Examples (run from the repository root; outputs must be new directories)::
 No service, download, shell expansion, model or extra dependency is used. Local
 FFmpeg/Pillow perform the already supported decoding and contact-sheet work.
 """
+# Local sequence/sheet dependency closure supports the recipes in
+# 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
+# skills/documentary-collage-motion/references/04-cutout-and-rotoscoping.md and
+# references/09-v2-physical-craft-and-seams.md. Copyright (c) 2026 Paul Dantas,
+# MIT; notice retained in third_party/documentary-collage-motion/LICENSE.
+# The path-only export/verifier remains original local code.
 from __future__ import annotations
 
 import argparse
@@ -716,6 +722,22 @@ def _portable_scene(project):
     scene = read_json(original)
     relocated = deepcopy(scene)
     changes = []
+    sequence_sources = []
+
+    if any("image_sequence" in layer for shot in scene.get("shots", []) for layer in shot.get("layers", [])):
+        from compositor.image_sequence import SequenceRegistry
+        sequences = SequenceRegistry(scene, original.parent, Fraction(str(scene["fps"])))
+        # The manifest and its member paths retain their exact original bytes.
+        # Every PNG, including unselected frames, must belong to the verified
+        # project inventory before its scene reference can move.
+        for path in sequences.assets():
+            path = local_path(path)
+            relative = path.relative_to(project.root).as_posix() if path.is_relative_to(project.root) else None
+            if relative is None or relative not in project.files:
+                raise ValueError("Portable sequence references an unverified or external generated asset")
+            _verify_record(project.root, project.files[relative], confined=True)
+            sequence_sources.append({"original": relative, "portable": "original/"+relative,
+                                     "sha256": sha256(path), "size_bytes": path.stat().st_size})
 
     def move(value, field, source=None):
         path = source or (original.parent / value).resolve()
@@ -731,7 +753,20 @@ def _portable_scene(project):
         for layer_index, layer in enumerate(shot.get("layers", [])):
             pointer = f"shots[{shot_index}].layers[{layer_index}]"
             if layer.get("kind") == "image":
-                layer["path"] = move(layer.get("path"), pointer + ".path")
+                from compositor.image_sequence import validate_image_spec
+                validate_image_spec(layer)
+                if "image_sequence" in layer:
+                    layer["image_sequence"]["manifest"] = move(layer["image_sequence"]["manifest"], pointer + ".image_sequence.manifest")
+                else:
+                    layer["path"] = move(layer.get("path"), pointer + ".path")
+            physical = layer.get("physical_motion", {})
+            if isinstance(physical, dict) and physical.get("preset") == "stopmotion_bg_swap":
+                parameters = physical.get("parameters", {})
+                sheets = parameters.get("sheets") if isinstance(parameters, dict) else None
+                if not isinstance(sheets, list) or len(sheets) != 4 or any(not isinstance(value, str) for value in sheets):
+                    raise ValueError("Portable physical sheet swaps need their four actual local sources")
+                parameters["sheets"] = [move(value, pointer+f".physical_motion.parameters.sheets[{index}]")
+                                        for index, value in enumerate(sheets)]
             for key in ("font", "fontpath", "label_font", "numeral_font"):
                 if key in layer:
                     layer[key] = move(layer[key], pointer + "." + key)
@@ -745,9 +780,13 @@ def _portable_scene(project):
         value = relocated["audio"]
         relocated["audio"] = move(value, "audio") if isinstance(value, str) else {**value, "path": move(value["path"], "audio.path")}
     raw = _json_bytes(relocated)
-    return raw, {"schema": "documentary-demo-project-relocation/1", "original_scene": {"path": str(original), "sha256": sha256(original)},
+    report = {"schema": "documentary-demo-project-relocation/1", "original_scene": {"path": str(original), "sha256": sha256(original)},
                  "portable_scene": {"path": "scene.portable.json", "sha256": hashlib.sha256(raw).hexdigest()}, "path_changes": changes,
                  "master_audio": audio, "scope": "Path-only scene derivative. All original reports/state/assets remain byte-identical. The moved state cannot resume; rerender into a fresh directory with the matching repository runtime."}
+    if sequence_sources:
+        report["image_sequence_sources"] = sequence_sources
+        report["image_sequence_scope"] = "Every original manifest/PNG is verified and retained unchanged; only the scene's manifest references move. PNG members remain relative to their unchanged manifest directory."
+    return raw, report
 
 
 def _packaging(project):

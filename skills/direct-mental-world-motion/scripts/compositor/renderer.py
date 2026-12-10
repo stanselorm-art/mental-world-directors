@@ -11,6 +11,7 @@ that explicit tolerance rather than claiming a floating-point image sampler.
 # skills/documentary-collage-motion/references/01-motion-and-easing.md and
 # skills/documentary-collage-motion/references/02-colors-and-looks.md and
 # skills/documentary-collage-motion/references/03-transitions-catalog.md and
+# skills/documentary-collage-motion/references/04-cutout-and-rotoscoping.md and
 # skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md and
 # skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
 # Cadence/finish sequencing also adapts scripts/style_grade.py; the Fraction
@@ -41,6 +42,7 @@ from .transfers import (RegisteredMorph, transfer_geometry, sweep_plane, ownersh
                         reading_surface_geometry, plane_points)
 from .finishing import finish_frame, brand_drift
 from .cadence import Cadence
+from .image_sequence import SequenceRegistry, validate_image_spec
 from .profile_skin import (bind_scene, legacy_color, profile_assets,
                            profile_keyframes, material_plane, motion_progress, apply_card_edge)
 from .physical_motion import (prepare_scene as prepare_motion_scene, evaluate_motion,
@@ -357,7 +359,7 @@ def validate_scene(scene):
             if layer.get("blend_mode", "normal") not in {"normal", "multiply", "screen", "add"}: raise ValueError("Unsupported blend mode")
             if "size" in layer and (not isinstance(layer["size"], (list, tuple)) or len(layer["size"]) != 2 or any(type(v) is not int or v <= 0 for v in layer["size"]) or math.prod(layer["size"]) > 64_000_000): raise ValueError("Layer size must be two positive integers below 64 million pixels")
             if type(layer.get("seed", 0)) is not int: raise ValueError("Layer seed must be an integer")
-            if layer.get("kind") == "image" and not isinstance(layer.get("path"), str): raise ValueError("Image layer needs a local path")
+            validate_image_spec(layer)
     if cursor != scene["total_frames"]: raise ValueError("Shots must cover exactly total_frames")
     transitions = scene.get("transitions", [])
     if not isinstance(transitions, list) or len(transitions) != len(shots)-1: raise ValueError("Require N-1 adjacent transition records")
@@ -427,6 +429,7 @@ def _base_source_clock(layer, frame, fps):
     and camera still move independently at every temporal sample.
     """
     kind = layer.get("kind", "shape")
+    if kind == "image" and "image_sequence" in layer: return True, "image_sequence"
     if kind == "texture": return bool(layer.get("animated", False)), "texture"
     if kind not in {"text", "component"}: return False, "static"
     phases = []; dynamic = False
@@ -463,6 +466,7 @@ class Renderer:
         scene = prepare_motion_scene(scene, self.profile)
         scene = prepare_collage_scene(scene, self.profile)
         self.scene, self.fps = scene, validate_scene(scene)
+        self.image_sequences = SequenceRegistry(scene, self.root, self.fps, self.profile)
         self.cadence = Cadence.from_scene(scene, self.profile)
         for shot in scene["shots"]:
             for layer in shot["layers"]:verify_sheet_sources(layer,self.root)
@@ -506,6 +510,12 @@ class Renderer:
         """Return a packed associated-alpha plane, retaining source diagnostics."""
         kind = layer.get("kind", "shape")
         dynamic, source_phase = source_clock(layer, frame, self.fps)
+        selected = (self.image_sequences.selection(layer, frame)
+                    if kind == "image" and "image_sequence" in layer else None)
+        if selected is not None:
+            physical = raster_phase(layer, frame)
+            dynamic = bool(physical and physical[0])
+            source_phase = "image_sequence:"+selected.cache_key+("/"+physical[1] if physical else "")
         definition_key = json.dumps(layer, sort_keys=True)
         key = definition_key + "|" + source_phase
         metadata_key = hashlib.sha256(definition_key.encode("utf-8")).hexdigest()
@@ -513,6 +523,11 @@ class Renderer:
         if not dynamic and key in self.cache:
             self.cache.move_to_end(key)
             raster, record = self.cache[key]
+            if selected is not None:
+                # Reuse the lower-FPS source pixels, but record the actual
+                # current master stamp rather than the first cache user.
+                record = deepcopy(record)
+                record["metadata"]["image_sequence"] = selected.record
             self.source_metadata[metadata_key] = record
             return raster
         if kind == "shape": image = shape_plane(layer)
@@ -530,8 +545,13 @@ class Renderer:
             else:
                 image = texture(layer.get("texture", "paper"), tuple(layer.get("size", [self.width, self.height])), seed=layer.get("seed", self.scene.get("seed", 0)), frame=frame if dynamic else 0, options=layer.get("options"))
         elif kind == "image":
-            source_path, source_size = source_image_spec(layer,frame)
-            image = open_local_image(self.root/source_path, source_size)
+            if selected is not None:
+                source_size = layer.get("size")
+                image = selected.image()
+                image.info["image_sequence"] = selected.record
+            else:
+                source_path, source_size = source_image_spec(layer,frame)
+                image = open_local_image(self.root/source_path, source_size)
             if layer.get("_profile_look") and layer.get("asset_role") != "brand_logo":
                 from .collage_looks import pregrade_asset
                 image, receipt = pregrade_asset(image, layer["_profile_look"],
@@ -659,6 +679,10 @@ class Renderer:
     def registration(self, item, transfer, left, right, sources):
         direction = item.get("direction", "right")
         key = json.dumps([left, right, transfer["mode"], direction], sort_keys=True)
+        if any("image_sequence" in layer for layer in (left, right)):
+            # Each exact roto tick can change coverage. Never reuse a
+            # previous source raster's registered morph for new pixels.
+            key += "|"+"|".join(hashlib.sha256(source.tobytes()).hexdigest() for source in sources)
         if key not in self.transfer_cache:
             self.transfer_cache[key] = RegisteredMorph(*sources, mode=transfer["mode"], direction=direction)
             while len(self.transfer_cache) > 4: self.transfer_cache.popitem(last=False)
@@ -1370,6 +1394,8 @@ def scene_assets(scene, root):
     paths = set(); root = Path(root)
     scene, profile = bind_scene(scene, root)
     if profile is not None: paths.update(profile_assets(profile))
+    sequences = SequenceRegistry(scene, root, Fraction(str(scene.get("fps", 30))), profile)
+    paths.update(sequences.assets())
     def add(value):
         if not isinstance(value, str) or not value: raise ValueError("Local asset paths must be nonempty strings")
         if "://" in value: raise ValueError("Remote assets are not supported; supply a local licensed file")
@@ -1378,7 +1404,7 @@ def scene_assets(scene, root):
         paths.add(path)
     for shot in scene.get("shots", []):
         for layer in shot.get("layers", []):
-            if layer.get("kind") == "image": add(layer.get("path"))
+            if layer.get("kind") == "image" and "image_sequence" not in layer: add(layer.get("path"))
             for value in motion_assets(layer): add(value)
             if "font" in layer: add(layer["font"])
             if "fontpath" in layer: add(layer["fontpath"])

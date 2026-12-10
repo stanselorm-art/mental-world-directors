@@ -5,6 +5,11 @@ This verifies declarations and supporting files. It cannot establish legal
 ownership, confirm that a licence grant is genuine, or certify visual quality.
 Asset and evidence paths are relative to the manifest's containing directory.
 """
+# The video kind supports the local roto-studio adaptation from Paul Dantas,
+# MIT, 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
+# skills/documentary-collage-motion/scripts/roto_studio.py. Existing rights,
+# path and hash validation remains this project's original implementation.
+# Notice: third_party/documentary-collage-motion/LICENSE and SOURCE_NOTES.md.
 from __future__ import annotations
 
 import argparse
@@ -18,7 +23,7 @@ import sys
 import tempfile
 
 SCHEMA = "mental-world-assets/1"
-KINDS = frozenset({"photo", "cutout", "mask", "texture", "music", "sfx", "voice", "font", "logo", "license"})
+KINDS = frozenset({"photo", "cutout", "mask", "texture", "video", "music", "sfx", "voice", "font", "logo", "license"})
 RIGHTS_STATUSES = frozenset({"owned", "licensed", "public_domain"})
 NOTICE = "This validates documented declarations, local evidence and hashes; it does not prove legal ownership or authenticate a licence grant."
 

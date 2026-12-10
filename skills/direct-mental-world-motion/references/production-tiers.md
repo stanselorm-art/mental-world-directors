@@ -76,6 +76,8 @@ Do not assume Blender's bundled Python has Pillow or NumPy. Generate textures, c
 
 Check all prepared asset paths before starting the Blender process. Use a local CPU render when the scene and available resources permit it; a GPU is optional, not a claimed capability inferred from the operating system. Keep Blender plates and the 2.5D/type composition on the same exact FPS and frame ranges. The existence of a Blender executable does not verify that a project's materials, lighting or render engine work.
 
+For optional collage props, follow the Blender recipe in [collage-cutout-studio.md](collage-cutout-studio.md). Use transparent film, AgX with the available medium-high-contrast look, and three area lights with a warm key and cool rim derived from the brand. Parent every part of a multi-part prop to one empty before rotating it; inspect the actual exported alpha and part alignment. Generate all Pillow/NumPy textures in system Python first.
+
 ## 5. Render bounded passes and resume safely
 
 For a sandbox master, default to **1920 × 1080** for 16:9 or **1080 × 1920** for vertical, and use the approved project's FPS. The detector accepts `--orientation landscape|portrait`; its default recommendation is 30 fps, which does not replace an already approved project FPS. Use `--time-limit-seconds` only for a known run budget. It records `max_pass_seconds`, `frames_per_chunk` and `resume_required` under `render_defaults`. These are planning recommendations, not a substitute for measuring the project's frame-render cost. Do not silently reduce the final delivery resolution to make a render succeed. Lower-resolution previews are separate, clearly labeled artifacts.

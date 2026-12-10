@@ -62,6 +62,32 @@ thresholds while the complete shared finish still runs once. These are original
 Python/Pillow/NumPy adaptations, not the source's
 host-specific rendering system. The source manifest identifies their local files.
 
+Section 5 adapts `references/04-cutout-and-rotoscoping.md`,
+`scripts/roto_studio.py` and the limited Polaroid/paper/broadsheet techniques in
+`scripts/tactile_studio.py`. The new cutout studio preserves authorized original
+bytes, real alpha and supplied masks; its installed-model route requires
+explicit existing weights and licence evidence and never downloads a model.
+NumPy supplies the complete grey-key, morphology, contour filling, diffusion
+inpainting and temporal-blend routes. Optional OpenCV and rembg paths are
+reported separately from the paths actually exercised in validation.
+
+All eight tactile prop families are implemented in Python/Pillow/NumPy. Museum
+frames, sculptural ribbons, occluder geometry, Voronoi crumple deformation and
+diagram variants are original implementations requested by this brief, not
+claims about code present in the upstream tactile script. Palette roles, fonts,
+texture strengths and the active chapter come from the existing brand profile.
+The retained source notice and source map distinguish these original additions
+from the narrower upstream adaptations.
+
+Raster sequences retain exact rational source clocks, every PNG hash and paired
+foreground/background registration. Native transparent plates and portable
+project exports consume the actual sequence bytes. This is original integration
+with the existing compositor; no browser animation or video-generation service
+is introduced. The image provider also gains an explicitly injected local
+procedural drawing callable, with per-image recipes and preserved implementation
+sources. These remain honestly labelled procedural illustrations. Default image
+plans and drawings are unchanged when the extension is not requested.
+
 `scripts/archive_fetcher.py` is excluded: an archive URL or collection label cannot establish individual public-domain rights, and its retrieval assumptions do not meet this project's evidence requirements. `scripts/setup_env.sh` is excluded: no installer, account provisioning, model acquisition or new production dependency is adopted. Source references to hosted video/voice/music services, fixed palettes, fixed BPM, creator imitation, automatic vertical framing and beat-derived shot counts are also excluded. The existing style modes, approved shot formula, three layers, six transition meanings, brand profile and review gates retain precedence.
 
 Only this inspected source revision is used for the collage integration. The historical Documentary Grade source adoptions and their preserved notices remain recorded below; this addition does not replace their licensing or claim a new audit of different upstream revisions.

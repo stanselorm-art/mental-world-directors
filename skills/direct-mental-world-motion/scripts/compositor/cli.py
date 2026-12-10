@@ -2,6 +2,7 @@
 # Cadence/finishing manifests expose actual local evaluation of recipes from
 # 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
 # skills/documentary-collage-motion/references/02-colors-and-looks.md,
+# references/04-cutout-and-rotoscoping.md,
 # references/07-production-playbook-and-gotchas.md and scripts/style_grade.py.
 # Copyright (c) 2026 Paul Dantas. MIT; retained notice:
 # third_party/documentary-collage-motion/LICENSE. Manifest IO and exact-clock
@@ -235,6 +236,8 @@ def render_project(scene_path,out,*,start=0,end=None,chunk_frames=30,resume=Fals
     for p in (checkpoint,out/'finishing.json',out/'render_manifest.json',out/'preview_manifest.json'):
         if p.is_symlink():raise ValueError('Output metadata cannot be a symlink')
     report={'schema':'mental-world-render/1','fingerprint':key,'inputs':payload,'scene_path':str(scene_path),'fps':str(renderer.fps),'total_frames':total,'actual_size':list(renderer.size),'delivery_role':'preview' if preview else 'master','frames':records,'requested_range':[start,end],'chunk_frames':chunk_frames,'status':'incomplete','stop_reason':'rendering','execution':{'workers':workers,'checkpoint_writer':'parent','frame_tasks':'one real global frame, with unchanged temporal samples and finishing'}}
+    if renderer.image_sequences.sequences:
+        report['image_sequences']=renderer.image_sequences.describe()
     if renderer.cadence.enabled:
         report['cadence']=renderer.cadence.describe()
         report['cadence']['planned_update_frames']=renderer.cadence.update_frames()

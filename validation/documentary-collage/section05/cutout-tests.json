@@ -1,0 +1,502 @@
+{
+  "base_commit": "427723ac854cd2af00047d8ac463a2e1642e879b",
+  "changed_during_run": [],
+  "command": [
+    "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python",
+    "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/run_current_suite.py"
+  ],
+  "completed_at_utc": "2026-12-10T07:22:33.093839+00:00",
+  "discovery_patterns": [
+    "test_collage_cutouts.py",
+    "test_cutouts.py",
+    "test_asset_manifest.py"
+  ],
+  "elapsed_seconds": 32.63897506400008,
+  "errors": 0,
+  "failures": 0,
+  "limits": [
+    "Real optional-model inference is unverified; registered-session guards are exercised with controlled adapters.",
+    "NumPy/Pillow/FFmpeg paths and actual video keyframes/timing/alpha are tested. No package/model was installed or downloaded.",
+    "These are technical checks, not visual Gate 1 approval, identity authentication or legal ownership proof."
+  ],
+  "log": {
+    "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/final-suite/tests.log",
+    "sha256": "4dbc34e91d3228eeca2aa3b09fa6ca7f7b5ca0d26c02245113c6846dcdf3b39c"
+  },
+  "optional_packages_present": {
+    "cv2": false,
+    "onnxruntime": false,
+    "rembg": false
+  },
+  "recovery_status": "Fresh test run of rebuilt unpublished Section 5 code; old lost receipts and hashes are not reused",
+  "runner": {
+    "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/run_current_suite.py",
+    "sha256": "f6961a06e6faef472e61f2250053ab7414a961ed0074b340b8fa38ceb681c531"
+  },
+  "schema": "documentary-source-bound-tests/1",
+  "skipped": 0,
+  "source_after": {
+    "skills/direct-mental-world-motion/schemas/documentary-look-profile.schema.json": {
+      "bytes": 77961,
+      "sha256": "ca51da01949e423ba252f584ded643cbceff8d42429294bf5918b4d592792a32"
+    },
+    "skills/direct-mental-world-motion/scripts/asset_manifest.py": {
+      "bytes": 11976,
+      "sha256": "871bb421f4da3f32ef2ca3b3863f1c1f74ef6e97b4ca64f51c67d8b4d436e494"
+    },
+    "skills/direct-mental-world-motion/scripts/build_look_profile.py": {
+      "bytes": 52888,
+      "sha256": "0fcb1d778ba79e77c80b141a02d0862ef851c7ce2f18956b248db7958b754260"
+    },
+    "skills/direct-mental-world-motion/scripts/collage_cutouts.py": {
+      "bytes": 66753,
+      "sha256": "88922ab9afb5e422b7b854b08b389d1cd43b0c7647f37ca2a86e39322b52a455"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": {
+      "bytes": 28616,
+      "sha256": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/finishing.py": {
+      "bytes": 12183,
+      "sha256": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py": {
+      "bytes": 21393,
+      "sha256": "0d5dbc4a56b0ba7f96b22479a047a914d8510ab729745f77ca77b67bcafe14a2"
+    },
+    "skills/direct-mental-world-motion/scripts/image_provider.py": {
+      "bytes": 63513,
+      "sha256": "e5670b113e38c2adf72cfefc616489d302875936d92f04125fc2a3536624068d"
+    },
+    "skills/direct-mental-world-motion/scripts/look_profile.py": {
+      "bytes": 35853,
+      "sha256": "14f711e10609b9d67ef38a55a3f214f723d1b9867c2b48ff0e44d7e6d6626cfc"
+    },
+    "skills/direct-mental-world-motion/scripts/make_brand_grade.py": {
+      "bytes": 32700,
+      "sha256": "a11d512ffbd2b64ba5974f354500b49b9d3b96bfa249c085fd64d9cf6d479523"
+    },
+    "skills/direct-mental-world-motion/scripts/prepare_cutouts.py": {
+      "bytes": 25037,
+      "sha256": "31945ea4541666883e9331153f6b6d6638ae9c81b0eeded355657f8ab0a9ddb4"
+    },
+    "skills/direct-mental-world-motion/scripts/validate_look_profile.py": {
+      "bytes": 6948,
+      "sha256": "6a38714c376a42ea79ea2d526e4ca307be933f4c5b2612d35f8f261ecdf5183d"
+    },
+    "skills/direct-mental-world-motion/tests/test_asset_manifest.py": {
+      "bytes": 10286,
+      "sha256": "78ee3ccb4bb14218cbd74803aae2c15be063cd1a090b6c50d844546b421e9f58"
+    },
+    "skills/direct-mental-world-motion/tests/test_collage_cutouts.py": {
+      "bytes": 31956,
+      "sha256": "97855cf1e7295bd87fd7de174e5d96f73b71349b71cd0b8ef334baead50201d0"
+    },
+    "skills/direct-mental-world-motion/tests/test_cutouts.py": {
+      "bytes": 13734,
+      "sha256": "f7cedeba130ca5e168fe0f6f7b0e6c4ab083ea5491e15520eb92eacd1057b86a"
+    }
+  },
+  "source_before": {
+    "skills/direct-mental-world-motion/schemas/documentary-look-profile.schema.json": {
+      "bytes": 77961,
+      "sha256": "ca51da01949e423ba252f584ded643cbceff8d42429294bf5918b4d592792a32"
+    },
+    "skills/direct-mental-world-motion/scripts/asset_manifest.py": {
+      "bytes": 11976,
+      "sha256": "871bb421f4da3f32ef2ca3b3863f1c1f74ef6e97b4ca64f51c67d8b4d436e494"
+    },
+    "skills/direct-mental-world-motion/scripts/build_look_profile.py": {
+      "bytes": 52888,
+      "sha256": "0fcb1d778ba79e77c80b141a02d0862ef851c7ce2f18956b248db7958b754260"
+    },
+    "skills/direct-mental-world-motion/scripts/collage_cutouts.py": {
+      "bytes": 66753,
+      "sha256": "88922ab9afb5e422b7b854b08b389d1cd43b0c7647f37ca2a86e39322b52a455"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": {
+      "bytes": 28616,
+      "sha256": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/finishing.py": {
+      "bytes": 12183,
+      "sha256": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989"
+    },
+    "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py": {
+      "bytes": 21393,
+      "sha256": "0d5dbc4a56b0ba7f96b22479a047a914d8510ab729745f77ca77b67bcafe14a2"
+    },
+    "skills/direct-mental-world-motion/scripts/image_provider.py": {
+      "bytes": 63513,
+      "sha256": "e5670b113e38c2adf72cfefc616489d302875936d92f04125fc2a3536624068d"
+    },
+    "skills/direct-mental-world-motion/scripts/look_profile.py": {
+      "bytes": 35853,
+      "sha256": "14f711e10609b9d67ef38a55a3f214f723d1b9867c2b48ff0e44d7e6d6626cfc"
+    },
+    "skills/direct-mental-world-motion/scripts/make_brand_grade.py": {
+      "bytes": 32700,
+      "sha256": "a11d512ffbd2b64ba5974f354500b49b9d3b96bfa249c085fd64d9cf6d479523"
+    },
+    "skills/direct-mental-world-motion/scripts/prepare_cutouts.py": {
+      "bytes": 25037,
+      "sha256": "31945ea4541666883e9331153f6b6d6638ae9c81b0eeded355657f8ab0a9ddb4"
+    },
+    "skills/direct-mental-world-motion/scripts/validate_look_profile.py": {
+      "bytes": 6948,
+      "sha256": "6a38714c376a42ea79ea2d526e4ca307be933f4c5b2612d35f8f261ecdf5183d"
+    },
+    "skills/direct-mental-world-motion/tests/test_asset_manifest.py": {
+      "bytes": 10286,
+      "sha256": "78ee3ccb4bb14218cbd74803aae2c15be063cd1a090b6c50d844546b421e9f58"
+    },
+    "skills/direct-mental-world-motion/tests/test_collage_cutouts.py": {
+      "bytes": 31956,
+      "sha256": "97855cf1e7295bd87fd7de174e5d96f73b71349b71cd0b8ef334baead50201d0"
+    },
+    "skills/direct-mental-world-motion/tests/test_cutouts.py": {
+      "bytes": 13734,
+      "sha256": "f7cedeba130ca5e168fe0f6f7b0e6c4ab083ea5491e15520eb92eacd1057b86a"
+    }
+  },
+  "started_at_utc": "2026-12-10T07:22:00.454858+00:00",
+  "successful": true,
+  "tests": [
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_actual_cross_process_model_lock_prevents_overlap",
+      "seconds": 0.38775310699998045,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_ambiguous_rectangular_alpha_is_preserved_until_padding_is_declared",
+      "seconds": 1.050413031000062,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_bounded_distance_matches_independent_nearest_point_geometry",
+      "seconds": 0.004130232000079559,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_clean_has_real_silhouette_separate_brand_shadows_and_receipts",
+      "seconds": 0.5392630210001244,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_diffusion_preserves_known_pixels",
+      "seconds": 0.03590594199999941,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_existing_partial_alpha_precedes_masks_and_is_not_squared",
+      "seconds": 0.5642848530001174,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_invalid_options_and_existing_results_are_preserved",
+      "seconds": 0.9602730729998257,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_legacy_dispatch_works_and_preserves_old_route_and_cleanup_controls",
+      "seconds": 0.5106572679999317,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_local_registered_architectures_bypass_download_and_use_single_cpu_threads",
+      "seconds": 0.002886257000000114,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_markerless_legacy_provider_is_replayed_without_a_second_grade",
+      "seconds": 2.9143630720000147,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_markerless_recipe_must_reproduce_actual_pixels",
+      "seconds": 1.3909016430000065,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_mask_shape_rights_and_changed_source_fail_before_publication",
+      "seconds": 1.717887575999839,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_micro_puppet_has_actual_shutter_and_rejects_missing_or_invalid_joints",
+      "seconds": 2.0339916919999723,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_numpy_temporal_blend_is_measured_and_not_claimed_as_flow",
+      "seconds": 0.0014413259998491412,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_outputs_are_hash_bound_and_repeatable_without_changing_inputs",
+      "seconds": 1.1657678639999176,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_prepared_pixels_are_checked_before_derivation_and_restamped",
+      "seconds": 1.1952188059999571,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_puppet_parent_joint_actually_carries_prop_and_two_step_pixels_change",
+      "seconds": 0.5215713170000527,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_real_cli_outputs_an_actual_diorama_and_full_provenance",
+      "seconds": 0.9004171879998921,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_real_existing_video_alpha_and_fractional_rate",
+      "seconds": 1.3389027650000571,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_real_roto_exports_matching_keyframes_actual_alpha_and_even_padding",
+      "seconds": 1.6631875870000385,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_real_trim_starts_at_exact_source_frame_and_local_zero",
+      "seconds": 1.4831279429999995,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_selective_colour_has_one_colour_subject_and_monochrome_background",
+      "seconds": 0.5703118060000634,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_solid_contour_fills_holes_and_removes_detached_specks",
+      "seconds": 0.006378720999919096,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_split25d_real_numpy_layers_are_aligned_and_reconstruction_disclosed",
+      "seconds": 0.4780169789999036,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_supplied_mask_precedes_configured_available_model_in_both_apis",
+      "seconds": 0.4906384880000587,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_temporal_smoothing_survives_all_final_cleanup_in_actual_pngs",
+      "seconds": 2.4942421719999857,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_torn_border_has_deckle_and_separately_prepared_profile_paper",
+      "seconds": 1.1499188370000866,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_unavailable_optional_model_is_an_explicit_grey_fallback",
+      "seconds": 1.1314650110000457,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_used_mask_is_rechecked_after_processing_before_atomic_publish",
+      "seconds": 0.515557365000177,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_verified_provider_fit_padding_is_not_a_grey_subject_rectangle",
+      "seconds": 2.015385679000019,
+      "status": "pass"
+    },
+    {
+      "id": "test_collage_cutouts.CollageCutoutTests.test_video_masks_use_odd_original_coordinates_before_codec_padding",
+      "seconds": 1.4699213789999703,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_auto_prefers_usable_alpha_over_configured_model_or_mask",
+      "seconds": 0.006690009000067221,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_color_key_removes_explicit_background_and_preserves_subject",
+      "seconds": 0.005944320000025982,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_color_key_soft_threshold_is_parameterized",
+      "seconds": 0.0006399439998858725,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_empty_source_and_overeroded_subject_are_rejected",
+      "seconds": 0.002929922000021179,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_exif_orientation_is_applied_before_mask_dimensions",
+      "seconds": 0.009253241000124035,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_existing_alpha_keeps_partial_opacity_without_double_multiplication",
+      "seconds": 0.0037598159999561176,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_existing_output_is_preserved",
+      "seconds": 0.0007841269998607459,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_feather_never_restores_excluded_background_pixels",
+      "seconds": 0.0008277609999822744,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_fully_opaque_alpha_is_not_claimed_as_extracted_subject",
+      "seconds": 0.002701013999967472,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_invalid_icc_is_an_actionable_error",
+      "seconds": 0.008914576000051966,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_mask_combines_existing_alpha_once",
+      "seconds": 0.006953649000024598,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_mask_dimensions_cannot_be_silently_stretched",
+      "seconds": 0.0027349749998393236,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_missing_model_license_prevents_inference",
+      "seconds": 0.002000180999857548,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_network_guard_denies_socket_activity_without_affecting_local_io",
+      "seconds": 0.0006402340000022377,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_one_and_two_pixel_chokes_reduce_exact_matte_support",
+      "seconds": 0.0005237630000465288,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_optional_worker_receives_only_explicit_local_configuration",
+      "seconds": 0.006467310000061843,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_outputs_and_provenance_are_deterministic_and_hash_verified",
+      "seconds": 0.010429155000110768,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_shadow_and_subject_share_padding_with_measured_offset",
+      "seconds": 0.005498950999935914,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_unavailable_optional_model_can_use_explicit_mask_without_download",
+      "seconds": 0.0069334479999270116,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_unlicensed_and_changed_assets_fail_before_image_use",
+      "seconds": 0.0009185849999084894,
+      "status": "pass"
+    },
+    {
+      "id": "test_cutouts.CutoutTests.test_worker_constructs_custom_u2net_cpu_session_not_factory",
+      "seconds": 0.0011346339999818156,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_cli_writes_verified_report_and_preserves_sources",
+      "seconds": 0.09400618800009397,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_duplicate_id_unknown_kind_and_empty_document_fail",
+      "seconds": 0.0013629410000248754,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_evidence_path_escape_also_fails",
+      "seconds": 0.0007458699999460805,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_extra_provenance_and_sfx_category_are_preserved",
+      "seconds": 0.0012746400000196445,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_licensed_and_public_domain_require_local_evidence",
+      "seconds": 0.001970637000113129,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_malformed_field_types_and_nonfinite_metadata_fail",
+      "seconds": 0.0009761300000263873,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_manifest_changes_and_memory_tampering_cannot_change_permission",
+      "seconds": 0.0013443939999433496,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_noncommercial_permission_stays_distinct",
+      "seconds": 0.0005815179999899556,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_owned_asset_contract_and_copied_record",
+      "seconds": 0.0011332919998494617,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_path_escape_forms_fail_on_any_host",
+      "seconds": 0.0009110139999393141,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_selecting_wrong_id_or_kind_fails",
+      "seconds": 0.0010061349998977676,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_stale_asset_and_proof_hashes_fail_at_use_time",
+      "seconds": 0.002307953999888923,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_symlink_escape_fails_and_internal_link_is_confined",
+      "seconds": 0.001336671999979444,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_symlink_loop_is_a_declared_validation_error",
+      "seconds": 0.0006499290000192559,
+      "status": "pass"
+    },
+    {
+      "id": "test_asset_manifest.AssetManifestTests.test_unknown_missing_and_incompatible_permissions_fail",
+      "seconds": 0.0022436799999923096,
+      "status": "pass"
+    }
+  ],
+  "tests_run": 67
+}

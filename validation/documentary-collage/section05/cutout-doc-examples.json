@@ -1,0 +1,52 @@
+{
+  "actual_outputs": {
+    "clean": {
+      "gate1": "unreviewed",
+      "outputs": 5,
+      "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/doc-example/cutout-example/clean/provenance.json",
+      "sha256": "d9924b0afebd57072d2efaadd684f0624ec8157f87f519c5a152d4831613e3df"
+    },
+    "compatibility-clean": {
+      "gate1": "unreviewed",
+      "outputs": 5,
+      "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/doc-example/cutout-example/compatibility-clean/provenance.json",
+      "sha256": "afe2151f545f162c9f6ae335e0da7b257cc41dd2a429f0d671a0f36d847d5f9a"
+    },
+    "diorama": {
+      "gate1": "unreviewed",
+      "outputs": 6,
+      "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/doc-example/cutout-example/diorama/provenance.json",
+      "sha256": "5ce5c1844a6acaace7932a0cb88e76a364d3acf0e2eb8448631aa0b039ac591c"
+    },
+    "puppet": {
+      "gate1": "unreviewed",
+      "outputs": 12,
+      "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/doc-example/cutout-example/puppet/provenance.json",
+      "sha256": "5fb36433b111c23ca232e623aae8745aa00990977ff46a7f32005425d325d730"
+    }
+  },
+  "checks": [
+    {
+      "example": 1,
+      "exit_code": 0,
+      "source_sha256": "a589be2d9496446238c00d3acd96e77c3bee633fabf9731884be96fa8fa1f2c4"
+    },
+    {
+      "example": 2,
+      "exit_code": 0,
+      "source_sha256": "59f0faf804a5c043d84b713d6cd8570d2b7a92938338ee897f08a454e7a25c09"
+    },
+    {
+      "example": "puppet",
+      "exit_code": 0,
+      "source_sha256": "5af998b3fc38862bb35f0e60120a2754d9a537cc3d574e8414cdaf3c56dd7c04"
+    }
+  ],
+  "elapsed_seconds": 6.869475384999987,
+  "guide": {
+    "path": "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/references/collage-cutout-studio.md",
+    "sha256": "c48977aedf5a071d21132295ffaa7100b7d4d82eb21577dc1f2b0ec4d5c5d669"
+  },
+  "schema": "documentary-doc-example-check/1",
+  "scope": "Exact runnable example blocks in current cutout guide; no Gate 1 or Blender/model execution claim"
+}

@@ -1,0 +1,47 @@
+{
+  "schema": "tactile-limited-preview-observations/1",
+  "recorded_utc": "2026-12-10T07:20:17.655174+00:00",
+  "reviewer": "brand_pipeline_audit",
+  "rebuild": true,
+  "historical_visual_decisions_reused": false,
+  "scope": "Six actual image openings, including two native-raster diagnostic compositions. This is a limited component-still review, not a full Gate 1 pass or film acceptance. Remaining output images were checked technically in tests but are not claimed visually inspected.",
+  "gate1": "unreviewed",
+  "observations": [
+    {
+      "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/tactile-preview/northvale/photo-card-polaroid.png",
+      "sha256": "d992c4898184112b8b2ea8f77c2d9f7dc81519d9dd81acdc99ffc7520cc13a62",
+      "method": "view_image, one emitted image per call",
+      "observation": "Native Polaroid opened: complete brand-serif caption and illustrative tag, contained original colour study, matte aged paper."
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/tactile-preview/voltcrate/photo-card-polaroid.png",
+      "sha256": "51ca6bd02e4a79eefc47da14b6ec538773f65c79e793b4df63b9cc296902a200",
+      "method": "view_image, one emitted image per call",
+      "observation": "Native Polaroid opened: complete condensed brand caption/tag, darker brand ground and distinct cooler paper."
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/tactile-preview/northvale-tactile-proof.png",
+      "sha256": "2c173012a3c75e2c4f2d8844405c7ea34089ead1d1265a289103ba25b959d2e1",
+      "method": "view_image, one emitted image per call",
+      "observation": "Opened whole diagnostic: actual alpha exposes hollow frame and bin opening; sampled flat, middle and final crumples have distinct compacting silhouettes/crease relief. Dark green curved-shell relief visible."
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/tactile-preview/voltcrate-tactile-proof.png",
+      "sha256": "500547fe4a8e54601e108571b0c3b6704837451c601cc1666e2938a56b3742df",
+      "method": "view_image, one emitted image per call",
+      "observation": "Opened whole diagnostic: actual alpha exposes hollow frame/bin opening; lime frame/bin and dark ribbon ground differ from Northvale while geometry remains functional. Sampled crumple silhouettes retain actual alpha."
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/tactile-preview/northvale/sheets-sheet_01.png",
+      "sha256": "82aa985f44a7502827e9400a5a0613294ca6e8e4a19e2199d2ee8e3b7c8152e8",
+      "method": "view_image, one emitted image per call",
+      "observation": "Native broadsheet opened: full fictional masthead, readable brand type, complete paper at rotation corners. Symbolic study rules do not claim actual financial or archival content."
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/tactile-preview/voltcrate/sheets-sheet_02.png",
+      "sha256": "cbf1515d5200c21ad4328ce72b1c1deb722f115ebb87c0b328ff77f87b1c70c8",
+      "method": "view_image, one emitted image per call",
+      "observation": "Native ledger opened: complete illustrative masthead and study labels in the brand font, lime rules/marks, no blank rotation corners."
+    }
+  ]
+}

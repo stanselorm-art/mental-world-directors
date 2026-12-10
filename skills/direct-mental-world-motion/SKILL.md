@@ -45,6 +45,8 @@ Honor a request for brand-new elements throughout: author fresh hero art, world 
 
 Use `references/asset-sourcing.md` and `scripts/asset_manifest.py` to verify supplied/licensed assets, rights declarations and actual hashes; missing or incompatible permission blocks use. Prepare separable cutouts with `scripts/prepare_cutouts.py`, inspect light/dark edge previews and retain source, mask, shadow and provenance. Optional local models must already exist with their licence evidence; no implicit downloads. Label 2.5D, full 3D, generated artwork and editable source accurately.
 
+For documentary collage assets, use [references/collage-cutout-studio.md](references/collage-cutout-studio.md) for all six cutout modes, existing-alpha/mask/model/key priority, registered photo layers and exact video masks. Use [references/tactile-props-and-sequences.md](references/tactile-props-and-sequences.md) for brand-derived physical props and verified local raster sequences. Retain every source and grade receipt, inspect real openings and edge coverage, and distinguish a measured export from visual approval. Prepare system-Python textures before optional Blender work; parent multi-part 3D props before moving them.
+
 ## 3. Prepare narration and lock its measured clock
 
 Follow `references/voice-recording-guide.md`. Prefer the user's recording, then another supplied voice, an installed local synthesizer with a licensed local voice, or an available operating-system voice. Respect an already selected fallback; request the recording first only when no recording/authorized choice is established. Preserve raw takes, pickups, exact approved words, pronunciation and intended pauses. Identify synthetic narration and its limits; do not assume permission to clone a real person or add a voice service.
@@ -151,6 +153,7 @@ All abbreviated reference filenames above are under `references/`.
 |---|---|
 | Complete documentary films | `documentary-recipe.md`, `brand-look-system.md`, `documentary-components.md` |
 | Local capabilities and rendering | `production-tiers.md`, `compositor.md`, `remotion-production.md`, `tool-routing.md` |
+| Collage cutouts and physical props | `collage-cutout-studio.md`, `tactile-props-and-sequences.md`, `image-sourcing-adapters.md` |
 | Craft and subject policy | `documentary-grade.md`, `style-modes.md`, `asset-sourcing.md` |
 | Brand/world decisions | `brand-look-system.md`, `brand-framework.md`, `brand-cli-guide.md`, `world-catalogue.json`, `spearix-example.md` |
 | Story, performance and clock | `documentary-writing.md`, `voice-recording-guide.md`, `timing-cli.md` |

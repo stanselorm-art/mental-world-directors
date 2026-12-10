@@ -119,8 +119,15 @@
       "path": "skills/documentary-collage-motion/references/04-cutout-and-rotoscoping.md",
       "sha256": "14485fe6ef8c538fd80af8e50ba72f8ad17ecdd20dff160f5f345180689dcd0a",
       "bytes": 7853,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/collage-cutout-studio.md",
+        "skills/direct-mental-world-motion/references/tactile-props-and-sequences.md",
+        "skills/direct-mental-world-motion/scripts/collage_cutouts.py",
+        "skills/direct-mental-world-motion/scripts/compositor/image_sequence.py",
+        "skills/direct-mental-world-motion/scripts/prepare_cutouts.py",
+        "skills/direct-mental-world-motion/scripts/tactile_props.py"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/references/05-typography-and-modules.md",
@@ -135,9 +142,10 @@
       "bytes": 7354,
       "disposition": "adapted",
       "adapted_files": [
-        "skills/direct-mental-world-motion/scripts/image_provider.py",
         "skills/direct-mental-world-motion/references/image-sourcing-adapters.md",
-        "skills/direct-mental-world-motion/references/shooting-cutout-photos.md"
+        "skills/direct-mental-world-motion/references/shooting-cutout-photos.md",
+        "skills/direct-mental-world-motion/scripts/image_provider.py",
+        "skills/direct-mental-world-motion/scripts/tactile_props.py"
       ]
     },
     {
@@ -171,13 +179,17 @@
       "disposition": "adapted",
       "adapted_files": [
         "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/collage-cutout-studio.md",
         "skills/direct-mental-world-motion/references/documentary-grade.md",
         "skills/direct-mental-world-motion/references/finishing-and-delivery.md",
         "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/references/production-tiers.md",
         "skills/direct-mental-world-motion/references/quality-triage.md",
         "skills/direct-mental-world-motion/references/shot-uniqueness-and-continuity.md",
+        "skills/direct-mental-world-motion/references/tactile-props-and-sequences.md",
         "skills/direct-mental-world-motion/references/transition-grammar.md",
         "skills/direct-mental-world-motion/schemas/mental-world-shot-design.schema.json",
+        "skills/direct-mental-world-motion/scripts/collage_cutouts.py",
         "skills/direct-mental-world-motion/scripts/collage_triage.py",
         "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
         "skills/direct-mental-world-motion/scripts/compositor/cli.py",
@@ -188,7 +200,9 @@
         "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
         "skills/direct-mental-world-motion/scripts/compositor/transfers.py",
         "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+        "skills/direct-mental-world-motion/scripts/prepare_cutouts.py",
         "skills/direct-mental-world-motion/scripts/quality_triage.py",
+        "skills/direct-mental-world-motion/scripts/tactile_props.py",
         "skills/direct-mental-world-motion/scripts/validate_shot_design.py"
       ]
     },
@@ -210,8 +224,13 @@
       "path": "skills/documentary-collage-motion/scripts/roto_studio.py",
       "sha256": "8d298ed446a5d6c271e879b3b0799e21a45ee52679f899755c85c40e70b2340f",
       "bytes": 14750,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/collage-cutout-studio.md",
+        "skills/direct-mental-world-motion/references/tactile-props-and-sequences.md",
+        "skills/direct-mental-world-motion/scripts/collage_cutouts.py",
+        "skills/direct-mental-world-motion/scripts/compositor/image_sequence.py"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/scripts/setup_env.sh",
@@ -259,8 +278,11 @@
       "path": "skills/documentary-collage-motion/scripts/tactile_studio.py",
       "sha256": "003921027feb5e9e45d7c7dc4b9957cd38c61c86a35fbb0925b5072ee6aad324",
       "bytes": 9764,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/tactile-props-and-sequences.md",
+        "skills/direct-mental-world-motion/scripts/tactile_props.py"
+      ]
     }
   ]
 }

@@ -20,8 +20,10 @@ from datetime import date, datetime, timezone
 from fractions import Fraction
 import hashlib
 import ipaddress
+import inspect
 import json
 import math
+import marshal
 import os
 from pathlib import Path
 import re
@@ -527,13 +529,42 @@ def _procedural(request, profile, target):
             "disclosure":"Original procedural illustration; not a photograph, genuine archival document or depiction of a real event.","generated_at":_now()}
 
 
+def _factory_contract(factory):
+    """Bind explicitly injected Python drawing code; JSON never imports code.
+
+    Callers declare every local implementation/recipe dependency. This records
+    those files and the callable's own source, not an inferred dependency graph.
+    """
+    if factory is None:
+        return None
+    if not isinstance(factory, dict) or not callable(factory.get("render")):
+        raise ValueError("A procedural factory requires an explicit Python render callable")
+    if not inspect.isfunction(factory["render"]) or factory["render"].__closure__:
+        raise ValueError("Use a module-level procedural function with explicit recipe data, not hidden closure state")
+    source = inspect.getsourcefile(factory["render"])
+    if source is None or not Path(source).is_file():
+        raise ValueError("The procedural callable must have a real, reviewable source file")
+    declared = factory.get("source_files")
+    if not isinstance(declared, list) or not declared:
+        raise ValueError("Declare the procedural implementation and recipe source files")
+    files = {_file(path)["path"]: _file(path) for path in [source, *declared]}
+    return {"id": _id(factory.get("id")), "version": _text(factory.get("version"), "factory version"),
+            "description": _text(factory.get("description"), "factory description"),
+            "callable": {"qualified_name": factory["render"].__qualname__,
+                         "code_sha256": hashlib.sha256(marshal.dumps(factory["render"].__code__)).hexdigest()},
+            "source_files": [files[path] for path in sorted(files)],
+            "scope": "Explicit callable source and caller-declared local dependencies; no automatic dependency discovery."}
+
+
 class ImageSession:
     """One writer per project; atomically journal every request and actual result."""
-    def __init__(self, project_dir, capabilities=None, adapters=None, *, project_use="commercial", generation_enabled=True):
+    def __init__(self, project_dir, capabilities=None, adapters=None, *, project_use="commercial", generation_enabled=True, procedural_factory=None):
         if project_use not in {"commercial", "noncommercial"} or type(generation_enabled) is not bool:
             raise ValueError("Supply explicit project use and generation-enabled boolean")
         self.root=_guard(project_dir); self.root.mkdir(parents=True,exist_ok=True)
         self.adapters=dict(adapters or {})
+        self.procedural_factory=procedural_factory
+        self.factory_contract=_factory_contract(procedural_factory)
         self.capabilities=detect_providers(capabilities,self.adapters)
         self.project_use=project_use; self.generation_enabled=generation_enabled
         self.plan_path=self.root/"image_plan.json"; self.provenance_path=self.root/"provenance.json"
@@ -555,7 +586,34 @@ class ImageSession:
             raise ValueError("Image plan integrity check failed")
         if plan["project_use"]!=self.project_use or plan["generation_enabled"]!=self.generation_enabled:
             raise ValueError("Resume with the same declared project use and generation setting")
+        if plan.get("procedural_factory") is not None:
+            self._verify_factory(plan["procedural_factory"])
         return plan
+
+    def _verify_factory(self, expected=None):
+        current=_factory_contract(self.procedural_factory)
+        if current is None or current!=self.factory_contract or (expected is not None and current!=expected):
+            raise ValueError("Procedural factory or declared source bytes changed; create a new image plan")
+        return current
+
+    def _custom_procedural(self, request, profile, target):
+        contract=self._verify_factory(request["procedural_factory"])
+        target=self._owned(target)
+        target.parent.mkdir(parents=True,exist_ok=True)
+        if target.exists():
+            raise ValueError("An unrecorded procedural result already occupies its immutable target")
+        result=self.procedural_factory["render"](deepcopy(request),deepcopy(profile),target)
+        self._verify_factory(contract)
+        if not isinstance(result,dict) or "path" not in result or self._owned(result["path"])!=target or not target.is_file():
+            raise ValueError("A procedural factory must write and return the exact requested project PNG")
+        preserved=[_preserve(_verify(record),self.root/"procedural_sources",contract["id"]+"-"+str(i))
+                   for i,record in enumerate(contract["source_files"])]
+        result=dict(result)
+        result.update(provider_name="Original procedural artwork: "+contract["id"],
+                      procedural={"factory":contract,"recipe":deepcopy(request["procedural_recipe"]),"preserved_sources":preserved})
+        result.setdefault("disclosure","Original procedural illustration; invented artwork, not archival evidence.")
+        result.setdefault("rights",{"license":"Original project procedural artwork", "attribution":"Implementation and recipe sources retained with the image provenance."})
+        return result
 
     def create_plan(self,rows,*,look_profile):
         if not isinstance(rows,list) or not rows:
@@ -572,10 +630,12 @@ class ImageSession:
             request=self._request(row["purpose"],row["prompt"],row["aspect"],row["size"],row.get("cutout_ready",False),profile,output,
                                   asset_id=ident,shot_id=row["shot_id"],template=row.get("template"),subject_kind=row.get("subject_kind","illustrative"),subject_type=row.get("subject_type","object"),
                                   reuse_approved=row.get("reuse_approved",False),input_images=row.get("input_images"),
-                                  look_chapter=row.get("look_chapter"),pregrade_policy=row.get("pregrade_policy","error"),pregrade_reason=row.get("pregrade_reason"))
+                                  look_chapter=row.get("look_chapter"),pregrade_policy=row.get("pregrade_policy","error"),pregrade_reason=row.get("pregrade_reason"),procedural_recipe=row.get("procedural_recipe"))
             row.update(status="planned",request=request,attempts=[],result=None,chosen_provider=self._candidate_order(request,row.get("supplied"),row.get("web"))[0]["id"])
             prepared.append(row)
         contract={"rows":rows,"look_profile_sha256":profile["_runtime"]["sha256"],"project_use":self.project_use,"generation_enabled":self.generation_enabled}
+        if any("procedural_recipe" in r["request"] for r in prepared):
+            contract["procedural_factory"]=self._verify_factory()
         fingerprint=_digest(contract)
         if self.plan_path.exists():
             plan=self._plan()
@@ -587,6 +647,7 @@ class ImageSession:
               "generation_enabled":self.generation_enabled,"look_profile":_file(profile["_runtime"]["profile_path"]),
               "capabilities":self.capabilities,"total_images":len(prepared),"count_notice":"Show this complete image list and total to the user before production.",
               "images":prepared,"paid_confirmations":{},"status":"planned","notice":NOTICE}
+        if "procedural_factory" in contract:plan["procedural_factory"]=contract["procedural_factory"]
         self._save_plan(plan);return plan
 
     def confirm_paid_images(self,provider_id,*,expected_image_count,actor,confirmation):
@@ -600,7 +661,7 @@ class ImageSession:
 
     def _request(self,purpose,prompt,aspect,size,cutout_ready,look_profile,out_path,*,asset_id,shot_id=None,template=None,
                  subject_kind="illustrative",subject_type="object",reuse_approved=False,input_images=None,
-                 look_chapter=None,pregrade_policy="error",pregrade_reason=None):
+                 look_chapter=None,pregrade_policy="error",pregrade_reason=None,procedural_recipe=None):
         if type(cutout_ready) is not bool or subject_type not in {"object","person","place","event","document","texture","logo"}:
             raise ValueError("Use a boolean cutout flag and a supported subject type")
         if input_images and not reuse_approved: raise ValueError("Generated-image reuse requires explicit user approval")
@@ -618,6 +679,11 @@ class ImageSession:
             if pregrade_policy=="preserve_existing":_text(pregrade_reason,"explicit existing-treatment reason")
             record.update(look_preset=profile["look_preset"],look_chapter=profile.get("_active_chapter"),
                           grade_identity=grade_identity(profile),pregrade_policy=pregrade_policy,pregrade_reason=pregrade_reason)
+        if procedural_recipe is not None:
+            if not isinstance(procedural_recipe,dict) or not procedural_recipe:
+                raise ValueError("A procedural recipe must be a nonempty JSON object")
+            record["procedural_recipe"]=json.loads(_canonical(procedural_recipe))
+            record["procedural_factory"]=self._verify_factory()
         record["request_sha256"]=_digest(record);return record
 
     def _candidate_order(self,request,supplied,web):
@@ -632,6 +698,7 @@ class ImageSession:
     def _check_result(self,result):
         for key in ("output","original"):
             _verify(result["provenance"][key])
+        for record in result["provenance"].get("procedural",{}).get("preserved_sources",[]):_verify(record)
         rights=result["provenance"].get("rights",{})
         if rights.get("rights_evidence"): _verify(rights["rights_evidence"])
         if rights.get("release_evidence"): _verify(rights["release_evidence"])
@@ -719,6 +786,7 @@ class ImageSession:
              "rights":rights,"edits":edits,"intended_use":"collage in the recorded project","disclosure":disclosure,"on_screen_label_required":request["subject_kind"]=="real" and provider["kind"] in {"host","connector","local_model","procedural"},
              "interpretation":result.get("interpretation"),"attempts":deepcopy(attempts),"substitution_reasons":[a["reason"] for a in attempts if a.get("status") in {"refused","unavailable","paid_confirmation_missing","generation_disallowed"}],
              "gate1":"unreviewed","notice":NOTICE}
+        if result.get("procedural") is not None:row["procedural"]=deepcopy(result["procedural"])
         data=_load(self.provenance_path) if self.provenance_path.exists() else {"schema":PROVENANCE_SCHEMA,"images":[],"notice":NOTICE}
         if any(r["asset_id"]==row["asset_id"] for r in data["images"]):raise ValueError("Provenance id already exists")
         data["images"].append(row);_json(self.provenance_path,data);self._credits(data)
@@ -740,11 +808,11 @@ class ImageSession:
 
     def request_image(self,purpose,prompt,aspect,size,cutout_ready,look_profile,out_path,*,asset_id=None,shot_id=None,template=None,
                       subject_kind="illustrative",subject_type="object",supplied=None,web=None,reuse_approved=False,input_images=None,
-                      refused_providers=None,look_chapter=None,pregrade_policy="error",pregrade_reason=None):
+                      refused_providers=None,look_chapter=None,pregrade_policy="error",pregrade_reason=None,procedural_recipe=None):
         profile=_asset_profile(_profile(look_profile),look_chapter)
         request=self._request(purpose,prompt,aspect,size,cutout_ready,profile,out_path,asset_id=asset_id or Path(out_path).stem,
                               shot_id=shot_id,template=template,subject_kind=subject_kind,subject_type=subject_type,reuse_approved=reuse_approved,input_images=input_images,
-                              look_chapter=profile.get("_active_chapter"),pregrade_policy=pregrade_policy,pregrade_reason=pregrade_reason)
+                              look_chapter=profile.get("_active_chapter"),pregrade_policy=pregrade_policy,pregrade_reason=pregrade_reason,procedural_recipe=procedural_recipe)
         stored=self._stored(request["asset_id"],request["request_sha256"])
         if stored:return stored
         attempts=[];refused_providers=refused_providers or {}
@@ -776,7 +844,7 @@ class ImageSession:
                     result={"path":web["path"],"rights":web["metadata"],"provider_name":"Licensed web source"}
                 elif kind=="procedural":
                     target=self.root/"procedural"/(request["asset_id"]+"-"+request["request_sha256"][:12]+".png")
-                    result=_procedural(request,profile,target)
+                    result=self._custom_procedural(request,profile,target) if "procedural_recipe" in request else _procedural(request,profile,target)
                 else:
                     result=self.adapters[ident](deepcopy(request))
                     if not isinstance(result,dict):raise ValueError("An image adapter must return a result object")
@@ -801,7 +869,7 @@ class ImageSession:
             result=self.request_image(row["purpose"],row["prompt"],row["aspect"],row["size"],row.get("cutout_ready",False),profile,self.root/row["out_path"],
                 asset_id=row["id"],shot_id=row["shot_id"],template=row.get("template"),subject_kind=row.get("subject_kind","illustrative"),subject_type=row.get("subject_type","object"),
                 supplied=row.get("supplied"),web=row.get("web"),input_images=row.get("input_images"),reuse_approved=row.get("reuse_approved",False),refused_providers=row.get("refused_providers"),
-                look_chapter=row.get("look_chapter"),pregrade_policy=row.get("pregrade_policy","error"),pregrade_reason=row.get("pregrade_reason"))
+                look_chapter=row.get("look_chapter"),pregrade_policy=row.get("pregrade_policy","error"),pregrade_reason=row.get("pregrade_reason"),procedural_recipe=row.get("procedural_recipe"))
             row.update(status=result["status"],result=result,attempts=result.get("attempts",result.get("provenance",{}).get("attempts",[])))
             plan["status"]="in_progress";self._save_plan(plan)
         plan["status"]="complete" if all(r["status"]=="done" for r in plan["images"]) else "awaiting_external_result"

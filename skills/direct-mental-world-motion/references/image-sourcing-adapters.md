@@ -148,6 +148,31 @@ All seven templates inject the active palette roles, paper/surface/edge/grain ma
 
 The procedural interpretation is recorded explicitly. It is an illustrative substitute, not an exact photograph or proof that a requested real object was photographed. Inspect it and improve the scene when its meaning or craft falls short. No fallback automatically receives a visual pass.
 
+## Author a scene-specific procedural drawing
+
+The default procedural templates remain useful for general substitutes. A film may need exact original drawings such as a particular machine, an occluder or a visual metaphor. Inject an explicit Python drawing callable into `ImageSession` and put a `procedural_recipe` object on each row that needs it. The drawing still runs under provider kind `procedural`; it is never labelled as a user photograph or a generated model result.
+
+```python
+from pathlib import Path
+from film_drawings import draw_asset
+
+factory = {
+    "id": "film-original-art",
+    "version": "1",
+    "description": "Original drawings for the film's approved prop list",
+    "render": draw_asset,
+    "source_files": [Path("film_drawings.py"), Path("prop_recipes.json")],
+}
+session = ImageSession("outputs/film-images", generation_enabled=False,
+                       procedural_factory=factory)
+```
+
+`draw_asset(request, profile, target)` writes the exact requested PNG and returns `{"path": str(target), "interpretation": "Description of the actual drawing"}`. It reads its dimensions from `request["size"]`, its recipe from `request["procedural_recipe"]`, and all colours, type and materials from the supplied profile. Use the same drawing route as a fallback in generation-enabled plans. External provider refusals remain recorded separately from the eventual illustration.
+
+The factory's id, version, description, callable bytecode, source and declared local dependencies are hashed into the request and plan. Use a module-level function without hidden closure state. Declare every implementation, recipe and asset dependency; this mechanism does not infer a Python dependency graph. Exact implementation copies are preserved under `procedural_sources/` and linked from image provenance. Source changes before or during drawing, altered retained copies, changed recipes and mismatched resume settings fail visibly. The output path must remain the exact target inside the image project. Do not treat an implementation exception as a provider outage.
+
+Recipes are JSON data, with finite numbers and no imports or executable snippets. The command-line plan does not import a module named in JSON. A host integrates its already reviewed callable through the Python API. Rows without `procedural_recipe` continue using the existing template implementation; their plan contracts and pixels are unchanged.
+
 ## Factual subjects and marks
 
 Classify each row as `real`, `illustrative` or `fictional`, and declare its subject type. Real people, real events and genuine documents do not go to generation through this interface. Use a cleared real source, or a visibly illustrative symbolic fallback. The latter records `on_screen_label_required: true` so factual films disclose the reconstruction. Generated people are fictional; generated paper never pretends to be a genuine court record, patent or newspaper. Invented document mastheads, if needed, are composed as real type separately.

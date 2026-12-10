@@ -1,0 +1,70 @@
+{
+  "frame_count": 6,
+  "profile": {
+    "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/moving-fixture/look/look_profile.json",
+    "sha256": "cab34c75f331870219c9d805855d1f2e3246c582c0e9ca75ab0b0f306bdcf95e"
+  },
+  "provenance": {
+    "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/moving-fixture/roto_video/provenance.json",
+    "sha256": "5da26548926cb22edce5dfea5105c7d2ac871d60e01e2243c10f873201233ddf"
+  },
+  "recorded_at_utc": "2026-12-10T07:21:13.408458+00:00",
+  "recovery_status": "Fresh production from rebuilt current source; no historical hash or test inheritance",
+  "runner": {
+    "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/produce_fixture.py",
+    "sha256": "cb1cc1a464f05604b918f468f0f53539558b893fb8df556134b2fe52f51d45f4"
+  },
+  "schema": "documentary-producer-fixture/1",
+  "scope": "Actual local moving frames, source-coordinate matte, continuous temporal blend, paired all-intra encode and decoded-alpha verification; no model inference or visual acceptance.",
+  "source_command": [
+    "/usr/bin/ffmpeg",
+    "-v",
+    "error",
+    "-framerate",
+    "12",
+    "-start_number",
+    "0",
+    "-i",
+    "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/moving-fixture/original_frames/frame_%08d.png",
+    "-frames:v",
+    "6",
+    "-c:v",
+    "ffv1",
+    "-level",
+    "3",
+    "-g",
+    "1",
+    "-pix_fmt",
+    "bgr0",
+    "-threads",
+    "1",
+    "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/moving-fixture/original_moving_shapes.mkv"
+  ],
+  "source_files_after": {
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/asset_manifest.py": "871bb421f4da3f32ef2ca3b3863f1c1f74ef6e97b4ca64f51c67d8b4d436e494",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_cutouts.py": "88922ab9afb5e422b7b854b08b389d1cd43b0c7647f37ca2a86e39322b52a455",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/finishing.py": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/prepare_cutouts.py": "31945ea4541666883e9331153f6b6d6638ae9c81b0eeded355657f8ab0a9ddb4"
+  },
+  "source_files_before": {
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/asset_manifest.py": "871bb421f4da3f32ef2ca3b3863f1c1f74ef6e97b4ca64f51c67d8b4d436e494",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_cutouts.py": "88922ab9afb5e422b7b854b08b389d1cd43b0c7647f37ca2a86e39322b52a455",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/finishing.py": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/prepare_cutouts.py": "31945ea4541666883e9331153f6b6d6638ae9c81b0eeded355657f8ab0a9ddb4"
+  },
+  "source_manifest": {
+    "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuilt-cutouts/moving-fixture/source_manifest.json",
+    "sha256": "bb8dcf449253bb9906e07c762d8c32c3f20483a9f41a9aad44a4d17b7e98058f"
+  },
+  "source_unchanged": true,
+  "temporal_coverage_changes": [
+    0,
+    298,
+    446,
+    583,
+    655,
+    657
+  ]
+}

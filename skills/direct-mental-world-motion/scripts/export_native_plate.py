@@ -13,6 +13,7 @@ Shared full-film finishing is deliberately applied after composition, once.
 # skills/documentary-collage-motion/references/01-motion-and-easing.md and
 # skills/documentary-collage-motion/references/02-colors-and-looks.md and
 # skills/documentary-collage-motion/references/03-transitions-catalog.md and
+# skills/documentary-collage-motion/references/04-cutout-and-rotoscoping.md and
 # skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md and
 # skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
 # Final whole-raster hold sequencing also adapts scripts/style_grade.py;
@@ -38,6 +39,7 @@ from compositor.components import render_component
 from compositor.profile_skin import profile_evidence,profile_from,skin_component,skin_type
 from compositor.typography import plane_size,render_type
 from compositor.physical_motion import MOTION_FIELDS
+from compositor.image_sequence import validate_image_spec
 from look_profile import read_json
 
 SCHEMA="documentary-native-plate/1"
@@ -64,8 +66,7 @@ def validate_spec(value):
         if any(type(v)is not int or v<=0 for v in size) or size[0]*size[1]>64_000_000:
             raise ValueError("A scene plate needs real positive master dimensions")
     else:size=plane_size(value["spec"])
-    if value["kind"]=="image" and (not isinstance(value["spec"].get("path"),str) or not value["spec"]["path"].strip() or "://" in value["spec"]["path"]):
-        raise ValueError("An image plate needs a local source path")
+    validate_image_spec({**value["spec"], "kind": value["kind"]})
     if "canvas_size" in value:
         canvas=value["canvas_size"]
         if not isinstance(canvas,(list,tuple)) or len(canvas)!=2 or any(type(v)is not int or v<=0 for v in canvas) or canvas[0]*canvas[1]>64_000_000:
@@ -305,6 +306,8 @@ def export_plate(specification,output,*,resume=False):
     if motion_renderer is not None:
         report["motion_scope"]="Native physical geometry and three real temporal samples are already in each RGBA frame. Composite at the authored placement; do not repeat layer motion/blur. Shared master finishing still happens once."
         report["physical_motion_events"]=motion_renderer.motion_events
+        if motion_renderer.image_sequences.sequences:
+            report["image_sequences"]=motion_renderer.image_sequences.describe()
     if scene_renderer is not None:
         report.update(alpha="Opaque full composition stored as straight RGBA PNG, alpha 255; not a transparent multi-layer group",
                       finishing_scope="Already fully graded and finished exactly once. Place at native master size without a second grade, grain, motion, transition or blur pass.",
@@ -312,6 +315,8 @@ def export_plate(specification,output,*,resume=False):
                       seed=scene_renderer.scene.get("seed",0),
                       physical_motion_events=scene_renderer.motion_events)
         if scene_renderer.cadence.enabled:report["cadence"]=scene_renderer.cadence.describe()
+        if scene_renderer.image_sequences.sequences:
+            report["image_sequences"]=scene_renderer.image_sequences.describe()
     elif profile.get("cadence","smooth")!="smooth":
         report["cadence"]={"mode":profile["cadence"],"phase_frames":profile.get("cadence_phase",0),
                            "application":"Deferred until final whole-composition finishing; isolated RGBA frames remain smooth and ungraded"}

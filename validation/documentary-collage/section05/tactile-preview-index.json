@@ -1,0 +1,1054 @@
+{
+  "schema": "documentary-tactile-preview-evidence/1",
+  "rebuild_after_workspace_reset": true,
+  "historical_results_reused": false,
+  "scope": "Limited component still evidence. Two new native-raster diagnostic compositions are retained. These are not finished movie frames, full Gate 1 acceptance, continuous playback, or listening evidence.",
+  "source_scope": "Original local synthetic colour study and diagram; no user assets or historical claims.",
+  "source_spec_sha256": "4a41046ff0a731810a92cb3d6dfebaf7d6659dd769d765e3e9faeaa7f51c1cd5",
+  "retained_files": [
+    {
+      "path": "tactile-northvale-proof.png",
+      "sha256": "2c173012a3c75e2c4f2d8844405c7ea34089ead1d1265a289103ba25b959d2e1",
+      "size_bytes": 314806
+    },
+    {
+      "path": "tactile-voltcrate-proof.png",
+      "sha256": "500547fe4a8e54601e108571b0c3b6704837451c601cc1666e2938a56b3742df",
+      "size_bytes": 338684
+    },
+    {
+      "path": "tactile-tests.json",
+      "sha256": "c64e66271a5cc6a4dd9fd6c7ed5828ad4b9224245c5a4e86ef0d1866d4b16052",
+      "size_bytes": 4337
+    },
+    {
+      "path": "tactile-tests.log",
+      "sha256": "40311a2e7ac86d7545915785fd4cacfa727afc8449abe385e55a255a1ed29950",
+      "size_bytes": 3711
+    },
+    {
+      "path": "tactile-preview-observations.json",
+      "sha256": "01a4c25126a6024293eb9e6e881da8b2f1a0519b78dec5418662939f71fc423c",
+      "size_bytes": 3360
+    }
+  ],
+  "brands": [
+    {
+      "brand": "northvale",
+      "look_profile": {
+        "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/tactile-preview/profiles/northvale/look/look_profile.json",
+        "sha256": "558943d4d4ceb456eae2800089fa33a2bcb0845305279ce2b4913ad71ba360c4",
+        "look_preset": "parchment_scrapbook",
+        "chapter": null,
+        "grade_identity": "0204e6e5a85d12112f417325df607a80a200807dff51cb574ad43938399072ba"
+      },
+      "runtime_source_sha256": "abefd0d4ab70506a861c1436556949b3a6eea74381950de65ead38d201ba23e4",
+      "generated_jobs": 14,
+      "generated_image_count": 45,
+      "full_manifest_sha256": "1a4f1a84aff217be6c4bee6d5f1dee24355129692684fdeb0235467dc1a370d8",
+      "full_manifest_retained_in_git": false,
+      "gate1": "unreviewed",
+      "output_inventory": [
+        {
+          "job_id": "photo-card",
+          "kind": "polaroid",
+          "outputs": [
+            {
+              "path": "photo-card-polaroid.png",
+              "sha256": "d992c4898184112b8b2ea8f77c2d9f7dc81519d9dd81acdc99ffc7520cc13a62",
+              "size": [
+                520,
+                624
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "sheets",
+          "kind": "stopmotion_sheets",
+          "outputs": [
+            {
+              "path": "sheets-sheet_01.png",
+              "sha256": "82aa985f44a7502827e9400a5a0613294ca6e8e4a19e2199d2ee8e3b7c8152e8",
+              "size": [
+                480,
+                640
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "sheets-sheet_02.png",
+              "sha256": "5afdb547ab54f7e7a584dfc89324129350d513426196e2a9e47e789603c640c5",
+              "size": [
+                480,
+                640
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "sheets-sheet_03.png",
+              "sha256": "ace93e76ea3b3c105905bc17c29aeac013ac3b376870a2e7df610f20fe62fac8",
+              "size": [
+                480,
+                640
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "sheets-sheet_04.png",
+              "sha256": "927f011e9cb483b404d5b7b5c6547f212c1110600b08429539317d5d0c5bde5d",
+              "size": [
+                480,
+                640
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "frame",
+          "kind": "museum_frame",
+          "outputs": [
+            {
+              "path": "frame-frame.png",
+              "sha256": "d7f18b63627f1039f26e5064a8d3a4bcc9d7dce75ce2a2aabce20f99d8c4eee8",
+              "size": [
+                400,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "frame-aperture_mask.png",
+              "sha256": "6fb1de05692c31a4eb1275d9115bec8cd2b8466727323a6738a54ae97e1c6ca1",
+              "size": [
+                400,
+                320
+              ],
+              "mode": "L"
+            }
+          ]
+        },
+        {
+          "job_id": "ribbons",
+          "kind": "sculptural_ribbon",
+          "outputs": [
+            {
+              "path": "ribbons-background.png",
+              "sha256": "6be67c70f5dade77c97758a061fe1c4645fe25a9ccebd2e9261431c875f13ddb",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "ribbons-shell_01.png",
+              "sha256": "e4b62fb03724a504008827d3717e420dd026f8520129a534db41d9c4250f6f63",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "ribbons-ao_01.png",
+              "sha256": "a8d9b061f773c58907ae584ff51bb18b700a0c4820ac4081facbc7c179cf7234",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "ribbons-shell_02.png",
+              "sha256": "1dc80d2b2d4564112df63133a8cfb44c5951c3cb2ebe932c9e4d747e23739bb9",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "ribbons-ao_02.png",
+              "sha256": "f644f7a50c851432d557d270621047f0d8499e2d8fe32e063a062fcf77f3d1ba",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "ribbons-shell_03.png",
+              "sha256": "8a88f549703cacfdbfa458df78250dd4a6835a4a5dae9b3c2f80603fbff8a9f6",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "ribbons-ao_03.png",
+              "sha256": "e63661f8fd931c375f542e1abfb94b8d2eac84f028037f3ee7339419f0526d54",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "L"
+            }
+          ]
+        },
+        {
+          "job_id": "mailbox",
+          "kind": "occluder_window",
+          "outputs": [
+            {
+              "path": "mailbox-prop_back.png",
+              "sha256": "820a04dac01fb93451af9380c85ea57333a22fc162cafe2f47ae56e406ff7a65",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "mailbox-opening_mask.png",
+              "sha256": "418f4aab32727d86b58117d729cbc8cce957392ac1920de1522965dcb3616bef",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "mailbox-prop_front.png",
+              "sha256": "8a166af3db7f8de00913771ec8ec50ab1ee38d91e8bbc8be8aaeb9246988de38",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "safe",
+          "kind": "occluder_window",
+          "outputs": [
+            {
+              "path": "safe-prop_back.png",
+              "sha256": "161e5f85595b19f7274fc4d64a044bb4632e65abb3ad000d48e8bbd609ab4d53",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "safe-opening_mask.png",
+              "sha256": "0a45cfcc90f2bddd6f2d4c7deb767b0bb4b57f5b8c4f7c70179f9e1dc9ce70ee",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "safe-prop_front.png",
+              "sha256": "e812cd05dbd93ab66158232a227d9c52fd4171df2ebcdc309625ce9a70a26cf8",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "bin",
+          "kind": "occluder_window",
+          "outputs": [
+            {
+              "path": "bin-prop_back.png",
+              "sha256": "deb747c1e9f3a1dce534d53b2b1f3319b247b62ce1427ae35e7a058714f5cd5f",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "bin-opening_mask.png",
+              "sha256": "5aee2108ff452273d37dd5e76ca14e4f590d40449fc03ff28759bd1eebc9c80c",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "bin-prop_front.png",
+              "sha256": "c14f75af45c91deca8bbae0a292d10c9841248e6c92ed9ac6918ce804e80a51e",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "folder",
+          "kind": "occluder_window",
+          "outputs": [
+            {
+              "path": "folder-prop_back.png",
+              "sha256": "b981fa41bdb1919dac5e69b711ac1d8ba4ccef5f1c48e78b0361fa2862e08730",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "folder-opening_mask.png",
+              "sha256": "f0c6c5ee48489ce18f154467298050282aa001458f21e19172fcc95f426edb98",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "folder-prop_front.png",
+              "sha256": "6903c378b2aea16189c4c6cdea39a8f968fd97a1155e927a59e1f42ea0e8de3f",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "silo",
+          "kind": "occluder_window",
+          "outputs": [
+            {
+              "path": "silo-prop_back.png",
+              "sha256": "85500ec7693eb87faf86b34993d28e25751d10e57dbb17993859118c042f22cc",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "silo-opening_mask.png",
+              "sha256": "ee5928591d4a0ac95924e4c8c7c54c086df4fd50a737650fed7704993a4d45bc",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "silo-prop_front.png",
+              "sha256": "0012321cda723f1f00c2d5a2bbd75315c387426147e4726b860f3258e7581fae",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "crumple",
+          "kind": "crumple_sprites",
+          "outputs": [
+            {
+              "path": "crumple-state_01.png",
+              "sha256": "1d6f275e6b8517fe3daa5bed686ba4133368b8353f1fe0dc6ca706ccf95e695d",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "crumple-crease_01.png",
+              "sha256": "14bf4fc16d7e9f17cb073a83ba89ab04bd4c22a2b6f80f25bf73a67ce7a0a340",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "crumple-state_02.png",
+              "sha256": "2de047828192b1b3b80eaac8bb26aa28ee2c0070062645c69a80540022cf2599",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "crumple-crease_02.png",
+              "sha256": "718316d0f83f45de3cfbef6673eecaa94e845f5c7bc613ded5e54175e8148e30",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "crumple-state_03.png",
+              "sha256": "8d13b5e54d19111f0cd7fdbf07878c1d34aad5746532d472f5c2640123be5759",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "crumple-crease_03.png",
+              "sha256": "52539f8c0480ed782c822b08801e0fe9ecf2128485eadb3306c9213bdf829c98",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "crumple-state_04.png",
+              "sha256": "0414a2ff1043a3534aa6f2ba42ef03a0b51fde603f73807fbc954c7b6ee6638f",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "crumple-crease_04.png",
+              "sha256": "df38caa83e91d5643e437aa748215f25ba6dda1b654917ab7dd809ae7bb420ac",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "crumple-state_05.png",
+              "sha256": "7f45c7e701a6cbefb8c130731166ac9ed0778f7a4589c71b8716769b462cacae",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "crumple-crease_05.png",
+              "sha256": "e1f7c507faa9eac7318864629ebd8e5a55f98ba8b109627a4ae6443fa2af317b",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "L"
+            }
+          ]
+        },
+        {
+          "job_id": "matte_paper",
+          "kind": "texture",
+          "outputs": [
+            {
+              "path": "matte_paper-matte_paper.png",
+              "sha256": "666b49f2f0ee14bd75dcc0f44cb59a4db044e6662c1d5577b52a6180c9e54131",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "chalk_dust",
+          "kind": "texture",
+          "outputs": [
+            {
+              "path": "chalk_dust-chalk_dust.png",
+              "sha256": "b4de5d5570ae1cb74fec2c38d761dec05bb62427e4f9806f432f695e47ff7f55",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "halftone",
+          "kind": "texture",
+          "outputs": [
+            {
+              "path": "halftone-halftone.png",
+              "sha256": "afa5343085b4dfa376f3399928186f7bec345bdbbbb8c521ad6bc993d9c1e0fd",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "diagrams",
+          "kind": "diagram_variants",
+          "outputs": [
+            {
+              "path": "diagrams-ink_on_parchment.png",
+              "sha256": "c126ad770875fd2e35511e4ccf34a122184e68350600d28443cd1b78445b075c",
+              "size": [
+                400,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "diagrams-chalk_on_board.png",
+              "sha256": "be66458617991c53e4d961dfe6846377dd463aa62e5a5d47e411011dcf6daee5",
+              "size": [
+                400,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "diagrams-faint_ink_overlay.png",
+              "sha256": "e8c2cbc6e80e6c90f0a752759c7535a0503fdc90698ede29cb642c36bc7e036d",
+              "size": [
+                400,
+                320
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "brand": "voltcrate",
+      "look_profile": {
+        "path": "/workspace/scratch/c875cf2889e2/collage-section5-rebuild-evidence/tactile-preview/profiles/voltcrate/look/look_profile.json",
+        "sha256": "95528391e09200304b2244c5f952dc5403720f5eda7e89eb2aa2ef4f17ee21c1",
+        "look_preset": "archival_crt",
+        "chapter": null,
+        "grade_identity": "a271dd7512c6dfaf190ee21b397bf0947cf6da585b1a05b3c71fbeafd436cba7"
+      },
+      "runtime_source_sha256": "abefd0d4ab70506a861c1436556949b3a6eea74381950de65ead38d201ba23e4",
+      "generated_jobs": 14,
+      "generated_image_count": 45,
+      "full_manifest_sha256": "d0fdbd744abf87165cee0a05fe1c4a819343697934967627960eea1fe4e22bea",
+      "full_manifest_retained_in_git": false,
+      "gate1": "unreviewed",
+      "output_inventory": [
+        {
+          "job_id": "photo-card",
+          "kind": "polaroid",
+          "outputs": [
+            {
+              "path": "photo-card-polaroid.png",
+              "sha256": "51ca6bd02e4a79eefc47da14b6ec538773f65c79e793b4df63b9cc296902a200",
+              "size": [
+                520,
+                624
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "sheets",
+          "kind": "stopmotion_sheets",
+          "outputs": [
+            {
+              "path": "sheets-sheet_01.png",
+              "sha256": "3485ae44cad247daf9377a3f5baa2961e4c423dde1ac6c7c733d00df1629e862",
+              "size": [
+                480,
+                640
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "sheets-sheet_02.png",
+              "sha256": "cbf1515d5200c21ad4328ce72b1c1deb722f115ebb87c0b328ff77f87b1c70c8",
+              "size": [
+                480,
+                640
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "sheets-sheet_03.png",
+              "sha256": "16f59b3e1c01d0be126a194274f7afc111172ccb18c9116d682dc718cacd27e1",
+              "size": [
+                480,
+                640
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "sheets-sheet_04.png",
+              "sha256": "0a27af734372221bee7f8216709ac9dd5be900cbeb8a8528505fc2258991988c",
+              "size": [
+                480,
+                640
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "frame",
+          "kind": "museum_frame",
+          "outputs": [
+            {
+              "path": "frame-frame.png",
+              "sha256": "f7f5e9a6176cbd5646178d9c4309a0f6e3fc0fb811a3e11b190f868981b9608b",
+              "size": [
+                400,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "frame-aperture_mask.png",
+              "sha256": "6fb1de05692c31a4eb1275d9115bec8cd2b8466727323a6738a54ae97e1c6ca1",
+              "size": [
+                400,
+                320
+              ],
+              "mode": "L"
+            }
+          ]
+        },
+        {
+          "job_id": "ribbons",
+          "kind": "sculptural_ribbon",
+          "outputs": [
+            {
+              "path": "ribbons-background.png",
+              "sha256": "15e3d937ce97a696a15fd6abb6d839f091ba570e5cef7af8cb5166f924ea6c82",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "ribbons-shell_01.png",
+              "sha256": "e858f568ffb74eb179474d2129889933f8a5131fd7d72e47ab0cda137404fd7d",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "ribbons-ao_01.png",
+              "sha256": "870779a812fb7ae1a18b686ed4ca8de73b3ae359c9067f2cb1b3468365cdfe08",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "ribbons-shell_02.png",
+              "sha256": "6d95e01e9849824013102a3a331049fba67cc1af32e680aae0c3648e96b76b14",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "ribbons-ao_02.png",
+              "sha256": "04e741826beffe70d7a259c1ff9729abba9f336791bf02eb5a2c20e6389cfe4d",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "ribbons-shell_03.png",
+              "sha256": "34b826e7aa83362d57e89964a93659e04f3988360374e4413a5cc50750ac106c",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "ribbons-ao_03.png",
+              "sha256": "e04d9b759b1f0ecb47b66cd8c5bf7e7be9e421f5db48cacb347ae36e0f4369c6",
+              "size": [
+                640,
+                360
+              ],
+              "mode": "L"
+            }
+          ]
+        },
+        {
+          "job_id": "mailbox",
+          "kind": "occluder_window",
+          "outputs": [
+            {
+              "path": "mailbox-prop_back.png",
+              "sha256": "6fd668dee62f8b4614341fce88cdd1c5201340dc26d9e012b178bbe17602fff1",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "mailbox-opening_mask.png",
+              "sha256": "418f4aab32727d86b58117d729cbc8cce957392ac1920de1522965dcb3616bef",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "mailbox-prop_front.png",
+              "sha256": "387344d190f311367534bd7ee952fbd758948da86889b8d6338412702a977f50",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "safe",
+          "kind": "occluder_window",
+          "outputs": [
+            {
+              "path": "safe-prop_back.png",
+              "sha256": "ec26f0495cfef09ddffc558df13a8ba907338ec0596a99c956651099ac91253d",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "safe-opening_mask.png",
+              "sha256": "0a45cfcc90f2bddd6f2d4c7deb767b0bb4b57f5b8c4f7c70179f9e1dc9ce70ee",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "safe-prop_front.png",
+              "sha256": "622cd6f05218aa479873be56fb1f05f71bc64e4a05e503eaf58ba3522ed58a6f",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "bin",
+          "kind": "occluder_window",
+          "outputs": [
+            {
+              "path": "bin-prop_back.png",
+              "sha256": "856ca242781691d31b850b2ba3fd265d33cc9e5ce6e9345cd3b28bfc0dfd53ae",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "bin-opening_mask.png",
+              "sha256": "5aee2108ff452273d37dd5e76ca14e4f590d40449fc03ff28759bd1eebc9c80c",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "bin-prop_front.png",
+              "sha256": "ac8decfbb5d00a36094c97ef010a514bdf1517eabfcb298b25e36a80834766da",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "folder",
+          "kind": "occluder_window",
+          "outputs": [
+            {
+              "path": "folder-prop_back.png",
+              "sha256": "3664bf96d4f4a1b758684f93e1d3ff360cfa98d9483099e62885428349ef3457",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "folder-opening_mask.png",
+              "sha256": "f0c6c5ee48489ce18f154467298050282aa001458f21e19172fcc95f426edb98",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "folder-prop_front.png",
+              "sha256": "d93b702f15a5b3e6b2618e348a0fad65ff3a50dd13411c0c9a5f8a51271944db",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "silo",
+          "kind": "occluder_window",
+          "outputs": [
+            {
+              "path": "silo-prop_back.png",
+              "sha256": "5fa42e8de2a589cb3a86887e18ee794a0da4b11e4fc350a462b1ba2006a58de7",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "silo-opening_mask.png",
+              "sha256": "ee5928591d4a0ac95924e4c8c7c54c086df4fd50a737650fed7704993a4d45bc",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "silo-prop_front.png",
+              "sha256": "293d3c6040991ab602e2de718bcd149d4d493c7650a7260dc1a7100f4ee641eb",
+              "size": [
+                320,
+                400
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "crumple",
+          "kind": "crumple_sprites",
+          "outputs": [
+            {
+              "path": "crumple-state_01.png",
+              "sha256": "446108b8e8acec89fc96e375dd930e6bfa84c8996b5c4485fcbff98ce32263c5",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "crumple-crease_01.png",
+              "sha256": "14bf4fc16d7e9f17cb073a83ba89ab04bd4c22a2b6f80f25bf73a67ce7a0a340",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "crumple-state_02.png",
+              "sha256": "2cb04ac66ab3d040681c7039f9220bbe73019e7f6fc5d60da7d4a995c8f68fbe",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "crumple-crease_02.png",
+              "sha256": "718316d0f83f45de3cfbef6673eecaa94e845f5c7bc613ded5e54175e8148e30",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "crumple-state_03.png",
+              "sha256": "dd72418095e728e298aba0a2802497e05c457a595e70bab99197bcc08f6f4f04",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "crumple-crease_03.png",
+              "sha256": "52539f8c0480ed782c822b08801e0fe9ecf2128485eadb3306c9213bdf829c98",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "crumple-state_04.png",
+              "sha256": "7b8dfea38fdc22ebc095be91af7b3486436163d671a8da8ed8ef468f695982f7",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "crumple-crease_04.png",
+              "sha256": "df38caa83e91d5643e437aa748215f25ba6dda1b654917ab7dd809ae7bb420ac",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "L"
+            },
+            {
+              "path": "crumple-state_05.png",
+              "sha256": "0f0af9314e52f5f721f0e04ba40953ab61383f182ed365f39b65c60185aad08b",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "crumple-crease_05.png",
+              "sha256": "e1f7c507faa9eac7318864629ebd8e5a55f98ba8b109627a4ae6443fa2af317b",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "L"
+            }
+          ]
+        },
+        {
+          "job_id": "matte_paper",
+          "kind": "texture",
+          "outputs": [
+            {
+              "path": "matte_paper-matte_paper.png",
+              "sha256": "20f0b3a3d71f0ca81dabfa9ef76822a89cbd050f6728a2487bb78d8f0d910427",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "chalk_dust",
+          "kind": "texture",
+          "outputs": [
+            {
+              "path": "chalk_dust-chalk_dust.png",
+              "sha256": "e2fff457e00760f7b996639a4ada2d8883b9a2b340d505cc18da44e49997704b",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "halftone",
+          "kind": "texture",
+          "outputs": [
+            {
+              "path": "halftone-halftone.png",
+              "sha256": "55c7fd532dd142031cd52445862444f1d785f3726ab5ad626392a5b26bb79f02",
+              "size": [
+                320,
+                320
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        },
+        {
+          "job_id": "diagrams",
+          "kind": "diagram_variants",
+          "outputs": [
+            {
+              "path": "diagrams-ink_on_parchment.png",
+              "sha256": "3838a70633cf3f1bbf1ac5373c55f1699341441fe93ebd2569c695c687bc246b",
+              "size": [
+                400,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "diagrams-chalk_on_board.png",
+              "sha256": "21d0c85ce7c1e8df867ccd35461185a9ca4b2b16b8ccd91913175d5fdd2ec7e6",
+              "size": [
+                400,
+                320
+              ],
+              "mode": "RGBA"
+            },
+            {
+              "path": "diagrams-faint_ink_overlay.png",
+              "sha256": "38c9f526b5f678d046d49517d406fc1dbf55b5b646851b77fc5a78980d5831af",
+              "size": [
+                400,
+                320
+              ],
+              "mode": "RGBA"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "omitted_reproducible_files": "The 45 component PNGs for each brand, copied synthetic source inputs, and generated profile dependencies remain outside this small Git evidence set. Inventory hashes record what was actually generated; paths within them are not advertised as retained Git artifacts.",
+  "regeneration_test": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_tactile_props.py -v",
+  "manual_gate": "unreviewed"
+}
