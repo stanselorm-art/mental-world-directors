@@ -734,7 +734,7 @@ class ImageSession:
         if credits.exists() and credits.read_bytes() != content:
             # Only recover the exact previous credits if the journal has
             # advanced by one image since the last saved plan checkpoint.
-            old = {**data, "images": data["images"][:-1]}
+            old = {**data, "images": [entry for entry in data["images"] if entry["asset_id"] in expected]}
             if (missing or len(data["images"]) != len(done)+1
                     or data["images"][-1]["asset_id"] in expected
                     or credits.read_bytes() != self._credit_bytes(old)):
