@@ -59,9 +59,17 @@ class CollageLookTests(unittest.TestCase):
         self.assertEqual(hashlib.sha256(actual.tobytes()).hexdigest(),
                          "ddf378bf8791bcbd105cfa67956b7ea2aca6ad8990a8bd7c13bf6c2765a1395e")
         record = derive_grade(kit("northvale")["palette"])
-        canonical = json.dumps(record, sort_keys=True, separators=(",", ":")).encode()
+        # e9aef4c before collage. BLAS implementations vary in the last
+        # floating-point digits of Delta E. Retain all fields and 9 decimals.
+        def canonical_numbers(value):
+            if isinstance(value, dict):
+                return {k: canonical_numbers(v) for k, v in value.items()}
+            if isinstance(value, list):
+                return [canonical_numbers(v) for v in value]
+            return round(value, 9) if isinstance(value, float) else value
+        canonical = json.dumps(canonical_numbers(record), sort_keys=True, separators=(",", ":")).encode()
         self.assertEqual(hashlib.sha256(canonical).hexdigest(),
-                         "b5057e34cea82c5d3dd165104793d892210a7f6edae1b787362e930d9c626c59")
+                         "2040afeb267f46408d87392ddd6a2dad3f6b63cc354bc1a6ad63634976323182")
         self.assertNotIn("soft_contrast", record["options"])
         self.assertNotIn("collage", DEFAULT_FINISHING)
 

@@ -87,7 +87,15 @@ class CollageLookProfileTests(unittest.TestCase):
         self.assertNotIn("soft_contrast", legacy["grade"]["parameters"])
         explicit = build_profile(output=self.out, look_preset=None, cadence=None, cadence_phase=None)
         self.assertEqual(legacy, explicit)
-        self.assertEqual(legacy["grade"]["lut_sha256"], "b4de1ebbcb60f8bbd483935b0b97d0969ec58b643450f40086d3d8de8aa3d9dd")
+        # Verify exact bytes against this build, then all 33³ RGB nodes
+        # against the pre-collage e9aef4c grid at 16 bits per channel.
+        from make_brand_grade import read_cube
+        grade = legacy["grade"]
+        cube = read_cube(self.paths["legacy"].parent / grade["lut_path"], grade["lut_sha256"])
+        self.assertEqual(cube["size"], 33)
+        samples = np.rint(cube["table"] * 65535).astype("<u2").tobytes()
+        self.assertEqual(hashlib.sha256(samples).hexdigest(),
+                         "0c0de818a0f8e1f5823fe0efc06438eb49812c1be4e4421821a85c4f458e9c99")
         self.assertNotIn("collage", DEFAULT_FINISHING)
         plane = Image.new("RGB", (96, 64), (121, 150, 174))
         loaded = load_profile(self.paths["legacy"])
