@@ -159,14 +159,20 @@ class DocumentaryTierATests(unittest.TestCase):
             records.append({"id": sid, "layers": {"background": "original physical context"}, "composition": "authored layout"})
         snapshot = deepcopy(scene)
         art_snapshot = deepcopy(records)
-        result = {"complete": True, "plates": [{"motif": name, "path": name + ".png"} for name in plates.MOTIFS]}
-        with mock.patch.object(plates, "build_plates", return_value=result):
+        with mock.patch.object(plates, "existing_blender", return_value=self.status), \
+             mock.patch.object(plates.subprocess, "run", side_effect=self.fake_worker):
             added, directions, report = plates.add_environment_plates(scene, records, self.profile, self.root / "art", blender=sys.executable)
         self.assertEqual(scene, snapshot)
         self.assertEqual(records, art_snapshot)
         self.assertEqual(added["transitions"], scene["transitions"])
         self.assertEqual(report["native_props_replaced"], 0)
         self.assertEqual(len(report["attached_shots"]), len(plates.SHOT_PLATES))
+        self.assertEqual(len(plates.SHOT_PLATES), 16)
+        self.assertEqual(set(report["distance_plates"]), set(plates.MOTIFS))
+        for entry in report["plates"]:
+            printed = report["distance_plates"][entry["motif"]]
+            self.assertEqual(printed["source_sha256"], entry["sha256"])
+            self.assertEqual(plates.digest(self.root / "art" / printed["path"]), printed["sha256"])
         for before, after in zip(scene["shots"], added["shots"]):
             original = {**after, "layers": [row for row in after["layers"] if row["id"] != "local-3d-environment"]}
             self.assertEqual(original, before)
@@ -176,6 +182,67 @@ class DocumentaryTierATests(unittest.TestCase):
                 self.assertEqual(extra["easing"], json.loads(self.profile.read_text())["motion"]["easing"])
         with self.assertRaisesRegex(ValueError, "already attached"):
             plates.add_environment_plates(added, directions, self.profile, self.root / "other", blender=sys.executable)
+
+    def test_background_uses_colour_distance_without_losing_solid_faces_or_fine_edges(self):
+        plate = Image.new("RGBA", (3, 1))
+        plate.putdata([(150, 120, 80, a) for a in (0, 96, 255)])
+        first = json.loads(self.profile.read_text())
+        second = deepcopy(first)
+        second["palette"]["base"] = first["palette"]["paper"]
+        dark, light = (plates.distance_print(plate, p) for p in (first, second))
+        for result in (dark, light):
+            self.assertEqual(result.getchannel("A").tobytes(), plate.getchannel("A").tobytes())
+        self.assertNotEqual(dark.getpixel((2, 0)), light.getpixel((2, 0)))
+        with self.assertRaisesRegex(ValueError, "alpha"):
+            plates.distance_print(plate.convert("RGB"), first)
+
+    def test_stamp_edge_tracks_hero_while_preserving_its_alpha_art_and_shadow(self):
+        profile = json.loads(self.profile.read_text())
+        (self.root / "plates-3d").mkdir()
+        stamp = Image.new("RGBA", (48, 48))
+        ImageDraw.Draw(stamp).ellipse((12, 12, 36, 36), fill=profile["palette"]["base"])
+        stamp.save(self.root / "stamp.png")
+        before = plates.digest(self.root / "stamp.png")
+        hero = {"id": "hero", "path": "stamp.png", "z": 0, "size": [72, 72],
+                "keyframes": [{"frame": 723, "y": 646}, {"frame": 725, "y": 690}],
+                "effects": {"shadow": {"blur": 22}}}
+        shot = {"id": "S25", "layers": [deepcopy(hero)]}
+        result = plates.stamp_underprint(shot, profile, self.root)
+        edge, main = shot["layers"]
+        self.assertEqual(main, hero)
+        self.assertEqual(plates.digest(self.root / "stamp.png"), before)
+        self.assertEqual(result["source_sha256"], before)
+        self.assertEqual(result["sha256"], plates.digest(self.root / result["path"]))
+        self.assertNotIn("effects", edge)
+        for prop in ("z", "size", "keyframes"):
+            self.assertEqual(edge[prop], main[prop])
+        paper = Image.new("RGBA", (1, 1), profile["palette"]["paper"]).getpixel((0, 0))
+        with Image.open(self.root / edge["path"]) as underprint:
+            self.assertEqual(underprint.getpixel((24, 8)), paper)
+            self.assertEqual(underprint.getpixel((24, 7))[3], 0)
+            self.assertEqual(Image.alpha_composite(underprint, stamp).getpixel((24, 24)),
+                             stamp.getpixel((24, 24)))
+
+    def test_staging_does_not_duplicate_the_main_subject_or_collapse_to_one_anchor(self):
+        original = module("tier_a_staging_art", DEMO / "demo_art.py")
+        from compositor.renderer import project
+        conflicts = {"bridge_crossing": {"bridge"}, "dispatch_depot": {"warehouse"},
+                     "reconciliation_desk": {"ledger"}}
+        profile = json.loads(self.profile.read_text())
+        anchors = set()
+        for sid, (motif, x, y, width) in plates.ENVIRONMENTS.items():
+            _, hero, context, _, _ = original.BLUEPRINTS[int(sid[1:])-1]
+            self.assertFalse(conflicts[motif].intersection((hero, context)), sid)
+            layer = plates.stage_plate(sid, profile, "fixture.png")
+            self.assertEqual(layer["opacity"], 1)
+            projection = project(layer, {"focal_length": 1200}, 0, 1920, 1080)
+            self.assertAlmostEqual(projection["x"], x)
+            self.assertAlmostEqual(projection["y"], y)
+            self.assertAlmostEqual(projection["scale"] * plates.PLATE_SIZE[0], width)
+            self.assertGreaterEqual(min(x, 1920-x), width/2)
+            self.assertGreaterEqual(min(y, 1080-y), width*plates.PLATE_SIZE[1]/plates.PLATE_SIZE[0]/2)
+            anchors.add((x, y))
+        self.assertEqual(len(anchors), len(plates.SHOT_PLATES))
 
     def ledger_fixture(self):
         work = self.root / "ledger-work"

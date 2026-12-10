@@ -1,0 +1,77 @@
+{
+  "schema": "documentary-acceptance-decision/1",
+  "status": "not_accepted",
+  "movie_sha256": "f8cb6095c90d515316bb08a125b8fcb738db797047406c9346c768451a90703c",
+  "packet": {
+    "path": "/workspace/scratch/dbbc4505e396/c2checks/northvale/northvale-review-packet/packet.json",
+    "sha256": "f2627a92268f91b9a8320976eee84d0525dc739a016f55a32e6c33f1e05a65e4",
+    "size_bytes": 2112
+  },
+  "decisions": {
+    "path": "/workspace/scratch/dbbc4505e396/c2checks/northvale/northvale-review-packet/self-score.partial.json",
+    "sha256": "dde8ac8289a2ae79eee8f612d62b63997eada9806daaa383a6313a183bfe2813",
+    "size_bytes": 7940
+  },
+  "technical_evidence": {
+    "design_gate": {
+      "path": "/workspace/scratch/dbbc4505e396/c2checks/northvale/northvale-review-packet/evidence/new-native/final-design-validation.json",
+      "sha256": "739cfcf3c9ab2a6466cf25272808c196653aae3e88bc8bddf9095e49a1daa63d",
+      "size_bytes": 777
+    },
+    "audio_review": {
+      "path": "/workspace/scratch/dbbc4505e396/c2checks/northvale/northvale-review-packet/evidence/audio-review.json",
+      "sha256": "460ec7ebdb4e1829ccbde76fa4de5b3e567f3acd77e4a4653845ef505f424aef",
+      "size_bytes": 31686
+    }
+  },
+  "reviewer": "ChatGPT /root; text-only Writing assessment and native-frame findings considered. No continuous playback or listening performed.",
+  "scores": {
+    "Layering/depth": null,
+    "Camera": null,
+    "Finishing": null,
+    "Typography": null,
+    "Editing rhythm": null,
+    "Sound design": null,
+    "Voice": null,
+    "Writing": 4,
+    "Brand fit": null
+  },
+  "normal_speed_visual_coverage": {
+    "complete": false,
+    "covered_seconds": 0,
+    "missing_ranges": [
+      [
+        0.0,
+        60.166666666666664
+      ]
+    ],
+    "tolerance_seconds": 0.08333333333333333
+  },
+  "audible_coverage": {
+    "complete": false,
+    "covered_seconds": 0,
+    "missing_ranges": [
+      [
+        0.0,
+        60.166666666666664
+      ]
+    ],
+    "tolerance_seconds": 0.08333333333333333
+  },
+  "unresolved": [
+    "No locally hashed movie selection was recorded by the playback page",
+    "The playback duration was not observed or does not match the exact film",
+    "Whole-film normal-speed visual review remains incomplete or unconfirmed",
+    "Whole-film audible review remains incomplete or unconfirmed",
+    "Layering/depth: unverified",
+    "Camera: unverified",
+    "Finishing: unverified",
+    "Typography: unverified",
+    "Editing rhythm: unverified",
+    "Sound design: unverified",
+    "Voice: unverified",
+    "Brand fit: unverified"
+  ],
+  "scope": "Recorded nine-category review, full playback declarations and bound native/audio gates for this exact film.",
+  "notice": "Hashes, playback records and declared scores do not independently prove human attention or artistic quality. Only an actual reviewer may record perceptual observations. Execution permission is not review approval."
+}

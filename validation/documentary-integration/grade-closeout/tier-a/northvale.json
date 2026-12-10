@@ -1,0 +1,242 @@
+{
+  "brand": "Northvale",
+  "profile_sha256": "61da3cbaf892acc637144462aafeac1913d9e963ffaef840bf889f2c8bcac56a",
+  "blender": "4.3.2",
+  "launcher_sha256": "c2bcc8cb944315f9d031a7e2d6814a9116a12eccf193b9fba87787c983cb2295",
+  "worker_sha256": "2c1f99f0e0759d6bc14c6b1f380ea54c4cd2afc16f5020ea7d376e3e66332ad5",
+  "plate_hashes": {
+    "dispatch_depot": {
+      "path": "plates-3d/dispatch_depot-distance.png",
+      "sha256": "fb906f865729a7dd85efd64901f6cbb5b30efd991a6f1cf0ad88d9d295b5f9a8",
+      "source_sha256": "91e80992e189a07d4a3924cf389aa6e522179db46558b46db65bdb11c2828609"
+    },
+    "bridge_crossing": {
+      "path": "plates-3d/bridge_crossing-distance.png",
+      "sha256": "3d772f4576f7d9376009e6250422187a48781ca86ff4e8b31fdafa4ae02e8cfc",
+      "source_sha256": "1764fbda7d8a9b38da7a0451395a0ab1b302f6c2a7a74f3493625aab0b053074"
+    },
+    "reconciliation_desk": {
+      "path": "plates-3d/reconciliation_desk-distance.png",
+      "sha256": "3c58ab6ba1f5d8375ac53a47d0fbd5e0ab7e2e2903c6cbfdab08b9c4d76de30a",
+      "source_sha256": "1cc74af95c3dde24caac127ec879f3b7a9cacaef23d40ee10bab363ba6a5cce6"
+    }
+  },
+  "stamp_edges": [
+    {
+      "shot_id": "S25",
+      "path": "plates-3d/S25-stamp-edge.png",
+      "sha256": "25635c24ce2ddafb262f4fec7a3fba7c8a330026134ea3fdbbc7fb7b7b2ce3fa",
+      "source_sha256": "26c82f3f81d0778ee27de2aa05b04662ba01b7c1274b667ac13d1f8630c802d7"
+    },
+    {
+      "shot_id": "S34",
+      "path": "plates-3d/S34-stamp-edge.png",
+      "sha256": "25635c24ce2ddafb262f4fec7a3fba7c8a330026134ea3fdbbc7fb7b7b2ce3fa",
+      "source_sha256": "3b47ba3ba357837b633d012a19cb44fd7463012b150c612c6a1e736cac42299a"
+    }
+  ],
+  "scale": 1.0,
+  "samples": [
+    {
+      "id": "S02",
+      "frame": 51,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "add2212d3dbb57e8a04e371e6021349731c9e4e6f95f9df3d23499acf48eba43",
+      "plate": "dispatch_depot"
+    },
+    {
+      "id": "S08",
+      "frame": 272,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "87d96737c6a7fc79f89c6c0149fe46f7f6b31445e7451f6b55f00e762bd8e8c4",
+      "plate": "dispatch_depot"
+    },
+    {
+      "id": "S10",
+      "frame": 332,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "a25f113b44044622a09e1e35f7e7a504ce59dde755e0d2fbf8bf97555b7f2649",
+      "plate": "reconciliation_desk"
+    },
+    {
+      "id": "S11",
+      "frame": 355,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "b276a30a86265ac17927d72d05fc0482de1c4aa4f93a773b8bf84926ea23c123",
+      "plate": "dispatch_depot"
+    },
+    {
+      "id": "S16",
+      "frame": 487,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "649755454d3074715cdf4de45eb6290b88011001aec6f7b9dd619c186ab04306",
+      "plate": "dispatch_depot"
+    },
+    {
+      "id": "S18",
+      "frame": 535,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "95fd32c70460b224129fa42d8948350291b1eaed73914914c0b994bf848b79af",
+      "plate": "dispatch_depot"
+    },
+    {
+      "id": "S22",
+      "frame": 644,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "89216d0df174ff32f39b03826cc656151346646ee395a5b2c49d8d0011326200",
+      "plate": "reconciliation_desk"
+    },
+    {
+      "id": "S25",
+      "frame": 731,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "480ac8e0fa72b8d9be59bfd26a6992a5478c39319720ea459cdf2bb39457fb92",
+      "plate": "reconciliation_desk"
+    },
+    {
+      "id": "S27",
+      "frame": 774,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "a769bafc89386b988e18e33d3d149d3a98e2eb0fddfdd709e2a95fc878dff60b",
+      "plate": "bridge_crossing"
+    },
+    {
+      "id": "S30",
+      "frame": 847,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "42ed5b35053d0c69f8bc3abf6fde1d3f8b2cdd2baeda94cb2e094f570c5d0854",
+      "plate": null
+    },
+    {
+      "id": "S33",
+      "frame": 916,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "0c295a7121c44b645c9d47da04f914b75673319a895cfdab3d9b0275d4a6851b",
+      "plate": "bridge_crossing"
+    },
+    {
+      "id": "S34",
+      "frame": 946,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "81d033b312b05b993d011d4b93fd2fd7d0b0c6a0e42efb321f2281a1af9c3154",
+      "plate": "reconciliation_desk"
+    },
+    {
+      "id": "S35",
+      "frame": 974,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "dd3e95caac8456fe7f25f0cde6a883427c324b46d1a8d1fc77446280310a9412",
+      "plate": null
+    },
+    {
+      "id": "S39",
+      "frame": 1091,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "64db63df7fa4a3e54a226c3bd1cf035366f45a5dd8db4a841d6e9d2335ad2790",
+      "plate": "bridge_crossing"
+    },
+    {
+      "id": "S40",
+      "frame": 1120,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "e5e62b60bb4a7d9be4f502f42a397470f199793aa87e6950baf690156e9f2b84",
+      "plate": "bridge_crossing"
+    },
+    {
+      "id": "S43",
+      "frame": 1235,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "61aea4edea8e10c5b9f44b44e4eab48fea2cd32b87f4dd9c305eddceb18b4403",
+      "plate": "bridge_crossing"
+    },
+    {
+      "id": "S44",
+      "frame": 1261,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "cff1f39bb816caa687cc610a16db3a7953a91920ead391a954705874e834f900",
+      "plate": "reconciliation_desk"
+    },
+    {
+      "id": "S46",
+      "frame": 1309,
+      "mode": "RGB",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "pixels_sha256": "52ab6d0bc89fa0b6dc8c548fde54a75b0d7e4b08b8eb8b41a8d5edd92b5c5b53",
+      "plate": "dispatch_depot"
+    }
+  ],
+  "creative_approval": null,
+  "sheet_sha256": "49000ef046480f9b722bfaafe45f97733566dab7acc2d2402eb5b4e80820130c",
+  "original_sheet_sha256": "67ea2ea3d3586e3e590e4d7f513a2ea418f7fea65238496cd50abfa41e722367"
+}

@@ -1,0 +1,19 @@
+{
+  "scope": "Sequential decode, timestamp validation and native PNG identity only",
+  "movie_sha256": "f4219b77542e3cdfe6ad43e46814ec8d33d407d3ea479e1e62c5a0e4278f782f",
+  "native_index_sha256": "cd1955b58a66317cd4a959985a55b8f263657a988f339248b835fa4cbec410c3",
+  "ffmpeg": "ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers",
+  "decoded_frames_per_pass": 1444,
+  "passes": 3,
+  "fps": "24",
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "shots": 50,
+  "complete_boundary_windows": 49,
+  "verified_pngs": 382,
+  "matched_png_bytes": 531885322,
+  "frame_pts_sha256_lines_digest": "9e756fa7172271b489d2e2b310a7081d073473cf853f6c7e84e3dd60b295ec5e",
+  "perceptual_approval": null
+}

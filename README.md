@@ -186,11 +186,22 @@ See [SOURCE_NOTES.md](SOURCE_NOTES.md) for pinned upstream revisions, retained l
 
 The [collage edition](examples/documentary-demo/COLLAGE.md) keeps the
 measured script and 50 shots. Each creator can render with registered
-procedural drawings alone or with a mixed image plan. Run the checkerboard
+procedural drawings alone or with a mixed image plan. The mixed edition
+offers all 100 fictional images to the host, including 99 cutouts that
+can be grouped on eleven sheets. A cleared photograph has its own
+rights record. The local edition separates the shot 8 market and
+bicycles into independent depth planes. Run the checkerboard
 and preflight checks before encoding. Keep the native review separate
 from contact-sheet screening and audio measurements.
 
+See the [collage verification record](validation/documentary-collage/closeout/README.md)
+for the updated builds and refusal test.
+
 ### Previous two-brand renders at 24 fps
+
+The [engineering review](validation/documentary-integration/grade-closeout/README.md)
+records technical playback, the native reviews, the revised Tier A
+staging and the remaining creative assessments.
 
 The [C2 production record](examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md) covers the earlier 24 fps films from revision `8f2b674`. Each film has 50 shots and 1,444 native 1920 × 1080 frames over 60.1667 seconds. The two branches of the collage demo have independent render and review records.
 

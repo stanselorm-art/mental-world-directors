@@ -1,0 +1,36 @@
+{
+  "brand": "voltcrate",
+  "scope": "Automated offline Chromium replay of the unmodified page. Headless output. No human review, listening or creative scores. Audible ranges record the page volume setting only.",
+  "review_html_sha256": "a18aef475d509ff305289a3f5b88f283783a26478ab8a9c43213c133520f9dbe",
+  "browser_version": "153.0.8010.0",
+  "start_utc": "2026-12-10T20:16:09.513218+00:00",
+  "elapsed_seconds": 61.082,
+  "media": {
+    "duration": 60.166667,
+    "rate": 1,
+    "clock": 60.166667,
+    "frames": 1444,
+    "dropped": 22
+  },
+  "page_counter": "Normal-speed visual coverage: 100.0%. Audible coverage: 100.0%.",
+  "session": {
+    "schema": "documentary-playback-session/1",
+    "movie_sha256": "a566e8333f6f73b2b5d4976af0f90a7066a2c4cc26b72f5d0ec9d0eb7ee13b6a",
+    "duration_seconds": 60.166666666666664,
+    "normal_speed_visual_ranges": [
+      [
+        0,
+        60.166666666666664
+      ]
+    ],
+    "audible_ranges": [
+      [
+        0,
+        60.166666666666664
+      ]
+    ],
+    "scope": "Client-side playback telemetry; not proof of human attention.",
+    "movie_selected_and_hashed": true,
+    "browser_media_duration_seconds": 60.166667
+  }
+}

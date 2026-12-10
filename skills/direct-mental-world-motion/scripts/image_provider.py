@@ -49,7 +49,7 @@ TEMPLATES = {
     "flatlay_desk": "A top-down tactile work surface, thematic unbranded props strictly along the outer edges, the central 65 percent clear for compositing, diagonal window lighting, no watermark.",
     "crumple_sprite": "A crumpled paper ball with tactile folds, crisp silhouette and internal crease shadows; no cast shadow on the backdrop.",
 }
-PURPOSE_TEMPLATE = {"cutout_person": "cutout_character", "cutout_character": "cutout_character",
+PURPOSE_TEMPLATE = {"cutout_sheet": "cutout_object", "cutout_person": "cutout_character", "cutout_character": "cutout_character",
                     "cutout_object": "cutout_object", "cutout_hand": "cutout_hand",
                     "background_plate": "diorama_plate", "diorama_plate": "diorama_plate",
                     "texture": "paper_surface", "document_prop": "paper_surface",
@@ -136,6 +136,87 @@ def _verify(record):
     if actual["sha256"] != record.get("sha256") or ("size_bytes" in record and actual["size_bytes"] != record["size_bytes"]):
         raise ValueError("Recorded image/evidence bytes changed: " + record["path"])
     return Path(actual["path"])
+
+
+def _sheet_cell(source, cell):
+    """Find quiet gutters near each nominal third and keep registration per row.
+
+    At the nominal cut one hand-drawn prop may protrude into the neighbouring
+    cell. Prefer the centre of a clean gap. Do not attempt to repair a missing
+    gutter by painting over an object.
+    """
+    import numpy as np
+    from PIL import Image
+    if (type(cell) is not int or not 0 <= cell < 9 or source.width != source.height
+            or source.width < 90):
+        raise ValueError("Expected a square source and one of nine planned cells")
+    side = source.width
+    y, x = divmod(cell, 3)
+
+    def gutters(width, crop):
+        limits = [0]
+        span = max(2, width // 28)
+        for k in (1, 2):
+            mid = round(width*k/3)
+            strip = np.asarray(crop(mid-span,mid+span).convert("RGB"), dtype=np.int16)
+            neutral = strip[(np.ptp(strip,axis=2) <= 12)
+                            & (np.abs(strip.mean(axis=2)-128) <= 28)]
+            base = np.median(neutral, axis=0) if len(neutral) else 128
+            foreground = (np.ptp(strip,axis=2)>12) | (np.max(np.abs(strip-base),axis=2)>15)
+            density = foreground.sum(axis=0)
+            if density[span] == 0:
+                cut = span
+            else:
+                # Choose the nearest clear run and use a little space on either side.
+                choices = np.flatnonzero(density == density.min())
+                cut = min(choices, key=lambda pos: abs(pos-span))
+            left = right = int(cut)
+            while left and density[left-1] == 0:
+                left -= 1
+            while right+1 < len(density) and density[right+1] == 0:
+                right += 1
+            limits.append(mid-span+(left+right+1)//2)
+        return limits+[width]
+
+    rows = gutters(side, lambda a,b: source.crop((0,a,side,b)).transpose(Image.Transpose.TRANSPOSE))
+    top, bottom = rows[y:y+2]
+    cols = gutters(side, lambda a,b: source.crop((a,top,b,bottom)))
+    box = (cols[x], top, cols[x+1], bottom)
+    return source.crop(box), box
+
+
+def _sheet_alpha(image, key):
+    """Retain coloured cloth or ink whose brightness happens to match the grey."""
+    import numpy as np
+    from PIL import Image
+    rgb = np.asarray(image.convert("RGB"), dtype=np.int16)
+    chroma = np.ptp(rgb, axis=2)
+    edge = np.concatenate((chroma[0], chroma[-1], chroma[:,0], chroma[:,-1]))
+    cutoff = int(np.clip(np.percentile(edge, 75)+4, 8, 18))
+    colour = np.clip((chroma-cutoff)*32, 0, 255).astype(np.uint8)
+    return Image.fromarray(np.maximum(np.asarray(key), colour))
+
+
+def _retain_paper(coverage, data, source_sha256, cell):
+    """Restore verified opaque material inside a cutout, never outside its cell."""
+    from PIL import ImageDraw
+    if (not isinstance(data, dict) or data.get("source_sha256") != source_sha256
+            or type(data.get("cell")) is not int or data["cell"] != cell or type(cell) is not int
+            or type(data.get("polygons")) is not list or not data["polygons"]):
+        raise ValueError("An opacity repair must match the original sheet and selected cell")
+    restored = coverage.copy()
+    draw = ImageDraw.Draw(restored)
+    for points in data["polygons"]:
+        if not isinstance(points, list) or len(points) < 3:
+            raise ValueError("A repair polygon needs at least three vertices")
+        ring = []
+        for vertex in points:
+            if (not isinstance(vertex, list) or len(vertex) != 2
+                    or not all(type(v) in (int,float) and 0 <= v <= 1 for v in vertex)):
+                raise ValueError("Use normalized coordinates inside this source cell")
+            ring.append(tuple(min(d-1,round(v*d)) for v,d in zip(vertex, coverage.size)))
+        draw.polygon(ring, fill=255)
+    return restored
 
 
 def _preserve(source, directory, prefix):
@@ -427,7 +508,16 @@ def build_prompt(purpose, prompt, aspect, size, cutout_ready, look_profile, *, t
     texture = profile["textures"]
     material = "; ".join(str(k) + "=" + str(v) for k, v in texture.items())
     grade = profile["grade"]["parameters"]
-    result = TEMPLATES[template] + " Subject/action: " + subject + ". "
+    style = TEMPLATES[template]
+    if purpose == "cutout_sheet":
+        if not cutout_ready or subject_kind == "real" or aspect != "1:1":
+            raise ValueError("Cutout sheets are square fictional collages")
+        style = ("Square 3 by 3 sprite sheet of exactly NINE tactile editorial paper sculptures. "
+                 "Each centred in its own equal square invisible cell. Leave a clear grey gutter "
+                 "on ALL sides of each object. No dividers, no outlines of cells. Each separate "
+                 "miniature fits fully inside 76 percent of its cell. Vibrant layered hand-cut "
+                 "paper with visible fibre edges, sharply lit, very high contrast. Avoid grey on objects.")
+    result = style + " Subject/action: " + subject + ". "
     result += "Brand palette roles: " + palette + ". Brand material: " + material + ". "
     result += "Lighting colour coherence: highlight tint " + json.dumps(grade["highlight_tint"]) + ", shadow tint " + json.dumps(grade["shadow_tint"]) + ". "
     if cutout_ready:
@@ -436,6 +526,8 @@ def build_prompt(purpose, prompt, aspect, size, cutout_ready, look_profile, *, t
         result += "Illustrative reconstruction of a blank invented document; never imitate a genuine filing or publication. "
     result += "No text, no letters, no numbers, no logos, no trademarks, no watermark. All readable type will be composited separately. "
     result += "Aspect " + str(aspect) + "; pixels " + "x".join(map(str, _dimensions(size, aspect))) + "."
+    if purpose == "cutout_sheet":
+        result = result.rsplit("Aspect ", 1)[0] + "Square high-resolution contact sheet, 3 columns by 3 rows."
     return {"template": template, "prompt": result, "look_profile_sha256": profile["_runtime"]["sha256"],
             "generation_permitted": subject_kind != "real"}
 
@@ -640,7 +732,16 @@ class ImageSession:
         credits = _guard(self.root / "CREDITS.md")
         content = self._credit_bytes(data)
         if credits.exists() and credits.read_bytes() != content:
-            raise ValueError("CREDITS.md conflicts with recorded image provenance")
+            # Only recover the exact previous credits if the journal has
+            # advanced by one image since the last saved plan checkpoint.
+            old = {**data, "images": data["images"][:-1]}
+            if (missing or len(data["images"]) != len(done)+1
+                    or data["images"][-1]["asset_id"] in expected
+                    or credits.read_bytes() != self._credit_bytes(old)):
+                raise ValueError("CREDITS.md conflicts with recorded image provenance")
+            last = data["images"][-1]
+            self._stored(last["asset_id"], last["request_sha256"])
+            _atomic(credits, content)
         if missing:
             _json(self.provenance_path, data)
         if not credits.exists():
@@ -738,6 +839,12 @@ class ImageSession:
             if pregrade_policy=="preserve_existing":_text(pregrade_reason,"explicit existing-treatment reason")
             record.update(look_preset=profile["look_preset"],look_chapter=profile.get("_active_chapter"),
                           grade_identity=grade_identity(profile),pregrade_policy=pregrade_policy,pregrade_reason=pregrade_reason)
+        if purpose == "cutout_sheet":
+            position = procedural_recipe.get("sheet") if isinstance(procedural_recipe, dict) else None
+            if (not isinstance(position, dict) or type(position.get("index")) is not int
+                    or position["index"] < 1 or type(position.get("cell")) is not int
+                    or not 0 <= position["cell"] < 9):
+                raise ValueError("Each sheet cutout needs a positive sheet index and a cell from 0 to 8")
         if procedural_recipe is not None:
             if not isinstance(procedural_recipe,dict) or not procedural_recipe:
                 raise ValueError("A procedural recipe must be a nonempty JSON object")
@@ -789,7 +896,20 @@ class ImageSession:
         if provider["kind"]=="web":
             registered=register_web_image(source,metadata=rights,project_use=self.project_use,edits=intended_edits)
             rights=registered["rights"]
-        raw=_preserve(source,self.root/"originals",request["asset_id"])
+        sheet = (request["purpose"] == "cutout_sheet" and provider["kind"] in {"host","connector","local_model"})
+        if sheet and self.plan_path.exists() and self.provenance_path.exists():
+            # Also enforce the shared original on callbacks and single-ID
+            # handoffs. A partial retry must not silently combine two sheets.
+            index = request["procedural_recipe"]["sheet"]["index"]
+            peers = {r["id"] for r in self._plan()["images"]
+                     if r["purpose"] == "cutout_sheet"
+                     and r["request"]["procedural_recipe"]["sheet"]["index"] == index}
+            digest = _file(source)["sha256"]
+            for prior in _load(self.provenance_path)["images"]:
+                if (prior["asset_id"] in peers and prior["provider_kind"] in {"host","connector","local_model"}
+                        and prior["original"]["sha256"] != digest):
+                    raise ValueError("Cannot mix cells from a different original in this sheet")
+        raw=_preserve(source,self.root/"originals","sheet" if sheet else request["asset_id"])
         for key in ("rights_evidence","release_evidence"):
             if rights.get(key):
                 evidence=_verify(rights[key]);rights[key]=_preserve(evidence,self.root/"rights",request["asset_id"]+"-"+key)
@@ -798,11 +918,25 @@ class ImageSession:
         original_size=list(im.size)
         source_is_cutout=im.getchannel("A").getextrema()[0] < 255
         edits=["profile pregrade", "collage"] if provider["kind"]=="web" else ["profile pregrade"]
+        if sheet:
+            position = request.get("procedural_recipe", {}).get("sheet", {})
+            cell = position.get("cell")
+            im, box = _sheet_cell(im, cell)
+            edits.insert(0, f"Cutout sheet cell {cell} at {box}")
+        repair = result.get("opacity_repair")
+        if repair is not None and not (sheet and result.get("extract_neutral_key")):
+            raise ValueError("Opacity repair requires a generated sheet and neutral key")
         if result.get("extract_neutral_key"):
             if not request["cutout_ready"] or provider["kind"] not in {"host", "connector", "local_model"}:
                 raise ValueError("Neutral key extraction requires a generated cutout request")
             from collage_cutouts import matte
             coverage, report = matte(im, None, method="auto", key_tolerance=.065, key_softness=.04)
+            if sheet:
+                coverage = _sheet_alpha(im, coverage)
+                edits.append("Retain coloured paper near the neutral key luminance")
+                if repair is not None:
+                    coverage = _retain_paper(coverage,repair,raw["sha256"],cell)
+                    edits.append("Restore opaque material with source-bound polygons")
             if coverage.getextrema() != (0, 255):
                 raise ValueError("Neutral key lacks clear foreground and transparent background")
             im.putalpha(coverage)
@@ -860,6 +994,8 @@ class ImageSession:
              "rights":rights,"edits":edits,"intended_use":"collage in the recorded project","disclosure":disclosure,"on_screen_label_required":request["subject_kind"]=="real" and provider["kind"] in {"host","connector","local_model","procedural"},
              "interpretation":result.get("interpretation"),"attempts":deepcopy(attempts),"substitution_reasons":[a["reason"] for a in attempts if a.get("status") in {"refused","unavailable","paid_confirmation_missing","generation_disallowed"}],
              "gate1":"unreviewed","notice":NOTICE}
+        if repair is not None:
+            row["opacity_repair"] = deepcopy(repair)
         if result.get("procedural") is not None:row["procedural"]=deepcopy(result["procedural"])
         data=_load(self.provenance_path) if self.provenance_path.exists() else {"schema":PROVENANCE_SCHEMA,"images":[],"notice":NOTICE}
         if any(r["asset_id"]==row["asset_id"] for r in data["images"]):raise ValueError("Provenance id already exists")
@@ -954,7 +1090,18 @@ class ImageSession:
             if row["status"]=="done":self._check_result(row["result"]);continue
             for record in row["request"]["input_images"]:
                 _verify(record)
-            if row["status"]=="awaiting_external_result":continue
+            if row["status"]=="awaiting_external_result":
+                # The image and provenance may have been written immediately
+                # before a crash, while the plan still has its pending row.
+                stored = self._stored(row["id"], row["request"]["request_sha256"])
+                if stored is None:
+                    continue
+                if (stored["provider"] != row["result"]["provider"]
+                        or stored["path"] != row["request"]["out_path"]):
+                    raise ValueError("Recorded result does not match its pending provider or destination")
+                row.update(status="done", result=stored, attempts=stored["provenance"]["attempts"])
+                self._save_plan(plan)
+                continue
             result=self.request_image(row["purpose"],row["prompt"],row["aspect"],row["size"],row.get("cutout_ready",False),profile,self.root/row["out_path"],
                 asset_id=row["id"],shot_id=row["shot_id"],template=row.get("template"),subject_kind=row.get("subject_kind","illustrative"),subject_type=row.get("subject_type","object"),
                 supplied=row.get("supplied"),web=row.get("web"),input_images=row.get("input_images"),reuse_approved=row.get("reuse_approved",False),refused_providers=row.get("refused_providers"),

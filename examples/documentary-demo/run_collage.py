@@ -7,7 +7,7 @@ from pathlib import Path
 import subprocess
 import time
 
-from collage_images import CHOICES, accept, paths, plan_images, prepare_profile, session, summary
+from collage_images import CHOICES, accept, accept_sheet, paths, plan_images, prepare_profile, session, summary
 import collage_proof as proof
 from collage_meter import movie_report
 from media_tools import resolve_tool
@@ -55,6 +55,7 @@ def encode(root, plan, scenes, audio):
         if process.wait():
             raise RuntimeError("FFmpeg did not finish")
     report = movie_report(partial,plan["total_frames"])
+    report["images"] = summary(read(root / "image_plan.json"))
     partial.replace(movie)
     dump(root / "export.json",report)
     return report
@@ -96,19 +97,30 @@ def main():
     parser.add_argument("directory",type=Path)
     parser.add_argument("brand",choices=list(CHOICES))
     parser.add_argument("--inputs",type=Path,help="Mixed mode. Omit for offline procedural mode.")
-    parser.add_argument("--id")
+    parser.add_argument("--sheets", action="store_true", help="Plan groups of nine generated cutouts")
+    target = parser.add_mutually_exclusive_group()
+    target.add_argument("--id")
+    target.add_argument("--sheet", type=int, help="Accept one planned sheet by its one-based index")
     parser.add_argument("--image",type=Path)
     parser.add_argument("--refusal",help="Exact observed reason for a fallback")
     args = parser.parse_args()
+    if args.sheets and args.stage != "plan":
+        parser.error("--sheets is a plan option")
+    if args.sheet is not None and args.stage != "accept":
+        parser.error("--sheet is an accept option")
     inputs = args.inputs.resolve() if args.inputs else None
     root = args.directory.resolve()/args.brand/("mixed" if inputs else "procedural")
     profile = prepare_profile(args.directory,args.brand)
     step = args.stage
     if step == "plan":
-        plan = plan_images(root,profile,inputs)
+        plan = plan_images(root,profile,inputs,sheets=args.sheets)
         print(json.dumps(summary(plan)))
         for row in plan["images"]:
-            print(row["id"],row["chosen_provider"],row["prompt"])
+            spec = row["request"]["procedural_recipe"].get("sheet")
+            note = f"sheet {spec['index']} cell {spec['cell']}" if spec else ""
+            print(row["id"],row["chosen_provider"],note,row["request"]["procedural_recipe"]["description"])
+            if not spec or spec["cell"] == 0:
+                print(row["request"]["prompt_used"])
         return
     if step == "images":
         saved = read(root / "image_plan.json")
@@ -118,9 +130,16 @@ def main():
         else:
             print(summary(session(root,inputs).run_plan(look_profile=profile)))
     elif step == "accept":
-        if not inputs or not args.id or bool(args.image)==bool(args.refusal):
-            parser.error("Select mixed inputs, --id and either an actual --image or --refusal")
-        accept(root,profile,inputs,args.id,args.image,args.refusal)
+        if not inputs or bool(args.image)==bool(args.refusal):
+            parser.error("Select mixed inputs and either an actual --image or --refusal")
+        if args.sheet is not None:
+            if args.sheet < 1 or not args.image:
+                parser.error("Supply a positive sheet number and --image, or record a refusal by --id")
+            accept_sheet(root,profile,inputs,args.sheet,args.image)
+        elif args.id:
+            accept(root,profile,inputs,args.id,args.image,args.refusal)
+        else:
+            parser.error("Select --id or --sheet")
         print(summary(session(root,inputs).run_plan(look_profile=profile)))
     elif step == "gate1":
         proof.gate1(root)
