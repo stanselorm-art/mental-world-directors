@@ -1,0 +1,16 @@
+{
+  "status": "prepared",
+  "mode": "clean",
+  "output": "/workspace/scratch/c875cf2889e2/collage-section6-gates-evidence/doc-example/cutout-example/clean",
+  "provenance": "/workspace/scratch/c875cf2889e2/collage-section6-gates-evidence/doc-example/cutout-example/clean/provenance.json",
+  "outputs": 5,
+  "gate1": "unreviewed"
+}
+{
+  "status": "prepared",
+  "mode": "split25d",
+  "output": "/workspace/scratch/c875cf2889e2/collage-section6-gates-evidence/doc-example/cutout-example/diorama",
+  "provenance": "/workspace/scratch/c875cf2889e2/collage-section6-gates-evidence/doc-example/cutout-example/diorama/provenance.json",
+  "outputs": 6,
+  "gate1": "unreviewed"
+}

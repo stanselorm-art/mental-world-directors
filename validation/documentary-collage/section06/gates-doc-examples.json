@@ -1,0 +1,183 @@
+{
+  "checks": [
+    {
+      "code_sha256": "a589be2d9496446238c00d3acd96e77c3bee633fabf9731884be96fa8fa1f2c4",
+      "exit_code": 0,
+      "guide": "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/references/collage-cutout-studio.md",
+      "log": {
+        "path": "/workspace/scratch/c875cf2889e2/collage-section6-gates-evidence/doc-example/example-1.log",
+        "sha256": "30ac23de454218ae7ed2ce37fb1717e8ff39cfbc6ed1686ccec1afd566d17c42"
+      }
+    },
+    {
+      "code_sha256": "cc014e82b4e088ff14abe06a8b0201d8c04a73d1872e07e97adfb550ea9d8e04",
+      "exit_code": 0,
+      "guide": "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/references/collage-gates.md",
+      "log": {
+        "path": "/workspace/scratch/c875cf2889e2/collage-section6-gates-evidence/doc-example/example-2.log",
+        "sha256": "577da9a38bd66881b8ff21c90d501fc5e30de92932132cabcc61bfc77ffd02ec"
+      }
+    }
+  ],
+  "completed_at_utc": "2026-12-10T07:56:11.064412+00:00",
+  "elapsed_seconds": 17.412822229000085,
+  "evidence": [
+    {
+      "coverage": {
+        "assets": [
+          {
+            "dark_image_id": "asset-000001-dark",
+            "id": "hero/contact_shadow.png",
+            "light_image_id": "asset-000001-light"
+          },
+          {
+            "dark_image_id": "asset-000002-dark",
+            "id": "hero/cutout.png",
+            "light_image_id": "asset-000002-light"
+          },
+          {
+            "dark_image_id": "asset-000003-dark",
+            "id": "hero/drop_shadow.png",
+            "light_image_id": "asset-000003-light"
+          },
+          {
+            "dark_image_id": "asset-000004-dark",
+            "id": "objects/frame-frame.png",
+            "light_image_id": "asset-000004-light"
+          },
+          {
+            "dark_image_id": "asset-000005-dark",
+            "id": "objects/frame-aperture_mask.png",
+            "light_image_id": "asset-000005-light"
+          },
+          {
+            "dark_image_id": "asset-000006-dark",
+            "id": "objects/fold-state_01.png",
+            "light_image_id": "asset-000006-light"
+          },
+          {
+            "dark_image_id": "asset-000007-dark",
+            "id": "objects/fold-crease_01.png",
+            "light_image_id": "asset-000007-light"
+          },
+          {
+            "dark_image_id": "asset-000008-dark",
+            "id": "objects/fold-state_02.png",
+            "light_image_id": "asset-000008-light"
+          },
+          {
+            "dark_image_id": "asset-000009-dark",
+            "id": "objects/fold-crease_02.png",
+            "light_image_id": "asset-000009-light"
+          },
+          {
+            "dark_image_id": "asset-000010-dark",
+            "id": "objects/fold-state_03.png",
+            "light_image_id": "asset-000010-light"
+          },
+          {
+            "dark_image_id": "asset-000011-dark",
+            "id": "objects/fold-crease_03.png",
+            "light_image_id": "asset-000011-light"
+          },
+          {
+            "dark_image_id": "asset-000012-dark",
+            "id": "objects/fold-state_04.png",
+            "light_image_id": "asset-000012-light"
+          },
+          {
+            "dark_image_id": "asset-000013-dark",
+            "id": "objects/fold-crease_04.png",
+            "light_image_id": "asset-000013-light"
+          }
+        ]
+      },
+      "gate": "gate1",
+      "images": 28,
+      "native_images": 26,
+      "path": "/workspace/scratch/c875cf2889e2/collage-section6-gates-evidence/doc-example/cutout-example/review/gate1/evidence.json",
+      "sha256": "a23ad8786991b9d58261ac0cb039ea00884bcceb8d6d252ad7d98f9fd5b4faa7",
+      "status": "integrity_verified_visual_review_unperformed",
+      "verified_files": 68
+    },
+    {
+      "coverage": {
+        "fps": "30",
+        "native_image_ids": [
+          "frame-00000000",
+          "frame-00000003",
+          "frame-00000007",
+          "frame-00000011",
+          "frame-00000015",
+          "frame-00000019",
+          "frame-00000023",
+          "frame-00000027",
+          "frame-00000030",
+          "frame-00000034",
+          "frame-00000038",
+          "frame-00000042",
+          "frame-00000045",
+          "frame-00000050",
+          "frame-00000054",
+          "frame-00000058",
+          "frame-00000061",
+          "frame-00000065",
+          "frame-00000069",
+          "frame-00000073",
+          "frame-00000077",
+          "frame-00000081",
+          "frame-00000085",
+          "frame-00000089"
+        ],
+        "timestamp_frames": [
+          0,
+          3,
+          7,
+          11,
+          15,
+          19,
+          23,
+          27,
+          30,
+          34,
+          38,
+          42,
+          45,
+          50,
+          54,
+          58,
+          61,
+          65,
+          69,
+          73,
+          77,
+          81,
+          85,
+          89
+        ],
+        "total_frames": 90
+      },
+      "gate": "gate2",
+      "images": 26,
+      "native_images": 24,
+      "path": "/workspace/scratch/c875cf2889e2/collage-section6-gates-evidence/doc-example/cutout-example/review/gate2/evidence.json",
+      "sha256": "5baeb136f2e904a54e464f2cb0d97088b3cabf2ccac092dd29eed8bee7289a37",
+      "status": "integrity_verified_visual_review_unperformed",
+      "verified_files": 68
+    }
+  ],
+  "guides": [
+    {
+      "path": "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/references/collage-cutout-studio.md",
+      "sha256": "c48977aedf5a071d21132295ffaa7100b7d4d82eb21577dc1f2b0ec4d5c5d669"
+    },
+    {
+      "path": "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/references/collage-gates.md",
+      "sha256": "c5d2ca6517c029d0fb2580845c0fc86cd238a9e2d03f2fb0d9defca0535e040b"
+    }
+  ],
+  "schema": "documentary-gate-doc-examples/1",
+  "scope": "Exact current documented shell blocks; original local procedural sources, actual prepared cutout/props, native snapshots and shared integrity validator",
+  "started_at_utc": "2026-12-10T07:55:53.651591+00:00",
+  "visual_review": "unperformed"
+}

@@ -1,0 +1,12 @@
+{
+  "status": "generated_review_required",
+  "assets": 13,
+  "images": 28,
+  "evidence": "/workspace/scratch/c875cf2889e2/collage-section6-gates-evidence/doc-example/cutout-example/review/gate1/evidence.json"
+}
+{
+  "status": "generated_review_required",
+  "timestamps": 24,
+  "images": 26,
+  "evidence": "/workspace/scratch/c875cf2889e2/collage-section6-gates-evidence/doc-example/cutout-example/review/gate2/evidence.json"
+}

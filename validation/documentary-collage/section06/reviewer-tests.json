@@ -1,0 +1,40 @@
+{
+  "schema": "documentary-focused-tests/1",
+  "scope": "New collage reviewer integrity/parser tests and a real encoded final-movie extraction fixture; synthetic review declarations are test data, not actual visual approval.",
+  "started_utc": "2026-12-10T07:53:19.290439+00:00",
+  "finished_utc": "2026-12-10T07:53:22.071283+00:00",
+  "duration_seconds": 2.7808430630002476,
+  "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_review.py -v",
+  "tests_run": 32,
+  "failures": 0,
+  "errors": 0,
+  "skips": 0,
+  "passed": true,
+  "before": {
+    "skills/direct-mental-world-motion/agents/collage-qa-reviewer.md": "52b1fffd219d7be2afa807d31b45d864a640f1eca5e6720d450eb5c83a27024b",
+    "skills/direct-mental-world-motion/scripts/collage_review.py": "30b4203e4d2185c99d5fd0c66f5137d2ef892c1a567e9208d2e4f851169a0526",
+    "skills/direct-mental-world-motion/tests/test_collage_review.py": "5b83cbc1cf51590967df6194f8ea5fd13fd041db225e624a6af83367efca192d",
+    "skills/direct-mental-world-motion/scripts/collage_gate3.py": "b129261902ac734e261301aa3324d431bd00253dcdfb89931b1ba66d466d92d6",
+    "skills/direct-mental-world-motion/scripts/collage_gate2.py": "71b4f6c9f52687b98b7e192268d28231972b0f2ce39fbb269cf814cf89b4423f",
+    "skills/direct-mental-world-motion/scripts/gate1_sheet.py": "49cbc04d679bf6ade4ed68be6e4c1b5e053d0a7542436d3ec1fe8413614c5113",
+    "skills/direct-mental-world-motion/scripts/extract_review_evidence.py": "1f6209100b9eb9de4a9ae6818c84d4da21fd94c7afb86d1015d47814850730b0",
+    "skills/direct-mental-world-motion/scripts/validate_shot_design.py": "ccaa074b8819cd35d985fb523405756d7fb2c3a0c1e2642d6843eab8e70c8203",
+    "skills/direct-mental-world-motion/scripts/media_tools.py": "8ec9cf05104e68879ff1a01691a59c9ba1fc8c8d2ad139343e55d83a62b8696a"
+  },
+  "after": {
+    "skills/direct-mental-world-motion/agents/collage-qa-reviewer.md": "52b1fffd219d7be2afa807d31b45d864a640f1eca5e6720d450eb5c83a27024b",
+    "skills/direct-mental-world-motion/scripts/collage_review.py": "30b4203e4d2185c99d5fd0c66f5137d2ef892c1a567e9208d2e4f851169a0526",
+    "skills/direct-mental-world-motion/tests/test_collage_review.py": "5b83cbc1cf51590967df6194f8ea5fd13fd041db225e624a6af83367efca192d",
+    "skills/direct-mental-world-motion/scripts/collage_gate3.py": "b129261902ac734e261301aa3324d431bd00253dcdfb89931b1ba66d466d92d6",
+    "skills/direct-mental-world-motion/scripts/collage_gate2.py": "71b4f6c9f52687b98b7e192268d28231972b0f2ce39fbb269cf814cf89b4423f",
+    "skills/direct-mental-world-motion/scripts/gate1_sheet.py": "49cbc04d679bf6ade4ed68be6e4c1b5e053d0a7542436d3ec1fe8413614c5113",
+    "skills/direct-mental-world-motion/scripts/extract_review_evidence.py": "1f6209100b9eb9de4a9ae6818c84d4da21fd94c7afb86d1015d47814850730b0",
+    "skills/direct-mental-world-motion/scripts/validate_shot_design.py": "ccaa074b8819cd35d985fb523405756d7fb2c3a0c1e2642d6843eab8e70c8203",
+    "skills/direct-mental-world-motion/scripts/media_tools.py": "8ec9cf05104e68879ff1a01691a59c9ba1fc8c8d2ad139343e55d83a62b8696a"
+  },
+  "all_listed_sources_unchanged": true,
+  "limits": [
+    "This receipt binds the listed reviewer/producer/extractor dependencies; it is not the complete repository regression gate.",
+    "No subjective visual verdict, playback score or listening claim is made."
+  ]
+}

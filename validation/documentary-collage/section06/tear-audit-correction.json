@@ -1,0 +1,642 @@
+{
+  "schema": "documentary-motion-reinspection/1",
+  "started_at_utc": "2026-12-10T08:07:52.718206+00:00",
+  "completed_at_utc": "2026-12-10T08:07:53.655760+00:00",
+  "original_proof_receipt": {
+    "path": "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/receipt.json",
+    "sha256": "c004550974a1fe5b40c14b5a0818a88c57f28a4cd595d87cb5cf3307bc1ce917"
+  },
+  "original_audit": {
+    "path": "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/actual-movie-audit/audit.json",
+    "sha256": "36825ee109f535d7e4a26c08755985ae6b2e1578283baa504f04f1716d8c39e5"
+  },
+  "current_audit": {
+    "path": "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/material-audit-current/audit.json",
+    "sha256": "1d994afeed657e67889cc35ced36725205c52ad948fe396b9c9f5b70b363b98e"
+  },
+  "picture_unchanged": true,
+  "movie_sha256": "51eb0229df20c6f93374e0daa38d925c181cf0da5975b11695c701f28273dad1",
+  "strip_sha256": "ddc48ec55518b97e9c5d22c427966f5caf198e1ac87956d6a7e5b0daf7660459",
+  "correction": "Original low-amplitude raw-difference threshold incorrectly labelled uncertain small held-frame differences as material phase violations. All raw deltas and strict pixel-change rate are retained. New material classification reports no material off-grid change and explicitly leaves small changes inconclusive; it does not establish their cause or artistic acceptability.",
+  "source_png_hold_scope": "Every actual render PNG is checked against its original render-manifest hash, and each declared held PNG is byte-identical to its retained source. This is separate source evidence, not a claim that decoded small differences are harmless or caused exclusively by the codec.",
+  "source_png_holds": [
+    {
+      "frame": 1,
+      "source_frame": 0,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "41ced64e748f1fd14ef138c1320107c03db152772498847c41b34a85f172749a",
+      "retained_sha256": "41ced64e748f1fd14ef138c1320107c03db152772498847c41b34a85f172749a"
+    },
+    {
+      "frame": 2,
+      "source_frame": 0,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "41ced64e748f1fd14ef138c1320107c03db152772498847c41b34a85f172749a",
+      "retained_sha256": "41ced64e748f1fd14ef138c1320107c03db152772498847c41b34a85f172749a"
+    },
+    {
+      "frame": 4,
+      "source_frame": 3,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "25fedadf5a9ac68acc8b399d5250fb7b580cbca2965323637920066e454cc425",
+      "retained_sha256": "25fedadf5a9ac68acc8b399d5250fb7b580cbca2965323637920066e454cc425"
+    },
+    {
+      "frame": 5,
+      "source_frame": 3,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "25fedadf5a9ac68acc8b399d5250fb7b580cbca2965323637920066e454cc425",
+      "retained_sha256": "25fedadf5a9ac68acc8b399d5250fb7b580cbca2965323637920066e454cc425"
+    },
+    {
+      "frame": 7,
+      "source_frame": 6,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "e4daef99f6bd99de59d2191226ca0d056f6172e9902ccbddda03feaa80453afd",
+      "retained_sha256": "e4daef99f6bd99de59d2191226ca0d056f6172e9902ccbddda03feaa80453afd"
+    },
+    {
+      "frame": 8,
+      "source_frame": 6,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "e4daef99f6bd99de59d2191226ca0d056f6172e9902ccbddda03feaa80453afd",
+      "retained_sha256": "e4daef99f6bd99de59d2191226ca0d056f6172e9902ccbddda03feaa80453afd"
+    },
+    {
+      "frame": 10,
+      "source_frame": 9,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "3e11dd2e904be42f8588364645abe8843e6d4dac73855c854747ea600d9a4e0e",
+      "retained_sha256": "3e11dd2e904be42f8588364645abe8843e6d4dac73855c854747ea600d9a4e0e"
+    },
+    {
+      "frame": 11,
+      "source_frame": 9,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "3e11dd2e904be42f8588364645abe8843e6d4dac73855c854747ea600d9a4e0e",
+      "retained_sha256": "3e11dd2e904be42f8588364645abe8843e6d4dac73855c854747ea600d9a4e0e"
+    },
+    {
+      "frame": 13,
+      "source_frame": 12,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "c6980ee12bf445ae7e8a861b092a0b91e3a86efd37d1ccf3894e21e65a378078",
+      "retained_sha256": "c6980ee12bf445ae7e8a861b092a0b91e3a86efd37d1ccf3894e21e65a378078"
+    },
+    {
+      "frame": 14,
+      "source_frame": 12,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "c6980ee12bf445ae7e8a861b092a0b91e3a86efd37d1ccf3894e21e65a378078",
+      "retained_sha256": "c6980ee12bf445ae7e8a861b092a0b91e3a86efd37d1ccf3894e21e65a378078"
+    },
+    {
+      "frame": 16,
+      "source_frame": 15,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "8f66ffc90a72bd9572ca6d2ca2199134659c99a644019ef2e45ef3fe6a973bff",
+      "retained_sha256": "8f66ffc90a72bd9572ca6d2ca2199134659c99a644019ef2e45ef3fe6a973bff"
+    },
+    {
+      "frame": 17,
+      "source_frame": 15,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "8f66ffc90a72bd9572ca6d2ca2199134659c99a644019ef2e45ef3fe6a973bff",
+      "retained_sha256": "8f66ffc90a72bd9572ca6d2ca2199134659c99a644019ef2e45ef3fe6a973bff"
+    },
+    {
+      "frame": 19,
+      "source_frame": 18,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "fb7d65a7ef3343038e0493500b7b60111d84186279d7734e9811319ae7647015",
+      "retained_sha256": "fb7d65a7ef3343038e0493500b7b60111d84186279d7734e9811319ae7647015"
+    },
+    {
+      "frame": 20,
+      "source_frame": 18,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "fb7d65a7ef3343038e0493500b7b60111d84186279d7734e9811319ae7647015",
+      "retained_sha256": "fb7d65a7ef3343038e0493500b7b60111d84186279d7734e9811319ae7647015"
+    },
+    {
+      "frame": 22,
+      "source_frame": 21,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "0e3bab92913702a1c271608456d7b608a6691fb0f8da6bea979987504afb6236",
+      "retained_sha256": "0e3bab92913702a1c271608456d7b608a6691fb0f8da6bea979987504afb6236"
+    },
+    {
+      "frame": 23,
+      "source_frame": 21,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "0e3bab92913702a1c271608456d7b608a6691fb0f8da6bea979987504afb6236",
+      "retained_sha256": "0e3bab92913702a1c271608456d7b608a6691fb0f8da6bea979987504afb6236"
+    },
+    {
+      "frame": 25,
+      "source_frame": 24,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "4eb9e65d30b1251e804e8bda2e490d7d3bbc552262de6e74443975c383961b42",
+      "retained_sha256": "4eb9e65d30b1251e804e8bda2e490d7d3bbc552262de6e74443975c383961b42"
+    },
+    {
+      "frame": 26,
+      "source_frame": 24,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "4eb9e65d30b1251e804e8bda2e490d7d3bbc552262de6e74443975c383961b42",
+      "retained_sha256": "4eb9e65d30b1251e804e8bda2e490d7d3bbc552262de6e74443975c383961b42"
+    },
+    {
+      "frame": 28,
+      "source_frame": 27,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "919abf97944a9900d8b0265a78d4a705ad48937fff91f1792168cb924f11dbf9",
+      "retained_sha256": "919abf97944a9900d8b0265a78d4a705ad48937fff91f1792168cb924f11dbf9"
+    },
+    {
+      "frame": 29,
+      "source_frame": 27,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "919abf97944a9900d8b0265a78d4a705ad48937fff91f1792168cb924f11dbf9",
+      "retained_sha256": "919abf97944a9900d8b0265a78d4a705ad48937fff91f1792168cb924f11dbf9"
+    },
+    {
+      "frame": 31,
+      "source_frame": 30,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "919abf97944a9900d8b0265a78d4a705ad48937fff91f1792168cb924f11dbf9",
+      "retained_sha256": "919abf97944a9900d8b0265a78d4a705ad48937fff91f1792168cb924f11dbf9"
+    },
+    {
+      "frame": 32,
+      "source_frame": 30,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "919abf97944a9900d8b0265a78d4a705ad48937fff91f1792168cb924f11dbf9",
+      "retained_sha256": "919abf97944a9900d8b0265a78d4a705ad48937fff91f1792168cb924f11dbf9"
+    },
+    {
+      "frame": 34,
+      "source_frame": 33,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "42450bf83786f859a982b4e00d330ce01a2860c91e60d40b510b7fadb646db3a",
+      "retained_sha256": "42450bf83786f859a982b4e00d330ce01a2860c91e60d40b510b7fadb646db3a"
+    },
+    {
+      "frame": 35,
+      "source_frame": 33,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "42450bf83786f859a982b4e00d330ce01a2860c91e60d40b510b7fadb646db3a",
+      "retained_sha256": "42450bf83786f859a982b4e00d330ce01a2860c91e60d40b510b7fadb646db3a"
+    },
+    {
+      "frame": 37,
+      "source_frame": 36,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "5961377396c6318f9014b04970ae7e55944f5bbfa114bd62524bf3918cc86a45",
+      "retained_sha256": "5961377396c6318f9014b04970ae7e55944f5bbfa114bd62524bf3918cc86a45"
+    },
+    {
+      "frame": 38,
+      "source_frame": 36,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "5961377396c6318f9014b04970ae7e55944f5bbfa114bd62524bf3918cc86a45",
+      "retained_sha256": "5961377396c6318f9014b04970ae7e55944f5bbfa114bd62524bf3918cc86a45"
+    },
+    {
+      "frame": 40,
+      "source_frame": 39,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "f6c24fdb7f12e3fa990b51c32b0c5c25c16b81fb4dcd1f4e87c7342050d423ee",
+      "retained_sha256": "f6c24fdb7f12e3fa990b51c32b0c5c25c16b81fb4dcd1f4e87c7342050d423ee"
+    },
+    {
+      "frame": 41,
+      "source_frame": 39,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "f6c24fdb7f12e3fa990b51c32b0c5c25c16b81fb4dcd1f4e87c7342050d423ee",
+      "retained_sha256": "f6c24fdb7f12e3fa990b51c32b0c5c25c16b81fb4dcd1f4e87c7342050d423ee"
+    },
+    {
+      "frame": 43,
+      "source_frame": 42,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "384a517bb12936301229d959b5876ac62c63c95146d85f03666bec30c15c85b9",
+      "retained_sha256": "384a517bb12936301229d959b5876ac62c63c95146d85f03666bec30c15c85b9"
+    },
+    {
+      "frame": 44,
+      "source_frame": 42,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "384a517bb12936301229d959b5876ac62c63c95146d85f03666bec30c15c85b9",
+      "retained_sha256": "384a517bb12936301229d959b5876ac62c63c95146d85f03666bec30c15c85b9"
+    },
+    {
+      "frame": 46,
+      "source_frame": 45,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "437e822bc02087d987473ba4cc703a0c3ceb4229163f59bbfd58db28a13d471a",
+      "retained_sha256": "437e822bc02087d987473ba4cc703a0c3ceb4229163f59bbfd58db28a13d471a"
+    },
+    {
+      "frame": 47,
+      "source_frame": 45,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "437e822bc02087d987473ba4cc703a0c3ceb4229163f59bbfd58db28a13d471a",
+      "retained_sha256": "437e822bc02087d987473ba4cc703a0c3ceb4229163f59bbfd58db28a13d471a"
+    },
+    {
+      "frame": 49,
+      "source_frame": 48,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "b708f3bff95179cd794a0a8dba62b03538669d37cb2045e14e8b44ae03d75d50",
+      "retained_sha256": "b708f3bff95179cd794a0a8dba62b03538669d37cb2045e14e8b44ae03d75d50"
+    },
+    {
+      "frame": 50,
+      "source_frame": 48,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "b708f3bff95179cd794a0a8dba62b03538669d37cb2045e14e8b44ae03d75d50",
+      "retained_sha256": "b708f3bff95179cd794a0a8dba62b03538669d37cb2045e14e8b44ae03d75d50"
+    },
+    {
+      "frame": 52,
+      "source_frame": 51,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "5d2638369bd6f865f9a34700f52cd5f120f11abec043095c8f6a2b6c78181f00",
+      "retained_sha256": "5d2638369bd6f865f9a34700f52cd5f120f11abec043095c8f6a2b6c78181f00"
+    },
+    {
+      "frame": 53,
+      "source_frame": 51,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "5d2638369bd6f865f9a34700f52cd5f120f11abec043095c8f6a2b6c78181f00",
+      "retained_sha256": "5d2638369bd6f865f9a34700f52cd5f120f11abec043095c8f6a2b6c78181f00"
+    },
+    {
+      "frame": 55,
+      "source_frame": 54,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "3a78713bbb90ec48f882edb717c43ee263a84ac8de3e1fcc8c95458d986b4d23",
+      "retained_sha256": "3a78713bbb90ec48f882edb717c43ee263a84ac8de3e1fcc8c95458d986b4d23"
+    },
+    {
+      "frame": 56,
+      "source_frame": 54,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "3a78713bbb90ec48f882edb717c43ee263a84ac8de3e1fcc8c95458d986b4d23",
+      "retained_sha256": "3a78713bbb90ec48f882edb717c43ee263a84ac8de3e1fcc8c95458d986b4d23"
+    },
+    {
+      "frame": 58,
+      "source_frame": 57,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "5906fbcdabcba750c14b5a45403b912498e1bc4d93b82488b42829577a6b91ee",
+      "retained_sha256": "5906fbcdabcba750c14b5a45403b912498e1bc4d93b82488b42829577a6b91ee"
+    },
+    {
+      "frame": 59,
+      "source_frame": 57,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "5906fbcdabcba750c14b5a45403b912498e1bc4d93b82488b42829577a6b91ee",
+      "retained_sha256": "5906fbcdabcba750c14b5a45403b912498e1bc4d93b82488b42829577a6b91ee"
+    },
+    {
+      "frame": 61,
+      "source_frame": 60,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "34ad9191a517b354a2989343a28e13d0f6c80cf6ef996ace2be4aa50a421d754",
+      "retained_sha256": "34ad9191a517b354a2989343a28e13d0f6c80cf6ef996ace2be4aa50a421d754"
+    },
+    {
+      "frame": 62,
+      "source_frame": 60,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "34ad9191a517b354a2989343a28e13d0f6c80cf6ef996ace2be4aa50a421d754",
+      "retained_sha256": "34ad9191a517b354a2989343a28e13d0f6c80cf6ef996ace2be4aa50a421d754"
+    },
+    {
+      "frame": 64,
+      "source_frame": 63,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "e81b3f7095bc5f6c10cb1a466318cbb08b1db7f99c73361374742d42adf4ebb1",
+      "retained_sha256": "e81b3f7095bc5f6c10cb1a466318cbb08b1db7f99c73361374742d42adf4ebb1"
+    },
+    {
+      "frame": 65,
+      "source_frame": 63,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "e81b3f7095bc5f6c10cb1a466318cbb08b1db7f99c73361374742d42adf4ebb1",
+      "retained_sha256": "e81b3f7095bc5f6c10cb1a466318cbb08b1db7f99c73361374742d42adf4ebb1"
+    },
+    {
+      "frame": 67,
+      "source_frame": 66,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "f7db92142b2a5886c3a3b31c5139750ebc68d495051eaeb0563e3b0d608eeae0",
+      "retained_sha256": "f7db92142b2a5886c3a3b31c5139750ebc68d495051eaeb0563e3b0d608eeae0"
+    },
+    {
+      "frame": 68,
+      "source_frame": 66,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "f7db92142b2a5886c3a3b31c5139750ebc68d495051eaeb0563e3b0d608eeae0",
+      "retained_sha256": "f7db92142b2a5886c3a3b31c5139750ebc68d495051eaeb0563e3b0d608eeae0"
+    },
+    {
+      "frame": 70,
+      "source_frame": 69,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "def5f4307cb6a33aebb033a7dbcbfd175f9d8b72b96aa2361515fd557de34032",
+      "retained_sha256": "def5f4307cb6a33aebb033a7dbcbfd175f9d8b72b96aa2361515fd557de34032"
+    },
+    {
+      "frame": 71,
+      "source_frame": 69,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "def5f4307cb6a33aebb033a7dbcbfd175f9d8b72b96aa2361515fd557de34032",
+      "retained_sha256": "def5f4307cb6a33aebb033a7dbcbfd175f9d8b72b96aa2361515fd557de34032"
+    },
+    {
+      "frame": 73,
+      "source_frame": 72,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "f0268e3e6ac58520f74c96e2456f0e8aa10ee0664bb99e9aecda0350843cbb93",
+      "retained_sha256": "f0268e3e6ac58520f74c96e2456f0e8aa10ee0664bb99e9aecda0350843cbb93"
+    },
+    {
+      "frame": 74,
+      "source_frame": 72,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "f0268e3e6ac58520f74c96e2456f0e8aa10ee0664bb99e9aecda0350843cbb93",
+      "retained_sha256": "f0268e3e6ac58520f74c96e2456f0e8aa10ee0664bb99e9aecda0350843cbb93"
+    },
+    {
+      "frame": 76,
+      "source_frame": 75,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "d275aabeb09604c527163491e20467615ebc0ece321bf5fc1c10d318f9ac0373",
+      "retained_sha256": "d275aabeb09604c527163491e20467615ebc0ece321bf5fc1c10d318f9ac0373"
+    },
+    {
+      "frame": 77,
+      "source_frame": 75,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "d275aabeb09604c527163491e20467615ebc0ece321bf5fc1c10d318f9ac0373",
+      "retained_sha256": "d275aabeb09604c527163491e20467615ebc0ece321bf5fc1c10d318f9ac0373"
+    },
+    {
+      "frame": 79,
+      "source_frame": 78,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "359e2bd39cd3476038af7e0ddc211cc9dfcb08ef9cf037623f2c82f1810acf1b",
+      "retained_sha256": "359e2bd39cd3476038af7e0ddc211cc9dfcb08ef9cf037623f2c82f1810acf1b"
+    },
+    {
+      "frame": 80,
+      "source_frame": 78,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "359e2bd39cd3476038af7e0ddc211cc9dfcb08ef9cf037623f2c82f1810acf1b",
+      "retained_sha256": "359e2bd39cd3476038af7e0ddc211cc9dfcb08ef9cf037623f2c82f1810acf1b"
+    },
+    {
+      "frame": 82,
+      "source_frame": 81,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "e2a4eb8e2e1fa9614ff2da801e8e1d769030b90bcc86692a3c1c2420728cdbd3",
+      "retained_sha256": "e2a4eb8e2e1fa9614ff2da801e8e1d769030b90bcc86692a3c1c2420728cdbd3"
+    },
+    {
+      "frame": 83,
+      "source_frame": 81,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "e2a4eb8e2e1fa9614ff2da801e8e1d769030b90bcc86692a3c1c2420728cdbd3",
+      "retained_sha256": "e2a4eb8e2e1fa9614ff2da801e8e1d769030b90bcc86692a3c1c2420728cdbd3"
+    },
+    {
+      "frame": 85,
+      "source_frame": 84,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "bc97445bc0acb8242e288511c4e99824b262a6bb4b36ac2d026347eb1d72e7f6",
+      "retained_sha256": "bc97445bc0acb8242e288511c4e99824b262a6bb4b36ac2d026347eb1d72e7f6"
+    },
+    {
+      "frame": 86,
+      "source_frame": 84,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "bc97445bc0acb8242e288511c4e99824b262a6bb4b36ac2d026347eb1d72e7f6",
+      "retained_sha256": "bc97445bc0acb8242e288511c4e99824b262a6bb4b36ac2d026347eb1d72e7f6"
+    },
+    {
+      "frame": 88,
+      "source_frame": 87,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "933f72478cdd43e8ee1d96d2105e0dd910702c8b8c0c6572f2fd2db9ef1cf9a0",
+      "retained_sha256": "933f72478cdd43e8ee1d96d2105e0dd910702c8b8c0c6572f2fd2db9ef1cf9a0"
+    },
+    {
+      "frame": 89,
+      "source_frame": 87,
+      "source_pngs_byte_identical": true,
+      "output_sha256": "933f72478cdd43e8ee1d96d2105e0dd910702c8b8c0c6572f2fd2db9ef1cf9a0",
+      "retained_sha256": "933f72478cdd43e8ee1d96d2105e0dd910702c8b8c0c6572f2fd2db9ef1cf9a0"
+    }
+  ],
+  "phase_violations": [],
+  "ambiguous_hold_frames": [
+    1,
+    2,
+    4,
+    5,
+    7,
+    8,
+    10,
+    11,
+    13,
+    14,
+    16,
+    17,
+    19,
+    20,
+    22,
+    23,
+    25,
+    26,
+    28,
+    34,
+    35,
+    37,
+    38,
+    40,
+    41,
+    43,
+    44,
+    46,
+    47,
+    49,
+    50,
+    52,
+    53,
+    55,
+    56,
+    61,
+    62,
+    64,
+    65,
+    68,
+    73,
+    74,
+    77,
+    79,
+    80,
+    85,
+    88
+  ],
+  "cadence_status": "inconclusive_small_decoded_changes",
+  "strict_changed_image_fps": 25.280898876404493,
+  "material_change_fps": 1.348314606741573,
+  "warnings": [
+    "only_unstructured_or_small_pixel_changes",
+    "long_quiet_interval_candidate",
+    "ambiguous_small_decoded_hold_changes"
+  ],
+  "source_files_before": {
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/real-tear/look_profile.json": "34367a2c04a4ebe60aeb5df86574dd0d6063dfdab80fc354fc6a754eabc7862c",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/real-tear/plan.json": "8e5aa2773a22f3bad826a0e25e4d4f2ba7a018b7b508f3846ac78dff8d05c6ac",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/real-tear/render/film.mp4": "51eb0229df20c6f93374e0daa38d925c181cf0da5975b11695c701f28273dad1",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/real-tear/render/render_manifest.json": "a6bab3dc384ef40c1201805fa93839b2c94695b77933361670523fc0b47e55ef",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/real-tear/scene.json": "9805829ee24db2e0813141c3ced6fd00bdb78ecf924c7f2e57bcec0cfbbf99eb",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/receipt.json": "c004550974a1fe5b40c14b5a0818a88c57f28a4cd595d87cb5cf3307bc1ce917",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/tear_proof_native_strip.png": "ddc48ec55518b97e9c5d22c427966f5caf198e1ac87956d6a7e5b0daf7660459",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/align_words.py": "189fb74a9256e094939b52557eda1fee7f9c6622be48ab404b2e883f72cd10f6",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/asset_manifest.py": "871bb421f4da3f32ef2ca3b3863f1c1f74ef6e97b4ca64f51c67d8b4d436e494",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/audit_motion.py": "4c179afb41c0296b6f5133297cb632cec66f46f2914585c7dc3bd59ae87d4bcf",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/brand_engine.py": "305890bc2a7fd9d77c210bf672f82257dc4c3ba629ca2d626d4a29d511194a8f",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/build_look_profile.py": "0fcb1d778ba79e77c80b141a02d0862ef851c7ce2f18956b248db7958b754260",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/cc0_sfx.py": "611c2e06b204672ec3677104ed41a6f110312e97fccd1b8607f5f1d6ef6d6adf",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/choreography_test.py": "4e1d4cba18d8efd8847e6b973167ce52832520c79841957c574c96117755b593",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_cutouts.py": "88922ab9afb5e422b7b854b08b389d1cd43b0c7647f37ca2a86e39322b52a455",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_gate2.py": "71b4f6c9f52687b98b7e192268d28231972b0f2ce39fbb269cf814cf89b4423f",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_gate3.py": "b129261902ac734e261301aa3324d431bd00253dcdfb89931b1ba66d466d92d6",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_review.py": "30b4203e4d2185c99d5fd0c66f5137d2ef892c1a567e9208d2e4f851169a0526",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_triage.py": "a055b5395776243f94a7bee01e1d3c92b87f53ec21b5091b61c2e7aef6b6515f",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/__init__.py": "9ae543a057c7ec94ae4961af1cdceb4607752143af17d724f8be1d4c742ca07f",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/backgrounds.py": "b449f12ae39928ad1c58f9b9f6ff55fcada07ed24f5ee6ffecf14d7226863530",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/cadence.py": "c9da0852eb452a021a81351f1a73a41ae3c9636f4e0c6c1e41074038043b8a93",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/cli.py": "54935fb6ba9f12f5709b6740c0df36a026d98865c8ed8650395990a4acfb311a",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py": "037529860475ab6c5339dfb73eba760767cd037a6bf2a04f2d63432db3691888",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py": "8dec726daa48921e43c0b565f18347fe9778fea88b2d507cd97f6ec54c229b41",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/components.py": "6f39c04b024500859e3ff04400d34d522f0841b63c14899dfc74acdd4c2f8193",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/easing.py": "c2599197e0a4f5b4459df434943c24050ec32f35656c7f0e752d885e17e35d61",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/finishing.py": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/image_sequence.py": "0bf253b454181e84d81556fe53c7cbcd0b1457017b9895f3f79217984c1159e2",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/legacy_defaults.json": "29c9fd36d64139b16546c577f9d56648d55474afdc25df66b9c9f67f1dfc2a88",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/physical_motion.py": "3f9566180299bd5ea1d141e45d1d8812680d3aa786f6d42474243d67ae4f9beb",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/profile_skin.py": "0d5dbc4a56b0ba7f96b22479a047a914d8510ab729745f77ca77b67bcafe14a2",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/render_parallel.py": "2436db0064bbd25786b8ac225216b2a2d7fe9ddb97f40c2d5a769d925c89c327",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/renderer.py": "99a2e700812c767d5e2c048ae0e50e77bc4e9d584a7134650910b18e63962598",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/textures.py": "62148ac202d4f6d95cc0184768457707b97e852a11f8d4250ea61a85e15fb403",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/transfers.py": "f84c09dd853f79536ba3a39b8543d43ea38de58798ec21f85de4de302271b343",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/typography.py": "442d3cdcebfb3abb16f02d8fe9772224efffb302d7e5471c38c5c172b3965e8e",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/detect_environment.py": "0a02d8838a762edb2e2b595d82150c8c25cc36b2656d6963025f58c264430749",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/documentary_pipeline.py": "89c3677f5d7b9a4f99051960c44805c151724a6b35a703d3fa75100d76518f69",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/export_native_plate.py": "43770a209c349d5da197366c2ba12208a225c344f7e900f4979cbe6f5e86f6c3",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/extract_review_evidence.py": "1f6209100b9eb9de4a9ae6818c84d4da21fd94c7afb86d1015d47814850730b0",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/finish_edit.py": "d4178e833907d23b92c1fe463664bde904791621a861227ad3513616c9a9104b",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/gate1_sheet.py": "49cbc04d679bf6ade4ed68be6e4c1b5e053d0a7542436d3ec1fe8413614c5113",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/image_provider.py": "e5670b113e38c2adf72cfefc616489d302875936d92f04125fc2a3536624068d",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/look_profile.py": "14f711e10609b9d67ef38a55a3f214f723d1b9867c2b48ff0e44d7e6d6626cfc",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/make_brand_grade.py": "a11d512ffbd2b64ba5974f354500b49b9d3b96bfa249c085fd64d9cf6d479523",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/make_documentary_score.py": "92d527e02d67f9608c2001b818f201e71d5dda0ece99d7493a5493011ec962b4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/media_tools.py": "8ec9cf05104e68879ff1a01691a59c9ba1fc8c8d2ad139343e55d83a62b8696a",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/mix_audio.py": "851f87ffe72ed0fcebd6c861403fffb6f18d5cd97b7b661f86c579ed57fc8d64",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/plan_timing.py": "eca99c517ab6a29cab93bb312cbdf3a64bb1980ee8a20ef2f053593b1d862612",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/prepare_cutouts.py": "31945ea4541666883e9331153f6b6d6638ae9c81b0eeded355657f8ab0a9ddb4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/quality_metrics.py": "171e7f4c526de5bc220d20327cb81284fce5332464ef6f5c51888270e9ce3ade",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/quality_triage.py": "9286686b51c863f7ad7004c456625a3d11f6647b138098341040ed3d506972ec",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/render_brand_board.py": "405a2e16bbdd613818d709a151b7a45157c606fc14ef260d55d91971012b3952",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/render_scene.py": "ab6056b3a8191860722053de3dcc988993389406335436f5fedae2b635606096",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/sfx_kit.py": "950a9cede129d591b23c29ed5d37c4d53a4eead797b298695a507efb5edca2c1",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/sound_profile.py": "106d699ff2f17d23fddf96d50c2df078bbffafd5b602ce72b7d8ccd4615c8f42",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/tactile_props.py": "abefd0d4ab70506a861c1436556949b3a6eea74381950de65ead38d201ba23e4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/timing_test.py": "18cede39fc82a804de012d62e816e4c19896f3549c9d3025989108a695458675",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/validate_choreography.py": "2176ef1c7ba41dbc8679fd4b7424013de0b4cdc567b3b3620d88d8abf6b53ac4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/validate_look_profile.py": "6a38714c376a42ea79ea2d526e4ca307be933f4c5b2612d35f8f261ecdf5183d",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/validate_shot_design.py": "ccaa074b8819cd35d985fb523405756d7fb2c3a0c1e2642d6843eab8e70c8203",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/validate_style_mode.py": "7d6a7bf389af08f733de16a632ee8f4925e9ce48a6383452d3963bcc48442c42",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/validate_timeline.py": "816b44805b2654f7a63845894a2eb9e90a26392ca79d652cfffb6355d1a1f626",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/world_lookup.py": "fc0ad1bbd76bfc507f98517bd51189605be1737faa1abe40c783e44558a40ec0"
+  },
+  "source_files_after": {
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/real-tear/look_profile.json": "34367a2c04a4ebe60aeb5df86574dd0d6063dfdab80fc354fc6a754eabc7862c",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/real-tear/plan.json": "8e5aa2773a22f3bad826a0e25e4d4f2ba7a018b7b508f3846ac78dff8d05c6ac",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/real-tear/render/film.mp4": "51eb0229df20c6f93374e0daa38d925c181cf0da5975b11695c701f28273dad1",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/real-tear/render/render_manifest.json": "a6bab3dc384ef40c1201805fa93839b2c94695b77933361670523fc0b47e55ef",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/real-tear/scene.json": "9805829ee24db2e0813141c3ced6fd00bdb78ecf924c7f2e57bcec0cfbbf99eb",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/receipt.json": "c004550974a1fe5b40c14b5a0818a88c57f28a4cd595d87cb5cf3307bc1ce917",
+    "/workspace/scratch/c875cf2889e2/collage-section6-evidence/torn-proof-current/tear_proof_native_strip.png": "ddc48ec55518b97e9c5d22c427966f5caf198e1ac87956d6a7e5b0daf7660459",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/align_words.py": "189fb74a9256e094939b52557eda1fee7f9c6622be48ab404b2e883f72cd10f6",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/asset_manifest.py": "871bb421f4da3f32ef2ca3b3863f1c1f74ef6e97b4ca64f51c67d8b4d436e494",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/audit_motion.py": "4c179afb41c0296b6f5133297cb632cec66f46f2914585c7dc3bd59ae87d4bcf",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/brand_engine.py": "305890bc2a7fd9d77c210bf672f82257dc4c3ba629ca2d626d4a29d511194a8f",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/build_look_profile.py": "0fcb1d778ba79e77c80b141a02d0862ef851c7ce2f18956b248db7958b754260",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/cc0_sfx.py": "611c2e06b204672ec3677104ed41a6f110312e97fccd1b8607f5f1d6ef6d6adf",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/choreography_test.py": "4e1d4cba18d8efd8847e6b973167ce52832520c79841957c574c96117755b593",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_cutouts.py": "88922ab9afb5e422b7b854b08b389d1cd43b0c7647f37ca2a86e39322b52a455",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_gate2.py": "71b4f6c9f52687b98b7e192268d28231972b0f2ce39fbb269cf814cf89b4423f",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_gate3.py": "b129261902ac734e261301aa3324d431bd00253dcdfb89931b1ba66d466d92d6",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_review.py": "30b4203e4d2185c99d5fd0c66f5137d2ef892c1a567e9208d2e4f851169a0526",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/collage_triage.py": "a055b5395776243f94a7bee01e1d3c92b87f53ec21b5091b61c2e7aef6b6515f",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/__init__.py": "9ae543a057c7ec94ae4961af1cdceb4607752143af17d724f8be1d4c742ca07f",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/backgrounds.py": "b449f12ae39928ad1c58f9b9f6ff55fcada07ed24f5ee6ffecf14d7226863530",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/cadence.py": "c9da0852eb452a021a81351f1a73a41ae3c9636f4e0c6c1e41074038043b8a93",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/cli.py": "54935fb6ba9f12f5709b6740c0df36a026d98865c8ed8650395990a4acfb311a",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py": "037529860475ab6c5339dfb73eba760767cd037a6bf2a04f2d63432db3691888",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py": "8dec726daa48921e43c0b565f18347fe9778fea88b2d507cd97f6ec54c229b41",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/components.py": "6f39c04b024500859e3ff04400d34d522f0841b63c14899dfc74acdd4c2f8193",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/easing.py": "c2599197e0a4f5b4459df434943c24050ec32f35656c7f0e752d885e17e35d61",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/finishing.py": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/image_sequence.py": "0bf253b454181e84d81556fe53c7cbcd0b1457017b9895f3f79217984c1159e2",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/legacy_defaults.json": "29c9fd36d64139b16546c577f9d56648d55474afdc25df66b9c9f67f1dfc2a88",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/physical_motion.py": "3f9566180299bd5ea1d141e45d1d8812680d3aa786f6d42474243d67ae4f9beb",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/profile_skin.py": "0d5dbc4a56b0ba7f96b22479a047a914d8510ab729745f77ca77b67bcafe14a2",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/render_parallel.py": "2436db0064bbd25786b8ac225216b2a2d7fe9ddb97f40c2d5a769d925c89c327",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/renderer.py": "99a2e700812c767d5e2c048ae0e50e77bc4e9d584a7134650910b18e63962598",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/textures.py": "62148ac202d4f6d95cc0184768457707b97e852a11f8d4250ea61a85e15fb403",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/transfers.py": "f84c09dd853f79536ba3a39b8543d43ea38de58798ec21f85de4de302271b343",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/compositor/typography.py": "442d3cdcebfb3abb16f02d8fe9772224efffb302d7e5471c38c5c172b3965e8e",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/detect_environment.py": "0a02d8838a762edb2e2b595d82150c8c25cc36b2656d6963025f58c264430749",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/documentary_pipeline.py": "89c3677f5d7b9a4f99051960c44805c151724a6b35a703d3fa75100d76518f69",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/export_native_plate.py": "43770a209c349d5da197366c2ba12208a225c344f7e900f4979cbe6f5e86f6c3",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/extract_review_evidence.py": "1f6209100b9eb9de4a9ae6818c84d4da21fd94c7afb86d1015d47814850730b0",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/finish_edit.py": "d4178e833907d23b92c1fe463664bde904791621a861227ad3513616c9a9104b",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/gate1_sheet.py": "49cbc04d679bf6ade4ed68be6e4c1b5e053d0a7542436d3ec1fe8413614c5113",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/image_provider.py": "e5670b113e38c2adf72cfefc616489d302875936d92f04125fc2a3536624068d",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/look_profile.py": "14f711e10609b9d67ef38a55a3f214f723d1b9867c2b48ff0e44d7e6d6626cfc",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/make_brand_grade.py": "a11d512ffbd2b64ba5974f354500b49b9d3b96bfa249c085fd64d9cf6d479523",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/make_documentary_score.py": "92d527e02d67f9608c2001b818f201e71d5dda0ece99d7493a5493011ec962b4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/media_tools.py": "8ec9cf05104e68879ff1a01691a59c9ba1fc8c8d2ad139343e55d83a62b8696a",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/mix_audio.py": "851f87ffe72ed0fcebd6c861403fffb6f18d5cd97b7b661f86c579ed57fc8d64",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/plan_timing.py": "eca99c517ab6a29cab93bb312cbdf3a64bb1980ee8a20ef2f053593b1d862612",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/prepare_cutouts.py": "31945ea4541666883e9331153f6b6d6638ae9c81b0eeded355657f8ab0a9ddb4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/quality_metrics.py": "171e7f4c526de5bc220d20327cb81284fce5332464ef6f5c51888270e9ce3ade",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/quality_triage.py": "9286686b51c863f7ad7004c456625a3d11f6647b138098341040ed3d506972ec",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/render_brand_board.py": "405a2e16bbdd613818d709a151b7a45157c606fc14ef260d55d91971012b3952",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/render_scene.py": "ab6056b3a8191860722053de3dcc988993389406335436f5fedae2b635606096",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/sfx_kit.py": "950a9cede129d591b23c29ed5d37c4d53a4eead797b298695a507efb5edca2c1",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/sound_profile.py": "106d699ff2f17d23fddf96d50c2df078bbffafd5b602ce72b7d8ccd4615c8f42",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/tactile_props.py": "abefd0d4ab70506a861c1436556949b3a6eea74381950de65ead38d201ba23e4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/timing_test.py": "18cede39fc82a804de012d62e816e4c19896f3549c9d3025989108a695458675",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/validate_choreography.py": "2176ef1c7ba41dbc8679fd4b7424013de0b4cdc567b3b3620d88d8abf6b53ac4",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/validate_look_profile.py": "6a38714c376a42ea79ea2d526e4ca307be933f4c5b2612d35f8f261ecdf5183d",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/validate_shot_design.py": "ccaa074b8819cd35d985fb523405756d7fb2c3a0c1e2642d6843eab8e70c8203",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/validate_style_mode.py": "7d6a7bf389af08f733de16a632ee8f4925e9ce48a6383452d3963bcc48442c42",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/validate_timeline.py": "816b44805b2654f7a63845894a2eb9e90a26392ca79d652cfffb6355d1a1f626",
+    "/workspace/scratch/c875cf2889e2/mental-world-visual-review/skills/direct-mental-world-motion/scripts/world_lookup.py": "fc0ad1bbd76bfc507f98517bd51189605be1737faa1abe40c783e44558a40ec0"
+  },
+  "source_unchanged": true,
+  "runner_sha256": "0d821bab4784e2ed218af98a78e6ed3f10c5a758cae8eec80132677e2460074a"
+}

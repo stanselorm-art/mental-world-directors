@@ -1,0 +1,39 @@
+{"event": "extracting", "expected_decoded_frames": 36}
+test_actual_decoded_fraction_holds_and_forced_cut_match_independent_ticks (test_audit_motion.AuditMotionTests.test_actual_decoded_fraction_holds_and_forced_cut_match_independent_ticks) ... ok
+test_authorized_comparison_maps_exact_elapsed_time_and_binds_permission (test_audit_motion.AuditMotionTests.test_authorized_comparison_maps_exact_elapsed_time_and_binds_permission) ... {"event": "extracting", "expected_decoded_frames": 36}
+{"event": "extracting", "expected_decoded_frames": 36}
+ok
+test_automatic_cuts_and_complete_progression_keep_landscape_aspect (test_audit_motion.AuditMotionTests.test_automatic_cuts_and_complete_progression_keep_landscape_aspect) ... {"event": "extracting", "expected_decoded_frames": 36}
+ok
+test_count_and_clock_mismatch_fail_closed (test_audit_motion.AuditMotionTests.test_count_and_clock_mismatch_fail_closed) ... ok
+test_fractional_master_phase_and_finite_events_are_read_from_shared_schedule (test_audit_motion.AuditMotionTests.test_fractional_master_phase_and_finite_events_are_read_from_shared_schedule) ... ok
+test_grain_does_not_satisfy_coherent_motion (test_audit_motion.AuditMotionTests.test_grain_does_not_satisfy_coherent_motion) ... {"event": "extracting", "expected_decoded_frames": 36}
+ok
+test_missing_unbound_or_unapproved_comparisons_are_rejected (test_audit_motion.AuditMotionTests.test_missing_unbound_or_unapproved_comparisons_are_rejected) ... ok
+test_non_hold_pixel_updates_are_real_phase_violations (test_audit_motion.AuditMotionTests.test_non_hold_pixel_updates_are_real_phase_violations) ... {"event": "extracting", "expected_decoded_frames": 36}
+ok
+test_old_output_and_changed_input_are_not_certified (test_audit_motion.AuditMotionTests.test_old_output_and_changed_input_are_not_certified) ... {"event": "extracting", "expected_decoded_frames": 36}
+ok
+test_optional_scanline_metric_has_native_region_and_explicit_limits (test_audit_motion.AuditMotionTests.test_optional_scanline_metric_has_native_region_and_explicit_limits) ... ok
+test_pipeline_does_not_import_opencv (test_audit_motion.AuditMotionTests.test_pipeline_does_not_import_opencv) ... {"event": "extracting", "expected_decoded_frames": 36}
+ok
+test_source_runtime_profile_is_not_accepted_as_a_verified_file (test_audit_motion.AuditMotionTests.test_source_runtime_profile_is_not_accepted_as_a_verified_file) ... ok
+test_static_film_cannot_pass_from_expected_tick_metadata (test_audit_motion.AuditMotionTests.test_static_film_cannot_pass_from_expected_tick_metadata) ... {"event": "extracting", "expected_decoded_frames": 36}
+ok
+{"event": "extracting", "expected_decoded_frames": 150}
+test_bad_showpiece_window_and_unknown_full_shots_fail_before_output (test_collage_gate3.Gate3Tests.test_bad_showpiece_window_and_unknown_full_shots_fail_before_output) ... ok
+test_every_sheet_cell_binds_a_separate_native_image_and_actual_bounds (test_collage_gate3.Gate3Tests.test_every_sheet_cell_binds_a_separate_native_image_and_actual_bounds) ... ok
+test_exact_shared_reviewer_accepts_real_extraction_without_visual_pass (test_collage_gate3.Gate3Tests.test_exact_shared_reviewer_accepts_real_extraction_without_visual_pass) ... ok
+test_existing_evidence_is_not_overwritten (test_collage_gate3.Gate3Tests.test_existing_evidence_is_not_overwritten) ... ok
+test_mutated_native_picture_fails_closed_before_manifest_publication (test_collage_gate3.Gate3Tests.test_mutated_native_picture_fails_closed_before_manifest_publication) ... {"event": "extracting", "expected_decoded_frames": 150}
+ok
+test_native_decode_preserves_every_boundary_and_required_collage_views (test_collage_gate3.Gate3Tests.test_native_decode_preserves_every_boundary_and_required_collage_views) ... ok
+test_real_posterized_tear_strip_contains_decoded_in_progress_halves (test_collage_gate3.Gate3Tests.test_real_posterized_tear_strip_contains_decoded_in_progress_halves) ... {"event": "extracting", "expected_decoded_frames": 90}
+ok
+test_short_timeline_and_shots_use_all_distinct_available_frames (test_collage_gate3.Gate3Tests.test_short_timeline_and_shots_use_all_distinct_available_frames) ... ok
+test_wrong_movie_clock_never_creates_completed_evidence (test_collage_gate3.Gate3Tests.test_wrong_movie_clock_never_creates_completed_evidence) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 10.831s
+
+OK

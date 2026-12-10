@@ -24,6 +24,7 @@
       "adapted_files": [
         "skills/direct-mental-world-motion/references/documentary-grade.md",
         "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/references/production-qa.md",
         "skills/direct-mental-world-motion/references/quality-triage.md",
         "skills/direct-mental-world-motion/scripts/collage_triage.py",
         "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py",
@@ -34,8 +35,16 @@
       "path": "agents/collage-qa-reviewer.md",
       "sha256": "e67582ef76dde4b5d4e6f39fed89d08db3fea3a70f8189a29278af4b41781b79",
       "bytes": 3962,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/agents/collage-qa-reviewer.md",
+        "skills/direct-mental-world-motion/references/documentary-recipe.md",
+        "skills/direct-mental-world-motion/references/final-export-evidence.md",
+        "skills/direct-mental-world-motion/references/production-qa.md",
+        "skills/direct-mental-world-motion/scripts/collage_gate2.py",
+        "skills/direct-mental-world-motion/scripts/collage_review.py",
+        "skills/direct-mental-world-motion/scripts/gate1_sheet.py"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/SKILL.md",
@@ -155,8 +164,13 @@
       "disposition": "adapted",
       "adapted_files": [
         "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/collage-motion-audit.md",
         "skills/direct-mental-world-motion/references/documentary-grade.md",
+        "skills/direct-mental-world-motion/references/final-export-evidence.md",
         "skills/direct-mental-world-motion/references/finishing-and-delivery.md",
+        "skills/direct-mental-world-motion/references/production-qa.md",
+        "skills/direct-mental-world-motion/scripts/audit_motion.py",
+        "skills/direct-mental-world-motion/scripts/collage_gate3.py",
         "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
         "skills/direct-mental-world-motion/scripts/compositor/cli.py",
         "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
@@ -181,14 +195,17 @@
         "skills/direct-mental-world-motion/references/brand-look-system.md",
         "skills/direct-mental-world-motion/references/collage-cutout-studio.md",
         "skills/direct-mental-world-motion/references/documentary-grade.md",
+        "skills/direct-mental-world-motion/references/final-export-evidence.md",
         "skills/direct-mental-world-motion/references/finishing-and-delivery.md",
         "skills/direct-mental-world-motion/references/physical-motion-library.md",
+        "skills/direct-mental-world-motion/references/production-qa.md",
         "skills/direct-mental-world-motion/references/production-tiers.md",
         "skills/direct-mental-world-motion/references/quality-triage.md",
         "skills/direct-mental-world-motion/references/shot-uniqueness-and-continuity.md",
         "skills/direct-mental-world-motion/references/tactile-props-and-sequences.md",
         "skills/direct-mental-world-motion/references/transition-grammar.md",
         "skills/direct-mental-world-motion/schemas/mental-world-shot-design.schema.json",
+        "skills/direct-mental-world-motion/scripts/audit_motion.py",
         "skills/direct-mental-world-motion/scripts/collage_cutouts.py",
         "skills/direct-mental-world-motion/scripts/collage_triage.py",
         "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
@@ -217,8 +234,14 @@
       "path": "skills/documentary-collage-motion/scripts/audit_motion.py",
       "sha256": "049cdfe9da7627a2e362aa5d6549d6aa85d24b8d6fb7a176636ddd852d66c4a2",
       "bytes": 9533,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/collage-motion-audit.md",
+        "skills/direct-mental-world-motion/references/final-export-evidence.md",
+        "skills/direct-mental-world-motion/references/production-qa.md",
+        "skills/direct-mental-world-motion/scripts/audit_motion.py",
+        "skills/direct-mental-world-motion/scripts/collage_gate3.py"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/scripts/roto_studio.py",
@@ -280,7 +303,9 @@
       "bytes": 9764,
       "disposition": "adapted",
       "adapted_files": [
+        "skills/direct-mental-world-motion/references/collage-gates.md",
         "skills/direct-mental-world-motion/references/tactile-props-and-sequences.md",
+        "skills/direct-mental-world-motion/scripts/gate1_sheet.py",
         "skills/direct-mental-world-motion/scripts/tactile_props.py"
       ]
     }

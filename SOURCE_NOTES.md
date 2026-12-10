@@ -88,6 +88,23 @@ procedural drawing callable, with per-image recipes and preserved implementation
 sources. These remain honestly labelled procedural illustrations. Default image
 plans and drawings are unchanged when the extension is not requested.
 
+Section 6 adapts the review checklists in `agents/collage-qa-reviewer.md`,
+`rules/AGENTS.md`, references 07/09, the Gate 1 idea in
+`scripts/tactile_studio.py`, and the measurement intent in
+`scripts/audit_motion.py`. The English reviewer prompt is host-neutral and names
+no model. Original local inventory and report-validation code binds actual
+image openings, findings and the exact final verdict; it never manufactures a
+visual observation or awards the self-score rubric.
+
+The evidence tools preserve every prepared asset and native/reduced review
+image, produce the requested pre-render and final-film samples, and retain the
+older complete native boundary requirement. Motion measurements use sequential
+local FFmpeg decoding and NumPy, the real rational cadence and cut/structural
+updates, and explicit warning/uncertainty records. Upstream constant-modulus
+assumptions and creator-copying comparisons are not adopted. Any optional
+comparison needs the user's own film or a specifically approved benchmark.
+These additions establish reviewable evidence, not automatic artistic approval.
+
 `scripts/archive_fetcher.py` is excluded: an archive URL or collection label cannot establish individual public-domain rights, and its retrieval assumptions do not meet this project's evidence requirements. `scripts/setup_env.sh` is excluded: no installer, account provisioning, model acquisition or new production dependency is adopted. Source references to hosted video/voice/music services, fixed palettes, fixed BPM, creator imitation, automatic vertical framing and beat-derived shot counts are also excluded. The existing style modes, approved shot formula, three layers, six transition meanings, brand profile and review gates retain precedence.
 
 Only this inspected source revision is used for the collage integration. The historical Documentary Grade source adoptions and their preserved notices remain recorded below; this addition does not replace their licensing or claim a new audit of different upstream revisions.
