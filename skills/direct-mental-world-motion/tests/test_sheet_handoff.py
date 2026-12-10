@@ -48,11 +48,17 @@ class SheetTests(unittest.TestCase):
                 _retain_paper(keyed,{**data,**bad},"original",8)
 
     def test_full_sheet_protocol(self):
-        # Other example suites can import a sibling with the same name.
-        with patch.dict(sys.modules), patch.object(sys, "path", [str(DEMO), *sys.path]):
-            for module in ("demo_art", "collage_images", "collage_props"):
-                sys.modules.pop(module, None)
-            from collage_images import sheet_rows, rows, prepare_profile, accept_sheet, session
+        # Isolate only the colliding demo names. Restoring sys.modules in
+        # full would unload NumPy and Pillow components imported by this test.
+        isolated = ("demo_art", "collage_images", "collage_props")
+        prior = {name: sys.modules.pop(name) for name in isolated if name in sys.modules}
+        try:
+            with patch.object(sys, "path", [str(DEMO), *sys.path]):
+                from collage_images import sheet_rows, rows, prepare_profile, accept_sheet, session
+        finally:
+            for name in isolated:
+                sys.modules.pop(name, None)
+            sys.modules.update(prior)
         requests=sheet_rows(list(rows({"path":"licensed.jpg"})))
         self.assertEqual(sum(r["purpose"]=="cutout_sheet" for r in requests),99)
         self.assertEqual(sum(r["subject_kind"]=="real" for r in requests),1)
@@ -115,3 +121,7 @@ class SheetTests(unittest.TestCase):
             art.transpose(Image.Transpose.FLIP_LEFT_RIGHT).save(source)
             with self.assertRaisesRegex(ValueError,"different original"):
                 accept_sheet(project,profile,folder,1,source)
+
+
+if __name__ == "__main__":
+    unittest.main()
