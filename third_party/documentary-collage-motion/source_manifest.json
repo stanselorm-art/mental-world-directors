@@ -164,7 +164,9 @@
         "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
         "skills/direct-mental-world-motion/scripts/export_native_plate.py",
         "skills/direct-mental-world-motion/scripts/look_profile.py",
-        "skills/direct-mental-world-motion/scripts/render_brand_board.py"
+        "skills/direct-mental-world-motion/scripts/render_brand_board.py",
+        "skills/direct-mental-world-motion/scripts/sfx_kit.py",
+        "skills/direct-mental-world-motion/references/sound-design.md"
       ]
     },
     {
@@ -256,7 +258,9 @@
         "skills/direct-mental-world-motion/scripts/prepare_cutouts.py",
         "skills/direct-mental-world-motion/scripts/quality_triage.py",
         "skills/direct-mental-world-motion/scripts/tactile_props.py",
-        "skills/direct-mental-world-motion/scripts/validate_shot_design.py"
+        "skills/direct-mental-world-motion/scripts/validate_shot_design.py",
+        "skills/direct-mental-world-motion/scripts/sfx_kit.py",
+        "skills/direct-mental-world-motion/references/sound-design.md"
       ]
     },
     {
@@ -330,8 +334,11 @@
       "path": "skills/documentary-collage-motion/scripts/synth_foley.py",
       "sha256": "2c83f60bf5f35cc322d1fe1bfec872de16bb586569acd35b885a9b23c7f5d665",
       "bytes": 7780,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/scripts/sfx_kit.py",
+        "skills/direct-mental-world-motion/references/sound-design.md"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/scripts/tactile_studio.py",

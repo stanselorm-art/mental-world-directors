@@ -4,7 +4,7 @@ Sound explains movement, weight, scale and changes in the argument. Build it fro
 
 Use only local synthesis/processing, the verified bundled CC0 sounds and the user's supplied, licensed files. Do not add a hosted music, sound or voice generator, connector, API or model download. Preserve the authorized voice route and the original unpadded narration master. A test tone may exercise processing; it must never be delivered or described as a spoken performance.
 
-## 1. Source selection and twelve selectable categories
+## 1. Source selection and the original twelve categories
 
 Prefer an appropriate sound from the user's local, rights-checked `assets/sfx/` collection, then an explicitly mapped vendored CC0 sound, then procedural synthesis for an uncovered category. Enable the bundled tier with `--cc0-inventory`; omitting that optional argument preserves the existing user-asset → procedural route. File existence, a recognizable filename or a library subscription does not establish permission. Use the asset manifest contract in [asset-sourcing.md](asset-sourcing.md), retain the actual source and licence hashes, and preserve required attribution. An invalid matching file is a problem to resolve, not a reason to hide its failed validation behind an automatic generated replacement.
 
@@ -43,6 +43,12 @@ At 140 BPM and 48 kHz, a beat spans exactly `144000/7` samples. The integer spac
 
 Shape the music around the argument: establish a restrained opening, grow density/register as evidence accumulates, create space before a consequential figure, and release tension at the payoff. Sparse or half-time passages retain the underlying beat clock. Cut placement still follows the actual narration and causal turns; not every spoken word or picture boundary belongs on a beat. Preserve meaningful quiet without leaving required visual actions unmapped.
 
+### Brand sound identity and optional preset suggestions
+
+Keep the approved genre, instruments, sonic signature, mix and project BPM in `look_profile.json`. When developing the brand sound identity, consider an inquisitive staccato piano figure or a minimal synth pulse for `archival_crt`. For `parchment_scrapbook`, try vintage documentary jazz with plucked bass and a light reed melody. Let a shared motif bridge chapters in `era_split`. These suggestions need a fit with the brand before adoption. The preset leaves the score and BPM unchanged.
+
+Prefer the user's recording, then an available local speech synthesizer, then the operating system's voice. Keep narration, sound searches and music generation offline. Use the existing bundled narration only for its documented demo.
+
 ### Brand-driven procedural chapter score
 
 `scripts/make_documentary_score.py` writes a real 48 kHz stereo PCM24 score and a complete note/event report. Its validated `look_profile.json` supplies BPM, genre, instrumentation, timbre, rhythmic subdivision, density, sonic-signature notes and room. The timeline supplies narrative chapter starts and energy, a title-sting frame, and explicitly silent music-drop intervals. No company name is used to select a sound. Bowed harmonics, damped modal keys, pulse harmonics, filtered bass and wood/electronic percussion are original procedural approximations; the report never describes them as recorded orchestral performances.
@@ -75,6 +81,50 @@ Use the actual decoded/synthesized source when locating its peak. Maximum absolu
 Word-led cues should originate in the source seconds/sample positions whenever possible. Frame offsets express intentional relationships to visible cuts; they are not a substitute for the word-alignment evidence. Preserve `approximate_alignment` labels and manually check stressed-word cues when the source timing is approximate. Recheck neighboring sounds after changing a phrase, cut or visual settlement.
 
 Treat event gain, stem gain and final mastering as three separate stages. The placement defaults are per-event fader starting points, not guaranteed output peaks or integrated loudness. Source levels vary, coincident effects add, sidechain processing changes the music, and mastering changes the combined result. Measure the actual files and adjust by listening rather than treating a requested number as a measured result.
+
+### Frame-exact collage Foley
+
+This section adapts the action timing in `references/05-typography-and-modules.md` and `references/09-v2-physical-craft-and-seams.md`, and the synthesis concepts in `scripts/synth_foley.py` from [99phx/documentary-collage-motion](https://github.com/99phx/documentary-collage-motion/tree/c2c32f4f26680fad736008cfea066403c24473c7/skills/documentary-collage-motion). Copyright (c) 2026 Paul Dantas. See the [MIT notice](../../../third_party/documentary-collage-motion/LICENSE).
+
+Use this map for physical collage gestures. Its start anchors take precedence over the generic peak defaults below. Preserve all six transition meanings. A rip can perform an existing wipe and a lens can perform an iris.
+
+| Picture action | Local Foley | Placement |
+| --- | --- | --- |
+| Zoom, whip pan or snap entrance | `whoosh` | Start two delivery frames before maximum speed. Clamp pre-roll at frame zero. |
+| Typed character, odometer step or selection highlight | `typewriter_click` | Trigger once as each character, row or highlight appears. |
+| Hand-drawn line or marker sweep | `pen_scratch` or `marker_slash` | Follow the stroke from nib contact through the last drawing frame. |
+| Heavy landing, desk stamp or metal collision | `low_thud`, `stamp_slam` or `brass_clank` | Start on contact. A low thud falls from 140 to 38 Hz before the brand pitch transform. |
+| Paper crumples, tears or burns | `paper_crinkle`, `paper_rip` or `burn_crackle` | Give each visible posterized change its own pulse. |
+| Book pages turn | `page_flip` | Place one flick at each page turn, including rapid sequences. |
+| Bubble, word or badge appears | `soft_ui_pop` | Start on the first frame of the new element. |
+| Coin, zipper, shutter or sonar action | `coin`, `zipper`, `camera_shutter` or `sonar` | Match the literal object at its action frame. |
+
+Use the renderer's motion events and resolved delivery cadence. Each event has a stable `id`, a `family` and a global `start_frame` or `sync_frame`. Give strokes and continuous material changes an exclusive `end_frame`. Supply `peak_speed_frame` on a whoosh when measuring the speed maximum. A renderer whoosh with only a start already includes its lead. Keep one row per character, contact, page or appearance. Pass the same clock that rendered the film, including its phase, cuts and forced updates. The planner finds the first retained frame showing each action and expands continuous material changes over the retained steps.
+
+For example, run the following from the skill directory with `scripts` on the Python import path. The twelve-frame tear yields four attacks at frames 30, 33, 36 and 39. The whoosh starts at frame 58. Use a fresh output directory.
+
+```python
+from compositor.cadence import Cadence
+from sfx_kit import SCHEMA, collage_events, render_events
+
+clock = Cadence("posterize_10", 0, 30, 90, (0, 30, 60))
+actions = [
+    dict(id="sheet", family="paper_rip", start_frame=30, end_frame=42),
+    dict(id="lens", family="whoosh", peak_speed_frame=60),
+]
+events = collage_events(actions, clock.fps, clock.total_frames, clock)
+report = render_events(dict(schema=SCHEMA, fps="30", total_frames=90,
+                            events=events), "foley-check")
+assert [cue["start_sample"] for cue in report["events"]] == [
+    48000, 52800, 57600, 62400, 92800
+]
+```
+
+For production, supply the approved `look_profile.json` through `look_profile=` so pitch, brightness and room reflections reach every sample. Inspect each start, measured peak, reflection tail and any trimming in `cues.json`. Check the final movie for sync and audibility. A retained picture frame alone cannot establish either.
+
+The demo accepts `plan["motion_events"]`. Match `shot_id` and `component` to replace a generic graphic cue with the actual actions. Use the incoming shot and `component="transition"` to replace its boundary cue. The eight fallback placements group by gesture. `flash_word`, `radar_tags`, `speech_stamp_pop` and `graphic_metaphor` use a soft appearance sound. `typewriter_selection` and `vertical_odometer` use a single key. `hand_drawn_callout` and `ink_bleed` use a scratch. Detailed event rows give a stamp its slam, a link its pen stroke and a multi-step graphic every required click.
+
+All fourteen additional local sounds use NumPy for filtering, waveforms and envelopes. The kit splits bass from the stamp, clank and thud before mixing. `SUPPORTED_CATEGORIES` and `PLACEMENTS` expose the combined catalog. The original `CATEGORIES` and `DEFAULT_PLACEMENTS` remain available for older callers.
 
 ## 4. Default placement map
 
