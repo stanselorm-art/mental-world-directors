@@ -67,91 +67,29 @@ The detector reports actual capabilities; choose the highest available tier comp
 
 **FFprobe is optional.** Python measures a supported PCM WAV by its actual sample count; other formats can use explicitly rounded FFmpeg metadata. Decode a compressed narration master to PCM for an exact production duration. Final video inspection still checks actual decoded frames and timestamps. `--ffmpeg`, `--ffprobe`, `FFMPEG_PATH` and `FFPROBE_PATH` accept native executable paths; `.bat`/`.cmd` launchers fail clearly. On Windows, quote a path with spaces and pass the native `.exe`, without embedding extra quotation marks inside the argument.
 
-### Install the local baseline
+### Check the local environment
 
-These are **explicit setup commands**, for a person preparing a machine with internet/package access. Rendering never runs an installer or downloads a model. If the environment already has compatible tools, use them. For a network-free machine, bring the approved installers/wheels and dependencies in advance; `pip --no-index --find-links PATH` can install a prepared wheel directory. Do not treat a package cache as a licence grant.
-
-The pinned Tier B baseline is [requirements-tier-b.txt](requirements-tier-b.txt): Pillow 13.0.0 and NumPy 2.3.5, both requiring Python 3.11+. Development validation used Python 3.12.16 and FFmpeg 7.1.5. Other versions require their own smoke render; package availability differs by OS and architecture. The FFmpeg build needs `libx264`, AAC, PNG and the audio filters used by [sound-design.md](skills/direct-mental-world-motion/references/sound-design.md). GPU and FFprobe are unnecessary for Tier B.
-
-**Windows / PowerShell**, with Python 3.12 and Windows Package Manager already installed:
-
-```powershell
-winget install --exact --id Gyan.FFmpeg
-py -3.12 -m venv .venv
-.\.venv\Scripts\python.exe -m pip install -r requirements-tier-b.txt
-.\.venv\Scripts\python.exe skills/direct-mental-world-motion/scripts/detect_environment.py
-```
-
-Optional Studio/brand tools:
-
-```powershell
-winget install --exact --id BlenderFoundation.Blender
-winget install --exact --id OpenJS.NodeJS.LTS
-```
-
-Restart the terminal after an installer changes PATH. The detector checks standard Blender Foundation installation paths as well as explicit paths. Review the selected package/version; do not assume an older Blender meets 4.2+.
-
-**macOS**, with [Homebrew](https://brew.sh/) already installed:
+Run the read-only probe from the project root.
 
 ```bash
-brew install python@3.12 ffmpeg
-python3.12 -m venv .venv
-.venv/bin/python -m pip install -r requirements-tier-b.txt
-.venv/bin/python skills/direct-mental-world-motion/scripts/detect_environment.py
+python skills/direct-mental-world-motion/scripts/detect_environment.py
 ```
 
-Optional Studio/brand tools:
+The sandbox path uses Python, Pillow, NumPy and FFmpeg. Confirm that the
+detector reports the actual binaries and intended interpreter. Keep work
+on the local path if Blender, Remotion or a compatible browser is absent.
+An existing Remotion workspace needs matching renderer and CLI versions.
+A browser must be available locally. No package, browser, model or service
+is acquired during a probe or render.
 
-```bash
-brew install --cask blender
-brew install node
-```
+Use recorded word timings when available. Local alignment and speech tools
+are optional. For cutouts, prefer alpha or a supplied mask and inspect the
+neutral-key result when running without a local segmentation model. The
+motion audit can decode with FFmpeg and compare frames in NumPy. An existing
+OpenCV, SciPy or segmentation environment is optional.
 
-**Debian/Ubuntu Linux**, using a distribution that provides Python 3.11+:
-
-```bash
-sudo apt update
-sudo apt install python3 python3-venv ffmpeg
-python3 -m venv .venv
-.venv/bin/python -m pip install -r requirements-tier-b.txt
-.venv/bin/python skills/direct-mental-world-motion/scripts/detect_environment.py
-```
-
-Optional Studio/brand tools:
-
-```bash
-sudo apt install blender nodejs npm
-blender --version
-node --version
-```
-
-A distribution may supply Blender below 4.2 or Node below an optional project's requirement. Use a compatible official local distribution, or remain in Tier B; do not hide the version mismatch. The commands use distribution package managers rather than executing a downloaded shell script. These installation recipes are documented from the [Windows package manifests](https://github.com/microsoft/winget-pkgs), [Homebrew formulae](https://formulae.brew.sh/) and [Debian package catalogue](https://packages.debian.org/); Windows/macOS installers were not executed by this Linux validation.
-
-### Optional local alignment, cutouts and voice
-
-Install optional packages into a **separate** compatible virtual environment when their Python/runtime requirements differ from the tested rendering baseline. With that environment's Python selected, the setup commands are the same on Windows, macOS and Linux:
-
-```bash
-python -m pip install faster-whisper
-python -m pip install "rembg[cpu]"
-python -m pip install piper-tts
-```
-
-These install tools, not permission to fetch their default weights. Supply existing local models and their actual licences: a complete faster-whisper model directory, a supported custom rembg ONNX file, or a Piper voice/model configuration. Use [alignment](skills/direct-mental-world-motion/references/timing-cli.md) and [cutout preparation](skills/direct-mental-world-motion/references/asset-sourcing.md) with explicit paths. `whisper.cpp` is an alternative existing native executable plus local model; see its [build instructions](https://github.com/ggml-org/whisper.cpp#quick-start). No GPU/model is needed for the energy-based approximate alignment, supplied mask/alpha/colour-key cutout, or supplied voice routes. Recognition timestamps are accepted as `audio_alignment` only after script agreement; approximate alignment is never promoted to recognition evidence.
-
-Request the user's recording first for real productions. A synthetic local voice is a disclosed fallback and can cap the result's quality. The bundled demo voice is a pre-baked, labelled local synthesis asset; it requires neither Piper nor Flite at render time. Tool code and model/voice licences are separate; see [SOURCE_NOTES.md](SOURCE_NOTES.md).
-
-### Optional local Remotion
-
-Remotion is not needed to run the demo. Use it only when its current licence permits the intended **free local use** and a suitable local browser/renderer is available; otherwise use Python/Blender. It is not universally free for every commercial organisation. This workflow does not provision an account, paid service or hosted renderer. Check the [licence](https://www.remotion.dev/docs/license) and [system requirements](https://www.remotion.dev/docs/) for the chosen release.
-
-For explicit setup in an existing local React project, the upstream [existing-project instructions](https://www.remotion.dev/docs/brownfield) use exact, matching package versions. One documented example at the time of this upgrade is:
-
-```bash
-npm install --save-exact remotion@4.0.548 @remotion/cli@4.0.548 @remotion/renderer@4.0.548
-```
-
-Use the same version for every `@remotion/*` package and retain the resulting lockfile; verify that version's licence and platform support before setup. The repository does not claim this optional version was rendered here. During production use existing npm scripts and an explicit installed browser, as in [remotion-production.md](skills/direct-mental-world-motion/references/remotion-production.md). Do not let `npx` acquire missing tools or a renderer silently fetch a browser.
+For a collage project, first read the [compatibility rules](skills/direct-mental-world-motion/references/collage-compatibility.md).
+The same timing, brand and continuity checks apply to the two renderer tiers.
 
 ### Offline end-to-end demo
 
@@ -244,13 +182,13 @@ Both creator versions use the same original props, script, voice and editorial w
 
 See [SOURCE_NOTES.md](SOURCE_NOTES.md) for pinned upstream revisions, retained licence notices, adoption boundaries, reference-only sources and entries explicitly not used.
 
-### Latest two-brand renders
+### Previous two-brand renders at 24 fps
 
-The [current C2 render report and saved downloads](examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md) identify both completed films from frozen source `8f2b674251a1e0c35665c2718a56feaa7f31542c`, with runtime changes through `2b601fd`. Each has **1,444 native 1920×1080 frames at 24 fps, 50 shots and a 60.1667-second picture duration**. The report links the actual MP4s, editable projects, audio/native archives, boards, [current brand comparison](https://chatgpt.com/library?file_id=libfile_fde3_f-a183143799748191a28c0b5daf549974_fab16917a1e881918218253bdf7fb8cf&account_id=personal), native gallery frames, thumbnails and 4:5 flyers.
+The [C2 production record](examples/documentary-demo/acceptance-followup/c2-8f2b674/README.md) covers the earlier 24 fps films from revision `8f2b674`. Each film has 50 shots and 1,444 native 1920 × 1080 frames over 60.1667 seconds. The two branches of the collage demo have independent render and review records.
 
 Both final native design gates are valid within their **sampled-frame scope**: all 50 shots and 49 boundary windows per film, with 689 Northvale and 444 Voltcrate native PNGs actually inspected. The encoded movies measure **−14.0 LUFS / −2.7 dBTP Northvale** and **−14.0 LUFS / −2.8 dBTP Voltcrate**. Validation retains 173 distinct exact-source regressions with all 88 recorded runtime/test files freshly matched, plus 36 fresh delivery-helper passes. The retained 173 were not rerun during this production.
 
-**Final creative acceptance remains open.** Writing is 4/5 from direct script reading; eight categories remain unverified because complete normal-speed playback and listening were not performed. The workspace disconnected during final publication. The report distinguishes 38 saved deliverables and published evidence from detailed local review supplements, playback ZIPs and the last root test run that could not be published or completed. The PR remains draft; no full Documentary Grade pass is claimed.
+**C2 creative acceptance remains open.** Script review awarded writing 4/5. The other eight categories lack a verified complete playback and listening review. The C2 record describes the later package recovery and its evidence boundaries.
 
 ### Historical acceptance records
 
