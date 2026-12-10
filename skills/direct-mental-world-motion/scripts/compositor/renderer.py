@@ -12,6 +12,8 @@ that explicit tolerance rather than claiming a floating-point image sampler.
 # skills/documentary-collage-motion/references/02-colors-and-looks.md and
 # skills/documentary-collage-motion/references/03-transitions-catalog.md and
 # skills/documentary-collage-motion/references/04-cutout-and-rotoscoping.md and
+# skills/documentary-collage-motion/references/05-typography-and-modules.md and
+# skills/documentary-collage-motion/references/08-creative-remix-engine.md and
 # skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md and
 # skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
 # Cadence/finish sequencing also adapts scripts/style_grade.py; the Fraction
@@ -37,7 +39,8 @@ from PIL import Image, ImageColor, ImageDraw, ImageFilter, ImageOps
 from .easing import ease, keyframes
 from .textures import texture, torn_paper_mask, apply_layer_effects
 from .typography import render_type, word_cue_clock, _padding
-from .components import render_component
+from .components import render_component, COLLAGE_COMPONENTS
+from . import collage_scenes
 from .transfers import (RegisteredMorph, transfer_geometry, sweep_plane, ownership_mask,
                         reading_surface_geometry, plane_points)
 from .finishing import finish_frame, brand_drift
@@ -57,7 +60,7 @@ from .collage_transitions import (prepare_scene as prepare_collage_scene,
 SCHEMA = "mental-world-compositor/1"
 TRANSITIONS = frozenset({"fade", "dissolve", "foreground_match_cut", "wipe", "iris", "passing"})
 ROLES = frozenset({"background", "midground", "foreground", "atmosphere"})
-ANIMATED_COMPONENTS = frozenset({"counter", "map_route", "timeline_bar", "data_chart", "chapter_card", "title_sting", "end_card"})
+ANIMATED_COMPONENTS = frozenset({"counter", "map_route", "timeline_bar", "data_chart", "chapter_card", "title_sting", "end_card"}) | COLLAGE_COMPONENTS
 LAYER_DEFAULTS = {"x": 0, "y": 0, "scale": 1, "scale_x": 1, "scale_y": 1, "rotation": 0, "opacity": 1,
                   "rotation_x": 0, "rotation_y": 0}
 # A shared native-pixel craft limit, independent of brand identity. The
@@ -135,10 +138,11 @@ def project(layer, camera, frame, width, height):
         raise ValueError("Camera focal length, projected depth and zoom must be positive")
     depth, angle = focal/denominator, math.radians(-view["rotation"])
     dx, dy = transform["x"]-width/2-view["x"], transform["y"]-height/2-view["y"]
-    return {**transform, "x": width/2+(dx*math.cos(angle)-dy*math.sin(angle))*depth*view["zoom"],
+    pose = {**transform, "x": width/2+(dx*math.cos(angle)-dy*math.sin(angle))*depth*view["zoom"],
             "y": height/2+(dx*math.sin(angle)+dy*math.cos(angle))*depth*view["zoom"],
             "scale": transform["scale"]*depth*view["zoom"], "rotation": transform["rotation"]-view["rotation"],
             "depth_factor": depth, "focus_blur": abs(float(layer.get("z", 0))-view["focus_z"])/focal*view["focus_blur"]}
+    return collage_scenes.apply_pose(layer, frame, width, height, pose) if "_recipe" in layer else pose
 
 
 def plane_matrix(transform, source_size, delivery_scale=1):
@@ -429,6 +433,12 @@ def _base_source_clock(layer, frame, fps):
     and camera still move independently at every temporal sample.
     """
     kind = layer.get("kind", "shape")
+    if collage_scenes.raster_animated(layer):
+        return True, "collage_raster"
+    if kind == "component" and layer.get("component", layer.get("type")) in COLLAGE_COMPONENTS:
+        # These planes may continue to reveal after the last word. Avoid
+        # manufacturing a held state from a generic two-second data range.
+        return True, "collage_graphic"
     if kind == "image" and "image_sequence" in layer: return True, "image_sequence"
     if kind == "texture": return bool(layer.get("animated", False)), "texture"
     if kind not in {"text", "component"}: return False, "static"
@@ -462,15 +472,24 @@ class Renderer:
     def __init__(self, scene, asset_root, *, scale=1, subframes=None):
         self.root = Path(asset_root).resolve()
         self._input_scene = deepcopy(scene)
-        scene, self.profile = bind_scene(scene, self.root)
+        scene, self.profile = bind_scene(collage_scenes.compile_scene(scene, self.root), self.root)
         scene = prepare_motion_scene(scene, self.profile)
         scene = prepare_collage_scene(scene, self.profile)
         self.scene, self.fps = scene, validate_scene(scene)
+        collage_scenes.check_geometry(scene)
         self.image_sequences = SequenceRegistry(scene, self.root, self.fps, self.profile)
+        collage_scenes.check_sequences(scene, self.image_sequences)
         self.cadence = Cadence.from_scene(scene, self.profile)
         for shot in scene["shots"]:
             for layer in shot["layers"]:verify_sheet_sources(layer,self.root)
         self.motion_events = list(scene.get("_physical_events",[]))
+        self.motion_events.extend(collage_scenes.events_for_scene(scene, self.profile))
+        for shot in scene["shots"]:
+            for layer in shot["layers"]:
+                if layer.get("kind") == "component" and layer.get("component", layer.get("type")) in COLLAGE_COMPONENTS:
+                    from .collage_graphics import component_events
+                    self.motion_events.extend({**row, "shot_id": shot["id"], "id": shot["id"]+":"+row["id"]}
+                                              for row in component_events(layer, float(self.fps)))
         self.scale = finite(scale, "Delivery scale")
         if not 0 < self.scale <= 1: raise ValueError("Delivery scale must be in (0,1]")
         self.width, self.height = scene["width"], scene["height"]
@@ -514,7 +533,7 @@ class Renderer:
                     if kind == "image" and "image_sequence" in layer else None)
         if selected is not None:
             physical = raster_phase(layer, frame)
-            dynamic = bool(physical and physical[0])
+            dynamic = bool(physical and physical[0]) or collage_scenes.raster_animated(layer)
             source_phase = "image_sequence:"+selected.cache_key+("/"+physical[1] if physical else "")
         definition_key = json.dumps(layer, sort_keys=True)
         key = definition_key + "|" + source_phase
@@ -582,6 +601,8 @@ class Renderer:
             from .collage_looks import apply_preset_material
             image = apply_preset_material(image, layer["_profile_look"], layer=layer, frame=frame,
                                           seed=layer.get("seed", self.scene.get("seed", 0)))
+        if "_recipe" in layer:
+            image = collage_scenes.apply_raster(image, layer, frame, self.profile)
         metadata = dict(image.info)
         surface = layer.get("surface_texture")
         if surface:
@@ -679,7 +700,7 @@ class Renderer:
     def registration(self, item, transfer, left, right, sources):
         direction = item.get("direction", "right")
         key = json.dumps([left, right, transfer["mode"], direction], sort_keys=True)
-        if any("image_sequence" in layer for layer in (left, right)):
+        if any("image_sequence" in layer or collage_scenes.raster_animated(layer) for layer in (left, right)):
             # Each exact roto tick can change coverage. Never reuse a
             # previous source raster's registered morph for new pixels.
             key += "|"+"|".join(hashlib.sha256(source.tobytes()).hexdigest() for source in sources)
@@ -1392,10 +1413,18 @@ class Renderer:
 def scene_assets(scene, root):
     """Only actual source fields are paths: SVG map geometry is never a file."""
     paths = set(); root = Path(root)
-    scene, profile = bind_scene(scene, root)
+    compiled = collage_scenes.compile_scene(scene, root)
+    scene, profile = bind_scene(compiled, root)
+    if compiled is not scene and any(shot.get("_collage_groups") for shot in scene.get("shots", [])):
+        # Geometry and source-layer references must be valid before an input
+        # identity can be stored for resume or exported as a native group.
+        scene = prepare_collage_scene(prepare_motion_scene(scene, profile), profile)
+        validate_scene(scene)
+        collage_scenes.check_geometry(scene)
     if profile is not None: paths.update(profile_assets(profile))
     sequences = SequenceRegistry(scene, root, Fraction(str(scene.get("fps", 30))), profile)
     paths.update(sequences.assets())
+    collage_scenes.check_sequences(scene, sequences)
     def add(value):
         if not isinstance(value, str) or not value: raise ValueError("Local asset paths must be nonempty strings")
         if "://" in value: raise ValueError("Remote assets are not supported; supply a local licensed file")

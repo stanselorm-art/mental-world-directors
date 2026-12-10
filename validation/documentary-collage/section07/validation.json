@@ -1,0 +1,34 @@
+{
+  "schema": "documentary-section-validation/1",
+  "section": 7,
+  "receipts": {
+    "boundaries.json": {
+      "sha256": "f206dcd7d3f62ec8bfd5ec4e96f3e14dec68cdfd35dd414d74ae23256005c4e9",
+      "executed": 5
+    },
+    "compatibility.json": {
+      "sha256": "1201a569ec83b3dbf6aa9dd3b79c70a64a1b833c1335453f11f92b8cc0c186e3",
+      "executed": 154
+    },
+    "graphics-tests.json": {
+      "sha256": "c58f80473904aa257a7c4e39bbeceff213f7f4ab9ee9294a79099af9aaa199d3",
+      "executed": 60
+    },
+    "scenes-tests.json": {
+      "sha256": "9ddc74fe0a49107b23dacd7bf89e46a62517c127e7a64d9a37edf3903e1dd31d",
+      "executed": 17
+    },
+    "typography-tests.json": {
+      "sha256": "1d5982d148206bf0fb65f790ce53bcadeda97d617be48c5d4397589730160160",
+      "executed": 54
+    }
+  },
+  "test_executions": 290,
+  "unique_passed": 254,
+  "repeat_executions": 36,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "unique_verified_source_files": 61,
+  "scope": "Only the tests and explicit source inventories in these receipts; technical checks do not imply film acceptance or a listening review."
+}

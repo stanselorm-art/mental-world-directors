@@ -26,7 +26,8 @@ FFmpeg/Pillow perform the already supported decoding and contact-sheet work.
 """
 # Local sequence/sheet dependency closure supports the recipes in
 # 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
-# skills/documentary-collage-motion/references/04-cutout-and-rotoscoping.md and
+# skills/documentary-collage-motion/references/04-cutout-and-rotoscoping.md,
+# references/05-typography-and-modules.md, references/08-creative-remix-engine.md and
 # references/09-v2-physical-craft-and-seams.md. Copyright (c) 2026 Paul Dantas,
 # MIT; notice retained in third_party/documentary-collage-motion/LICENSE.
 # The path-only export/verifier remains original local code.
@@ -724,9 +725,14 @@ def _portable_scene(project):
     changes = []
     sequence_sources = []
 
-    if any("image_sequence" in layer for shot in scene.get("shots", []) for layer in shot.get("layers", [])):
+    if any(layer.get("kind") == "collage_scene" for shot in scene.get("shots", []) for layer in shot.get("layers", [])):
+        from compositor.collage_scenes import compile_scene, image_fields
+        expanded = compile_scene(scene, original.parent)
+    else:
+        expanded = scene
+    if any("image_sequence" in layer for shot in expanded.get("shots", []) for layer in shot.get("layers", [])):
         from compositor.image_sequence import SequenceRegistry
-        sequences = SequenceRegistry(scene, original.parent, Fraction(str(scene["fps"])))
+        sequences = SequenceRegistry(expanded, original.parent, Fraction(str(scene["fps"])))
         # The manifest and its member paths retain their exact original bytes.
         # Every PNG, including unselected frames, must belong to the verified
         # project inventory before its scene reference can move.
@@ -752,6 +758,22 @@ def _portable_scene(project):
     for shot_index, shot in enumerate(relocated.get("shots", [])):
         for layer_index, layer in enumerate(shot.get("layers", [])):
             pointer = f"shots[{shot_index}].layers[{layer_index}]"
+            if layer.get("kind") == "collage_scene":
+                for parent, key, label in image_fields(layer):
+                    field = pointer+"."+label
+                    source = parent[key]
+                    if isinstance(source, str):
+                        parent[key] = move(source, field)
+                        continue
+                    if "image_sequence" in source:
+                        seq = source["image_sequence"]
+                        seq["manifest"] = move(seq["manifest"], field+".image_sequence.manifest")
+                    else:
+                        source["path"] = move(source["path"], field+".path")
+                    if isinstance(source.get("mask"), str):
+                        source["mask"] = move(source["mask"], field+".mask")
+                    elif isinstance(source.get("mask"), dict) and "path" in source["mask"]:
+                        source["mask"]["path"] = move(source["mask"]["path"], field+".mask.path")
             if layer.get("kind") == "image":
                 from compositor.image_sequence import validate_image_spec
                 validate_image_spec(layer)

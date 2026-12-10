@@ -1,0 +1,235 @@
+{
+  "schema": "documentary-typography-specimens/1",
+  "recorded_at_utc": "2026-12-10T08:33:17.148333+00:00",
+  "scope": "Untouched 1800×655 specimen raster regions extracted from the complete brand boards. No resize or second grade. Exact per-role font paths are relative to each built profile; actual file and rights SHA-256 values come from that profile. Original full boards were opened for the observations. Static type checks only; human approval, other script glyphs and film acceptance remain separate.",
+  "brands": {
+    "northvale": {
+      "full_board_sha256": "9410c76d5320542d02decaf844017722a58924cfceeacb134422c179d1ba4f15",
+      "full_board_size": [
+        1800,
+        3698
+      ],
+      "source_profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+      "approval": "pending_human_review",
+      "real_grade_pass": true,
+      "observation": "Distinct italic, broad sans headline, narrow impact FOUND and FILE 007 / 1948 mono, each legible against deep green; no specimen cut off.",
+      "method": "Direct inspection of the original PNG via view_image, single full image per call; supplemental limited still observation only",
+      "region_on_full_board_xyxy": [
+        0,
+        3043,
+        1800,
+        3698
+      ],
+      "panel_path": "typography-northvale.png",
+      "panel_sha256": "f2c2eee6fa16a9c7dcdfbc081da94f0ae0f9bb8b68878e632a9a0f26a7460230",
+      "specimens": [
+        {
+          "role": "editorial_serif_italic",
+          "text": "An archive.",
+          "font_size": 54,
+          "tracking": 0,
+          "line_spacing": 1.2,
+          "typography_usage": "flash_callout",
+          "selection_method": "closest_eligible_local_OFL_role",
+          "selection_reason": "No compatible bound brand face exists for this role; closest eligible locally installed OFL match, with brand shortlist priority and disclosed role default",
+          "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+          "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+          "font_path": "look_profile.assets/fonts/editorial_serif_italic-de18fe26337e.ttf",
+          "license_path": "look_profile.assets/fonts/editorial_serif_italic-f32df582a2aa-LICENSE.txt",
+          "license": "OFL-1.1",
+          "family": "Liberation Serif",
+          "style": "Italic",
+          "panel_box_xywh": [
+            84,
+            161,
+            803,
+            162
+          ]
+        },
+        {
+          "role": "headline_sans",
+          "text": "A NEW RECORD",
+          "font_size": 72,
+          "tracking": 2.88,
+          "line_spacing": 1.2,
+          "typography_usage": "headline",
+          "selection_method": "closest_eligible_local_OFL_role",
+          "selection_reason": "No compatible bound brand face exists for this role; closest eligible locally installed OFL match, with brand shortlist priority and disclosed role default",
+          "font_sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+          "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+          "font_path": "look_profile.assets/fonts/headline_sans-bf1b8130069b.ttf",
+          "license_path": "look_profile.assets/fonts/headline_sans-1e6ccc54aa0b-LICENSE.txt",
+          "license": "OFL-1.1",
+          "family": "Lato",
+          "style": "Bold",
+          "panel_box_xywh": [
+            913,
+            161,
+            803,
+            162
+          ]
+        },
+        {
+          "role": "condensed_impact_caps",
+          "text": "FOUND",
+          "font_size": 130,
+          "tracking": 5.2,
+          "line_spacing": 1.2,
+          "typography_usage": "stamp",
+          "selection_method": "closest_eligible_local_OFL_role",
+          "selection_reason": "No compatible bound brand face exists for this role; closest eligible locally installed OFL match, with brand shortlist priority and disclosed role default",
+          "font_sha256": "53550669f93c07de6221e051905462f862066459eb50148268b5628104a58a30",
+          "license_sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+          "font_path": "look_profile.assets/fonts/condensed_impact_caps-53550669f93c.ttf",
+          "license_path": "look_profile.assets/fonts/condensed_impact_caps-186d750eb496-LICENSE.txt",
+          "license": "OFL-1.1",
+          "family": "Barlow Condensed",
+          "style": "Bold",
+          "panel_box_xywh": [
+            84,
+            416,
+            803,
+            162
+          ]
+        },
+        {
+          "role": "typewriter_mono",
+          "text": "FILE 007 / 1948",
+          "font_size": 66,
+          "tracking": 0,
+          "line_spacing": 1.2,
+          "typography_usage": "archival",
+          "selection_method": "closest_eligible_local_OFL_role",
+          "selection_reason": "No compatible bound brand face exists for this role; closest eligible locally installed OFL match, with brand shortlist priority and disclosed role default",
+          "font_sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+          "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+          "font_path": "look_profile.assets/fonts/typewriter_mono-f98ada968dc3.ttf",
+          "license_path": "look_profile.assets/fonts/typewriter_mono-2bada5ea45c3-LICENSE.txt",
+          "license": "OFL-1.1",
+          "family": "DM Mono",
+          "style": "Regular",
+          "panel_box_xywh": [
+            913,
+            416,
+            803,
+            162
+          ]
+        }
+      ]
+    },
+    "voltcrate": {
+      "full_board_sha256": "7c33889111d07594b60f5eb957df2e3ada4faf8f168e47616464a05d0dbf59f1",
+      "full_board_size": [
+        1800,
+        3698
+      ],
+      "source_profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+      "approval": "pending_human_review",
+      "real_grade_pass": true,
+      "observation": "Narrow headline and impact reuse the same condensed identity, distinct italic and mono rows on the dark board; no specimen cut off.",
+      "method": "Direct inspection of the original PNG via view_image, single full image per call; supplemental limited still observation only",
+      "region_on_full_board_xyxy": [
+        0,
+        3043,
+        1800,
+        3698
+      ],
+      "panel_path": "typography-voltcrate.png",
+      "panel_sha256": "7a3975d744cde754dc8947b7c3a546786bdfddaf9784c3c86a1ff889157a52dd",
+      "specimens": [
+        {
+          "role": "editorial_serif_italic",
+          "text": "An archive.",
+          "font_size": 54,
+          "tracking": 0,
+          "line_spacing": 1.1,
+          "typography_usage": "flash_callout",
+          "selection_method": "closest_eligible_local_OFL_role",
+          "selection_reason": "No compatible bound brand face exists for this role; closest eligible locally installed OFL match, with brand shortlist priority and disclosed role default",
+          "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+          "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+          "font_path": "look_profile.assets/fonts/editorial_serif_italic-de18fe26337e.ttf",
+          "license_path": "look_profile.assets/fonts/editorial_serif_italic-f32df582a2aa-LICENSE.txt",
+          "license": "OFL-1.1",
+          "family": "Liberation Serif",
+          "style": "Italic",
+          "panel_box_xywh": [
+            84,
+            161,
+            803,
+            162
+          ]
+        },
+        {
+          "role": "headline_sans",
+          "text": "A NEW RECORD",
+          "font_size": 72,
+          "tracking": 2.88,
+          "line_spacing": 1.1,
+          "typography_usage": "headline",
+          "selection_method": "reuse_compatible_bound_brand_face",
+          "selection_reason": "The already resolved brand face satisfies this role without synthetic distortion",
+          "font_sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+          "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+          "font_path": "look_profile.assets/fonts/headline_sans-a859a4380187.ttf",
+          "license_path": "look_profile.assets/fonts/headline_sans-3ea7a58a137e-LICENSE.txt",
+          "license": "Apache-2.0",
+          "family": "Open Sans Condensed",
+          "style": "Bold",
+          "panel_box_xywh": [
+            913,
+            161,
+            803,
+            162
+          ]
+        },
+        {
+          "role": "condensed_impact_caps",
+          "text": "FOUND",
+          "font_size": 114,
+          "tracking": 4.5600000000000005,
+          "line_spacing": 1.1,
+          "typography_usage": "stamp",
+          "selection_method": "reuse_compatible_bound_brand_face",
+          "selection_reason": "The already resolved brand face satisfies this role without synthetic distortion",
+          "font_sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+          "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+          "font_path": "look_profile.assets/fonts/condensed_impact_caps-a859a4380187.ttf",
+          "license_path": "look_profile.assets/fonts/condensed_impact_caps-3ea7a58a137e-LICENSE.txt",
+          "license": "Apache-2.0",
+          "family": "Open Sans Condensed",
+          "style": "Bold",
+          "panel_box_xywh": [
+            84,
+            416,
+            803,
+            162
+          ]
+        },
+        {
+          "role": "typewriter_mono",
+          "text": "FILE 007 / 1948",
+          "font_size": 66,
+          "tracking": 0,
+          "line_spacing": 1.1,
+          "typography_usage": "archival",
+          "selection_method": "closest_eligible_local_OFL_role",
+          "selection_reason": "No compatible bound brand face exists for this role; closest eligible locally installed OFL match, with brand shortlist priority and disclosed role default",
+          "font_sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+          "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+          "font_path": "look_profile.assets/fonts/typewriter_mono-f98ada968dc3.ttf",
+          "license_path": "look_profile.assets/fonts/typewriter_mono-2bada5ea45c3-LICENSE.txt",
+          "license": "OFL-1.1",
+          "family": "DM Mono",
+          "style": "Regular",
+          "panel_box_xywh": [
+            913,
+            416,
+            803,
+            162
+          ]
+        }
+      ]
+    }
+  }
+}

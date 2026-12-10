@@ -132,7 +132,8 @@ The schema identifier is `documentary-look-profile/1`. The full machine contract
 | `brand` | Name, fictional status, supplied archetypes/worlds/journey, identity source and optional exact logo record. |
 | `palette` | Eight required roles: `base`, `ink`, `primary_accent`, `secondary_accent`, `warning`, `paper`, `paper_ink`, `accent_ink`. All are opaque six-digit sRGB hexes. |
 | `brand_colors` | Exact original approved colours, including case as supplied, plus explicitly requested override colours. Contrast repair never deletes them. |
-| `fonts` | `display`, `text`, `numerals`, each with a local path, file hash, family, licence, licence path/hash and source. |
+| `fonts` | `display`, `text`, `numerals`, each with a local path, file hash, family, licence, licence path/hash and source. The opt-in collage roles use the same asset and rights contract. |
+| `collage_typography` | Optional, explicit four-role typography guidance. The branded faces live in `fonts`, and actual selection decisions are retained under `source_resolution.collage_font_resolution`. |
 | `textures` | `paper_kind`, `surface`, `edge`, `grain_character`, normalized `strength`. |
 | `grade` | Generated numeric parameters, actual `.cube`, before/after chart, report, hashes, requested/applied strength, adaptation history and measured colour drift. |
 | `finishing` | Complete explicit stack amounts. `finishing.grade` must exactly equal `grade.parameters`; this is one grade with two representations. |
@@ -165,6 +166,92 @@ Explicit licensed brand fonts win, including a supplied Apache-2.0 font. **Autom
 A font-only engine query is retained as a hashed `brand-engine-font-result` snapshot with its input and engine source hashes. Its calculated colours are unused: they never enter the supplied palette or the grade's protected `brand_colors`. Palette-derived queries retain the existing `brand-engine-result` snapshot and colour-protection checks. A required engine query that fails stops the build; it does not silently publish neutral fonts instead.
 
 Fonts, notices and logo bytes are copied unchanged into the profile's owned asset directory and hashed again. No system-font substitution or remote font lookup occurs at render time. Licence records do not replace checking the actual grant and the user's right to use the supplied asset. Preserve any reserved names and original copyright notices. Font support for the final script and languages still needs specimen inspection.
+
+### Collage typography roles
+
+Enable the four extra roles with `"collage_typography": true` in a brand kit,
+`build_profile(..., collage_typography=True)`, or the explicit CLI flag:
+
+```bash
+python3 skills/direct-mental-world-motion/scripts/build_look_profile.py \
+  --kit examples/documentary-demo/brands/northvale/brand_kit.json \
+  --bpm 100 --collage-typography --output direction/look_profile.json
+```
+
+Use the actual approved project BPM for another kit. The typography option does
+not choose the music tempo. A preset alone does not enable extra typography.
+Omitting the opt-in preserves the previous three-role build and font catalogue.
+The original `assets/fonts/catalog.json` and its matching order remain separate
+from `assets/fonts/collage-catalog.json`. An explicitly supplied custom collage
+catalogue uses `--collage-font-catalog` and the
+`documentary-collage-font-catalog/1` shape, with `fonts` and all four role IDs
+in `defaults`. All catalogue paths must resolve inside its own local directory.
+
+| Exact role | Usage | 720 px short-edge guidance | Style intent |
+|---|---|---:|---|
+| `editorial_serif_italic` | `flash_callout` | 36–46 px | Real italic serif; typical weight 400–600 |
+| `editorial_serif_italic` | `date_year` | 96–116 px | Dates and years using the same face |
+| `headline_sans` | `headline` | 26–44 px | Bold sans; uppercase guidance with 0.04 em tracking |
+| `condensed_impact_caps` | `subject_behind` | 120–160 px | Bold condensed face for intentional foreground occlusion |
+| `condensed_impact_caps` | `stamp` | 68–84 px | Bold condensed stamp lettering, 0.04 em tracking |
+| `typewriter_mono` | `archival` | 22–34 px | Real fixed-pitch face for typing and archive labels |
+
+These starting ranges adapt the role guidance in the pinned MIT
+`05-typography-and-modules.md` reference, not its suggested font names. Multiply
+the ranges by `min(master_width, master_height) / 720`. A 1920×1080 master and
+a recomposed 1080×1920 cutdown both use a 1.5 multiplier. The master is the
+actual delivery canvas, not a small local title plane. Match the exact script,
+fit within the actual safe area and inspect real glyphs. A deliberately authored
+pixel size may differ from the guidance; the profile does not silently change
+case, rewrite copy, shrink a long name or treat a font-size choice as proof of
+legibility. Keep the existing clipping, contrast and reading-time checks.
+
+Supply actual preferred role faces in `fonts` using the same licensed local
+record as the original three roles, or an exact local catalogue ID. For example,
+the additional fields in a kit can be:
+
+```json
+{
+  "collage_typography": true,
+  "fonts": {
+    "editorial_serif_italic": "liberation-serif-italic",
+    "headline_sans": "lato-bold",
+    "condensed_impact_caps": "barlow-condensed-bold",
+    "typewriter_mono": "dm-mono-regular"
+  }
+}
+```
+
+These names illustrate the local catalogue, not a compulsory house look. The
+builder first uses an explicitly supplied role face. Otherwise it reuses an
+already bound compatible brand face, preferring supplied original roles. This
+can legitimately retain a supplied non-OFL face with its original rights notice.
+Only when neither route supplies the role does it select a compatible local
+OFL-1.1 face. The existing engine shortlist ranks eligible families when
+available; a disclosed role default resolves ties. The profile records the
+actual match, source role or fallback ID, reason, measured traits, file hash and
+licence hash. Automatic replacements also appear in `font_substitutions`.
+
+The local verifier reads the actual SFNT metadata and samples glyph advances.
+It does not accept a filename as proof of an italic, condensed or fixed-pitch
+face. It never creates a synthetic italic or compresses an unrelated font.
+If an explicitly supplied face cannot be verified for its requested role, the
+builder stops and asks for a suitable licensed face. A font with incomplete
+classification may need a verified alternative; the system does not guess.
+The role board shows all four actual faces, selected source and specimen fit
+when enabled. Review language coverage, combining marks and numerals on the
+specific brand board and target delivery frames.
+
+The shared Python call is
+`role_settings(profile, role, canvas_size=[master_width, master_height], usage=usage, font_size=None)`
+from `compositor.collage_typography`. It returns the exact runtime font path,
+font size, tracking in pixels, line spacing, scaled range and a hash-bound role
+evidence record. Native text layers and collage graphics receive `master_size`
+from their scene binding; direct standalone calls must provide it explicitly.
+Tier A plates must load the same resolved profile files and role tracking, keep
+the resulting font and profile hashes in their evidence, and check the actual
+rendered plate against the native reference. A family name or browser fallback
+is not an interchangeable font file.
 
 ### Logo and title identity
 
@@ -304,7 +391,7 @@ sound = profile["sound"]
 
 `load_profile()` checks the schema, fixed craft, provenance coverage, asset confinement, actual fonts/notices, source hashes, numeric/LUT agreement, colour drift and text contrast. It adds `_runtime` with absolute `profile_path`, `root`, the profile file `sha256`, resolved `fonts`, `lut_path`, optional `logo_path`, an `assets` list and actual validation measurements. Never save `_runtime` into the JSON. It is execution context, not portable brand data.
 
-`build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overrides=None, project_bpm=140, overwrite=False)` returns the written serializable profile. `validate_profile(profile, root, repair=False, check_files=True)` returns `passed`, `errors`, `warnings`, `measurements`, a candidate `profile`, `assets` and `rebuild_required`. Turning off file checks is a shape-only diagnostic, not a production validation.
+`build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overrides=None, project_bpm=140, overwrite=False, look_preset=None, cadence=None, cadence_phase=None, collage_typography=None, collage_font_catalog=None)` returns the written serializable profile. `validate_profile(profile, root, repair=False, check_files=True)` returns `passed`, `errors`, `warnings`, `measurements`, a candidate `profile`, `assets` and `rebuild_required`. Turning off file checks is a shape-only diagnostic, not a production validation.
 
 A compositor scene sets `"look_profile": "direction/look_profile.json"`, relative to its scene root. In profile mode, brand roles replace inline style settings; authored content, data, scale, narrative claims and cue times remain their own source inputs. Native text and component drawing also accept a validated profile or local profile path. Existing scenes without a profile retain their legacy behaviour.
 

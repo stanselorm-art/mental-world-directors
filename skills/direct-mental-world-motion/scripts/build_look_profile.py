@@ -4,6 +4,7 @@
 # c2c32f4f26680fad736008cfea066403c24473c7, references/02-colors-and-looks.md
 # and scripts/style_grade.py under skills/documentary-collage-motion/.
 # Full notice: third_party/documentary-collage-motion/LICENSE; SOURCE_NOTES.md.
+# Optional type guidance follows the same source's 05-typography-and-modules.md.
 from __future__ import annotations
 
 import argparse
@@ -28,9 +29,10 @@ from make_brand_grade import generate_grade
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
 DEFAULT_CATALOG = REPO_ROOT / "assets/fonts/catalog.json"
+DEFAULT_COLLAGE_CATALOG = REPO_ROOT / "assets/fonts/collage-catalog.json"
 ENGINE = Path(__file__).with_name("brand_engine_cli.cjs")
 STYLE_SECTIONS = ("palette", "textures", "finishing", "motion", "transition_preferences", "component_skin", "sound", "thumbnail")
-KIT_KEYS = {"schema", "name", "fictional", "brand", "archetypes", "worlds", "journey", "palette", "fonts", "textures", "finishing", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "grade_options", "logo", "description", "guidelines", "brand_role", "subject", "look_preset", "cadence", "cadence_phase", "era_split"}
+KIT_KEYS = {"schema", "name", "fictional", "brand", "archetypes", "worlds", "journey", "palette", "fonts", "textures", "finishing", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "grade_options", "logo", "description", "guidelines", "brand_role", "subject", "look_preset", "cadence", "cadence_phase", "era_split", "collage_typography"}
 ENGINE_KEYS = {"name", "archetypes", "worlds", "journey", "brightness", "saturation", "neutral_world", "primary_font", "secondary_font", "aesthetics", "approved_aesthetic_override", "hue_mode", "hues", "expression_weights", "expression_weight_units"}
 
 
@@ -139,6 +141,67 @@ def _catalog(path):
     if data.get("schema") != "documentary-font-catalog/1" or not isinstance(data.get("fonts"), dict) or not isinstance(data.get("defaults"), dict):
         raise ProfileError("Font catalog must use documentary-font-catalog/1 with fonts and defaults")
     return data, root, reference
+
+
+def _collage_catalog(path):
+    from compositor.collage_typography import CATALOG_SCHEMA, COLLAGE_FONT_ROLES
+    catalog, root, reference = _input(path or DEFAULT_COLLAGE_CATALOG, "collage font catalog")
+    if (catalog.get("schema") != CATALOG_SCHEMA or not isinstance(catalog.get("fonts"), dict)
+            or not isinstance(catalog.get("defaults"), dict) or set(catalog["defaults"]) != set(COLLAGE_FONT_ROLES)
+            or any(identity not in catalog["fonts"] for identity in catalog["defaults"].values())):
+        raise ProfileError("Collage font catalog needs its separate schema and a real default for every role")
+    return catalog, root, reference
+
+
+def _add_collage_fonts(profile, requests, *, source_kind, source_reference, source_root,
+                       stage, asset_dir, base_catalog, base_root, role_catalog, engine, origins):
+    from compositor.collage_typography import COLLAGE_FONT_ROLES, choose_role, check_font_record, typography_defaults
+    catalog, catalog_root, catalog_reference = role_catalog
+    profile["collage_typography"] = typography_defaults()
+    _record_origins(origins, "collage_typography", profile["collage_typography"], "derived",
+                    "references/brand-look-system.md#collage-typography-roles",
+                    "Opt-in role guidance from the pinned typography reference, scaled to master dimensions at use time")
+    records = {}
+    explicit_base = {role for role in FONT_ROLES if requests.get(role) is not None}
+    for role in COLLAGE_FONT_ROLES:
+        request = requests.get(role)
+        if request is None:
+            record, root, resolution = choose_role(role, catalog, catalog_root,
+                bound_fonts=profile["fonts"], bound_root=stage, explicit_base_roles=explicit_base, engine=engine)
+            if resolution["method"] == "closest_eligible_local_OFL_role":
+                kind, reference = "substitution", catalog_reference
+                profile["source_resolution"]["font_substitutions"].append(deepcopy(resolution))
+            else:
+                kind, reference = "derived", "/fonts/" + resolution["source_role"]
+            reason = resolution["reason"]
+        else:
+            if isinstance(request, str):
+                if request in catalog["fonts"]:
+                    record, root = catalog["fonts"][request], catalog_root
+                elif request in base_catalog["fonts"]:
+                    record, root = base_catalog["fonts"][request], base_root
+                else:
+                    raise ProfileError("Unknown local collage font catalog ID: " + request)
+            else:
+                record, root = request, source_root
+            kind, reference = source_kind, source_reference
+            reason = "Explicitly supplied licensed brand face for this role; real file traits verified"
+            resolution = {"role": role, "method": "explicit_brand_role", "reason": reason}
+        bundled = _bundle_record(record, root, stage, asset_dir, role)
+        try:
+            actual = check_font_record(bundled, stage, role, fallback=kind == "substitution")
+        except (KeyError, OSError, ValueError) as exc:
+            raise ProfileError(role + ": " + str(exc)) from exc
+        # Existing font records may omit optional metadata. Populate the actual
+        # face properties on new roles only; never rewrite the base three.
+        for field in ("family", "style", "font_version", "copyright"):
+            bundled[field] = actual[field]
+        resolution.update(selected_family=actual["family"], selected_sha256=actual["sha256"], actual_traits=actual)
+        profile["fonts"][role] = bundled
+        records[role] = resolution
+        _record_origins(origins, "fonts/" + role, bundled, kind, reference, reason)
+    profile["source_resolution"]["collage_font_resolution"] = records
+    _snapshot(profile, stage, asset_dir, "collage-font-catalog", catalog)
 
 
 def _font_choice(role, catalog, engine, engine_input, selection_cache):
@@ -513,7 +576,7 @@ def _publish(profile, stage, output, asset_dir, overwrite):
             shutil.rmtree(backup)
 
 
-def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overrides=None, project_bpm=140, overwrite=False, look_preset=None, cadence=None, cadence_phase=None):
+def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overrides=None, project_bpm=140, overwrite=False, look_preset=None, cadence=None, cadence_phase=None, collage_typography=None, collage_font_catalog=None):
     """Resolve supplied-kit > confirmed-descriptor > explicit-neutral precedence.
 
     Real-company descriptors need confirmed facts and official supplied marks;
@@ -651,8 +714,17 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
         stage = Path(temporary)
         selection_cache = {}
         font_requests = source.get("fonts", {}) if source else {}
-        if not isinstance(font_requests, dict) or set(font_requests) - set(FONT_ROLES):
-            raise ProfileError("Fonts require display, text and/or numerals roles")
+        enabled = (source or {}).get("collage_typography", False) if collage_typography is None else collage_typography
+        if type(enabled) is not bool:
+            raise ProfileError("collage_typography must be an explicit boolean")
+        if not enabled and collage_font_catalog is not None:
+            raise ProfileError("A collage font catalog requires explicit collage_typography opt-in")
+        allowed_roles = set(FONT_ROLES)
+        if enabled:
+            from compositor.collage_typography import COLLAGE_FONT_ROLES
+            allowed_roles.update(COLLAGE_FONT_ROLES)
+        if not isinstance(font_requests, dict) or set(font_requests) - allowed_roles:
+            raise ProfileError("Fonts require display, text and/or numerals roles; extra collage roles require collage_typography opt-in")
         font_engine, font_engine_input = engine, engine_input
         if (font_engine is None and source is not None
                 and any(font_requests.get(role) is None for role in FONT_ROLES)
@@ -678,6 +750,10 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
                 kind, reference, reason = source_kind, source_reference, "Explicit supplied local font and rights notice"
             profile["fonts"][role] = _bundle_record(record, font_root, stage, asset_dir, role)
             _record_origins(origins, "fonts/" + role, profile["fonts"][role], kind, reference, reason)
+        if enabled:
+            _add_collage_fonts(profile, font_requests, source_kind=source_kind, source_reference=source_reference,
+                source_root=source_root, stage=stage, asset_dir=asset_dir, base_catalog=catalog,
+                base_root=catalog_root, role_catalog=_collage_catalog(collage_font_catalog), engine=font_engine, origins=origins)
         if source and source.get("logo"):
             profile["brand"]["logo"] = _bundle_record(source["logo"], source_root, stage, asset_dir, "logo", logo=True)
             _record_origins(origins, "brand/logo", profile["brand"]["logo"], source_kind, source_reference, "Exact supplied SVG vector and local rights notice; never retyped or redrawn")
@@ -687,6 +763,8 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
             _snapshot(profile, stage, asset_dir, "confirmed-descriptor", desc)
         _snapshot(profile, stage, asset_dir, "font-catalog", catalog)
         explicit_render_choices = {key: value for key, value in (("look_preset", look_preset), ("cadence", cadence), ("cadence_phase", cadence_phase)) if value is not None}
+        if collage_typography is True:
+            explicit_render_choices["collage_typography"] = True
         if explicit_render_choices:
             _snapshot(profile, stage, asset_dir, "explicit-render-choices", explicit_render_choices)
         if font_engine is not None:
@@ -717,6 +795,8 @@ def main(argv=None):
     parser.add_argument("--kit", help="Supplied local documentary-brand-kit/1 JSON")
     parser.add_argument("--descriptor", help="Local brand descriptor with confirmed:true")
     parser.add_argument("--font-catalog", help="Local documentary-font-catalog/1 JSON")
+    parser.add_argument("--collage-typography", action="store_true", default=None, help="Resolve four additional licensed typography roles without changing the original three")
+    parser.add_argument("--collage-font-catalog", help="Separate local documentary-collage-font-catalog/1; requires collage typography")
     parser.add_argument("--output", required=True, help="Destination direction/look_profile.json")
     parser.add_argument("--overrides", help="Local JSON list of pointer/value/reason records")
     parser.add_argument("--bpm", type=float, default=140, help="The approved project BPM; does not alter the shot formula")
@@ -726,7 +806,7 @@ def main(argv=None):
     parser.add_argument("--overwrite", action="store_true", help="Replace only an intact, fully recorded prior profile and its owned assets")
     args = parser.parse_args(argv)
     try:
-        profile = build_profile(args.kit, args.descriptor, output=args.output, font_catalog=args.font_catalog, overrides=args.overrides, project_bpm=args.bpm, overwrite=args.overwrite, look_preset=args.look_preset, cadence=args.cadence, cadence_phase=args.cadence_phase)
+        profile = build_profile(args.kit, args.descriptor, output=args.output, font_catalog=args.font_catalog, overrides=args.overrides, project_bpm=args.bpm, overwrite=args.overwrite, look_preset=args.look_preset, cadence=args.cadence, cadence_phase=args.cadence_phase, collage_typography=args.collage_typography, collage_font_catalog=args.collage_font_catalog)
         print(json.dumps({"status": "built", "profile": str(Path(args.output).resolve()), "brand": profile["brand"]["name"], "identity_source": profile["brand"]["identity_source"], "grade_maximum_delta_e": profile["grade"]["measurement"]["maximum_delta_e"], "adjustments": len(profile["adjustments"]), "next_gate": "Render and approve the brand board before style frames"}, indent=2))
         return 0
     except (ValueError, OSError, KeyError, TypeError) as exc:

@@ -1,0 +1,404 @@
+{
+  "components": [
+    "chapter_card",
+    "comparison_split",
+    "counter",
+    "data_chart",
+    "document_callout",
+    "end_card",
+    "lower_third",
+    "map_route",
+    "newspaper_headline",
+    "quote_card",
+    "timeline_bar",
+    "title_sting"
+  ],
+  "images": [
+    {
+      "component": "document_callout",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "3af21e94a6dd0fde1c33b0cf24276ad8ea11a2dc0df261836eae463ea33aecbd",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "document_callout",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "3af21e94a6dd0fde1c33b0cf24276ad8ea11a2dc0df261836eae463ea33aecbd",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "document_callout",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "3af21e94a6dd0fde1c33b0cf24276ad8ea11a2dc0df261836eae463ea33aecbd",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "newspaper_headline",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "da21e87c95ad60c30cbc6115974ab3a77580c4daad5922b5f3e99ef6b2059d68",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "newspaper_headline",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "da21e87c95ad60c30cbc6115974ab3a77580c4daad5922b5f3e99ef6b2059d68",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "newspaper_headline",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "da21e87c95ad60c30cbc6115974ab3a77580c4daad5922b5f3e99ef6b2059d68",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "quote_card",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "7ca5522b885afc30aa5255f504446cdc446998c4807b15224806ac446051fa77",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "quote_card",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "7ca5522b885afc30aa5255f504446cdc446998c4807b15224806ac446051fa77",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "quote_card",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "7ca5522b885afc30aa5255f504446cdc446998c4807b15224806ac446051fa77",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "map_route",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "1da5f8142ee268f2e3c17540141365577fb480c02a8ca62e6e40501e2637c837",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "map_route",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "2185d45505f7a3356ce4d62b79f3219932a5a2b1a5f0173fec15a1bb0e3b395c",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "map_route",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "3863be0272ca12a28f23119e9ee01214ce896f400278de5b7fa74e1d55ab3af3",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "counter",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "f35c1bfd0751623fbdb1bdf84e448b863b1e8128befcae5b6b31bf68c123ff65",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "counter",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "b4cd1a3ebcd9c2b4d82472678542d8ed34a0280c758d3d79bdc6254ac5e9ed22",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "counter",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "32fce85220a0758f8094704ed2a05eb27cc34cbdd49cc03472a9528af00b3eaa",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "timeline_bar",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "456994ae67593b8eeb9822e61a04b573526040798e2645a63168d0482921124e",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "timeline_bar",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "e54a33abc5e0aed9d53b2ee8dcfec1830010055e176907e620db229bb5e5b7c3",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "timeline_bar",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "4f19c655ed704ca0a0f152963f16a9ef10ee4a716a7933be7e7a94b827431bd6",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "comparison_split",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "afbdc0b4403e877cc8b879c21cf387229d5a924dc26d44a189a6c0471fe325a7",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "comparison_split",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "afbdc0b4403e877cc8b879c21cf387229d5a924dc26d44a189a6c0471fe325a7",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "comparison_split",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "afbdc0b4403e877cc8b879c21cf387229d5a924dc26d44a189a6c0471fe325a7",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "lower_third",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "9a2f2fec63eccecb2b9d894ee9f31b601b2da62358f0072b1ec220b4de597a7f",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "lower_third",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "9a2f2fec63eccecb2b9d894ee9f31b601b2da62358f0072b1ec220b4de597a7f",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "lower_third",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "9a2f2fec63eccecb2b9d894ee9f31b601b2da62358f0072b1ec220b4de597a7f",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "data_chart",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "a0131153e4796076ae7e21fe37592432c72ed60738814f8d116e8ad760b7cb64",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "data_chart",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "3bc426929a3e530c2d7948a6324827df23bdaef35123a82199268104b92cc78b",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "data_chart",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "1e3b3c1718a7cd1923827e43025e2ecff05704774b4b3e984513970947a9d99b",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "chapter_card",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "a4c3b2c5932d6425d89da15aaccab9563ebca6a8b1f2355e3c219eedb5cb820d",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "chapter_card",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "7a7c7b7828c578f21050b05a60957407bb9b52b098acb98cb2cc8453355e72b3",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "chapter_card",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "e599f1181b331baa98c27fe5e3beb913c4e2fcc4b1a193033d7e93d6795edc58",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "title_sting",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "6becd9d64a9e05ae44425addfc8f587a19b132fc038c9ca057a437faf0d35cb8",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "title_sting",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "d52a7eb56daa34d5d8557b52bfb504da7769eeb4b1baab800788a1b241223bf9",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "title_sting",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "8e0343fab42b25425825393352c3eeab6bc427f75efb1944cfab2dda2c14a9e5",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "end_card",
+      "frame": 0,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "8764c0323ae88138eec6e8011fede7db7a4e58022a71a1f4713af1e5644af06f",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "end_card",
+      "frame": 17,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "3a1bde33334699c5f6abd689065c8dc97577ce444e6fd3dad33275ff11e14699",
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "component": "end_card",
+      "frame": 60,
+      "mode": "RGBA",
+      "rgb_alpha_sha256": "d5be47caa0807bdbddd3db0b9632002392eb89299755493d86590584b30067fd",
+      "size": [
+        640,
+        360
+      ]
+    }
+  ],
+  "schema": "documentary-collage-legacy-pixel-baseline/1",
+  "scope": "Twelve existing components, exact same fixture and original sample data, three global animation frames; pixel hashes only, no artistic inspection.",
+  "source_sha256": {
+    "skills/direct-mental-world-motion/scripts/compositor/__init__.py": "9ae543a057c7ec94ae4961af1cdceb4607752143af17d724f8be1d4c742ca07f",
+    "skills/direct-mental-world-motion/scripts/compositor/__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+    "skills/direct-mental-world-motion/scripts/compositor/backgrounds.py": "b449f12ae39928ad1c58f9b9f6ff55fcada07ed24f5ee6ffecf14d7226863530",
+    "skills/direct-mental-world-motion/scripts/compositor/cadence.py": "c9da0852eb452a021a81351f1a73a41ae3c9636f4e0c6c1e41074038043b8a93",
+    "skills/direct-mental-world-motion/scripts/compositor/cli.py": "54935fb6ba9f12f5709b6740c0df36a026d98865c8ed8650395990a4acfb311a",
+    "skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222",
+    "skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py": "037529860475ab6c5339dfb73eba760767cd037a6bf2a04f2d63432db3691888",
+    "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py": "8dec726daa48921e43c0b565f18347fe9778fea88b2d507cd97f6ec54c229b41",
+    "skills/direct-mental-world-motion/scripts/compositor/components.py": "6f39c04b024500859e3ff04400d34d522f0841b63c14899dfc74acdd4c2f8193",
+    "skills/direct-mental-world-motion/scripts/compositor/easing.py": "c2599197e0a4f5b4459df434943c24050ec32f35656c7f0e752d885e17e35d61",
+    "skills/direct-mental-world-motion/scripts/compositor/finishing.py": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989",
+    "skills/direct-mental-world-motion/scripts/compositor/image_sequence.py": "0bf253b454181e84d81556fe53c7cbcd0b1457017b9895f3f79217984c1159e2",
+    "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py": "3f9566180299bd5ea1d141e45d1d8812680d3aa786f6d42474243d67ae4f9beb",
+    "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py": "0d5dbc4a56b0ba7f96b22479a047a914d8510ab729745f77ca77b67bcafe14a2",
+    "skills/direct-mental-world-motion/scripts/compositor/render_parallel.py": "2436db0064bbd25786b8ac225216b2a2d7fe9ddb97f40c2d5a769d925c89c327",
+    "skills/direct-mental-world-motion/scripts/compositor/renderer.py": "99a2e700812c767d5e2c048ae0e50e77bc4e9d584a7134650910b18e63962598",
+    "skills/direct-mental-world-motion/scripts/compositor/textures.py": "62148ac202d4f6d95cc0184768457707b97e852a11f8d4250ea61a85e15fb403",
+    "skills/direct-mental-world-motion/scripts/compositor/transfers.py": "f84c09dd853f79536ba3a39b8543d43ea38de58798ec21f85de4de302271b343",
+    "skills/direct-mental-world-motion/scripts/compositor/typography.py": "442d3cdcebfb3abb16f02d8fe9772224efffb302d7e5471c38c5c172b3965e8e",
+    "skills/direct-mental-world-motion/scripts/render_brand_board.py": "405a2e16bbdd613818d709a151b7a45157c606fc14ef260d55d91971012b3952",
+    "skills/direct-mental-world-motion/tests/test_profile_render.py": "c2627fd1995e9de97cee0a7682760a8b0bfb59d220e9e6e4c2e6e87fa52505b1"
+  },
+  "source_unchanged": true
+}

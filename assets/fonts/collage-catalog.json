@@ -1,0 +1,86 @@
+{
+  "schema": "documentary-collage-font-catalog/1",
+  "fonts": {
+    "lato-bold": {
+      "path": "Lato-Bold.ttf",
+      "family": "Lato",
+      "style": "Bold",
+      "license": "OFL-1.1",
+      "license_path": "notices/Lato-copyright.txt",
+      "source": "Unmodified preinstalled font Lato-Bold.ttf; matching runtime copyright notice retained; package-manager version unavailable",
+      "tags": [
+        "sans",
+        "display",
+        "neutral"
+      ],
+      "sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+      "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+      "font_version": "Version 2.015; 2015-08-06; http://www.latofonts.com/",
+      "copyright": "Copyright (c) 2011-2015 by tyPoland Lukasz Dziedzic (http://www.typoland.com/) with Reserved Font Name \"Lato\". Licensed under the SIL Open Font License, Version 1.1 (http://scripts.sil.org/OFL). ",
+      "original_path": "/usr/share/fonts/truetype/lato/Lato-Bold.ttf"
+    },
+    "liberation-serif-italic": {
+      "path": "LiberationSerif-Italic.ttf",
+      "family": "Liberation Serif",
+      "style": "Italic",
+      "license": "OFL-1.1",
+      "license_path": "notices/Liberation-copyright.txt",
+      "source": "Unmodified preinstalled local face; original font metadata and matching copyright/OFL notice retained. No upstream release or package-manager revision asserted.",
+      "tags": [
+        "serif",
+        "italic",
+        "editorial_serif_italic"
+      ],
+      "sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+      "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+      "font_version": "Version 2.1.5",
+      "copyright": "Digitized data copyright (c) 2010 Google Corporation.\nCopyright (c) 2012 Red Hat, Inc.",
+      "original_path": "/usr/share/fonts/truetype/liberation/LiberationSerif-Italic.ttf",
+      "original_notice_path": "/usr/share/doc/fonts-liberation/copyright"
+    },
+    "barlow-condensed-bold": {
+      "path": "BarlowCondensed_700Bold.ttf",
+      "family": "Barlow Condensed",
+      "style": "Bold",
+      "license": "OFL-1.1",
+      "license_path": "notices/BarlowCondensed-OFL.txt",
+      "source": "Unmodified preinstalled local face; original font metadata and matching copyright/OFL notice retained. No upstream release or package-manager revision asserted.",
+      "tags": [
+        "condensed",
+        "bold",
+        "condensed_impact_caps"
+      ],
+      "sha256": "53550669f93c07de6221e051905462f862066459eb50148268b5628104a58a30",
+      "license_sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+      "font_version": "Version 1.408",
+      "copyright": "Copyright 2017 The Barlow Project Authors (https://github.com/jpt/barlow)",
+      "original_path": "/usr/share/fonts/truetype/artifacts/barlow-condensed/BarlowCondensed_700Bold.ttf",
+      "original_notice_path": "/usr/share/fonts/truetype/artifacts/barlow-condensed/OFL.txt"
+    },
+    "dm-mono-regular": {
+      "path": "DMMono_400Regular.ttf",
+      "family": "DM Mono",
+      "style": "Regular",
+      "license": "OFL-1.1",
+      "license_path": "notices/DMMono-OFL.txt",
+      "source": "Unmodified preinstalled local face; original font metadata and matching copyright/OFL notice retained. No upstream release or package-manager revision asserted.",
+      "tags": [
+        "mono",
+        "regular",
+        "typewriter_mono"
+      ],
+      "sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+      "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+      "font_version": "Version 1.000; ttfautohint (v1.8.2.53-6de2)",
+      "copyright": "Copyright 2020 The DM Mono Project Authors (https://www.github.com/googlefonts/dm-mono)",
+      "original_path": "/usr/share/fonts/truetype/artifacts/dm-mono/DMMono_400Regular.ttf",
+      "original_notice_path": "/usr/share/fonts/truetype/artifacts/dm-mono/OFL.txt"
+    }
+  },
+  "defaults": {
+    "editorial_serif_italic": "liberation-serif-italic",
+    "headline_sans": "lato-bold",
+    "condensed_impact_caps": "barlow-condensed-bold",
+    "typewriter_mono": "dm-mono-regular"
+  }
+}

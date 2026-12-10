@@ -105,6 +105,29 @@ assumptions and creator-copying comparisons are not adopted. Any optional
 comparison needs the user's own film or a specifically approved benchmark.
 These additions establish reviewable evidence, not automatic artistic approval.
 
+Section 7 adapts the graphic mechanisms and short-edge size guidance in
+`references/05-typography-and-modules.md`, the variation and staging ideas in
+`references/08-creative-remix-engine.md`, and the physical actions in
+`references/09-v2-physical-craft-and-seams.md`. The English metaphor matrix,
+per-project evidence comparison, local raster algorithms, separately movable
+scene parts, profile role resolver and native transparent interchange are new
+implementations. The original examples’ named fonts, colours, hosting layer and
+story subjects are not production defaults. The pinned MIT notice above covers
+the adapted concepts and documentation, not the separate font software.
+
+The opt-in `assets/fonts/collage-catalog.json` records file identities, original
+local sources, embedded versions and notice associations. Three additional
+unmodified fonts are distributed under SIL OFL 1.1: Liberation Serif Italic
+2.1.5 (`assets/fonts/LiberationSerif-Italic.ttf`, full
+`assets/fonts/notices/Liberation-copyright.txt`), Barlow Condensed Bold 1.408
+(`assets/fonts/BarlowCondensed_700Bold.ttf`,
+`assets/fonts/notices/BarlowCondensed-OFL.txt`) and DM Mono Regular 1.000
+(`assets/fonts/DMMono_400Regular.ttf`, `assets/fonts/notices/DMMono-OFL.txt`).
+The Liberation notice separately covers Debian packaging under GPL-2+; the font
+is OFL 1.1 and no Debian packaging code is included. The existing Lato Bold
+2.015 OFL file and notice are reused. The original catalogue remains separate;
+no new fallback is inserted into default legacy selection.
+
 `scripts/archive_fetcher.py` is excluded: an archive URL or collection label cannot establish individual public-domain rights, and its retrieval assumptions do not meet this project's evidence requirements. `scripts/setup_env.sh` is excluded: no installer, account provisioning, model acquisition or new production dependency is adopted. Source references to hosted video/voice/music services, fixed palettes, fixed BPM, creator imitation, automatic vertical framing and beat-derived shot counts are also excluded. The existing style modes, approved shot formula, three layers, six transition meanings, brand profile and review gates retain precedence.
 
 Only this inspected source revision is used for the collage integration. The historical Documentary Grade source adoptions and their preserved notices remain recorded below; this addition does not replace their licensing or claim a new audit of different upstream revisions.

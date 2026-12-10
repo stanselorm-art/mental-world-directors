@@ -10,6 +10,7 @@ existing Pillow/NumPy runtime and the standard library, with no package fetches.
 # skills/documentary-collage-motion/references/02-colors-and-looks.md and
 # skills/documentary-collage-motion/scripts/style_grade.py.
 # Full notice: third_party/documentary-collage-motion/LICENSE; SOURCE_NOTES.md.
+# Optional type guidance follows the same source's 05-typography-and-modules.md.
 from __future__ import annotations
 
 import colorsys
@@ -32,7 +33,7 @@ CRAFT = deepcopy(SCHEMA["properties"]["craft"]["const"])
 PALETTE_ROLES = tuple(SCHEMA["properties"]["palette"]["properties"])
 FONT_ROLES = ("display", "text", "numerals")
 SEMANTIC_SECTIONS = ("brand", "palette", "brand_colors", "fonts", "textures", "finishing", "grade", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "craft",
-                     "look_preset", "cadence", "cadence_phase", "preset_calibration", "era_split")
+                     "look_preset", "cadence", "cadence_phase", "preset_calibration", "era_split", "collage_typography")
 LOOK_PRESETS = ("archival_crt", "parchment_scrapbook", "era_split", "cyanotype_blueprint", "broadsheet_microfilm", "war_room_telemetry")
 CADENCES = ("smooth", "posterize_10", "posterize_12")
 CONTRAST_PAIRS = (("ink", "base"), ("paper_ink", "paper"), ("accent_ink", "primary_accent"))
@@ -487,6 +488,44 @@ def validate_profile(profile, root, repair=False, *, check_files=True):
         return {"passed": False, "errors": errors, "warnings": warnings, "measurements": measurements, "profile": candidate, "assets": [], "rebuild_required": bool(changed)}
     optional_errors = optional_style_errors(candidate)
     errors.extend(optional_errors)
+    if "collage_typography" in candidate or set(candidate["fonts"]) - set(FONT_ROLES):
+        from compositor.collage_typography import COLLAGE_FONT_ROLES, typography_errors, check_font_record
+        errors.extend(typography_errors(candidate))
+        resolutions = candidate["source_resolution"].get("collage_font_resolution")
+        if not isinstance(resolutions, dict) or set(resolutions) != set(COLLAGE_FONT_ROLES):
+            errors.append("/source_resolution/collage_font_resolution: require all four actual role decisions")
+        else:
+            measured = {}
+            for role in COLLAGE_FONT_ROLES:
+                try:
+                    font, resolution = candidate["fonts"][role], resolutions[role]
+                    if not isinstance(resolution, dict) or resolution.get("role") != role:
+                        raise ProfileError("Role decision does not name this font role")
+                    method = resolution.get("method")
+                    if method not in {"explicit_brand_role", "reuse_compatible_bound_brand_face", "closest_eligible_local_OFL_role"}:
+                        raise ProfileError("Unknown or missing role-resolution method")
+                    if (resolution.get("selected_sha256") != font["sha256"] or resolution.get("selected_family") != font["family"]
+                            or not isinstance(resolution.get("reason"), str) or not resolution["reason"].strip()):
+                        raise ProfileError("Font decision does not bind the actual family, bytes and reason")
+                    substitutions = [item for item in candidate["source_resolution"]["font_substitutions"] if item.get("role") == role]
+                    fallback = method == "closest_eligible_local_OFL_role"
+                    if fallback and (substitutions != [resolution] or font["license"] != "OFL-1.1"):
+                        raise ProfileError("A fallback requires its exact recorded OFL substitution")
+                    if not fallback and substitutions:
+                        raise ProfileError("An explicit or reused brand face cannot be labelled as an automatic replacement")
+                    if method == "reuse_compatible_bound_brand_face":
+                        previous = resolution.get("source_role")
+                        if previous not in FONT_ROLES or any(candidate["fonts"][previous][key] != font[key] for key in ("sha256", "license_sha256", "license")):
+                            raise ProfileError("Reused brand font does not match the original role's exact licensed bytes")
+                    if check_files:
+                        actual = check_font_record(font, root, role, fallback=fallback)
+                        if not _same(actual, resolution.get("actual_traits")):
+                            raise ProfileError("Recorded font traits differ from the actual embedded face or measured advances")
+                        measured[role] = actual
+                except (ValueError, OSError, KeyError, TypeError, UnicodeError) as exc:
+                    errors.append(f"/fonts/{role}: {exc}")
+            if check_files:
+                measurements["collage_typography"] = {"roles": measured, "scope": "Exact local face and rights hashes, SFNT traits and sampled advances; visual legibility requires review"}
     if not optional_errors and candidate.get("look_preset"):
         errors.extend(calibration_errors(candidate))
     for pointer, _ in semantic_leaves(candidate):
@@ -566,10 +605,17 @@ def validate_profile(profile, root, repair=False, *, check_files=True):
                 errors.append("Grade report parameters differ from the profile")
         except (ValueError, OSError, KeyError, TypeError) as exc:
             errors.append(f"/grade: {exc}")
+        typography_sources = {}
         for source in candidate["source_resolution"].get("snapshots", []):
             try:
                 snapshot_path = _asset(root, source, "path", "sha256", "source snapshot")
                 assets.append(str(snapshot_path))
+                if "collage_typography" in candidate and source["kind"] in {
+                        "brand-kit", "confirmed-descriptor", "font-catalog",
+                        "collage-font-catalog", "explicit-render-choices"}:
+                    if source["kind"] in typography_sources:
+                        raise ProfileError("Duplicate typography source snapshot")
+                    typography_sources[source["kind"]] = read_json(snapshot_path)
                 if source["kind"] == "brand-kit":
                     supplied = read_json(snapshot_path)
                     original = supplied.get("palette", supplied.get("brand", {}).get("palette", {}))
@@ -581,6 +627,12 @@ def validate_profile(profile, root, repair=False, *, check_files=True):
                         errors.append("An exact brand-engine colour is missing from protected originals")
             except (ValueError, OSError, KeyError, TypeError, AttributeError) as exc:
                 errors.append(f"/source_resolution/snapshots: {exc}")
+        if "collage_typography" in candidate:
+            from compositor.collage_typography import verify_role_sources
+            try:
+                verify_role_sources(candidate, root, typography_sources)
+            except (ValueError, OSError, KeyError, TypeError, AttributeError) as exc:
+                errors.append(f"/source_resolution/collage_font_resolution: {exc}")
     else:
         warnings.append("File, font-rights and actual LUT checks were not requested; this is not a production validation")
     if candidate.get("look_preset") and not optional_errors:

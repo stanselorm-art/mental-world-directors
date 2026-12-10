@@ -12,6 +12,8 @@
 
 ## 1. Choose an asset route
 
+Before listing sources, choose each shot’s physical staging from the [seven asset-plan archetypes](visual-metaphor-matrix.md#choose-a-physical-setting-in-the-asset-plan). Record the visible action, every independent plane, any opening/foreground lip, all derivative states and the actual shot IDs. Keep the staging sidecar and the full image plan together. Compare the choices with the preceding film when available.
+
 Use this priority order while preserving the approved world, brand, exact copy, subject rules and fresh-artwork instruction. Asset richness comes from meaningful construction and good source material; the number of services used is not a quality measure.
 
 Select the brief's `style_mode` before choosing subjects; follow [style-modes.md](style-modes.md). Default `mental_world` keeps inanimate subject direction. Explicitly opted-in `documentary` additionally permits authentic photographs/cutouts of people with rights confirmed for each image. Neither possession of a portrait, a stock subscription nor the name Documentary Grade selects that mode automatically. The mode does not authorize ordinary B-roll.
@@ -100,8 +102,8 @@ Reject unknown/missing rights, stale source/evidence hashes and permissions inco
 Automatic selection proceeds in this order:
 
 1. Use a meaningful existing alpha channel. A completely opaque RGBA image is not an extracted subject; a completely transparent result is not usable art.
-2. If explicitly configured, attempt an available local U2Net-compatible model with an existing model file and confirmed model-specific licence.
-3. Use the supplied, manifest-registered mask.
+2. Use the supplied, manifest-registered mask.
+3. If explicitly configured, attempt an available local U2Net-compatible model with an existing model file and confirmed model-specific licence.
 4. Use an explicitly chosen color key.
 
 If no usable route exists, report the missing mask/key/model or source preparation. Do not invent a successful background removal. An explicit `--method alpha|mask|colorkey|rembg` never silently switches to another method. In `auto`, an unavailable optional model may fall through with its reason recorded; that is not a successful model inference.

@@ -1,0 +1,22 @@
+{
+  "schema": "documentary-graphics-guide-example/1",
+  "guide": "skills/direct-mental-world-motion/references/collage-graphics.md",
+  "guide_sha256": "98fe797bf27adab7d820ffd285332df8c7771366f6e4951b63093034afb9ee4e",
+  "example_sha256": "5c02e73ce7a9e05689a1ba4dab08548d8c8912f47d477e81a107280ef34397e4",
+  "exit_code": 0,
+  "scope": "First Bash example, executed verbatim; eight RGBA sources and one native transparent plate. Not an artistic verdict.",
+  "outputs": {
+    "authored-events.json": "fc5bfcaa1fbc31925bc926dd88c607435c67a10de11c1bac727cfa20cb942b73",
+    "flash_word-009.png": "c76a5e9d00593a37b49594e2910979a4b031a7690dd9370d63dd66351b5f726e",
+    "graphic_metaphor-030.png": "2f392ec0212d749a903eb30642eafe49888927191951709c5405a64b7adce568",
+    "hand_drawn_callout-014.png": "1f0cbee07a0fabf1208155fbf7a423ec341bb5a53e91451d7475e038b2d66c55",
+    "ink_bleed-016.png": "59c02d7f346342265b5d2a2604e960b712061de7bb86bb90be51a5361dbc3b38",
+    "look_profile.json": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+    "odometer-native-plate.png": "e38b626457325646a0b00d4e7395d364654f44eda8945dbc949023f6df66e6b1",
+    "plate.json": "2bc50f81063cb5f14f1bb4c88b4d23dada55be930189abe4c8b7294ee112fc09",
+    "radar_tags-028.png": "263c93fc5ce7b25679c9c15ddaf6978806ca796be2ee22b296af213a4d1018a4",
+    "speech_stamp_pop-010.png": "91073c53aeac6ea1b17d8ef8610fdc8e21188f2b19f76e6d02e5e931d03b15ed",
+    "typewriter_selection-035.png": "5a4be1695ac2a40307ef41b3838e038d112246b2f75e9c1f1662f1ac979ff848",
+    "vertical_odometer-017.png": "55dd4dc0d88da2a98317c13871c8a706255fbd024ac27a68daed440c5a43e3eb"
+  }
+}

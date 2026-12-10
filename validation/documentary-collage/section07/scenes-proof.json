@@ -1,0 +1,264 @@
+{
+  "schema": "documentary-collage-native-group-proof/1",
+  "started_at_utc": "2026-12-10T08:33:41.056697+00:00",
+  "completed_at_utc": "2026-12-10T08:33:44.761983+00:00",
+  "scope": "Synthetic local mechanism samples only. At identical smooth global shutter times each native Tier A group is compared to a separately instantiated Tier B transparent-shot evaluation, before the one master finish and cadence. Straight-RGBA bytes match. Checkerboard and labels are inspection-only; no approval or playback claim.",
+  "proof_sha256": "5adaf2ff7b660ea0b332547a07ceaa0e954ba82c7b2294e3b4754e2e3a74c8ea",
+  "samples": [
+    {
+      "brand": "northvale",
+      "recipe": "text_behind_subject",
+      "source_frame": 9,
+      "native_size": [
+        320,
+        180
+      ],
+      "profile_sha256": "788bfd160dd22c0769ed7c686a39d82571a2bbdf3842e004ec89d2381dacbfdd",
+      "preset": "parchment_scrapbook",
+      "temporal_samples": [
+        8.833333333333334,
+        9.0,
+        9.166666666666666
+      ],
+      "plane_ids": [
+        "story::title",
+        "story::subject"
+      ],
+      "tier_a_rgba_sha256": "eeb3651192ec02403c2b8abf8443ea58942a71a9373f47aa45ad6ca06092ad45",
+      "tier_b_rgba_sha256": "eeb3651192ec02403c2b8abf8443ea58942a71a9373f47aa45ad6ca06092ad45",
+      "png_sha256": "93d9040b6358965faf553864485b584551a6c4b67d7a2395d7913b748b1aac59",
+      "transparent_pixels": 50987,
+      "opaque_pixels": 5216,
+      "partial_alpha_pixels": 1397
+    },
+    {
+      "brand": "voltcrate",
+      "recipe": "text_behind_subject",
+      "source_frame": 9,
+      "native_size": [
+        320,
+        180
+      ],
+      "profile_sha256": "fab9844d06c73d0ddb155415b4f2d47f043659bbbc8817d24bd65ca1ae996d2b",
+      "preset": "archival_crt",
+      "temporal_samples": [
+        8.833333333333334,
+        9.0,
+        9.166666666666666
+      ],
+      "plane_ids": [
+        "story::title",
+        "story::subject"
+      ],
+      "tier_a_rgba_sha256": "8c87f96b386aec7cf364fc4197a70cd3196a5e6e0bd074485e4825fce44bc05f",
+      "tier_b_rgba_sha256": "8c87f96b386aec7cf364fc4197a70cd3196a5e6e0bd074485e4825fce44bc05f",
+      "png_sha256": "d6552563768011885ae0462b7b118289f9c89f1bc8ace4e9244fb1ec633890c9",
+      "transparent_pixels": 50942,
+      "opaque_pixels": 5114,
+      "partial_alpha_pixels": 1544
+    },
+    {
+      "brand": "northvale",
+      "recipe": "wrapped_text_ribbon",
+      "source_frame": 7,
+      "native_size": [
+        320,
+        180
+      ],
+      "profile_sha256": "788bfd160dd22c0769ed7c686a39d82571a2bbdf3842e004ec89d2381dacbfdd",
+      "preset": "parchment_scrapbook",
+      "temporal_samples": [
+        6.833333333333333,
+        7.0,
+        7.166666666666667
+      ],
+      "plane_ids": [
+        "story::back",
+        "story::subject",
+        "story::front",
+        "story::lettering"
+      ],
+      "tier_a_rgba_sha256": "47d373fcdf3f928fe406c7d73502d50ca92362df8cddcf81d18eb1177f6abafb",
+      "tier_b_rgba_sha256": "47d373fcdf3f928fe406c7d73502d50ca92362df8cddcf81d18eb1177f6abafb",
+      "png_sha256": "1916346800f62de3fb597576d59c24b4ba96937cf0cc89b97ac74f0f3c88cc47",
+      "transparent_pixels": 44864,
+      "opaque_pixels": 12678,
+      "partial_alpha_pixels": 58
+    },
+    {
+      "brand": "voltcrate",
+      "recipe": "wrapped_text_ribbon",
+      "source_frame": 7,
+      "native_size": [
+        320,
+        180
+      ],
+      "profile_sha256": "fab9844d06c73d0ddb155415b4f2d47f043659bbbc8817d24bd65ca1ae996d2b",
+      "preset": "archival_crt",
+      "temporal_samples": [
+        6.833333333333333,
+        7.0,
+        7.166666666666667
+      ],
+      "plane_ids": [
+        "story::back",
+        "story::subject",
+        "story::front",
+        "story::lettering"
+      ],
+      "tier_a_rgba_sha256": "050f3a17f97286047c4befa5e870310c9a5aee0ea8ec43774ac345600e810975",
+      "tier_b_rgba_sha256": "050f3a17f97286047c4befa5e870310c9a5aee0ea8ec43774ac345600e810975",
+      "png_sha256": "cc8e2d4532b3a08a2bb1ae4fd4a0f041ee051f3524ac126b6cfdb3578bc476a3",
+      "transparent_pixels": 44864,
+      "opaque_pixels": 12678,
+      "partial_alpha_pixels": 58
+    },
+    {
+      "brand": "northvale",
+      "recipe": "page_book_flip",
+      "source_frame": 2,
+      "native_size": [
+        320,
+        180
+      ],
+      "profile_sha256": "788bfd160dd22c0769ed7c686a39d82571a2bbdf3842e004ec89d2381dacbfdd",
+      "preset": "parchment_scrapbook",
+      "temporal_samples": [
+        1.9938522727045285,
+        2.0,
+        2.0061477272954713
+      ],
+      "plane_ids": [
+        "story::cover",
+        "story::page-2",
+        "story::page-1",
+        "story::page-0"
+      ],
+      "tier_a_rgba_sha256": "996b1ee5dac3c739e42869f5522be9cb14a30ab92a02835f321b54437c1b9879",
+      "tier_b_rgba_sha256": "996b1ee5dac3c739e42869f5522be9cb14a30ab92a02835f321b54437c1b9879",
+      "png_sha256": "ad8a7c04013b64c92fc9e9f548ad7dd68724bfcbc0198b411b21042f20f0ba88",
+      "transparent_pixels": 38682,
+      "opaque_pixels": 18784,
+      "partial_alpha_pixels": 134
+    },
+    {
+      "brand": "voltcrate",
+      "recipe": "page_book_flip",
+      "source_frame": 2,
+      "native_size": [
+        320,
+        180
+      ],
+      "profile_sha256": "fab9844d06c73d0ddb155415b4f2d47f043659bbbc8817d24bd65ca1ae996d2b",
+      "preset": "archival_crt",
+      "temporal_samples": [
+        1.9928221237978307,
+        2.0,
+        2.0071778762021695
+      ],
+      "plane_ids": [
+        "story::cover",
+        "story::page-2",
+        "story::page-1",
+        "story::page-0"
+      ],
+      "tier_a_rgba_sha256": "21d714b9bf44d187055f10028302e64e9169928de31e7a6b47e38f5be20806f3",
+      "tier_b_rgba_sha256": "21d714b9bf44d187055f10028302e64e9169928de31e7a6b47e38f5be20806f3",
+      "png_sha256": "644fcbde9214960e610bd0b457abc033f1b53469d2cd1ce155902232fc0c4305",
+      "transparent_pixels": 25494,
+      "opaque_pixels": 31710,
+      "partial_alpha_pixels": 396
+    },
+    {
+      "brand": "northvale",
+      "recipe": "museum_polaroid_reveal",
+      "source_frame": 30,
+      "native_size": [
+        320,
+        180
+      ],
+      "profile_sha256": "788bfd160dd22c0769ed7c686a39d82571a2bbdf3842e004ec89d2381dacbfdd",
+      "preset": "parchment_scrapbook",
+      "temporal_samples": [
+        29.833333333333332,
+        30.0,
+        30.166666666666668
+      ],
+      "plane_ids": [
+        "story::picture",
+        "story::frame",
+        "story::plaque",
+        "story::caption"
+      ],
+      "tier_a_rgba_sha256": "26697c46e9ef7ddca8bd06f40e0f40ea7293a1006df4da55e151f66b4471b798",
+      "tier_b_rgba_sha256": "26697c46e9ef7ddca8bd06f40e0f40ea7293a1006df4da55e151f66b4471b798",
+      "png_sha256": "13c384d4119e5ec5371fbbcfe5167d6bf4bd1e8fb2ac59c188dba03ea7c5d6a3",
+      "transparent_pixels": 26394,
+      "opaque_pixels": 31206,
+      "partial_alpha_pixels": 0
+    },
+    {
+      "brand": "voltcrate",
+      "recipe": "museum_polaroid_reveal",
+      "source_frame": 30,
+      "native_size": [
+        320,
+        180
+      ],
+      "profile_sha256": "fab9844d06c73d0ddb155415b4f2d47f043659bbbc8817d24bd65ca1ae996d2b",
+      "preset": "archival_crt",
+      "temporal_samples": [
+        29.833333333333332,
+        30.0,
+        30.166666666666668
+      ],
+      "plane_ids": [
+        "story::picture",
+        "story::frame",
+        "story::plaque",
+        "story::caption"
+      ],
+      "tier_a_rgba_sha256": "48b732a3a1f86ac4cefab1ae95574f176efd301e0bda5aff32c96ec8519e275c",
+      "tier_b_rgba_sha256": "48b732a3a1f86ac4cefab1ae95574f176efd301e0bda5aff32c96ec8519e275c",
+      "png_sha256": "82d20ac3afd6bb1256f3a08b4163c05f2db14af8ab81ee69b474a17a3b0f3a4c",
+      "transparent_pixels": 26394,
+      "opaque_pixels": 31206,
+      "partial_alpha_pixels": 0
+    }
+  ],
+  "source_unchanged": true,
+  "sources": {
+    "skills/direct-mental-world-motion/tests/test_collage_scenes.py": "b146cbce0cf80b2141e07515c6efa6b2275d045c2dc768ba5dcd87035b94fbb6",
+    "skills/direct-mental-world-motion/tests/test_image_sequence.py": "6ee272becf11ff61bb6b0d968aebc85c3f7745f8d441f5c67926c0377c02130c",
+    "examples/documentary-demo/export_demo.py": "8bbabb623ff6c4f3ba657479a5255eadfdb47f2cde90f8e2208cba39764db583",
+    "skills/direct-mental-world-motion/scripts/compositor/__init__.py": "9ae543a057c7ec94ae4961af1cdceb4607752143af17d724f8be1d4c742ca07f",
+    "skills/direct-mental-world-motion/scripts/compositor/__main__.py": "79ee6f134c5c5193377cf9b189cbdcc3e2095e49ba9cec310114441c15a917c4",
+    "skills/direct-mental-world-motion/scripts/compositor/backgrounds.py": "b449f12ae39928ad1c58f9b9f6ff55fcada07ed24f5ee6ffecf14d7226863530",
+    "skills/direct-mental-world-motion/scripts/compositor/cadence.py": "c9da0852eb452a021a81351f1a73a41ae3c9636f4e0c6c1e41074038043b8a93",
+    "skills/direct-mental-world-motion/scripts/compositor/cli.py": "54935fb6ba9f12f5709b6740c0df36a026d98865c8ed8650395990a4acfb311a",
+    "skills/direct-mental-world-motion/scripts/compositor/collage_graphics.py": "ef18f14a42dc8f1d9903120d730f1180a11588fc66a399e954f1b8704d0b85b9",
+    "skills/direct-mental-world-motion/scripts/compositor/collage_looks.py": "fe4af90ed768bb93df1b49c8943d38a792aec4620d9f81a41a2c8e8f8a475222",
+    "skills/direct-mental-world-motion/scripts/compositor/collage_scenes.py": "acd48c87e663e254f272de637da454ebe981dfce2099c025e4a2b51362d09210",
+    "skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py": "91b72626982d62223e297cf849d538c9e1a7f6eb4b8bf54819b2254030b0cc6c",
+    "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py": "8dec726daa48921e43c0b565f18347fe9778fea88b2d507cd97f6ec54c229b41",
+    "skills/direct-mental-world-motion/scripts/compositor/collage_typography.py": "59bff044981596f3f96f8ee7735f0d62bd4170d8d41c34e85aba17013be05104",
+    "skills/direct-mental-world-motion/scripts/compositor/components.py": "2652f4acc858d20ab2858b83c5af0e05d58e6cbecea57206ef9572e8988e1d42",
+    "skills/direct-mental-world-motion/scripts/compositor/easing.py": "c2599197e0a4f5b4459df434943c24050ec32f35656c7f0e752d885e17e35d61",
+    "skills/direct-mental-world-motion/scripts/compositor/finishing.py": "92e2f9db98de9ec288fa60b7b8e9ef3363036c831b5c2f378956e7d662d6c989",
+    "skills/direct-mental-world-motion/scripts/compositor/image_sequence.py": "0bf253b454181e84d81556fe53c7cbcd0b1457017b9895f3f79217984c1159e2",
+    "skills/direct-mental-world-motion/scripts/compositor/physical_motion.py": "3f9566180299bd5ea1d141e45d1d8812680d3aa786f6d42474243d67ae4f9beb",
+    "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py": "11a0518ca5a267cb75e68d1702fc680229ac1caff23bf6694eb7df7899c8f015",
+    "skills/direct-mental-world-motion/scripts/compositor/render_parallel.py": "2436db0064bbd25786b8ac225216b2a2d7fe9ddb97f40c2d5a769d925c89c327",
+    "skills/direct-mental-world-motion/scripts/compositor/renderer.py": "6cf06aeb49fd5c5c27615e17acff2ab61cbddcffd7c2c10c1de714befd8aba75",
+    "skills/direct-mental-world-motion/scripts/compositor/textures.py": "62148ac202d4f6d95cc0184768457707b97e852a11f8d4250ea61a85e15fb403",
+    "skills/direct-mental-world-motion/scripts/compositor/transfers.py": "f84c09dd853f79536ba3a39b8543d43ea38de58798ec21f85de4de302271b343",
+    "skills/direct-mental-world-motion/scripts/compositor/typography.py": "442d3cdcebfb3abb16f02d8fe9772224efffb302d7e5471c38c5c172b3965e8e",
+    "skills/direct-mental-world-motion/scripts/export_native_plate.py": "ce68e8049ebfd7161783dfa413946760d89704f2d47d0ceebc8c8a7ba2421e33",
+    "skills/direct-mental-world-motion/scripts/build_look_profile.py": "9883186cc80ddd57c8ffd27aad49beefc8c682ba71bd4da6f039bd441c18c4cb",
+    "skills/direct-mental-world-motion/scripts/look_profile.py": "f778679084a104c1babb5fff9627aaf1e04cb7df2e2f749238c01f28faa6d7f9",
+    "skills/direct-mental-world-motion/scripts/make_brand_grade.py": "a11d512ffbd2b64ba5974f354500b49b9d3b96bfa249c085fd64d9cf6d479523",
+    "skills/direct-mental-world-motion/schemas/documentary-look-profile.schema.json": "7e2d6005857b5c36310b44a87af68554c70d98edac4c9394855a05f06a48dd6b",
+    "examples/documentary-demo/brands/northvale/brand_kit.json": "67dcda5c25e5c296b43c4db7c2bc31484176b41181b3b088a6c15a5b97889f98",
+    "examples/documentary-demo/brands/voltcrate/brand_kit.json": "451f4895d3195a6326f9d035fa4fbf141ef9a09ff735e13aeec5eb8a71656589"
+  }
+}

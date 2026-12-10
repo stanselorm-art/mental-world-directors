@@ -325,6 +325,226 @@
             "source"
           ],
           "additionalProperties": false
+        },
+        "editorial_serif_italic": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "family": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "license": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license_path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font_version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "copyright": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "path",
+            "family",
+            "sha256",
+            "license",
+            "license_path",
+            "license_sha256",
+            "source"
+          ],
+          "additionalProperties": false
+        },
+        "headline_sans": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "family": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "license": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license_path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font_version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "copyright": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "path",
+            "family",
+            "sha256",
+            "license",
+            "license_path",
+            "license_sha256",
+            "source"
+          ],
+          "additionalProperties": false
+        },
+        "condensed_impact_caps": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "family": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "license": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license_path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font_version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "copyright": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "path",
+            "family",
+            "sha256",
+            "license",
+            "license_path",
+            "license_sha256",
+            "source"
+          ],
+          "additionalProperties": false
+        },
+        "typewriter_mono": {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "family": {
+              "type": "string",
+              "minLength": 1
+            },
+            "style": {
+              "type": "string",
+              "minLength": 1
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "license": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license_path": {
+              "type": "string",
+              "minLength": 1
+            },
+            "license_sha256": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "source": {
+              "type": "string",
+              "minLength": 1
+            },
+            "font_version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "copyright": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "required": [
+            "path",
+            "family",
+            "sha256",
+            "license",
+            "license_path",
+            "license_sha256",
+            "source"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
@@ -2740,6 +2960,84 @@
         "chapters"
       ],
       "additionalProperties": false
+    },
+    "collage_typography": {
+      "type": "object",
+      "description": "Opt-in original 720-short-edge collage type guidance. Actual company faces resolve through the four named fonts; sizes inform fitting without altering approved copy.",
+      "const": {
+        "enabled": true,
+        "reference_short_edge": 720,
+        "roles": {
+          "editorial_serif_italic": {
+            "size_ranges_px": {
+              "flash_callout": [
+                36,
+                46
+              ],
+              "date_year": [
+                96,
+                116
+              ]
+            },
+            "tracking_em": 0,
+            "recommended_case": "authored",
+            "style_guidance": "italic",
+            "weight_guidance": [
+              400,
+              600
+            ]
+          },
+          "headline_sans": {
+            "size_ranges_px": {
+              "headline": [
+                26,
+                44
+              ]
+            },
+            "tracking_em": 0.04,
+            "recommended_case": "uppercase",
+            "style_guidance": "upright",
+            "weight_guidance": [
+              700,
+              700
+            ]
+          },
+          "condensed_impact_caps": {
+            "size_ranges_px": {
+              "subject_behind": [
+                120,
+                160
+              ],
+              "stamp": [
+                68,
+                84
+              ]
+            },
+            "tracking_em": 0.04,
+            "recommended_case": "uppercase",
+            "style_guidance": "upright",
+            "weight_guidance": [
+              700,
+              700
+            ]
+          },
+          "typewriter_mono": {
+            "size_ranges_px": {
+              "archival": [
+                22,
+                34
+              ]
+            },
+            "tracking_em": 0,
+            "recommended_case": "authored",
+            "style_guidance": "upright",
+            "weight_guidance": [
+              400,
+              700
+            ]
+          }
+        }
+      }
     }
   },
   "required": [
@@ -2766,5 +3064,59 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "urn:mental-world:documentary-look-profile:1",
   "title": "Documentary Grade brand look profile",
-  "description": "Local, hashed brand identity and immutable craft contract. Resource paths resolve within the profile directory. Optional collage presets/cadence preserve legacy profiles; era chapter assets are independently measured and scene boundaries are validated at binding."
+  "description": "Local, hashed brand identity and immutable craft contract. Resource paths resolve within the profile directory. Optional collage presets/cadence preserve legacy profiles; era chapter assets are independently measured and scene boundaries are validated at binding.",
+  "allOf": [
+    {
+      "if": {
+        "required": [
+          "collage_typography"
+        ]
+      },
+      "then": {
+        "properties": {
+          "fonts": {
+            "required": [
+              "editorial_serif_italic",
+              "headline_sans",
+              "condensed_impact_caps",
+              "typewriter_mono"
+            ]
+          }
+        },
+        "required": [
+          "fonts"
+        ]
+      },
+      "else": {
+        "properties": {
+          "fonts": {
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "editorial_serif_italic"
+                  ]
+                },
+                {
+                  "required": [
+                    "headline_sans"
+                  ]
+                },
+                {
+                  "required": [
+                    "condensed_impact_caps"
+                  ]
+                },
+                {
+                  "required": [
+                    "typewriter_mono"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  ]
 }

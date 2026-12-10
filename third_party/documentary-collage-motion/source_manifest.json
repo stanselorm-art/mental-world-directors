@@ -70,6 +70,7 @@
         "skills/direct-mental-world-motion/references/physical-motion-library.md",
         "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
         "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_scenes.py",
         "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
         "skills/direct-mental-world-motion/scripts/compositor/components.py",
         "skills/direct-mental-world-motion/scripts/compositor/easing.py",
@@ -116,6 +117,7 @@
         "skills/direct-mental-world-motion/references/shot-uniqueness-and-continuity.md",
         "skills/direct-mental-world-motion/references/transition-grammar.md",
         "skills/direct-mental-world-motion/schemas/mental-world-shot-design.schema.json",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_scenes.py",
         "skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py",
         "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
         "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
@@ -133,6 +135,7 @@
         "skills/direct-mental-world-motion/references/collage-cutout-studio.md",
         "skills/direct-mental-world-motion/references/tactile-props-and-sequences.md",
         "skills/direct-mental-world-motion/scripts/collage_cutouts.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_scenes.py",
         "skills/direct-mental-world-motion/scripts/compositor/image_sequence.py",
         "skills/direct-mental-world-motion/scripts/prepare_cutouts.py",
         "skills/direct-mental-world-motion/scripts/tactile_props.py"
@@ -142,8 +145,27 @@
       "path": "skills/documentary-collage-motion/references/05-typography-and-modules.md",
       "sha256": "dbc2e22eae300342eb3ca966e6092bcf1cc3fdedc3d04636ec4b5d8db8582b86",
       "bytes": 7502,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "examples/documentary-demo/export_demo.py",
+        "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/collage-graphics.md",
+        "skills/direct-mental-world-motion/references/collage-scene-recipes.md",
+        "skills/direct-mental-world-motion/references/documentary-components.md",
+        "skills/direct-mental-world-motion/references/visual-metaphor-matrix.md",
+        "skills/direct-mental-world-motion/schemas/documentary-look-profile.schema.json",
+        "skills/direct-mental-world-motion/scripts/build_look_profile.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_graphics.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_scenes.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_typography.py",
+        "skills/direct-mental-world-motion/scripts/compositor/components.py",
+        "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py",
+        "skills/direct-mental-world-motion/scripts/look_profile.py",
+        "skills/direct-mental-world-motion/scripts/render_brand_board.py"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/references/06-assets-and-prompts.md",
@@ -164,7 +186,9 @@
       "disposition": "adapted",
       "adapted_files": [
         "skills/direct-mental-world-motion/references/brand-look-system.md",
+        "skills/direct-mental-world-motion/references/collage-graphics.md",
         "skills/direct-mental-world-motion/references/collage-motion-audit.md",
+        "skills/direct-mental-world-motion/references/documentary-components.md",
         "skills/direct-mental-world-motion/references/documentary-grade.md",
         "skills/direct-mental-world-motion/references/final-export-evidence.md",
         "skills/direct-mental-world-motion/references/finishing-and-delivery.md",
@@ -173,6 +197,7 @@
         "skills/direct-mental-world-motion/scripts/collage_gate3.py",
         "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
         "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_graphics.py",
         "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
         "skills/direct-mental-world-motion/scripts/compositor/components.py",
         "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
@@ -183,8 +208,15 @@
       "path": "skills/documentary-collage-motion/references/08-creative-remix-engine.md",
       "sha256": "7a8f31cb17a69a43ad51c93af8687b8a9b97ba6ed2a374439f327c18f0c782da",
       "bytes": 11613,
-      "disposition": "reviewed",
-      "adapted_files": []
+      "disposition": "adapted",
+      "adapted_files": [
+        "skills/direct-mental-world-motion/references/collage-scene-recipes.md",
+        "skills/direct-mental-world-motion/references/visual-metaphor-matrix.md",
+        "skills/direct-mental-world-motion/scripts/collage_variety.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_scenes.py",
+        "skills/direct-mental-world-motion/scripts/compositor/renderer.py",
+        "skills/direct-mental-world-motion/scripts/export_native_plate.py"
+      ]
     },
     {
       "path": "skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md",
@@ -194,6 +226,8 @@
       "adapted_files": [
         "skills/direct-mental-world-motion/references/brand-look-system.md",
         "skills/direct-mental-world-motion/references/collage-cutout-studio.md",
+        "skills/direct-mental-world-motion/references/collage-scene-recipes.md",
+        "skills/direct-mental-world-motion/references/documentary-components.md",
         "skills/direct-mental-world-motion/references/documentary-grade.md",
         "skills/direct-mental-world-motion/references/final-export-evidence.md",
         "skills/direct-mental-world-motion/references/finishing-and-delivery.md",
@@ -204,12 +238,14 @@
         "skills/direct-mental-world-motion/references/shot-uniqueness-and-continuity.md",
         "skills/direct-mental-world-motion/references/tactile-props-and-sequences.md",
         "skills/direct-mental-world-motion/references/transition-grammar.md",
+        "skills/direct-mental-world-motion/references/visual-metaphor-matrix.md",
         "skills/direct-mental-world-motion/schemas/mental-world-shot-design.schema.json",
         "skills/direct-mental-world-motion/scripts/audit_motion.py",
         "skills/direct-mental-world-motion/scripts/collage_cutouts.py",
         "skills/direct-mental-world-motion/scripts/collage_triage.py",
         "skills/direct-mental-world-motion/scripts/compositor/cadence.py",
         "skills/direct-mental-world-motion/scripts/compositor/cli.py",
+        "skills/direct-mental-world-motion/scripts/compositor/collage_scenes.py",
         "skills/direct-mental-world-motion/scripts/compositor/collage_secondary.py",
         "skills/direct-mental-world-motion/scripts/compositor/collage_transitions.py",
         "skills/direct-mental-world-motion/scripts/compositor/components.py",

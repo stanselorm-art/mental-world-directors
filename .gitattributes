@@ -5,3 +5,11 @@ examples/documentary-grade-demo/**/*.json text eol=lf
 examples/documentary-grade-demo/**/*.md text eol=lf
 examples/documentary-grade-demo/**/*.txt text eol=lf
 examples/documentary-grade-demo/**/*.flac binary
+
+# Collage font records bind exact upstream licence bytes, including DM Mono's
+# CRLF endings and Barlow's original trailing space. Never normalize notices.
+assets/fonts/notices/DMMono-OFL.txt binary
+assets/fonts/notices/BarlowCondensed-OFL.txt binary
+assets/fonts/notices/Liberation-copyright.txt -text
+assets/fonts/notices/Lato-copyright.txt -text
+assets/fonts/collage-catalog.json text eol=lf

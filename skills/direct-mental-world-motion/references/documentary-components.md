@@ -1,6 +1,6 @@
 # Documentary components: content, timing, sound and brand skin
 
-Use these twelve local graphic components as **separable planes inside a directed shot**. A rendered card is not a complete shot and does not provide three meaningful depth groups or atmosphere by itself. The examples use original fictional content so they can be exercised without external assets or unsupported real-world claims.
+Use the twelve original local graphics and the sixteen [collage components](#16-physical-collage-components) as **separable planes inside a directed shot**. A rendered card is not a complete shot and does not provide three meaningful depth groups or atmosphere by itself. The examples use original fictional content so they can be exercised without external assets or unsupported real-world claims.
 
 All colours, exact fonts, materials, edge treatments, motion personality and sound identity come from `look_profile.json`. The examples intentionally contain content and layout values only. Read [brand-look-system.md](brand-look-system.md), [compositor.md](compositor.md), [documentary-grade.md](documentary-grade.md) and the main [documentary recipe](documentary-recipe.md).
 
@@ -21,6 +21,7 @@ All colours, exact fonts, materials, edge treatments, motion personality and sou
 13. Title sting
 14. End card
 15. Component review and evidence
+16. Physical collage components
 
 ## 1. Shared scene and timing contract
 
@@ -45,7 +46,7 @@ A scene uses schema `mental-world-compositor/1` and sets a local `look_profile` 
   "z": -600,
   "scale": 0.8,
   "keyframes": [
-    {"frame": 96, "x": 1120, "opacity": 0},
+    {"frame": 96, "x": 1120, "opacity": 1},
     {"frame": 108, "x": 960, "opacity": 1},
     {"frame": 228, "x": 960, "opacity": 1}
   ]
@@ -56,7 +57,7 @@ This is a layer, not a standalone scene. At 24 fps its entrance settles at frame
 
 | Field | Contract |
 |---|---|
-| `component` | One of the twelve identifiers documented below. |
+| `component` | One of the original twelve or an opt-in collage graphic. Use the distinct scene recipe contract for groups with multiple planes. |
 | `size` | Positive integer source-plane `[width,height]`. Reserve room for labels and the profile's padding/edge treatment. |
 | `font_size` | Positive integer source-pixel size for the main copy. A component does not silently shrink, crop or rewrite overflowing text. |
 | `label_size` | Optional positive integer source-pixel label size. If omitted, the native component uses `max(12, round(font_size × 0.55))`. |
@@ -143,7 +144,7 @@ python skills/direct-mental-world-motion/scripts/export_native_plate.py \
 
 The plate's outer interval exports global frames 96–167, including the final route hold; its inner component reaches the endpoint at frame 143. The generated viewer exposes `renderFrame(globalFrame)` as a completion Promise. Await it before capturing a requested frame. Repeated and reverse-order seeks must show the same source pixels. For a text plane, use `kind: "text"` with the native exact-text specification instead.
 
-Keep transparent margins, partly transparent edges and original logo pixels. Inspect plates over contrasting fields. The native plate does **not** bake the film's grade, grain, vignette or other shared finishing: apply that stack once after composition. A browser screenshot that has already received the full grade cannot be graded again while claiming the same identity.
+Keep transparent margins, partly transparent edges and original logo pixels. Inspect plates over contrasting fields. An isolated component, text or group plate does **not** bake the film's grade, grain, vignette or other shared finishing: apply that stack once after composition. A browser screenshot that has already received the full grade cannot be graded again while claiming the same identity.
 
 The film's native scene path continues to render internal component animation directly. Do not assume its ordinary `kind:"image"` layer imports an animated sequence merely because an exporter produced one; use native components in Tier B and the actual supported sequence/texture mechanism in the verified Tier A renderer. A single settled PNG is a static handoff, not an internally animated chart.
 
@@ -542,3 +543,100 @@ Inspect start, largest motion/scale, settled state and outgoing handoff at nativ
 - Purposeful sound-event coverage and intelligibility, with listening status recorded honestly.
 
 Compare both brand versions with identical content where testing brand separation. The fonts, material, motion and sound should differ because of the profile, while the claim, numeric truth, required craft and exact cue endpoints remain stable. Finish and review the integrated film once; a technically correct standalone graphic cannot approve the complete sequence.
+
+## 16. Physical collage components
+
+The following recipes adapt concepts from Paul Dantas's MIT-licensed
+`99phx/documentary-collage-motion` at
+`c2c32f4f26680fad736008cfea066403c24473c7`, specifically
+`references/05-typography-and-modules.md`,
+`references/07-production-playbook-and-gotchas.md` and
+`references/09-v2-physical-craft-and-seams.md`. Notice:
+`third_party/documentary-collage-motion/LICENSE`. The raster algorithms,
+compiled planes and profile-dependent interchange are local implementations.
+
+**Choose one visual argument first.** A stack of disconnected examples is
+not a directed film. Use [the metaphor matrix](visual-metaphor-matrix.md)
+to select the script relationship, source it through the full image plan
+and stage its physical consequence. Keep factual artwork and data registered
+to their real sources. Type is authored separately; a generated document
+texture supplies no factual content. For a collage treatment, the earlier
+twelve components remain available where useful, but a presentation panel,
+side rule, generic pill or footer cannot stand in for the physical construction.
+
+Enable `collage_typography` when building the profile. The four additional
+font roles and their source-pixel guidance are documented in
+[brand-look-system.md](brand-look-system.md). Author only copy, factual data,
+timing, geometric relationships and palette/font **roles**. Set the actual
+master size for the type resolver. A small graphic's extent does not lower
+the master reading requirement. The active look supplies the exact fonts,
+stock, surface, edges, ink, line weights, easing, motion speed, overshoot
+and sound character. A preset does not choose a company colour. A conventional
+red pin, for example, becomes the appropriate brand accent or warning role.
+
+### One-plane graphics
+
+See [the graphic contracts and examples](collage-graphics.md) for complete source specifications and timing fields. For transparent graphics declare the intended carrier with `ground_role` (`base` or `paper`). Check contrast against the actual composite. Preserve the complete punched text unless a deliberate context crop was authorized; selected words and handles must always remain inside the plane.
+
+Use `kind: "component"` with the indicated `component` ID and the ordinary
+native plane placement. The eight new IDs form `COLLAGE_COMPONENTS`;
+`ALL_COMPONENTS` adds them to the original twelve. Motion inside each
+plane is evaluated separately from its camera and layer placement.
+A shot still needs all its semantic roles and atmosphere.
+
+| ID | Actual content and motion | Evidence to inspect and sound to map |
+|---|---|---|
+| `flash_word` | Supply one exact word and its one matching global word interval. A climax reserves three blank master frames before the spoken arrival; the paper remains and scale goes from 0.84 to 1 over 0.15 seconds. Only the validated one-word hard beat may use the dry exception. | Open all three blank frames, the arrival, the largest excursion and the final read. Keep the spoken consonant clear; a short physical impact belongs on the accent. |
+| `typewriter_selection` | Provide an increasing typing frame per grapheme, including spaces. Keep token positions fixed as the cursor advances. Supply contiguous zero-based word indices, increasing selection steps and a 2.2–2.6× punch with its actual interval. Grow the accent field with two handles. | Inspect the first and last selected words and both handles at maximum zoom. Distinct text states must not blend in one exposure. Click on visible typing and selection updates. |
+| `hand_drawn_callout` | Provide a path, points or an ellipse. Reveal by travelled stroke length in 0.32–0.42 seconds, with an optional head following the actual tangent. Keep the arrow tip or ellipse registered to the changing subject. | Check the leading tip, closure, contact and stroke contrast; run the scratch only during the visible drawing. |
+| `vertical_odometer` | Use an explicit list of values and one global update frame per row. A vertical mask attenuates the neighbouring rows; displayed states jump on ticks. The camera can still move smoothly. | Inspect alignment, the complete endpoint and its hold. Never fabricate missing data between two known dates. Click once on each shown step. |
+| `radar_tags` | Author ring geometry and individually timed tags with positions, sizes and copy. Rings propagate while staggered physical tags arrive; use a punched or engraved object with a visible attachment, never a generic app badge. | Check tag separation from each other and the relevant return. A sonar cue describes a return; a pop describes attachment. Separate them when they are separate actions. |
+| `speech_stamp_pop` | Choose `speech` with an anchored tail, or `stamp` with a definite approach, face and contact frame. Use the correct message and an actual receiving surface. | Confirm complete lettering and enough contrast through the grade. Place the speech pop on appearance or the stamp slam on actual contact. Do not invent a quotation. |
+| `ink_bleed` | Displace the real letter alpha with seeded noise, then let blur and displacement resolve into the exact dry lettering. This material reveal is not a default entrance fade. | Check the dry state against the clean mask and allow the full reading interval after it resolves. A restrained scratch should follow the visible ink travel. |
+| `graphic_metaphor` | Give every node and connection a meaning. Author shapes, actual positions, timing, labels and any movements. Draw linked paths to the live endpoints as the relationship changes. | Check that the final arrangement explains the line without invented arithmetic. Map drawing, meeting and release to their own cues; a node label alone is not an action. |
+
+### Layered scenes
+
+See [the scene recipe guide](collage-scene-recipes.md) for source requirements, individual parameters and native group export examples.
+
+Use a layer entry with `kind: "collage_scene"`, a unique `id`, the `recipe`
+ID and a `parameters` object. An optional `rig` supplies translation, rotation
+and uniform scale over global time. The compiler expands each recipe into
+independently drawable planes with IDs such as `crossing::subject`. Inspect
+the expanded IDs and projected corners with
+`compositor.collage_scenes.plane_inventory(renderer, shot_id, frame)`.
+Bind choreography, contact and ownership to the real child, not the group
+name. Local image inputs can preserve the underlying path or raster-sequence
+manifest, mask, fitting and pregrade declaration. Do not smuggle pregraded
+pixels through an unmarked intermediate.
+
+| Recipe | Plan and stage | Physical check |
+|---|---|---|
+| `four_plane_diorama` | Supply background, intermediate, hero and near occluder. The independent depth response is 0.45, 1, 1.8 and 2.3, plus the local foreground crossing. Give the crossing its complete 1.2–1.5 seconds. | The nearest blurred object exits the lens; depth movement does not expose empty edges. Map a soft whoosh to the speed peak. |
+| `text_behind_subject` | Supply the cutout subject, exact headline and optionally its registered background from the same split or sequence pair. Keep both sources at the same fit and place the title between them. | The subject has a real silhouette, the background does not duplicate it and the masked headline remains intelligible. Retain the time base of a moving pair. |
+| `wrapped_text_ribbon` | Use one cutout with rear arc, subject, front arc and sliding lettering. Set the band height on the subject through `band_y`; keep the visible text travel inside the curved band. | Inspect both crossings of the silhouette and both edges of the moving type. The rear arc must disappear behind the subject. A quiet paper slide may follow the band. |
+| `page_book_flip` | Supply ordered page images and a separate cover. Each leaf rotates in perspective about the binding; 3–4 frames per leaf are a visual flurry, not a reading interval. Give the cover its own settlement. | Inspect the binding at edge-on rotation, the correct facing side and final cover. Cue every flip and the cover contact. Hold a required date independently. |
+| `evidence_pinboard` | Supply three actual clippings, optional backing and a pin colour role. Rotate the pieces independently, draw thread between actual pin positions and rack focus to the decisive evidence. | Each line ends at its puncture. Inspect the readable state after focus settles; run the drawing scratch during each line. Do not infer a factual relationship from a decorative thread. |
+| `museum_polaroid_reveal` | Choose museum or instant-print framing. Supply a picture, caption and its real timed words. Match the picture at full extent, withdraw into its aperture, then reveal the caption on the plaque word by word. | The first picture matches the source; the opening is real; the plaque and the caption remain registered. Verify the withdrawal cue and readable final caption. |
+| `crumple_toss` | Supply four or five distinct sheet states and full-canvas back/front container images. Define the actual opening and landing boxes. The folded ball follows a descending arc through the opening into the hidden landing. | Inspect every fold and the instant the ball crosses the rim. The front lip masks it at landing. Crinkle on the shown states and land the impact on contact. |
+| `anchor_locked_montage` | Supply a fixed alpha hero and distinct background images with an accelerating cadence. Keep the camera and hero locked while backgrounds jolt and settle. No repeated image is a new independent source. | Track the same anchor through every background change; inspect the reticle and edge coverage. Use one shutter on each visible switch. Sub-beats do not raise the formula shot count. |
+
+### Tier A and Tier B parity
+
+The native renderer evaluates the same component code and compiled scene planes
+used to export Tier A. Use `documentary-native-plate/1` with `kind: "component"`
+for a component plane. Use `kind: "group"` for ungraded, transparent, multilayer
+output. A standalone group takes its master `size`, `layers` and optional camera,
+sample count and total frames. To isolate an actual shot, supply its `scene`,
+`shot_id` and an ordered contiguous `layer_ids` selection. A selection through a
+transition that depends on both whole scenes cannot be exported as an
+independent transparent group. Use `kind: "scene"` for those finished opaque
+pixels. Do not apply the shared grade, blur or held-frame clock twice.
+
+Review the source at its global start, contact, largest displacement, settlement
+and the relevant cut. A depth group containing an intentionally opaque
+background may cover every output pixel; transparent output is available
+only where actual coverage permits it. Compare native stored RGBA, not
+browser colour management or a resized screenshot. Use the existing film
+finish and the [three additional evidence gates](collage-gates.md) after
+composition. Component tests do not confer a film verdict.

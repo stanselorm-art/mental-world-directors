@@ -1,0 +1,3703 @@
+{
+  "brands": {
+    "northvale": {
+      "authored_specs": {
+        "flash_word": {
+          "climax": true,
+          "component": "flash_word",
+          "end_frame": 61,
+          "font_size": 68,
+          "id": "test-flash_word",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "text": "Again.",
+          "words": [
+            {
+              "end_frame": 22,
+              "start_frame": 6,
+              "text": "Again."
+            }
+          ]
+        },
+        "graphic_metaphor": {
+          "component": "graphic_metaphor",
+          "end_frame": 61,
+          "font_size": 22,
+          "id": "test-graphic_metaphor",
+          "kind": "component",
+          "links": [
+            {
+              "control": [
+                0.5,
+                0.16
+              ],
+              "end_frame": 24,
+              "from": "left",
+              "id": "connection",
+              "meaning": "A bridge between them",
+              "start_frame": 8,
+              "to": "right"
+            }
+          ],
+          "master_size": [
+            1280,
+            720
+          ],
+          "meaning": "Two groups connect across a gap",
+          "nodes": [
+            {
+              "id": "left",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "x": 0.2
+                },
+                {
+                  "frame": 20,
+                  "x": 0.29
+                }
+              ],
+              "label": "A",
+              "meaning": "One group",
+              "position": [
+                0.2,
+                0.46
+              ],
+              "shape": "circle",
+              "size": [
+                0.22,
+                0.31
+              ]
+            },
+            {
+              "color_role": "paper",
+              "id": "right",
+              "label": "B",
+              "meaning": "The other group",
+              "position": [
+                0.78,
+                0.54
+              ],
+              "role_change": {
+                "color_role": "primary_accent",
+                "frame": 26,
+                "reason": "Shared ownership"
+              },
+              "shape": "diamond",
+              "size": [
+                0.23,
+                0.32
+              ]
+            }
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0
+        },
+        "hand_drawn_callout": {
+          "component": "hand_drawn_callout",
+          "draw_end_frame": 14,
+          "draw_start_frame": 3,
+          "end_frame": 61,
+          "id": "test-hand_drawn_callout",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "path": "M1 4 Q16 0 21 8 C26 18 40 10 42 3",
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0
+        },
+        "ink_bleed": {
+          "component": "ink_bleed",
+          "end_frame": 61,
+          "font_size": 62,
+          "id": "test-ink_bleed",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "reveal_end_frame": 20,
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "text": "Still here."
+        },
+        "radar_tags": {
+          "component": "radar_tags",
+          "end_frame": 61,
+          "font_size": 22,
+          "id": "test-radar_tags",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "radar_center": [
+            0.3,
+            0.5
+          ],
+          "radar_radius": 0.32,
+          "rings": 4,
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "tags": [
+            {
+              "id": "north",
+              "position": [
+                0.54,
+                0.25
+              ],
+              "settle_frame": 8,
+              "size": [
+                174,
+                54
+              ],
+              "start_frame": 2,
+              "text": "NORTH"
+            },
+            {
+              "id": "lane",
+              "position": [
+                0.62,
+                0.5
+              ],
+              "settle_frame": 16,
+              "size": [
+                174,
+                54
+              ],
+              "start_frame": 10,
+              "text": "RIVER"
+            },
+            {
+              "id": "park",
+              "position": [
+                0.73,
+                0.75
+              ],
+              "settle_frame": 24,
+              "size": [
+                174,
+                54
+              ],
+              "start_frame": 18,
+              "text": "PARK"
+            }
+          ]
+        },
+        "speech_stamp_pop": {
+          "component": "speech_stamp_pop",
+          "contact_frame": 10,
+          "end_frame": 61,
+          "font_size": 58,
+          "ground_role": "paper",
+          "id": "test-speech_stamp_pop",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "text": "FILED",
+          "variant": "stamp"
+        },
+        "typewriter_selection": {
+          "component": "typewriter_selection",
+          "end_frame": 61,
+          "font_size": 25,
+          "id": "test-typewriter_selection",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "selection": {
+            "punch_end_frame": 34,
+            "punch_start_frame": 23,
+            "scale": 2.4,
+            "step_frames": [
+              26,
+              31
+            ],
+            "word_indices": [
+              2,
+              3
+            ]
+          },
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "text": "We kept our map.",
+          "typing_frames": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        "vertical_odometer": {
+          "component": "vertical_odometer",
+          "end_frame": 61,
+          "font_size": 73,
+          "id": "test-vertical_odometer",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "row_height": 130,
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "update_frames": [
+            2,
+            8,
+            17,
+            29,
+            39
+          ],
+          "values": [
+            "1990",
+            "1997",
+            "2002",
+            "2008",
+            "2012"
+          ]
+        }
+      },
+      "fps": 30,
+      "input_brand_kit_sha256": "67dcda5c25e5c296b43c4db7c2bc31484176b41181b3b088a6c15a5b97889f98",
+      "master_size": [
+        1280,
+        720
+      ],
+      "native_frames": [
+        {
+          "component": "flash_word",
+          "event_ids": [
+            "test-flash_word:flash_word:0"
+          ],
+          "evidence": {
+            "display_text": "",
+            "pop_scale": 0.84
+          },
+          "frame": 3,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "northvale/flash_word-003.png",
+          "png_sha256": "10c0f9062e8d89c5ca4aa302374cb2442354a1bf32dd9e79e79c3acbafb67964",
+          "rgba_sha256": "7931b6275b1e180e775fa1964606395fcd98d029adf49378446e6aa45e0fbf8e",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 68,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "flash_word",
+          "event_ids": [
+            "test-flash_word:flash_word:0"
+          ],
+          "evidence": {
+            "display_text": "Again.",
+            "pop_scale": 0.84
+          },
+          "frame": 6,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "northvale/flash_word-006.png",
+          "png_sha256": "20296426bdc14a735b16615ae16695c8f596fb5e03b5387768fcba42dbac86cf",
+          "rgba_sha256": "21565292e2472e43ee4e181709fc97087503b38f29a68d1a136b7689fc0ddd71",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 68,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "flash_word",
+          "event_ids": [
+            "test-flash_word:flash_word:0"
+          ],
+          "evidence": {
+            "display_text": "Again.",
+            "pop_scale": 0.9737856
+          },
+          "frame": 9,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "northvale/flash_word-009.png",
+          "png_sha256": "c76a5e9d00593a37b49594e2910979a4b031a7690dd9370d63dd66351b5f726e",
+          "rgba_sha256": "051c04aa029b9dfd4db5fb4f6bbaa5ac787c73d5da4bb3de9a23a2e913c07a95",
+          "sheet_box_xywh": [
+            0,
+            116,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 68,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "flash_word",
+          "event_ids": [
+            "test-flash_word:flash_word:0"
+          ],
+          "evidence": {
+            "display_text": "Again.",
+            "pop_scale": 1.0
+          },
+          "frame": 12,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "northvale/flash_word-012.png",
+          "png_sha256": "d83a1da0bbdeb80d9c9ebe5b7bdc7f9201150f3e4f1e43671a2edb6e92db4c08",
+          "rgba_sha256": "a6dc9179e060455a2890f012422804e084c3b023d4f5d43275226f53df85ee2b",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 68,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "typewriter_selection",
+          "event_ids": [
+            "test-typewriter_selection:typewriter_selection:0",
+            "test-typewriter_selection:typewriter_selection:1",
+            "test-typewriter_selection:typewriter_selection:2",
+            "test-typewriter_selection:typewriter_selection:3",
+            "test-typewriter_selection:typewriter_selection:4",
+            "test-typewriter_selection:typewriter_selection:5",
+            "test-typewriter_selection:typewriter_selection:6",
+            "test-typewriter_selection:typewriter_selection:7",
+            "test-typewriter_selection:typewriter_selection:8",
+            "test-typewriter_selection:typewriter_selection:9",
+            "test-typewriter_selection:typewriter_selection:10",
+            "test-typewriter_selection:typewriter_selection:11",
+            "test-typewriter_selection:typewriter_selection:12",
+            "test-typewriter_selection:typewriter_selection:13",
+            "test-typewriter_selection:typewriter_selection:14",
+            "test-typewriter_selection:typewriter_selection:15",
+            "test-typewriter_selection:typewriter_selection:17",
+            "test-typewriter_selection:typewriter_selection:16",
+            "test-typewriter_selection:typewriter_selection:18"
+          ],
+          "evidence": {
+            "allow_context_crop": false,
+            "cursor": [
+              133.0,
+              183.5,
+              216.5
+            ],
+            "cursor_visible": true,
+            "display_text": "We kept",
+            "punch_scale": 1.0,
+            "selection_handles": [],
+            "selection_word_indices": []
+          },
+          "frame": 8,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "northvale/typewriter_selection-008.png",
+          "png_sha256": "abed679956c69f4eb000c759db993c25f7e0b7779b4ded865a022ced48b83539",
+          "rgba_sha256": "35341f5c0c1f7f5363961b64beee1d62a06bce771f097d9be96f8e44db1743b0",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 25,
+            "font_sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+            "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "typewriter_mono",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              22.0,
+              34.0
+            ],
+            "usage": "archival"
+          }
+        },
+        {
+          "component": "typewriter_selection",
+          "event_ids": [
+            "test-typewriter_selection:typewriter_selection:0",
+            "test-typewriter_selection:typewriter_selection:1",
+            "test-typewriter_selection:typewriter_selection:2",
+            "test-typewriter_selection:typewriter_selection:3",
+            "test-typewriter_selection:typewriter_selection:4",
+            "test-typewriter_selection:typewriter_selection:5",
+            "test-typewriter_selection:typewriter_selection:6",
+            "test-typewriter_selection:typewriter_selection:7",
+            "test-typewriter_selection:typewriter_selection:8",
+            "test-typewriter_selection:typewriter_selection:9",
+            "test-typewriter_selection:typewriter_selection:10",
+            "test-typewriter_selection:typewriter_selection:11",
+            "test-typewriter_selection:typewriter_selection:12",
+            "test-typewriter_selection:typewriter_selection:13",
+            "test-typewriter_selection:typewriter_selection:14",
+            "test-typewriter_selection:typewriter_selection:15",
+            "test-typewriter_selection:typewriter_selection:17",
+            "test-typewriter_selection:typewriter_selection:16",
+            "test-typewriter_selection:typewriter_selection:18"
+          ],
+          "evidence": {
+            "allow_context_crop": false,
+            "cursor": [
+              268.0,
+              183.5,
+              216.5
+            ],
+            "cursor_visible": true,
+            "display_text": "We kept our map.",
+            "punch_scale": 1.0,
+            "selection_handles": [],
+            "selection_word_indices": []
+          },
+          "frame": 17,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "northvale/typewriter_selection-017.png",
+          "png_sha256": "90dbabacbe7959a2a24a7e5d6040583905e7d143f3c30fbf0c9ac39d029446bf",
+          "rgba_sha256": "b26e5ac5055e2853aa9d013fee919b265dd906fec5759aa857de824e75cab7bd",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 25,
+            "font_sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+            "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "typewriter_mono",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              22.0,
+              34.0
+            ],
+            "usage": "archival"
+          }
+        },
+        {
+          "component": "typewriter_selection",
+          "event_ids": [
+            "test-typewriter_selection:typewriter_selection:0",
+            "test-typewriter_selection:typewriter_selection:1",
+            "test-typewriter_selection:typewriter_selection:2",
+            "test-typewriter_selection:typewriter_selection:3",
+            "test-typewriter_selection:typewriter_selection:4",
+            "test-typewriter_selection:typewriter_selection:5",
+            "test-typewriter_selection:typewriter_selection:6",
+            "test-typewriter_selection:typewriter_selection:7",
+            "test-typewriter_selection:typewriter_selection:8",
+            "test-typewriter_selection:typewriter_selection:9",
+            "test-typewriter_selection:typewriter_selection:10",
+            "test-typewriter_selection:typewriter_selection:11",
+            "test-typewriter_selection:typewriter_selection:12",
+            "test-typewriter_selection:typewriter_selection:13",
+            "test-typewriter_selection:typewriter_selection:14",
+            "test-typewriter_selection:typewriter_selection:15",
+            "test-typewriter_selection:typewriter_selection:17",
+            "test-typewriter_selection:typewriter_selection:16",
+            "test-typewriter_selection:typewriter_selection:18"
+          ],
+          "evidence": {
+            "allow_context_crop": false,
+            "cursor": [
+              268.0,
+              183.5,
+              216.5
+            ],
+            "cursor_visible": false,
+            "display_text": "We kept our map.",
+            "punch_scale": 1.0114167182126057,
+            "selection_handles": [
+              {
+                "bar": [
+                  147.7517394363725,
+                  183.311624149492,
+                  147.7517394363725,
+                  216.688375850508
+                ],
+                "center": [
+                  147.7517394363725,
+                  179.2659572766416
+                ],
+                "radius": 4.045666872850423
+              },
+              {
+                "bar": [
+                  196.5020252542201,
+                  183.311624149492,
+                  196.5020252542201,
+                  216.688375850508
+                ],
+                "center": [
+                  196.5020252542201,
+                  220.7340427233584
+                ],
+                "radius": 4.045666872850423
+              }
+            ],
+            "selection_word_indices": [
+              2
+            ]
+          },
+          "frame": 26,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "northvale/typewriter_selection-026.png",
+          "png_sha256": "8c92548058236035e679bee4a719a7de3a339e7f1c4f433b67fce95b5d5c2bde",
+          "rgba_sha256": "ca4f3fcc6ffe34fcd3f79f46a5b314b39a6bc04673e9dce7f68533d098b791d2",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 25,
+            "font_sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+            "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "typewriter_mono",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              22.0,
+              34.0
+            ],
+            "usage": "archival"
+          }
+        },
+        {
+          "component": "typewriter_selection",
+          "event_ids": [
+            "test-typewriter_selection:typewriter_selection:0",
+            "test-typewriter_selection:typewriter_selection:1",
+            "test-typewriter_selection:typewriter_selection:2",
+            "test-typewriter_selection:typewriter_selection:3",
+            "test-typewriter_selection:typewriter_selection:4",
+            "test-typewriter_selection:typewriter_selection:5",
+            "test-typewriter_selection:typewriter_selection:6",
+            "test-typewriter_selection:typewriter_selection:7",
+            "test-typewriter_selection:typewriter_selection:8",
+            "test-typewriter_selection:typewriter_selection:9",
+            "test-typewriter_selection:typewriter_selection:10",
+            "test-typewriter_selection:typewriter_selection:11",
+            "test-typewriter_selection:typewriter_selection:12",
+            "test-typewriter_selection:typewriter_selection:13",
+            "test-typewriter_selection:typewriter_selection:14",
+            "test-typewriter_selection:typewriter_selection:15",
+            "test-typewriter_selection:typewriter_selection:17",
+            "test-typewriter_selection:typewriter_selection:16",
+            "test-typewriter_selection:typewriter_selection:18"
+          ],
+          "evidence": {
+            "allow_context_crop": false,
+            "cursor": [
+              268.0,
+              183.5,
+              216.5
+            ],
+            "cursor_visible": false,
+            "display_text": "We kept our map.",
+            "punch_scale": 2.4,
+            "selection_handles": [
+              {
+                "bar": [
+                  312.16,
+                  160.4,
+                  312.16,
+                  239.6
+                ],
+                "center": [
+                  312.16,
+                  150.8
+                ],
+                "radius": 9.6
+              },
+              {
+                "bar": [
+                  607.84,
+                  160.4,
+                  607.84,
+                  239.6
+                ],
+                "center": [
+                  607.84,
+                  249.2
+                ],
+                "radius": 9.6
+              }
+            ],
+            "selection_word_indices": [
+              2,
+              3
+            ]
+          },
+          "frame": 35,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "northvale/typewriter_selection-035.png",
+          "png_sha256": "5a4be1695ac2a40307ef41b3838e038d112246b2f75e9c1f1662f1ac979ff848",
+          "rgba_sha256": "63572ed3765417288d3b37b2f4b87ac829de1fce82d4974f1be5561f313150a4",
+          "sheet_box_xywh": [
+            720,
+            116,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 25,
+            "font_sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+            "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "typewriter_mono",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              22.0,
+              34.0
+            ],
+            "usage": "archival"
+          }
+        },
+        {
+          "component": "hand_drawn_callout",
+          "event_ids": [
+            "test-hand_drawn_callout:hand_drawn_callout:0"
+          ],
+          "evidence": {
+            "stroke_progress": 0.0
+          },
+          "frame": 3,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/hand_drawn_callout-003.png",
+          "png_sha256": "bf3219db5e430d9016aec5821f63f25ab257f35d60920b84cad5dff667671297",
+          "rgba_sha256": "87b70eb78776e7b61f70a6fdbd06bddbfb7e877812b593071945976f73a89269",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 41,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "hand_drawn_callout",
+          "event_ids": [
+            "test-hand_drawn_callout:hand_drawn_callout:0"
+          ],
+          "evidence": {
+            "stroke_progress": 0.3815614803769961
+          },
+          "frame": 9,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/hand_drawn_callout-009.png",
+          "png_sha256": "2a43f5b698afd72674fce6d2bc33e0d825621051d446121f3d967114e3127f30",
+          "rgba_sha256": "d605625efd02634172e33805e5421bba821aab7dbf82996b739721ae0df0c67f",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 41,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "hand_drawn_callout",
+          "event_ids": [
+            "test-hand_drawn_callout:hand_drawn_callout:0"
+          ],
+          "evidence": {
+            "stroke_progress": 1.0
+          },
+          "frame": 14,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/hand_drawn_callout-014.png",
+          "png_sha256": "1f0cbee07a0fabf1208155fbf7a423ec341bb5a53e91451d7475e038b2d66c55",
+          "rgba_sha256": "395a2d6e91ee0101d80db69864523d1d2014abc1374f22f06db690e80079f98c",
+          "sheet_box_xywh": [
+            0,
+            568,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 41,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "vertical_odometer",
+          "event_ids": [
+            "test-vertical_odometer:vertical_odometer:0",
+            "test-vertical_odometer:vertical_odometer:1",
+            "test-vertical_odometer:vertical_odometer:2",
+            "test-vertical_odometer:vertical_odometer:3",
+            "test-vertical_odometer:vertical_odometer:4"
+          ],
+          "evidence": {
+            "display_text": "1997",
+            "mask_stops": [
+              [
+                0,
+                0
+              ],
+              [
+                0.22,
+                1
+              ],
+              [
+                0.78,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "selected_row": 1
+          },
+          "frame": 16,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/vertical_odometer-016.png",
+          "png_sha256": "0b47a67127edf67845531d3b61ee15d107fe22c759abbb6f5a40a1f09a381065",
+          "rgba_sha256": "45ac96ffac36782d25b831a97b9b742b21d98d44b80fb9dd62c9a3b744e3994b",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 73,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              96.0,
+              116.0
+            ],
+            "usage": "date_year"
+          }
+        },
+        {
+          "component": "vertical_odometer",
+          "event_ids": [
+            "test-vertical_odometer:vertical_odometer:0",
+            "test-vertical_odometer:vertical_odometer:1",
+            "test-vertical_odometer:vertical_odometer:2",
+            "test-vertical_odometer:vertical_odometer:3",
+            "test-vertical_odometer:vertical_odometer:4"
+          ],
+          "evidence": {
+            "display_text": "2002",
+            "mask_stops": [
+              [
+                0,
+                0
+              ],
+              [
+                0.22,
+                1
+              ],
+              [
+                0.78,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "selected_row": 2
+          },
+          "frame": 17,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/vertical_odometer-017.png",
+          "png_sha256": "55dd4dc0d88da2a98317c13871c8a706255fbd024ac27a68daed440c5a43e3eb",
+          "rgba_sha256": "efcfad4b083cd7c368c5582125a15f6f1ecb2deaac0bd77f411ff7d1806fef37",
+          "sheet_box_xywh": [
+            720,
+            568,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 73,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              96.0,
+              116.0
+            ],
+            "usage": "date_year"
+          }
+        },
+        {
+          "component": "vertical_odometer",
+          "event_ids": [
+            "test-vertical_odometer:vertical_odometer:0",
+            "test-vertical_odometer:vertical_odometer:1",
+            "test-vertical_odometer:vertical_odometer:2",
+            "test-vertical_odometer:vertical_odometer:3",
+            "test-vertical_odometer:vertical_odometer:4"
+          ],
+          "evidence": {
+            "display_text": "2002",
+            "mask_stops": [
+              [
+                0,
+                0
+              ],
+              [
+                0.22,
+                1
+              ],
+              [
+                0.78,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "selected_row": 2
+          },
+          "frame": 18,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/vertical_odometer-018.png",
+          "png_sha256": "55dd4dc0d88da2a98317c13871c8a706255fbd024ac27a68daed440c5a43e3eb",
+          "rgba_sha256": "efcfad4b083cd7c368c5582125a15f6f1ecb2deaac0bd77f411ff7d1806fef37",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 73,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              96.0,
+              116.0
+            ],
+            "usage": "date_year"
+          }
+        },
+        {
+          "component": "radar_tags",
+          "event_ids": [
+            "test-radar_tags:radar_tags:0",
+            "test-radar_tags:radar_tags:1",
+            "test-radar_tags:radar_tags:2"
+          ],
+          "evidence": {
+            "radar_radii": [
+              30.576130089900094,
+              61.930995911930495,
+              100.27160973029973,
+              132.138008176139
+            ],
+            "tags": [
+              {
+                "arrival_progress": 0.0,
+                "box": [
+                  345.3,
+                  94.6,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "north",
+                "text": "NORTH"
+              }
+            ]
+          },
+          "frame": 2,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/radar_tags-002.png",
+          "png_sha256": "97f0502e22ebf9749977ba3d17cd5bc7c8744dd342b0948e668fa71a0e01a645",
+          "rgba_sha256": "598c3eb4476a9b92676e6b4e48860bec3d1b178be850a64f99bb6c3406f51023",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+            "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        },
+        {
+          "component": "radar_tags",
+          "event_ids": [
+            "test-radar_tags:radar_tags:0",
+            "test-radar_tags:radar_tags:1",
+            "test-radar_tags:radar_tags:2"
+          ],
+          "evidence": {
+            "radar_radii": [
+              33.76,
+              64.0,
+              90.72,
+              128.0
+            ],
+            "tags": [
+              {
+                "arrival_progress": 1.0,
+                "box": [
+                  301.8,
+                  73.0,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "north",
+                "text": "NORTH"
+              },
+              {
+                "arrival_progress": 0.0,
+                "box": [
+                  402.9,
+                  194.6,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "lane",
+                "text": "RIVER"
+              }
+            ]
+          },
+          "frame": 10,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/radar_tags-010.png",
+          "png_sha256": "f8da61300b867b2b06aa9b1bd22d97e846cdde43170e2e7be13d8cbcbe55913c",
+          "rgba_sha256": "4361357a8df52436f165f548f2dbaabd3d4fb37d19cd95f37f081e330e694382",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+            "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        },
+        {
+          "component": "radar_tags",
+          "event_ids": [
+            "test-radar_tags:radar_tags:0",
+            "test-radar_tags:radar_tags:1",
+            "test-radar_tags:radar_tags:2"
+          ],
+          "evidence": {
+            "radar_radii": [
+              33.42386991009991,
+              61.930995911930495,
+              91.72839026970028,
+              132.138008176139
+            ],
+            "tags": [
+              {
+                "arrival_progress": 1.0,
+                "box": [
+                  301.8,
+                  73.0,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "north",
+                "text": "NORTH"
+              },
+              {
+                "arrival_progress": 1.0,
+                "box": [
+                  359.4,
+                  173.0,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "lane",
+                "text": "RIVER"
+              },
+              {
+                "arrival_progress": 1.0,
+                "box": [
+                  438.6,
+                  273.0,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "park",
+                "text": "PARK"
+              }
+            ]
+          },
+          "frame": 28,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/radar_tags-028.png",
+          "png_sha256": "263c93fc5ce7b25679c9c15ddaf6978806ca796be2ee22b296af213a4d1018a4",
+          "rgba_sha256": "dd4d5e660a5bf4982a1f6e86fab0b36cab44582ebfa4a98fbc74c290d40c5a76",
+          "sheet_box_xywh": [
+            0,
+            1020,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+            "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        },
+        {
+          "component": "speech_stamp_pop",
+          "event_ids": [
+            "test-speech_stamp_pop:speech_stamp_pop:0"
+          ],
+          "evidence": {
+            "display_text": "FILED",
+            "label_contrast_ratio": 9.417339791611768,
+            "pop_scale": 1.5,
+            "stamp_casing": true
+          },
+          "frame": 0,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "northvale/speech_stamp_pop-000.png",
+          "png_sha256": "31a6bee5a12bac2469082db454f7a45868f898745ef97fff7124768a40db28be",
+          "rgba_sha256": "78b4478c3255fef2bf3b01cda8d030b72fa18573bad59c39a0d29d08ae51a612",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 58,
+            "font_sha256": "53550669f93c07de6221e051905462f862066459eb50148268b5628104a58a30",
+            "license_sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "condensed_impact_caps",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              68.0,
+              84.0
+            ],
+            "usage": "stamp"
+          }
+        },
+        {
+          "component": "speech_stamp_pop",
+          "event_ids": [
+            "test-speech_stamp_pop:speech_stamp_pop:0"
+          ],
+          "evidence": {
+            "display_text": "FILED",
+            "label_contrast_ratio": 9.417339791611768,
+            "pop_scale": 1.0,
+            "stamp_casing": true
+          },
+          "frame": 10,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "northvale/speech_stamp_pop-010.png",
+          "png_sha256": "91073c53aeac6ea1b17d8ef8610fdc8e21188f2b19f76e6d02e5e931d03b15ed",
+          "rgba_sha256": "15a9d9cea7cd608ef1643351387686d2f419999d3589ea68878ebf49d891d6e9",
+          "sheet_box_xywh": [
+            720,
+            1020,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 58,
+            "font_sha256": "53550669f93c07de6221e051905462f862066459eb50148268b5628104a58a30",
+            "license_sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "condensed_impact_caps",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              68.0,
+              84.0
+            ],
+            "usage": "stamp"
+          }
+        },
+        {
+          "component": "ink_bleed",
+          "event_ids": [
+            "test-ink_bleed:ink_bleed:0"
+          ],
+          "evidence": {
+            "absorption_progress": 0.005120000000000001,
+            "actual_glyph_alpha_sha256": "25986c5f252ae2355cd1249507c93150db3fc077ee83c7d98dd1e54e365be100",
+            "blur_px": 5.9692799999999995,
+            "displacement_px": 44.7696,
+            "display_text": "Still here.",
+            "final_glyph_alpha_sha256": "e014d711f33d51f279aa0eb092dfff1dc446506f89dd5803f73bbee6cef5f80d"
+          },
+          "frame": 5,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/ink_bleed-005.png",
+          "png_sha256": "8f022420e7b226ea38049fc28328fd45c87693261ef8f9826acbeab758179b5e",
+          "rgba_sha256": "f80cfe8e1e70ad71cd6de78ec8b0a4d5eab649f0f26f5dd65a283dad126af144",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 62,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "ink_bleed",
+          "event_ids": [
+            "test-ink_bleed:ink_bleed:0"
+          ],
+          "evidence": {
+            "absorption_progress": 0.40035405198262436,
+            "actual_glyph_alpha_sha256": "787c68d72394573f1c08597d2d767b27cd4bedd386709252a93a798073d08add",
+            "blur_px": 3.597875688104254,
+            "displacement_px": 26.984067660781907,
+            "display_text": "Still here.",
+            "final_glyph_alpha_sha256": "e014d711f33d51f279aa0eb092dfff1dc446506f89dd5803f73bbee6cef5f80d"
+          },
+          "frame": 11,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/ink_bleed-011.png",
+          "png_sha256": "5ab4ce478da9b69757558aac9d31b401f29ea55514cf17292ba5541c6d72df4f",
+          "rgba_sha256": "7483b8243712b60e3760b31ce06b5813d5f1ce304046a79febc2d776dba78614",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 62,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "ink_bleed",
+          "event_ids": [
+            "test-ink_bleed:ink_bleed:0"
+          ],
+          "evidence": {
+            "absorption_progress": 0.984375,
+            "actual_glyph_alpha_sha256": "a3d1af1cd4558dec283eedf2b550f9d61aba247ccb58b62bd5b6a3ed54406c83",
+            "blur_px": 0.09375,
+            "displacement_px": 0.703125,
+            "display_text": "Still here.",
+            "final_glyph_alpha_sha256": "e014d711f33d51f279aa0eb092dfff1dc446506f89dd5803f73bbee6cef5f80d"
+          },
+          "frame": 16,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/ink_bleed-016.png",
+          "png_sha256": "59c02d7f346342265b5d2a2604e960b712061de7bb86bb90be51a5361dbc3b38",
+          "rgba_sha256": "b4af2a3f9f0d27f78e687257d81097190cb3dd73f6a40fcb6a1abc023d1b48f3",
+          "sheet_box_xywh": [
+            0,
+            1472,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 62,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "ink_bleed",
+          "event_ids": [
+            "test-ink_bleed:ink_bleed:0"
+          ],
+          "evidence": {
+            "absorption_progress": 1.0,
+            "actual_glyph_alpha_sha256": "e014d711f33d51f279aa0eb092dfff1dc446506f89dd5803f73bbee6cef5f80d",
+            "blur_px": 0.0,
+            "displacement_px": 0.0,
+            "display_text": "Still here.",
+            "final_glyph_alpha_sha256": "e014d711f33d51f279aa0eb092dfff1dc446506f89dd5803f73bbee6cef5f80d"
+          },
+          "frame": 20,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/ink_bleed-020.png",
+          "png_sha256": "7c659502a0078421cc1d8e25509af3b18911ecd3ff45c2614a2f68898f44ec11",
+          "rgba_sha256": "58e2912e0dbd9586785c35499ace9efdb45afdb9f318008bb47fba448f3b1ff0",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 62,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "graphic_metaphor",
+          "event_ids": [
+            "test-graphic_metaphor:graphic_metaphor:0",
+            "test-graphic_metaphor:graphic_metaphor:1",
+            "test-graphic_metaphor:graphic_metaphor:2"
+          ],
+          "evidence": {},
+          "frame": 5,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/graphic_metaphor-005.png",
+          "png_sha256": "4c15e9dc31e25adc15c5e0dc8eeff446f347e1a3bc0e4412599f4991f40b74be",
+          "rgba_sha256": "47ae61185abd43963b268594ec648a3d57b9aeba7619a42d7aec5eb4627d0223",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+            "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        },
+        {
+          "component": "graphic_metaphor",
+          "event_ids": [
+            "test-graphic_metaphor:graphic_metaphor:0",
+            "test-graphic_metaphor:graphic_metaphor:1",
+            "test-graphic_metaphor:graphic_metaphor:2"
+          ],
+          "evidence": {},
+          "frame": 17,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/graphic_metaphor-017.png",
+          "png_sha256": "b5877407d3602796ba512121018923c61004a4e016eb98c3bdc52a85f0e190d2",
+          "rgba_sha256": "2ae7c341a7334721093f2a53f27f232dbad30ea871a67164b9052901853d4681",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+            "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        },
+        {
+          "component": "graphic_metaphor",
+          "event_ids": [
+            "test-graphic_metaphor:graphic_metaphor:0",
+            "test-graphic_metaphor:graphic_metaphor:1",
+            "test-graphic_metaphor:graphic_metaphor:2"
+          ],
+          "evidence": {},
+          "frame": 30,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "northvale/graphic_metaphor-030.png",
+          "png_sha256": "2f392ec0212d749a903eb30642eafe49888927191951709c5405a64b7adce568",
+          "rgba_sha256": "a2de1b6ebb40408699fb4ba9e5e1145261c7d5a71f348ba3bcc964703576d5c0",
+          "sheet_box_xywh": [
+            720,
+            1472,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "bf1b8130069b44b9148eeece35e5423bedac49777ba746615b826b8276574a7b",
+            "license_sha256": "1e6ccc54aa0b0aa4188cda121174f17cf1c28bac9734749bbe1128bb6dd89a97",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        }
+      ],
+      "profile_sha256": "cce1bb8dd64b076864365bc578c05e81bc6ad854e19e840b91f54353e98dfc9a",
+      "seed": 17,
+      "sheet": {
+        "bytes": 429357,
+        "dimensions": [
+          1440,
+          1872
+        ],
+        "file": "graphics-northvale.jpg",
+        "sha256": "2e665e21ab8a853294b757379b2f550d5effe66b25094a34559e4a73d12013fb"
+      }
+    },
+    "voltcrate": {
+      "authored_specs": {
+        "flash_word": {
+          "climax": true,
+          "component": "flash_word",
+          "end_frame": 61,
+          "font_size": 68,
+          "id": "test-flash_word",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "text": "Again.",
+          "words": [
+            {
+              "end_frame": 22,
+              "start_frame": 6,
+              "text": "Again."
+            }
+          ]
+        },
+        "graphic_metaphor": {
+          "component": "graphic_metaphor",
+          "end_frame": 61,
+          "font_size": 22,
+          "id": "test-graphic_metaphor",
+          "kind": "component",
+          "links": [
+            {
+              "control": [
+                0.5,
+                0.16
+              ],
+              "end_frame": 24,
+              "from": "left",
+              "id": "connection",
+              "meaning": "A bridge between them",
+              "start_frame": 8,
+              "to": "right"
+            }
+          ],
+          "master_size": [
+            1280,
+            720
+          ],
+          "meaning": "Two groups connect across a gap",
+          "nodes": [
+            {
+              "id": "left",
+              "keyframes": [
+                {
+                  "frame": 0,
+                  "x": 0.2
+                },
+                {
+                  "frame": 20,
+                  "x": 0.29
+                }
+              ],
+              "label": "A",
+              "meaning": "One group",
+              "position": [
+                0.2,
+                0.46
+              ],
+              "shape": "circle",
+              "size": [
+                0.22,
+                0.31
+              ]
+            },
+            {
+              "color_role": "paper",
+              "id": "right",
+              "label": "B",
+              "meaning": "The other group",
+              "position": [
+                0.78,
+                0.54
+              ],
+              "role_change": {
+                "color_role": "primary_accent",
+                "frame": 26,
+                "reason": "Shared ownership"
+              },
+              "shape": "diamond",
+              "size": [
+                0.23,
+                0.32
+              ]
+            }
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0
+        },
+        "hand_drawn_callout": {
+          "component": "hand_drawn_callout",
+          "draw_end_frame": 14,
+          "draw_start_frame": 3,
+          "end_frame": 61,
+          "id": "test-hand_drawn_callout",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "path": "M1 4 Q16 0 21 8 C26 18 40 10 42 3",
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0
+        },
+        "ink_bleed": {
+          "component": "ink_bleed",
+          "end_frame": 61,
+          "font_size": 62,
+          "id": "test-ink_bleed",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "reveal_end_frame": 20,
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "text": "Still here."
+        },
+        "radar_tags": {
+          "component": "radar_tags",
+          "end_frame": 61,
+          "font_size": 22,
+          "id": "test-radar_tags",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "radar_center": [
+            0.3,
+            0.5
+          ],
+          "radar_radius": 0.32,
+          "rings": 4,
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "tags": [
+            {
+              "id": "north",
+              "position": [
+                0.54,
+                0.25
+              ],
+              "settle_frame": 8,
+              "size": [
+                174,
+                54
+              ],
+              "start_frame": 2,
+              "text": "NORTH"
+            },
+            {
+              "id": "lane",
+              "position": [
+                0.62,
+                0.5
+              ],
+              "settle_frame": 16,
+              "size": [
+                174,
+                54
+              ],
+              "start_frame": 10,
+              "text": "RIVER"
+            },
+            {
+              "id": "park",
+              "position": [
+                0.73,
+                0.75
+              ],
+              "settle_frame": 24,
+              "size": [
+                174,
+                54
+              ],
+              "start_frame": 18,
+              "text": "PARK"
+            }
+          ]
+        },
+        "speech_stamp_pop": {
+          "component": "speech_stamp_pop",
+          "contact_frame": 10,
+          "end_frame": 61,
+          "font_size": 58,
+          "ground_role": "paper",
+          "id": "test-speech_stamp_pop",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "text": "FILED",
+          "variant": "stamp"
+        },
+        "typewriter_selection": {
+          "component": "typewriter_selection",
+          "end_frame": 61,
+          "font_size": 25,
+          "id": "test-typewriter_selection",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "selection": {
+            "punch_end_frame": 34,
+            "punch_start_frame": 23,
+            "scale": 2.4,
+            "step_frames": [
+              26,
+              31
+            ],
+            "word_indices": [
+              2,
+              3
+            ]
+          },
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "text": "We kept our map.",
+          "typing_frames": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15,
+            16,
+            17
+          ]
+        },
+        "vertical_odometer": {
+          "component": "vertical_odometer",
+          "end_frame": 61,
+          "font_size": 73,
+          "id": "test-vertical_odometer",
+          "kind": "component",
+          "master_size": [
+            1280,
+            720
+          ],
+          "row_height": 130,
+          "size": [
+            720,
+            400
+          ],
+          "start_frame": 0,
+          "update_frames": [
+            2,
+            8,
+            17,
+            29,
+            39
+          ],
+          "values": [
+            "1990",
+            "1997",
+            "2002",
+            "2008",
+            "2012"
+          ]
+        }
+      },
+      "fps": 30,
+      "input_brand_kit_sha256": "451f4895d3195a6326f9d035fa4fbf141ef9a09ff735e13aeec5eb8a71656589",
+      "master_size": [
+        1280,
+        720
+      ],
+      "native_frames": [
+        {
+          "component": "flash_word",
+          "event_ids": [
+            "test-flash_word:flash_word:0"
+          ],
+          "evidence": {
+            "display_text": "",
+            "pop_scale": 0.84
+          },
+          "frame": 3,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "voltcrate/flash_word-003.png",
+          "png_sha256": "4a89a4615c4d0ebc50bbc856355f322a5517e03b25979bdd78a11dd36d1a1a8e",
+          "rgba_sha256": "b396669e6abbbe3fcba3c542f400cb4640fb950ee66a220eaba34e792f91c63f",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 68,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "flash_word",
+          "event_ids": [
+            "test-flash_word:flash_word:0"
+          ],
+          "evidence": {
+            "display_text": "Again.",
+            "pop_scale": 0.84
+          },
+          "frame": 6,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "voltcrate/flash_word-006.png",
+          "png_sha256": "a00b230acdd86b6a1ad50a9731270fc188e1182e83cfb10dba8e58af08ab14ad",
+          "rgba_sha256": "45d9d3b1a87a5050564f27234aae7dfded969125b58c565672d2630d77633b42",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 68,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "flash_word",
+          "event_ids": [
+            "test-flash_word:flash_word:0"
+          ],
+          "evidence": {
+            "display_text": "Again.",
+            "pop_scale": 0.9973027191962103
+          },
+          "frame": 9,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "voltcrate/flash_word-009.png",
+          "png_sha256": "0ce8060a3afe9074e7dfdd2a8740147b743283e43713cdfc0e875e47549a8f54",
+          "rgba_sha256": "a6f4a495336f256563d7c09631167b7f01816eabfeea0204c1132606fa99eb1f",
+          "sheet_box_xywh": [
+            0,
+            116,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 68,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "flash_word",
+          "event_ids": [
+            "test-flash_word:flash_word:0"
+          ],
+          "evidence": {
+            "display_text": "Again.",
+            "pop_scale": 1.0
+          },
+          "frame": 12,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "voltcrate/flash_word-012.png",
+          "png_sha256": "fd930a4edb38543f7bcebf1a39d21e146153d0722bf77cf385a590eed160586b",
+          "rgba_sha256": "e1b926de3d2fd45169b75bc7ba90edfce461415add51220b7ba5f3d6ad3f3ba1",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 68,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "typewriter_selection",
+          "event_ids": [
+            "test-typewriter_selection:typewriter_selection:0",
+            "test-typewriter_selection:typewriter_selection:1",
+            "test-typewriter_selection:typewriter_selection:2",
+            "test-typewriter_selection:typewriter_selection:3",
+            "test-typewriter_selection:typewriter_selection:4",
+            "test-typewriter_selection:typewriter_selection:5",
+            "test-typewriter_selection:typewriter_selection:6",
+            "test-typewriter_selection:typewriter_selection:7",
+            "test-typewriter_selection:typewriter_selection:8",
+            "test-typewriter_selection:typewriter_selection:9",
+            "test-typewriter_selection:typewriter_selection:10",
+            "test-typewriter_selection:typewriter_selection:11",
+            "test-typewriter_selection:typewriter_selection:12",
+            "test-typewriter_selection:typewriter_selection:13",
+            "test-typewriter_selection:typewriter_selection:14",
+            "test-typewriter_selection:typewriter_selection:15",
+            "test-typewriter_selection:typewriter_selection:16",
+            "test-typewriter_selection:typewriter_selection:17",
+            "test-typewriter_selection:typewriter_selection:18"
+          ],
+          "evidence": {
+            "allow_context_crop": false,
+            "cursor": [
+              129.0,
+              183.5,
+              216.5
+            ],
+            "cursor_visible": true,
+            "display_text": "We kept",
+            "punch_scale": 1.0,
+            "selection_handles": [],
+            "selection_word_indices": []
+          },
+          "frame": 8,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "voltcrate/typewriter_selection-008.png",
+          "png_sha256": "c877636dabbb42022fdb86545fc19e90671cfe52606d9606c55faed2781f3cb0",
+          "rgba_sha256": "0b80c3a503055e470097145ecaf8a43ad71bd5b67dd4b0f0ae7303e0381b18e2",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 25,
+            "font_sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+            "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "typewriter_mono",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              22.0,
+              34.0
+            ],
+            "usage": "archival"
+          }
+        },
+        {
+          "component": "typewriter_selection",
+          "event_ids": [
+            "test-typewriter_selection:typewriter_selection:0",
+            "test-typewriter_selection:typewriter_selection:1",
+            "test-typewriter_selection:typewriter_selection:2",
+            "test-typewriter_selection:typewriter_selection:3",
+            "test-typewriter_selection:typewriter_selection:4",
+            "test-typewriter_selection:typewriter_selection:5",
+            "test-typewriter_selection:typewriter_selection:6",
+            "test-typewriter_selection:typewriter_selection:7",
+            "test-typewriter_selection:typewriter_selection:8",
+            "test-typewriter_selection:typewriter_selection:9",
+            "test-typewriter_selection:typewriter_selection:10",
+            "test-typewriter_selection:typewriter_selection:11",
+            "test-typewriter_selection:typewriter_selection:12",
+            "test-typewriter_selection:typewriter_selection:13",
+            "test-typewriter_selection:typewriter_selection:14",
+            "test-typewriter_selection:typewriter_selection:15",
+            "test-typewriter_selection:typewriter_selection:16",
+            "test-typewriter_selection:typewriter_selection:17",
+            "test-typewriter_selection:typewriter_selection:18"
+          ],
+          "evidence": {
+            "allow_context_crop": false,
+            "cursor": [
+              264.0,
+              183.5,
+              216.5
+            ],
+            "cursor_visible": true,
+            "display_text": "We kept our map.",
+            "punch_scale": 1.0,
+            "selection_handles": [],
+            "selection_word_indices": []
+          },
+          "frame": 17,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "voltcrate/typewriter_selection-017.png",
+          "png_sha256": "b0249b3806c133cce271204bdc4a511aaa02342033b0bfd97932d732379caddb",
+          "rgba_sha256": "3840a9228a82ff739d2d5a536a4048f0dcf0fd111d984975ec6f0070b4b0a578",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 25,
+            "font_sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+            "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "typewriter_mono",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              22.0,
+              34.0
+            ],
+            "usage": "archival"
+          }
+        },
+        {
+          "component": "typewriter_selection",
+          "event_ids": [
+            "test-typewriter_selection:typewriter_selection:0",
+            "test-typewriter_selection:typewriter_selection:1",
+            "test-typewriter_selection:typewriter_selection:2",
+            "test-typewriter_selection:typewriter_selection:3",
+            "test-typewriter_selection:typewriter_selection:4",
+            "test-typewriter_selection:typewriter_selection:5",
+            "test-typewriter_selection:typewriter_selection:6",
+            "test-typewriter_selection:typewriter_selection:7",
+            "test-typewriter_selection:typewriter_selection:8",
+            "test-typewriter_selection:typewriter_selection:9",
+            "test-typewriter_selection:typewriter_selection:10",
+            "test-typewriter_selection:typewriter_selection:11",
+            "test-typewriter_selection:typewriter_selection:12",
+            "test-typewriter_selection:typewriter_selection:13",
+            "test-typewriter_selection:typewriter_selection:14",
+            "test-typewriter_selection:typewriter_selection:15",
+            "test-typewriter_selection:typewriter_selection:16",
+            "test-typewriter_selection:typewriter_selection:17",
+            "test-typewriter_selection:typewriter_selection:18"
+          ],
+          "evidence": {
+            "allow_context_crop": false,
+            "cursor": [
+              264.0,
+              183.5,
+              216.5
+            ],
+            "cursor_visible": false,
+            "display_text": "We kept our map.",
+            "punch_scale": 2.019462795128853,
+            "selection_handles": [
+              {
+                "bar": [
+                  258.25768423494696,
+                  166.6788638803739,
+                  258.25768423494696,
+                  233.3211361196261
+                ],
+                "center": [
+                  258.25768423494696,
+                  146.4842359290854
+                ],
+                "radius": 20.194627951288528
+              },
+              {
+                "bar": [
+                  365.28921237677616,
+                  166.6788638803739,
+                  365.28921237677616,
+                  233.3211361196261
+                ],
+                "center": [
+                  365.28921237677616,
+                  253.5157640709146
+                ],
+                "radius": 20.194627951288528
+              }
+            ],
+            "selection_word_indices": [
+              2
+            ]
+          },
+          "frame": 26,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "voltcrate/typewriter_selection-026.png",
+          "png_sha256": "6213a8fd28642fc3003424edaa32bcd8b5c3868f737548218001db3c0160f4e4",
+          "rgba_sha256": "4257a0c226c11a7aff659ccd608c3d225332e3943b694a4153bfed729cfdf73d",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 25,
+            "font_sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+            "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "typewriter_mono",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              22.0,
+              34.0
+            ],
+            "usage": "archival"
+          }
+        },
+        {
+          "component": "typewriter_selection",
+          "event_ids": [
+            "test-typewriter_selection:typewriter_selection:0",
+            "test-typewriter_selection:typewriter_selection:1",
+            "test-typewriter_selection:typewriter_selection:2",
+            "test-typewriter_selection:typewriter_selection:3",
+            "test-typewriter_selection:typewriter_selection:4",
+            "test-typewriter_selection:typewriter_selection:5",
+            "test-typewriter_selection:typewriter_selection:6",
+            "test-typewriter_selection:typewriter_selection:7",
+            "test-typewriter_selection:typewriter_selection:8",
+            "test-typewriter_selection:typewriter_selection:9",
+            "test-typewriter_selection:typewriter_selection:10",
+            "test-typewriter_selection:typewriter_selection:11",
+            "test-typewriter_selection:typewriter_selection:12",
+            "test-typewriter_selection:typewriter_selection:13",
+            "test-typewriter_selection:typewriter_selection:14",
+            "test-typewriter_selection:typewriter_selection:15",
+            "test-typewriter_selection:typewriter_selection:16",
+            "test-typewriter_selection:typewriter_selection:17",
+            "test-typewriter_selection:typewriter_selection:18"
+          ],
+          "evidence": {
+            "allow_context_crop": false,
+            "cursor": [
+              264.0,
+              183.5,
+              216.5
+            ],
+            "cursor_visible": false,
+            "display_text": "We kept our map.",
+            "punch_scale": 2.4,
+            "selection_handles": [
+              {
+                "bar": [
+                  302.4,
+                  160.4,
+                  302.4,
+                  239.6
+                ],
+                "center": [
+                  302.4,
+                  136.4
+                ],
+                "radius": 24.0
+              },
+              {
+                "bar": [
+                  609.6,
+                  160.4,
+                  609.6,
+                  239.6
+                ],
+                "center": [
+                  609.6,
+                  263.6
+                ],
+                "radius": 24.0
+              }
+            ],
+            "selection_word_indices": [
+              2,
+              3
+            ]
+          },
+          "frame": 35,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "voltcrate/typewriter_selection-035.png",
+          "png_sha256": "72b69aa364d051b408f27f75c3e59af0ebd0bf65568a30fce9b7ee4c2045b39a",
+          "rgba_sha256": "0a78bc225ebebab83cd0b1e3c7cadca630569883985321de3c1a20b901b82bd2",
+          "sheet_box_xywh": [
+            720,
+            116,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 25,
+            "font_sha256": "f98ada968dc3b6b2c08d3f5caaf266977df0bfe0929372b93df5a06cf2ace450",
+            "license_sha256": "2bada5ea45c3c63b7f1ea1f88ce9672c9e4f0c42b2c3b7378949084fe55a3066",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "typewriter_mono",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              22.0,
+              34.0
+            ],
+            "usage": "archival"
+          }
+        },
+        {
+          "component": "hand_drawn_callout",
+          "event_ids": [
+            "test-hand_drawn_callout:hand_drawn_callout:0"
+          ],
+          "evidence": {
+            "stroke_progress": 0.0
+          },
+          "frame": 3,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/hand_drawn_callout-003.png",
+          "png_sha256": "bf3219db5e430d9016aec5821f63f25ab257f35d60920b84cad5dff667671297",
+          "rgba_sha256": "87b70eb78776e7b61f70a6fdbd06bddbfb7e877812b593071945976f73a89269",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 41,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "hand_drawn_callout",
+          "event_ids": [
+            "test-hand_drawn_callout:hand_drawn_callout:0"
+          ],
+          "evidence": {
+            "stroke_progress": 0.9513874602203587
+          },
+          "frame": 9,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/hand_drawn_callout-009.png",
+          "png_sha256": "3e094d970a4b54c5e22b67a9441f20583bddaeafe4010797990c65e30f70bbc7",
+          "rgba_sha256": "7cb7ed000b0890865b554d6b432e591d4b02c3fefffb033d4eca5a9bcf6cad11",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 41,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "hand_drawn_callout",
+          "event_ids": [
+            "test-hand_drawn_callout:hand_drawn_callout:0"
+          ],
+          "evidence": {
+            "stroke_progress": 1.0
+          },
+          "frame": 14,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/hand_drawn_callout-014.png",
+          "png_sha256": "bd649d43e0f652b0945cfa02068924aa533eeb51bf2aa00ff14db0ae35359642",
+          "rgba_sha256": "36afea90711e5bc40e1b8c496e4efa8be13dd5901eb81c089e48f1a5164e0520",
+          "sheet_box_xywh": [
+            0,
+            568,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 41,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "vertical_odometer",
+          "event_ids": [
+            "test-vertical_odometer:vertical_odometer:0",
+            "test-vertical_odometer:vertical_odometer:1",
+            "test-vertical_odometer:vertical_odometer:2",
+            "test-vertical_odometer:vertical_odometer:3",
+            "test-vertical_odometer:vertical_odometer:4"
+          ],
+          "evidence": {
+            "display_text": "1997",
+            "mask_stops": [
+              [
+                0,
+                0
+              ],
+              [
+                0.22,
+                1
+              ],
+              [
+                0.78,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "selected_row": 1
+          },
+          "frame": 16,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/vertical_odometer-016.png",
+          "png_sha256": "f7c915d0e1a5de1173c4ae05df9adb142c1c339e053fb76293a8b2388d16cc26",
+          "rgba_sha256": "6b6f50dafaab79cf249f4083f7d0096b19a60f56a8403528be7dd914b8f05923",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 73,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              96.0,
+              116.0
+            ],
+            "usage": "date_year"
+          }
+        },
+        {
+          "component": "vertical_odometer",
+          "event_ids": [
+            "test-vertical_odometer:vertical_odometer:0",
+            "test-vertical_odometer:vertical_odometer:1",
+            "test-vertical_odometer:vertical_odometer:2",
+            "test-vertical_odometer:vertical_odometer:3",
+            "test-vertical_odometer:vertical_odometer:4"
+          ],
+          "evidence": {
+            "display_text": "2002",
+            "mask_stops": [
+              [
+                0,
+                0
+              ],
+              [
+                0.22,
+                1
+              ],
+              [
+                0.78,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "selected_row": 2
+          },
+          "frame": 17,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/vertical_odometer-017.png",
+          "png_sha256": "5c64e2a832b04acb926aed3e21838a2cb2947adca138196dc6793dd54b3780fa",
+          "rgba_sha256": "fea3e093afcb53f6f1ea739b5a601085739af159ca5513beb6af91ea13f7039a",
+          "sheet_box_xywh": [
+            720,
+            568,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 73,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              96.0,
+              116.0
+            ],
+            "usage": "date_year"
+          }
+        },
+        {
+          "component": "vertical_odometer",
+          "event_ids": [
+            "test-vertical_odometer:vertical_odometer:0",
+            "test-vertical_odometer:vertical_odometer:1",
+            "test-vertical_odometer:vertical_odometer:2",
+            "test-vertical_odometer:vertical_odometer:3",
+            "test-vertical_odometer:vertical_odometer:4"
+          ],
+          "evidence": {
+            "display_text": "2002",
+            "mask_stops": [
+              [
+                0,
+                0
+              ],
+              [
+                0.22,
+                1
+              ],
+              [
+                0.78,
+                1
+              ],
+              [
+                1,
+                0
+              ]
+            ],
+            "selected_row": 2
+          },
+          "frame": 18,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/vertical_odometer-018.png",
+          "png_sha256": "5c64e2a832b04acb926aed3e21838a2cb2947adca138196dc6793dd54b3780fa",
+          "rgba_sha256": "fea3e093afcb53f6f1ea739b5a601085739af159ca5513beb6af91ea13f7039a",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 73,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              96.0,
+              116.0
+            ],
+            "usage": "date_year"
+          }
+        },
+        {
+          "component": "radar_tags",
+          "event_ids": [
+            "test-radar_tags:radar_tags:0",
+            "test-radar_tags:radar_tags:1",
+            "test-radar_tags:radar_tags:2"
+          ],
+          "evidence": {
+            "radar_radii": [
+              32.77153321834878,
+              60.836244957026935,
+              93.68540034495368,
+              134.32751008594613
+            ],
+            "tags": [
+              {
+                "arrival_progress": 0.0,
+                "box": [
+                  345.3,
+                  94.6,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "north",
+                "text": "NORTH"
+              }
+            ]
+          },
+          "frame": 2,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/radar_tags-002.png",
+          "png_sha256": "8b2be576639d35c8e21617b7b4fab59e87c6ef1e3b188355092ebac9c7a49944",
+          "rgba_sha256": "da3e9df89b2e4dcbe92c4ac8b11d4389aa3e2ecb837fd25d14291ecec5eaa3a3",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        },
+        {
+          "component": "radar_tags",
+          "event_ids": [
+            "test-radar_tags:radar_tags:0",
+            "test-radar_tags:radar_tags:1",
+            "test-radar_tags:radar_tags:2"
+          ],
+          "evidence": {
+            "radar_radii": [
+              33.3482382198894,
+              66.26261238609662,
+              91.95528534033178,
+              123.47477522780676
+            ],
+            "tags": [
+              {
+                "arrival_progress": 1.0,
+                "box": [
+                  301.8,
+                  73.0,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "north",
+                "text": "NORTH"
+              },
+              {
+                "arrival_progress": 0.0,
+                "box": [
+                  402.9,
+                  194.6,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "lane",
+                "text": "RIVER"
+              }
+            ]
+          },
+          "frame": 10,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/radar_tags-010.png",
+          "png_sha256": "e2900894f361853d630c86d190b5ecfa1a07a3aaae814b04fb127e8539f57fc9",
+          "rgba_sha256": "4323504697cd709f23544fb0e3fad72608a8c927d717f624248943de04a5615f",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        },
+        {
+          "component": "radar_tags",
+          "event_ids": [
+            "test-radar_tags:radar_tags:0",
+            "test-radar_tags:radar_tags:1",
+            "test-radar_tags:radar_tags:2"
+          ],
+          "evidence": {
+            "radar_radii": [
+              33.75571272845729,
+              64.24554278757931,
+              90.73286181462814,
+              127.50891442484136
+            ],
+            "tags": [
+              {
+                "arrival_progress": 1.0,
+                "box": [
+                  301.8,
+                  73.0,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "north",
+                "text": "NORTH"
+              },
+              {
+                "arrival_progress": 1.0,
+                "box": [
+                  359.4,
+                  173.0,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "lane",
+                "text": "RIVER"
+              },
+              {
+                "arrival_progress": 1.0,
+                "box": [
+                  438.6,
+                  273.0,
+                  174,
+                  54
+                ],
+                "construction": "notched material label with punched hole and ink outline",
+                "id": "park",
+                "text": "PARK"
+              }
+            ]
+          },
+          "frame": 28,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/radar_tags-028.png",
+          "png_sha256": "593d322885b907d5536c2e4e238405389561d96d87571c0be9af9421721c3a13",
+          "rgba_sha256": "28dd1e558b15628eecbccc2ddf725a79f0b1aca1ec5281fb7924a786f1c8a9d6",
+          "sheet_box_xywh": [
+            0,
+            1020,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        },
+        {
+          "component": "speech_stamp_pop",
+          "event_ids": [
+            "test-speech_stamp_pop:speech_stamp_pop:0"
+          ],
+          "evidence": {
+            "display_text": "FILED",
+            "label_contrast_ratio": 15.576005944901858,
+            "pop_scale": 1.5,
+            "stamp_casing": true
+          },
+          "frame": 0,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "voltcrate/speech_stamp_pop-000.png",
+          "png_sha256": "93b28c61f73fb629cc5c45ac5b6eef9384e9580d2af74042b41075cc90da9a16",
+          "rgba_sha256": "0717d6e05ca1630e4098408cc47b157257f5cdb60682405a8aacdd8f113bc667",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 58,
+            "font_sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "condensed_impact_caps",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              68.0,
+              84.0
+            ],
+            "usage": "stamp"
+          }
+        },
+        {
+          "component": "speech_stamp_pop",
+          "event_ids": [
+            "test-speech_stamp_pop:speech_stamp_pop:0"
+          ],
+          "evidence": {
+            "display_text": "FILED",
+            "label_contrast_ratio": 15.576005944901858,
+            "pop_scale": 1.0,
+            "stamp_casing": true
+          },
+          "frame": 10,
+          "ground_role": "paper",
+          "mode": "RGBA",
+          "native_png": "voltcrate/speech_stamp_pop-010.png",
+          "png_sha256": "8d0b108c18bc8e6274d74501080fce7e24924312fb46dfa1944ef2d81c683689",
+          "rgba_sha256": "17dcc9ca29b56d82faae2ea5de8ebec2c9f494ad179c9f7e824e0a1a758ca500",
+          "sheet_box_xywh": [
+            720,
+            1020,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 58,
+            "font_sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "condensed_impact_caps",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              68.0,
+              84.0
+            ],
+            "usage": "stamp"
+          }
+        },
+        {
+          "component": "ink_bleed",
+          "event_ids": [
+            "test-ink_bleed:ink_bleed:0"
+          ],
+          "evidence": {
+            "absorption_progress": 0.6936035485248286,
+            "actual_glyph_alpha_sha256": "e5b233d22731e7589405b2839e82d2f40d2d0f87bc8b3d14112b147d08083708",
+            "blur_px": 1.8383787088510282,
+            "displacement_px": 13.787840316382711,
+            "display_text": "Still here.",
+            "final_glyph_alpha_sha256": "e014d711f33d51f279aa0eb092dfff1dc446506f89dd5803f73bbee6cef5f80d"
+          },
+          "frame": 5,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/ink_bleed-005.png",
+          "png_sha256": "459e64cd2bf00dc3e4d1423d5edcbc7bd0fcbbe357e757c2a91282f112942486",
+          "rgba_sha256": "f36c72ae0fa5484e20f9453043b080155401006f9dd3fd261157fdae37f0bc21",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 62,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "ink_bleed",
+          "event_ids": [
+            "test-ink_bleed:ink_bleed:0"
+          ],
+          "evidence": {
+            "absorption_progress": 0.9530629405122911,
+            "actual_glyph_alpha_sha256": "1ad985048c36af3ef36a05192b789acd7ffabf2252fdd2b54bf4f76d0f93ff06",
+            "blur_px": 0.28162235692625326,
+            "displacement_px": 2.1121676769468993,
+            "display_text": "Still here.",
+            "final_glyph_alpha_sha256": "e014d711f33d51f279aa0eb092dfff1dc446506f89dd5803f73bbee6cef5f80d"
+          },
+          "frame": 11,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/ink_bleed-011.png",
+          "png_sha256": "18b9eb1c44b1edb00a29e44ccf523322535bd96a5b3b6904b8e1566b555deb0e",
+          "rgba_sha256": "5d04d7ae870b483671e959bea818567109722b95e94e1af16704b099de5e6696",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 62,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "ink_bleed",
+          "event_ids": [
+            "test-ink_bleed:ink_bleed:0"
+          ],
+          "evidence": {
+            "absorption_progress": 0.9968196621209037,
+            "actual_glyph_alpha_sha256": "f8a68bf75d066ae95f72761a5ec0b464c1a61022fc684c70e7f352ea599b3504",
+            "blur_px": 0.019082027274577973,
+            "displacement_px": 0.1431152045593348,
+            "display_text": "Still here.",
+            "final_glyph_alpha_sha256": "e014d711f33d51f279aa0eb092dfff1dc446506f89dd5803f73bbee6cef5f80d"
+          },
+          "frame": 16,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/ink_bleed-016.png",
+          "png_sha256": "582fa9ad8200809225b3c6793b24de21b07924b0e4ac9fc9e45896325ad73516",
+          "rgba_sha256": "62e763350b4a8fae03bb65ce01c00f7542fcf3085d656cc7b817c3bd3c9aa2f8",
+          "sheet_box_xywh": [
+            0,
+            1472,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 62,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "ink_bleed",
+          "event_ids": [
+            "test-ink_bleed:ink_bleed:0"
+          ],
+          "evidence": {
+            "absorption_progress": 1.0,
+            "actual_glyph_alpha_sha256": "e014d711f33d51f279aa0eb092dfff1dc446506f89dd5803f73bbee6cef5f80d",
+            "blur_px": 0.0,
+            "displacement_px": 0.0,
+            "display_text": "Still here.",
+            "final_glyph_alpha_sha256": "e014d711f33d51f279aa0eb092dfff1dc446506f89dd5803f73bbee6cef5f80d"
+          },
+          "frame": 20,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/ink_bleed-020.png",
+          "png_sha256": "4775317a449006e531759c114e1ce7ea4ac731c670b67cb769156a108f453a77",
+          "rgba_sha256": "e70cd1d608b39fcbf5fd1d19c9d6fc3d89daaf256fe1fe6ec469892387ffd3b5",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 62,
+            "font_sha256": "de18fe26337e03241952dca46398d5b66f3c5738d080bfd284f66e67b926f597",
+            "license_sha256": "f32df582a2aab128c07b2f7e36e7b928dc5f6bd82657b905c04f91459f9e5cf9",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "editorial_serif_italic",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              36.0,
+              46.0
+            ],
+            "usage": "flash_callout"
+          }
+        },
+        {
+          "component": "graphic_metaphor",
+          "event_ids": [
+            "test-graphic_metaphor:graphic_metaphor:0",
+            "test-graphic_metaphor:graphic_metaphor:1",
+            "test-graphic_metaphor:graphic_metaphor:2"
+          ],
+          "evidence": {},
+          "frame": 5,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/graphic_metaphor-005.png",
+          "png_sha256": "dbb1f5a30568cf8c7b7c0267778505fcdb6ac0006313ab68a35b6505bf4a444d",
+          "rgba_sha256": "15ec29cccbe5f238d2683c38f6fcbe421943ae9e04150004fead9db8f33edb73",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        },
+        {
+          "component": "graphic_metaphor",
+          "event_ids": [
+            "test-graphic_metaphor:graphic_metaphor:0",
+            "test-graphic_metaphor:graphic_metaphor:1",
+            "test-graphic_metaphor:graphic_metaphor:2"
+          ],
+          "evidence": {},
+          "frame": 17,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/graphic_metaphor-017.png",
+          "png_sha256": "a41d090e9124d64740c210103a4575d0d7cf771b614df495b0b801b2328a17be",
+          "rgba_sha256": "f48fcf6e4e30a934d31d0258c7e49a23ab7e77f961e0c458de01227f14ad9ee3",
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        },
+        {
+          "component": "graphic_metaphor",
+          "event_ids": [
+            "test-graphic_metaphor:graphic_metaphor:0",
+            "test-graphic_metaphor:graphic_metaphor:1",
+            "test-graphic_metaphor:graphic_metaphor:2"
+          ],
+          "evidence": {},
+          "frame": 30,
+          "ground_role": "base",
+          "mode": "RGBA",
+          "native_png": "voltcrate/graphic_metaphor-030.png",
+          "png_sha256": "4b24eadb23fc112505df46842b2118407e70250464144b8c5d09baae0db8751d",
+          "rgba_sha256": "e1c49bdf83fee3aedebbe624a13712331703cb14bbee05dfc85046a5d5d0250b",
+          "sheet_box_xywh": [
+            720,
+            1472,
+            720,
+            400
+          ],
+          "size": [
+            720,
+            400
+          ],
+          "typography": {
+            "chosen_font_size": 22,
+            "font_sha256": "a859a438018739aee16c306586d91a453c208ee500c827d9e9aa063155c8a6e8",
+            "license_sha256": "3ea7a58a137eb83acee9e6064d34ef88f6b8297a03f93f578c00358c49d66c54",
+            "master_size": [
+              1280,
+              720
+            ],
+            "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+            "reference_short_edge": 720,
+            "role": "headline_sans",
+            "scale": 1.0,
+            "scope": "Actual bundled face and profile settings; range/case are guidance, never silent copy rewriting or a readability verdict",
+            "size_guidance_px": [
+              26.0,
+              44.0
+            ],
+            "usage": "headline"
+          }
+        }
+      ],
+      "profile_sha256": "d93904ed3e8bd4b77a91f2ac4354720650abd91053567b6e0819867e859004ee",
+      "seed": 17,
+      "sheet": {
+        "bytes": 533093,
+        "dimensions": [
+          1440,
+          1872
+        ],
+        "file": "graphics-voltcrate.jpg",
+        "sha256": "e7ce1a5ea6060b8be9ea44a7e0e320e7b2cd95fc4aa22b58e31d8517d149897d"
+      }
+    }
+  },
+  "created_utc": "2026-12-10T08:30:56.676718+00:00",
+  "legacy_before_sha256": "fcc3f50cc0b1ace18a4bad11a875a632ba7288047095cff250f98b7212cf26dd",
+  "legacy_matches": [
+    {
+      "before_and_after_raw_rgba_sha256": "3af21e94a6dd0fde1c33b0cf24276ad8ea11a2dc0df261836eae463ea33aecbd",
+      "component": "document_callout",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "3af21e94a6dd0fde1c33b0cf24276ad8ea11a2dc0df261836eae463ea33aecbd",
+      "component": "document_callout",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "3af21e94a6dd0fde1c33b0cf24276ad8ea11a2dc0df261836eae463ea33aecbd",
+      "component": "document_callout",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "da21e87c95ad60c30cbc6115974ab3a77580c4daad5922b5f3e99ef6b2059d68",
+      "component": "newspaper_headline",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "da21e87c95ad60c30cbc6115974ab3a77580c4daad5922b5f3e99ef6b2059d68",
+      "component": "newspaper_headline",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "da21e87c95ad60c30cbc6115974ab3a77580c4daad5922b5f3e99ef6b2059d68",
+      "component": "newspaper_headline",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "7ca5522b885afc30aa5255f504446cdc446998c4807b15224806ac446051fa77",
+      "component": "quote_card",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "7ca5522b885afc30aa5255f504446cdc446998c4807b15224806ac446051fa77",
+      "component": "quote_card",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "7ca5522b885afc30aa5255f504446cdc446998c4807b15224806ac446051fa77",
+      "component": "quote_card",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "1da5f8142ee268f2e3c17540141365577fb480c02a8ca62e6e40501e2637c837",
+      "component": "map_route",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "2185d45505f7a3356ce4d62b79f3219932a5a2b1a5f0173fec15a1bb0e3b395c",
+      "component": "map_route",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "3863be0272ca12a28f23119e9ee01214ce896f400278de5b7fa74e1d55ab3af3",
+      "component": "map_route",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "f35c1bfd0751623fbdb1bdf84e448b863b1e8128befcae5b6b31bf68c123ff65",
+      "component": "counter",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "b4cd1a3ebcd9c2b4d82472678542d8ed34a0280c758d3d79bdc6254ac5e9ed22",
+      "component": "counter",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "32fce85220a0758f8094704ed2a05eb27cc34cbdd49cc03472a9528af00b3eaa",
+      "component": "counter",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "456994ae67593b8eeb9822e61a04b573526040798e2645a63168d0482921124e",
+      "component": "timeline_bar",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "e54a33abc5e0aed9d53b2ee8dcfec1830010055e176907e620db229bb5e5b7c3",
+      "component": "timeline_bar",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "4f19c655ed704ca0a0f152963f16a9ef10ee4a716a7933be7e7a94b827431bd6",
+      "component": "timeline_bar",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "afbdc0b4403e877cc8b879c21cf387229d5a924dc26d44a189a6c0471fe325a7",
+      "component": "comparison_split",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "afbdc0b4403e877cc8b879c21cf387229d5a924dc26d44a189a6c0471fe325a7",
+      "component": "comparison_split",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "afbdc0b4403e877cc8b879c21cf387229d5a924dc26d44a189a6c0471fe325a7",
+      "component": "comparison_split",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "9a2f2fec63eccecb2b9d894ee9f31b601b2da62358f0072b1ec220b4de597a7f",
+      "component": "lower_third",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "9a2f2fec63eccecb2b9d894ee9f31b601b2da62358f0072b1ec220b4de597a7f",
+      "component": "lower_third",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "9a2f2fec63eccecb2b9d894ee9f31b601b2da62358f0072b1ec220b4de597a7f",
+      "component": "lower_third",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "a0131153e4796076ae7e21fe37592432c72ed60738814f8d116e8ad760b7cb64",
+      "component": "data_chart",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "3bc426929a3e530c2d7948a6324827df23bdaef35123a82199268104b92cc78b",
+      "component": "data_chart",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "1e3b3c1718a7cd1923827e43025e2ecff05704774b4b3e984513970947a9d99b",
+      "component": "data_chart",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "a4c3b2c5932d6425d89da15aaccab9563ebca6a8b1f2355e3c219eedb5cb820d",
+      "component": "chapter_card",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "7a7c7b7828c578f21050b05a60957407bb9b52b098acb98cb2cc8453355e72b3",
+      "component": "chapter_card",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "e599f1181b331baa98c27fe5e3beb913c4e2fcc4b1a193033d7e93d6795edc58",
+      "component": "chapter_card",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "6becd9d64a9e05ae44425addfc8f587a19b132fc038c9ca057a437faf0d35cb8",
+      "component": "title_sting",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "d52a7eb56daa34d5d8557b52bfb504da7769eeb4b1baab800788a1b241223bf9",
+      "component": "title_sting",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "8e0343fab42b25425825393352c3eeab6bc427f75efb1944cfab2dda2c14a9e5",
+      "component": "title_sting",
+      "equal": true,
+      "frame": 60
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "8764c0323ae88138eec6e8011fede7db7a4e58022a71a1f4713af1e5644af06f",
+      "component": "end_card",
+      "equal": true,
+      "frame": 0
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "3a1bde33334699c5f6abd689065c8dc97577ce444e6fd3dad33275ff11e14699",
+      "component": "end_card",
+      "equal": true,
+      "frame": 17
+    },
+    {
+      "before_and_after_raw_rgba_sha256": "d5be47caa0807bdbddd3db0b9632002392eb89299755493d86590584b30067fd",
+      "component": "end_card",
+      "equal": true,
+      "frame": 60
+    }
+  ],
+  "proof_script_sha256": "d1012b3af6c55744b29207d04be0b0c7da323b9f75deef7771e330eee85b5af5",
+  "schema": "documentary-collage-graphics-proof/1",
+  "scope": "Actual component source rasters, not a film, finished composite, final role coverage, audio or viewing approval. JPEG is a labelled navigation rendering, at native 720x400 plane dimensions; the native source SHA records below refer to the original RGBA PNGs and decoded bytes. Paper/base composites use actual intended carrier roles.",
+  "source_sha256": {
+    "skills/direct-mental-world-motion/scripts/compositor/collage_graphics.py": "ef18f14a42dc8f1d9903120d730f1180a11588fc66a399e954f1b8704d0b85b9",
+    "skills/direct-mental-world-motion/scripts/compositor/collage_typography.py": "59bff044981596f3f96f8ee7735f0d62bd4170d8d41c34e85aba17013be05104",
+    "skills/direct-mental-world-motion/scripts/compositor/components.py": "2652f4acc858d20ab2858b83c5af0e05d58e6cbecea57206ef9572e8988e1d42",
+    "skills/direct-mental-world-motion/scripts/compositor/easing.py": "c2599197e0a4f5b4459df434943c24050ec32f35656c7f0e752d885e17e35d61",
+    "skills/direct-mental-world-motion/scripts/compositor/profile_skin.py": "11a0518ca5a267cb75e68d1702fc680229ac1caff23bf6694eb7df7899c8f015",
+    "skills/direct-mental-world-motion/scripts/compositor/textures.py": "62148ac202d4f6d95cc0184768457707b97e852a11f8d4250ea61a85e15fb403",
+    "skills/direct-mental-world-motion/scripts/compositor/typography.py": "442d3cdcebfb3abb16f02d8fe9772224efffb302d7e5471c38c5c172b3965e8e",
+    "skills/direct-mental-world-motion/scripts/look_profile.py": "f778679084a104c1babb5fff9627aaf1e04cb7df2e2f749238c01f28faa6d7f9",
+    "skills/direct-mental-world-motion/scripts/render_brand_board.py": "386a05b60e2bd38cb3a1e600c578d3d294667e3dc4d46c12467e9aca33c32ab6",
+    "skills/direct-mental-world-motion/tests/test_collage_graphics.py": "aa736408f12e6c2b32e9c6f9a651cfa3ccc0c3cfde29702f52ccfbd5b6d94068",
+    "skills/direct-mental-world-motion/tests/test_profile_render.py": "c2627fd1995e9de97cee0a7682760a8b0bfb59d220e9e6e4c2e6e87fa52505b1"
+  },
+  "source_unchanged": true
+}

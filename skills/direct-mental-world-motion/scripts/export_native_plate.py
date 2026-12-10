@@ -2,6 +2,8 @@
 """Export exact profile-driven native RGBA graphics for local Tier A scenes.
 
 PNG sources are rendered with the actual compositor component/type functions.
+Opt-in kind=group evaluates separate planes on a transparent shared shutter;
+master finishing and cadence stay deferred until the complete composition.
 Opt-in kind=scene exports the finished opaque full composition through that
 same native renderer; its manifest forbids applying another master finish.
 The generated local HTML viewer seeks the supplied global frame through a
@@ -14,6 +16,8 @@ Shared full-film finishing is deliberately applied after composition, once.
 # skills/documentary-collage-motion/references/02-colors-and-looks.md and
 # skills/documentary-collage-motion/references/03-transitions-catalog.md and
 # skills/documentary-collage-motion/references/04-cutout-and-rotoscoping.md and
+# skills/documentary-collage-motion/references/05-typography-and-modules.md and
+# skills/documentary-collage-motion/references/08-creative-remix-engine.md and
 # skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md and
 # skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
 # Final whole-raster hold sequencing also adapts scripts/style_grade.py;
@@ -35,7 +39,7 @@ import PIL
 from PIL import Image
 
 from compositor.cli import atomic_frame,atomic_json,digest,frame_name
-from compositor.components import render_component
+from compositor.components import render_component, COLLAGE_COMPONENTS
 from compositor.profile_skin import profile_evidence,profile_from,skin_component,skin_type
 from compositor.typography import plane_size,render_type
 from compositor.physical_motion import MOTION_FIELDS
@@ -50,10 +54,33 @@ def validate_spec(value):
         raise ValueError(f"Plate schema must be {SCHEMA}")
     allowed={"schema","look_profile","kind","spec","fps","start_frame","end_frame","seed","canvas_size"}
     if set(value)-allowed: raise ValueError("Unknown plate fields: "+", ".join(sorted(set(value)-allowed)))
-    if value.get("kind") not in {"component","text","image","shape","texture","scene"} or not isinstance(value.get("spec"),dict):
-        raise ValueError("Plate kind must be component/text/image/shape/texture/scene with a native spec object")
+    if value.get("kind") not in {"component","text","image","shape","texture","scene","group"} or not isinstance(value.get("spec"),dict):
+        raise ValueError("Plate kind must be component/text/image/shape/texture/group/scene with a native spec object")
     if not isinstance(value.get("look_profile"),str) or not value["look_profile"] or "://" in value["look_profile"]:
         raise ValueError("Plate requires a local look_profile.json path")
+    group = value["kind"] == "group"
+    if group:
+        spec = value["spec"]
+        if "canvas_size" in value:
+            raise ValueError("A group uses its actual native size, not a resized canvas")
+        if "scene" in spec:
+            if set(spec) != {"scene", "shot_id", "layer_ids"} or not isinstance(spec["scene"], dict):
+                raise ValueError("An in-scene group needs scene, shot_id and explicit layer_ids")
+            ids = spec["layer_ids"]
+            if (not isinstance(ids, list) or len(ids) < 2 or any(not isinstance(i, str) or not i for i in ids)
+                    or len(set(ids)) != len(ids)):
+                raise ValueError("Group layer_ids must select at least two distinct expanded planes")
+            if not isinstance(spec["shot_id"], str) or not spec["shot_id"]:
+                raise ValueError("In-scene groups require an actual shot_id")
+            return validate_spec({**value, "kind": "scene", "spec": spec["scene"]})
+        if set(spec)-{"size", "layers", "camera", "subframes", "total_frames"} or not isinstance(spec.get("layers"), list):
+            raise ValueError("An isolated group needs size, layers and optional camera, subframes and total_frames")
+        if not spec["layers"] or any(not isinstance(row, dict) for row in spec["layers"]):
+            raise ValueError("Native group layers must be nonempty native layer objects")
+        if not isinstance(spec.get("camera", {}), dict):
+            raise ValueError("Group camera must be an object")
+        if type(spec.get("subframes", 3)) is not int or not 3 <= spec.get("subframes", 3) <= 5:
+            raise ValueError("Group subframes must be an integer from 3 to 5")
     scene_group=value["kind"]=="scene"
     if scene_group:
         specification=value["spec"]
@@ -79,6 +106,8 @@ def validate_spec(value):
     if type(start)is not int or type(end)is not int or not 0<=start<end:
         raise ValueError("Export needs a positive global half-open frame range")
     if end-start>60*fps: raise ValueError("Export at most 60 seconds of picture per plate pass")
+    if group and (type(value["spec"].get("total_frames", end)) is not int or value["spec"].get("total_frames", end) < end):
+        raise ValueError("Group total_frames must include its exported half-open interval")
     if type(value.get("seed",0))is not int: raise ValueError("Plate seed must be an integer")
     if scene_group:
         if Fraction(str(value["spec"].get("fps")))!=fps:
@@ -91,7 +120,8 @@ def validate_spec(value):
 
 
 def uses_native_motion(value):
-    return value["kind"]!="scene" and ("canvas_size" in value or value["kind"] not in {"component","text"} or any(key in value["spec"] for key in MOTION_FIELDS))
+    return value["kind"] not in {"scene", "group"} and ("canvas_size" in value
+        or (value["kind"] == "component" and value["spec"].get("component", value["spec"].get("type")) in COLLAGE_COMPONENTS) or value["kind"] not in {"component","text"} or any(key in value["spec"] for key in MOTION_FIELDS))
 
 
 def native_scene_group(value,profile):
@@ -120,6 +150,99 @@ def render_scene_plate_frame(renderer,frame):
         "finishing_scope":"Already finished exactly once through the native compositor; no second grade, grain, motion or blur",
         "clock_scope":"Actual global delivery clock, including the shared delivered-raster snapshot hook"}
     return image
+
+
+def native_group_scene(value, profile):
+    """Use the same editable planes as a real native shot, never a flat layer.
+
+    A scene-backed group references explicit already-expanded plane IDs. The
+    standalone form is a neutral, single-shot timeline starting at global 0.
+    Original scene handles and era changes require the scene-backed form.
+    """
+    fps, size = validate_spec(value)
+    if value["kind"] != "group":
+        raise ValueError("A transparent native group needs kind group")
+    spec = value["spec"]
+    if "scene" in spec:
+        return {**deepcopy(spec["scene"]), "look_profile": profile}
+    # Invisible helpers satisfy the existing semantic schema, just as for
+    # isolated motion plates. They never join the selected group or paint.
+    layers = deepcopy(spec["layers"])
+    if any(str(row.get("id", "")).startswith("__group_empty__") for row in layers):
+        raise ValueError("Reserved helper ID in group")
+    helpers = [{"id": "__group_empty__"+role, "role": role, "kind": "shape",
+                "size": [1, 1], "opacity": 0, "fill": [0, 0, 0, 0]}
+               for role in ("background", "midground", "foreground", "atmosphere")]
+    total = spec.get("total_frames", value["end_frame"])
+    return {"schema": "mental-world-compositor/1", "width": size[0], "height": size[1],
+            "fps": str(fps), "total_frames": total, "seed": value.get("seed", 0),
+            "look_profile": profile, "motion_blur": {"subframes": spec.get("subframes", 3), "shutter": .5},
+            "shots": [{"id": "group-shot", "start_frame": 0, "end_frame": total,
+                       "camera": deepcopy(spec.get("camera", {})), "layers": [*layers, *helpers]}],
+            "transitions": []}
+
+
+def _native_group_renderer(value, profile):
+    from compositor.renderer import Renderer
+    renderer = Renderer(native_group_scene(value, profile), profile["_runtime"]["root"])
+    spec = value["spec"]
+    sid = spec.get("shot_id", "group-shot")
+    shot = next((row for row in renderer.scene["shots"] if row["id"] == sid), None)
+    if (shot is None or value["start_frame"] < shot["start_frame"] or value["end_frame"] > shot["end_frame"]):
+        raise ValueError("The native group interval must lie within its actual source shot")
+    if any(t["start_frame"] < value["end_frame"] and t["end_frame"] > value["start_frame"]
+           for t in renderer.scene.get("transitions", [])):
+        raise ValueError("Group export isolates ordinary shot planes; use kind scene for transition handles")
+    actual = sorted(shot["layers"], key=lambda layer: -float(layer.get("z", 0)))
+    names = set(spec.get("layer_ids", [row["id"] for row in actual
+                                     if not row["id"].startswith("__group_empty__")]))
+    selected = [layer for layer in actual if layer["id"] in names]
+    if len(selected) < 2 or len(selected) != len(names):
+        raise ValueError("Select at least two real expanded planes from the named shot")
+    if any(layer.get("blend_mode", "normal") != "normal" for layer in selected):
+        raise ValueError("A transparent native group cannot preserve blends against an unknown external background")
+    first, last = actual.index(selected[0]), actual.index(selected[-1])
+    if any(layer["id"] not in names and (layer.get("opacity", 1) or layer.get("keyframes"))
+           for layer in actual[first:last+1]):
+        raise ValueError("An isolated group cannot flatten around an intervening visible plane")
+    renderer.plate_group = (shot, selected)
+    return renderer
+
+
+def render_group_plate_frame(renderer, frame):
+    """Integrate associated RGBA over the identical guarded master exposure."""
+    from compositor.renderer import unpremultiply, project
+    shot, selected = renderer.plate_group
+    names = [row["id"] for row in selected]
+    renderer._render_frame_index = frame
+    times = renderer.sample_times(frame)
+    renderer._frame_source_keys = set()
+    renderer._exposure_bin = renderer._effective_shutter/len(times)
+    try:
+        total = None
+        for stamp in times:
+            planes = renderer.shot(shot, stamp, only_layers=names, transparent=True)
+            if total is None:
+                total = planes
+            else:
+                total += planes
+        result = unpremultiply(total/len(times))
+        metadata = {key: renderer.source_metadata[key] for key in sorted(renderer._frame_source_keys)}
+    finally:
+        renderer._frame_source_keys = None
+        renderer._exposure_bin = 0.
+    result.info.update(native_group={
+        "shot_id": shot["id"], "global_frame": frame, "sample_times": times,
+        "exposure_guard": renderer._exposure_guard, "source_metadata": metadata,
+        "planes": [{"id": layer["id"], "kind": layer.get("kind", "shape"),
+                    "role": layer["role"], "z": layer.get("z", 0),
+                    "recipe": layer.get("_recipe", {}).get("name"),
+                    "transform": project(layer, shot.get("camera", {}), frame, renderer.width, renderer.height)}
+                   for layer in selected],
+        "alpha_extrema": list(result.getchannel("A").getextrema()),
+        "scope": "Separate native planes in real depth order; geometry and exposure baked once. Master finishing and whole-raster cadence deferred."},
+        profile_motion=renderer.profile["motion"], profile_sound=renderer.profile["sound"])
+    return result
 
 
 def native_motion_scene(value,profile):
@@ -188,6 +311,8 @@ def render_plate_frame(value,profile,frame):
         raise ValueError("Requested plate frame is outside its exported global interval")
     if value["kind"]=="scene":
         return render_scene_plate_frame(_native_scene_renderer(value,profile),frame)
+    if value["kind"] == "group":
+        return render_group_plate_frame(_native_group_renderer(value, profile), frame)
     if uses_native_motion(value):
         return render_motion_plate_frame(_native_motion_renderer(value,profile),frame)
     if value["kind"]=="component":
@@ -204,9 +329,11 @@ def _inputs(specification_path,value,profile):
     inputs={"specification":{"path":str(specification_path),"sha256":digest(specification_path),"value":value},
             "profile":profile_evidence(profile),"pillow":PIL.__version__,"numpy":np.__version__,
             "code":{str(path.relative_to(directory.parent)):digest(path) for path in files}}
-    if uses_native_motion(value) or value["kind"]=="scene":
+    if uses_native_motion(value) or value["kind"] in {"scene", "group"}:
         from compositor.renderer import scene_assets
-        actual=native_scene_group(value,profile) if value["kind"]=="scene" else native_motion_scene(value,profile)
+        actual = (native_scene_group(value, profile) if value["kind"] == "scene" else
+                  native_group_scene(value, profile) if value["kind"] == "group" else
+                  native_motion_scene(value, profile))
         paths=scene_assets(actual,profile["_runtime"]["root"])
         inputs["motion_assets"]={str(path):digest(path) for path in paths}
     if profile["_runtime"].get("logo_path") or any(Path(path).suffix.lower()==".svg" for path in inputs.get("motion_assets",{})):
@@ -277,6 +404,7 @@ def export_plate(specification,output,*,resume=False):
     profile=profile_from(profile_path)
     motion_renderer=_native_motion_renderer(value,profile) if uses_native_motion(value) else None
     scene_renderer=_native_scene_renderer(value,profile) if value["kind"]=="scene" else None
+    group_renderer = _native_group_renderer(value, profile) if value["kind"] == "group" else None
     fingerprint,inputs=_inputs(specification,value,profile)
     output=Path(output).absolute()
     if output.is_symlink() or (output/"frames").is_symlink(): raise ValueError("Plate output/frames cannot be symlinks")
@@ -308,6 +436,18 @@ def export_plate(specification,output,*,resume=False):
         report["physical_motion_events"]=motion_renderer.motion_events
         if motion_renderer.image_sequences.sequences:
             report["image_sequences"]=motion_renderer.image_sequences.describe()
+    if group_renderer is not None:
+        shot, selected = group_renderer.plate_group
+        names = [row["id"] for row in selected]
+        report.update(group={"shot_id": shot["id"], "ordered_layer_ids": names,
+                             "source": "actual scene" if "scene" in value["spec"] else "standalone native shot"},
+                      seed=group_renderer.scene.get("seed", 0),
+                      motion_scope="Real per-plane geometry and shared guarded exposure baked once. Place at native size; do not reanimate or reblur.",
+                      finishing_scope="Unfinished transparent group. Source pregrades/materials are retained. Grade, grain, finish and apply cadence once to the entire master after composition.",
+                      physical_motion_events=[row for row in group_renderer.motion_events
+                                              if row.get("shot_id") == shot["id"] and row.get("target") in names])
+        if group_renderer.image_sequences.sequences:
+            report["image_sequences"] = group_renderer.image_sequences.describe()
     if scene_renderer is not None:
         report.update(alpha="Opaque full composition stored as straight RGBA PNG, alpha 255; not a transparent multi-layer group",
                       finishing_scope="Already fully graded and finished exactly once. Place at native master size without a second grade, grain, motion, transition or blur pass.",
@@ -328,11 +468,22 @@ def export_plate(specification,output,*,resume=False):
         for frame in range(value["start_frame"],value["end_frame"]):
             if str(frame) in records: continue
             image=(render_scene_plate_frame(scene_renderer,frame) if scene_renderer is not None else
+                   render_group_plate_frame(group_renderer,frame) if group_renderer is not None else
                    render_motion_plate_frame(motion_renderer,frame) if motion_renderer is not None else render_plate_frame(value,profile,frame))
             if image.mode!="RGBA" or image.size!=size: raise ValueError("Native plate returned inconsistent RGBA dimensions")
             row=atomic_frame(output/frame_name(frame),image)
             records[str(frame)]={**row,"frame":frame,"file":frame_name(frame),"source_metadata":dict(image.info)}
             checkpoint_now()
+        if group_renderer is not None:
+            # Re-read the exact output, even on resume. An opaque world in
+            # RGBA storage is a finished scene, not a transparent layer group.
+            limits = []
+            for row in records.values():
+                with Image.open(output/row["file"]) as stored:
+                    limits.append(stored.getchannel("A").getextrema())
+            if not any(lo < 255 for lo, _ in limits) or not any(hi > 0 for _, hi in limits):
+                raise ValueError("Native group has no measured transparency or no painted support; isolate real foreground planes or use kind scene")
+            report["group"]["measured_alpha_extrema"] = [min(v[0] for v in limits), max(v[1] for v in limits)]
         current_value=read_json(specification);current_profile=profile_from((specification.parent/current_value["look_profile"]).resolve())
         if _inputs(specification,current_value,current_profile)[0]!=fingerprint:
             raise ValueError("Plate inputs changed during export; output remains incomplete")

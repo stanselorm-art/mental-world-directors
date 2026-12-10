@@ -1,0 +1,23 @@
+{
+  "schema": "documentary-source-bound-tests/1",
+  "executed_at_utc": "2026-12-10T08:37:32Z",
+  "tests": 5,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "seconds": 56.881,
+  "passed": true,
+  "test_ids": [
+    "test_no_connectors.NoConnectorPolicyTests.test_documentation_fixtures_tests_and_binary_files_have_no_blanket_exception",
+    "test_no_connectors.NoConnectorPolicyTests.test_each_required_literal_and_endpoint_family_is_detected",
+    "test_no_connectors.NoConnectorPolicyTests.test_every_publication_file_obeys_the_exact_content_policy",
+    "test_no_connectors.NoConnectorPolicyTests.test_only_the_root_notes_and_actual_policy_section_are_exempt",
+    "test_no_connectors.NoConnectorPolicyTests.test_quoted_headings_and_duplicate_sections_do_not_expand_exemptions"
+  ],
+  "source_scope": "The explicitly inventoried source files; this is not an inferred transitive dependency graph.",
+  "sources": {
+    "tests/test_no_connectors.py": "badc54150be7e88a9947e60c5fa5720c0429658cd7911b65002d05d17607ccd3"
+  },
+  "sources_unchanged": true,
+  "log_sha256": "9d09bb4106d191680c935f22d7a27faec8cd078e5ffe55a9d2c4835f6583ccc8"
+}

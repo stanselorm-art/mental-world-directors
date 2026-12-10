@@ -1,0 +1,72 @@
+{
+  "created_utc": "2026-12-10T08:31:44.530730+00:00",
+  "baseline_sha256": "3bd38567161ba255fc48ba9d0c0a0c0854875ec217bba51e263a3cc0d50b3542",
+  "legacy_results": {
+    "neutral": {
+      "files_compared": 11,
+      "profile_sha256": "e2f57895b9e07a336589f5675d7ea140737f2e830f07840b6cc95cc5917e3711",
+      "same_sha256_every_file": true,
+      "font_choices_unchanged": true,
+      "real_grade_pass": true
+    },
+    "northvale": {
+      "files_compared": 14,
+      "profile_sha256": "b64f706b048b16bb7da70ccf0d312b43347abca582d0fdb7fc4c7b9708e8a0c8",
+      "same_sha256_every_file": true,
+      "font_choices_unchanged": true,
+      "real_grade_pass": true
+    },
+    "voltcrate": {
+      "files_compared": 14,
+      "profile_sha256": "233eb38564d3bb407e453fab73dacbb4b4bde105c1a3f06d0fd7ec5d583c2ce4",
+      "same_sha256_every_file": true,
+      "font_choices_unchanged": true,
+      "real_grade_pass": true
+    },
+    "descriptor": {
+      "files_compared": 14,
+      "profile_sha256": "2fc7d06b10c4f6bdeae21f9330bd6927501947eb5e96434aa6010fb143e44422",
+      "same_sha256_every_file": true,
+      "font_choices_unchanged": true,
+      "real_grade_pass": true
+    }
+  },
+  "sources_before": {
+    "skills/direct-mental-world-motion/scripts/build_look_profile.py": "0fcb1d778ba79e77c80b141a02d0862ef851c7ce2f18956b248db7958b754260",
+    "skills/direct-mental-world-motion/scripts/look_profile.py": "14f711e10609b9d67ef38a55a3f214f723d1b9867c2b48ff0e44d7e6d6626cfc",
+    "assets/fonts/catalog.json": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5"
+  },
+  "sources_final": {
+    "skills/direct-mental-world-motion/scripts/build_look_profile.py": "9883186cc80ddd57c8ffd27aad49beefc8c682ba71bd4da6f039bd441c18c4cb",
+    "skills/direct-mental-world-motion/scripts/look_profile.py": "f778679084a104c1babb5fff9627aaf1e04cb7df2e2f749238c01f28faa6d7f9",
+    "assets/fonts/catalog.json": "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5"
+  },
+  "legacy_board": {
+    "sha256": "5cb8b228defb2fd1466f172857992b142892275cdacc62db38dd8cd746a2f8a6",
+    "size": [
+      1800,
+      3043
+    ],
+    "same_sha256": true,
+    "scope": "Opt-out board pixels before and after the specimen-panel change; previously saved PNGs, rehashed"
+  },
+  "finished_utc": "2026-12-10T08:31:46.957896+00:00",
+  "schema": "documentary-typography-legacy-comparison/1",
+  "scope": "Opt-out, before/after builds of the complete neutral default, Northvale (BPM 100), Voltcrate (BPM 140), and a confirmed fictional brand descriptor using identical source paths and arguments for each pair. 53 files total: profiles, copied sources, fonts, rights notices, logos and grade artifacts. The original 1800\u00d73043 Northvale board and its post-specimen opt-out build were also compared by SHA-256. No statement about unrelated scenes or film acceptance.",
+  "descriptor_arguments": {
+    "descriptor": {
+      "name": "Confirmed Test Brand",
+      "fictional": true,
+      "confirmed": true,
+      "archetypes": [
+        "Magician",
+        "Ruler",
+        "Outlaw"
+      ],
+      "worlds": [
+        "Sci-Fi"
+      ],
+      "journey": "Rites of Passage"
+    }
+  }
+}

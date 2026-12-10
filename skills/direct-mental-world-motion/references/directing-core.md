@@ -34,6 +34,8 @@ Define a subworld with a place/system, rule, active mechanism, material family a
 
 ## Meaning before decoration
 
+Use the [visual metaphor matrix](visual-metaphor-matrix.md) to choose an action that explains the script, then choose a physical setting in the asset plan. The between-project comparison tracks a different finish, two new settings and two new showpieces when prior-film records exist. It never changes this method, the subject permissions or the number of counted shots.
+
 Complete this chain for each image: script idea → intended thought → physical metaphor or documented evidence relationship → visible action/relationship → foreground message. Default mental-world direction uses the physical metaphor; documentary direction can instead organize an authentic subject, document and sourced relationship. If the image is attractive but the chosen relationship does not explain the thought, revise it. Do not turn a metaphor into an unsupported claim about a real person's conduct.
 
 Keep a continuity bible for material, object identity, scale, axis, light, palette, typography, recurring shapes and transformation rules. A symbol may evolve across a film, but its relationship to the message remains intelligible. Introduce a new world only when the narrative warrants that change.

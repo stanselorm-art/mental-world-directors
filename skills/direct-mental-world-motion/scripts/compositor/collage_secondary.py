@@ -1,8 +1,8 @@
 """Thirteen authored collage executions, evaluated in native global frames.
 
 Recipes adapted from 99phx/documentary-collage-motion, commit
-c2c32f4f26680fad736008cfea066403c24473c7, references/03-transitions-catalog.md
-and references/09-v2-physical-craft-and-seams.md. Copyright (c) 2026 Paul
+c2c32f4f26680fad736008cfea066403c24473c7, references/03-transitions-catalog.md,
+references/05-typography-and-modules.md and references/09-v2-physical-craft-and-seams.md. Copyright (c) 2026 Paul
 Dantas, MIT; notice retained in third_party/documentary-collage-motion/LICENSE.
 The NumPy/Pillow implementation and its geometry checks are original.
 
@@ -12,7 +12,7 @@ continuous object geometry still uses the renderer's real fractional times.
 """
 from __future__ import annotations
 
-from copy import deepcopy
+from copy import copy, deepcopy
 from collections import OrderedDict
 from fractions import Fraction
 import hashlib
@@ -311,14 +311,25 @@ def prepare_secondary(name, params, *, item, before, after, fps, width, height, 
     elif name == "hard_beat_cut":
         layer = _layer(after, p.get("word_layer"), "Incoming stressed word")
         text = str(layer.get("text", "")).strip()
-        if layer.get("kind") != "text" or len(text.split()) != 1:
-            raise ValueError("A dry hard beat needs an actual one-word incoming text layer")
+        flash = (layer.get("kind") == "component"
+                 and layer.get("component", layer.get("type")) == "flash_word")
+        if (layer.get("kind") != "text" and not flash) or len(text.split()) != 1:
+            raise ValueError("A dry hard beat needs an actual one-word incoming text layer or flash_word")
+        if flash:
+            from .collage_graphics import component_events
+            cues = component_events(layer, fps)
+            if (len(cues) != 1 or cues[0].get("word") != text or cues[0]["sync_frame"] != cut
+                    or cues[0].get("blank_frames") != [cut-3, cut-2, cut-1]):
+                raise ValueError("The flash_word climax needs its exact single cue on the syllable cut")
         if item.get("seam", {}).get("word") != text:
             raise ValueError("The dry seam word must exactly match the visible incoming word")
         if start > cut-3:
             raise ValueError("A hard beat requires exactly three available pre-cut paper frames")
         for other in after["layers"]:
-            if other["id"] == layer["id"] or other.get("opacity", 1) == 0: continue
+            if other["id"] == layer["id"]:
+                continue
+            if other.get("opacity", 1) == 0 and not any(key.get("opacity", 0) for key in other.get("keyframes", [])):
+                continue
             if other.get("kind") in {"text", "component"}:
                 raise ValueError("A one-word hard beat cannot introduce other visible copy")
             if other.get("kind") == "image" or other.get("role") in {"foreground", "midground"}:
@@ -656,6 +667,28 @@ def render_secondary(renderer, item, before, after, frame):
             return field(renderer)
         if stamp >= cut:
             def verify_word():
+                target = _layer(after, p["word_layer"], "Stressed word")
+                if target.get("kind") == "component":
+                    # Opaque paper alone is not evidence that the ink survived.
+                    # Hold every other layer and every transform at the cut;
+                    # substitute only this word's real blank paper raster.
+                    def probe(stamp):
+                        local = copy(renderer)
+                        local.cache = renderer.cache.copy()
+                        local.source_metadata = {}
+                        local._frame_source_keys = None
+                        local._render_frame_index = stamp
+                        paper = local.source(target, stamp)
+                        local._render_frame_index = cut
+                        native = local.source
+                        local.source = lambda layer, frame: paper if layer["id"] == target["id"] else native(layer, frame)
+                        return local.shot(after, cut)
+                    delta = np.max(np.abs(probe(cut)[..., :3]-probe(cut-1)[..., :3]), axis=2)
+                    count = int(np.count_nonzero(delta > .01))
+                    if not count:
+                        raise ValueError("The stressed flash word must paint visible ink at the syllable cut")
+                    return {"word_layer_visible_pixels_at_cut": count,
+                            "word_scope": "Projected difference from the same paper without the flash word; no OCR or listening claim"}
                 alpha = layer_world(renderer, after, p["word_layer"], cut)[..., 3]
                 count = int(np.count_nonzero(alpha > .01))
                 if not count: raise ValueError("The stressed word must actually paint visible pixels at the syllable cut")

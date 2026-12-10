@@ -11,6 +11,8 @@ is used. All rendered style is resolved from the same profile as a film.
 # c2c32f4f26680fad736008cfea066403c24473c7, skills/documentary-collage-motion/
 # references/02-colors-and-looks.md and scripts/style_grade.py.
 # Full notice: third_party/documentary-collage-motion/LICENSE; SOURCE_NOTES.md.
+# The opt-in role specimens use the same source's 05-typography-and-modules.md
+# guidance with actual locally licensed brand faces; no example font is copied.
 from __future__ import annotations
 
 import argparse
@@ -34,20 +36,27 @@ def brand_name(profile):
     return value.get("name", value.get("id", "")) if isinstance(value, dict) else str(value)
 
 
-def fitted_text(canvas, profile, text, box, *, size, role="text", color="ink", align="left"):
+def fitted_text(canvas, profile, text, box, *, size, role="text", color="ink", align="left", typography_usage=None):
     """Fit full exact copy to its measured box; never truncate brand names."""
     x, y, width, height = map(round, box)
     for pixels in range(round(size), 10, -1):
-        spec = skin_type({"text": str(text), "font_size": pixels, "size": [width, height],
-                          "padding": 3, "vertical_align": "middle", "align": align},
-                         profile, font_role=role, color_role=color)
+        source = {"text": str(text), "font_size": pixels, "size": [width, height],
+                  "padding": 3, "vertical_align": "middle", "align": align}
+        if typography_usage is not None:
+            source.update(master_size=list(canvas.size), typography_usage=typography_usage, wrap=False)
+        spec = skin_type(source, profile, font_role=role, color_role=color)
         try:
             image = render_type(spec, frame=0, fps=30, asset_root=profile["_runtime"]["root"])
         except ValueError as exc:
             if "overflow" not in str(exc): raise
             continue
         canvas.alpha_composite(image, (x, y))
-        return {"text": str(text), "box": [x,y,width,height], "font_path": image.info["font_path"], "font_size": pixels}
+        record = {"text": str(text), "box": [x,y,width,height], "font_path": image.info["font_path"], "font_size": pixels}
+        if typography_usage is not None:
+            record.update(role=role, typography_usage=typography_usage, tracking=spec["tracking"],
+                          line_spacing=spec["line_spacing"], typography_role_evidence=spec["typography_role_evidence"],
+                          words=image.info["words"])
+        return record
     raise ValueError(f"Board copy does not fit without unreadably small type: {text!r}")
 
 
@@ -108,7 +117,8 @@ def board_image(profile, *, seed=0):
         profile=profile_at_frame(profile,0)
     samples=component_samples(); extra_rows=max(0,(len(samples)+2)//3-3); extra_height=extra_rows*343
     look_panel=180+((len(chapters)+1)//2)*430 if source_profile.get("look_preset") or "cadence" in source_profile else 0
-    width,height=1800,2700+extra_height+look_panel; margin=84; gap=26; usable=width-2*margin
+    type_panel=655 if source_profile.get("collage_typography",{}).get("enabled") else 0
+    width,height=1800,2700+extra_height+look_panel+type_panel; margin=84; gap=26; usable=width-2*margin
     palette=profile["palette"]; skin=profile["component_skin"]
     canvas=Image.new("RGBA",(width,height),palette["base"]); draw=ImageDraw.Draw(canvas)
     regions=[]
@@ -186,6 +196,30 @@ def board_image(profile, *, seed=0):
             canvas.alpha_composite(proof.convert("RGBA"),(x,y+45))
             label(f"{chapter['id']} / frame {chapter['start_frame']} / {chapter['preset']}",(x,y,usable//2-gap,40),21)
             metadata["optional_look"]["chapters"].append({"id":chapter["id"],"start_frame":chapter["start_frame"],"preset":chapter["preset"],"boundary":chapter["boundary"],"preset_calibration":chapter["preset_calibration"],"lut_sha256":chapter["grade"]["lut_sha256"],"asset_pregrade":chapter["grade"]["asset_pregrade"],"proof_sha256":hashlib.sha256(proof.tobytes()).hexdigest(),"proof_box":[x,y+45,640,360]})
+    if type_panel:
+        top=2700+extra_height+look_panel
+        divider(top)
+        label(("06" if look_panel else "05")+"   COLLAGE TYPE / LICENSED ROLE SPECIMENS",(margin,top+14,usable,48),29,"display")
+        label("Exact bundled faces. Review glyphs and fit at delivery size before approving the look.",
+              (margin,top+65,usable,42),21)
+        specimens=[]
+        examples=(("editorial_serif_italic","flash_callout","An archive.",90),
+                  ("headline_sans","headline","A NEW RECORD",72),
+                  ("condensed_impact_caps","stamp","FOUND",132),
+                  ("typewriter_mono","archival","FILE 007 / 1948",66))
+        cell_w=(usable-gap)//2
+        for number,(role,usage,text,pixels) in enumerate(examples):
+            x=margin+(number%2)*(cell_w+gap);y=top+125+(number//2)*255
+            font=profile["fonts"][role]
+            resolution=profile["source_resolution"]["collage_font_resolution"][role]
+            label(role.replace("_"," ").upper()+" / "+font["family"]+" "+font["style"],(x,y,cell_w,40),19)
+            specimen=fitted_text(canvas,profile,text,(x,y+36,cell_w,162),size=pixels,role=role,typography_usage=usage)
+            regions.append(specimen)
+            label(font["license"]+" / "+resolution["method"].replace("_"," "),(x,y+203,cell_w,40),18)
+            specimens.append({**specimen,"font_sha256":font["sha256"],"license_sha256":font["license_sha256"],
+                              "selection_method":resolution["method"],"selection_reason":resolution["reason"]})
+        metadata["collage_typography"]={"specimens":specimens,"review_status":"pending_human_review",
+            "scope":"Actual local role specimens at board dimensions; delivery fitting, script glyph coverage and approval remain separate"}
     return canvas.convert("RGB"),metadata
 
 

@@ -8,6 +8,8 @@ LineString and MultiLineString. Unsupported geometry fails explicitly.
 # Discrete numeral clock adapts the no-smeared-digit recipe from
 # 99phx/documentary-collage-motion c2c32f4f26680fad736008cfea066403c24473c7,
 # skills/documentary-collage-motion/references/07-production-playbook-and-gotchas.md.
+# Optional collage plane dispatch follows references/05-typography-and-modules.md
+# in the same pinned tree; implementations are local Pillow/NumPy algorithms.
 # Copyright (c) 2026 Paul Dantas. MIT; retained notice:
 # third_party/documentary-collage-motion/LICENSE. Numeric drawing is local code.
 from __future__ import annotations
@@ -21,9 +23,12 @@ from PIL import Image, ImageDraw, ImageOps
 from .textures import texture
 from .typography import finite, plane_size, render_type, rgba, load_font, word_cue_clock
 from .profile_skin import (legacy_color, profile_from, skin_component,
-                           material_plane, apply_card_edge, motion_progress)
+                           material_plane, apply_card_edge, motion_progress,
+                           COLLAGE_COMPONENT_FONT_ROLES)
 
 COMPONENTS=frozenset({"document_callout","newspaper_headline","quote_card","map_route","counter","timeline_bar","comparison_split","lower_third","data_chart","chapter_card","title_sting","end_card"})
+COLLAGE_COMPONENTS=frozenset(COLLAGE_COMPONENT_FONT_ROLES)
+ALL_COMPONENTS=COMPONENTS | COLLAGE_COMPONENTS
 
 
 def progress(spec, frame, fps):
@@ -206,6 +211,9 @@ def render_component(spec,*,frame,fps,seed,asset_root,look_profile=None,data_fra
         spec=skin_component(spec,profile_from(look_profile,asset_root))
     frame=finite(frame,"frame");fps=finite(fps,"fps",positive=True)
     w,h=plane_size(spec);kind=spec.get("component",spec.get("type"))
+    if isinstance(kind,str) and kind in COLLAGE_COMPONENTS:
+        from .collage_graphics import render_graphic
+        return render_graphic(spec,frame=frame,fps=fps,seed=seed,asset_root=asset_root,data_frame=data_frame)
     if not isinstance(kind,str) or kind not in COMPONENTS: raise ValueError(f"Unknown component: {kind}")
     if kind in {"chapter_card","title_sting","end_card"}:
         if not isinstance(spec.get("text"),str) or not spec["text"].strip(): raise ValueError(f"{kind} needs exact nonempty title text")

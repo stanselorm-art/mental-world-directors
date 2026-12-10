@@ -11,6 +11,8 @@ are preserved. Changing a look cannot change what an information graphic says.
 # skills/documentary-collage-motion/references/09-v2-physical-craft-and-seams.md.
 # Era/source-look binding also follows references/02-colors-and-looks.md and
 # scripts/style_grade.py in the same pinned skills/documentary-collage-motion/ tree.
+# Optional graphic typography follows references/05-typography-and-modules.md;
+# the exact font files, material, colour, motion and sound remain profile inputs.
 # Copyright (c) 2026 Paul Dantas. MIT; retained notice:
 # third_party/documentary-collage-motion/LICENSE.
 from __future__ import annotations
@@ -34,6 +36,20 @@ COMPONENT_FONT_ROLES = {
     "timeline_bar": "text", "comparison_split": "display",
     "lower_third": "text", "data_chart": "numerals",
     "chapter_card": "display", "title_sting": "display", "end_card": "display",
+}
+COLLAGE_COMPONENT_FONT_ROLES = {
+    "flash_word": ("editorial_serif_italic", "flash_callout"),
+    "typewriter_selection": ("typewriter_mono", "archival"),
+    "hand_drawn_callout": ("editorial_serif_italic", "flash_callout"),
+    "vertical_odometer": ("editorial_serif_italic", "date_year"),
+    "radar_tags": ("headline_sans", "headline"),
+    "speech_stamp_pop": ("condensed_impact_caps", "stamp"),
+    "ink_bleed": ("editorial_serif_italic", "flash_callout"),
+    "graphic_metaphor": ("headline_sans", "headline"),
+}
+COLLAGE_ROLE_USAGE = {
+    "editorial_serif_italic": "flash_callout", "headline_sans": "headline",
+    "condensed_impact_caps": "stamp", "typewriter_mono": "archival",
 }
 HIGHLIGHT_STYLES = {"swipe": "underline", "box": "block", "scale_pop": "scale", "glow": "glow"}
 
@@ -138,9 +154,22 @@ def skin_type(spec, profile, *, font_role=None, color_role=None):
     out = deepcopy(spec); skin = profile["component_skin"]
     role = font_role or spec.get("font_role", "display")
     out.pop("fontpath", None)
-    out.update(font=_font_path(profile, role), font_index=0,
-               color=_colour(profile, color_role or spec.get("color_role", "ink")),
-               tracking=skin["tracking"], line_spacing=skin["line_spacing"])
+    if role in COLLAGE_ROLE_USAGE:
+        from .collage_typography import role_settings
+        master = spec.get("master_size")
+        if not isinstance(master, (list, tuple)) or len(master) != 2 or any(type(v) is not int or v <= 0 for v in master):
+            raise ValueError("Collage typography requires actual positive integer master_size [width,height]")
+        settings = role_settings(profile, role, canvas_size=master,
+                                 usage=spec.get("typography_usage", COLLAGE_ROLE_USAGE[role]),
+                                 font_size=spec.get("font_size"))
+        out.update(settings)
+        out.update(font_index=0, color=_colour(profile, color_role or spec.get("color_role", "ink")))
+        out["_profile_canvas_size"] = list(master)
+    else:
+        # Keep the established three-role binding exactly unchanged.
+        out.update(font=_font_path(profile, role), font_index=0,
+                   color=_colour(profile, color_role or spec.get("color_role", "ink")),
+                   tracking=skin["tracking"], line_spacing=skin["line_spacing"])
     if "words" in out or "highlight" in out:
         out["highlight"] = {
             "style": HIGHLIGHT_STYLES[profile["motion"]["highlight_style"]],
@@ -159,6 +188,35 @@ def skin_type(spec, profile, *, font_role=None, color_role=None):
 def skin_component(spec, profile):
     """Reskin every component without changing its exact source data or copy."""
     kind = spec.get("component", spec.get("type"))
+    if isinstance(kind, str) and kind in COLLAGE_COMPONENT_FONT_ROLES:
+        default_role, usage = COLLAGE_COMPONENT_FONT_ROLES[kind]
+        role = spec.get("font_role", default_role)
+        if role not in COLLAGE_ROLE_USAGE:
+            raise ValueError("A collage graphic requires an opted-in collage typography role")
+        typed = dict(spec)
+        typed.setdefault("typography_usage", usage if role == default_role else COLLAGE_ROLE_USAGE[role])
+        out = skin_type(typed, profile, font_role=role, color_role="paper_ink")
+        palette, skin, materials = profile["palette"], profile["component_skin"], profile["textures"]
+        paper = spec.get("paper", kind in {"flash_word", "typewriter_selection"})
+        if type(paper) is not bool:
+            raise ValueError("Collage graphic paper must be boolean")
+        if kind == "flash_word" and not paper:
+            raise ValueError("A flash word requires its actual brand-paper field")
+        ground_role = "paper" if paper else spec.get("ground_role", "base")
+        if ground_role not in {"paper", "base"} or (paper and spec.get("ground_role", "paper") != "paper"):
+            raise ValueError("Use ground_role base or paper; a paper field always uses its paper ink")
+        out["ground_role"] = ground_role
+        out["color"] = palette["paper_ink" if ground_role == "paper" else "ink"]
+        out.update(paper=paper, paper_color=palette["paper"], accent=palette["primary_accent"],
+                   secondary_accent=palette["secondary_accent"], padding=skin["padding"],
+                   line_width=skin["line_width"], stroke_width=skin["line_width"] * 2,
+                   corner_radius=skin["corner_radius"], icon_style=skin["icon_style"],
+                   texture_strength=materials["strength"], paper_kind=materials["paper_kind"],
+                   surface=materials["surface"], edge=materials["edge"], grain_character=materials["grain_character"],
+                   _graphics_palette=deepcopy(palette), _graphics_profile_sha256=profile["_runtime"]["sha256"])
+        out["accent_text"] = palette["primary_accent"] if _contrast(palette["primary_accent"], palette[ground_role]) >= 4.5 else out["color"]
+        out["_accent_needs_outline"] = _contrast(palette["primary_accent"], palette[ground_role]) < 3
+        return out
     role = spec.get("font_role", COMPONENT_FONT_ROLES.get(kind, "display"))
     out = skin_type(spec, profile, font_role=role, color_role="paper_ink")
     palette, skin, materials = profile["palette"], profile["component_skin"], profile["textures"]
@@ -344,6 +402,13 @@ def bind_scene(scene, asset_root):
         for row in camera.get("keyframes", []): row["easing"] = profile["motion"]["easing"]
         for index, layer in enumerate(shot["layers"]):
             kind = layer.get("kind", "shape")
+            uses_collage_type = ((kind == "component" and layer.get("component", layer.get("type")) in COLLAGE_COMPONENT_FONT_ROLES)
+                                 or (kind in {"component", "text"} and layer.get("font_role") in COLLAGE_ROLE_USAGE))
+            if uses_collage_type:
+                master = [out["width"], out["height"]]
+                if "master_size" in layer and (not isinstance(layer["master_size"], (list, tuple)) or list(layer["master_size"]) != master):
+                    raise ValueError("A graphic's master_size must match its actual scene dimensions")
+                layer["master_size"] = master
             if kind == "component":
                 layer = skin_component(layer, profile)
             elif kind == "text":

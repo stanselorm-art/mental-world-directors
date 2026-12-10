@@ -21,6 +21,7 @@ CC0_ROOT = Path("assets/sfx/cc0")
 LEGACY_ROOT = Path("skills/direct-mental-world-motion/scripts/compositor/examples/assets")
 SNAPSHOT_ROOT = Path("examples/documentary-grade-demo/acceptance/render-sources")
 CATALOG_SHA = "294345df92df07cfd1bda518d5fc6936b57c844ff6df88577321eabc173f69b5"
+COLLAGE_FONT_CATALOG_SHA = "ecc368c644f48bd910d3492ff1d4314597f06f71a74930fa7aa26702a6537be7"
 SOUND_INVENTORY_SHA = "d3b7c056c4d274a1d2c1cb76075c153e603b1322fa2e066f0f0e563696c21f15"
 CC0_NOTICE_SHA = "6706cb0639d1ea8c57708c3f3771bd3e9ed0fde6bc9b9152f609774493317ab7"
 LEGACY_NOTICE_SHA = "0176ab9956cca76ec646bd86ae18b62a8d10b8a03c9b8669a4c3e7545afb92bb"
@@ -60,10 +61,15 @@ def _bound(root, relative, digest, errors):
 
 def audit_fonts(root):
     root = Path(root)
-    errors, covered, expected = [], {}, {"catalog.json", "notices/OpenSans-Debian-copyright.txt"}
+    errors, covered, expected = [], {}, {"catalog.json", "collage-catalog.json", "notices/OpenSans-Debian-copyright.txt"}
     _bound(root, FONT_ROOT / "catalog.json", CATALOG_SHA, errors)
+    _bound(root, FONT_ROOT / "collage-catalog.json", COLLAGE_FONT_CATALOG_SHA, errors)
     catalog = _read(root / FONT_ROOT / "catalog.json")
-    for identity, record in catalog["fonts"].items():
+    collage = _read(root / FONT_ROOT / "collage-catalog.json")
+    if collage.get("schema") != "documentary-collage-font-catalog/1" or any(
+            row.get("license") != "OFL-1.1" for row in collage["fonts"].values()):
+        errors.append("The separate collage fallback catalog must contain only audited OFL faces")
+    for identity, record in [*catalog["fonts"].items(), *collage["fonts"].items()]:
         for field, digest in (("path", "sha256"), ("license_path", "license_sha256")):
             value = Path(record[field])
             if value.is_absolute() or ".." in value.parts:
@@ -73,7 +79,11 @@ def audit_fonts(root):
             _bound(root, FONT_ROOT / value, record[digest], errors)
         if record["license"] not in {"OFL-1.1", "Apache-2.0"} or not record.get("source"):
             errors.append("Font lacks an audited licence/source: " + identity)
-        covered[FONT_ROOT / record["path"]] = (record["sha256"], FONT_ROOT / record["license_path"], record["license_sha256"])
+        pair = (record["sha256"], FONT_ROOT / record["license_path"], record["license_sha256"])
+        key = FONT_ROOT / record["path"]
+        if key in covered and covered[key] != pair:
+            errors.append("Shared face has inconsistent font/notice identity: " + identity)
+        covered[key] = pair
     actual = {p.relative_to(root / FONT_ROOT).as_posix() for p in (root / FONT_ROOT).rglob("*") if p.is_file()}
     if actual != expected:
         errors.append("Unlisted or missing font-directory files: " + str(sorted(actual ^ expected)))
@@ -136,7 +146,7 @@ def audit_notices(root):
             required = ("Apache License", "Version 2.0", "END OF TERMS AND CONDITIONS") if license_id == "Apache-2.0" else ("MIT License", "Copyright", "Permission is hereby granted")
             if any(value not in text for value in required):
                 errors.append("Retained licence text is incomplete: " + name)
-    for reference in ("assets/fonts/catalog.json", "assets/sfx/cc0/inventory.json", (LEGACY_ROOT / "DejaVu-LICENSE.txt").as_posix()):
+    for reference in ("assets/fonts/catalog.json", "assets/fonts/collage-catalog.json", "assets/sfx/cc0/inventory.json", (LEGACY_ROOT / "DejaVu-LICENSE.txt").as_posix()):
         if reference not in notes:
             errors.append("Inventory is absent from SOURCE_NOTES.md: " + reference)
     _bound(root, COLLAGE_ROOT / "LICENSE", COLLAGE_NOTICE_SHA, errors)
@@ -200,7 +210,7 @@ class VendoredNoticeTests(unittest.TestCase):
     def test_all_audited_fonts_and_notices_match_the_recorded_bytes(self):
         errors, covered = audit_fonts(ROOT)
         self.assertEqual(errors, [])
-        self.assertEqual(len(covered), 8)  # Four catalogue assets + two subsets and their frozen copies.
+        self.assertEqual(len(covered), 11)  # Seven unique catalog faces + two subsets and their frozen copies.
 
     def test_all_109_sound_payloads_keep_their_per_file_licence_entries(self):
         errors, covered = audit_sounds(ROOT)
@@ -243,6 +253,12 @@ class VendoredNoticeTests(unittest.TestCase):
             font = root / FONT_ROOT / "Lato-Bold.ttf"
             font.write_bytes(font.read_bytes() + b"changed")
             self.assertTrue(any("Lato-Bold.ttf" in error for error in audit_fonts(root)[0]))
+            collage_notice = root / FONT_ROOT / "notices/DMMono-OFL.txt"
+            collage_notice.write_text("Missing actual licence terms")
+            self.assertTrue(any("DMMono-OFL.txt" in error for error in audit_fonts(root)[0]))
+            collage = root / FONT_ROOT / "collage-catalog.json"
+            collage.write_bytes(collage.read_bytes() + b" ")
+            self.assertTrue(any("collage-catalog.json" in error for error in audit_fonts(root)[0]))
 
     def test_an_identical_font_copy_still_needs_an_explicit_notice_association(self):
         with tempfile.TemporaryDirectory(prefix="copied-font-negative-") as temporary:
