@@ -59,7 +59,7 @@ def module_status(module: str) -> dict:
 
 def optional_accelerators() -> dict:
     """Inspect optional local modules without importing a model or downloading it."""
-    code = ("import importlib.util,json; names=['rembg','onnxruntime','cv2','scipy','skimage']; "
+    code = ("import importlib.util,json; names=['rembg','onnxruntime','cv2','mediapipe','scipy','skimage']; "
             "print(json.dumps({name:importlib.util.find_spec(name) is not None for name in names}))")
     probe = run_probe(sys.executable, ["-c", code])
     try:
@@ -72,7 +72,7 @@ def optional_accelerators() -> dict:
                    "runtime_verified": False, "model_verified": False,
                    "fallback": "Python/Pillow/NumPy/FFmpeg",
                    "scope": "Module discovery only; no import, model session or network call"}
-            for name in ("rembg", "onnxruntime", "cv2", "scipy", "skimage")}
+            for name in ("rembg", "onnxruntime", "cv2", "mediapipe", "scipy", "skimage")}
 
 
 def common_blender_candidates(system: str, environ: Mapping[str, str]) -> list[str]:
