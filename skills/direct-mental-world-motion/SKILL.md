@@ -168,3 +168,9 @@ All abbreviated reference filenames above are under `references/`.
 ## Visual specificity
 
 Apply the [visual taste review](references/visual-taste.md) to every hero, comparison and label. Check actual output for generic shortcuts.
+
+## Narrated editorial work
+
+Start with [script craft and read-back](references/script-craft.md). Check [every claim](references/fact-verification.md) against a primary excerpt. Use the [visual plan](references/visual-plan.md) to record one world at three scales, [word cues](references/word-clock.md), a dated independent critic pass and the richer pass for each shot.
+
+Check the [copy budget](references/caption-craft.md) with actual glyphs. Run [motion QA](references/motion-qa.md) on the encoded cut, including 97% transcript coverage and the format-specific hold limit. For supplied footage follow [presenter editing](references/presenter-footage.md). Follow the [stage and lock workflow](references/production-workflow.md) through the [posting package](references/posting-package.md).

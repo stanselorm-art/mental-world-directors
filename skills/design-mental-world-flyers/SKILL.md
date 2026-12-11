@@ -107,3 +107,11 @@ Save deliverables to the project output folder and give the user the paths. Use 
 ## Visual specificity
 
 Apply the [visual taste review](../direct-mental-world-motion/references/visual-taste.md) to every hero, comparison and label. Check actual output for generic shortcuts.
+
+## Narrated editorial work
+
+Start with [script craft and read-back](../direct-mental-world-motion/references/script-craft.md). Check [every claim](../direct-mental-world-motion/references/fact-verification.md) against a primary excerpt. Use the [visual plan](../direct-mental-world-motion/references/visual-plan.md) to record one world at three scales, [word cues](../direct-mental-world-motion/references/word-clock.md), a dated independent critic pass and the richer pass for each shot.
+
+Check the [copy budget](../direct-mental-world-motion/references/caption-craft.md) with actual glyphs. Run [motion QA](../direct-mental-world-motion/references/motion-qa.md) on the encoded cut, including 97% transcript coverage and the format-specific hold limit. For supplied footage follow [presenter editing](../direct-mental-world-motion/references/presenter-footage.md). Follow the [stage and lock workflow](../direct-mental-world-motion/references/production-workflow.md) through the [posting package](../direct-mental-world-motion/references/posting-package.md).
+
+The claim chooses the picture. Crop the authorized artifact for a real record, use sourced data for a measurement and draw a working section for a mechanism. Mark illustrations and invented values with quiet honesty tags in secondary type. Measure the title and label widths from the look profile. Ask whether another brand could use this unchanged. If it could, redesign the hero around this brand’s materials and the viewer’s decision.
