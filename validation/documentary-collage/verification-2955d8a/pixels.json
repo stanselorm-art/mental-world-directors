@@ -1,0 +1,34 @@
+[
+  {
+    "master_sha256": "d105ef833bc88e3a1bf847ae23545beeb9bdc66443d3fda40202705bbaedfab5",
+    "index_sha256": "7e922f27d6749c169ab56015a4c715e4f7d7690e828259b6585741e431e3d347",
+    "motion_sha256": "e126b6f8858669826885747b039a8750d131a1adc51bc341ab31d7e4804dc208",
+    "matched_rgb_frames": 593,
+    "ordered_digest": "df886ce15a4471311dab0a6c7e267d3faef61bf9a66a81803d49fa12d4b08c89",
+    "method": "SHA-256 over lines of zero-based frame number, one space, SHA-256 of RGB24 pixels and LF. Each original PNG was also checked against its own index. This is an integrity check only."
+  },
+  {
+    "master_sha256": "ce2eda2d554924dd94727225dd899dfeac766dd39f484aa3ff316130a70610f9",
+    "index_sha256": "5008f370c40606f223c189abe76efebe32e541bffb1df59b4d28ffc586afe0e2",
+    "motion_sha256": "6e3b607e3f30b3f01d972dc4cbb62c9e7c460065bea195e65e24d9d22728dda7",
+    "matched_rgb_frames": 593,
+    "ordered_digest": "ee2d60580d83577c21f61970daefc4fc8a39b405b79ecbe621a266facf3a304e",
+    "method": "SHA-256 over lines of zero-based frame number, one space, SHA-256 of RGB24 pixels and LF. Each original PNG was also checked against its own index. This is an integrity check only."
+  },
+  {
+    "master_sha256": "b4df99c3291d7cd6bcdff438a707a3e1ee85f3f4c7e766b774240e08c0dbbfeb",
+    "index_sha256": "0ca391a08e746e789aa2eab5513c37ec0669b36e4acfa63dc9172a274a18f810",
+    "motion_sha256": "f10e810dd724907ce34b7c76f92a22a376d52202d7008972d6d8b589f1f2f0dd",
+    "matched_rgb_frames": 592,
+    "ordered_digest": "296108c9b059ed95d175013a267331835b3cf78aac48a8f08732129b747da59f",
+    "method": "SHA-256 over lines of zero-based frame number, one space, SHA-256 of RGB24 pixels and LF. Each original PNG was also checked against its own index. This is an integrity check only."
+  },
+  {
+    "master_sha256": "a60de9dc05947aa502b51ef3345d8311cb9d90caac58b82ef1e68a443ce8ca5f",
+    "index_sha256": "f16a82c3676ccf3cfaf07c64413e00002f38f7303b9707c5563c6338594b96a8",
+    "motion_sha256": "3ad6ab9b55fb8d29369616cf142a11dd69d0d444897ba39780996e8b90e123d4",
+    "matched_rgb_frames": 592,
+    "ordered_digest": "f365f48f1dbc099dbb178fbe3428b35ba7d8f271659e8b75096da742457c440a",
+    "method": "SHA-256 over lines of zero-based frame number, one space, SHA-256 of RGB24 pixels and LF. Each original PNG was also checked against its own index. This is an integrity check only."
+  }
+]

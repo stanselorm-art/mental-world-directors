@@ -1,0 +1,1102 @@
+{
+  "commit": "f30d89467ce3fc3b2e8ece9624f7be4279dc1a36",
+  "tree": "86b21c30e3860f90d863497760f6aaa2476d70e3",
+  "scope": "All tracked Python test files in separate interpreters. Eight new native recovery checks are additional.",
+  "summary": {
+    "tracked_test_files": 88,
+    "finished_groups": 88,
+    "successful_groups": 88,
+    "failed_groups": 0,
+    "remaining_groups": 0,
+    "tests_run": 1259,
+    "skipped": 0,
+    "successful_group_passes": 1259
+  },
+  "tests": [
+    {
+      "file": "skills/design-mental-world-flyers/tests/test_collage_packaging.py",
+      "git_blob": "ef2f1840f325afdc4e84023aeff1a93a5eb215b2",
+      "tests_run": 3,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/design-mental-world-flyers/tests -p test_collage_packaging.py -v"
+    },
+    {
+      "file": "skills/design-mental-world-flyers/tests/test_documentary_packaging.py",
+      "git_blob": "38d5658400dd7007676e5624fa6e047699542cdb",
+      "tests_run": 11,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/design-mental-world-flyers/tests -p test_documentary_packaging.py -v"
+    },
+    {
+      "file": "skills/design-mental-world-flyers/tests/test_finish_still.py",
+      "git_blob": "1db88965a62fa06d683c9a591e966cbd3911437a",
+      "tests_run": 21,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/design-mental-world-flyers/tests -p test_finish_still.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_alignment.py",
+      "git_blob": "40a0c0ddf042ded63eef0dba353c637fbe9fa213",
+      "tests_run": 20,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_alignment.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_asset_manifest.py",
+      "git_blob": "84045ebf5a9cc4d6366e998e20fec70493fefebc",
+      "tests_run": 15,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_asset_manifest.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_audio_mix.py",
+      "git_blob": "10c47f8f71ceadf2fcc5c96ef5fcc7ac23334aa8",
+      "tests_run": 17,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_audio_mix.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_audit_motion.py",
+      "git_blob": "80f0af3070bc6ebaf0a5ce67ef326da9d07c68e7",
+      "tests_run": 13,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_audit_motion.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_blender_plates.py",
+      "git_blob": "3c72a54ad412073ed61b53ec2388d0119d938486",
+      "tests_run": 8,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_blender_plates.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_brand_engine_python.py",
+      "git_blob": "60c0f919e53dbd5eeb5210d60616388898a0fccf",
+      "tests_run": 13,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_brand_engine_python.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_brand_grade.py",
+      "git_blob": "e805cf2995fe4c3608a36fb0f3849f4860154976",
+      "tests_run": 13,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_brand_grade.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_cc0_selection.py",
+      "git_blob": "24645a0eb6573b12c19df7f70c54f5e57b79f44b",
+      "tests_run": 18,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_cc0_selection.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_cadence.py",
+      "git_blob": "952fb6a0c664dfc9005da2faf658873b1470c089",
+      "tests_run": 19,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_cadence.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_cutouts.py",
+      "git_blob": "85f5a09ac3ef00d89a666a9ccf31c7dff6022b0e",
+      "tests_run": 31,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_cutouts.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_depth.py",
+      "git_blob": "5b540c5c3cdd570b5c5810f22b0f596946530098",
+      "tests_run": 1,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_depth.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_foley.py",
+      "git_blob": "c92cff76c13f0883de8449e99ec81ecb3ed4538a",
+      "tests_run": 5,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_foley.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_gate3.py",
+      "git_blob": "cf5d848fd8ab849e5ffa7c85e14317d4fec53588",
+      "tests_run": 9,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_gate3.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_gates.py",
+      "git_blob": "f01c7f2388c3e11fcfe267d01b4315eb3ab505ef",
+      "tests_run": 26,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_gates.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_graphics.py",
+      "git_blob": "3d3fca58df194e212e9c87e17c3cdea8aa24f7f0",
+      "tests_run": 24,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_graphics.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_look_profile.py",
+      "git_blob": "16fe8209ab7e87aedad0ea9c462910ea1189cfa4",
+      "tests_run": 18,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_look_profile.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_looks.py",
+      "git_blob": "f85aacf688ce3ba9378faefd31dd3dcec5ffb988",
+      "tests_run": 17,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_looks.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_meter.py",
+      "git_blob": "f1efec14bd68e5cb98363c5d353b87a6487aa5ee",
+      "tests_run": 4,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_meter.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_pregrade.py",
+      "git_blob": "ca1a3da51adf7e1c8c30ad1c927ed1117ba7eb0c",
+      "tests_run": 6,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_pregrade.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_proof.py",
+      "git_blob": "702d952a29db57825e4120cdc7738aba2a51d132",
+      "tests_run": 5,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_proof.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_refusal_export.py",
+      "git_blob": "a4244b7873c6fcc92454b57f181e9b8d218da3cc",
+      "tests_run": 1,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_refusal_export.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_review.py",
+      "git_blob": "937617f679a39f9da1523061b28cd1e3d90a5c48",
+      "tests_run": 32,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_review.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_scenes.py",
+      "git_blob": "18b41be2484d671b284c4df131dd22b118e397ea",
+      "tests_run": 17,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_scenes.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_secondary.py",
+      "git_blob": "e4902b3d12e32c259a9def3859e5f42a3c237894",
+      "tests_run": 29,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_secondary.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_shot_design.py",
+      "git_blob": "1a229ef5029758da26d74367fa50c21c466f1044",
+      "tests_run": 36,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_shot_design.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_story.py",
+      "git_blob": "533ce4dfd52c61a6413f0c1ca2140c355cfc5868",
+      "tests_run": 3,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_story.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_transitions.py",
+      "git_blob": "b764688c4b0d5125712ca5259c8b853088330bd1",
+      "tests_run": 22,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_transitions.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_triage.py",
+      "git_blob": "662b6db7832c078d3f7dc811046e1f8e68856cda",
+      "tests_run": 14,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_triage.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_typography.py",
+      "git_blob": "44ba54b040e6c72dd02f7b6047a276caa15ddd0f",
+      "tests_run": 17,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_typography.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_collage_variety.py",
+      "git_blob": "908aebb11c802cf62236d8846f719aa908c35c17",
+      "tests_run": 5,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_collage_variety.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_components.py",
+      "git_blob": "557a8947a95734ac341cd4084f066702740dd790",
+      "tests_run": 16,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_components.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_compositor_io.py",
+      "git_blob": "71405fd70039a6394b7170db988cc3d6d03cd179",
+      "tests_run": 13,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_compositor_io.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_compositor_render.py",
+      "git_blob": "d69fe493b96d138dc9efd9598be57cfc8e78aa8f",
+      "tests_run": 19,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_compositor_render.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_compositor_transfers.py",
+      "git_blob": "2f402e32513e6cbed5ccb1ebd7e03573045ab6d5",
+      "tests_run": 32,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_compositor_transfers.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_cutouts.py",
+      "git_blob": "99eeb78718d04ddd062e156db751854179a31e18",
+      "tests_run": 21,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_cutouts.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_demo_audio.py",
+      "git_blob": "288d5ccc96b2376a7c9c714aa5db48efd532c40f",
+      "tests_run": 8,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_demo_audio.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_demo_handoff_rates.py",
+      "git_blob": "6a1fd9d43cebf80c70ff1173250c3a742e2b37c3",
+      "tests_run": 3,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_demo_handoff_rates.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_demo_pipeline.py",
+      "git_blob": "cd60d62118bb6093dbcd9b110028cadd1ee9df7c",
+      "tests_run": 18,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_demo_pipeline.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_acceptance.py",
+      "git_blob": "17de6cabbf0409e54bfdb492ddcd5710a3dad448",
+      "tests_run": 13,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_acceptance.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_audio_review.py",
+      "git_blob": "4d340f452ba49fe91990a309ed185f05ac4928fb",
+      "tests_run": 6,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_audio_review.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_backgrounds.py",
+      "git_blob": "ff70991430491e0afc58abd0f79b3379469feddf",
+      "tests_run": 6,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_backgrounds.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_demo.py",
+      "git_blob": "a40af179af3ff26985999a501fdcb8ca4f108159",
+      "tests_run": 21,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_demo.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_export.py",
+      "git_blob": "dc544a3ff4bf665d501aa23e64e53239f074d79e",
+      "tests_run": 23,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_export.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_object_materials.py",
+      "git_blob": "d0b83f8fb3d2e9dd8019d5677106918da5371530",
+      "tests_run": 11,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_object_materials.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_pipeline.py",
+      "git_blob": "5f0515d306c50f7ad524c5b942356bb0e5c894b7",
+      "tests_run": 23,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_pipeline.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_readability.py",
+      "git_blob": "1c0ab6d60a2f264205426e5ce2962ed0ce1237df",
+      "tests_run": 10,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_readability.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_score.py",
+      "git_blob": "cbd30fec98e3689e753b2bc61f9a03a4f3b5c644",
+      "tests_run": 4,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_score.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_temporal_type.py",
+      "git_blob": "649ee608c66f7ecf04fa2f4ca6b77bb2a4bdc369",
+      "tests_run": 8,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_temporal_type.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_documentary_tier_a.py",
+      "git_blob": "c9f8d4c18223a3bc8e7f95d19572bb13a8678240",
+      "tests_run": 15,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_documentary_tier_a.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_environment.py",
+      "git_blob": "32555c502d7f8285c17f1291698bbe988e0de381",
+      "tests_run": 23,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_environment.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_finish_edit.py",
+      "git_blob": "d7ab8750dc045e44fdca9552bf9515b8c4c5f124",
+      "tests_run": 14,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_finish_edit.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_finishing.py",
+      "git_blob": "d9b4517802ad756b9f32605db96d9e0882ffed35",
+      "tests_run": 17,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_finishing.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_image_provider.py",
+      "git_blob": "d840a3db253927aefeea28da470ff7a951a00c87",
+      "tests_run": 42,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_image_provider.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_image_sequence.py",
+      "git_blob": "2c9f786e7af062fdf18a353e753d964772ea7852",
+      "tests_run": 20,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_image_sequence.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_look_profile.py",
+      "git_blob": "5a0ed871b535e2caf9a5bd1832fa4e538f74f2f0",
+      "tests_run": 30,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_look_profile.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_media_tools.py",
+      "git_blob": "604ee5b4d34fb1e20383aa7ca885c52b711acd17",
+      "tests_run": 24,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_media_tools.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_native_plate.py",
+      "git_blob": "6babcc78a25672147dcde9bc93915f87de60fc63",
+      "tests_run": 5,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_native_plate.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_physical_motion.py",
+      "git_blob": "37bab93af2c4572b9d8b241a92b1f75d9ec273d8",
+      "tests_run": 27,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_physical_motion.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_procedural_factory.py",
+      "git_blob": "fad8b1b04244da5b9ee7d70e84f8ee0348366715",
+      "tests_run": 10,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_procedural_factory.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_profile_render.py",
+      "git_blob": "13bb000498ba489e04d7e55972660cbbb7d49f79",
+      "tests_run": 15,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_profile_render.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_quality_metrics.py",
+      "git_blob": "c7fe80f7485bce802da032fc34cc1c6599019394",
+      "tests_run": 21,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_quality_metrics.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_quality_triage.py",
+      "git_blob": "a52a6979f8b82c81e2a76ab5130197edeb0df869",
+      "tests_run": 28,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_quality_triage.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_raster_metadata_evidence.py",
+      "git_blob": "58640b59de71c4c40f848ae31f68a8ffb4ae8578",
+      "tests_run": 6,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_raster_metadata_evidence.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_render_parallel.py",
+      "git_blob": "36d7c5d2d4cc4374befedd7445a863352258ddc4",
+      "tests_run": 6,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_render_parallel.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_review_evidence.py",
+      "git_blob": "f4fd431da01d22eed62edfe42329fffbe6b47727",
+      "tests_run": 11,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_review_evidence.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_sfx.py",
+      "git_blob": "5d74cee4d8fd00cc9a87eb11f528bac5661db72b",
+      "tests_run": 19,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_sfx.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_sheet_handoff.py",
+      "git_blob": "c2bf535e60f29777c376f5ab43ae433092e49fc0",
+      "tests_run": 3,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_sheet_handoff.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_shot_design.py",
+      "git_blob": "1e618bc182864d8452f281646ca867bd63193570",
+      "tests_run": 26,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_shot_design.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_sound_profile.py",
+      "git_blob": "4583d59b98dc7474c4f6058e63cbeecdb45c7f28",
+      "tests_run": 5,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_sound_profile.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_style_mode.py",
+      "git_blob": "ad57368867e7e4b3859d7a6492cc9c1ba9129d74",
+      "tests_run": 17,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_style_mode.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_tactile_props.py",
+      "git_blob": "dcb9fb17605f58cbd0d6a3c156ca9d4484343cfe",
+      "tests_run": 20,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_tactile_props.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_timing_alignment.py",
+      "git_blob": "459bb498e2bbe5b276678b837236cc227eb6d366",
+      "tests_run": 17,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_timing_alignment.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_title_components.py",
+      "git_blob": "5eb77a56f57f5430dfab63d76790c507bb61ab1f",
+      "tests_run": 5,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_title_components.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_verify_loop.py",
+      "git_blob": "2868d41d50e2daf501b02351ffec35675bab3e06",
+      "tests_run": 11,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_verify_loop.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_video_fallback.py",
+      "git_blob": "b67fa294c26fc28ac6d78282972f54db4a63f64c",
+      "tests_run": 4,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_video_fallback.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_visible_exposure.py",
+      "git_blob": "60eee627edccf160af776d8078a0c4fa659c0901",
+      "tests_run": 8,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_visible_exposure.py -v"
+    },
+    {
+      "file": "skills/direct-mental-world-motion/tests/test_voice_guide.py",
+      "git_blob": "6b3225ab9222ceea6a32f7583c018eb4715ce82e",
+      "tests_run": 4,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s skills/direct-mental-world-motion/tests -p test_voice_guide.py -v"
+    },
+    {
+      "file": "tests/test_brand_single_source.py",
+      "git_blob": "ba207a4d14b3e8707d1028e6a0e7989c0fc9e995",
+      "tests_run": 7,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s tests -p test_brand_single_source.py -v"
+    },
+    {
+      "file": "tests/test_cc0_inventory.py",
+      "git_blob": "1bd243bfc4e2fe32c0b125c1004f21298624cf42",
+      "tests_run": 3,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s tests -p test_cc0_inventory.py -v"
+    },
+    {
+      "file": "tests/test_collage_integration.py",
+      "git_blob": "8076a80e364e4ce43a2db49c26a9b0d2ca7bedc7",
+      "tests_run": 5,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s tests -p test_collage_integration.py -v"
+    },
+    {
+      "file": "tests/test_documentary_review_binding.py",
+      "git_blob": "56188130a6277d1cbf272b226e72a4b91e9035a5",
+      "tests_run": 9,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s tests -p test_documentary_review_binding.py -v"
+    },
+    {
+      "file": "tests/test_no_connectors.py",
+      "git_blob": "6b9cd5906760edae423940814957a1c80d8538c9",
+      "tests_run": 10,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s tests -p test_no_connectors.py -v"
+    },
+    {
+      "file": "tests/test_thumbnail_legibility.py",
+      "git_blob": "7cb60790ddb5ebd39f2af0a8956b296a4e02534e",
+      "tests_run": 13,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s tests -p test_thumbnail_legibility.py -v"
+    },
+    {
+      "file": "tests/test_vendored_notices.py",
+      "git_blob": "f49419a65bb4121427834122778f9c129935015e",
+      "tests_run": 7,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s tests -p test_vendored_notices.py -v"
+    },
+    {
+      "file": "tools/test_offline_acceptance.py",
+      "git_blob": "409718fff104e8984fe858eda8996e8722bc106d",
+      "tests_run": 4,
+      "skipped": 0,
+      "exit": 0,
+      "command": "python -B -m unittest discover -s tools -p test_offline_acceptance.py -v"
+    }
+  ],
+  "refusal_simulation": {
+    "simulation": "Offline callback returned local art, then refused every remaining request.",
+    "scope": "Technical export only. Creative review and listening remain separate.",
+    "images": {
+      "status": "complete",
+      "total": 101,
+      "done": 101,
+      "providers": {
+        "simulated-local-callback": 50,
+        "procedural": 51
+      },
+      "substitutions": [
+        {
+          "id": "s25-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s26-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s26-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s27-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s27-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s28-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s28-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s29-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s29-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s30-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s30-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s31-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s31-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s32-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s32-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s33-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s33-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s34-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s34-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s35-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s35-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s36-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s36-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s37-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s37-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s38-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s38-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s39-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s39-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s40-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s40-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s41-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s41-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s42-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s42-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s43-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s43-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s44-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s44-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s45-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s45-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s46-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s46-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s47-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s47-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s48-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s48-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s49-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s49-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s50-hero",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        },
+        {
+          "id": "s50-context",
+          "provider": "procedural",
+          "reasons": [
+            "Injected halfway rate limit in offline film export regression"
+          ]
+        }
+      ]
+    },
+    "shots": 50,
+    "decoded_frames": 1804,
+    "movie_sha256": "aaf72e8acbda4fb664f2701269f2153d6057869d3dff26237170d53b65efbbd8",
+    "resolution": [
+      320,
+      180
+    ],
+    "plan_sha256": "28c096338ccf70e8f61fadfa6124c67ab4bc67f1a90f554612802b2991a1f4a3",
+    "credits_sha256": "0c0bf3773d2d08a050e58e0cdf8bc1d98b7aee1a98c393a85e33782c68dce31b"
+  }
+}
