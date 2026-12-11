@@ -194,8 +194,10 @@ bicycles into independent depth planes. Run the checkerboard
 and preflight checks before encoding. Keep the native review separate
 from contact-sheet screening and audio measurements.
 
-See the [collage verification record](validation/documentary-collage/closeout/README.md)
-for the updated builds and refusal test.
+The [four-film verification](validation/documentary-collage/verification-2955d8a/README.md)
+records the completed exports, image sources, review limits and recovery commands.
+The [earlier build record](validation/documentary-collage/closeout/README.md)
+retains the interrupted transfer and native refusal test for comparison.
 
 ### Previous two-brand renders at 24 fps
 

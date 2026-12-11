@@ -1,0 +1,1264 @@
+[
+  {
+    "brand": "northvale",
+    "mode": "mixed",
+    "look_preset": "parchment_scrapbook",
+    "cadence": "posterize_12",
+    "profile_chart": {
+      "maximum_delta_e": 4.229599282934271,
+      "threshold": 6.0,
+      "passed": true
+    },
+    "bpm": 100,
+    "frames": 1804,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30,
+    "shots": 50,
+    "master_sha256": "d105ef833bc88e3a1bf847ae23545beeb9bdc66443d3fda40202705bbaedfab5",
+    "images": {
+      "status": "complete",
+      "planned": 101,
+      "completed": 101,
+      "providers": {
+        "host": 100,
+        "web": 1
+      },
+      "generation_enabled": true,
+      "original_files": 13,
+      "substitutions": [],
+      "plan_sha256": "82c7c68d10f06f2eb205eb538ecfda74e6d798220633814d922236d2be7465a6",
+      "credits_sha256": "eb6264831cc5e134c46ddce022af95ddeb97ab89140109a17246002fa1545a0b"
+    },
+    "gates": {
+      "checker_pairs": 101,
+      "preflight": 24,
+      "encoded_samples": 24,
+      "shot_triptychs": 50,
+      "showpiece_strips": 10,
+      "native_sample_frames": 17,
+      "gate2_image_review": {
+        "verdict": "PASS",
+        "verdict_reason": "The 24 native preflight snapshots and their overview show readable holds, clear paper layers and an intelligible tear. No prohibited layout or critical defect is visible. These samples do not establish continuous playback, the final encode or sound quality.",
+        "coverage": {
+          "required": 25,
+          "manually_acknowledged": 25,
+          "native": 24,
+          "reduced_sheets": 1,
+          "complete": true
+        },
+        "counts": {
+          "CRITICAL": 0,
+          "MINOR": 1,
+          "MICRO-POLISH": 2
+        },
+        "scope": "Image review before encoding. The native Gate 1 and final Gate 3 decisions remain independent."
+      },
+      "gate1_native_samples_checked": 4,
+      "final_native_samples_checked": 9,
+      "gate1_native": "unverified",
+      "gate3_native": "unverified",
+      "full_native_visual_review": "unverified"
+    },
+    "audio": {
+      "integrated_lufs": -14.0,
+      "true_peak_dbtp": -2.72,
+      "range_lu": 1.3,
+      "threshold_lufs": -24.0
+    },
+    "motion": {
+      "decoded_frames": 1804,
+      "dead_shot_candidates": 0,
+      "phase_violations": 0,
+      "ambiguous_hold_frames": 1059,
+      "phase_status": "inconclusive_small_decoded_changes",
+      "observed_material_change_fps": 10.948
+    },
+    "screening": {
+      "reduced_sheets": 23,
+      "verdict": "PASS",
+      "verdict_reason": "All 23 reduced sheets show a legible story and complete transitions. The bridge and colour cues need clarification, but the text still carries the story. No critical sheet-level fault is visible.",
+      "findings": [
+        {
+          "image_ids": [
+            "gate3-progression-0003",
+            "gate3-06-z_rotation_sweep-0001"
+          ],
+          "frames": [
+            1058,
+            1077
+          ],
+          "observation": "The scooter is halfway over a clear road under BRIDGE CLOSED.",
+          "severity": "MINOR",
+          "fix": "Stop the scooter before a striped barrier or place a closure cross across the deck.",
+          "id": "NM-1"
+        },
+        {
+          "image_ids": [
+            "gate3-progression-0004"
+          ],
+          "frames": [
+            1094,
+            1117
+          ],
+          "observation": "The dial points into red immediately before the GREEN headline. The film is explaining a falsely reassuring status.",
+          "severity": "MINOR",
+          "fix": "Move the needle into a visibly green sector and keep it there when GREEN appears.",
+          "id": "NM-2"
+        },
+        {
+          "image_ids": [
+            "gate3-progression-0005"
+          ],
+          "frames": [
+            1576
+          ],
+          "observation": "The coin photograph reaches the N at upper right and the final letter of PAID.",
+          "severity": "MICRO-POLISH",
+          "fix": "Reduce the photo slightly and move it down to clear both.",
+          "id": "NM-3"
+        },
+        {
+          "image_ids": [
+            "gate3-08-z_rotation_sweep-0001"
+          ],
+          "frames": [
+            1431
+          ],
+          "observation": "The incoming barrier has a second translucent beacon.",
+          "severity": "MICRO-POLISH",
+          "fix": "Reduce the vertical trail as the word REPAIR appears.",
+          "id": "NM-4"
+        }
+      ],
+      "severity_counts": {
+        "CRITICAL": 0,
+        "MINOR": 2,
+        "MICRO-POLISH": 2
+      }
+    },
+    "provisional_self_scores": {
+      "Layering/depth": 3,
+      "Camera": 3,
+      "Finishing": 3,
+      "Typography/information design": 3,
+      "Editing rhythm": 3,
+      "Sound design": null,
+      "Voice": null,
+      "Writing": 4,
+      "Brand fit": 4
+    },
+    "scope": "Reduced sheets plus a separate Gate 2 image review. Full native Gates 1 and 3, continuous viewing and listening remain open.",
+    "overall_acceptance": "open",
+    "native_evidence": {
+      "gate1_originals": 202,
+      "gate3_pngs": 593,
+      "gate3_sheets": 93,
+      "gate3_frame_index_sha256": "7e922f27d6749c169ab56015a4c715e4f7d7690e828259b6585741e431e3d347",
+      "gate3_inventory_sha256": "26ff8325bc25b65ebf2c5066875ec433c4cb51940d2bc7023b92a8afce8fb0da",
+      "recovery_samples_checked": [
+        0,
+        925,
+        930,
+        934,
+        940,
+        1415,
+        1419,
+        1427,
+        1431,
+        1803
+      ],
+      "encoded_frame_measurements_sha256": "e126b6f8858669826885747b039a8750d131a1adc51bc341ab31d7e4804dc208",
+      "showpieces": [
+        {
+          "id": "B02",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            77,
+            81,
+            89,
+            93
+          ]
+        },
+        {
+          "id": "B08",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            351,
+            355,
+            363,
+            367
+          ]
+        },
+        {
+          "id": "B14",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            560,
+            564,
+            572,
+            576
+          ]
+        },
+        {
+          "id": "B21",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            779,
+            783,
+            791,
+            795
+          ]
+        },
+        {
+          "id": "B25",
+          "execution": "torn_paper_rip",
+          "frames": [
+            925,
+            930,
+            934,
+            940
+          ]
+        },
+        {
+          "id": "B30",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1077,
+            1081,
+            1089,
+            1093
+          ]
+        },
+        {
+          "id": "B36",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1276,
+            1280,
+            1288,
+            1292
+          ]
+        },
+        {
+          "id": "B40",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1415,
+            1419,
+            1427,
+            1431
+          ]
+        },
+        {
+          "id": "B42",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1520,
+            1524,
+            1532,
+            1536
+          ]
+        },
+        {
+          "id": "B46",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1651,
+            1655,
+            1663,
+            1667
+          ]
+        }
+      ],
+      "native_physical_scope": "Every selected PNG was extracted. Visual attention was limited to the counts in gates."
+    },
+    "technical_playback": {
+      "movie": "Northvale-Mixed-2955d8a.mp4",
+      "sha256": "d105ef833bc88e3a1bf847ae23545beeb9bdc66443d3fda40202705bbaedfab5",
+      "version": "ffplay version 7.1.6-0+deb13u1 Copyright (c) 2003-2026 the FFmpeg developers",
+      "exit": 0,
+      "utc_end": "2026-12-11T00:17:04.745229+00:00",
+      "settings": [
+        "-hide_banner",
+        "-stats",
+        "-loglevel",
+        "info",
+        "-sync",
+        "audio",
+        "-framedrop",
+        "-x",
+        "640",
+        "-y",
+        "360",
+        "-threads",
+        "4",
+        "-autoexit"
+      ],
+      "scope": "Local FFplay A/V clock exercise with dummy SDL audio and video. No perceptual playback, listening or creative approval.",
+      "nominal_duration_s": 60.13333333333333,
+      "elapsed_seconds": 62.707,
+      "last_clock_s": 60.11,
+      "clock_samples": 1682,
+      "reported_frame_drops": 58,
+      "median_abs_av_offset_s": 0.02,
+      "max_abs_av_offset_s": 0.127,
+      "clock_near_end": true
+    },
+    "gate2_report_sha256": "86f394a9dd8ef576321ce9c77106ba856f93b0a254e24ac7ce738948ad0f57ac",
+    "sheet_report_sha256": "abf69b86145107a430012e7298973299bbb72a6d345023828b344432e8905a96",
+    "self_score_sha256": "a9944f4d90c5dbd414d714f994900f48e767bb5464d3e3c2a3e718dec7c0b9f2",
+    "edition": "Northvale-Mixed-2955d8a.mp4"
+  },
+  {
+    "brand": "northvale",
+    "mode": "procedural",
+    "look_preset": "parchment_scrapbook",
+    "cadence": "posterize_12",
+    "profile_chart": {
+      "maximum_delta_e": 4.229599282934271,
+      "threshold": 6.0,
+      "passed": true
+    },
+    "bpm": 100,
+    "frames": 1804,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30,
+    "shots": 50,
+    "master_sha256": "ce2eda2d554924dd94727225dd899dfeac766dd39f484aa3ff316130a70610f9",
+    "images": {
+      "status": "complete",
+      "planned": 101,
+      "completed": 101,
+      "providers": {
+        "procedural": 101
+      },
+      "generation_enabled": false,
+      "original_files": 94,
+      "substitutions": [],
+      "plan_sha256": "5bbf664f264db90b112c724e4fac68858e9880624c3fe0def0d414505f484664",
+      "credits_sha256": "190429612f4c62a0d3b6d57314596ae1ae5bc722447b492a8b8abeebed79d8ab"
+    },
+    "gates": {
+      "checker_pairs": 101,
+      "preflight": 24,
+      "encoded_samples": 24,
+      "shot_triptychs": 50,
+      "showpiece_strips": 10,
+      "native_sample_frames": 17,
+      "gate2_image_review": {
+        "verdict": "PASS",
+        "verdict_reason": "I inspected all 24 preflight timestamps and the overview. The required text remains readable and the principal paper constructions show depth, overlaps and contact. The bridge detail and unsupported cartons warrant attention, with no critical failure or prohibited layout visible. The snapshots cannot establish continuous playback, the final encode or sound quality.",
+        "coverage": {
+          "required": 25,
+          "manually_acknowledged": 25,
+          "native": 24,
+          "reduced_sheets": 1,
+          "complete": true
+        },
+        "counts": {
+          "MINOR": 2,
+          "CRITICAL": 0,
+          "MICRO-POLISH": 2
+        },
+        "scope": "Image review before encoding. The native Gate 1 and final Gate 3 decisions remain independent."
+      },
+      "gate1_native_samples_checked": 4,
+      "final_native_samples_checked": 9,
+      "gate1_native": "unverified",
+      "gate3_native": "unverified",
+      "full_native_visual_review": "unverified"
+    },
+    "audio": {
+      "integrated_lufs": -14.0,
+      "true_peak_dbtp": -2.72,
+      "range_lu": 1.3,
+      "threshold_lufs": -24.0
+    },
+    "motion": {
+      "decoded_frames": 1804,
+      "dead_shot_candidates": 0,
+      "phase_violations": 0,
+      "ambiguous_hold_frames": 1059,
+      "phase_status": "inconclusive_small_decoded_changes",
+      "observed_material_change_fps": 10.832
+    },
+    "screening": {
+      "reduced_sheets": 23,
+      "verdict": "PASS",
+      "verdict_reason": "The 23 sheets support a readable account of a blocked crossing and a misleading count. Two repeated illustrations need stronger cues. No critical fault is visible in the sheets.",
+      "findings": [
+        {
+          "image_ids": [
+            "gate3-progression-0002",
+            "gate3-progression-0004"
+          ],
+          "frames": [
+            504,
+            1217
+          ],
+          "observation": "The customer group doubles as the dispatcher. A single sheet gives little sense of the comparison in the script.",
+          "severity": "MINOR",
+          "fix": "Give the dispatcher a distinct pose and show two records side by side.",
+          "id": "NP-1"
+        },
+        {
+          "image_ids": [
+            "gate3-progression-0003",
+            "gate3-progression-0004"
+          ],
+          "frames": [
+            843,
+            882,
+            1094,
+            1117
+          ],
+          "observation": "The analogue clock stands in for both elapsed time and the dashboard. The GREEN caption lacks a status lamp.",
+          "severity": "MINOR",
+          "fix": "Add a green indicator to distinguish the dashboard from the delivery timer.",
+          "id": "NP-2"
+        },
+        {
+          "image_ids": [
+            "gate3-05-torn_paper_rip-0001"
+          ],
+          "frames": [
+            925
+          ],
+          "observation": "The stamp rim meets the lower edge of COMPLETED.",
+          "severity": "MICRO-POLISH",
+          "fix": "Leave a clear gap above the stamp until the split.",
+          "id": "NP-3"
+        },
+        {
+          "image_ids": [
+            "gate3-08-z_rotation_sweep-0001"
+          ],
+          "frames": [
+            1431
+          ],
+          "observation": "The two striped barrier legs show strong duplicate edges as the title arrives.",
+          "severity": "MICRO-POLISH",
+          "fix": "Fade the trail sooner.",
+          "id": "NP-4"
+        }
+      ],
+      "severity_counts": {
+        "MINOR": 2,
+        "CRITICAL": 0,
+        "MICRO-POLISH": 2
+      }
+    },
+    "provisional_self_scores": {
+      "Layering/depth": 3,
+      "Camera": 3,
+      "Finishing": 4,
+      "Typography/information design": 3,
+      "Editing rhythm": 3,
+      "Sound design": null,
+      "Voice": null,
+      "Writing": 4,
+      "Brand fit": 4
+    },
+    "scope": "Reduced sheets plus a separate Gate 2 image review. Full native Gates 1 and 3, continuous viewing and listening remain open.",
+    "overall_acceptance": "open",
+    "native_evidence": {
+      "gate1_originals": 202,
+      "gate3_pngs": 593,
+      "gate3_sheets": 93,
+      "gate3_frame_index_sha256": "5008f370c40606f223c189abe76efebe32e541bffb1df59b4d28ffc586afe0e2",
+      "gate3_inventory_sha256": "92a828f83a94cd8d07e2b7c6cefd339be779db44f370a6a2fe7eff1093c8bc65",
+      "recovery_samples_checked": [
+        0,
+        925,
+        930,
+        934,
+        940,
+        1415,
+        1419,
+        1427,
+        1431,
+        1803
+      ],
+      "encoded_frame_measurements_sha256": "6e3b607e3f30b3f01d972dc4cbb62c9e7c460065bea195e65e24d9d22728dda7",
+      "showpieces": [
+        {
+          "id": "B02",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            77,
+            81,
+            89,
+            93
+          ]
+        },
+        {
+          "id": "B08",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            351,
+            355,
+            363,
+            367
+          ]
+        },
+        {
+          "id": "B14",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            560,
+            564,
+            572,
+            576
+          ]
+        },
+        {
+          "id": "B21",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            779,
+            783,
+            791,
+            795
+          ]
+        },
+        {
+          "id": "B25",
+          "execution": "torn_paper_rip",
+          "frames": [
+            925,
+            930,
+            934,
+            940
+          ]
+        },
+        {
+          "id": "B30",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1077,
+            1081,
+            1089,
+            1093
+          ]
+        },
+        {
+          "id": "B36",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1276,
+            1280,
+            1288,
+            1292
+          ]
+        },
+        {
+          "id": "B40",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1415,
+            1419,
+            1427,
+            1431
+          ]
+        },
+        {
+          "id": "B42",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1520,
+            1524,
+            1532,
+            1536
+          ]
+        },
+        {
+          "id": "B46",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1651,
+            1655,
+            1663,
+            1667
+          ]
+        }
+      ],
+      "native_physical_scope": "Every selected PNG was extracted. Visual attention was limited to the counts in gates."
+    },
+    "technical_playback": {
+      "movie": "Northvale-Procedural-2955d8a.mp4",
+      "sha256": "ce2eda2d554924dd94727225dd899dfeac766dd39f484aa3ff316130a70610f9",
+      "version": "ffplay version 7.1.6-0+deb13u1 Copyright (c) 2003-2026 the FFmpeg developers",
+      "exit": 0,
+      "utc_end": "2026-12-11T00:18:05.947428+00:00",
+      "settings": [
+        "-hide_banner",
+        "-stats",
+        "-loglevel",
+        "info",
+        "-sync",
+        "audio",
+        "-framedrop",
+        "-x",
+        "640",
+        "-y",
+        "360",
+        "-threads",
+        "4",
+        "-autoexit"
+      ],
+      "scope": "Local FFplay A/V clock exercise with dummy SDL audio and video. No perceptual playback, listening or creative approval.",
+      "nominal_duration_s": 60.13333333333333,
+      "elapsed_seconds": 60.581,
+      "last_clock_s": 60.11,
+      "clock_samples": 1769,
+      "reported_frame_drops": 9,
+      "median_abs_av_offset_s": 0.014,
+      "max_abs_av_offset_s": 0.1,
+      "clock_near_end": true
+    },
+    "gate2_report_sha256": "20f00fb7a219537fed69af465a460ace1aa756b62532e1cba3212c83587e6b4b",
+    "sheet_report_sha256": "6cf9cacca5f50b1868ca3b6efaa7557d44ffa0827fa192cd043d2697857eedcd",
+    "self_score_sha256": "9e94c00a9efcbc0b0479e7d32e314417740cd3269c25dd6ebfb6f7d04e8be5c5",
+    "edition": "Northvale-Procedural-2955d8a.mp4"
+  },
+  {
+    "brand": "voltcrate",
+    "mode": "mixed",
+    "look_preset": "war_room_telemetry",
+    "cadence": "posterize_10",
+    "profile_chart": {
+      "maximum_delta_e": 0.701859126264141,
+      "threshold": 6.0,
+      "passed": true
+    },
+    "bpm": 140,
+    "frames": 1804,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30,
+    "shots": 50,
+    "master_sha256": "b4df99c3291d7cd6bcdff438a707a3e1ee85f3f4c7e766b774240e08c0dbbfeb",
+    "images": {
+      "status": "complete",
+      "planned": 101,
+      "completed": 101,
+      "providers": {
+        "host": 100,
+        "web": 1
+      },
+      "generation_enabled": true,
+      "original_files": 13,
+      "substitutions": [],
+      "plan_sha256": "4f722a6c8930074edd3eebab386e39745ed1469d64556ac05a5b406b7ebc1978",
+      "credits_sha256": "eb6264831cc5e134c46ddce022af95ddeb97ab89140109a17246002fa1545a0b"
+    },
+    "gates": {
+      "checker_pairs": 101,
+      "preflight": 24,
+      "encoded_samples": 24,
+      "shot_triptychs": 50,
+      "showpiece_strips": 10,
+      "native_sample_frames": 17,
+      "gate2_image_review": {
+        "verdict": "PASS",
+        "verdict_reason": "The 24 sampled frames and overview preserve the main copy, material depth and subject contacts. No critical preflight defect or prohibited layout appeared in this sample. The onset of the crisis shows a rider on the span, so the subsequent closure still needs review in the movie. Motion timing and audio are outside this judgment.",
+        "coverage": {
+          "required": 25,
+          "manually_acknowledged": 25,
+          "native": 24,
+          "reduced_sheets": 1,
+          "complete": true
+        },
+        "counts": {
+          "CRITICAL": 0,
+          "MINOR": 3,
+          "MICRO-POLISH": 1
+        },
+        "scope": "Image review before encoding. The native Gate 1 and final Gate 3 decisions remain independent."
+      },
+      "gate1_native_samples_checked": 4,
+      "final_native_samples_checked": 9,
+      "gate1_native": "unverified",
+      "gate3_native": "unverified",
+      "full_native_visual_review": "unverified"
+    },
+    "audio": {
+      "integrated_lufs": -14.01,
+      "true_peak_dbtp": -2.78,
+      "range_lu": 1.3,
+      "threshold_lufs": -24.01
+    },
+    "motion": {
+      "decoded_frames": 1804,
+      "dead_shot_candidates": 0,
+      "phase_violations": 0,
+      "ambiguous_hold_frames": 1163,
+      "phase_status": "inconclusive_small_decoded_changes",
+      "observed_material_change_fps": 10.632
+    },
+    "screening": {
+      "reduced_sheets": 23,
+      "verdict": "PASS",
+      "verdict_reason": "All 23 reduced sheets show a readable route from delivery promise to refund. Two visual cues could mislead viewers, but the captions preserve the meaning. No critical defect is visible on these sheets.",
+      "findings": [
+        {
+          "image_ids": [
+            "gate3-progression-0003",
+            "gate3-06-z_rotation_sweep-0001"
+          ],
+          "frames": [
+            1017,
+            1058,
+            1077,
+            1089
+          ],
+          "observation": "The closed crossing changes from truss to arch to suspension bridge. Both pedestrians and cyclists appear to use it.",
+          "severity": "MINOR",
+          "fix": "Carry one recognisable span through the crisis and stop the courier at a barrier.",
+          "id": "VM-1"
+        },
+        {
+          "image_ids": [
+            "gate3-progression-0004"
+          ],
+          "frames": [
+            1094,
+            1117
+          ],
+          "observation": "The dial needle is in red just before the film says GREEN.",
+          "severity": "MINOR",
+          "fix": "Keep the dial in the green sector through the word GREEN so the misleading success signal is clear.",
+          "id": "VM-2"
+        },
+        {
+          "image_ids": [
+            "gate3-progression-0005"
+          ],
+          "frames": [
+            1576,
+            1590
+          ],
+          "observation": "The desk photograph reaches the lightning mark and the D in PAID.",
+          "severity": "MICRO-POLISH",
+          "fix": "Inset the photo on all sides and preserve a clear area around the logo.",
+          "id": "VM-3"
+        },
+        {
+          "image_ids": [
+            "gate3-08-z_rotation_sweep-0001"
+          ],
+          "frames": [
+            1431
+          ],
+          "observation": "A second image of the beacon shows over REPAIR.",
+          "severity": "MICRO-POLISH",
+          "fix": "Shorten the vertical trail before the word lands.",
+          "id": "VM-4"
+        }
+      ],
+      "severity_counts": {
+        "CRITICAL": 0,
+        "MINOR": 2,
+        "MICRO-POLISH": 2
+      }
+    },
+    "provisional_self_scores": {
+      "Layering/depth": 4,
+      "Camera": 3,
+      "Finishing": 3,
+      "Typography/information design": 3,
+      "Editing rhythm": 3,
+      "Sound design": null,
+      "Voice": null,
+      "Writing": 4,
+      "Brand fit": 4
+    },
+    "scope": "Reduced sheets plus a separate Gate 2 image review. Full native Gates 1 and 3, continuous viewing and listening remain open.",
+    "overall_acceptance": "open",
+    "native_evidence": {
+      "gate1_originals": 202,
+      "gate3_pngs": 592,
+      "gate3_sheets": 93,
+      "gate3_frame_index_sha256": "0ca391a08e746e789aa2eab5513c37ec0669b36e4acfa63dc9172a274a18f810",
+      "gate3_inventory_sha256": "b4fc9b8bb2065851e452578bb9c10f6d9892a4c3cf4af0d244ff8ee596499af2",
+      "recovery_samples_checked": [
+        0,
+        925,
+        930,
+        934,
+        940,
+        1415,
+        1419,
+        1427,
+        1431,
+        1803
+      ],
+      "encoded_frame_measurements_sha256": "f10e810dd724907ce34b7c76f92a22a376d52202d7008972d6d8b589f1f2f0dd",
+      "showpieces": [
+        {
+          "id": "B02",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            77,
+            81,
+            89,
+            93
+          ]
+        },
+        {
+          "id": "B08",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            351,
+            355,
+            363,
+            367
+          ]
+        },
+        {
+          "id": "B14",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            560,
+            564,
+            572,
+            576
+          ]
+        },
+        {
+          "id": "B21",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            779,
+            783,
+            791,
+            795
+          ]
+        },
+        {
+          "id": "B25",
+          "execution": "torn_paper_rip",
+          "frames": [
+            925,
+            930,
+            934,
+            940
+          ]
+        },
+        {
+          "id": "B30",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1077,
+            1081,
+            1089,
+            1093
+          ]
+        },
+        {
+          "id": "B36",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1276,
+            1280,
+            1288,
+            1292
+          ]
+        },
+        {
+          "id": "B40",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1415,
+            1419,
+            1427,
+            1431
+          ]
+        },
+        {
+          "id": "B42",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1520,
+            1524,
+            1532,
+            1536
+          ]
+        },
+        {
+          "id": "B46",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1651,
+            1655,
+            1663,
+            1667
+          ]
+        }
+      ],
+      "native_physical_scope": "Every selected PNG was extracted. Visual attention was limited to the counts in gates."
+    },
+    "technical_playback": {
+      "movie": "Voltcrate-Mixed-2955d8a.mp4",
+      "sha256": "b4df99c3291d7cd6bcdff438a707a3e1ee85f3f4c7e766b774240e08c0dbbfeb",
+      "version": "ffplay version 7.1.6-0+deb13u1 Copyright (c) 2003-2026 the FFmpeg developers",
+      "exit": 0,
+      "utc_end": "2026-12-11T00:19:07.125496+00:00",
+      "settings": [
+        "-hide_banner",
+        "-stats",
+        "-loglevel",
+        "info",
+        "-sync",
+        "audio",
+        "-framedrop",
+        "-x",
+        "640",
+        "-y",
+        "360",
+        "-threads",
+        "4",
+        "-autoexit"
+      ],
+      "scope": "Local FFplay A/V clock exercise with dummy SDL audio and video. No perceptual playback, listening or creative approval.",
+      "nominal_duration_s": 60.13333333333333,
+      "elapsed_seconds": 60.675,
+      "last_clock_s": 60.08,
+      "clock_samples": 1736,
+      "reported_frame_drops": 13,
+      "median_abs_av_offset_s": 0.014,
+      "max_abs_av_offset_s": 0.09,
+      "clock_near_end": true
+    },
+    "gate2_report_sha256": "63d69a660b6faeee3fd272199c3fc479dae73f894463d4a893e05c88e06cb308",
+    "sheet_report_sha256": "497d34b065b2543b2adcfa9abaaf1aaa31fc530bfd728053a546973406872afd",
+    "self_score_sha256": "ee2946eeb6d6620388023ed819072a97b68759be90534928acfd8d1d0645f569",
+    "edition": "Voltcrate-Mixed-2955d8a.mp4"
+  },
+  {
+    "brand": "voltcrate",
+    "mode": "procedural",
+    "look_preset": "war_room_telemetry",
+    "cadence": "posterize_10",
+    "profile_chart": {
+      "maximum_delta_e": 0.701859126264141,
+      "threshold": 6.0,
+      "passed": true
+    },
+    "bpm": 140,
+    "frames": 1804,
+    "resolution": [
+      1920,
+      1080
+    ],
+    "fps": 30,
+    "shots": 50,
+    "master_sha256": "a60de9dc05947aa502b51ef3345d8311cb9d90caac58b82ef1e68a443ce8ca5f",
+    "images": {
+      "status": "complete",
+      "planned": 101,
+      "completed": 101,
+      "providers": {
+        "procedural": 101
+      },
+      "generation_enabled": false,
+      "original_files": 94,
+      "substitutions": [],
+      "plan_sha256": "8b756eba2229fc5cc18ec342852bd079c244a9a0d470ccfdf3f1d2d42af63abc",
+      "credits_sha256": "190429612f4c62a0d3b6d57314596ae1ae5bc722447b492a8b8abeebed79d8ab"
+    },
+    "gates": {
+      "checker_pairs": 101,
+      "preflight": 24,
+      "encoded_samples": 24,
+      "shot_triptychs": 50,
+      "showpiece_strips": 10,
+      "native_sample_frames": 17,
+      "gate2_image_review": {
+        "verdict": "PASS",
+        "verdict_reason": "The 24 frames and overview contain legible essential copy and shaded paper props. The stamp overlaps the heading without erasing its meaning and the tear preserves the departing scene. Similar buildings, secondary carton placement and a tower tangent need refinement. I found no critical frame defect in this sample. It cannot establish full pacing or listening quality.",
+        "coverage": {
+          "required": 25,
+          "manually_acknowledged": 25,
+          "native": 24,
+          "reduced_sheets": 1,
+          "complete": true
+        },
+        "counts": {
+          "MINOR": 3,
+          "CRITICAL": 0,
+          "MICRO-POLISH": 1
+        },
+        "scope": "Image review before encoding. The native Gate 1 and final Gate 3 decisions remain independent."
+      },
+      "gate1_native_samples_checked": 4,
+      "final_native_samples_checked": 9,
+      "gate1_native": "unverified",
+      "gate3_native": "unverified",
+      "full_native_visual_review": "unverified"
+    },
+    "audio": {
+      "integrated_lufs": -14.01,
+      "true_peak_dbtp": -2.78,
+      "range_lu": 1.3,
+      "threshold_lufs": -24.01
+    },
+    "motion": {
+      "decoded_frames": 1804,
+      "dead_shot_candidates": 0,
+      "phase_violations": 0,
+      "ambiguous_hold_frames": 1163,
+      "phase_status": "inconclusive_small_decoded_changes",
+      "observed_material_change_fps": 10.632
+    },
+    "screening": {
+      "reduced_sheets": 23,
+      "verdict": "PASS",
+      "verdict_reason": "The 23 sheets show a complete narrative with a clear closure and repair. The repeated timer and customer group need clearer roles. Despite a partial title overlap, the words remain readable. No critical sheet-level issue is visible.",
+      "findings": [
+        {
+          "image_ids": [
+            "gate3-progression-0002",
+            "gate3-progression-0004"
+          ],
+          "frames": [
+            504,
+            1217
+          ],
+          "observation": "The three people from CUSTOMERS return as the dispatcher. The central figure holds one sheet.",
+          "severity": "MINOR",
+          "fix": "Isolate the dispatcher in another pose with the two records visible.",
+          "id": "VP-1"
+        },
+        {
+          "image_ids": [
+            "gate3-progression-0003",
+            "gate3-progression-0004"
+          ],
+          "frames": [
+            843,
+            882,
+            1094,
+            1117
+          ],
+          "observation": "The pink stopwatch works as both timer and dashboard. The lime rule on the slip is a weak signal for the status GREEN.",
+          "severity": "MINOR",
+          "fix": "Give the dashboard a distinct status lamp and repeat it with the slip.",
+          "id": "VP-2"
+        },
+        {
+          "image_ids": [
+            "gate3-progression-0003",
+            "gate3-05-torn_paper_rip-0001"
+          ],
+          "frames": [
+            914,
+            925
+          ],
+          "observation": "The stamp covers the bottom part of the middle letters in COMPLETED before the deliberate tear.",
+          "severity": "MINOR",
+          "fix": "Reduce the stamp enough to clear the baseline before the rip.",
+          "id": "VP-3"
+        },
+        {
+          "image_ids": [
+            "gate3-09-z_rotation_sweep-0001"
+          ],
+          "frames": [
+            1520,
+            1524
+          ],
+          "observation": "The lime route endpoint crowds the lightning mark.",
+          "severity": "MICRO-POLISH",
+          "fix": "End the route farther below the bolt.",
+          "id": "VP-4"
+        }
+      ],
+      "severity_counts": {
+        "MINOR": 3,
+        "CRITICAL": 0,
+        "MICRO-POLISH": 1
+      }
+    },
+    "provisional_self_scores": {
+      "Layering/depth": 3,
+      "Camera": 3,
+      "Finishing": 4,
+      "Typography/information design": 3,
+      "Editing rhythm": 3,
+      "Sound design": null,
+      "Voice": null,
+      "Writing": 4,
+      "Brand fit": 4
+    },
+    "scope": "Reduced sheets plus a separate Gate 2 image review. Full native Gates 1 and 3, continuous viewing and listening remain open.",
+    "overall_acceptance": "open",
+    "native_evidence": {
+      "gate1_originals": 202,
+      "gate3_pngs": 592,
+      "gate3_sheets": 93,
+      "gate3_frame_index_sha256": "f16a82c3676ccf3cfaf07c64413e00002f38f7303b9707c5563c6338594b96a8",
+      "gate3_inventory_sha256": "9ef8246c99441f2ad2a96fa3e7818ba2780b34892a473de56e4055d760818a9b",
+      "recovery_samples_checked": [
+        0,
+        925,
+        930,
+        934,
+        940,
+        1415,
+        1419,
+        1427,
+        1431,
+        1803
+      ],
+      "encoded_frame_measurements_sha256": "3ad6ab9b55fb8d29369616cf142a11dd69d0d444897ba39780996e8b90e123d4",
+      "showpieces": [
+        {
+          "id": "B02",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            77,
+            81,
+            89,
+            93
+          ]
+        },
+        {
+          "id": "B08",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            351,
+            355,
+            363,
+            367
+          ]
+        },
+        {
+          "id": "B14",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            560,
+            564,
+            572,
+            576
+          ]
+        },
+        {
+          "id": "B21",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            779,
+            783,
+            791,
+            795
+          ]
+        },
+        {
+          "id": "B25",
+          "execution": "torn_paper_rip",
+          "frames": [
+            925,
+            930,
+            934,
+            940
+          ]
+        },
+        {
+          "id": "B30",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1077,
+            1081,
+            1089,
+            1093
+          ]
+        },
+        {
+          "id": "B36",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1276,
+            1280,
+            1288,
+            1292
+          ]
+        },
+        {
+          "id": "B40",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1415,
+            1419,
+            1427,
+            1431
+          ]
+        },
+        {
+          "id": "B42",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1520,
+            1524,
+            1532,
+            1536
+          ]
+        },
+        {
+          "id": "B46",
+          "execution": "z_rotation_sweep",
+          "frames": [
+            1651,
+            1655,
+            1663,
+            1667
+          ]
+        }
+      ],
+      "native_physical_scope": "Every selected PNG was extracted. Visual attention was limited to the counts in gates."
+    },
+    "technical_playback": {
+      "movie": "Voltcrate-Procedural-2955d8a.mp4",
+      "sha256": "a60de9dc05947aa502b51ef3345d8311cb9d90caac58b82ef1e68a443ce8ca5f",
+      "version": "ffplay version 7.1.6-0+deb13u1 Copyright (c) 2003-2026 the FFmpeg developers",
+      "exit": 0,
+      "utc_end": "2026-12-11T00:20:07.894975+00:00",
+      "settings": [
+        "-hide_banner",
+        "-stats",
+        "-loglevel",
+        "info",
+        "-sync",
+        "audio",
+        "-framedrop",
+        "-x",
+        "640",
+        "-y",
+        "360",
+        "-threads",
+        "4",
+        "-autoexit"
+      ],
+      "scope": "Local FFplay A/V clock exercise with dummy SDL audio and video. No perceptual playback, listening or creative approval.",
+      "nominal_duration_s": 60.13333333333333,
+      "elapsed_seconds": 60.447,
+      "last_clock_s": 60.07,
+      "clock_samples": 1759,
+      "reported_frame_drops": 11,
+      "median_abs_av_offset_s": 0.016,
+      "max_abs_av_offset_s": 0.073,
+      "clock_near_end": true
+    },
+    "gate2_report_sha256": "3c11f4562c7ee15c91e532a1fe722857269d04fee107d77d3e72a08336b55af0",
+    "sheet_report_sha256": "2a46b394791079eed85261f77163a1f98bd84ce813281b6eb332a25dbea0784e",
+    "self_score_sha256": "85b35bf4f2c29daebc6f22cf295b76012f01fc7c2b10cd8020461f00976595fa",
+    "edition": "Voltcrate-Procedural-2955d8a.mp4"
+  }
+]

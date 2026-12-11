@@ -1,5 +1,9 @@
 # Aster Relay collage revision review
 
+See the [later four-film verification](../verification-2955d8a/README.md)
+for a fresh encode of each edition, including the revised Voltcrate mixed film.
+The historical observations below describe the earlier working copies.
+
 **10 December 2026 · Technical observations from the working builds · Creative review open**
 
 The [original four masters](../../../examples/documentary-demo/collage-results.json)
