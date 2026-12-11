@@ -1,6 +1,140 @@
 {
   "type": "object",
   "properties": {
+    "copy_budget": {
+      "type": "object",
+      "properties": {
+        "characters": {
+          "type": "object",
+          "properties": {
+            "median": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "p90": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "median",
+            "p90"
+          ],
+          "additionalProperties": false
+        },
+        "lines": {
+          "type": "object",
+          "properties": {
+            "title": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "lower_third": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "caption": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 2
+            },
+            "thumbnail": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "label": {
+              "type": "integer",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "title",
+            "lower_third",
+            "caption",
+            "thumbnail",
+            "label"
+          ],
+          "additionalProperties": false
+        },
+        "case": {
+          "enum": [
+            "mixed",
+            "sentence",
+            "upper",
+            "lower"
+          ]
+        },
+        "punctuation": {
+          "type": "object",
+          "properties": {
+            "used": {
+              "type": "string"
+            },
+            "never": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "used",
+            "never"
+          ],
+          "additionalProperties": false
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 2,
+          "maxItems": 3
+        },
+        "width_factors": {
+          "type": "object",
+          "properties": {
+            "body": {
+              "type": "number",
+              "minimum": 1
+            },
+            "display": {
+              "type": "number",
+              "minimum": 1
+            },
+            "caption": {
+              "type": "number",
+              "minimum": 1
+            }
+          },
+          "required": [
+            "body",
+            "display",
+            "caption"
+          ],
+          "additionalProperties": {
+            "type": "number",
+            "minimum": 1
+          }
+        }
+      },
+      "required": [
+        "characters",
+        "lines",
+        "case",
+        "punctuation",
+        "examples",
+        "width_factors"
+      ],
+      "additionalProperties": false
+    },
+    "speech_wps": {
+      "type": "array",
+      "items": {
+        "type": "number",
+        "minimum": 0.01
+      },
+      "minItems": 2,
+      "maxItems": 2
+    },
     "schema": {
       "const": "documentary-look-profile/1"
     },

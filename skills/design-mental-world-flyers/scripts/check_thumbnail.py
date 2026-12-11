@@ -206,6 +206,8 @@ def _text_region(record, profile, base):
         if not isinstance(exact["color"], str) or ImageColor.getcolor(exact["color"], "RGBA") != expected_colour:
             raise ValueError("Text colour differs from the profile thumbnail text role")
     exact["color"] = profile["palette"][role]
+    if "copy_budget" in profile:
+        exact.update(_copy_budget=profile["copy_budget"], copy_kind="thumbnail")
     raster = render_type(exact, frame=0, fps=24, asset_root=base)
     expected_mask = Image.new("L", MASTER_SIZE)
     expected_mask.paste(raster.getchannel("A"), tuple(position))
