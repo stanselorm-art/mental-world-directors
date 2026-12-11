@@ -103,3 +103,7 @@ Save deliverables to the project output folder and give the user the paths. Use 
 - `references/flyer-layout-manifest.md`: checker contract and example.
 - `references/production-qa.md`: visual/factual/delivery gate.
 - `references/spearix-example.md`: confirmed identity, latest approved film benchmark and historical sample; not a template for other brands.
+
+## Visual specificity
+
+Apply the [visual taste review](../direct-mental-world-motion/references/visual-taste.md) to every hero, comparison and label. Check actual output for generic shortcuts.

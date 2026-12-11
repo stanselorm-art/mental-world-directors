@@ -164,3 +164,7 @@ All abbreviated reference filenames above are under `references/`.
 | Shot construction and motion | `directing-core.md`, `shot-specification.md`, `reference-led-direction.md`, `choreography-schema.md` |
 | Continuity and evidence | `shot-uniqueness-and-continuity.md`, `transition-grammar.md`, `causal-contact-and-copy.md`, `final-export-evidence.md` |
 | Sound and final review | `sound-design.md`, `quality-triage.md`, `production-qa.md`, `reference-study.md` |
+
+## Visual specificity
+
+Apply the [visual taste review](references/visual-taste.md) to every hero, comparison and label. Check actual output for generic shortcuts.

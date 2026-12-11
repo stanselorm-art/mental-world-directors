@@ -12,6 +12,22 @@ DECISIONS=('belief','scales','thread','invisible','skeleton','revisits','labels'
            'honesty_tags','big_move','density')
 
 
+NEVER={'dot_badge','dot_pill','step_card','duplicate_headline','bar_rows','dashed_link',
+       'frosted_content','four_cards','fake_artifact','mannequin','dim_mechanism','gradient_subject'}
+
+
+def taste(shot):
+    errors=sorted(NEVER.intersection(shot.get('treatments',())))
+    if shot.get('card_count',0)>=4:
+        errors.append('Split the simultaneous cards')
+    title=str(shot.get('title','')).strip().casefold()
+    if title and title==str(shot.get('caption','')).strip().casefold():
+        errors.append('Headline repeats caption')
+    if any(abs(a-b)<.5 for a in shot.get('label_times',[]) for b in shot.get('number_times',[])):
+        errors.append('Separate the label and number')
+    return errors
+
+
 def digest(value):
     return hashlib.sha256(json.dumps(value,sort_keys=True,ensure_ascii=False).encode()).hexdigest()
 
@@ -32,6 +48,7 @@ def validate_plan(plan):
         if not re.fullmatch(r'[\w-]+',sid) or sid in seen:
             errors.append('Invalid shot identity')
         seen.add(sid)
+        errors.extend(sid+" "+error for error in taste(shot))
         for name in ('sentence','words','thing','references','verb','cues','hands_over'):
             if not shot.get(name) or not str(shot[name]).strip():
                 errors.append(f'{sid} lacks {name}')
