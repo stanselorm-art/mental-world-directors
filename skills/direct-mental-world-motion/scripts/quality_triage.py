@@ -781,7 +781,7 @@ def _checked_review_index(directory, identity, extracted, video, manifest, plan,
 
 def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ffprobe=None,
                    timeout=600, max_pixels=16777216, review_evidence=False,
-                   scene=None, render_manifest=None, encode_report=None):
+                   scene=None, render_manifest=None, encode_report=None, motion_plan=None):
     """Return a warning-only report and publish it plus its auditable sidecar."""
     if isinstance(timeout, bool) or not isinstance(timeout, (int, float)) or not math.isfinite(timeout) or not 0 < timeout <= 86400:
         raise ValueError("timeout must be positive, finite and at most 86400 seconds")
@@ -901,6 +901,13 @@ def quality_triage(video, manifest, output, *, annotations=None, ffmpeg=None, ff
             "files": [{"path": path.name, "sha256": digest(path)} for path in sorted(stage.iterdir()) if path.is_file()]}
         if review_record is not None:
             report["review_evidence"] = review_record
+        if motion_plan is not None:
+            from motion_qa import audit
+            spec = motion_plan if isinstance(motion_plan,dict) else json.loads(Path(motion_plan).read_text(encoding="utf8"))
+            strict = audit(video, spec, stage / "motion")
+            if strict.get("sha256") != video_hash or not strict["passed"]:
+                raise ValueError("Motion QA failed: " + ", ".join(strict["errors"]))
+            report["motion_qa"] = strict
         _write(stage / "_report_pending.json", report)
         if output.exists() or output.is_symlink() or sidecar.exists() or sidecar.is_symlink():
             raise ValueError("Output appeared during triage; existing work was preserved")
@@ -952,6 +959,7 @@ def main(argv=None):
     parser.add_argument("manifest", type=Path)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--annotations", type=Path)
+    parser.add_argument("--motion-plan", type=Path, help="Run strict voice and motion checks before publishing triage")
     parser.add_argument("--scene", type=Path, help="Exact compositor scene, bound by --render-manifest; enables automatic source-layout warnings")
     parser.add_argument("--render-manifest", type=Path, help="Completed native compositor checkpoint/render receipt binding the scene and encoded movie")
     parser.add_argument("--encode-report", type=Path, help="Pipeline finish encode.json binding this exact picture checkpoint and final movie; omit only when render receipt contains its own encode record")
