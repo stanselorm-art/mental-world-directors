@@ -593,6 +593,9 @@ def validate(data, stage="plan", base_dir=Path("."), expected_shots=None):
         return start, end
 
     data = obj(data, "manifest")
+    if "film_decisions" in data or any(isinstance(s, dict) and "cues" in s for s in (data.get("shots") or []) if isinstance(data.get("shots"), list)):
+        from visual_plan import validate_plan
+        errors.extend(validate_plan(data))
     if data.get("schema") != SCHEMA or stage not in {"plan", "final"}:
         fail(f"Require schema {SCHEMA!r} and stage plan or final; old ledgers are not accepted")
         return result()
