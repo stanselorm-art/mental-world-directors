@@ -62,6 +62,10 @@ def _text(canvas,spec,text,box,*,frame,fps,asset_root,size=None,color=None,align
     is_label=size is not None and size==spec.get("label_size",max(12,round(spec.get("font_size",36)*.55)))
     selected_font=spec.get("label_font") if is_label else None
     typed={"size":[w,h],"font":selected_font or spec.get("font",spec.get("fontpath")),"font_index":spec.get("font_index",0),"font_size":size or spec.get("font_size",36),"text":text,"color":color or spec.get("color",legacy_color("component_ink")),"tracking":spec.get("tracking",0),"line_spacing":spec.get("line_spacing",1.1),"padding":3,"align":align,"vertical_align":"middle"}
+    if "_copy_budget" in spec:
+        kind = spec.get("component",spec.get("type"))
+        typed["_copy_budget"] = spec["_copy_budget"]
+        typed["copy_kind"] = "lower_third" if kind=="lower_third" else "label" if is_label else "title"
     if extra: typed.update(extra)
     # The component is already skinned. Preserve its cue semantics without
     # resolving fonts or colours again or changing the authored copy.

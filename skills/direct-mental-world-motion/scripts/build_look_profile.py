@@ -32,7 +32,7 @@ DEFAULT_CATALOG = REPO_ROOT / "assets/fonts/catalog.json"
 DEFAULT_COLLAGE_CATALOG = REPO_ROOT / "assets/fonts/collage-catalog.json"
 ENGINE = Path(__file__).with_name("brand_engine_cli.cjs")
 STYLE_SECTIONS = ("palette", "textures", "finishing", "motion", "transition_preferences", "component_skin", "sound", "thumbnail")
-KIT_KEYS = {"schema", "name", "fictional", "brand", "archetypes", "worlds", "journey", "palette", "fonts", "textures", "finishing", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "grade_options", "logo", "description", "guidelines", "brand_role", "subject", "look_preset", "cadence", "cadence_phase", "era_split", "collage_typography"}
+KIT_KEYS = {"sound_palette", "marks_per_minute", "copy_budget", "speech_wps", "schema", "name", "fictional", "brand", "archetypes", "worlds", "journey", "palette", "fonts", "textures", "finishing", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "grade_options", "logo", "description", "guidelines", "brand_role", "subject", "look_preset", "cadence", "cadence_phase", "era_split", "collage_typography"}
 ENGINE_KEYS = {"name", "archetypes", "worlds", "journey", "brightness", "saturation", "neutral_world", "primary_font", "secondary_font", "aesthetics", "approved_aesthetic_override", "hue_mode", "hues", "expression_weights", "expression_weight_units"}
 
 
@@ -646,6 +646,11 @@ def build_profile(kit=None, descriptor=None, *, output, font_catalog=None, overr
                 _record_origins(origins, section, values, "derived", "references/brand-look-system.md#world-and-personality-mapping", "Documented interpretation of supplied ordered archetypes and world; never an engine palette override")
         if "finishing" in source and "grade" in source["finishing"]:
             raise ProfileError("Supply grade_options; finishing.grade is generated once from the palette")
+        for section in ("sound_palette", "marks_per_minute", "copy_budget", "speech_wps"):
+            if section in source:
+                profile[section] = deepcopy(source[section])
+                _record_origins(origins, section, source[section], source_kind, source_reference,
+                                "Supplied editorial limits, subject to readability checks")
         for section in STYLE_SECTIONS:
             if section not in source:
                 continue

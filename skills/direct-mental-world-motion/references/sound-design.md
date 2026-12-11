@@ -505,3 +505,15 @@ Review every meaningful camera, transition, type and graphic event against its s
 Keep technical status, timing evidence and listening findings separate. Record the reviewed file/hash, interval, method, literal findings and changes. If no listening interface is available, keep listening, narrative hierarchy and voice performance **unverified**. Do not assign a high sound/voice quality score because FFmpeg completed or the loudness target passed. After a fix, rerender affected buses, remaster, recheck PCM and actual encoded audio, and inspect neighboring cue relationships.
 
 Primary filter references are the official FFmpeg documentation for [sidechaincompress](https://ffmpeg.org/ffmpeg-filters.html#sidechaincompress), [amix](https://ffmpeg.org/ffmpeg-filters.html#amix), [loudnorm](https://ffmpeg.org/ffmpeg-filters.html#loudnorm), [ebur128](https://ffmpeg.org/ffmpeg-filters.html#ebur128), [highpass](https://ffmpeg.org/ffmpeg-filters.html#highpass) and [aresample](https://ffmpeg.org/ffmpeg-filters.html#aresample). The placement choices and synthesis defaults in this guide are authored starting points. The exact installed tool's help, saved commands and actual output measurements establish what ran in a particular project.
+
+## Spotting the event
+
+Use sound_entry to audition a seeded local effect. Its ID, family, intended use, parameters and measured peak offset travel with the recorded choice. Put only heard and explicitly approved IDs in the kit sound_palette. Pass marks_per_minute as a lower and upper bound for brand films. Leave the palette empty pending review. An event_bus audition is a listening copy and cannot stand in for approval. Keep documentary accents sparse. Count 12 to 30 meaningful events per minute in vertical clips. Delete any effect without a punch, number, highlight, click or surface contact.
+
+Supply the contact frame to event_bus. It subtracts the measured peak offset and checks the bus length. Peak targets in dBFS are −12 for marks, −15 for moves and −9.5 for weight. Mix buses linearly. Use presence to compare each 10 ms window with the voice and listen for masking. Use write_pair to print equal-length dry and designed controls with shared headroom. Meter the encoded delivery separately.
+
+## Voice before music
+
+Keep the raw complete recording. Make at most three new takes for named problems. Never assemble a take sentence by sentence. For narration only, pace_take shortens excess air before applying one uniform tempo factor and returns the updated word spans. Inspect trimmed joins and rebuild every cue from the new alignment. Presenter timing is protected.
+
+Identify the harshest or least intelligible passage, then call voice_chain with its start and the word map. Compare clarity EQ around 300 and 3800 Hz, expansion with protected endings and optional low-mid warmth in sequence. Each A/B recording places the unmodified excerpt first, then 250 ms of silence and the candidate. Listen at matching volume. Preserve pitch. Keep the score ducked during speech.

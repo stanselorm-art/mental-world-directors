@@ -1,0 +1,9 @@
+# When a directing instruction conflicts with the film
+
+Start in the existing mode. Keep the 16:9 master and recompose portrait as its own short edit. Never crop blindly. A full-size shot always retains the world, the mechanism and the conscious message. In mental_world, a richly specific inanimate symbol still carries that message. In documentary use the actual mechanism. The established uniqueness comparisons and continuity evidence remain compulsory in both.
+
+Calculate the shot count first with plan_timing. The default score is 140 BPM unless the approved project supplies a different tempo. A real pause may move the boundary within half a second. Record an exception where speech forces a continuous handoff. Do not change the count to fit available pauses. A move between scales uses one of the existing six semantic transitions. Bind its physical execution to that meaning. Duck the score beneath narration. A short can use voice and effects alone.
+
+The brand profile supplies type, colour and motion personality, including its existing grade. Texture, finish and cadence recipes cannot replace those choices. Preserve readable contrast and type minima. A live hold must show measurable change. Apply 1.2 seconds to shorts, 2.5 to brand work and 4.0 to documentary. Measure the final encoded version against the full Documentary Grade rubric. A mechanical pass alone cannot settle a listening or aesthetic judgment.
+
+Ask for a topic or previous results directly. Keep recording and word alignment local. Use supplied logos. Only a documented licensed or official press image can bring a third-party mark into factual commentary. The manual presenter fallback uses four landmarks from this master, with a drawn-back check. Review five portrait openings or two to three landscape openings. A request for comments requires the owner’s existing automation. Export locally without posting.

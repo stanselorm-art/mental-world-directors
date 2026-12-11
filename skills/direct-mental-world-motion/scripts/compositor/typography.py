@@ -217,6 +217,10 @@ def render_type(spec, *, frame, fps, asset_root, look_profile=None):
         while current and current[-1]["blank"]:
             current.pop()
         lines.append(current)
+    if "_copy_budget" in spec:
+        from caption_craft import check_copy
+        painted = "\n".join("".join(t["text"] for t in row) for row in lines)
+        check_copy(painted, spec.get("copy_kind", "title"), font, inner_w, spec["_copy_budget"])
     required_h = (ascent+descent) + max(0, len(lines)-1)*line_h
     if required_h > inner_h+1e-6:
         raise ValueError(f"Text overflow: {len(lines)} lines need {required_h:.1f}px, available {inner_h:.1f}px")

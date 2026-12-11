@@ -260,3 +260,9 @@ The extractor records exact decoded-frame mappings, image hashes, native lossles
 The [Spearix reference](skills/direct-mental-world-motion/references/spearix-example.md) records the confirmed identity and the approved **The Theatre of Value** production standard. New scripts receive their own assets and compositions. The finished reference film, private editable production project and audio stems are not included in this repository.
 
 See [SOURCE_NOTES.md](SOURCE_NOTES.md) for source provenance and the scope of this public export. No repository-wide license has been selected.
+
+## Editorial craft
+
+The [editorial workflow](skills/direct-mental-world-motion/references/production-workflow.md) is opt-in. Follow [the priority rules](skills/direct-mental-world-motion/references/editorial-priority.md) when combining it with earlier production modes.
+
+Build the [documentary and short](examples/documentary-demo/CRAFT_FILM.md) or the [synthetic presenter](examples/presenter-demo/README.md). The examples print review copies and keep publication approval separate.

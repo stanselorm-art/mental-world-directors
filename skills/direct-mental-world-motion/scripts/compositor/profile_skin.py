@@ -179,6 +179,8 @@ def skin_type(spec, profile, *, font_role=None, color_role=None):
             "amount": profile["motion"]["overshoot"],
             "radius": max(1, skin["line_width"] * 1.5),
         }
+    if "copy_budget" in profile:
+        out["_copy_budget"] = deepcopy(profile["copy_budget"])
     out["_profile_bound"] = True
     out["_profile_motion"] = deepcopy(profile["motion"])
     out["_profile_sound"] = deepcopy(profile["sound"])

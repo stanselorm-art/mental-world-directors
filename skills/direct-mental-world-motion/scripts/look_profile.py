@@ -33,7 +33,7 @@ CRAFT = deepcopy(SCHEMA["properties"]["craft"]["const"])
 PALETTE_ROLES = tuple(SCHEMA["properties"]["palette"]["properties"])
 FONT_ROLES = ("display", "text", "numerals")
 SEMANTIC_SECTIONS = ("brand", "palette", "brand_colors", "fonts", "textures", "finishing", "grade", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "craft",
-                     "look_preset", "cadence", "cadence_phase", "preset_calibration", "era_split", "collage_typography")
+                     "look_preset", "cadence", "cadence_phase", "preset_calibration", "era_split", "collage_typography", "sound_palette", "marks_per_minute", "copy_budget", "speech_wps")
 LOOK_PRESETS = ("archival_crt", "parchment_scrapbook", "era_split", "cyanotype_blueprint", "broadsheet_microfilm", "war_room_telemetry")
 CADENCES = ("smooth", "posterize_10", "posterize_12")
 CONTRAST_PAIRS = (("ink", "base"), ("paper_ink", "paper"), ("accent_ink", "primary_accent"))
@@ -486,6 +486,16 @@ def validate_profile(profile, root, repair=False, *, check_files=True):
     errors.extend(schema_errors(candidate))
     if errors:
         return {"passed": False, "errors": errors, "warnings": warnings, "measurements": measurements, "profile": candidate, "assets": [], "rebuild_required": bool(changed)}
+    if "copy_budget" in candidate:
+        budget = candidate["copy_budget"]
+        if budget["characters"]["median"] > budget["characters"]["p90"]:
+            errors.append("Copy budget median exceeds p90")
+        if set(budget["punctuation"]["used"]) & set(budget["punctuation"]["never"]):
+            errors.append("Punctuation rules conflict")
+        if any(len(line)>budget["characters"]["p90"] for line in budget["examples"]):
+            errors.append("Example exceeds the brand's copy budget")
+    if "speech_wps" in candidate and candidate["speech_wps"][0]>candidate["speech_wps"][1]:
+        errors.append("Invalid speech pace range")
     optional_errors = optional_style_errors(candidate)
     errors.extend(optional_errors)
     if "collage_typography" in candidate or set(candidate["fonts"]) - set(FONT_ROLES):

@@ -452,3 +452,9 @@ both looks. They introduce no brand-specific colour, typeface, texture or sound
 setting and no new third-party code or assets. The failed candidate and partial
 review remain historical evidence; later delivery records must identify the
 new source and actual output bytes separately.
+
+## Editorial engineering
+
+short-form explainer craft techniques, studied and rewritten
+
+The new planning, caption, measurement and presenter tools were independently written from a textual brief. They use the existing local font records and synthesized sound kit. No external product files or audio were imported.

@@ -918,5 +918,138 @@ def main():
         return 2
 
 
+# Editorial effects are authored on word contacts. Existing event projects keep their own mix.
+FAMILIES = {
+    "rise": ("riser",),
+    "move": ("whoosh", "page_turn", "page_flip", "zipper"),
+    "weight": tuple(sorted(BASS_EFFECTS)),
+    "texture": ("paper_rustle", "paper_crinkle", "room_tone", "pen_scratch", "burn_crackle", "paper_rip"),
+    "tone": ("sonar", "soft_ui_pop", "coin"),
+}
+MEANING = {
+    "rise":"Anticipate a reveal that changes the interpretation.",
+    "move":"Follow the physical sweep of the named object.",
+    "weight":"Mark a single heavy contact or decisive reversal.",
+    "texture":"Locate the surface being handled.",
+    "tone":"Confirm a measured change in state.",
+    "mark":"Punctuate a click, highlight or recorded number.",
+}
+
+
+def sound_entry(kind, duration=.24, seed=0, parameters=None):
+    family=next((k for k,v in FAMILIES.items() if kind in v),"mark")
+    data=generate_sound(kind,duration,seed=seed,**(parameters or {}))
+    offset=int(np.argmax(np.abs(data)))
+    level={"move":-15,"weight":-9.5,"texture":-18,"rise":-15}.get(family,-12)
+    if not np.isfinite(data).all() or np.max(np.abs(data))==0:
+        raise ValueError("Unusable synthesis")
+    meta=dict(id=kind,family=family,use=MEANING[family],offset_samples=offset,
+              peak_dbfs=level,duration=duration,seed=seed)
+    return meta,data*(10**(level/20)/abs(data[offset]))
+
+
+def event_bus(length, events, profile, mode, fps, audition=False):
+    palette=profile.get("sound_palette",[])
+    budget={"shorts":(12,30),"documentary":(0,9)}.get(mode,profile.get("marks_per_minute"))
+    if not budget or not budget[0] <= len(events)*60*SAMPLE_RATE/length <= budget[1]:
+        raise ValueError("Mark density outside the format budget")
+    bus=np.zeros(length,dtype=np.float32)
+    rows=[]
+    for i,event in enumerate(events):
+        name=event["id"]
+        if name not in palette and not audition:
+            raise ValueError("Play and approve the new sound before use")
+        if event.get("meaning") not in {"click","contact","number","highlight","punch"}:
+            raise ValueError("Missing physical or editorial cause")
+        params=profile["sound"].get("sfx_parameters",{}).get(name,{})
+        meta,samples=sound_entry(name,event.get("duration",.24),i,params)
+        target=round(event["frame"]*SAMPLE_RATE/fps)
+        start=target-meta["offset_samples"]
+        if start<0 or start+len(samples)>length:
+            raise ValueError("Sound crosses master boundary")
+        bus[start:start+len(samples)] += samples
+        rows.append({**event,**meta,"sample":target,"start":start,"audition":audition})
+    return bus,rows
+
+
+def presence(mix,dry,marks):
+    if mix.shape!=dry.shape:
+        raise ValueError("Dry and designed buses must cover identical samples")
+    result=[]
+    for row in marks:
+        i=row["sample"]
+        region=slice(max(i-240,0),i+240)
+        peak=float(np.max(np.abs(mix[region]-dry[region])))
+        voice=float(np.max(np.abs(dry[region])))
+        result.append({"sample":i,"peak_delta":peak,"voice_peak":voice,
+                       "relative_db":20*math.log10(max(1e-9,peak)/max(1e-9,voice)),
+                       "present":peak>max(.001,voice*.025)})
+    return result
+
+
+def _filter_mono(audio, filters):
+    result=subprocess.run(["ffmpeg","-v","error","-f","f32le","-ar","48000","-ac","1",
+        "-i","-","-af",filters,"-ar","48000","-f","f32le","-"],check=True,
+        input=np.asarray(audio,dtype="<f4").tobytes(),stdout=subprocess.PIPE)
+    return np.frombuffer(result.stdout,dtype="<f4").copy()
+
+
+def voice_chain(raw,words,folder,worst_start,thin=False):
+    folder=Path(folder)
+    folder.mkdir(exist_ok=True,parents=True)
+    if not 0<=worst_start<len(raw)/SAMPLE_RATE or not words:
+        raise ValueError("Select an aligned voice excerpt")
+    region=slice(round(worst_start*SAMPLE_RATE),round((worst_start+4)*SAMPLE_RATE))
+    eq=_filter_mono(raw,"equalizer=f=300:t=q:w=1:g=-2,equalizer=f=3800:t=q:w=1:g=2")
+    # A 10 ms envelope controls gentle downward expansion between words.
+    chunks=np.pad(eq,(0,-len(eq)%480)).reshape(-1,480)
+    rms=np.sqrt((chunks**2).mean(axis=1))
+    gains=np.clip((rms/.018)**.45,.32,1)
+    for w in words:
+        gains[max(0,int(w["end"]*100)-12):int(w["end"]*100)+9]=1
+    expanded=eq*np.interp(np.arange(len(eq))/480,np.arange(len(gains))+.5,gains)
+    passes=[("clarity",raw,eq),("expansion",eq,expanded)]
+    if thin:
+        passes.append(("warmth",expanded,_filter_mono(expanded,"equalizer=f=180:t=q:w=.8:g=1.4")))
+    for name,before,after in passes:
+        ab=np.concatenate((before[region],np.zeros(12000),after[region]))
+        _wav(folder/(name+"-AB.wav"),np.column_stack((ab,ab)))
+    return passes[-1][2]
+
+
+def pace_take(raw, words, speed, mode, retakes=(), pause_cap=None):
+    if mode=="presenter" or len(retakes)>3 or not all(x.strip() for x in retakes) or not .5<=speed<=2:
+        raise ValueError("Use one whole narration take and named retake reasons only")
+    cap=pause_cap or {"shorts":.38,"documentary":1.25,"brand":.75}[mode]
+    kept=[]
+    rows=copy.deepcopy(words)
+    removed=prev=0
+    for i,w in enumerate(words):
+        a,b=[round(w[k]*SAMPLE_RATE) for k in ("start","end")]
+        if a<prev or b<=a or b>len(raw):
+            raise ValueError("Invalid word span")
+        excess=max(0,a-prev-round(cap*SAMPLE_RATE))
+        if excess:
+            mid=(a+prev-excess)//2
+            kept.extend([raw[prev:mid],raw[mid+excess:b]])
+            removed+=excess
+        else:
+            kept.append(raw[prev:b])
+        rows[i].update(start=(a-removed)/SAMPLE_RATE/speed,end=(b-removed)/SAMPLE_RATE/speed)
+        prev=b
+    audio=np.concatenate(kept+[raw[prev:prev+round(cap*SAMPLE_RATE)]])
+    return (_filter_mono(audio,f"atempo={speed}") if speed!=1 else audio),rows
+
+
+def write_pair(folder,voice,bus):
+    folder=Path(folder)
+    folder.mkdir(parents=True,exist_ok=True)
+    mixed=voice+bus
+    scale=min(1,.89/max(.001,float(np.max(np.abs(mixed))),float(np.max(np.abs(voice)))))
+    for name,signal in (("dry",voice),("designed",mixed)):
+        _wav(folder/(name+".wav"),np.column_stack((signal,signal))*scale)
+    return scale
+
+
 if __name__ == "__main__":
     raise SystemExit(main())

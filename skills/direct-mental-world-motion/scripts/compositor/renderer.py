@@ -472,6 +472,9 @@ class Renderer:
     def __init__(self, scene, asset_root, *, scale=1, subframes=None):
         self.root = Path(asset_root).resolve()
         self._input_scene = deepcopy(scene)
+        if "word_alignment" in scene:
+            from word_clock import bind_scene as bind_clock
+            scene = bind_clock(scene)
         scene, self.profile = bind_scene(collage_scenes.compile_scene(scene, self.root), self.root)
         scene = prepare_motion_scene(scene, self.profile)
         scene = prepare_collage_scene(scene, self.profile)
@@ -1332,6 +1335,18 @@ class Renderer:
 
     def render(self, frame, *, finishing=True):
         if type(frame) is not int or not 0 <= frame < self.scene["total_frames"]: raise ValueError("Frame must be a global integer inside the film")
+        if "word_alignment" in self.scene:
+            # Keep a complete, opaque incoming composition ready under the outgoing one.
+            # Build on direct seeks too. Do not leak its subject across the editorial cut.
+            for incoming in self.scene["shots"][1:]:
+                cut = incoming["start_frame"]
+                if frame < cut <= frame + 6:
+                    if getattr(self, "_ready_for", None) != cut:
+                        self._ready_plane = self.shot(incoming, cut)
+                        if np.min(self._ready_plane[:, :, 3]) < .999:
+                            raise ValueError(f"Transparent handover base for {incoming['id']}")
+                        self._ready_for = cut
+                    break
         source = self.delivery_source_frame(frame)
         if type(source) is not int or not 0 <= source <= frame: raise ValueError("Delivery source mapping must retain a valid prior integer frame")
         key = (source, bool(finishing))
@@ -1413,6 +1428,9 @@ class Renderer:
 def scene_assets(scene, root):
     """Only actual source fields are paths: SVG map geometry is never a file."""
     paths = set(); root = Path(root)
+    if "word_alignment" in scene:
+        from word_clock import bind_scene as bind_clock
+        scene = bind_clock(scene)
     compiled = collage_scenes.compile_scene(scene, root)
     scene, profile = bind_scene(compiled, root)
     if compiled is not scene and any(shot.get("_collage_groups") for shot in scene.get("shots", [])):

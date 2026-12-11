@@ -611,6 +611,13 @@ def validate(data, stage="plan", base_dir=Path("."), expected_shots=None):
     if expected_shots is not None and (not integer(expected_shots) or expected_shots != count):
         fail("expected_shots disagrees with the external approved formula count")
     shots = array(data.get("shots"), "shots")
+    if "film_decisions" in data or any(isinstance(s, dict) and "cues" in s for s in shots):
+        from visual_plan import validate_plan
+        try:
+            errors.extend(validate_plan(data))
+        except (TypeError, AttributeError, KeyError, ValueError) as exc:
+            fail("Malformed editorial fields: " + str(exc))
+            return result()
     if len(shots) != count:
         fail("shots must contain exactly expected_shots entries")
     prior, keys, structures, motifs, bounds, cursor = [], {}, {}, {}, {}, 0

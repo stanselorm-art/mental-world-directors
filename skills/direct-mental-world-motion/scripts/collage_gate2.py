@@ -119,6 +119,11 @@ def build_gate2(scene_path, output_dir, *, landmarks=None, workers=1,
     scene_path = sources.add("scene", local_file(scene_path))
     scene_sha = digest(scene_path)
     scene = read_json(scene_path)
+    from visual_plan import taste
+    for shot in scene.get("shots", []):
+        violations = taste(shot)
+        if violations:
+            raise ValueError(f"Gate 2 / {shot.get('id')} / {violations}")
     renderer = Renderer(scene, scene_path.parent, scale=1)
     if renderer.profile is None:
         raise ValueError("Collage Gate 2 needs the scene's actual validated look_profile; existing legacy render/styleframe tools remain available")

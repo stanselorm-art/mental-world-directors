@@ -396,6 +396,9 @@ def _layout(spec, text, asset_root, *, size=None, color=None, padding=None,
              "align": align or spec.get("align", "center"),
              "vertical_align": vertical or spec.get("vertical_align", "middle"),
              "wrap": spec.get("wrap", True)}
+    if "_copy_budget" in spec:
+        typed["_copy_budget"] = spec["_copy_budget"]
+        typed["copy_kind"] = spec.get("copy_kind","title")
     return render_type(typed, frame=0, fps=1, asset_root=asset_root)
 
 
