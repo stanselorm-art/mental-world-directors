@@ -1,6 +1,17 @@
 {
   "type": "object",
   "properties": {
+    "sound_palette": {
+      "type": "array",
+      "items": {"type": "string", "minLength": 1},
+      "uniqueItems": true
+    },
+    "marks_per_minute": {
+      "type": "array",
+      "minItems": 2,
+      "maxItems": 2,
+      "items": {"type":"number", "minimum":0}
+    },
     "copy_budget": {
       "type": "object",
       "properties": {

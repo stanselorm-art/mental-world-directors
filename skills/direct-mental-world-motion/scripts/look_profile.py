@@ -33,7 +33,7 @@ CRAFT = deepcopy(SCHEMA["properties"]["craft"]["const"])
 PALETTE_ROLES = tuple(SCHEMA["properties"]["palette"]["properties"])
 FONT_ROLES = ("display", "text", "numerals")
 SEMANTIC_SECTIONS = ("brand", "palette", "brand_colors", "fonts", "textures", "finishing", "grade", "motion", "transition_preferences", "component_skin", "sound", "thumbnail", "craft",
-                     "look_preset", "cadence", "cadence_phase", "preset_calibration", "era_split", "collage_typography", "copy_budget", "speech_wps")
+                     "look_preset", "cadence", "cadence_phase", "preset_calibration", "era_split", "collage_typography", "sound_palette", "marks_per_minute", "copy_budget", "speech_wps")
 LOOK_PRESETS = ("archival_crt", "parchment_scrapbook", "era_split", "cyanotype_blueprint", "broadsheet_microfilm", "war_room_telemetry")
 CADENCES = ("smooth", "posterize_10", "posterize_12")
 CONTRAST_PAIRS = (("ink", "base"), ("paper_ink", "paper"), ("accent_ink", "primary_accent"))
