@@ -1,13 +1,12 @@
 """Publish an immutable local version only after independent verification."""
 from pathlib import Path
 import argparse
-import json
 import shutil
-import subprocess
 import tempfile
 import re
 from fractions import Fraction
 from PIL import Image
+from presenter.media import probe as picture_info
 from motion_qa import read_still
 from stage import read,locks,save,sha,local
 from post_caption_check import check
@@ -17,10 +16,8 @@ APPROVALS=('script','plan','style')
 
 
 def probe(path):
-    cmd=['ffprobe','-v','error','-select_streams','v:0','-count_frames',
-         '-show_entries','stream=nb_read_frames,avg_frame_rate,width,height','-of','json',str(path)]
-    row=json.loads(subprocess.check_output(cmd))['streams'][0]
-    return int(row['nb_read_frames']),Fraction(row['avg_frame_rate']),row['width'],row['height']
+    row = picture_info(path, decoded=True)
+    return row["frames"], Fraction(row["fps"]), row["width"], row["height"]
 
 
 def evidence(root,master,report):

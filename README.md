@@ -264,3 +264,5 @@ See [SOURCE_NOTES.md](SOURCE_NOTES.md) for source provenance and the scope of th
 ## Editorial craft
 
 The [editorial workflow](skills/direct-mental-world-motion/references/production-workflow.md) is opt-in. Follow [the priority rules](skills/direct-mental-world-motion/references/editorial-priority.md) when combining it with earlier production modes.
+
+Build the [documentary and short](examples/documentary-demo/CRAFT_FILM.md) or the [synthetic presenter](examples/presenter-demo/README.md). The examples print review copies and keep publication approval separate.

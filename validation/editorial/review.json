@@ -1,0 +1,85 @@
+{
+  "Northvale": {
+    "film": "18e048331a7ec7653429f089ea582ee80c658d647b36a10951b6a8cf3a1f20d1",
+    "dry": "0548b0a269c880abed1af3f8419f7b90909598ec138637be6a20bd5a1acbde88",
+    "frames": 1804,
+    "shots": 50,
+    "hook_count": 2,
+    "common_body_sha256": "9ae0e0bbd6c3367817b661946f425227cd7bf948aaf7308c34c8dd2e9c684acb",
+    "motion_report": "1154c37c85e099635aece2ec2f43c59459cbf9048c03c5228d3457cd6d4ad44e",
+    "passed": true,
+    "coverage": 0.9978721927561766,
+    "longest_hold_seconds": 0.3333333333333333,
+    "layers_tracked": 101,
+    "lufs": -14.02,
+    "dbtp": -3.44,
+    "preflight": "PASS",
+    "reduced_screening": "PASS",
+    "listening": null,
+    "approved_for_release": false
+  },
+  "Voltcrate": {
+    "film": "4a702b7c1a9c759edab4a9879c5427dcda34c85ca1bc159101a9129083123070",
+    "dry": "b46ed72065faa0c1e0165b9babe2b87d39b091ff3b8e856781934ac29d3b43a6",
+    "frames": 1804,
+    "shots": 50,
+    "hook_count": 2,
+    "common_body_sha256": "88ddcb67edabc93ef7755189f5ca8971fe605d3d0c2ef3933df669ae6b39ada8",
+    "motion_report": "6aa6807906067365312310e903f2f5c100c096429a36f20a7bd9b44b53ea46b6",
+    "passed": true,
+    "coverage": 0.9978721927561766,
+    "longest_hold_seconds": 0.16666666666666666,
+    "layers_tracked": 101,
+    "lufs": -14.02,
+    "dbtp": -3.45,
+    "preflight": "PASS",
+    "reduced_screening": "PASS",
+    "listening": null,
+    "approved_for_release": false
+  },
+  "Shorts": {
+    "film": "e212ef5bbd938fe25074335fb5b4cd95d3fcc473fd4dee3cf3bfc29f19d9d5a0",
+    "dry": "788624ab7354465076ddb9ad74706b0da57ece4530bab38c2ee0edca57fa900a",
+    "frames": 500,
+    "shots": 13,
+    "hook_count": 5,
+    "common_body_sha256": "11a1f3a702309a948d2e10c05a466c66c51576e44279f28b2a2ee470ce1511ae",
+    "motion_report": "118d386e468520499a887d7f7c979b3eb00b70473c708925a275d409e1eee52c",
+    "passed": true,
+    "coverage": 0.9977763883324343,
+    "longest_hold_seconds": 0.1,
+    "layers_tracked": 28,
+    "lufs": -13.99,
+    "dbtp": -3.0,
+    "preflight": null,
+    "reduced_screening": null,
+    "listening": null,
+    "approved_for_release": false
+  },
+  "Presenter": {
+    "film": "d8f7a395f6dd5c25e341287053b87db34b18056f6c80782f1daffa39e25a6f1e",
+    "source": "Synthetic radio with tone bursts",
+    "frames": 241,
+    "cut": {
+      "edges": true,
+      "air": true,
+      "joins": true,
+      "delivery": true,
+      "eyes": true,
+      "last_word": true
+    },
+    "overlay": {
+      "pass": true,
+      "errors": [],
+      "ideas": 5,
+      "clock": "edited frames"
+    },
+    "untouched": 53.629,
+    "master_levels": {
+      "pass": true,
+      "lufs": -14.0,
+      "dbtp": -6.16,
+      "clipped_samples": 0
+    }
+  }
+}

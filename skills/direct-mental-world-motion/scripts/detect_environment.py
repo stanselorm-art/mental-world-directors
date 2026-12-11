@@ -145,7 +145,7 @@ def browser_candidates(project_dir: Path, system: str, environ: Mapping[str, str
 REMOTION_QUERY = r"""
 const fs = require('fs'), path = require('path');
 const project = process.argv[1];
-const names = ['remotion', '@remotion/renderer', '@remotion/cli'];
+const names = ['remotion', '@remotion/renderer', '@remotion/cli', 'three'];
 const packages = {};
 for (const name of names) {
   try {

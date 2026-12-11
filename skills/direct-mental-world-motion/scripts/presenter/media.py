@@ -10,6 +10,7 @@ import wave
 
 import numpy as np
 from PIL import Image
+from media_tools import resolve_tool
 
 RATE = 48000
 FF = ["ffmpeg", "-nostdin", "-v", "error", "-y", "-filter_threads", "2", "-threads", "2"]
@@ -28,16 +29,62 @@ def digest(path):
     return h.hexdigest()
 
 
-def probe(path):
-    result = json.loads(sp.check_output(["ffprobe", "-v", "error", "-select_streams", "v:0",
-        "-show_streams", "-show_format", "-of", "json", str(path)]))
+def probe(path, *, decoded=False):
+    executable = resolve_tool("ffprobe")
+    if not executable:
+        return ffmpeg_probe(path)
+    command = [executable, "-v", "error", "-select_streams", "v:0"]
+    if decoded:
+        command += ["-count_frames"]
+    command += ["-show_streams", "-show_format", "-of", "json", str(path)]
+    result = json.loads(sp.check_output(command))
     stream = result["streams"][0]
     rate = Fraction(stream["avg_frame_rate"])
     if rate <= 0 or rate != Fraction(stream["r_frame_rate"]):
         raise ValueError("An aligned constant frame rate master is required")
-    duration = float(stream.get("duration", result["format"]["duration"]))
+    key = "nb_read_frames" if decoded else "nb_frames"
+    if key not in stream:
+        # A rounded Matroska duration cannot tell us the final picture index.
+        if decoded:
+            return ffmpeg_probe(path)
+        return probe(path, decoded=True)
+    count = int(stream[key])
+    if count < 1:
+        raise ValueError("Empty video")
     return dict(width=stream["width"], height=stream["height"], fps=str(rate),
-                frames=int(stream.get("nb_frames", round(duration * rate))), duration=duration)
+                frames=count, duration=float(count/rate))
+
+
+def ffmpeg_probe(path):
+    """Decode picture timestamps when the optional metadata reader is absent."""
+    args = [resolve_tool("ffmpeg", required=True),"-hide_banner","-nostdin","-nostats","-xerror","-threads","2",
+            "-i",str(path),"-map","0:v:0","-an","-vf","showinfo=checksum=0",
+            "-fps_mode","passthrough","-f","null","-"]
+    pattern = re.compile(r"\bn:\s*(\d+)\s+pts:\s*(-?\d+).+?\bs:(\d+)x(\d+)")
+    tick = rate = size = None
+    n = 0
+    with sp.Popen(args,stderr=sp.PIPE,text=True,errors="replace") as p:
+        try:
+            for line in p.stderr:
+                if "Parsed_showinfo_" not in line:
+                    continue
+                cfg = re.search(r"config in time_base: (\d+/\d+), frame_rate: (\d+/\d+)",line)
+                if cfg:
+                    tick,rate = map(Fraction,cfg.groups())
+                match = pattern.search(line)
+                if match:
+                    index,pts,w,h = map(int,match.groups())
+                    if not (tick and rate and index==n and abs(pts*tick-n/rate) <= tick
+                            and (size is None or size==(w,h))):
+                        raise ValueError("An aligned constant frame rate master is required")
+                    size=(w,h)
+                    n+=1
+            if p.wait() or not n:
+                raise ValueError("No usable video timestamps")
+        finally:
+            if p.poll() is None:
+                p.kill()
+    return dict(width=size[0],height=size[1],fps=str(rate),frames=n,duration=float(n/rate))
 
 
 def audio(path, channels=1):

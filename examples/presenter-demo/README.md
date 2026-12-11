@@ -10,7 +10,7 @@ python skills/direct-mental-world-motion/scripts/presenter/lint_overlays.py outp
 python tests/test_presenter.py
 ```
 
-Python, NumPy, Pillow and FFmpeg including ffprobe are sufficient. The script builds a fictional profile from the existing OFL faces and draws the rig in that palette. It writes the source, four comparison edits and their exact frame maps. Natural is the demonstration choice. No speaker preference or client approval is inferred.
+Python, NumPy, Pillow and FFmpeg are sufficient. If ffprobe is absent, allow time for extra picture decodes. The script builds a fictional profile from the existing OFL faces and draws the rig in that palette. It writes the source, four comparison edits and their exact frame maps. Natural is the demonstration choice. No speaker preference or client approval is inferred.
 
 Open `presenter.mp4` alongside `natural.mp4`. The first two phrases introduce the gap between bursts, the next phrase isolates the pause, and the final invitation returns to the radio. The master runs at 1280 × 720 and 30 frames per second. Compare `tight.mp4`, `relaxed.mp4` and `documentary.mp4` for the effect of keeping different amounts of air.
 
